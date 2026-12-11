@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShadowFlow Multi-Fuente</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-2: #273549;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --ok: #22c55e;
+      --err: #ef4444;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); padding: 16px; line-height: 1.5; }
+    .app { max-width: 960px; margin: 0 auto; display: grid; gap: 14px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    h1 { font-size: 1.15rem; margin-bottom: 8px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    input, select, textarea, button {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 8px 12px; font-size: 0.92rem;
+    }
+    input { flex: 1; min-width: 200px; }
+    button { cursor: pointer; font-weight: 600; transition: opacity 0.15s, background 0.15s; }
+    button:hover { opacity: 0.9; }
+    button.primary { background: var(--accent); color: #082f49; border: none; }
+    .player-wrap {
+      position: relative; width: 100%; aspect-ratio: 16 / 9;
+      background: #000; border-radius: 10px; overflow: hidden; margin-bottom: 10px;
+    }
+    #player { width: 100%; height: 100%; }
+    .status { font-size: 0.86rem; padding: 8px 10px; border-radius: 8px; background: var(--panel-2); margin-top: 8px; }
+    .status.ok { border-left: 4px solid var(--ok); }
+    .status.err { border-left: 4px solid var(--err); color: #fecaca; }
+    .lyrics-box {
+      max-height: 290px; overflow-y: auto; display: grid; gap: 6px; margin-top: 10px;
+    }
+    .line {
+      padding: 8px 10px; border-radius: 8px; background: var(--panel-2);
+      cursor: pointer; border: 1px solid transparent; font-size: 0.95rem;
+    }
+    .line.active { border-color: var(--accent); background: #0c4a6e; }
+    .line .ts { font-size: 0.75rem; color: var(--muted); margin-right: 8px; }
+    textarea { width: 100%; min-height: 110px; margin-top: 8px; resize: vertical; }
+    .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; margin-top: 8px; }
+    .small { font-size: 0.8rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="card">
+      <h1>ShadowFlow — Buscador de Letras en 4 Fuentes</h1>
+      <div class="row">
+        <input id="ytInput" type="text" placeholder="Pega enlace o ID de YouTube (ej. Juice WRLD - Lucid Dreams o URL)" />
+        <button class="primary" id="loadBtn">Cargar y buscar letra</button>
+      </div>
+      <div class="meta-grid">
+        <input id="artistInput" type="text" placeholder="Artista (auto o manual)" />
+        <input id="titleInput" type="text" placeholder="Título / Canción (auto o manual)" />
+        <button id="reSearchBtn">Buscar en fuentes</button>
+      </div>
+      <div id="statusBox" class="status">Listo. Ingresa un video o canción para buscar en LRCLIB, Lyrics.ovh, YouTube o pegar texto.</div>
+    </div>
+
+    <div class="card">
+      <div class="player-wrap">
+        <div id="player"></div>
+      </div>
+      <div class="row">
+        <button id="prevBtn">⏮ Anterior</button>
+        <button id="repeatBtn">🔁 Repetir línea</button>
+        <button id="nextBtn">⏭ Siguiente</button>
+        <select id="speedSelect" title="Velocidad">
+          <option value="0.75">0.75x</option>
+          <option value="0.9">0.9x</option>
+          <option value="1" selected>1x</option>
+          <option value="1.15">1.15x</option>
+        </select>
+        <button id="syncNowBtn" title="Ajusta el desfase al segundo actual">🎯 Línea suena ahora</button>
+        <span class="small">Desfase: <strong id="offsetVal">0.0s</strong></span>
+        <button id="offsetMinus">-0.5s</button>
+        <button id="offsetPlus">+0.5s</button>
+      </div>
+      <div id="lyricsList" class="lyrics-box"></div>
+    </div>
+
+    <div class="card">
+      <div class="row" style="justify-content: space-between;">
+        <strong>Respaldo manual (SRT, VTT o texto plano)</strong>
+        <span class="small">Si ninguna fuente automática coincide, pega la letra aquí</span>
+      </div>
+      <textarea id="manualInput" placeholder="Pega aquí subtítulos SRT/VTT o la letra línea por línea..."></textarea>
+      <div class="row" style="margin-top: 8px;">
+        <button class="primary" id="applyManualBtn">Aplicar letra manual</button>
+        <button id="clearManualBtn">Limpiar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script>
+    const state = {
+      videoId: "",
+      player: null,
+      playerReady: false,
+      lines: [],
+      activeIndex: -1,
+      repeatLine: false,
+      offset: 0,
+      timer: null
+    };
+
+    const el = {
+      ytInput: document.getElementById("ytInput"),
+      artistInput: document.getElementById("artistInput"),
+      titleInput: document.getElementById("titleInput"),
+      loadBtn: document.getElementById("loadBtn"),
+      reSearchBtn: document.getElementById("reSearchBtn"),
+      statusBox: document.getElementById("statusBox"),
+      lyricsList: document.getElementById("lyricsList"),
+      manualInput: document.getElementById("manualInput"),
+      applyManualBtn: document.getElementById("applyManualBtn"),
+      clearManualBtn: document.getElementById("clearManualBtn"),
+      prevBtn: document.getElementById("prevBtn"),
+      repeatBtn: document.getElementById("repeatBtn"),
+      nextBtn: document.getElementById("nextBtn"),
+      speedSelect: document.getElementById("speedSelect"),
+      syncNowBtn: document.getElementById("syncNowBtn"),
+      offsetVal: document.getElementById("offsetVal"),
+      offsetMinus: document.getElementById("offsetMinus"),
+      offsetPlus: document.getElementById("offsetPlus")
+    };
+
+    function setStatus(msg, type = "") {
+      el.statusBox.textContent = msg;
+      el.statusBox.className = `status ${type}`.trim();
+    }
+
+    function extractVideoId(input) {
+      const trimmed = (input || "").trim();
+      if (/^[a-zA-Z0-9_-]{11}$/.test(trimmed)) return trimmed;
+      const match = trimmed.match(/(?:v=|\/embed\/|youtu\.be\/|\/shorts\/)([a-zA-Z0-9_-]{11})/);
+      return match ? match[1] : "";
+    }
+
+    function parseArtistAndTitle(rawTitle) {
+      const cleaned = (rawTitle || "")
+        .replace(/\(official.*?\)|\[official.*?\]|\(lyrics.*?\)|\[lyrics.*?\]|\(audio.*?\)|\(hd.*?\)|\(4k.*?\)|official music video|music video|video oficial/gi, "")
+        .replace(/\s+/g, " ")
+        .trim();
+
+      if (cleaned.includes(" - ")) {
+        const parts = cleaned.split(" - ");
+        return {
+          artist: parts[0].replace(/\b(ft\.|feat\.).*$/i, "").trim(),
+          title: parts.slice(1).join(" - ").replace(/\b(ft\.|feat\.).*$/i, "").trim()
+        };
+      }
+      return { artist: "", title: cleaned };
+    }
+
+    function formatTime(sec) {
+      if (!Number.isFinite(sec) || sec < 0) return "00:00";
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function parseTimeToSec(str) {
+      const parts = str.trim().replace(",", ".").split(":").map(Number);
+      if (parts.some(Number.isNaN)) return null;
+      if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
+      if (parts.length === 2) return parts[0] * 60 + parts[1];
+      return parts[0];
+    }
+
+    // Convierte formatos LRC, SRT, VTT o texto plano en lista de líneas
+    function parseLyricsText(rawText, durationSec = 0) {
+      const text = (rawText || "").trim();
+      if (!text) return [];
+
+      // 1) Formato LRC: [mm:ss.xx] texto
+      const lrcMatches = [...text.matchAll(/\[(\d{1,2}:\d{2}(?:[.:]\d{1,3})?)\]\s*([^\r\n]*)/g)];
+      if (lrcMatches.length > 0) {
+        const items = lrcMatches
+          .map(m => ({ time: parseTimeToSec(m[1]), text: m[2].trim() }))
+          .filter(x => x.time !== null && x.text);
+        if (items.length > 0) return items;
+      }
+
+      // 2) Formato SRT / VTT
+      const srtBlocks = text.replace(/\r/g, "").split(/\n\s*\n/);
+      const timed = [];
+      for (const block of srtBlocks) {
+        const lines = block.split("\n").map(l => l.trim()).filter(Boolean);
+        const timeLine = lines.find(l => l.includes("-->"));
+        if (timeLine) {
+          const startStr = timeLine.split("-->")[0];
+          const startSec = parseTimeToSec(startStr);
+          const content = lines.filter(l => !l.includes("-->") && !/^\d+$/.test(l) && !/^WEBVTT/i.test(l)).join(" ");
+          if (startSec !== null && content) {
+            timed.push({ time: startSec, text: content });
+          }
+        }
+      }
+      if (timed.length > 0) return timed;
+
+      // 3) Texto plano distribuido de forma uniforme si hay duración
+      const plainLines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+      const step = durationSec > 0 ? durationSec / plainLines.length : 4;
+      return plainLines.map((line, idx) => ({
+        time: Math.round(idx * step),
+        text: line
+      }));
+    }
+
+    function renderLines() {
+      el.lyricsList.innerHTML = "";
+      if (!state.lines.length) {
+        el.lyricsList.innerHTML = `<div class="small">Sin líneas cargadas todavía.</div>`;
+        return;
+      }
+      state.lines.forEach((item, idx) => {
+        const div = document.createElement("div");
+        div.className = `line${idx === state.activeIndex ? " active" : ""}`;
+        div.innerHTML = `<span class="ts">${formatTime(item.time)}</span><span>${item.text}</span>`;
+        div.addEventListener("click", () => {
+          state.activeIndex = idx;
+          renderLines();
+          if (state.player && state.playerReady && typeof state.player.seekTo === "function") {
+            state.player.seekTo(Math.max(0, item.time + state.offset), true);
+            state.player.playVideo();
+          }
+        });
+        el.lyricsList.appendChild(div);
+      });
+    }
+
+    // Fuente 1: LRCLIB
+    async function fetchFromLrclib(artist, title) {
+      if (!title) return null;
+      const params = new URLSearchParams({ track_name: title });
+      if (artist) params.set("artist_name", artist);
+      const res = await fetch(`https://lrclib.net/api/get?${params.toString()}`);
+      if (res.ok) {
+        const data = await res.json();
+        const raw = data.syncedLyrics || data.plainLyrics;
+        if (raw) return { source: "LRCLIB", raw };
+      }
+      const searchRes = await fetch(`https://lrclib.net/api/search?q=${encodeURIComponent(`${artist} ${title}`.trim())}`);
+      if (!searchRes.ok) return null;
+      const list = await searchRes.json();
+      if (!Array.isArray(list) || !list.length) return null;
+      const best = list.find(item => item.syncedLyrics) || list.find(item => item.plainLyrics);
+      if (!best) return null;
+      return { source: "LRCLIB (búsqueda)", raw: best.syncedLyrics || best.plainLyrics };
+    }
+
+    // Fuente 2: Lyrics.ovh
+    async function fetchFromLyricsOvh(artist, title) {
+      if (!artist || !title) return null;
+      const res = await fetch(`https://api.lyrics.ovh/v1/${encodeURIComponent(artist)}/${encodeURIComponent(title)}`);
+      if (!res.ok) return null;
+      const data = await res.json();
+      if (!data.lyrics) return null;
+      return { source: "Lyrics.ovh", raw: data.lyrics };
+    }
+
+    // Fuente 3: Subtítulos públicos de YouTube vía timedtext
+    async function fetchFromYouTubeTimedText(videoId) {
+      if (!videoId) return null;
+      const langs = ["en", "es"];
+      for (const lang of langs) {
+        const url = `https://www.youtube.com/api/timedtext?v=${encodeURIComponent(videoId)}&lang=${lang}&fmt=srv3`;
+        try {
+          const res = await fetch(url);
+          if (!res.ok) continue;
+          const xmlText = await res.text();
+          const doc = new DOMParser().parseFromString(xmlText, "text/xml");
+          const nodes = [...doc.querySelectorAll("text, p")];
+          if (!nodes.length) continue;
+          const parsed = nodes
+            .map(n => {
+              const startMs = Number(n.getAttribute("t") || 0);
+              const startSec = n.getAttribute("start") ? Number(n.getAttribute("start")) : startMs / 1000;
+              const txt = (n.textContent || "").replace(/\s+/g, " ").trim();
+              return txt ? `[${formatTime(startSec)}] ${txt}` : "";
+            })
+            .filter(Boolean)
+            .join("\n");
+          if (parsed) return { source: `YouTube (${lang})`, raw: parsed };
+        } catch (_) {
+          // Continúa con el siguiente idioma o fuente
+        }
+      }
+      return null;
+    }
+
+    async function searchAcrossSources() {
+      const artist = el.artistInput.value.trim();
+      const title = el.titleInput.value.trim();
+      const duration = state.player && state.playerReady && typeof state.player.getDuration === "function"
+        ? state.player.getDuration()
+        : 0;
+
+      if (!title && !state.videoId) {
+        setStatus("Ingresa un artista/título o un video para buscar letras.", "err");
+        return;
+      }
+
+      setStatus("Buscando en LRCLIB, Lyrics.ovh y subtítulos de YouTube...");
+
+      const providers = [
+        () => fetchFromLrclib(artist, title),
+        () => fetchFromLyricsOvh(artist, title),
+        () => fetchFromYouTubeTimedText(state.videoId)
+      ];
+
+      for (const fn of providers) {
+        try {
+          const result = await fn();
+          if (result && result.raw) {
+            state.lines = parseLyricsText(result.raw, duration);
+            state.activeIndex = state.lines.length ? 0 : -1;
+            renderLines();
+            setStatus(`Letra cargada desde ${result.source} (${state.lines.length} líneas).`, "ok");
+            return;
+          }
+        } catch (_) {
+          // Pasa a la siguiente fuente sin detener el flujo
+        }
+      }
+
+      setStatus("No se encontró letra automática en las fuentes consultadas. Puedes pegarla abajo en 'Respaldo manual'.", "err");
+    }
+
+    function loadVideo() {
+      const id = extractVideoId(el.ytInput.value);
+      if (!id) {
+        setStatus("Enlace o ID de YouTube no válido.", "err");
+        return;
+      }
+      state.videoId = id;
+      state.offset = 0;
+      el.offsetVal.textContent = "0.0s";
+
+      if (state.player && state.playerReady) {
+        state.player.loadVideoById(id);
+      }
+
+      // Consulta oEmbed de YouTube para sugerir artista y título automáticamente
+      fetch(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${id}&format=json`)
+        .then(r => r.ok ? r.json() : null)
+        .then(info => {
+          if (info && info.title) {
+            const parsed = parseArtistAndTitle(info.title);
+            if (!el.artistInput.value.trim() && parsed.artist) el.artistInput.value = parsed.artist;
+            if (!el.titleInput.value.trim()) el.titleInput.value = parsed.title || info.title;
+          }
+        })
+        .catch(() => {})
+        .finally(() => {
+          setTimeout(searchAcrossSources, 500);
+        });
+    }
+
+    window.onYouTubeIframeAPIReady = function () {
+      state.player = new YT.Player("player", {
+        height: "100%",
+        width: "100%",
+        videoId: "",
+        playerVars: { playsinline: 1, rel: 0 },
+        events: {
+          onReady: () => {
+            state.playerReady = true;
+            if (state.videoId) state.player.loadVideoById(state.videoId);
+          }
+        }
+      });
+    };
+
+    function startSyncLoop() {
+      clearInterval(state.timer);
+      state.timer = setInterval(() => {
+        if (!state.player || !state.playerReady || typeof state.player.getCurrentTime !== "function") return;
+        if (!state.lines.length) return;
+        const current = state.player.getCurrentTime() - state.offset;
+
+        let idx = -1;
+        for (let i = 0; i < state.lines.length; i++) {
+          if (current >= state.lines[i].time) idx = i;
+          else break;
+        }
+
+        if (state.repeatLine && state.activeIndex >= 0) {
+          const lineStart = state.lines[state.activeIndex].time + state.offset;
+          const nextLine = state.lines[state.activeIndex + 1];
+          const lineEnd = nextLine ? nextLine.time + state.offset : lineStart + 6;
+          if (state.player.getCurrentTime() >= lineEnd) {
+            state.player.seekTo(Math.max(0, lineStart), true);
+          }
+          return;
+        }
+
+        if (idx !== -1 && idx !== state.activeIndex) {
+          state.activeIndex = idx;
+          renderLines();
+          const activeEl = el.lyricsList.children[idx];
+          if (activeEl) activeEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      }, 250);
+    }
+
+    el.loadBtn.addEventListener("click", loadVideo);
+    el.reSearchBtn.addEventListener("click", searchAcrossSources);
+
+    el.applyManualBtn.addEventListener("click", () => {
+      const duration = state.player && state.playerReady && typeof state.player.getDuration === "function"
+        ? state.player.getDuration()
+        : 0;
+      state.lines = parseLyricsText(el.manualInput.value, duration);
+      state.activeIndex = state.lines.length ? 0 : -1;
+      renderLines();
+      if (state.lines.length) {
+        setStatus(`Letra manual aplicada (${state.lines.length} líneas).`, "ok");
+      } else {
+        setStatus("El cuadro manual está vacío.", "err");
+      }
+    });
+
+    el.clearManualBtn.addEventListener("click", () => {
+      el.manualInput.value = "";
+    });
+
+    el.prevBtn.addEventListener("click", () => {
+      if (!state.lines.length) return;
+      state.activeIndex = Math.max(0, (state.activeIndex <= 0 ? 0 : state.activeIndex - 1));
+      renderLines();
+      if (state.player && state.playerReady) {
+        state.player.seekTo(Math.max(0, state.lines[state.activeIndex].time + state.offset), true);
+      }
+    });
+
+    el.nextBtn.addEventListener("click", () => {
+      if (!state.lines.length) return;
+      state.activeIndex = Math.min(state.lines.length - 1, state.activeIndex + 1);
+      renderLines();
+      if (state.player && state.playerReady) {
+        state.player.seekTo(Math.max(0, state.lines[state.activeIndex].time + state.offset), true);
+      }
+    });
+
+    el.repeatBtn.addEventListener("click", () => {
+      state.repeatLine = !state.repeatLine;
+      el.repeatBtn.textContent = state.repeatLine ? "🔁 Repetir línea: ON" : "🔁 Repetir línea";
+    });
+
+    el.speedSelect.addEventListener("change", () => {
+      if (state.player && state.playerReady && typeof state.player.setPlaybackRate === "function") {
+        state.player.setPlaybackRate(Number(el.speedSelect.value));
+      }
+    });
+
+    function updateOffset(delta) {
+      state.offset = Number((state.offset + delta).toFixed(1));
+      el.offsetVal.textContent = `${state.offset >= 0 ? "+" : ""}${state.offset.toFixed(1)}s`;
+    }
+
+    el.offsetMinus.addEventListener("click", () => updateOffset(-0.5));
+    el.offsetPlus.addEventListener("click", () => updateOffset(0.5));
+
+    el.syncNowBtn.addEventListener("click", () => {
+      if (!state.player || !state.playerReady || state.activeIndex < 0) return;
+      const now = state.player.getCurrentTime();
+      const targetTime = state.lines[state.activeIndex].time;
+      state.offset = Number((now - targetTime).toFixed(1));
+      el.offsetVal.textContent = `${state.offset >= 0 ? "+" : ""}${state.offset.toFixed(1)}s`;
+      setStatus(`Sincronizado al instante con desfase ${state.offset}s.`, "ok");
+    });
+
+    startSyncLoop();
+  </script>
+</body>
+</html>
