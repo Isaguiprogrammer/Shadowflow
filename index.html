@@ -22,12 +22,12 @@ main{max-width:1320px;margin:auto;padding:16px}
 .card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#000}
 .card div{padding:10px;font-size:.88rem}.card small{color:var(--m)}
 .star{position:absolute;top:6px;right:6px;background:#000a;border:none;font-size:1.1rem;padding:4px 8px}
-#studywrap{display:flex;flex-direction:column;height:calc(100vh - 100px);max-width:1240px;margin:auto}
+#studywrap{display:flex;flex-direction:column;height:calc(100vh - 100px);height:calc(100dvh - 100px);max-width:1240px;margin:auto}
 .study{flex:1;min-height:0;display:flex;flex-direction:column;gap:6px}
 .tcol{flex:1;min-height:0;display:flex;flex-direction:column}
 .study .row{margin-bottom:6px}
 .study button,.study select{font-size:.95rem;padding:8px 14px}
-.vid{position:relative;height:clamp(180px,40vh,600px);aspect-ratio:16/9;max-width:100%;margin:0 auto;background:#000;border-radius:10px;overflow:hidden}
+.vid{position:relative;width:min(100%,calc(40vh*16/9));aspect-ratio:16/9;margin:0 auto;background:#000;border-radius:10px;overflow:hidden}
 .vid>*{position:absolute;inset:0;width:100%;height:100%}
 #ytbox{display:block}
 #locvid{background:#000}
@@ -54,11 +54,12 @@ textarea{width:100%;height:130px;font-family:monospace}
 .popc .pos{color:var(--a);font-style:italic;font-size:.85rem;margin-top:10px}
 .popc .ex{color:var(--m);font-style:italic}
 .popc .es{color:var(--hl);font-size:1.15rem;margin:6px 0}
+@media(max-width:700px){.subs{font-size:1.15rem}.tr{font-size:.95rem}.ipa{font-size:.7rem}main{padding:8px}.line{padding:8px 10px}}
 </style>
 </head>
 <body>
 <header>
-  <h1>🎧 ShadowFlow <small style="color:#4ade80;font-size:.7rem">v3 · traducción + pronunciación</small></h1>
+  <h1>🎧 ShadowFlow <small style="color:#4ade80;font-size:.7rem">web · v4</small></h1>
   <div class="row" style="margin:0">
     <button class="tab on" data-v="search">🔎 Buscar</button>
     <button class="tab" data-v="favs">⭐ Favoritos</button>
@@ -78,7 +79,7 @@ textarea{width:100%;height:130px;font-family:monospace}
     <input id="apikey" class="grow" placeholder="Tu API Key de YouTube Data v3 (solo la primera vez)">
     <button onclick="saveKey()">Guardar clave</button>
   </div>
-  <p class="msg">La búsqueda usa la API oficial de YouTube (gratis, 10.000 consultas/día): console.cloud.google.com → habilitar "YouTube Data API v3" → crear clave. Si pegas un enlace o ID, abre directo sin necesitar clave.</p>
+  <p class="msg">Búsqueda: con tu API Key de YouTube Data v3 (gratis, 10.000 consultas/día) es lo más estable; en Google Cloud limita la clave a tu dominio isaguiprogrammer.github.io (restricción por referente HTTP) para que nadie más pueda usarla. Sin clave intenta buscadores alternos públicos (menos fiables). Pegar un enlace o ID siempre funciona.</p>
   <p id="smsg" class="msg"></p>
   <div id="results" class="grid"></div>
 </section>
@@ -114,6 +115,7 @@ textarea{width:100%;height:130px;font-family:monospace}
           <video id="locvid" class="hide" controls playsinline></video>
         </div>
         <p id="verr" class="msg err"></p>
+        <p id="adbar" class="msg hide" style="color:#fbbf24">📢 Anuncio de YouTube: la práctica se reanuda cuando termine.</p>
         <div class="row" style="margin-top:10px">
           <button onclick="step(-1)">⏮ Anterior</button>
           <button onclick="replay()">🔁 Repetir frase</button>
@@ -131,6 +133,7 @@ textarea{width:100%;height:130px;font-family:monospace}
           <label class="msg"><input type="checkbox" id="autoscroll" checked> auto-scroll</label>
         </div>
         <div id="ed" class="hide">
+          <div class="row"><input type="file" id="subfile" accept=".srt,.vtt,.txt,text/*" onchange="loadSubFile(this.files[0])"><button onclick="pasteClip()">📋 Pegar del portapapeles</button></div>
           <textarea id="raw" placeholder="Pega aquí: SRT, VTT, texto copiado del panel 'Transcripción' de YouTube (0:05 texto...), o texto plano sin tiempos."></textarea>
           <div class="row" style="margin-top:6px">
             <button class="on" onclick="applyTranscript()">Aplicar y guardar</button>
@@ -175,8 +178,8 @@ async function doSearch(){
   const q=$('q').value.trim();if(!q)return;
   const id=extractId(q);
   if(id){openYT({id,title:'Video '+id,thumb:`https://i.ytimg.com/vi/${id}/mqdefault.jpg`});return}
-  if(!S.apikey){$('smsg').innerHTML='<span class="err">Necesitas guardar tu API Key para buscar (ver instrucciones arriba). Mientras tanto puedes pegar un enlace.</span>';return}
   $('smsg').textContent='Buscando...';$('results').innerHTML='';
+  if(!S.apikey){return invSearch(q)}
   try{
     const u='https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&videoEmbeddable=true&maxResults=24&q='+encodeURIComponent(q)+'&key='+encodeURIComponent(S.apikey);
     const r=await fetch(u);const j=await r.json();
@@ -186,7 +189,7 @@ async function doSearch(){
       const v={id:it.id.videoId,title:decode(it.snippet.title),thumb:it.snippet.thumbnails.medium.url,ch:it.snippet.channelTitle};
       $('results').appendChild(card(v));
     });
-  }catch(e){$('smsg').innerHTML='<span class="err">Error: '+e.message+'</span>'}
+  }catch(e){return invSearch(q,e.message)}
 }
 function decode(s){const t=document.createElement('textarea');t.innerHTML=s;return t.value}
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter')doSearch()});
@@ -243,7 +246,7 @@ function openYT(v){
     if(ytp&&ytp.loadVideoById){ytp.loadVideoById(v.id);return}
     ytp=new YT.Player('ytp',{
       videoId:v.id,width:'100%',height:'100%',
-      playerVars:{rel:0,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.protocol.startsWith('http')?location.origin:undefined},
+      playerVars:{rel:0,modestbranding:1,playsinline:1,cc_load_policy:0,iv_load_policy:3,hl:'en',origin:location.protocol.startsWith('http')?location.origin:undefined},
       events:{
         onReady:()=>{ytReady=true},
         onError:e=>{
@@ -292,7 +295,7 @@ function startStudy(){
   $('nostudy').classList.add('hide');$('studywrap').classList.remove('hide');
   $('vtitle').textContent=cur.title;
   $('raw').value=S.trans[cur.id]||'';
-  dur=0;act=-1;
+  dur=0;act=-1;$('adbar').classList.add('hide');
   parse($('raw').value);
   if(!$('raw').value&&cur.type==='file')$('ed').classList.remove('hide');else $('ed').classList.add('hide');
   updFav();
@@ -323,25 +326,96 @@ function norm(ev){
   a.forEach((x,i)=>{if(a[i+1]&&x.e>a[i+1].s)x.e=a[i+1].s});
   return a;
 }
+const PROXIES=[u=>'https://corsproxy.io/?url='+encodeURIComponent(u),u=>'https://api.allorigins.win/raw?url='+encodeURIComponent(u),u=>'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(u)];
+const INV=['https://inv.nadeko.net','https://yewtu.be','https://invidious.nerdvpn.net','https://invidious.f5.si','https://iv.melmac.space'];
+const PIPED=['https://pipedapi.kavin.rocks','https://pipedapi.adminforge.de','https://api.piped.private.coffee'];
+function tfetch(url,ms=9000,opt={}){const c=new AbortController();const t=setTimeout(()=>c.abort(),ms);return fetch(url,{...opt,signal:c.signal}).finally(()=>clearTimeout(t))}
+async function okText(url,ms){const r=await tfetch(url,ms);if(!r.ok)throw new Error('http '+r.status);return r.text()}
+function parseCues(raw){
+  raw=raw.replace(/\r/g,'');
+  const re=/((?:\d+:)?\d{1,2}:\d{2}[.,]\d{1,3})\s*-->\s*((?:\d+:)?\d{1,2}:\d{2}[.,]\d{1,3})[^\n]*\n([\s\S]*?)(?=\n\s*\n|$)/g;
+  const out=[];let prev=[],m;
+  while((m=re.exec(raw))){
+    const lines=m[3].split('\n').map(l=>decode(l.replace(/<[^>]+>/g,'')).trim()).filter(Boolean);
+    const nl=lines.filter(l=>!prev.includes(l));prev=lines;
+    const t=nl.join(' ').trim(),st=toSec(m[1]),e=toSec(m[2]);
+    if(t&&e-st>0.05)out.push({s:st,e,t});
+  }
+  out.forEach((x,i)=>{if(out[i+1]&&x.e>out[i+1].s)x.e=out[i+1].s});
+  return out;
+}
+const isEn=c=>/^en/i.test(c||'');
+async function viaInv(inst,id){
+  const j=JSON.parse(await okText(inst+'/api/v1/captions/'+id));
+  const caps=(j.captions||[]).filter(c=>isEn(c.language_code)||/english/i.test(c.label||''));
+  const c=caps.find(x=>!/auto/i.test(x.label||''))||caps[0];
+  if(!c)throw new Error('sin inglés');
+  return parseCues(await okText(c.url.startsWith('http')?c.url:inst+c.url));
+}
+async function viaPiped(inst,id){
+  const j=JSON.parse(await okText(inst+'/streams/'+id));
+  const caps=(j.subtitles||[]).filter(c=>isEn(c.code));
+  const c=caps.find(x=>!x.autoGenerated)||caps[0];
+  if(!c)throw new Error('sin inglés');
+  return parseCues(await okText(c.url));
+}
+async function viaProxy(id){
+  const yt='https://www.youtube.com/watch?v='+id;
+  return Promise.any(PROXIES.map(async px=>{
+    const html=await okText(px(yt),12000);
+    const m=html.match(/"captionTracks":(\[.*?\])/);if(!m)throw new Error('sin pistas');
+    const tr=JSON.parse(m[1]).filter(t=>isEn(t.languageCode));
+    const t=tr.find(x=>x.kind!=='asr')||tr[0];if(!t)throw new Error('sin inglés');
+    const url=t.baseUrl.replace(/&fmt=[^&]*/,'')+'&fmt=json3';
+    const j=JSON.parse(await okText(px(url),12000));
+    return norm(j.events||[]);
+  }));
+}
+function norm(ev){
+  const a=ev.filter(e=>e.segs).map(e=>({s:e.tStartMs/1000,e:(e.tStartMs+(e.dDurationMs||2000))/1000,t:e.segs.map(g=>g.utf8).join('').replace(/\s+/g,' ').trim()})).filter(x=>x.t);
+  a.forEach((x,i)=>{if(a[i+1]&&x.e>a[i+1].s)x.e=a[i+1].s});
+  return a;
+}
+const chk=async f=>{const a=await f();if(!a||a.length<2)throw new Error('vacío');return a};
+function fetchAuto(id){
+  const jobs=[];
+  INV.forEach(i=>jobs.push(chk(()=>viaInv(i,id))));
+  PIPED.forEach(i=>jobs.push(chk(()=>viaPiped(i,id))));
+  jobs.push(chk(()=>viaProxy(id)));
+  return Promise.any(jobs);
+}
 async function autoSubs(){
   const id=cur.id;
   if(S.trans[id])return;
   if(S.cache[id]){subs=S.cache[id];render();return}
-  if(location.protocol==='file:')return;
-  $('subs').innerHTML='<p class="msg">⏳ Cargando subtítulos en inglés...</p>';
+  $('subs').innerHTML='<p class="msg">⏳ Buscando subtítulos en inglés (probando varias fuentes, hasta ~15 s)...</p>';
   try{
-    const r=await fetch('/transcript?v='+id);const j=await r.json();
-    if(j.error)throw new Error(j.error);
-    const a=norm(j.events||[]);
-    if(!a.length)throw new Error('Sin subtítulos');
+    const a=await fetchAuto(id);
     S.cache[id]=a;save();
     if(cur&&cur.id===id){subs=a;render()}
   }catch(e){
     if(cur&&cur.id===id){
-      $('subs').innerHTML='<p class="msg err">No se pudieron obtener subtítulos automáticos: '+esc(e.message)+'<br>Puedes pegarlos manualmente con el botón de arriba.</p>';
+      $('subs').innerHTML='<p class="msg err">No se pudieron traer los subtítulos automáticamente (YouTube/los proxies públicos los bloquearon para este video).<br>Usa el cuadro de arriba: carga un archivo .srt/.vtt, pega del portapapeles o pega el texto.</p>';
       $('ed').classList.remove('hide');
     }
   }
+}
+function loadSubFile(f){
+  if(!f)return;const r=new FileReader();
+  r.onload=()=>{$('raw').value=String(r.result);applyTranscript()};
+  r.readAsText(f);
+}
+function pasteClip(){
+  if(!navigator.clipboard||!navigator.clipboard.readText){$('verr').textContent='Tu navegador no permite leer el portapapeles: mantén pulsado en el cuadro y elige Pegar.';return}
+  navigator.clipboard.readText().then(t=>{$('raw').value=t;applyTranscript()}).catch(()=>{$('verr').textContent='Permiso de portapapeles denegado: pega manualmente en el cuadro.'});
+}
+async function invSearch(q,why){
+  try{
+    const a=await Promise.any(INV.map(async i=>{const r=await tfetch(i+'/api/v1/search?type=video&q='+encodeURIComponent(q),9000);if(!r.ok)throw 0;const j=await r.json();if(!Array.isArray(j)||!j.length)throw 0;return j}));
+    $('smsg').textContent=why?'La API de YouTube falló ('+why+'); mostrando resultados alternos.':'';
+    $('results').innerHTML='';
+    a.filter(x=>x.videoId).slice(0,24).forEach(x=>$('results').appendChild(card({id:x.videoId,title:x.title,thumb:'https://i.ytimg.com/vi/'+x.videoId+'/mqdefault.jpg',ch:x.author})));
+  }catch(e){$('smsg').innerHTML='<span class="err">'+(why?'Error: '+esc(why)+'. ':'')+'No se pudo buscar. Pega un enlace de YouTube o revisa tu API Key.</span>'}
 }
 document.addEventListener('keydown',e=>{
   if(!cur||/TEXTAREA|INPUT|SELECT/.test(e.target.tagName))return;
@@ -360,6 +434,7 @@ function parse(raw){
   raw=raw.replace(/\r/g,'').replace(/^WEBVTT.*\n/,'').trim();
   subs=[];
   if(!raw){render();return}
+  {const pc=parseCues(raw);if(pc.length){subs=pc;render();return}}
   // SRT / VTT
   const arrow=/((?:\d+:)?\d{1,2}:\d{2}[.,]\d{1,3})\s*-->\s*((?:\d+:)?\d{1,2}:\d{2}[.,]\d{1,3})[^\n]*\n([\s\S]*?)(?=\n\s*\n|$)/g;
   let m;
@@ -432,6 +507,12 @@ setInterval(()=>{
   if(!cur||!subs.length||subs[0].s==null){
     if(cur&&subs.length&&subs[0].est){relayoutPlain()}
     return;
+  }
+  if(cur.type==='yt'&&ytp&&ytp.getDuration){
+    const last=subs[subs.length-1].e,d=ytp.getDuration();
+    const ad=d>0&&last>120&&d<last*0.5;
+    $('adbar').classList.toggle('hide',!ad);
+    if(ad)return;
   }
   const t=now();
   let i=-1;
@@ -512,9 +593,13 @@ async function trKick(){
   }finally{trRun=false}
 }
 async function gt(t){
-  const r=await fetch('/translate?q='+encodeURIComponent(t.slice(0,500)));
-  const j=await r.json();if(j.error)throw new Error(j.error);
-  return j[0].map(a=>a[0]).join('');
+  t=t.slice(0,500);
+  const tries=[
+    async()=>{const r=await tfetch('https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&q='+encodeURIComponent(t),8000);const j=await r.json();return j[0].map(a=>a[0]).join('')},
+    async()=>{const r=await tfetch('https://api.mymemory.translated.net/get?langpair=en%7Ces&q='+encodeURIComponent(t),8000);const j=await r.json();const x=j.responseData&&j.responseData.translatedText;if(!x)throw 0;return decode(x)}
+  ];
+  for(const f of tries){try{const x=await f();if(x)return x}catch(e){}}
+  throw new Error('traducción no disponible');
 }
 /* ventana de palabra */
 function pauseP(){try{cur.type==='yt'?ytp.pauseVideo():$('locvid').pause()}catch(e){}}
