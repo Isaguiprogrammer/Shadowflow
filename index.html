@@ -254,7 +254,9 @@ summary::after{content:'▾';margin-left:auto;color:var(--m);transition:transfor
 .line{border-radius:14px;border-left:none;padding:12px 16px;transition:background .25s,transform .25s var(--ease),box-shadow .25s}
 .line:hover{background:rgba(255,255,255,.04)}
 .line.act{background:linear-gradient(90deg,rgba(253,224,71,.14),rgba(253,224,71,.03));box-shadow:inset 3px 0 0 var(--hl),0 8px 26px -16px rgba(253,224,71,.6);transform:scale(1.01)}
-.w.said{background:var(--hl);color:#111;border-radius:6px;box-shadow:0 0 12px rgba(253,224,71,.35)}
+.w.said{color:#fde68a;background:none;box-shadow:none}
+.w.now{background:var(--hl);color:#111;border-radius:6px;box-shadow:0 0 12px rgba(253,224,71,.45);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;transition:background .08s}
+.line{-webkit-touch-callout:none}
 .ipa{font-family:'JetBrains Mono',monospace;color:#6ee7a8}
 .lstar{transition:transform .2s var(--ease)}.lstar:hover{transform:scale(1.25);background:transparent}.lstar.on{animation:pop .35s var(--ease)}
 .vbadge{border-radius:12px;background:rgba(6,7,10,.85);backdrop-filter:blur(8px)}
@@ -526,7 +528,7 @@ button{transition:transform .12s,background .2s,box-shadow .2s}button:active{tra
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo">🎧</div><div class="bname">ShadowFlow <small>v24</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo">🎧</div><div class="bname">ShadowFlow <small>v25</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi">🏠</span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi">🎧</span><span class="nvl">Listening</span></button>
@@ -809,15 +811,7 @@ button{transition:transform .12s,background .2s,box-shadow .2s}button:active{tra
         <button id="loopbtn" onclick="toggleLoop()" title="Repite la línea actual sin parar">🔂 Bucle</button>
         <button id="apbtn" onclick="toggleAP()" title="El video se pausa al terminar cada línea para que la repitas">⏸ Pausa por línea</button>
         <select id="speed" onchange="setSpeed(this.value)" title="Velocidad"><option value="0.5">🐢 0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
-        <button id="syncbtn" onclick="toggleSyncBar()" title="Ajustar la letra si no coincide con la voz">⏱ Sincronizar</button>
         <button id="favbtn" onclick="toggleFav()" title="Video favorito">☆</button>
-      </div>
-      <div id="syncbar" class="syncbar hide">
-        <div class="row"><b class="grow">⏱ ¿La letra no coincide con la voz?</b><span class="msg">Ajuste: <b id="offlabel2">+0.0s</b> · escala <b id="scalelabel">×1.00</b></span><button onclick="setOff(0)">Reset</button><button onclick="toggleSyncBar()">✕</button></div>
-        <div class="row"><button class="on" onclick="pickSyncStart()">🎯 Alinear: toca la línea que estás oyendo AHORA</button><span class="msg">La forma más fácil: pulsa el botón y luego toca la línea que se está cantando.</span></div>
-        <div class="row"><span class="msg" style="min-width:230px">La letra se marca <b>ANTES</b> de que la canten →</span><button onclick="nudge(.5)">Retrasar 0.5 s</button><button onclick="nudge(.1)">Retrasar 0.1 s</button></div>
-        <div class="row"><span class="msg" style="min-width:230px">La letra se marca <b>DESPUÉS</b> de que la canten →</span><button onclick="nudge(-.5)">Adelantar 0.5 s</button><button onclick="nudge(-.1)">Adelantar 0.1 s</button></div>
-        <div class="row"><span class="msg" style="min-width:230px">Versión más lenta/rápida (slowed, sped up, nightcore) →</span><button onclick="autoScale()">⚖ Ajustar a la duración</button><button onclick="setScale(1)">×1 normal</button></div>
       </div>
       <div id="stage"><div id="subs" class="subs"></div><div id="practice" class="hide"></div></div>
     </div>
@@ -831,10 +825,9 @@ button{transition:transform .12s,background .2s,box-shadow .2s}button:active{tra
         <div class="row"><button class="on" onclick="applyManual()">Aplicar pegado</button><button onclick="pasteClip()">📋 Portapapeles</button></div>
         <p id="srcmsg" class="msg"></p>
       </details>
-      <details id="dsync" open><summary>⏱ Sincronía: <span id="offlabel">+0.0s</span></summary>
-        <div class="row"><button onclick="nudge(-.5)">−0.5</button><button onclick="nudge(-.1)">−0.1</button><button onclick="nudge(.1)">+0.1</button><button onclick="nudge(.5)">+0.5</button><button onclick="setOff(0)">Reset</button></div>
-        <div class="row"><button class="on" onclick="soundsNow()">⚡ Suena ahora (línea marcada)</button><button onclick="pickSyncStart()">🎯 Elegir línea</button></div>
-        <p class="msg">+ = la letra aparece más tarde (úsalo si se marca antes de que canten). − = aparece antes. "Suena ahora": púlsalo justo cuando empiece a sonar la línea resaltada. Más opciones en el botón ⏱ Sincronizar bajo el video. Se guarda por video.</p>
+      <details id="dsync"><summary>⏱ Sincronía: <span id="offlabel">+0.0s</span></summary>
+        <p class="msg">La palabra que suena se marca sola. Si la letra va desfasada, <b>mantén presionada la línea que estás oyendo</b> y se alinea en ese momento.</p>
+        <div class="row"><button onclick="setOff(0);setScale(1)">↺ Restablecer sincronía</button></div>
       </details>
       <details id="dai" open><summary>🤖 Transcribir con IA [MM:SS]</summary>
         <p class="msg">Para videos de YouTube sin subtítulos (TED Talks, podcasts) y para audios/videos locales. En YouTube, Gemini recibe el título, el videoId y el enlace y lee el audio desde YouTube; en archivos locales el audio se envía a Google. Las líneas se guardan por videoId / archivo.</p>
@@ -1233,7 +1226,8 @@ function parseRaw(raw){
   return L.map(t=>({s:null,e:null,t,est:true}));
 }
 function normEv(ev){
-  const a=ev.filter(e=>e.segs).map(e=>({s:e.tStartMs/1000,e:(e.tStartMs+(e.dDurationMs||2000))/1000,t:e.segs.map(g=>g.utf8).join('').replace(/\s+/g,' ').trim()})).filter(x=>x.t);
+  const a=ev.filter(e=>e.segs).map(e=>{const o={s:e.tStartMs/1000,e:(e.tStartMs+(e.dDurationMs||2000))/1000,t:e.segs.map(g=>g.utf8).join('').replace(/\s+/g,' ').trim()};
+    if(e.segs.length>1&&e.segs.some(g=>g.tOffsetMs))o.w=e.segs.map(g=>[Math.round((g.tOffsetMs||0))/1000,g.utf8||'']);return o}).filter(x=>x.t);
   a.forEach((x,i)=>{if(a[i+1]&&x.e>a[i+1].s)x.e=a[i+1].s});
   return a;
 }
@@ -1388,7 +1382,7 @@ function applyManual(){
 }
 function setSource(arr,label){
   const id=cur.id;
-  S.cache[id]=arr.map(x=>({s:x.s,e:x.e,t:x.t,est:x.est}));S.src[id]=label;delete S.trans[id];S.off[id]=0;delete S.tscale[id];save();
+  S.cache[id]=arr.map(x=>x.w?{s:x.s,e:x.e,t:x.t,est:x.est,w:x.w}:{s:x.s,e:x.e,t:x.t,est:x.est});S.src[id]=label;delete S.trans[id];S.off[id]=0;delete S.tscale[id];save();
   setSubs(arr);$('srclabel').textContent=label;
   setTimeout(()=>vidLevelEnsure(id,true),500);
 }
@@ -1397,7 +1391,7 @@ function setSource(arr,label){
 let chunks=[],pickSync=false;
 function setSubs(arr){
   try{libQueue(uniqWords((arr||[]).slice(0,200).map(x=>x.t).join(' ')).slice(0,300))}catch(e){}
-  subs=arr.map(x=>({s0:x.s,e0:x.e,s:x.s,e:x.e,t:x.t,est:x.est}));
+  subs=arr.map(x=>({s0:x.s,e0:x.e,s:x.s,e:x.e,t:x.t,est:x.est,w:x.w}));
   act=-1;applyOff();buildChunks();render();
 }
 function applyOff(){
@@ -1421,6 +1415,23 @@ function relayoutPlain(){
   subs.forEach(x=>{x.s0=c/tot*d;c+=x.t.length;x.e0=c/tot*d});
   applyOff();buildChunks();render();
 }
+/* tiempo de cada palabra dentro de la línea (segundos desde el inicio de la línea, sin escala) */
+function sylN(w){w=w.toLowerCase().replace(/[^a-z]/g,'');if(!w)return 1;if(w.length<=3)return 1;w=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'');const m=w.match(/[aeiouy]{1,2}/g);return Math.max(1,m?m.length:1)}
+function wordTimes(x){
+  const toks=x.t.split(/\s+/),n=toks.length;if(!n)return [];
+  if(x.w&&x.w.length){ // YouTube: tiempos reales por segmento
+    let pos=0;const marks=[];x.w.forEach(([o,txt])=>{marks.push([pos,o]);pos+=String(txt).length});
+    const full=x.w.map(g=>g[1]).join('');let ci=0;const out=[];
+    toks.forEach(tk=>{const at=full.indexOf(tk,ci);const c=at>=0?at:ci;ci=c+tk.length;let o=0;for(const [p,t] of marks){if(p<=c)o=t;else break}out.push(o)});
+    for(let k=1;k<out.length;k++)if(out[k]<out[k-1])out[k]=out[k-1];
+    return out;
+  }
+  const d=Math.max(.2,(x.e0!=null?x.e0-x.s0:x.e-x.s)||2);
+  const wt=toks.map(tk=>.55+sylN(tk)*.45+(/[.!?]["')]?$/.test(tk)?1.1:/[,;:—-]["')]?$/.test(tk)?.6:0));
+  const tot=wt.reduce((a,v)=>a+v,0);
+  const span=Math.min(d,Math.max(d*.55,tot*.24+.25)); // no estirar una línea corta a toda la pausa
+  let acc=0;return wt.map(v=>{const o=acc/tot*span;acc+=v;return o});
+}
 function render(){
   const box=$('subs');box.innerHTML='';trTried.clear();
   if(!subs.length){box.innerHTML=noSubsHtml();return}
@@ -1437,49 +1448,60 @@ function render(){
       ws.onclick=e=>{e.stopPropagation();openWord(k,x.t,x.s)};
       wd.append(ip,ws);wl.appendChild(wd);x.words.push(ws);
     });
-    d.appendChild(wl);
+    d.appendChild(wl);x.wt=wordTimes(x);
     const tr=document.createElement('div');tr.className='tr';tr.textContent=S.trmap[trK(x.t)]||'';x.trEl=tr;d.appendChild(tr);
     const st=document.createElement('button');st.className='lstar';st.title='Guardar esta línea en Vocabulario → Frases';
     const upd=()=>{const on=phraseSaved(x.t);st.textContent=on?'★':'☆';st.classList.toggle('on',on)};upd();
     st.onclick=e=>{e.stopPropagation();togglePhrase(x.t,x.s0==null?0:x.s);upd()};d.appendChild(st);
+    let lp=null,lpDone=false;
+    d.addEventListener('pointerdown',ev=>{if(x.s0==null||ev.target.closest('.lstar'))return;lpDone=false;clearTimeout(lp);lp=setTimeout(()=>{lpDone=true;const prev=(S.off[cur.id])||0;setOff(now()-REACT-x.s0*((S.tscale[cur.id])||1));try{navigator.vibrate&&navigator.vibrate(30)}catch(e){}toastUndo('⏱ Letra alineada con esta línea',()=>setOff(prev))},550)});
+    ['pointerup','pointerleave','pointercancel'].forEach(k=>d.addEventListener(k,()=>clearTimeout(lp)));
+    d.addEventListener('contextmenu',ev=>{if(lpDone)ev.preventDefault()});
     d.onclick=()=>{
+      if(lpDone){lpDone=false;return}
       if(x.s0==null)return;
-      if(pickSync){pickSync=false;setOff(now()-REACT-x.s0*((S.tscale[cur.id])||1));toast('✔ Alineado ('+$('offlabel2').textContent+'). Si aún va desfasado, usa Retrasar/Adelantar.');return}
+      if(pickSync){pickSync=false;setOff(now()-REACT-x.s0*((S.tscale[cur.id])||1));toast('✔ Alineado ('+$('offlabel').textContent+'). Si aún va desfasado, usa Retrasar/Adelantar.');return}
       seek(x.s);
     };
     box.appendChild(d);
   });
   act=-1;prefetch(0);trKick();
 }
-/* ciclo de sincronía (100 ms) */
+/* ciclo de sincronía (50 ms) */
+const AUTOSC={};
 setInterval(()=>{
   if(!cur||!subs.length)return;
   if(subs[0].s==null){relayoutPlain();return}
   const t=now();
+  if(!AUTOSC[cur.id]&&!S.tscale[cur.id]&&subs[0].s0!=null){const d=getDur();if(d){AUTOSC[cur.id]=1;const m=/\((\d+):(\d{2})\)\s*$/.exec(S.src[cur.id]||'');if(m){const L=+m[1]*60+ +m[2],r=d/L;if(L&&Math.abs(r-1)>0.06&&r>0.5&&r<2){S.tscale[cur.id]=Math.round(r*1000)/1000;save();applyOff();buildChunks();toast('⏱ Ajusté la letra a esta versión ('+(r<1?'más rápida':'más lenta')+')')}}}}
   if(mode!=='read'){practiceTick(t);return}
   let i=-1;
   for(let k=0;k<subs.length;k++){if(t>=subs[k].s&&t<subs[k].e){i=k;break}}
   if(i===-1)for(let k=subs.length-1;k>=0;k--)if(t>=subs[k].s){i=k;break}
   if(i!==act){
-    if(act>=0&&subs[act]&&subs[act].words){const o=$('l'+act);o&&o.classList.remove('act');subs[act].words.forEach(w=>w.classList.remove('said'))}
+    if(act>=0&&subs[act]&&subs[act].words){const o=$('l'+act);o&&o.classList.remove('act');subs[act]._c=null;subs[act].words.forEach(w=>w.classList.remove('said','now'))}
     act=i;prefetch(Math.max(i,0));trKick();
     if(i>=0){const n=$('l'+i);if(n){n.classList.add('act');const b=$('subs');b.scrollTo({top:n.offsetTop-b.clientHeight/2+n.clientHeight/2,behavior:'smooth'})}}
   }
   if(i>=0){
-    const x=subs[i],p=Math.min(1,Math.max(0,(t-x.s)/Math.max(.1,x.e-x.s))),n=Math.ceil(p*x.words.length);
-    x.words.forEach((w,k)=>w.classList.toggle('said',k<n));
+    const x=subs[i],sc=(cur&&S.tscale[cur.id])||1,rel=(t-x.s)/sc,wt=x.wt||[];let c=-1;
+    for(let k=0;k<wt.length;k++){if(rel>=wt[k]-0.04)c=k;else break}
+    if(t>=x.e)c=x.words.length;
+    if(c!==x._c){x._c=c;x.words.forEach((w,k)=>{w.classList.toggle('said',k<c);w.classList.toggle('now',k===c)})}
     if(loop&&t>=x.e-0.05)seek(x.s);
     else if(autoPause){
       if(t<x.e-0.5&&apLine===i)apLine=-1;
       if(t>=x.e-0.1&&apLine!==i){apLine=i;pauseP()}
     }
   }
-},100);
+},50);
+function toastUndo(msg,fn){const e=$('toast');toast(msg+' · toca para deshacer');clearTimeout(_tt);_tt=setTimeout(()=>e.classList.add('hide'),4500);e.style.pointerEvents='auto';e.style.cursor='pointer';
+  const h=()=>{e.onclick=null;fn();toast('Deshecho')};e.onclick=h;setTimeout(()=>{if(e.onclick===h){e.onclick=null;e.style.pointerEvents='';e.style.cursor=''}},4600)}
 function step(d){if(!subs.length||subs[0].s==null)return;const n=Math.max(0,Math.min(subs.length-1,(act<0?0:act)+d));seek(subs[n].s)}
 function replay(){if(act>=0&&subs[act].s!=null)seek(subs[act].s)}
 function toggleLoop(){loop=!loop;$('loopbtn').classList.toggle('on',loop);toast(loop?'🔂 Bucle activado: la línea actual se repite sin parar':'Bucle desactivado')}
 function toggleAP(){autoPause=!autoPause;apLine=-1;$('apbtn').classList.toggle('on',autoPause);toast(autoPause?'⏸ El video se pausará al final de cada línea para que la repitas. Pulsa play para seguir.':'Pausa por línea desactivada')}
-function toggleSyncBar(){const o=$('syncbar').classList.toggle('hide');$('syncbtn').classList.toggle('on',!o)}
+function toggleSyncBar(){}
 function toggleDrawer(){const o=$('drawer').classList.toggle('open');$('drbtn').classList.toggle('on',o)}
 function openDrawer(){$('drawer').classList.add('open');$('drbtn').classList.add('on')}
 
