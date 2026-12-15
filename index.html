@@ -4240,7 +4240,15 @@ updHdr();renderFavs();
 
 /* ===================== Cuentas y sincronización (Firebase) ===================== */
 // Configuración web de Firebase. Es pública por diseño: la seguridad la dan las reglas de Firestore.
-const FB_CFG=null;
+const FB_CFG={
+  apiKey:"AIzaSyCA0BGYfPI4lJBrGbc3hJCInvhqgfTWeK4",
+  authDomain:"shadowflow-d54ea.firebaseapp.com",
+  projectId:"shadowflow-d54ea",
+  storageBucket:"shadowflow-d54ea.firebasestorage.app",
+  messagingSenderId:"945372411109",
+  appId:"1:945372411109:web:5ca5f16d1f224a9cc8500c",
+  measurementId:"G-E19VDXCE8F"
+};
 const FBB='https://www.gstatic.com/firebasejs/10.12.2/';
 const ACC={fb:null,user:null,busy:false,t:null,chk:0,msg:''};
 const SYNC_SKIP=new Set(['cache','dict','wmeta','trmap','docs','exq','chat','gkey','apikey','aikey','owner','wcap','_mt','_syncT','_syncU']);
