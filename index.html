@@ -1171,11 +1171,74 @@ button:disabled{opacity:.45;cursor:not-allowed}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
+
+/* v37 — oscuro menos negro */
+:root{--bg:#0a0c12;--p:#12151f;--p2:#1a1e2a;--p3:#232838}
+.lf-hero.ex,.lf-hero .ex{font-style:normal;color:var(--t)}
+.lf-hero .msg{font-style:normal}
+/* banderas */
+.flag{display:inline-block;vertical-align:-3px;border-radius:3px;flex:none}
+#tlbtn{display:inline-flex;align-items:center;gap:7px;font-size:.82rem;font-weight:700;padding:6px 11px;border-radius:999px;background:rgba(56,189,248,.12);border:1px solid rgba(125,211,252,.35);color:#e0f2fe}
+#tlbtn span{line-height:1}
+@media(max-width:560px){#tlbtn span{display:none}#tlbtn{padding:6px 8px}}
+.tl-f{display:flex;align-items:center;justify-content:center;width:44px}
+.og-em .flag{width:30px;height:20px}
+.st-tlbtn{display:inline-flex;align-items:center;gap:8px}
+/* botones funcionales: azul pastel; al presionar o activos, azul */
+button{background:rgba(56,189,248,.10);border-color:rgba(125,211,252,.26);color:#e0f2fe}
+button:hover{background:rgba(56,189,248,.18);border-color:rgba(125,211,252,.5)}
+button:active,button.on,.tab.on{background:#3b82f6;border-color:#3b82f6;color:#fff;box-shadow:0 8px 22px -10px rgba(59,130,246,.9)}
+button.on:hover{background:#2563eb;filter:none}
+.tapfx{animation:tapfx .32s cubic-bezier(.2,1.6,.4,1)}
+@keyframes tapfx{0%{transform:scale(1)}35%{transform:scale(.93)}100%{transform:scale(1)}}
+/* selector de nivel del encabezado */
+select.lvsel.hlv{appearance:none;-webkit-appearance:none;font:700 .82rem 'Plus Jakarta Sans',system-ui,sans-serif;padding:7px 30px 7px 12px;border-radius:999px;background:rgba(56,189,248,.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23bae6fd' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 11px center;color:#e0f2fe;border:1px solid rgba(125,211,252,.35);border-left:5px solid #4ade80;cursor:pointer}
+select.lvsel.hlv:hover{background-color:rgba(56,189,248,.2)}
+select.lvsel.hlv.lv-A1{border-left-color:#4ade80}select.lvsel.hlv.lv-A2{border-left-color:#a3e635}select.lvsel.hlv.lv-B1{border-left-color:#38bdf8}select.lvsel.hlv.lv-B2{border-left-color:#818cf8}select.lvsel.hlv.lv-C1{border-left-color:#f472b6}select.lvsel.hlv.lv-C2{border-left-color:#f87171}
+select.lvsel.hlv option{background:var(--p);color:var(--t)}
+/* overlay de creación con IA */
+#tlgen{position:fixed;inset:0;z-index:9500;display:none;align-items:center;justify-content:center;background:rgba(5,6,10,.72);backdrop-filter:blur(6px)}
+#tlgen.on{display:flex}
+.tg-card{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;background:var(--p);border:1px solid var(--b2);border-radius:22px;padding:26px 24px;max-width:340px;margin:16px}
+.tg-card small{color:var(--m)}
+.tg-bar{width:100%;height:6px;border-radius:9px;background:var(--p3);overflow:hidden}
+.tg-bar i{display:block;height:100%;width:40%;border-radius:9px;background:linear-gradient(90deg,#38bdf8,#8b5cf6);animation:tgbar 1.2s ease-in-out infinite}
+@keyframes tgbar{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}
+.lf-cls .lf-gen{font-size:.7rem;color:#7dd3fc;font-weight:700}
+
+/* ---------- tema claro ---------- */
+html.light{--bg:#f4f6fb;--p:#ffffff;--p2:#eef2f8;--p3:#e3e9f3;--t:#0f172a;--m:#566074;--b:rgba(15,23,42,.10);--b2:rgba(15,23,42,.18);color-scheme:light}
+html.light body{background:var(--bg);color:var(--t)}
+:where(html.light) button{background:#e0f2fe;border-color:#bae6fd;color:#0c4a6e}
+:where(html.light) button:hover{background:#cdeafd;border-color:#7dd3fc}
+:where(html.light) button:active,:where(html.light) button.on,:where(html.light) .tab.on{background:#3b82f6;border-color:#3b82f6;color:#fff}
+html.light header{background:rgba(255,255,255,.82)!important;border-bottom:1px solid var(--b)}
+html.light .nav-main{background:rgba(255,255,255,.92)!important;border-color:var(--b)!important}
+html.light .nav-main a,html.light .nav-main button{color:#334155}
+html.light .wkd i,html.light .node,html.light .cnode,html.light .lf-num{background:#e8edf5;color:#0f172a}
+html.light .link,html.light .lf-pbar,html.light .gbar,html.light .wmeter,html.light .bar2,html.light .lx-bar,html.light .hub-seq i,html.light .lx-dots i{background:#dfe5ee}
+html.light .lc-d,html.light .gap,html.light input,html.light textarea{background:#fff}
+html.light .vbadge,html.light #gembar{background:rgba(255,255,255,.92);color:var(--t)}
+html.light .hm-ring .rbg,html.light .lf-ring .b,html.light .ring .bg{stroke:#e3e9f3}
+html.light .pw-badge{color:#7c2d12}
+.pw-tl{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:700;color:var(--m)}.pw-trl{font-size:.7rem;color:var(--m);text-transform:uppercase;letter-spacing:.06em;margin-right:4px}
+html.light #tlbtn,html.light select.lvsel.hlv{background-color:#e0f2fe;color:#0c4a6e;border-color:#bae6fd}
+html.light select.lvsel.hlv{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%230c4a6e' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")}
+html.light .qchip{color:#4c1d95!important;background:#f3efff!important}
+html.light .rw:hover,html.light .w:hover{background:rgba(139,92,246,.14);color:#2e1065}
+html.light main a,html.light .msg a{color:#6d28d9}
+html.light .tl-card,html.light .tl-opt{background:#fff;border-color:#e2e8f0;color:#0f172a}
+html.light .tl-opt small{color:#64748b}
+html.light .tl-opt.on{background:#f5f3ff;border-color:#8b5cf6}
+html.light #al-wpill{background:#fff;color:#4c1d95}
+html.light input,html.light textarea,html.light select:not(.hlv){background:#fff;color:var(--t)}
+html.light .og-cta,html.light .hm-go{color:#fff}
+
 </style>
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v36</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v37</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1228,6 +1291,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
 
   <div class="st-card">
     <div class="st-title">General</div>
+    <div class="st-row"><span class="st-ic">🌓</span><div class="grow"><b>Tema</b><small>Oscuro o claro</small></div><div class="seg" id="s-theme"><button data-t="dark" onclick="thSet('dark')">🌙 Oscuro</button><button data-t="light" onclick="thSet('light')">☀️ Claro</button></div></div>
     <div class="st-row"><span class="st-ic">🎓</span><div class="grow"><b>Idioma que estudias</b><small>Cada idioma guarda su propio progreso</small></div><button id="s-tl" class="st-tlbtn" onclick="tlPicker()">🇬🇧 Inglés</button></div>
     <div class="st-row"><span class="st-ic">🌍</span><div class="grow"><b>Idioma de las traducciones</b><small>Tu idioma nativo</small></div><select id="s-nat" class="st-sel"></select></div>
     <div class="st-row"><span class="st-ic">🔤</span><div class="grow"><b>Tamaño del texto</b></div><div class="seg" id="s-fsseg"></div><select id="s-fs" hidden><option value="0.9">Pequeño</option><option value="1">Normal</option><option value="1.1">Grande</option><option value="1.2">Muy grande</option></select></div>
@@ -1295,7 +1359,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v36</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v37</span></div>
  </div>
 </section>
 
@@ -1524,7 +1588,7 @@ try{const o=JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('shadowfl
 if(S.gmodel==='gemini-2.5-flash')S.gmodel='gemini-3.5-flash-lite';
 if(!S.ttsChosen){S.ttsEng='gemini';if(!S.ttsModel||S.ttsModel==='gemini-3.8-flash-lite-tts')S.ttsModel='gemini-3.8-flash-tts'}
 let _st;
-const HEAVY=['L','cache','dict','wmeta','trmap','exsaved','rdsaved','chat','docs','exq','wrhist','course','ghist'];
+const HEAVY=['L','gcls','gexam','cache','dict','wmeta','trmap','exsaved','rdsaved','chat','docs','exq','wrhist','course','ghist'];
 const IDB={db:null,ok:false,loaded:false,failed:false,last:{}};
 function idbOpen(){return new Promise((res,rej)=>{try{const r=indexedDB.open('shadowflow',1);r.onupgradeneeded=()=>{r.result.createObjectStore('kv');r.result.createObjectStore('blob')};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
 function idbReq(store,mode,fn){return new Promise((res,rej)=>{const tx=IDB.db.transaction(store,mode),st=tx.objectStore(store);let out;const q=fn(st);if(q)q.onsuccess=()=>{out=q.result};tx.oncomplete=()=>res(out);tx.onerror=tx.onabort=()=>rej(tx.error)})}
@@ -2170,7 +2234,7 @@ function openDrawer(){$('drawer').classList.add('open');$('drbtn').classList.add
 
 /* ===================== 7. PRONUNCIACIÓN, TRADUCCIÓN, DICCIONARIO ===================== */
 const MAPI={"i'm":'aɪm',"it's":'ɪts',"don't":'doʊnt',"can't":'kænt',"you're":'jʊr',"that's":'ðæts',"i'll":'aɪl',"i've":'aɪv',"we're":'wɪr',"they're":'ðɛr',"isn't":'ˈɪzənt',"wasn't":'ˈwʌzənt',"won't":'woʊnt',"didn't":'ˈdɪdənt',"let's":'lɛts',"what's":'wʌts',"there's":'ðɛrz',"he's":'hiz',"she's":'ʃiz',"i'd":'aɪd',"you'll":'jul',"you've":'juv',"doesn't":'ˈdʌzənt',"wouldn't":'ˈwʊdənt',"couldn't":'ˈkʊdənt',"we'll":'wil',"we've":'wiv',"they'll":'ðeɪl',"aren't":'ɑrnt',"haven't":'ˈhævənt'};
-const ipaOf=k=>MAPI[k]||((S.dict[k]&&S.dict[k].ipa)||'');
+const ipaOf=k=>window._tlx?((S.dict[dk(k)]&&S.dict[dk(k)].ipa)||tlRom(k)):(MAPI[k]||((S.dict[k]&&S.dict[k].ipa)||''));
 const ipaQ=[],pend=new Set();let ipaRun=0;
 function need(k){if(!k||!/[a-z]/.test(k)||MAPI[k]||S.dict[k]!==undefined||pend.has(k))return;pend.add(k);ipaQ.push(k);pump()}
 function pump(){while(ipaRun<4&&ipaQ.length){const k=ipaQ.shift();ipaRun++;fetchWord(k).finally(()=>{ipaRun--;pend.delete(k);pump()})}}
@@ -2227,10 +2291,10 @@ async function openWord(k,ctx,time,src){
   pauseP();
   PW={k,ctx:ctx||'',time:time||0,src:src||'',es:'',def:'',ex:'',ipa:''};
   const pc=$('popc');pc.innerHTML='<h2>'+esc(k)+'</h2><p class="msg">Cargando...</p>';$('pop').classList.remove('hide');
-  if(S.dict[k]===undefined){const fp=fetchWord(k);await Promise.race([fp,sleep(2000)]);if(S.dict[k]===undefined)fp.then(()=>{if(PW&&PW.k===k&&S.dict[k]&&!PW.def&&!$('pop').classList.contains('hide'))openWord(k,PW.ctx,PW.time,PW.src)})}
-  const d=S.dict[k];PW.ipa=ipaOf(k);
+  if(S.dict[dk(k)]===undefined){const fp=fetchWord(k);await Promise.race([fp,sleep(2000)]);if(S.dict[dk(k)]===undefined)fp.then(()=>{if(PW&&PW.k===k&&S.dict[dk(k)]&&!PW.def&&!$('pop').classList.contains('hide'))openWord(k,PW.ctx,PW.time,PW.src)})}
+  const d=S.dict[dk(k)];PW.ipa=ipaOf(k);
   if(d&&d.meanings.length){PW.def=d.meanings[0].d[0].d;PW.ex=d.meanings[0].d[0].e}
-  let h='<div class="pwh"><h2>'+esc(k)+' <button id="pw-say">🔊</button></h2>'+lvSelect('pw-lv',wLevel(k),true)+'</div>';
+  let h='<div class="pwh"><h2>'+esc(k)+' <button id="pw-say">🔊</button></h2>'+(window._tlx?'<span class="pw-tl">'+tlFlag(TL(),14)+' '+TLS[TL()].n+'</span><select id="pw-lv" hidden></select>':lvSelect('pw-lv',wLevel(k),true))+'</div>';
   if(PW.ipa)h+='<div class="pi">/'+esc(PW.ipa)+'/</div>';
   h+='<div class="es" id="pes">…</div>';
   if(d&&d.meanings.length)d.meanings.forEach(m=>{h+='<div class="pos">'+esc(m.p)+'</div>';m.d.forEach(x=>{h+='<div>• '+esc(x.d)+'</div>';if(x.e)h+='<div class="ex">“'+esc(x.e)+'”</div>'})});
@@ -2243,7 +2307,7 @@ async function openWord(k,ctx,time,src){
   $('pw-lv').onchange=e=>setWordLv(k,e.target.value,true);
   $('pw-ai').onclick=async()=>{$('pw-out').textContent='...';$('pw-out').textContent=await explainText('word',k,PW.ctx)};
   $('pw-syn').onclick=e=>{const b=e.target.closest('button[data-w]');if(b)openWord(b.dataset.w,'',0,PW.src)};
-  gtc(k).then(t=>{PW.es=t;const e=$('pes');if(e)e.textContent=natFlag()+' '+t}).catch(()=>{const e=$('pes');if(e)e.textContent=''});
+  gtc(k).then(t=>{PW.es=t;const e=$('pes');if(e)e.innerHTML='<small class="pw-trl">Traducción</small> '+esc(t)}).catch(()=>{const e=$('pes');if(e)e.textContent=''});
   const _wm=wordMeta(k);renderSyn(k);_wm.then(()=>{if(PW&&PW.k===k){renderSyn(k);const s=$('pw-lv');if(s){s.value=wLevel(k)||'';lvColor(s)}}});
 }
 function renderSyn(k){
@@ -2731,9 +2795,10 @@ function gemNote(t){const e=$('gembar');if(!e)return;if(!t){e.classList.add('hid
 /* Petición a Gemini con hasta 2 reintentos (1.5 s y 3 s) si hay saturación temporal (503 / 429 / "high demand") */
 async function gemRequest(model,bodyObj,ms,quiet){
   if(!(bodyObj.generationConfig&&bodyObj.generationConfig.responseModalities)){
-    if(NAT()!=='es')bodyObj=natify(bodyObj);bodyObj=tlPromptify(bodyObj);
+    if(NAT()!=='es')bodyObj=natify(bodyObj);
     bodyObj=JSON.parse(JSON.stringify(bodyObj));const rule=' When you write English texts, stories, scripts, example sentences or word lists for the learner, use common, high-frequency English vocabulary (among the ~15,000 most frequent words) suitable for the level; avoid rare, archaic or obscure words.';
     if(bodyObj.systemInstruction&&bodyObj.systemInstruction.parts&&bodyObj.systemInstruction.parts[0])bodyObj.systemInstruction.parts[0].text+=rule;else bodyObj.systemInstruction={parts:[{text:rule.trim()}]};
+    bodyObj=tlPromptify(bodyObj);if(window._tlx){const L=TLS[TL()];bodyObj.systemInstruction.parts[0].text+=' IMPORTANT: the learner is studying '+L.en+', NOT English. Every text, example, task, model answer, question, option, word list, story, dialogue or transcript in the target language must be written in '+L.en+'. Everything addressed to the learner (instructions, explanations, feedback, tips, translations) must be in the learner\'s native language (code: '+NAT()+').'}
   }
   const body=JSON.stringify(bodyObj);
   const url='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent';
@@ -3023,7 +3088,7 @@ function wrTypeBtns(){const e=$('w-types');if(!e)return;e.innerHTML=WR_TYPES.map
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#w-types [data-ty]');if(!b)return;$('w-type').value=b.dataset.ty;wrRead();wrTypeBtns()});
 function wrEmptyGuide(){
   return '<div class="wrempty"><div class="ic">📝</div><b>Pulsa “✨ Crear tarea” para empezar</b><div class="msg">Te daré una consigna tipo examen, la guía párrafo por párrafo y frases útiles. También puedes escribir sobre lo que quieras, sin tarea.</div>'+
-   '<div class="wrtips"><div>✅ Un párrafo por idea, con una línea en blanco entre párrafos.</div><div>🔗 Usa conectores: first, however, for example…</div><div>📏 Respeta la extensión del nivel.</div><div>🔁 Evita repetir very, good, thing…</div></div></div>';
+   '<div class="wrtips"><div>✅ Un párrafo por idea, con una línea en blanco entre párrafos.</div><div>🔗 Usa conectores:'+tlTip(0)+'…</div><div>📏 Respeta la extensión del nivel.</div><div>🔁 Evita repetir'+tlTip(1)+'…</div></div></div>';
 }
 function wrEmptyAnalysis(){return '<p class="msg">Escribe tu texto y pulsa <b>✔ Revisar</b>. Verás tus errores marcados en el texto, la nota por criterios y cómo mejorar tus frases.</p>'}
 const WR_SP={writting:'writing',becouse:'because',beacuse:'because',beatiful:'beautiful',untill:'until',wich:'which',alot:'a lot',recieve:'receive',definately:'definitely',goverment:'government',enviroment:'environment',tomorow:'tomorrow',begining:'beginning',sucess:'success',succes:'success',freind:'friend',beleive:'believe',realy:'really',finaly:'finally',diferent:'different',dificult:'difficult',adress:'address',acommodation:'accommodation',accomodation:'accommodation',neccesary:'necessary',necesary:'necessary',wierd:'weird',thier:'their',truely:'truly',familly:'family',hapy:'happy',studing:'studying',arround:'around',allways:'always',exemple:'example',opinon:'opinion',dont:"don't",doesnt:"doesn't",didnt:"didn't",cant:"can't",wont:"won't",isnt:"isn't",im:"I'm",ive:"I've",thats:"that's",whats:"what's"};
@@ -4443,7 +4508,7 @@ function renderOb(){
      +obCta('Entrar',true,'obEmail()');
   }else if(OBK==='tl'){
     h=obGuide('¿Qué idioma quieres aprender?','La app sigue en español. Puedes cambiarlo cuando quieras en Ajustes, sin perder tu progreso.')
-     +'<div class="og-body"><div class="og-list">'+Object.keys(TLS).map(k=>'<button class="og-opt'+(TL()===k?' on':'')+'" onclick="tlSwitch(\''+k+'\',1);renderOb()"><span class="og-em">'+TLS[k].f+'</span><b>'+TLS[k].n+'<small style="display:block;font-weight:500;color:#a1a1aa;font-size:12px;margin-top:2px">'+TLS[k].use+'</small></b></button>').join('')+'</div></div>'+obCta('Continuar',true);
+     +'<div class="og-body"><div class="og-list">'+Object.keys(TLS).map(k=>'<button class="og-opt'+(TL()===k?' on':'')+'" onclick="tlSwitch(\''+k+'\',1);renderOb()"><span class="og-em">'+tlFlag(k,20)+'</span><b>'+TLS[k].n+'<small style="display:block;font-weight:500;color:#a1a1aa;font-size:12px;margin-top:2px">'+TLS[k].use+'</small></b></button>').join('')+'</div></div>'+obCta('Continuar',true);
   }else if(OBK==='lang'){
     const n=NAT();
     h=obGuide('¿Desde qué idioma aprendes '+TLS[TL()].n.toLowerCase()+'?','Traducciones y explicaciones saldrán en ese idioma.')
@@ -4862,7 +4927,7 @@ async function trToEn(q){
     async()=>{const r=await tfetch('https://api.mymemory.translated.net/get?langpair=es%7Cen&q='+encodeURIComponent(q),3500);const j=await r.json();return decode(j.responseData.translatedText||'')}];
   for(const f of tries){try{const x=(await f()).trim();if(x)return x}catch(e){}}return '';
 }
-async function srcGutendex(q){const j=await getViaAny('https://gutendex.com/books?languages=en&search='+encodeURIComponent(q),9000,true);return (j.results||[]).filter(b=>bkTxtUrl(b)).map(b=>pgBook(b.id,b.title,(b.authors||[]).map(a=>a.name).join('; '),b.download_count,bkTxtUrl(b),b.formats['image/jpeg']))}
+async function srcGutendex(q){const j=await getViaAny('https://gutendex.com/books?languages='+tlCode()+'&search='+encodeURIComponent(q),9000,true);return (j.results||[]).filter(b=>bkTxtUrl(b)).map(b=>pgBook(b.id,b.title,(b.authors||[]).map(a=>a.name).join('; '),b.download_count,bkTxtUrl(b),b.formats['image/jpeg']))}
 async function srcOL(q){
   const j=await getViaAny('https://openlibrary.org/search.json?q='+encodeURIComponent(q)+'&fields=key,title,author_name,id_project_gutenberg,ia,ebook_access,cover_i,language&limit=40',9000,true);
   const out=[];(j.docs||[]).forEach(d=>{const au=(d.author_name||[]).join('; '),cv=d.cover_i?'https://covers.openlibrary.org/b/id/'+d.cover_i+'-M.jpg':'';
@@ -7189,7 +7254,7 @@ function lxSub(s){const g=lxS();g.sub=s;save();renderLearn()}
 function lxFolders(){
   const cur=LX_ALL.includes(S.level)?S.level:'B1';
   let h='<div class="lf-head"><h2>Tu curso de inglés</h2><p class="msg">De A1 a C2 según el MCER. Cada nivel tiene sus clases, su vocabulario y su examen final.</p></div><div class="lf-grid">';
-  LX_ALL.concat(['Habla']).forEach((l,i)=>{const st=lxLvStat(l),lk=lxLvLocked(l),me=l===cur,C=2*Math.PI*22,free=!isPrem()&&FREE_N[l];
+  LX_ALL.concat(['Habla']).forEach((l,i)=>{if(window._tlx&&!GRAM.some(t=>t.lv===l))return;const st=lxLvStat(l),lk=lxLvLocked(l),me=l===cur,C=2*Math.PI*22,free=!isPrem()&&FREE_N[l];
     h+='<button class="lf-card'+(me?' me':'')+(lk?' lk':'')+'" style="--i:'+i+'" onclick="lxFold(\''+l+'\')"><div class="lf-tab"></div><div class="lf-row"><span class="lf-code">'+(l==='Habla'?'🗣':l)+'</span><svg class="lf-ring" width="54" height="54"><circle cx="27" cy="27" r="22" class="b"/><circle cx="27" cy="27" r="22" class="f" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+(C*(1-st.pct/100)).toFixed(1)+'"/></svg><span class="lf-pct">'+st.pct+'%</span></div>'
      +'<b class="lf-name">'+(l==='Habla'?'Habla nativa':(LVINFO[l]||[''])[0])+'</b><small>'+LVF[l]+'</small><div class="lf-meta"><span>'+st.n+' clases</span><span>'+st.m+' dominadas</span>'+(me?'<span class="lf-me">Tu nivel</span>':'')+(lk?'<span class="pw-badge sm">PREMIUM</span>':free?'<span class="lf-free">'+FREE_N[l]+' gratis</span>':'')+'</div></button>'});
   return h+'</div>'}
@@ -7198,9 +7263,9 @@ function lxFoldCls(l){
   let h='<div class="lf-hero"><div class="grow"><div class="hm-k">'+(l==='Habla'?'Pronunciación real':'Nivel '+l+' · MCER')+'</div><h2>'+(l==='Habla'?'Habla nativa':(LVINFO[l]||[''])[0])+'</h2><p class="msg">'+LVF[l]+'</p><div class="lf-pbar"><i style="width:'+st.pct+'%"></i></div><small class="msg">'+st.m+' de '+st.n+' clases dominadas · '+st.pct+'% del nivel</small></div>'+(nx?'<button class="og-cta hm-go" onclick="lxOpen(\''+nx.id+'\')">'+ic('play',18)+' '+(lxP(nx.id).seen?'Continuar':'Empezar')+' clase '+lxCls(nx)+'</button>':'')+'</div>';
   h+='<div class="lf-path">';
   ts.forEach((t,i)=>{const p=lxP(t.id),fr=lxFree(t),stt=(p.stars||0)>=2?'done':p.seen?'go':'new',stars=p.stars||0;
-    h+='<button class="lf-cls '+stt+(fr?'':' lk')+(nx===t?' nx':'')+'" style="--i:'+i+'" onclick="lxOpen(\''+t.id+'\')"><span class="lf-num">'+(fr?(stt==='done'?ic('check',18):i+1):'🔒')+'</span><span class="lf-ic">'+t.ic+'</span><div class="grow"><small>Clase '+(i+1)+'</small><b>'+esc(t.t)+'</b><span class="lf-f">'+esc(t.f)+'</span></div><span class="lf-st">'+(fr?'<i class="lx-stars">'+[1,2,3].map(k=>'<em class="'+(k<=stars?'on':'')+'">★</em>').join('')+'</i>'+(stt==='new'?'<span class="lf-pill">Nueva</span>':stt==='go'?'<span class="lf-pill go">En curso</span>':''):'<span class="pw-badge sm">PREMIUM</span>')+'</span></button>'});
+    h+='<button class="lf-cls '+stt+(fr?'':' lk')+(nx===t?' nx':'')+'" style="--i:'+i+'" onclick="lxOpen(\''+t.id+'\')"><span class="lf-num">'+(fr?(stt==='done'?ic('check',18):i+1):'🔒')+'</span><span class="lf-ic">'+t.ic+'</span><div class="grow"><small>Clase '+(i+1)+'</small><b>'+esc(t.t)+'</b><span class="lf-f">'+esc(t.f)+'</span>'+(t.gen===1&&fr?'<span class="lf-gen">✨ Se prepara al abrirla</span>':'')+'</div><span class="lf-st">'+(fr?'<i class="lx-stars">'+[1,2,3].map(k=>'<em class="'+(k<=stars?'on':'')+'">★</em>').join('')+'</i>'+(stt==='new'?'<span class="lf-pill">Nueva</span>':stt==='go'?'<span class="lf-pill go">En curso</span>':''):'<span class="pw-badge sm">PREMIUM</span>')+'</span></button>'});
   h+='</div>';
-  if(l!=='Habla')h+='<button class="lf-exam" onclick="lxSub(\'exam\')"><span class="hm-ti" style="--c:#fbbf24">'+ic('spark',20)+'</span><div class="grow"><b>Examen final '+l+'</b><small>20 preguntas · 15 minutos · tipo Cambridge</small></div>'+ic('back',18).replace('class="ic"','class="ic flip"')+'</button>';
+  if(l!=='Habla')h+='<button class="lf-exam" onclick="lxSub(\'exam\')"><span class="hm-ti" style="--c:#fbbf24">'+ic('spark',20)+'</span><div class="grow"><b>Examen final '+l+'</b><small>≈40 preguntas · '+EX_MIN+' minutos · tipo Cambridge</small></div>'+ic('back',18).replace('class="ic"','class="ic flip"')+'</button>';
   return h}
 /* ---------- Hoy ---------- */
 function lxHome2(){
@@ -7812,7 +7877,7 @@ function obAfter(){const ok=OBT.fb.ok;OBT.k++;OBT.li=Math.max(0,Math.min(4,OBT.l
 
 /* ---------- plan gratis vs Premium ---------- */
 const PREMIUM_LIMITS=true; // false = todo libre para todos (pruebas)
-const FREE_N={A1:5,A2:5,B1:3,Habla:2},FREE_EX=['A1','A2'],FREE_VID=3;
+const FREE_N={A1:5,A2:5,B1:5,Habla:2},FREE_EX=['A1','A2'],FREE_VID=3;
 function isPrem(){return !PREMIUM_LIMITS||(!S.simFree&&(!!S.premium||isOwner()))}
 function lxFree(t){if(!t||isPrem())return true;return GRAM.filter(x=>x.lv===t.lv).indexOf(t)<(FREE_N[t.lv]||0)}
 function lxLvLocked(l){return !isPrem()&&!FREE_N[l]}
@@ -7830,13 +7895,14 @@ function pwShow(lv){let el=$('pw');if(!el){el=document.createElement('div');el.i
   el.classList.add('on');document.body.classList.add('obopen')}
 
 /* ---------- examen v2: 6 partes, lectura y audio, navegación libre y revisión ---------- */
-const EX_PASS=70,EX_MIN=25;
+const EX_PASS=70,EX_MIN=40;
 const EX_PN=[['Opción múltiple','Elige la palabra o frase correcta.'],['Huecos abiertos','Escribe UNA palabra o expresión en cada hueco.'],['Corrige el error','Toca la parte incorrecta de cada frase.'],['Transformación','Completa la segunda frase con la palabra clave, sin cambiarla.'],['Comprensión lectora','Lee el texto y responde.'],['Comprensión auditiva','Escucha el audio (máximo 2 veces) y responde.']];
 function lxExamStart(lv){if(lxExLocked(lv))return pwShow('exam');const g=lxS();g.svx=g.svx||{};if(g.svx[lv]){LX=JSON.parse(JSON.stringify(g.svx[lv]));LX.t0=Date.now()-(LX.el||0);exTimer();renderLearn();return}
   const ix=LX_ALL.indexOf(lv),pool=GRAM.filter(t=>t.lv===lv||(ix>0&&t.lv===LX_ALL[ix-1])),items=[];pool.forEach(t=>t.q.forEach((q,i)=>items.push({tid:t.id,i,q,own:t.lv===lv})));
   const used=new Set(),pick=(ty,n)=>{const r=shuffle(items.filter(x=>x.q[0]===ty&&!used.has(x))).sort((a,b)=>b.own-a.own+(Math.random()-.5)*0.9).slice(0,n);r.forEach(x=>used.add(x));return r};
-  let P=[pick('mc',5),pick('gap',4),pick('fix',3),pick('tr',2)];if(P[3].length<2)P[3]=P[3].concat(pick('gap',2-P[3].length));
-  const X=window._tlx?null:(EXR[lv]||EXR.B1),rd=X?X.read[Math.floor(Math.random()*X.read.length)]:{t:'',txt:'',q:[]},ls=X?X.lis[Math.floor(Math.random()*X.lis.length)]:{t:'',txt:'',q:[]};
+  if(window._tlx&&TLPACK){const tid=(pool[0]||GRAM[0]).id;['mc','gap','fix'].forEach(k=>(TLPACK[k]||[]).forEach((q,i)=>items.push({tid,i:900+i,q,own:true})))}
+  let P=[pick('mc',10),pick('gap',8),pick('fix',5),pick('tr',4)];if(P[3].length<4)P[3]=P[3].concat(pick('gap',4-P[3].length));
+  const X=window._tlx?(TLPACK&&TLPACK.read.txt?{read:[TLPACK.read],lis:[TLPACK.lis]}:null):(EXR[lv]||EXR.B1),rd=X?X.read[Math.floor(Math.random()*X.read.length)]:{t:'',txt:'',q:[]},ls=X?X.lis[Math.floor(Math.random()*X.lis.length)]:{t:'',txt:'',q:[]};
   const it=[];P.forEach((a,p)=>a.forEach(x=>it.push({p,ty:x.q[0],q:x.q,tid:x.tid,i:x.i})));
   rd.q.forEach(q=>it.push({p:4,ty:'rq',q}));ls.q.forEach(q=>it.push({p:5,ty:'lq',q}));if(!it.length){toast('Aún no hay suficientes ejercicios para este examen.');return}
   LX={kind:'ex2',lv,it,rd:{t:rd.t,txt:rd.txt},ls:{t:ls.t,txt:ls.txt},a:{},fl:{},k:0,t0:Date.now(),plays:0,conf:0};exTimer();renderLearn();window.scrollTo({top:0})}
@@ -7886,7 +7952,7 @@ function exResHtml(){const L=LX,R=L.res2,s=R.score,pass=s>=EX_PASS,C=2*Math.PI*5
   h+='<div class="row lx-nav"><button onclick="LX=null;lxExamStart(\''+L.lv+'\')">↺ Nuevo examen '+L.lv+'</button><span class="grow"></span><button class="og-cta hm-go" onclick="LX=null;renderLearn()">Terminar</button></div></div>';
   return h}
 function lxFoldExam(l){const g=lxS(),hs=g.ex.filter(e=>e.lv===l).slice(-8).reverse(),r=lxLvStat(l).pct,lk=lxExLocked(l),sv=g.svx&&g.svx[l],best=hs.length?Math.max(...hs.map(e=>e.score)):0;
-  let h='<div class="lf-hero ex"><div class="grow"><div class="hm-k">Examen final · '+l+'</div><h2>Simulacro tipo Cambridge</h2><p class="msg">6 partes: opción múltiple, huecos, corregir errores, transformaciones, <b>lectura</b> y <b>audio</b>. Unas 20 preguntas en '+EX_MIN+' minutos. Puedes saltar y volver a cualquier pregunta. Apruebas con <b>'+EX_PASS+' %</b> y al final ves cada error con su explicación.</p>'
+  let h='<div class="lf-hero ex"><div class="grow"><div class="hm-k">Examen final · '+l+'</div><h2>Simulacro tipo Cambridge</h2><p class="msg">6 partes: opción múltiple, huecos, corregir errores, transformaciones, <b>lectura</b> y <b>audio</b>. Unas 40 preguntas en '+EX_MIN+' minutos. Puedes saltar y volver a cualquier pregunta. Apruebas con <b>'+EX_PASS+' %</b> y al final ves cada error con su explicación.</p>'
    +'<div class="lf-pbar"><i style="width:'+r+'%"></i></div><small class="msg">Preparación del nivel: '+r+'%'+(best?' · Mejor nota: '+best+'%':'')+'</small></div><div class="ex-btns">'+(sv?'<button class="og-cta hm-go" onclick="lxExamStart(\''+l+'\')">▶ Continuar (pregunta '+(sv.k+1)+')</button><button class="og-sec" onclick="delete lxS().svx[\''+l+'\'];save();lxExamStart(\''+l+'\')">Empezar uno nuevo</button>':'<button class="og-cta hm-go" onclick="lxExamStart(\''+l+'\')">'+(lk?'🔒 ':'')+'Empezar examen</button>')+'</div></div>';
   h+='<div class="hm-sec in" style="margin-top:18px">Tus intentos</div>'+(hs.length?'<div class="lf-hist">'+hs.map(e=>'<div><b class="'+(e.score>=85?'g':e.score>=EX_PASS?'y':'r')+'">'+e.score+'%</b><span>'+new Date(e.d).toLocaleDateString('es',{day:'numeric',month:'short',year:'numeric'})+'</span><small>'+(e.score>=85?'Distinción':e.score>=EX_PASS?'Aprobado':'No aprobado')+'</small></div>').join('')+'</div>':'<p class="msg">Aún no has dado este examen.</p>');
   return h}
@@ -8033,11 +8099,11 @@ function tlSwitch(code,quiet){if(!TLS[code])return;const from=TL();if(code===fro
   const nx=S.L[code]||{};TL_KEYS.forEach(k=>{if(nx[k]!==undefined)S[k]=JSON.parse(JSON.stringify(nx[k]));else if(k==='level')S.level=code==='en'?(S.level||'B1'):'A1';else if(['vocab','exq'].includes(k))S[k]={};else if(['phrases','favs','wrhist'].includes(k))S[k]=[];else delete S[k]});
   try{['rd','wr','hist','course','ex'].forEach(k=>{if(S[k]===undefined)S[k]=DEF&&DEF[k]?JSON.parse(JSON.stringify(DEF[k])):S[k]})}catch(e){}
   S.tl=code;tlApplyGram();LX=null;save();tlLibs();tlHdr();try{setLevel(S.level)}catch(e){}
-  if(!quiet){toast(TLS[code].f+' Ahora estudias '+TLS[code].n.toLowerCase()+'. Tu progreso de cada idioma se guarda por separado.');try{const v=document.querySelector('main section:not(.hide)');show(v?v.id.replace('v-',''):'home')}catch(e){show('home')}}}
+  if(!quiet){toast('✓ Ahora estudias '+TLS[code].n.toLowerCase()+'. Tu progreso de cada idioma se guarda por separado.');try{const v=document.querySelector('main section:not(.hide)');show(v?v.id.replace('v-',''):'home')}catch(e){show('home')}}}
 function tlHdr(){const b=$('tlbtn');if(b){b.textContent=TLS[TL()].f;b.title='Estás aprendiendo '+TLS[TL()].n+' · toca para cambiar'}}
 function tlPicker(){let el=$('tlpk');if(!el){el=document.createElement('div');el.id='tlpk';document.body.appendChild(el)}
   el.innerHTML='<div class="pw-bg" onclick="tlPickClose()"></div><div class="tl-card"><div class="row"><h3 class="grow" style="margin:0">¿Qué idioma quieres aprender?</h3><button class="og-ico" onclick="tlPickClose()">'+ic('x')+'</button></div><p class="msg">La app sigue en español. Cada idioma tiene sus propias clases, vocabulario y progreso: cambiar de idioma no borra nada.</p><div class="tl-list">'
-   +Object.keys(TLS).map(k=>{const L=TLS[k],has=k===TL()||(S.L&&S.L[k]);return '<button class="tl-opt'+(k===TL()?' on':'')+'" onclick="tlPickClose();tlSwitch(\''+k+'\')"><span class="tl-f">'+L.f+'</span><div class="grow"><b>'+L.n+(k===TL()?' <span class="lf-pill go">Actual</span>':has?' <span class="lf-pill">Con progreso</span>':'')+'</b><small>'+L.use+'</small></div>'+ic('back',16).replace('class="ic"','class="ic flip"')+'</button>'}).join('')+'</div></div>';
+   +Object.keys(TLS).map(k=>{const L=TLS[k],has=k===TL()||(S.L&&S.L[k]);return '<button class="tl-opt'+(k===TL()?' on':'')+'" onclick="tlPickClose();tlSwitch(\''+k+'\')"><span class="tl-f">'+tlFlag(k,22)+'</span><div class="grow"><b>'+L.n+(k===TL()?' <span class="lf-pill go">Actual</span>':has?' <span class="lf-pill">Con progreso</span>':'')+'</b><small>'+L.use+'</small></div>'+ic('back',16).replace('class="ic"','class="ic flip"')+'</button>'}).join('')+'</div></div>';
   el.classList.add('on');document.body.classList.add('obopen')}
 function tlPickClose(){const el=$('tlpk');if(el)el.classList.remove('on');document.body.classList.remove('obopen')}
 /* bibliotecas: pinyin (chino) y romaji (japonés) */
@@ -8049,7 +8115,7 @@ function tlRom(w){try{const c=TL();if(c==='zh'&&TLLIB.zh&&TLLIB.zh.pinyin&&/\p{S
 function tlRubyRefresh(){document.querySelectorAll('.rw[data-k],.ipa[data-k]').forEach(e=>{if(e.classList.contains('ipa')){const r=tlRom(e.dataset.k);if(r)e.textContent=r}else{if(!e.dataset.rb){const r=tlRom(e.dataset.k);if(r){e.dataset.rb=r}}}})}
 function tlTokens(t){t=String(t||'');if(TLCJK()&&window.Intl&&Intl.Segmenter){try{return [...new Intl.Segmenter(TL()==='zh'?'zh':'ja',{granularity:'word'}).segment(t)].map(s=>s.segment).filter(s=>s.trim())}catch(e){}}return t.split(/\s+/).filter(Boolean)}
 /* textos para la IA: “English” → idioma que estudias */
-function tlPromptify(o){if(TL()==='en')return o;try{const L=TLS[TL()];let s=JSON.stringify(o);s=s.replace(/Cambridge English/g,L.ex).replace(/\bEnglish-speaking\b/g,L.en+'-speaking').replace(/\bEnglish\b/g,L.en).replace(/CEFR level/g,'CEFR level'+(L.sc?' ('+Object.values(L.sc).join('/')+' scale)':''));return JSON.parse(s)}catch(e){return o}}
+function tlPromptify(o){if(TL()==='en')return o;try{const L=TLS[TL()];let s=JSON.stringify(o);s=s.replace(/Cambridge English/g,L.ex).replace(/\bEnglish-speaking\b/g,L.en+'-speaking').replace(/\bEnglish\b/g,L.en).replace(/inglés/g,L.n.toLowerCase()).replace(/Inglés/g,L.n).replace(/CEFR level/g,'CEFR level'+(L.sc?' ('+Object.values(L.sc).join('/')+' scale)':''));return JSON.parse(s)}catch(e){return o}}
 const LVQL={pt:['português para iniciantes','música brasileira com letra','podcast em português','séries brasileiras cenas'],fr:['français pour débutants','chanson française paroles','podcast français facile','film français extrait'],de:['deutsch für anfänger','deutsche lieder mit text','easy german','deutsch lernen podcast'],ja:['日本語 初心者','japanese for beginners','anime japanese lesson','日本語 ポッドキャスト'],zh:['中文 初级','chinese for beginners','mandarin podcast','中文歌曲 歌词']};
 function tlLVQ(lv){return TL()==='en'?(LVQ[lv]||LVQ.B1):LVQL[TL()]}
 
@@ -8312,6 +8378,143 @@ function tlInit(){window._tlx=TL()!=='en';tlApplyGram();tlHdr();tlLibs();const s
 const _tlHdr0=tlHdr;tlHdr=function(){window._tlx=TL()!=='en';_tlHdr0();const st=$('s-tl');if(st)st.textContent=TLS[TL()].f+' '+TLS[TL()].n;document.documentElement.lang=TL()==='en'?'es':'es'};
 function alPill(t){let e=$('al-wpill');if(!e){e=document.createElement('div');e.id='al-wpill';e.className='hide';document.body.appendChild(e)}if(!t){e.classList.add('hide');return}e.textContent=t;e.classList.remove('hide')}
 tlInit();
+
+
+/* ---------- temario completo por idioma: las clases que faltan se crean solas con IA al abrirlas ---------- */
+const TL_OUT={
+pt:[
+['A1','🙋','Pronombres personales y tratamiento','eu · você · ele · ela · nós · vocês · a gente'],['A1','🎨','Adjetivos: género y número','bonito/bonita · bonitos/bonitas'],['A1','❓','Preguntas: o que, onde, quando, quem','O que você faz? Onde você mora?'],['A1','🗓️','Días, meses y fechas','segunda-feira · janeiro · hoje é dia 5'],['A1','🍽️','Comida y pedir en un restaurante','Eu queria… · A conta, por favor'],['A1','🏠','La casa y preposiciones de lugar','em cima de · embaixo de · ao lado de'],['A1','⏰','Rutina diaria y verbos reflexivos','acordar · levantar-se · tomar banho'],['A1','🧭','Pedir direcciones','Vire à direita · siga em frente'],
+['A2','🛍️','De compras: ropa, tallas y precios','Quanto custa? · Posso experimentar?'],['A2','🌦️','El clima y las estaciones','Está calor · faz frio · chove'],['A2','🔁','Pretérito imperfeito','eu falava · nós comíamos'],['A2','⚖️','Perfeito vs. imperfeito','Eu estava dormindo quando ele ligou'],['A2','🏃','Estar + gerundio (ação em curso)','estou trabalhando · estava chovendo'],['A2','📏','Comparativos y superlativos','mais… do que · o mais… · melhor/pior'],['A2','👉','Pronombres de objeto','me · te · o/a · lhe · ele/ela (Brasil)'],['A2','✈️','Viajes, hotel y transporte','Tenho uma reserva · passagem de ida e volta'],['A2','🩺','Salud y el cuerpo','Estou com dor de cabeça · farmácia'],['A2','🔗','Conectores básicos','mas · porque · então · por isso · quando'],['A2','📞','Llamadas y mensajes','Alô? · Quem fala? · Pode repetir?'],['A2','🎉','Planes e invitaciones','Vamos…? · Que tal…? · Topa?'],
+['B1','🔮','Futuro do presente y condicional','falarei · falaria'],['B1','🙏','Imperativo','Fale! · Não fale! · Venha aqui'],['B1','💭','Presente do subjuntivo','espero que você venha'],['B1','🧩','Pretérito perfeito composto','tenho estudado muito'],['B1','🔗','Pronombres relativos','que · quem · onde · o qual'],['B1','📝','Infinitivo pessoal','Para nós entendermos'],['B1','💬','Estilo indirecto','Ele disse que estava cansado'],['B1','💼','Trabajo y entrevistas','Tenho experiência em… · currículo'],['B1','🗣️','Dar opiniones y debatir','Na minha opinião · concordo · discordo'],['B1','🎭','Expresiones coloquiales de Brasil','legal · beleza · tá bom · cara'],['B1','⚠️','Falsos amigos con el español','esquisito · polvo · borracha · exquisito'],['B1','📰','Leer noticias','manchete · segundo fontes · de acordo com'],
+['B2','🌀','Imperfeito do subjuntivo','se eu fosse · caso tivesse'],['B2','🔀','Futuro do subjuntivo','quando você puder · se der'],['B2','🎯','Oraciones condicionales','Se eu tivesse dinheiro, viajaria'],['B2','🔄','Voz pasiva','foi construído · vende-se'],['B2','🔗','Conectores avanzados','embora · contudo · no entanto · à medida que'],['B2','📍','Colocación pronominal','me disse · disse-me · dir-lhe-ei'],['B2','🇵🇹','Portugués de Portugal vs. Brasil','tu/você · estou a fazer · autocarro/ônibus'],['B2','✍️','Escribir un texto argumentativo','Em primeiro lugar · além disso · portanto'],['B2','💡','Expresiones idiomáticas','pagar o pato · ficar de olho · dar um jeito'],['B2','🎙️','Registro formal e informal','Prezado senhor · e aí?'],
+['C1','🧠','Tiempos compuestos del subjuntivo','tivesse feito · tenha chegado'],['C1','📚','Nominalización y estilo académico','a implementação de · tendo em vista'],['C1','🎨','Matices y atenuación','Diria que · seria interessante que'],['C1','🗞️','Lenguaje periodístico y político','em pauta · polêmica · pleito'],['C1','🎶','Variación regional y gírias','mano · bah · oxente · uai'],['C1','🖋️','Escritura avanzada: cohesión','Dito isso · não obstante · por conseguinte']],
+fr:[
+['A1','🙋','Pronombres y tu/vous','je · tu · il · elle · on · nous · vous · ils'],['A1','🎨','Adjetivos: género, número y posición','petit/petite · un grand homme'],['A1','❓','Preguntas: qui, que, où, quand','Où habites-tu ? Qu’est-ce que c’est ?'],['A1','🗓️','Días, meses y fechas','lundi · janvier · le 14 juillet'],['A1','🍽️','En el restaurante y el café','Je voudrais… · L’addition, s’il vous plaît'],['A1','🏠','La casa y preposiciones de lugar','sur · sous · devant · à côté de'],['A1','⏰','Rutina y verbos pronominales','se lever · se coucher · s’habiller'],['A1','🧭','Pedir direcciones','Tournez à gauche · allez tout droit'],
+['A2','🛍️','De compras: ropa y precios','Je fais du 38 · Je peux l’essayer ?'],['A2','🌦️','El clima','Il fait beau · il pleut · il neige'],['A2','🔁','El imperfecto','je parlais · nous finissions'],['A2','⚖️','Passé composé vs. imparfait','Je dormais quand il a appelé'],['A2','🍞','Artículos partitivos','du pain · de la confiture · pas de'],['A2','📏','Comparativos y superlativos','plus… que · le plus… · meilleur'],['A2','👉','Pronombres COD y COI','le · la · les · lui · leur'],['A2','📍','Los pronombres y y en','J’y vais · j’en veux'],['A2','✈️','Viajes y transporte','un aller-retour · réserver une chambre'],['A2','🩺','Salud y el cuerpo','J’ai mal à la tête · la pharmacie'],['A2','🔗','Conectores básicos','mais · parce que · donc · alors · quand'],['A2','🎉','Invitaciones y planes','Ça te dit de… ? · On se voit ?'],
+['B1','🔮','Futuro simple','je parlerai · j’irai · je ferai'],['B1','💭','Condicional presente','je voudrais · on pourrait'],['B1','🙏','Imperativo','Parle ! · Ne parle pas ! · Allons-y'],['B1','🌀','Subjuntivo presente','Il faut que tu viennes'],['B1','🔗','Pronombres relativos','qui · que · où · dont'],['B1','💬','Estilo indirecto','Il a dit qu’il était fatigué'],['B1','⏳','Plus-que-parfait','j’avais fini · elle était partie'],['B1','💼','Trabajo y entrevistas','J’ai de l’expérience en… · CV'],['B1','🗣️','Opinar y debatir','À mon avis · je suis d’accord'],['B1','🎭','Francés coloquial','ouais · c’est nul · trop bien · bosser'],['B1','⚠️','Falsos amigos','embrasser · une carte · la tasse'],['B1','📰','Leer noticias','selon · d’après · il paraît que'],
+['B2','🎯','Oraciones condicionales','Si j’avais le temps, je voyagerais'],['B2','🔄','Voz pasiva','a été construit · on dit que'],['B2','⏱️','Gerundio y participio','en marchant · ayant fini'],['B2','🔗','Conectores avanzados','bien que · pourtant · néanmoins · au fur et à mesure'],['B2','🌀','Subjuntivo vs. indicativo','je pense que / je ne pense pas que'],['B2','🔀','Pronombres relativos compuestos','lequel · auquel · duquel'],['B2','✍️','Texto argumentativo (DELF B2)','D’abord · ensuite · en revanche · bref'],['B2','💡','Expresiones idiomáticas','avoir le cafard · coûter les yeux de la tête'],['B2','🎙️','Registro formal e informal','Je vous prie d’agréer… · salut'],['B2','🇨🇦','Variantes: Francia, Canadá, África','septante · char · bonjour-hi'],
+['C1','🧠','Subjuntivo pasado y concordancia','qu’il ait fini · qu’elle soit venue'],['C1','📚','Estilo académico y nominalización','la mise en place de · compte tenu de'],['C1','🎨','Matices y atenuación','Il semblerait que · je dirais plutôt'],['C1','📖','Passé simple (lectura literaria)','il fut · elle alla · ils prirent'],['C1','🗞️','Lenguaje periodístico','un bras de fer · la grogne · un tollé'],['C1','🖋️','Cohesión en textos largos','Cela dit · par ailleurs · en somme']],
+de:[
+['A1','🙋','Pronombres y du/Sie','ich · du · er · sie · es · wir · ihr · Sie'],['A1','🔀','Orden de la oración (verbo en 2.ª posición)','Heute gehe ich ins Kino'],['A1','❓','W-Fragen','Wer? Was? Wo? Woher? Wann?'],['A1','🗓️','Días, meses y fechas','Montag · Januar · am 3. Mai'],['A1','🍽️','Comida y restaurante','Ich hätte gern… · Die Rechnung, bitte'],['A1','🔀','Verbos separables','aufstehen → Ich stehe um 7 auf'],['A1','🏠','Casa y preposiciones de lugar','in · auf · unter · neben · zwischen'],['A1','🎯','El acusativo','den Mann · einen Hund · mich/dich'],
+['A2','🎁','El dativo','dem Mann · mit dem Bus · mir/dir'],['A2','🔀','Preposiciones de dos casos','in den Park / im Park'],['A2','🌦️','El clima','Es regnet · es ist kalt · die Sonne scheint'],['A2','⏪','Präteritum de sein, haben y modales','war · hatte · konnte · musste'],['A2','📏','Comparativos y superlativos','größer als · am größten · besser'],['A2','🔗','Conjunciones: weil, dass, wenn','…, weil ich müde bin'],['A2','🪞','Verbos reflexivos','sich freuen · sich waschen'],['A2','🛍️','Compras y ropa','Kann ich das anprobieren? · Größe M'],['A2','✈️','Viajes y transporte','eine Fahrkarte · umsteigen · Gleis 3'],['A2','🩺','Salud y el cuerpo','Ich habe Kopfschmerzen · Apotheke'],['A2','🎨','Declinación del adjetivo (1)','der große Hund · ein großer Hund'],['A2','🎉','Invitaciones y planes','Hast du Lust…? · Wollen wir…?'],
+['B1','⏪','Präteritum de verbos regulares e irregulares','ich ging · ich machte'],['B1','🔗','Oraciones relativas','der Mann, der… · die Frau, die…'],['B1','💭','Konjunktiv II (deseos y cortesía)','ich würde · ich hätte · ich wäre'],['B1','🔮','Futur I','Ich werde morgen arbeiten'],['B1','🔄','Voz pasiva (presente)','Das Haus wird gebaut'],['B1','🎨','Declinación del adjetivo (2)','mit dem alten Freund · guten Wein'],['B1','🔗','Conectores: obwohl, deshalb, trotzdem','Obwohl es regnet, gehe ich raus'],['B1','💼','Trabajo y entrevistas','Ich bewerbe mich als… · Lebenslauf'],['B1','🗣️','Opinar y debatir','Meiner Meinung nach · ich finde, dass'],['B1','🎭','Alemán coloquial','krass · geil · na ja · Feierabend'],['B1','🧱','Palabras compuestas','Handschuh · Krankenhaus · Kühlschrank'],['B1','📰','Leer noticias','laut · angeblich · zufolge'],
+['B2','🎯','Konjunktiv II en pasado','Wenn ich das gewusst hätte…'],['B2','🔄','Pasiva con modales y en pasado','muss gemacht werden · wurde gebaut'],['B2','🗞️','Konjunktiv I (estilo indirecto)','Er sagt, er sei krank'],['B2','📌','El genitivo','des Mannes · wegen des Wetters'],['B2','🔗','Conectores dobles','sowohl… als auch · weder… noch · je… desto'],['B2','📍','Verbos con preposición','sich interessieren für · warten auf'],['B2','✍️','Texto argumentativo (Goethe B2)','Einerseits… andererseits · zusammenfassend'],['B2','💡','Modismos','Daumen drücken · Tomaten auf den Augen'],['B2','🎙️','Registro formal','Sehr geehrte Damen und Herren'],['B2','🇦🇹','Variantes: Austria y Suiza','Grüß Gott · Grüezi · Jänner'],
+['C1','🧠','Construcciones de participio','der von mir gelesene Artikel'],['C1','📚','Nominalización (Nominalstil)','die Durchführung der Maßnahmen'],['C1','🎨','Partículas modales','doch · mal · ja · eben · halt'],['C1','🗞️','Lenguaje periodístico','Stellung nehmen · in Frage stellen'],['C1','🔀','Funktionsverbgefüge','zur Verfügung stellen · in Kraft treten'],['C1','🖋️','Cohesión en textos largos','Dementsprechend · infolgedessen']],
+ja:[
+['A1','ア','Katakana completo y sonidos combinados','キャ · シュ · チョ · ファ'],['A1','が','Sonidos sonoros: ゛ y ゜','か→が · は→ば/ぱ'],['A1','の','Partícula の y posesión','わたし の ほん · にほん の くるま'],['A1','📍','ここ・そこ・あそこ y どこ','トイレ は どこ ですか'],['A1','🗓️','Días, meses y edad','げつようび · いちがつ · なんさい'],['A1','🍽️','En el restaurante','〜を ください · いただきます · ごちそうさま'],['A1','🔀','Partículas で, と, へ','でんしゃ で いきます · ともだち と'],['A1','⏪','Pasado formal: ました / ませんでした','たべました · いきませんでした'],
+['A2','🙏','Forma て: pedir por favor','〜て ください · まって ください'],['A2','🏃','Acción en curso: 〜て います','たべて います · すんで います'],['A2','📖','Forma diccionario y grupos verbales','たべる · のむ · する · くる'],['A2','🚫','Forma ない','たべない · いかない'],['A2','⏪','Forma た (pasado informal)','たべた · いった'],['A2','🎨','Pasado de adjetivos','たかかった · しずか でした'],['A2','💭','Querer: 〜たい y ほしい','たべたい · くるま が ほしい'],['A2','📏','Comparar: より・いちばん','A は B より たかい'],['A2','✅','Permiso y prohibición','〜ても いい · 〜ては いけない'],['A2','🛍️','De compras y contadores','ひとつ · にまい · さんぼん'],['A2','✈️','Viajes y transporte','きっぷ · のりかえ · 〜まで'],['A2','🀄','Primeros kanji (N5)','日 月 人 山 水 火'],
+['B1','💬','Estilo informal (casual)','たべる? · いく よ · そう だね'],['B1','🔮','Forma volitiva','たべよう · いきましょう'],['B1','💪','Forma potencial','たべられる · よめる · できる'],['B1','🔀','Condicionales: と・ば・たら・なら','あめ が ふったら'],['B1','🗣️','Citar y opinar: と おもう・と いう','いい と おもいます'],['B1','🎁','Dar y recibir: あげる・くれる・もらう','ともだち に もらいました'],['B1','🔗','Modificar sustantivos con oraciones','きのう かった ほん'],['B1','⏱️','〜ながら・〜てから・〜まえに','おんがく を ききながら'],['B1','🤔','Suposición: でしょう・かもしれない','あめ かもしれない'],['B1','💼','Japonés en el trabajo','おつかれさまです · しつれいします'],['B1','🀄','Kanji N4','会 社 員 先 生 学'],['B1','📺','Japonés del anime vs. real','おれ · 〜ぜ · 〜じゃん'],
+['B2','🙇','Keigo: sonkeigo y kenjōgo','いらっしゃる · まいる · めしあがる'],['B2','🔄','Voz pasiva','たべられる · しかられた'],['B2','👉','Causativa','たべさせる · いかせる'],['B2','😣','Causativa-pasiva','たべさせられる'],['B2','📏','〜ように・〜ために','わかる ように · けんこう の ために'],['B2','🔗','〜のに・〜ので・〜わけ','だから · のに · わけ では ない'],['B2','✍️','Escribir correos formales','お世話になっております'],['B2','🀄','Kanji N3','経 済 政 治 関 係'],['B2','💡','Onomatopeyas','ドキドキ · ワクワク · ペラペラ'],['B2','📰','Leer noticias sencillas','〜によると · 〜とされる'],
+['C1','🧠','Gramática N2-N1','〜にもかかわらず · 〜ざるを得ない'],['C1','📚','Estilo escrito (である調)','〜である · 〜と考えられる'],['C1','🎨','Matices y vaguedad','〜っぽい · 〜気味 · 〜がち'],['C1','🗞️','Lenguaje periodístico','〜を受けて · 〜をめぐって'],['C1','🎙️','Dialectos: Kansai','あかん · ほんま · 〜へん'],['C1','🖋️','Cohesión en textos largos','したがって · 一方で · つまり']],
+zh:[
+['A1','📝','Caracteres: trazos y radicales','人 口 木 水 · 氵 亻 扌'],['A1','❓','Preguntas con 什么, 哪儿, 谁','你 叫 什么 名字？'],['A1','🗓️','Días, meses y fechas','星期一 · 一月 · 今天 几 号？'],['A1','👨‍👩‍👧','Familia y 有','我 有 一 个 哥哥'],['A1','🍽️','Comida y pedir en un restaurante','我 要… · 买单'],['A1','📍','Lugar: 在 y 这儿/那儿','我 在 家 · 书 在 桌子 上'],['A1','🎨','Adjetivos con 很','她 很 高 · 天气 很 好'],['A1','🔀','Preguntas sí/no: A-不-A','你 是 不 是 学生？'],
+['A2','📏','Comparar con 比','他 比 我 高'],['A2','🏃','Acción en curso: 在 + verbo','我 在 吃饭'],['A2','💭','Querer y poder: 想, 要, 会, 能, 可以','我 想 去 中国'],['A2','🛍️','De compras y regatear','太 贵 了 · 便宜 一点儿'],['A2','🧭','Direcciones y transporte','往 前 走 · 坐 地铁'],['A2','⏱️','Duración del tiempo','我 学 了 两 年 汉语'],['A2','🔁','Verbos duplicados','看看 · 试试 · 休息休息'],['A2','✅','Complemento de resultado','听懂 · 做完 · 找到'],['A2','🩺','Salud y el cuerpo','我 头疼 · 去 医院'],['A2','🔗','Conectores: 因为…所以, 但是','因为 下雨，所以 我 不 去'],['A2','🌦️','El clima','今天 很 冷 · 下雨 了'],['A2','🎉','Invitaciones y planes','我们 一起 去…吧'],
+['B1','📦','La estructura 把','我 把 书 放 在 桌子 上'],['B1','🔄','Pasiva con 被','我 的 手机 被 偷 了'],['B1','➡️','Complemento direccional','走进来 · 拿出去'],['B1','💪','Complemento potencial','听得懂 · 看不见'],['B1','🎯','Complemento de grado 得','他 说 得 很 快'],['B1','⏩','Futuro y cambio: 要…了, 快…了','快 下雨 了'],['B1','🔗','Conectores: 虽然…但是, 如果…就','如果 有 时间，我 就 去'],['B1','🧩','是…的 para enfatizar','我 是 昨天 来 的'],['B1','💼','Chino en el trabajo','开会 · 加班 · 同事'],['B1','🗣️','Opinar y debatir','我 觉得 · 我 同意'],['B1','🀄','Caracteres HSK 3','Lista de caracteres frecuentes'],['B1','🎭','Expresiones coloquiales','没问题 · 加油 · 随便'],
+['B2','🔗','Conectores avanzados','不但…而且 · 即使…也 · 无论…都'],['B2','🌀','Énfasis con 连…都/也','他 连 饭 都 没 吃'],['B2','❗','Preguntas retóricas','难道…吗？ · 不是…吗？'],['B2','📏','Comparativos avanzados','越来越 · 越…越 · 不如'],['B2','🐉','Chengyu (frases de 4 caracteres)','一举两得 · 马马虎虎'],['B2','✍️','Escribir un texto argumentativo (HSK 5)','首先 · 其次 · 总之'],['B2','🎙️','Registro formal e informal','您 · 请问 · 麻烦 你'],['B2','📰','Leer noticias','据 报道 · 有关 部门'],['B2','🀄','Caracteres tradicionales vs. simplificados','國/国 · 學/学'],['B2','🇹🇼','Variantes: Taiwán y regiones','垃圾 lèsè/lājī · 寫/写'],
+['C1','🧠','Gramática escrita (书面语)','之 · 其 · 以 · 于'],['C1','📚','Estilo académico','进行 · 加以 · 予以'],['C1','🎨','Matices y cortesía','恐怕 · 未免 · 不妨'],['C1','🗞️','Lenguaje periodístico','举行 · 召开 · 表示'],['C1','📜','Chengyu y proverbios avanzados','画蛇添足 · 塞翁失马'],['C1','🖋️','Cohesión en textos largos','由此可见 · 换言之']]};
+function tlOutline(code){return (TL_OUT[code]||[]).map((o,i)=>({id:code+'_g'+i,lv:o[0],ic:o[1],t:o[2],f:o[3],why:'Clase completa con explicación, ejemplos, errores típicos y ejercicios. Se prepara automáticamente la primera vez que la abres.',c:[],e:[],k:[],r:[],q:[],gen:1}))}
+
+/* ===================== v37: banderas, tema claro, botones, temario completo con IA, exámenes largos, tarjetas por idioma ===================== */
+function tlFlag(c,h){h=h||16;const w=Math.round(h*1.5),r=Math.max(2,Math.round(h/6));const F={
+ en:'<rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.6"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#C8102E" stroke-width="3.4"/>',
+ pt:'<rect width="30" height="20" fill="#009C3B"/><path d="M15 2.5L27.5 10 15 17.5 2.5 10z" fill="#FFDF00"/><circle cx="15" cy="10" r="4.6" fill="#002776"/><path d="M10.6 9.2c3-.9 6.2-.5 8.8 1" stroke="#fff" stroke-width=".9" fill="none"/>',
+ fr:'<rect width="10" height="20" fill="#002395"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ED2939"/>',
+ de:'<rect width="30" height="6.67" fill="#000"/><rect y="6.67" width="30" height="6.67" fill="#DD0000"/><rect y="13.33" width="30" height="6.67" fill="#FFCE00"/>',
+ ja:'<rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="6" fill="#BC002D"/>',
+ zh:'<rect width="30" height="20" fill="#DE2910"/><path d="M5 2.6l1.06 3.26h3.43l-2.77 2.02 1.06 3.26L5 9.12l-2.78 2.02 1.06-3.26L.5 5.86h3.44z" fill="#FFDE00"/><g fill="#FFDE00"><circle cx="11" cy="2.6" r=".9"/><circle cx="13" cy="4.8" r=".9"/><circle cx="13" cy="7.8" r=".9"/><circle cx="11" cy="10" r=".9"/></g>'}[c]||'';
+ return '<svg class="flag" width="'+w+'" height="'+h+'" viewBox="0 0 30 20" aria-hidden="true"><defs><clipPath id="fc'+c+h+'"><rect width="30" height="20" rx="'+r*30/w+'"/></clipPath></defs><g clip-path="url(#fc'+c+h+')">'+F+'</g><rect width="30" height="20" rx="'+r*30/w+'" fill="none" stroke="rgba(0,0,0,.25)" stroke-width=".6"/></svg>'}
+const TL_EXS={en:'Cambridge',pt:'CELPE-Bras',fr:'DELF',de:'Goethe',ja:'JLPT',zh:'HSK'};
+tlHdr=function(){window._tlx=TL()!=='en';const b=$('tlbtn');if(b){b.innerHTML=tlFlag(TL(),16)+'<span>'+TLS[TL()].n.split(' ')[0]+'</span>';b.title='Estás aprendiendo '+TLS[TL()].n+' · toca para cambiar'}const st=$('s-tl');if(st)st.innerHTML=tlFlag(TL(),15)+' '+TLS[TL()].n;document.documentElement.classList.toggle('tlx',window._tlx)};
+/* bibliotecas incluidas en la app (se cargan al instante, también sin conexión) */
+tlLibs=function(){const c=TL(),ld=(k,src,glob)=>{if(TLLIB[k])return;TLLIB[k]='loading';const s=document.createElement('script');s.src=src;s.onload=()=>{TLLIB[k]=window[glob]||null;tlRubyRefresh()};s.onerror=()=>{TLLIB[k]=null};document.head.appendChild(s)};
+  if(c==='zh')ld('zh','lib/pinyin-pro.js','pinyinPro');if(c==='ja')ld('ja','lib/wanakana.js','wanakana')};
+
+/* ---------- temario completo: curso escrito + clases que se crean solas con IA ---------- */
+tlApplyGram=function(){const c=TL();let list;if(c==='en')list=GRAM_EN;else{const cache=(S.gcls&&S.gcls[c])||{};list=(COURSES[c]||[]).concat(tlOutline(c).map(t=>cache[t.id]?Object.assign(t,cache[t.id],{gen:2}):t));const ord=LEVELS.concat(['Habla']);list=list.map((t,i)=>[t,i]).sort((a,b)=>(ord.indexOf(a[0].lv)-ord.indexOf(b[0].lv))||(a[1]-b[1])).map(x=>x[0])}
+  GRAM.length=0;list.forEach(t=>GRAM.push(t))};
+let TLGEN={busy:{},q:Promise.resolve()};
+function tlGenOverlay(on,txt){let el=$('tlgen');if(!el){el=document.createElement('div');el.id='tlgen';document.body.appendChild(el)}if(!on){el.classList.remove('on');return}
+  el.innerHTML='<div class="tg-card">'+SF_MARK(72,true)+'<b>'+esc(txt||'Preparando tu clase…')+'</b><small>Se crea una sola vez y queda guardada para siempre (también sin conexión).</small><div class="tg-bar"><i></i></div></div>';el.classList.add('on')}
+function tlQ(q){const t=q.t,why=String(q.why||'');
+  if(t==='mc'){const o=(q.opts||[]).map(String).filter(Boolean),a=+q.ans;if(o.length>=2&&a>=0&&a<o.length&&/_{2,}/.test(q.stem||''))return ['mc',String(q.stem),o,a,why]}
+  if(t==='gap'){const acc=(q.acc||[]).map(String).filter(Boolean);if(acc.length&&/_{2,}/.test(q.stem||''))return ['gap',String(q.stem),acc,why]}
+  if(t==='fix'){const s=String(q.s||''),w=String(q.wrong||'');if(s&&w&&s.includes(w)&&q.right)return ['fix',s,w,String(q.right),why]}
+  if(t==='ord'){const s=String(q.s||'').trim();if(lxTok(s).length>=3&&lxTok(s).length<=10)return ['ord',s.replace(/[。.!?！？]+$/,''),String(q.es||'')]}
+  return null}
+async function tlGenClass(t){const c=TL(),L=TLS[c],cjk=TLCJK(),rom=c==='ja'?'romaji':'pinyin with tone marks';
+  if(TLGEN.busy[t.id])return TLGEN.busy[t.id];
+  const run=(async()=>{
+    const sys='You are an expert '+L.en+' teacher and course writer for Spanish-speaking learners. Reply with ONE valid JSON object only: no markdown.';
+    const u='Write the lesson "'+t.t+'" (key forms: '+t.f+') of a '+L.en+' course for CEFR level '+t.lv+(L.sc?' ('+L.sc[t.lv]+')':'')+'.\nAll titles, explanations, notes, tips, contexts and translations must be in Spanish. Every example sentence, exercise sentence and answer must be in '+L.en+(cjk?' (native script). Inside each Spanish translation of an example, start with the '+rom+' in parentheses. In "ord" sentences separate the words with single spaces':'')+'.\nUse common, useful vocabulary for the level and realistic situations.\nReturn JSON: {"why":"one sentence in Spanish: what the learner will be able to do","c":[{"title":"section title (Spanish)","formula":"pattern","ex":[["'+L.en+' example","Spanish translation"]],"note":"key rule in Spanish"}],"e":[["typical wrong sentence","correct sentence","why it is wrong (Spanish)"]],"k":["practical tip in Spanish"],"r":[["real-life situation (Spanish)","'+L.en+' line","Spanish translation"]],"q":[]}\nRequirements: 3 sections in "c" with 2-3 examples each; 3 items in "e"; 2 in "k"; 3 in "r"; and EXACTLY 12 exercises in "q": 5 like {"t":"mc","stem":"sentence with ___","opts":["","",""],"ans":0,"why":"Spanish"}, 3 like {"t":"gap","stem":"sentence with ___ (hint in Spanish)","acc":["accepted answer"'+(cjk?',"its '+rom+'"':'')+'],"why":"Spanish"}, 2 like {"t":"fix","s":"sentence with ONE error","wrong":"the wrong part copied exactly from s","right":"the correction","why":"Spanish"}, 2 like {"t":"ord","s":"correct sentence of 4-8 words","es":"Spanish translation"}.';
+    const j=await aiJSON(sys,u,6000,120000);
+    const C=(j.c||[]).map(s=>[String(s.title||''),String(s.formula||''),(s.ex||[]).filter(x=>x&&x[0]).map(x=>[String(x[0]),String(x[1]||'')]),String(s.note||'')]).filter(s=>s[0]&&s[2].length);
+    const Q=(j.q||[]).map(tlQ).filter(Boolean);
+    if(C.length<2||Q.length<6)throw new Error('La IA devolvió una clase incompleta. Intenta de nuevo.');
+    const out={why:String(j.why||t.why),c:C,e:(j.e||[]).filter(x=>x&&x[0]&&x[1]).map(x=>[String(x[0]),String(x[1]),String(x[2]||'')]),k:(j.k||[]).map(String).filter(Boolean),r:(j.r||[]).filter(x=>x&&x[1]).map(x=>[String(x[0]||''),String(x[1]),String(x[2]||'')]),q:Q};
+    S.gcls=S.gcls||{};S.gcls[c]=S.gcls[c]||{};S.gcls[c][t.id]=out;Object.assign(t,out,{gen:2});save();return t})();
+  TLGEN.busy[t.id]=run;try{return await run}finally{delete TLGEN.busy[t.id]}}
+function tlNeedsGen(t){return t&&t.gen===1&&!(t.q&&t.q.length)}
+['lxOpen','lxBoard','lxDirect','lxResume'].forEach(n=>{const f=window[n];if(!f)return;window[n]=function(id,...a){const t=lxT(id);
+  if(tlNeedsGen(t)&&lxFree(t)){if(!hasG()){toast('✨ Esta clase se crea con IA la primera vez. Conecta la IA (Gemini) en Ajustes para abrirla.');return}
+    tlGenOverlay(true,'Preparando «'+t.t+'»…');tlGenClass(t).then(()=>{tlGenOverlay(false);f(id,...a);tlPrefetch()}).catch(e=>{tlGenOverlay(false);toast('⚠ '+(e.message||'No se pudo crear la clase'))});return}
+  const r=f(id,...a);setTimeout(tlPrefetch,1500);return r}});
+let TLPF=0;
+async function tlPrefetch(){if(TLPF||!window._tlx||!hasG())return;const lv=S.level,ord=GRAM.filter(t=>t.lv===lv).concat(GRAM.filter(t=>t.lv!==lv));
+  const next=ord.filter(t=>tlNeedsGen(t)&&lxFree(t)).slice(0,2);if(!next.length)return;TLPF=1;
+  try{for(const t of next){if(!window._tlx)break;try{await tlGenClass(t)}catch(e){break}}}finally{TLPF=0}}
+
+/* ---------- examen más largo y, en otros idiomas, con lectura y audio creados por IA ---------- */
+let TLPACK=null;
+async function tlExamPack(lv){const c=TL(),L=TLS[c];
+  const u='Create exam material for Spanish-speaking learners of '+L.en+' at CEFR level '+lv+(L.sc?' ('+L.sc[lv]+')':'')+', in the style of the '+L.ex+' exam. Everything the candidate reads or hears must be in '+L.en+'; explanations ("why") in Spanish.\nReturn JSON: {"read":{"t":"title","txt":"a text of '+({A1:'90-130',A2:'130-180',B1:'180-250',B2:'250-330',C1:'320-400'}[lv]||'180-250')+' words with paragraphs separated by \\n","q":[["question",["option","option","option"],0,"why"]]},"lis":{"t":"title","txt":"transcript of a natural dialogue or monologue to be read aloud, '+({A1:'60-100',A2:'90-140',B1:'130-190',B2:'170-240',C1:'220-300'}[lv]||'130-190')+' words","q":[["question",["option","option","option"],0,"why"]]},"mc":[["sentence with ___",["a","b","c"],0,"why"]],"gap":[["sentence with ___ (hint in Spanish)",["accepted answer"],"why"]],"fix":[["sentence with ONE error","wrong part copied exactly","correction","why"]]}\nRequirements: 5 questions in read.q and 5 in lis.q (answers spread across options); 12 items in mc; 8 in gap; 5 in fix. Vary the grammar and vocabulary of the level.';
+  const j=await aiJSON('You are an official '+L.ex+' exam writer. Reply with ONE valid JSON object only.',u,8000,120000);
+  const qq=a=>(a||[]).filter(q=>q&&q[0]&&Array.isArray(q[1])&&q[1].length>=2&&+q[2]>=0&&+q[2]<q[1].length).map(q=>[String(q[0]),q[1].map(String),+q[2],String(q[3]||'')]);
+  const P={read:{t:String(j.read&&j.read.t||'Lectura'),txt:String(j.read&&j.read.txt||''),q:qq(j.read&&j.read.q)},lis:{t:String(j.lis&&j.lis.t||'Audio'),txt:String(j.lis&&j.lis.txt||''),q:qq(j.lis&&j.lis.q)},
+    mc:(j.mc||[]).map(q=>tlQ({t:'mc',stem:q[0],opts:q[1],ans:q[2],why:q[3]})).filter(Boolean),gap:(j.gap||[]).map(q=>tlQ({t:'gap',stem:q[0],acc:q[1],why:q[2]})).filter(Boolean),fix:(j.fix||[]).map(q=>tlQ({t:'fix',s:q[0],wrong:q[1],right:q[2],why:q[3]})).filter(Boolean)};
+  if(!P.read.txt||P.read.q.length<2)throw new Error('La IA no devolvió el examen completo.');
+  S.gexam=S.gexam||{};S.gexam[c+lv]=P;save();return P}
+{const _exs=lxExamStart;lxExamStart=async function(lv){TLPACK=null;
+  if(window._tlx&&!lxExLocked(lv)&&!(lxS().svx&&lxS().svx[lv])){TLPACK=(S.gexam&&S.gexam[TL()+lv])||null;
+    if(hasG()){tlGenOverlay(true,'Preparando tu examen '+lv+' con lectura y audio…');try{TLPACK=await tlExamPack(lv)}catch(e){if(!TLPACK)toast('⚠ No se pudo crear la lectura y el audio: haré el examen con los ejercicios del curso.')}tlGenOverlay(false)}}
+  return _exs(lv)}}
+
+/* ---------- tarjeta de palabra en el idioma que estudias ---------- */
+const dk=k=>window._tlx?TL()+':'+k:k;
+{const _fw0=fetchWord0;fetchWord0=async function(k){if(!window._tlx)return _fw0(k);const key=dk(k);
+  try{const url='https://translate.googleapis.com/translate_a/single?client=gtx&sl='+tlG()+'&tl='+NAT()+'&hl='+NAT()+'&dt=t&dt=bd&dt=md&dt=rm&dt=ex&q='+encodeURIComponent(k);
+    let j=null;for(const u of (workerBase()?[url,W(url)]:[url])){try{const r=await tfetch(u,6000);if(r.ok){j=await r.json();break}}catch(e){}}
+    if(!j)return;const s0=j[0]||[],last=s0[s0.length-1]||[],rom=(last[3]||'')+'';
+    let M=(j[12]||[]).slice(0,3).map(m=>({p:String(m[0]||''),d:(m[1]||[]).slice(0,2).map(d=>({d:String(d[0]||''),e:String(d[2]||'')}))})).filter(m=>m.d.length);
+    if(!M.length)M=(j[1]||[]).slice(0,3).map(b=>({p:String(b[0]||''),d:[{d:(b[1]||[]).slice(0,6).join(', '),e:''}]})).filter(m=>m.d[0].d);
+    const ex=((j[13]||[])[0]||[]).map(x=>String(x[0]||'').replace(/<\/?b>/g,'')).filter(Boolean);if(ex.length&&M.length&&!M[0].d[0].e)M[0].d[0].e=ex[0];
+    S.dict[key]={ipa:(TLCJK()?(rom||tlRom(k)):''),audio:'',meanings:M};save()}catch(e){}}}
+
+/* ---------- textos de la interfaz que nombran el idioma o el examen ---------- */
+function tlTxt(s){if(!window._tlx)return s;const L=TLS[TL()],ex=TL_EXS[TL()];
+  return s.replace(/Cambridge English|Cambridge/g,ex).replace(/(^|[^\wáéíóúñ])inglés(?![\wáéíóúñ])/g,'$1'+L.n.toLowerCase()).replace(/(^|[^\wáéíóúñ])Inglés(?![\wáéíóúñ])/g,'$1'+L.n).replace(/(^|[^\wáéíóúñ])INGLÉS(?![\wáéíóúñ])/g,'$1'+L.n.toUpperCase())}
+function tlScan(root){if(!window._tlx||!root)return;const skip='#tlpk,select,textarea,input,script,style,[data-notl],.og-list';
+  const w=document.createTreeWalker(root.nodeType===3?root.parentNode:root,NodeFilter.SHOW_TEXT);let n;
+  while(n=w.nextNode()){const v=n.nodeValue;if(!/Cambridge|ingl[eé]s|INGLÉS/i.test(v))continue;const p=n.parentElement;if(!p||p.closest(skip))continue;const nv=tlTxt(v);if(nv!==v)n.nodeValue=nv}}
+{let pend=new Set(),raf=0;new MutationObserver(ms=>{if(!window._tlx)return;ms.forEach(m=>{if(m.type==='characterData')pend.add(m.target);else m.addedNodes.forEach(x=>pend.add(x))});
+  if(!raf)raf=requestAnimationFrame(()=>{raf=0;const a=[...pend];pend.clear();a.forEach(x=>{if(x.isConnected)tlScan(x)})})}).observe(document.body,{childList:true,subtree:true,characterData:true})}
+const TL_TIPS={pt:['primeiro, porém, por exemplo','muito, bom, coisa'],fr:['d’abord, cependant, par exemple','très, bien, chose'],de:['zuerst, aber, zum Beispiel','sehr, gut, Sache'],ja:['まず、しかし、たとえば','とても、いい、もの'],zh:['首先、但是、比如','很、好、东西']};
+function tlTip(i){const en=[' first, however, for example',' very, good, thing'];return window._tlx?' '+TL_TIPS[TL()][i]:en[i]}
+{const _wb=wrAiBadge;wrAiBadge=function(){_wb();if(!window._tlx||hasG())return;const e=$('w-ai');if(e){e.className='wrai off';e.textContent='🤖 En '+TLS[TL()].n.toLowerCase()+', Writing necesita la IA';e.title='Conecta la IA (Gemini) en Ajustes para crear tareas y corregir.'}}}
+/* libros en el idioma que estudias */
+const TL_BKQ={pt:['Machado de Assis','Eça de Queirós','José de Alencar','Camões','contos','poesia'],fr:['Jules Verne','Victor Hugo','Alexandre Dumas','Maupassant','contes','Molière'],de:['Grimm','Goethe','Kafka','Schiller','Märchen','Heine'],ja:['夏目漱石','芥川龍之介','宮沢賢治','Natsume','Akutagawa'],zh:['西遊記','紅樓夢','三國演義','水滸傳','魯迅','論語']};
+{const _rbh=renderBkHome;renderBkHome=function(){if(!window._tlx)return _rbh();const el=$('bk-home');if(!el)return;const sh=bkShelf();let h='';
+  if(sh.length)h+='<div class="sh" style="margin:14px 0 6px">📚 Mis libros</div>'+sh.map((b,i)=>bkCard(b,'s',i)).join('');
+  h+='<div class="sh" style="margin:16px 0 6px">✨ Clásicos gratis en '+TLS[TL()].n.toLowerCase()+'</div><div id="bk-pop"><p class="msg">Cargando libros…</p></div>';
+  h+='<div class="sh" style="margin:16px 0 6px">🔎 Búsquedas rápidas</div><div class="qchips">'+TL_BKQ[TL()].map(q=>'<button onclick="bkSearch(\''+q+'\')">'+esc(q)+'</button>').join('')+'</div>';el.innerHTML=h;
+  srcGutendex('').then(r=>{BKRES=r.slice(0,12);const b=$('bk-pop');if(b)b.innerHTML=BKRES.length?BKRES.map((x,k)=>bkCard(x,'r',k)).join(''):'<p class="msg">No encontré libros ahora. Usa la búsqueda.</p>'}).catch(()=>{const b=$('bk-pop');if(b)b.innerHTML='<p class="msg">Sin conexión con la biblioteca. Prueba la búsqueda en un momento.</p>'})}}
+
+/* ---------- tema claro / oscuro ---------- */
+function thApply(){const L=S.theme==='light';document.documentElement.classList.toggle('light',L);const m=document.querySelector('meta[name=theme-color]');if(m)m.content=L?'#f5f7fb':'#0a0c12';document.querySelectorAll('#s-theme button').forEach(b=>b.classList.toggle('on',b.dataset.t===(L?'light':'dark')))}
+function thSet(t){S.theme=t;save();thApply();try{sfx('tap')}catch(e){}}
+/* ---------- toque satisfactorio ---------- */
+document.addEventListener('pointerdown',e=>{const b=e.target.closest('button,.qchip,.lf-cls,.al-src,.tl-opt,.og-opt');if(!b||b.disabled)return;b.classList.remove('tapfx');void b.offsetWidth;b.classList.add('tapfx');try{if(S.haptic!==false&&navigator.vibrate&&matchMedia('(pointer:coarse)').matches)navigator.vibrate(8)}catch(e){}},{passive:true});
+document.addEventListener('animationend',e=>{if(e.animationName==='tapfx')e.target.classList.remove('tapfx')});
+thApply();tlApplyGram();tlHdr();setTimeout(tlPrefetch,6000);
 
 </script>
 </body>
