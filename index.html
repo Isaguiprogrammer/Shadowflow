@@ -136,9 +136,13 @@ select.lvsel{font:700 .75rem system-ui,sans-serif;padding:3px 6px;border-radius:
 .syn{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
 .syn button{padding:3px 9px;border-radius:14px;font-size:.85rem;background:#10303f;border-color:#164e63}
 .syn button small{color:var(--m);margin-left:4px}
-.vidw{position:relative;width:min(100%,calc(44vh*16/9));margin:12px auto 6px}
+.vidw{position:relative;width:min(100%,calc(44vh*16/9));margin:12px auto 6px;transition:width .25s}
+.vtrow{padding-right:120px;min-height:30px}
+body.cine .vbadge,body.cine .vtrow,body.cine #studymain .mini,body.cine header,body.cine .vbar{display:none!important}
+body.cine .vidw{width:min(100%,calc(78vh*16/9));margin-top:6px}
+#cinehint{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#000c;border:1px solid var(--b);color:#fff;padding:7px 14px;border-radius:20px;font-size:.8rem;z-index:60;pointer-events:none;transition:opacity .4s}
 .vidw .vid{width:100%;margin:0}
-.vbadge{position:absolute;top:-11px;right:10px;z-index:5;display:flex;gap:4px;align-items:center;background:#000;border:1px solid var(--b);border-radius:8px;padding:2px 4px;box-shadow:0 2px 8px #0008}
+.vbadge{position:absolute;top:-34px;right:0;z-index:5;display:flex;gap:4px;align-items:center;background:#000;border:1px solid var(--b);border-radius:8px;padding:2px 4px;box-shadow:0 2px 8px #0008}
 .vbadge small{color:var(--m);font-size:.65rem}
 .fil{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px}.fil button{padding:4px 9px;font-size:.8rem}
 @media(max-width:800px){.vidw{width:100%}}
@@ -504,7 +508,7 @@ button{transition:transform .12s,background .2s,box-shadow .2s}button:active{tra
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo">🎧</div><div class="bname">ShadowFlow <small>v23</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo">🎧</div><div class="bname">ShadowFlow <small>v24</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi">🏠</span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi">🎧</span><span class="nvl">Listening</span></button>
@@ -565,7 +569,7 @@ button{transition:transform .12s,background .2s,box-shadow .2s}button:active{tra
   <div class="set">
     <div class="seth"><span class="seti">🧠</span><div class="grow"><b>IA para Writing y Reading</b><div class="msg">Google Gemini · corrige tus textos, crea historias y preguntas</div></div><span id="c-g" class="chip"></span></div>
     <label class="lab">API Key de Google Gemini</label>
-    <div class="row"><input id="s-gkey" type="password" class="grow" placeholder="AIza..." autocomplete="off"><button onclick="togglePw('s-gkey')" title="Mostrar/ocultar">👁</button></div>
+    <div class="row"><input id="s-gkey" type="password" class="grow" placeholder="AIza... o AQ...." autocomplete="off"><button onclick="togglePw('s-gkey')" title="Mostrar/ocultar">👁</button></div>
     <label class="lab">Modelo</label>
     <input id="s-gmodel" style="width:100%" placeholder="gemini-3.5-flash-lite">
     <div class="row" style="margin-top:8px"><button onclick="testGemini()">⚡ Probar conexión</button><span id="g-test" class="msg"></span></div>
@@ -650,11 +654,14 @@ button{transition:transform .12s,background .2s,box-shadow .2s}button:active{tra
   <div class="row">
     <select id="r-level" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
     <input id="r-topic" class="grow" placeholder="Tema (ej: space travel, a haunted hotel...) — vacío = sorpresa">
-    <label class="msg"><input type="checkbox" id="r-saved" checked> usar mis palabras guardadas</label>
+    <label class="msg"><input type="checkbox" id="r-saved" checked> 🎲 palabras guardadas al azar</label>
+    <button onclick="pkOpen('rd')">🔎 Elegir mis palabras</button>
     <label class="msg">Preguntas <select id="r-n" onchange="S.rd.n=+this.value;save()"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5" selected>5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></label>
     <button class="on" onclick="rdGen()">✨ Generar historia</button>
     <button onclick="document.getElementById('r-own').classList.toggle('hide')">📝 Pegar mi texto</button>
   </div>
+  <div id="rd-words" class="row"></div>
+  <div id="rd-pick" class="hide sheet" style="margin-bottom:10px"></div>
   <div id="r-own" class="hide"><textarea id="r-owntext" style="height:140px;font-family:system-ui" placeholder="Pega aquí tu propio texto (artículo, capítulo, noticia...)"></textarea><div class="row"><button class="on" onclick="rdOwn()">Usar este texto + generar preguntas</button></div></div>
   <p id="r-msg" class="msg"></p>
   <article id="r-text" class="sheet hide" data-src="read"></article>
@@ -732,14 +739,14 @@ button{transition:transform .12s,background .2s,box-shadow .2s}button:active{tra
     <select id="w-len" title="Extensión del boceto modelo" onchange="S.wr.len=this.value;save();wrCount()"></select>
     <select id="w-type"><option>Essay</option><option>Email</option><option>Review</option><option>Story</option></select>
     <button onclick="wrPick()">🎲 3 al azar</button>
-    <button onclick="wrOpenPick()">🔎 Elegir mis palabras</button>
+    <button onclick="pkOpen('wr')">🔎 Elegir mis palabras</button>
     <button class="on" onclick="wrGuide()">✨ Generar guía + boceto</button>
     <button id="w-sbtn" onclick="wrToggleSample()">👁 Ocultar boceto</button>
     <button id="w-hbtn" onclick="wrHistToggle()">📜 Historial (<span id="w-hn">0</span>)</button>
   </div>
   <div id="w-hist" class="sheet hide" style="margin-bottom:10px"></div>
   <div id="w-words" class="row"></div>
-  <div id="w-pick" class="hide sheet" style="margin-bottom:10px"></div>
+  <div id="wr-pick" class="hide sheet" style="margin-bottom:10px"></div>
   <div id="w-guide"></div>
   <div class="sheets">
     <div class="sheet">
@@ -755,7 +762,7 @@ button{transition:transform .12s,background .2s,box-shadow .2s}button:active{tra
 
 <section id="v-learn" class="hide"><div id="learn"></div></section>
 
-<section id="v-progress" class="hide"><div id="pf"></div><div id="pg"></div></section>
+<section id="v-progress" class="hide"><div id="acct"></div><div id="pf"></div><div id="pg"></div></section>
 
 <section id="v-files" class="hide"><div class="vbar"></div><div id="files"></div></section>
 <section id="v-vhist" class="hide"><div class="vbar"></div><div id="vhist"></div></section>
@@ -764,7 +771,7 @@ button{transition:transform .12s,background .2s,box-shadow .2s}button:active{tra
   <div id="nostudy"><p class="msg">Elige un video de YouTube (🔎) o abre un audio/video de tu dispositivo.</p><button class="on" onclick="document.getElementById('file3').click()">📁 Abrir audio o video local (mp3, mp4, webm, mov, m4a, wav)</button></div>
   <div id="studywrap" class="hide">
     <div id="studymain">
-      <div class="row" style="margin-bottom:2px"><b id="vtitle" class="grow ell"></b></div>
+      <div class="row vtrow" style="margin-bottom:2px"><b id="vtitle" class="grow ell"></b></div>
       <div class="vidw"><div class="vbadge" title="Nivel estimado del video (toca para cambiarlo)"><small id="vlv-src"></small><select id="vlv" class="lvsel" onchange="setVidLv(this.value)"></select></div><div class="vid"><div id="ytbox"><div id="ytp"></div></div><video id="locvid" class="hide" controls playsinline></video></div></div>
       <p id="verr" class="msg err"></p>
       <div id="resbar" class="resbar hide"></div>
@@ -859,7 +866,7 @@ async function persistNow(force){
   }
   try{localStorage.setItem(KEY,JSON.stringify(S));return true}catch(e){toast('Almacenamiento lleno: limpia caché en ⚙ o exporta tus datos');return false}
 }
-function save(){clearTimeout(_st);_st=setTimeout(()=>persistNow(),400)}
+function save(){clearTimeout(_st);S._mt=Date.now();_st=setTimeout(()=>persistNow(),400);if(typeof acSched==='function')acSched()}
 const idbReady=(async()=>{
   if(!('indexedDB' in window)){IDB.failed=true;return}
   try{
@@ -988,7 +995,7 @@ function cefrOf(w){w=String(w||'').toLowerCase().replace(/[’‘]/g,"'").trim()
 
 /* ===================== 3. NAVEGACIÓN ===================== */
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(b.dataset.v));
-function show(v){
+function show(v){if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
   if(v==='study'&&!cur)v='search';
   const sec=v==='listening'?'reading':v,grp={search:'study',files:'study',vhist:'study',listening:'study'}[v]||v;
   ['home','search','study','reading','writing','learn','progress','favs','vocab','settings','files','vhist'].forEach(x=>$('v-'+x).classList.toggle('hide',x!==sec));
@@ -1924,7 +1931,7 @@ function updFav(){const on=cur&&S.favs.some(f=>f.id===cur.id);$('favbtn').textCo
 function workerCode(){
   const origins=['https://isaguiprogrammer.github.io','http://localhost:8790','http://127.0.0.1:8790'];
   if(/^https?:$/.test(location.protocol)&&!origins.includes(location.origin))origins.push(location.origin);
-  return `// ShadowFlow Worker v2 · proxy + claves ocultas.
+  return `// ShadowFlow Worker v3 · proxy + claves ocultas (acepta claves AIza… y AQ.…).
 // En Cloudflare: Settings → Variables and Secrets → añade GEMINI_KEY y YT_KEY (tipo Secret).
 const ORIGINS=${JSON.stringify(origins)};
 const ALLOW=['www.youtube.com','youtube.com','translate.googleapis.com','generativelanguage.googleapis.com','gutendex.com','www.gutenberg.org','gutenberg.org','aleph.gutenberg.org','gutenberg.pglaf.org','www.googleapis.com','openlibrary.org','archive.org','api.dictionaryapi.dev','api.mymemory.translated.net'];
@@ -1938,12 +1945,12 @@ if(sp.get('ping'))return new Response(JSON.stringify({v:2,gem:!!env.GEMINI_KEY,y
 if(!ok)return new Response('origin not allowed',{status:403,headers:cors});
 let u;try{u=new URL(sp.get('url'))}catch(e){return new Response('bad url',{status:400,headers:cors})}
 if(!ALLOW.includes(u.hostname)&&!u.hostname.endsWith('.archive.org'))return new Response('forbidden',{status:403,headers:cors});
-if(u.hostname==='generativelanguage.googleapis.com'&&!u.searchParams.get('key')&&env.GEMINI_KEY)u.searchParams.set('key',env.GEMINI_KEY);
+const gk=u.hostname==='generativelanguage.googleapis.com'&&!u.searchParams.get('key')?(req.headers.get('x-goog-api-key')||env.GEMINI_KEY||''):'';
 if(u.hostname==='www.googleapis.com'){if(!u.pathname.startsWith('/youtube/v3/'))return new Response('forbidden',{status:403,headers:cors});if(!u.searchParams.get('key')&&env.YT_KEY)u.searchParams.set('key',env.YT_KEY)}
 const h=new Headers();
 h.set('User-Agent',req.headers.get('x-ua')||'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36');
 h.set('Content-Type',req.headers.get('content-type')||'text/plain');
-h.set('Cookie','CONSENT=YES+1; SOCS=CAI');h.set('Accept-Language','en-US,en;q=0.9');
+h.set('Cookie','CONSENT=YES+1; SOCS=CAI');h.set('Accept-Language','en-US,en;q=0.9');if(gk)h.set('x-goog-api-key',gk);
 const r=await fetch(u.toString(),{method:req.method,headers:h,body:req.method==='POST'?await req.text():undefined});
 const o=new Headers(cors);o.set('Content-Type',r.headers.get('content-type')||'text/plain');
 return new Response(await r.arrayBuffer(),{status:r.status,headers:o});
@@ -2015,8 +2022,8 @@ async function gemRequest(model,bodyObj,ms,quiet){
     if(bodyObj.systemInstruction&&bodyObj.systemInstruction.parts&&bodyObj.systemInstruction.parts[0])bodyObj.systemInstruction.parts[0].text+=rule;else bodyObj.systemInstruction={parts:[{text:rule.trim()}]};
   }
   const body=JSON.stringify(bodyObj);
-  const url='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent'+(S.gkey?'?key='+encodeURIComponent(S.gkey):'');
-  const hd={'content-type':'application/json'},waits=[1500,3000];
+  const url='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent';
+  const hd={'content-type':'application/json'},waits=[1500,3000];if(S.gkey)hd['x-goog-api-key']=S.gkey;
   try{
     for(let n=0;;n++){
       let r,viaW=false;
@@ -2083,31 +2090,50 @@ function wrPick(){
   if(!k.length){toast('No tienes palabras guardadas: usa 🔎 para escribir las tuyas');return}
   S.wr.words=shuffle(k).slice(0,3);save();renderWrWords();
 }
-function wrOpenPick(){
-  const p=$('w-pick');
+function pkOpen(t){
+  const p=$(t+'-pick');if(!p)return;
   if(!p.classList.contains('hide')){p.classList.add('hide');return}
   p.classList.remove('hide');
-  p.innerHTML='<input id="w-q" class="grow" placeholder="Buscar en mis palabras guardadas (inglés o español)…" oninput="wrPickList()"><div id="w-plist" class="row" style="flex-wrap:wrap;margin-top:8px"></div><p class="msg" style="margin:6px 0 0">Toca para elegir (máximo 10). Ya elegidas: '+S.wr.words.length+'.</p>';
-  p.onclick=e=>{const b=e.target.closest('[data-w]');if(b)wrToggleWord(b.dataset.w)};
-  wrPickList();$('w-q').focus();
+  p.innerHTML='<input id="'+t+'-q" class="grow" style="width:100%" placeholder="Buscar en mis palabras guardadas (inglés o español)…"><div id="'+t+'-plist" class="row" style="flex-wrap:wrap;margin-top:8px"></div><div class="row" style="margin-top:6px"><span class="msg grow" id="'+t+'-pn"></span><button data-clr="1">Quitar todas</button><button class="on" data-ok="1">Listo</button></div>';
+  $(t+'-q').oninput=()=>pkList(t);
+  p.onclick=e=>{const b=e.target.closest('[data-w]');if(b){pkToggle(t,b.dataset.w);return}
+    if(e.target.closest('[data-clr]')){S[t].words=[];save();pkAfter(t);return}
+    if(e.target.closest('[data-ok]'))p.classList.add('hide')};
+  pkList(t);$(t+'-q').focus();
 }
-function wrPickList(){
-  const box=$('w-plist');if(!box)return;
-  const q=(($('w-q')&&$('w-q').value)||'').trim().toLowerCase();
-  const list=Object.keys(S.vocab).filter(w=>!q||w.toLowerCase().includes(q)||String((S.vocab[w]&&S.vocab[w].es)||'').toLowerCase().includes(q)).slice(0,80);
-  box.innerHTML=list.length?list.map(w=>'<button data-w="'+esc(w)+'" class="'+(S.wr.words.includes(w)?'on':'')+'">'+esc(w)+(S.vocab[w]&&S.vocab[w].es?' · '+esc(S.vocab[w].es):'')+'</button>').join(''):'<span class="msg">Sin coincidencias. Puedes generar el boceto sin palabras.</span>';
+function pkList(t){
+  const box=$(t+'-plist');if(!box)return;S[t].words=S[t].words||[];
+  const q=(($(t+'-q')&&$(t+'-q').value)||'').trim().toLowerCase();
+  const all=Object.keys(S.vocab);
+  const list=all.filter(w=>!q||w.toLowerCase().includes(q)||String((S.vocab[w]&&S.vocab[w].es)||'').toLowerCase().includes(q)).sort((x,y)=>(S[t].words.includes(y)-S[t].words.includes(x))||x.localeCompare(y)).slice(0,80);
+  box.innerHTML=!all.length?'<span class="msg">Aún no tienes palabras guardadas. Toca palabras en Listening o Reading para guardarlas. Igual puedes generar sin palabras.</span>':list.length?list.map(w=>'<button data-w="'+esc(w)+'" class="'+(S[t].words.includes(w)?'on':'')+'">'+esc(w)+(S.vocab[w]&&S.vocab[w].es?' · '+esc(S.vocab[w].es):'')+'</button>').join(''):'<span class="msg">Sin coincidencias para “'+esc(q)+'”.</span>';
+  const n=$(t+'-pn');if(n)n.textContent='Elegidas: '+S[t].words.length+' de 10 · '+all.length+' guardadas';
 }
-function wrToggleWord(w){
-  const i=S.wr.words.indexOf(w);
-  if(i>=0)S.wr.words.splice(i,1);
-  else if(S.wr.words.length>=10){toast('Máximo 10 palabras');return}
-  else S.wr.words.push(w);
-  save();renderWrWords();wrPickList();
-  const c=$('w-pick')&&$('w-pick').querySelector('p.msg');if(c)c.textContent='Toca para elegir (máximo 10). Ya elegidas: '+S.wr.words.length+'.';
+function pkToggle(t,w){
+  const L=S[t].words=S[t].words||[],i=L.indexOf(w);
+  if(i>=0)L.splice(i,1);else if(L.length>=10){toast('Máximo 10 palabras');return}else L.push(w);
+  save();pkAfter(t);
+}
+function pkAfter(t){if(t==='wr')renderWrWords();else renderRdWords();pkList(t)}
+function renderRdWords(){
+  const el=$('rd-words');if(!el)return;S.rd.words=S.rd.words||[];
+  el.innerHTML=S.rd.words.length?S.rd.words.map(w=>'<span class="badge">'+esc(w)+'</span>').join(' ')+' <span class="msg">← la historia usará estas palabras</span>':'';
 }
 function renderWrWords(){
   $('w-words').innerHTML=S.wr.words.map(w=>'<span class="badge">'+esc(w)+(S.vocab[w]&&S.vocab[w].es?' · '+esc(S.vocab[w].es):'')+'</span>').join(' ')||'<span class="msg">Sin palabras seleccionadas (opcional).</span>';
 }
+function cineToggle(on){
+  const b=document.body,v=on==null?!b.classList.contains('cine'):on;b.classList.toggle('cine',v);
+  let h=$('cinehint');if(!h){h=document.createElement('div');h.id='cinehint';document.body.appendChild(h)}
+  h.textContent=v?'Modo cine · toca fuera del video para volver':'Controles visibles';h.style.opacity=1;clearTimeout(h._t);h._t=setTimeout(()=>h.style.opacity=0,1800);
+}
+document.addEventListener('click',e=>{
+  const sm=$('studymain');if(!sm||!sm.offsetParent)return;
+  const t=e.target;
+  if(t===sm||t.classList.contains('vidw')||t.id==='studywrap'||t.id==='v-study'||t.closest('.vtrow')&&!t.closest('select,button,input'))cineToggle();
+  else if(document.body.classList.contains('cine')&&sm.contains(t)&&!t.closest('.vid,button,select,input,textarea,span,a,b,i,[data-i]'))cineToggle(false);
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('cine'))cineToggle(false)});
 function wrToggleSample(){S.wr.showSample=!S.wr.showSample;save();renderWrGuide()}
 async function wrGuide(){
   wrRead();
@@ -2261,7 +2287,7 @@ const QJSON='{"type":"main_idea|inference|vocabulary|reference|tone|detail","par
 async function rdGen(){
   rdRead();
   const lv=S.rd.level,n=rdN(),msg=$('r-msg');msg.textContent='⏳ Generando texto nivel '+lv+' con '+n+' pregunta'+(n>1?'s':'')+'...';
-  const saved=S.rd.useSaved?shuffle(Object.keys(S.vocab)).slice(0,5):[];
+  const saved=(S.rd.words&&S.rd.words.length)?S.rd.words.slice(0,10):S.rd.useSaved?shuffle(Object.keys(S.vocab)).slice(0,5):[];
   const spec={A1:'Exactly 4 short paragraphs of about 25-35 words each (about 120 words in total); present simple, very short sentences and the most common words',A2:'Exactly 4 paragraphs of about 40-50 words each (about 180 words in total); present, past and future simple, everyday vocabulary',C2:'Exactly 5 paragraphs of about 95-105 words each (about 500 words in total); sophisticated, idiomatic, literary or academic style with subtle irony and low-frequency vocabulary',B1:'Exactly 5 paragraphs of about 55-60 words each (about 280 words in total); mostly simple tenses and everyday vocabulary',B2:'Exactly 5 paragraphs of about 70-75 words each (about 360 words in total); varied tenses, some phrasal verbs and idioms',C1:'Exactly 5 paragraphs of about 85-90 words each (about 440 words in total); complex sentences, nuanced and less common vocabulary'}[lv];
   const u='Write an engaging short story or article for CEFR level '+lv+' about: '+(S.rd.topic||'any interesting topic you choose')+'.\n'+spec+'. Make every paragraph rich in concrete details (names, numbers, reasons, contrasts). Include at least one idiomatic expression or phrasal verb, a pronoun that refers back to an earlier idea, and a clear attitude or opinion from the writer, so that Cambridge-style questions are possible.\n'+(saved.length?'Naturally include these words (inflected forms allowed): '+saved.join(', ')+'.\n':'')+qspec(n,lv)+'\nReturn JSON: {"title":"","paragraphs":["","","","",""],"questions":['+QJSON+']}';
   try{
@@ -2303,7 +2329,7 @@ document.addEventListener('click',e=>{
 });
 function renderReading(){
   try{const st=S.rd.story;if(st&&st.paragraphs)libQueue(uniqWords(st.paragraphs.join(' ')).slice(0,300))}catch(e){}
-  $('r-level').value=S.rd.level;$('r-topic').value=S.rd.topic;$('r-saved').checked=S.rd.useSaved;$('r-n').value=String(rdN());
+  $('r-level').value=S.rd.level;$('r-topic').value=S.rd.topic;$('r-saved').checked=S.rd.useSaved;renderRdWords();$('r-n').value=String(rdN());
   const st=S.rd.story;
   if(!st){$('r-text').classList.add('hide');$('r-ttsbar').classList.add('hide');$('r-qs').innerHTML='';return}
   $('r-text').classList.remove('hide');$('r-ttsbar').classList.remove('hide');
@@ -3580,7 +3606,7 @@ function obKey(){const e=$('ob-key'),v=e?(e.value||'').trim():'';if(v){S.gkey=v;
 /* ===================== 40. PERFIL ===================== */
 const AVS=['🦊','🐼','🦁','🐯','🐸','🐙','🦄','🐧','🦉','🐨','🚀','🎧'];
 function renderProfile(){
-  const el=$('pf');if(!el)return;
+  renderAcct();const el=$('pf');if(!el)return;
   const tsec=Object.values(S.daily||{}).reduce((a,d)=>a+(d.sec||0),0),plays=Object.values(S.gstats).reduce((a,x)=>a+x.n,0);
   const acc=(()=>{const o=Object.values(S.gstats).reduce((a,x)=>[a[0]+(x.ok||0),a[1]+(x.tot||0)],[0,0]);return o[1]?Math.round(o[0]/o[1]*100):null})();
   let h='<div class="phead"><button class="pav" onclick="S.pav=AVS[(AVS.indexOf(S.pav)+1)%AVS.length];save();renderProfile()" title="Cambiar avatar">'+esc(S.pav||'🦊')+'</button><div class="grow"><input id="pf-name" class="pname" placeholder="Tu nombre" value="'+esc(S.pname||'')+'" oninput="S.pname=this.value;save()"><div class="msg">Nivel de la app: '+lvSelect('pf-lv',S.level,false,'onchange="setLevel(this.value);renderProfile()"')+' <span class="kbd">· se usa en juegos, curso, Reading, Listening y Writing</span></div></div></div>';
@@ -4088,6 +4114,120 @@ async function exGenAI(){
 
 syncLevels();updExN();
 updHdr();renderFavs();
+
+/* ===================== Cuentas y sincronización (Firebase) ===================== */
+// Configuración web de Firebase. Es pública por diseño: la seguridad la dan las reglas de Firestore.
+const FB_CFG=null;
+const FBB='https://www.gstatic.com/firebasejs/10.12.2/';
+const ACC={fb:null,user:null,busy:false,t:null,chk:0,msg:''};
+const SYNC_SKIP=new Set(['cache','dict','wmeta','trmap','docs','exq','chat','gkey','apikey','aikey','owner','wcap','_mt','_syncT','_syncU']);
+function syncPayload(){const o={};Object.keys(S).forEach(k=>{if(!SYNC_SKIP.has(k))o[k]=S[k]});return o}
+const AC_ERR={'auth/invalid-email':'El correo no es válido.','auth/user-not-found':'No existe una cuenta con ese correo.','auth/wrong-password':'Contraseña incorrecta.','auth/invalid-credential':'Correo o contraseña incorrectos.','auth/email-already-in-use':'Ya existe una cuenta con ese correo: usa “Entrar”.','auth/weak-password':'La contraseña debe tener al menos 6 caracteres.','auth/popup-closed-by-user':'Cerraste la ventana de Google.','auth/unauthorized-domain':'Este dominio no está autorizado en Firebase (Authentication → Settings → Authorized domains).','auth/network-request-failed':'Sin conexión. Inténtalo otra vez.','auth/operation-not-allowed':'Ese método de acceso no está activado en Firebase.','auth/too-many-requests':'Demasiados intentos. Espera unos minutos.','auth/missing-password':'Escribe tu contraseña.'};
+function acErr(e){ACC.msg='⚠ '+(AC_ERR[e&&e.code]||((e&&e.message)||'Error'));renderAcct()}
+async function fbInit(){
+  if(ACC.fb||!FB_CFG)return ACC.fb;
+  const [app,auth,fs]=await Promise.all([import(FBB+'firebase-app.js'),import(FBB+'firebase-auth.js'),import(FBB+'firebase-firestore.js')]);
+  const a=app.initializeApp(FB_CFG);
+  ACC.fb={auth,fs,A:auth.getAuth(a),D:fs.getFirestore(a)};
+  try{await auth.setPersistence(ACC.fb.A,auth.browserLocalPersistence)}catch(e){}
+  auth.getRedirectResult(ACC.fb.A).catch(acErr);
+  auth.onAuthStateChanged(ACC.fb.A,u=>{ACC.user=u;renderAcct();if(u)syncNow(true)});
+  return ACC.fb;
+}
+async function acGoogle(){
+  try{const f=await fbInit(),p=new f.auth.GoogleAuthProvider();p.setCustomParameters({prompt:'select_account'});
+    try{await f.auth.signInWithPopup(f.A,p)}
+    catch(e){if(/popup-blocked|cancelled-popup|operation-not-supported/.test(e.code||''))await f.auth.signInWithRedirect(f.A,p);else throw e}
+  }catch(e){acErr(e)}
+}
+async function acEmail(create){
+  const em=($('ac-em').value||'').trim(),pw=$('ac-pw').value||'';
+  if(!em){ACC.msg='⚠ Escribe tu correo.';renderAcct();return}
+  try{const f=await fbInit();ACC.msg='⏳ '+(create?'Creando tu cuenta…':'Entrando…');renderAcct();
+    if(create)await f.auth.createUserWithEmailAndPassword(f.A,em,pw);else await f.auth.signInWithEmailAndPassword(f.A,em,pw);ACC.msg='';
+  }catch(e){acErr(e)}
+}
+async function acReset(){
+  const em=($('ac-em').value||'').trim();if(!em){ACC.msg='⚠ Escribe tu correo arriba y vuelve a tocar “Olvidé mi contraseña”.';renderAcct();return}
+  try{const f=await fbInit();await f.auth.sendPasswordResetEmail(f.A,em);ACC.msg='📧 Te enviamos un correo para cambiar la contraseña.';renderAcct()}catch(e){acErr(e)}
+}
+async function acOut(){
+  if(!ACC.fb)return;try{await syncPush()}catch(e){}
+  await ACC.fb.auth.signOut(ACC.fb.A);S._syncU='';persistNow();ACC.msg='Sesión cerrada. Tus datos siguen guardados en este dispositivo.';renderAcct();
+}
+const CH=300000;
+async function cloudGet(){
+  const {fs,D}=ACC.fb,uid=ACC.user.uid,m=await fs.getDoc(fs.doc(D,'sf',uid));
+  if(!m.exists())return null;const md=m.data(),n=md.n||0;
+  const ps=await Promise.all(Array.from({length:n},(_,i)=>fs.getDoc(fs.doc(D,'sf',uid,'p',String(i)))));
+  try{return {t:md.t||0,n,data:JSON.parse(ps.map(x=>(x.data()||{}).d||'').join(''))}}catch(e){return null}
+}
+async function syncPush(oldN){
+  if(!ACC.user||!ACC.fb)return;await idbReady;
+  const {fs,D}=ACC.fb,uid=ACC.user.uid,js=JSON.stringify(syncPayload()),parts=[];
+  for(let i=0;i<js.length;i+=CH)parts.push(js.slice(i,i+CH));
+  const b=fs.writeBatch(D),t=Date.now();
+  parts.forEach((d,i)=>b.set(fs.doc(D,'sf',uid,'p',String(i)),{d}));
+  for(let i=parts.length;i<(oldN||0);i++)b.delete(fs.doc(D,'sf',uid,'p',String(i)));
+  b.set(fs.doc(D,'sf',uid),{n:parts.length,t,words:Object.keys(S.vocab||{}).length,email:ACC.user.email||''});
+  await b.commit();S._syncT=t;S._syncU=uid;await persistNow();renderAcct();
+}
+function hasData(o){return !!o&&(Object.keys(o.vocab||{}).length||((o.stats||{}).xp||0)>0||Object.keys((o.course||{}).done||{}).length)}
+function mergeData(loc,cl,locNewer){
+  const a=locNewer?cl:loc,b=locNewer?loc:cl,o=Object.assign({},a,b);
+  o.vocab=Object.assign({},a.vocab||{},b.vocab||{});
+  o.stats=Object.assign({},a.stats||{},b.stats||{});['xp','streak','best'].forEach(k=>{const v=Math.max(+(a.stats||{})[k]||0,+(b.stats||{})[k]||0);if(v)o.stats[k]=v});
+  const ca=(a.course||{}).done||{},cb=(b.course||{}).done||{},done={};
+  new Set([...Object.keys(ca),...Object.keys(cb)]).forEach(l=>{const x=ca[l]||{},y=cb[l]||{},d={};new Set([...Object.keys(x),...Object.keys(y)]).forEach(u=>d[u]=Math.max(x[u]||0,y[u]||0));done[l]=d});
+  o.course=Object.assign({},a.course||{},b.course||{},{done});
+  const ga=a.gstats||{},gb=b.gstats||{};o.gstats=Object.assign({},ga,gb);Object.keys(ga).forEach(k=>{if(gb[k]&&(ga[k].n||0)>(gb[k].n||0))o.gstats[k]=ga[k]});
+  o.daily=Object.assign({},a.daily||{},b.daily||{});
+  if(Array.isArray(a.phrases)||Array.isArray(b.phrases)){const seen=new Set();o.phrases=[...(b.phrases||[]),...(a.phrases||[])].filter(x=>{const k=JSON.stringify(x);if(seen.has(k))return false;seen.add(k);return true})}
+  return o;
+}
+async function syncNow(auto){
+  if(!ACC.user||ACC.busy)return;ACC.busy=true;renderAcct();
+  try{
+    await idbReady;const cl=await cloudGet(),uid=ACC.user.uid;
+    if(!cl){await syncPush();if(!auto)toast('☁ Tus datos se subieron a tu cuenta');return}
+    const dirty=(S._mt||0)>(S._syncT||0)||S._syncU!==uid;
+    if(cl.t<=(S._syncT||0)&&S._syncU===uid){if(dirty)await syncPush(cl.n);else if(!auto)toast('☁ Todo está al día');return}
+    const loc=syncPayload(),before=JSON.stringify(loc);
+    const merged=!hasData(loc)?cl.data:(!dirty?Object.assign({},loc,cl.data):mergeData(loc,cl.data,(S._mt||0)>cl.t));
+    Object.assign(S,merged);IDB.last={};
+    await syncPush(cl.n);
+    if(JSON.stringify(syncPayload())!==before){toast('☁ Progreso de tu cuenta cargado');setTimeout(()=>location.reload(),700)}
+    else if(!auto)toast('☁ Sincronizado');
+  }catch(e){ACC.msg='⚠ No se pudo sincronizar: '+(e.code==='permission-denied'?'revisa las reglas de Firestore.':(e.message||e));console.warn(e)}
+  finally{ACC.busy=false;renderAcct()}
+}
+function acSched(){if(!ACC.user)return;clearTimeout(ACC.t);ACC.t=setTimeout(()=>syncPush().catch(()=>{}),20000)}
+document.addEventListener('visibilitychange',()=>{
+  if(!ACC.user)return;
+  if(document.hidden){if((S._mt||0)>(S._syncT||0)){clearTimeout(ACC.t);syncPush().catch(()=>{})}}
+  else if(Date.now()-ACC.chk>60000){ACC.chk=Date.now();syncNow(true)}
+});
+function renderAcct(){
+  const el=$('acct');if(!el)return;
+  const m=ACC.msg?'<p class="msg" style="margin:8px 0 0">'+esc(ACC.msg)+'</p>':'';
+  let h='<div class="sheet" style="margin-bottom:12px"><div class="sh">☁ Cuenta</div>';
+  if(!FB_CFG){
+    h+='<p class="msg">Las cuentas todavía no están activadas en esta app. Mientras tanto, tu progreso se guarda en este dispositivo y <b>las actualizaciones de la app no lo borran</b>. Para pasarlo a otro dispositivo usa ⚙ → Exportar copia.</p>'+(isOwner()?'<p class="msg">Dueño: falta pegar la configuración de Firebase en <code>FB_CFG</code>.</p>':'');
+  }else if(!ACC.user){
+    h+='<p class="msg" style="margin-top:0">Entra para guardar tu progreso en la nube y usarlo en el celular y en la PC.</p>'+
+      '<div class="row"><button class="on" onclick="acGoogle()">🟦 Continuar con Google</button></div>'+
+      '<div class="row"><input id="ac-em" type="email" class="grow" placeholder="Correo" autocomplete="email"><input id="ac-pw" type="password" class="grow" placeholder="Contraseña (mín. 6)" autocomplete="current-password"></div>'+
+      '<div class="row"><button onclick="acEmail(false)">Entrar</button><button onclick="acEmail(true)">Crear cuenta</button><button onclick="acReset()">Olvidé mi contraseña</button></div>';
+  }else{
+    const u=ACC.user,t=S._syncT?new Date(S._syncT).toLocaleString():'—';
+    h+='<div class="row"><span class="grow">'+(u.photoURL?'<img src="'+esc(u.photoURL)+'" alt="" style="width:26px;height:26px;border-radius:50%;vertical-align:middle;margin-right:6px">':'👤 ')+'<b>'+esc(u.displayName||u.email||'Tu cuenta')+'</b>'+(u.displayName&&u.email?' <span class="msg">'+esc(u.email)+'</span>':'')+'</span></div>'+
+      '<p class="msg">'+(ACC.busy?'⏳ Sincronizando…':'✔ Última sincronización: '+esc(t)+'. Se guarda solo mientras usas la app.')+'</p>'+
+      '<div class="row"><button class="on" onclick="syncNow(false)"'+(ACC.busy?' disabled':'')+'>☁ Sincronizar ahora</button><button onclick="acOut()">Cerrar sesión</button></div>';
+  }
+  el.innerHTML=h+m+'</div>';
+}
+idbReady.then(()=>{if(FB_CFG)setTimeout(()=>fbInit().catch(e=>console.warn('Firebase',e)),1200)});
+
 </script>
 </body>
 </html>
