@@ -1234,11 +1234,24 @@ html.light #al-wpill{background:#fff;color:#4c1d95}
 html.light input,html.light textarea,html.light select:not(.hlv){background:#fff;color:var(--t)}
 html.light .og-cta,html.light .hm-go{color:#fff}
 
+/* v38 */
+.lx-area{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
+.lx-area button{display:flex;align-items:center;gap:12px;text-align:left;padding:12px 14px;border-radius:16px;background:var(--p);border:1.5px solid var(--b2);color:var(--t)}
+.lx-area button b{display:block;font-size:1rem}.lx-area button small{display:block;color:var(--m);font-weight:500;font-size:.75rem;margin-top:2px}
+.lx-area button.on{background:linear-gradient(135deg,rgba(59,130,246,.22),rgba(139,92,246,.18));border-color:#3b82f6;color:var(--t);box-shadow:0 10px 26px -14px rgba(59,130,246,.9)}
+.lx-area button.on small{color:#bfdbfe}html.light .lx-area button.on small{color:#1e40af}
+.la-ic{font-size:1.7rem}
+@media(max-width:520px){.lx-area button small{display:none}.la-ic{font-size:1.3rem}}
+#st-savebar{position:sticky;bottom:calc(10px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;gap:12px;margin:18px 0 8px;padding:12px 14px;border-radius:16px;background:var(--p);border:1px solid var(--b2);box-shadow:0 12px 30px -12px rgba(0,0,0,.6)}
+#st-savebar .og-cta{width:auto;padding:10px 18px;margin:0}
+@media(max-width:700px){#st-savebar{bottom:calc(84px + env(safe-area-inset-bottom))}}
+html.tlx .wl,html.tlx .sn,html.tlx .lx-stem,html.tlx .lx-orig,html.tlx .ex-fix,html.tlx .gword,html.tlx .lx-ex,html.tlx .ex-text div{unicode-bidi:plaintext}
+html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
 </style>
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v37</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v38</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1359,7 +1372,7 @@ html.light .og-cta,html.light .hm-go{color:#fff}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v37</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v38</span></div>
  </div>
 </section>
 
@@ -1629,7 +1642,7 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;',
 function decode(s){const t=document.createElement('textarea');t.innerHTML=s;return t.value}
 const fmt=s=>{s=Math.max(0,Math.floor(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 function toSec(s){const p=s.replace(',','.').split(':').map(parseFloat);return p.length===3?p[0]*3600+p[1]*60+p[2]:p.length===2?p[0]*60+p[1]:p[0]}
-const clean=w=>window._tlx?String(w).toLowerCase().replace(/[’‘]/g,"'").replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu,''):w.toLowerCase().replace(/[’‘]/g,"'").replace(/^[^a-z0-9']+|[^a-z0-9']+$/g,'').replace(/^'+|'+$/g,'');
+const clean=w=>window._tlx?String(w).toLowerCase().replace(/[’‘]/g,"'").replace(/^[^\p{L}\p{M}\p{N}']+|[^\p{L}\p{M}\p{N}']+$/gu,''):w.toLowerCase().replace(/[’‘]/g,"'").replace(/^[^a-z0-9']+|[^a-z0-9']+$/g,'').replace(/^'+|'+$/g,'');
 const nw=w=>w.toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9']/g,'');
 function tfetch(url,ms=9000,opt={}){const c=new AbortController();const t=setTimeout(()=>c.abort(),ms);return fetch(url,{...opt,signal:c.signal}).finally(()=>clearTimeout(t))}
 async function okText(url,ms){const r=await tfetch(url,ms);if(!r.ok)throw new Error('http '+r.status);return r.text()}
@@ -2560,7 +2573,7 @@ function stopSpeech(){try{if(rec)rec.abort()}catch(e){}rec=null;try{if(mr&&mr.st
 function micToggle(){
   if(!SR){$('heard').textContent='Este navegador no tiene reconocimiento de voz (Brave lo desactiva). Usa "Grabar mi voz" o Chrome.';return}
   if(rec){rec.stop();return}
-  rec=new SR();rec.lang='en-US';rec.interimResults=true;let fin='';
+  rec=new SR();rec.lang=tlTTS();rec.interimResults=true;let fin='';
   $('micbtn').textContent='⏹ Escuchando...';
   rec.onresult=e=>{let t='';for(const r of e.results)t+=r[0].transcript+' ';fin=t.trim();$('heard').textContent='🗣 '+fin};
   rec.onerror=e=>{const h=$('heard');if(h)h.textContent='Micrófono: '+e.error+(e.error==='not-allowed'?' (da permiso al micrófono)':e.error==='network'||e.error==='service-not-allowed'?' (este navegador no tiene servicio de voz; usa Grabar mi voz)':'')};
@@ -2798,7 +2811,7 @@ async function gemRequest(model,bodyObj,ms,quiet){
     if(NAT()!=='es')bodyObj=natify(bodyObj);
     bodyObj=JSON.parse(JSON.stringify(bodyObj));const rule=' When you write English texts, stories, scripts, example sentences or word lists for the learner, use common, high-frequency English vocabulary (among the ~15,000 most frequent words) suitable for the level; avoid rare, archaic or obscure words.';
     if(bodyObj.systemInstruction&&bodyObj.systemInstruction.parts&&bodyObj.systemInstruction.parts[0])bodyObj.systemInstruction.parts[0].text+=rule;else bodyObj.systemInstruction={parts:[{text:rule.trim()}]};
-    bodyObj=tlPromptify(bodyObj);if(window._tlx){const L=TLS[TL()];bodyObj.systemInstruction.parts[0].text+=' IMPORTANT: the learner is studying '+L.en+', NOT English. Every text, example, task, model answer, question, option, word list, story, dialogue or transcript in the target language must be written in '+L.en+'. Everything addressed to the learner (instructions, explanations, feedback, tips, translations) must be in the learner\'s native language (code: '+NAT()+').'}
+    bodyObj=tlPromptify(bodyObj);if(window._tlx){const L=TLS[TL()];bodyObj.systemInstruction.parts[0].text+=' IMPORTANT: the learner is studying '+L.en+', NOT English. Every text, example, task, model answer, question, option, word list, story, dialogue or transcript in the target language must be written in '+L.en+'. Everything addressed to the learner (instructions, explanations, feedback, tips, translations) must be in the learner\'s native language (code: '+(TL()==='es'&&NAT()==='es'?'en':NAT())+'). In fields named ipa or pronunciation give the pronunciation'+(TL_ROMX.includes(TL())?' as a simple romanization':'')+'.'}
   }
   const body=JSON.stringify(bodyObj);
   const url='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent';
@@ -3196,7 +3209,7 @@ async function rdOwn(){
 }
 function wordify(p){if(TLCJK())return wordifyCJK(p);
   const sents=String(p).match(/[^.!?…]+[.!?…]*\s*/g)||[String(p)];
-  return sents.map(s=>'<span class="sn">'+s.split(/([\p{L}][\p{L}'’-]*)/u).map((t,i)=>i%2?((window._tlx?/^\p{L}/u:/^[A-Za-z][A-Za-z'’-]*$/).test(t)?'<span class="rw" data-k="'+esc(clean(t))+'">'+esc(t)+'</span>':esc(t)):esc(t)).join('')+'</span>').join('');
+  return sents.map(s=>'<span class="sn">'+s.split(/([\p{L}][\p{L}\p{M}'’-]*)/u).map((t,i)=>i%2?((window._tlx?/^\p{L}/u:/^[A-Za-z][A-Za-z'’-]*$/).test(t)?'<span class="rw" data-k="'+esc(clean(t))+'">'+esc(t)+'</span>':esc(t)):esc(t)).join('')+'</span>').join('');
 }
 function refreshSaved(){document.querySelectorAll('.rw').forEach(e=>e.classList.toggle('saved',!!S.vocab[e.dataset.k]))}
 document.addEventListener('click',e=>{
@@ -4251,7 +4264,7 @@ async function gSpeak(){
   const canRec=!!(hasG()&&window.MediaRecorder&&navigator.mediaDevices),useSR=SR&&!SRbroken&&!navigator.brave;
   if(useSR||!canRec){
     if(!SR||SRbroken){toast('Tu navegador no reconoce voz. Agrega tu clave de Gemini en ⚙ para evaluar tu pronunciación');return}
-    const r=new SR();G.rec=r;r.lang='en-US';r.maxAlternatives=5;r.interimResults=true;btn.classList.add('rec');btn.textContent='⏹';if(hint)hint.textContent='🎙 Escuchando... habla ahora';
+    const r=new SR();G.rec=r;r.lang=tlTTS();r.maxAlternatives=5;r.interimResults=true;btn.classList.add('rec');btn.textContent='⏹';if(hint)hint.textContent='🎙 Escuchando... habla ahora';
     let heard=[],live='';
     r.onresult=e=>{live='';heard=[];for(const res of e.results){live+=res[0].transcript+' ';if(res.isFinal)for(const alt of res)heard.push(alt.transcript)}setH('🗣 '+esc(live.trim()))};
     r.onerror=e=>{r._err=e.error;if(e.error==='not-allowed'||e.error==='service-not-allowed'&&!canRec){setH('<span class="err">Permite el uso del micrófono en tu navegador (icono 🔒 junto a la dirección).</span>');return}if(['network','service-not-allowed','audio-capture','language-not-supported'].includes(e.error)){SRbroken=true;r._switch=canRec;setH(canRec?'🎙 Tu navegador no reconoce voz: grabando para que la IA te escuche...':'<span class="err">Tu navegador no tiene reconocimiento de voz. Agrega tu clave de Gemini en ⚙.</span>')}else if(e.error!=='no-speech'&&e.error!=='aborted')setH('<span class="err">Micrófono: '+esc(e.error)+'</span>')};
@@ -4337,7 +4350,7 @@ function cExesFill(lv,u){const U=cUnits(lv)[u];if(!U||U.exesDone===NAT())return;
   Promise.all([trList(its.map(x=>x.ex)),NAT()==='es'?Promise.resolve(null):trList(its.map(x=>x.w))]).then(([a,b])=>{its.forEach((x,i)=>{if(a[i])x.exes=a[i];if(b&&b[i])x.es=b[i]});U.exesDone=NAT();save();if(S.course.view==='learn')cRenderLearn()}).catch(()=>{})}
 async function cLesson(lv,u){
   const U=cUnits(lv);
-  if(COURSE[lv]&&COURSE[lv][u]&&!(U[u]&&U[u].pre===2)){
+  if(!window._tlx&&COURSE[lv]&&COURSE[lv][u]&&!(U[u]&&U[u].pre===2)){
     U[u]={pre:2,intro:'Unidad '+(u+1)+': '+SYL[lv][u][2]+'. Escucha cada palabra (🔊), mira el ejemplo y guarda las que quieras repasar.',items:COURSE[lv][u].map(([w,es,ex,ipa])=>({w,es,ipa:ipa||'',ex,exes:'',type:/\s/.test(w.trim())?'phrase':'word',src:'c',lv,unit:u})),ts:Date.now()};save();
   }
   if(U[u]&&U[u].pre===2){cExesFill(lv,u);pkWarm(U[u].items.map(x=>x.w).concat(U[u].items.map(x=>x.ex)));return U[u]}
@@ -8516,6 +8529,147 @@ document.addEventListener('pointerdown',e=>{const b=e.target.closest('button,.qc
 document.addEventListener('animationend',e=>{if(e.animationName==='tapfx')e.target.classList.remove('tapfx')});
 thApply();tlApplyGram();tlHdr();setTimeout(tlPrefetch,6000);
 
+
+/* ===================== v38: 5 idiomas más (español, coreano, italiano, hindi, árabe) ===================== */
+Object.assign(TLS,{
+ es:{n:'Español',f:'🇪🇸',en:'Spanish',tts:'es-ES',g:'es',yt:'español',ex:'DELE/SIELE Spanish',use:'Más de 500 millones de hablantes en 20 países. Ideal si tu idioma nativo no es el español.'},
+ ko:{n:'Coreano',f:'🇰🇷',en:'Korean',tts:'ko-KR',g:'ko',yt:'한국어',ex:'TOPIK Korean',sc:{A1:'TOPIK 1',A2:'TOPIK 2',B1:'TOPIK 3',B2:'TOPIK 4',C1:'TOPIK 5',C2:'TOPIK 6'},use:'K-pop, K-dramas y tecnología. El alfabeto hangul se aprende en pocas horas.'},
+ it:{n:'Italiano',f:'🇮🇹',en:'Italian',tts:'it-IT',g:'it',yt:'italiano',ex:'CILS/CELI Italian',use:'Arte, música, gastronomía y diseño. Muy cercano al español: avanzas rápido.'},
+ hi:{n:'Hindi',f:'🇮🇳',en:'Hindi',tts:'hi-IN',g:'hi',yt:'हिंदी',ex:'Hindi proficiency',use:'Más de 600 millones de hablantes en India. Bollywood, cultura y negocios. Escritura devanagari.'},
+ ar:{n:'Árabe',f:'🇸🇦',en:'Modern Standard Arabic',tts:'ar-SA',g:'ar',yt:'العربية',ex:'Arabic proficiency (ALPT)',use:'Lengua oficial de 22 países. Se escribe de derecha a izquierda. Clave en diplomacia y comercio.'}});
+{const ORD=['en','zh','es','ko','fr','de','ja','it','pt','hi','ar'],tmp=Object.assign({},TLS);ORD.forEach(k=>delete TLS[k]);ORD.forEach(k=>{if(tmp[k])TLS[k]=tmp[k]})}
+Object.assign(TL_EXS,{es:'DELE',ko:'TOPIK',it:'CILS',hi:'Hindi',ar:'ALPT'});
+Object.assign(TL_TIPS,{es:['primero, sin embargo, por ejemplo','muy, bueno, cosa'],ko:['먼저, 하지만, 예를 들어','아주, 좋다, 것'],it:['prima, però, per esempio','molto, buono, cosa'],hi:['पहले, लेकिन, उदाहरण के लिए','बहुत, अच्छा, चीज़'],ar:['أولاً، لكن، مثلاً','جداً، جيد، شيء']});
+Object.assign(TL_BKQ,{es:['Cervantes','Galdós','Bécquer','Rubén Darío','cuentos','poesía'],ko:['Korean','한국','Kim Man-jung','folk tales'],it:['Dante','Collodi','Manzoni','Verga','Boccaccio','novelle'],hi:['Premchand','Hindi','Kabir','Tagore'],ar:['ألف ليلة وليلة','Arabic','Khalil Gibran','المتنبي']});
+Object.assign(LVQL,{es:['español para principiantes','canciones en español con letra','podcast en español fácil','series en español escenas'],ko:['한국어 초급','korean for beginners','kdrama korean lesson','한국어 팟캐스트'],it:['italiano per principianti','canzoni italiane testo','podcast italiano facile','film italiano scena'],hi:['hindi for beginners','हिंदी सीखें','bollywood songs lyrics','hindi podcast'],ar:['تعلم العربية للمبتدئين','arabic for beginners','arabic podcast','أغاني عربية مع الكلمات']});
+const FLAGX={
+ es:'<rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/>',
+ ko:'<rect width="30" height="20" fill="#fff"/><path d="M15 6a4 4 0 0 1 0 8a2 2 0 0 1 0-4a2 2 0 0 0 0-4z" fill="#003478"/><path d="M15 6a4 4 0 0 0 0 8a2 2 0 0 0 0-4a2 2 0 0 1 0-4z" fill="#CD2E3A"/><g stroke="#000" stroke-width="1"><path d="M5 4.5l2.5 3.5M6 3.8l2.5 3.5M25 4.5l-2.5 3.5M24 3.8l-2.5 3.5M5 15.5l2.5-3.5M6 16.2l2.5-3.5M25 15.5l-2.5-3.5M24 16.2l-2.5-3.5"/></g>',
+ it:'<rect width="10" height="20" fill="#009246"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#CE2B37"/>',
+ hi:'<rect width="30" height="6.67" fill="#FF9933"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#138808"/><circle cx="15" cy="10" r="2.6" fill="none" stroke="#000080" stroke-width=".7"/><circle cx="15" cy="10" r=".6" fill="#000080"/>',
+ ar:'<rect width="30" height="20" fill="#006C35"/><path d="M8 8.2h14M9 9.6c3 .8 9 .8 12 0" stroke="#fff" stroke-width=".9" fill="none"/><path d="M9 13.5h12" stroke="#fff" stroke-width="1.1"/>'};
+{const _tf=tlFlag;tlFlag=function(c,h){if(!FLAGX[c])return _tf(c,h);h=h||16;const w=Math.round(h*1.5),r=Math.max(2,Math.round(h/6))*30/w;return '<svg class="flag" width="'+w+'" height="'+h+'" viewBox="0 0 30 20" aria-hidden="true"><defs><clipPath id="fc'+c+h+'"><rect width="30" height="20" rx="'+r+'"/></clipPath></defs><g clip-path="url(#fc'+c+h+')">'+FLAGX[c]+'</g><rect width="30" height="20" rx="'+r+'" fill="none" stroke="rgba(0,0,0,.25)" stroke-width=".6"/></svg>'}}
+/* romanización: bibliotecas incluidas */
+tlLibs=function(){const c=TL(),ld=(k,src,glob)=>{if(TLLIB[k])return;TLLIB[k]='loading';const s=document.createElement('script');s.src=src;s.onload=()=>{TLLIB[k]=window[glob]||null;tlRubyRefresh()};s.onerror=()=>{TLLIB[k]=null};document.head.appendChild(s)};
+  ({zh:()=>ld('zh','lib/pinyin-pro.js','pinyinPro'),ja:()=>ld('ja','lib/wanakana.js','wanakana'),ko:()=>ld('ko','lib/hangul.js','KoRom'),hi:()=>ld('hi','lib/devanagari.js','DevRom'),ar:()=>ld('ar','lib/arabic.js','ArRom')}[c]||(()=>{}))();
+  document.documentElement.classList.toggle('tl-rtl',c==='ar')};
+{const _tr=tlRom;tlRom=function(w){try{const c=TL(),L=TLLIB[c];if(L&&L!=='loading'){if(c==='ko'&&L.convert&&/[가-힯]/.test(w))return L.convert(w);if(c==='hi'&&L.toLatin&&/[ऀ-ॿ]/.test(w))return L.toLatin(w);if(c==='ar'&&L.toLatin&&/[؀-ۿ]/.test(w))return L.toLatin(w)}}catch(e){}return _tr(w)}}
+const TL_ROMX=['ja','zh','ko','hi','ar'];
+{const _wh=tlWh;tlWh=function(){return {es:'spanish',ko:'korean',it:'italian',hi:'hindi',ar:'arabic'}[tlCode()]||_wh()}}
+
+/* clases de inicio escritas a mano */
+COURSES.es=[
+{id:'es_hola',lv:'A1',ic:'👋',t:'Saludos y el verbo SER',f:'yo soy · tú eres · él es · nosotros somos',why:'Presentarte y decir de dónde eres.',
+c:[['Saludos','hola · buenos días · buenas tardes · buenas noches · adiós',[['¡Hola! ¿Qué tal?','Hi! How are you?'],['Buenos días, señora.','Good morning, madam.']],'“¿Qué tal?” es informal; “¿Cómo está usted?” es formal.'],['SER: identidad y origen','yo soy · tú eres · él/ella/usted es · nosotros somos · ellos son',[['Soy de Corea.','I am from Korea.'],['Ella es profesora.','She is a teacher.']],'En español el sujeto se puede omitir: “Soy Ana”.']],
+e:[['Yo es estudiante.','Yo soy estudiante.','Con yo va soy.'],['Ella son médica.','Ella es médica.','Ella → es.']],k:['La h no se pronuncia: hola = “ola”.','La ñ suena como “ny”: España.'],
+r:[['Primer día','Hola, me llamo Kenji. Soy de Japón.','Hi, my name is Kenji. I am from Japan.']],
+q:[['mc','Nosotros ___ amigos.',['somos','son','es'],0,'Nosotros → somos.'],['mc','Tú ___ muy simpático.',['soy','eres','es'],1,'Tú → eres.'],['mc','“Good night” =',['Buenos días','Buenas noches','Buenas tardes'],1,'Buenas noches.'],['gap','Ellos ___ de México.',['son'],'Ellos → son.'],['gap','Yo ___ estudiante.',['soy'],'Yo → soy.'],['fix','Ella soy de Perú.','soy','es','Ella → es.'],['ord','Me llamo Ana y soy de Lima','My name is Ana and I am from Lima.']]},
+{id:'es_estar',lv:'A1',ic:'📍',t:'ESTAR y TENER',f:'estoy · tengo · hay',why:'Decir cómo estás, dónde estás y qué tienes.',
+c:[['ESTAR: estados y lugar','estoy · estás · está · estamos · están',[['Estoy cansado.','I am tired.'],['¿Dónde está el baño?','Where is the bathroom?']],'Ser = qué es algo; estar = cómo o dónde está.'],['TENER y HAY','tengo · tienes · tiene | hay = there is/are',[['Tengo veinte años.','I am twenty years old.'],['Hay un banco aquí.','There is a bank here.']],'La edad se dice con tener.']],
+e:[['Soy cansado.','Estoy cansado.','Estado temporal → estar.'],['Soy 20 años.','Tengo 20 años.','Edad → tener.']],k:['Tener hambre, tener sed, tener frío: se usan muchísimo.'],
+r:[['En la calle','Perdón, ¿hay una farmacia cerca?','Excuse me, is there a pharmacy nearby?']],
+q:[['mc','Yo ___ en casa.',['soy','estoy','tengo'],1,'Lugar → estar.'],['mc','Ella ___ dos hermanos.',['tiene','está','es'],0,'Tener.'],['mc','“There is a park” =',['Hay un parque','Es un parque','Está un parque'],0,'Hay.'],['gap','¿Cuántos años ___ tú? (tener)',['tienes'],'Tú → tienes.'],['gap','Nosotros ___ bien. (estar)',['estamos'],'Nosotros → estamos.'],['fix','Yo soy 30 años.','soy','tengo','Edad → tener.'],['ord','Mi casa está cerca del parque','My house is near the park.']]}];
+COURSES.ko=[
+{id:'ko_hangul',lv:'A1',ic:'한',t:'Hangul: vocales y consonantes básicas',f:'ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ · ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ',why:'El hangul es un alfabeto lógico: con 24 letras ya puedes leer coreano.',
+c:[['Vocales','ㅏ a · ㅓ eo · ㅗ o · ㅜ u · ㅡ eu · ㅣ i',[['아이','(ai) niño'],['오이','(oi) pepino']],'ㅇ al inicio de sílaba no suena: 아 = a.'],['Consonantes','ㄱ g/k · ㄴ n · ㄷ d/t · ㄹ r/l · ㅁ m · ㅂ b/p · ㅅ s',[['나무','(namu) árbol'],['바다','(bada) mar']],'Cada sílaba es un bloque: ㄴ+ㅏ = 나.']],
+e:[['ㅓ = o','ㅓ = eo (una o abierta)','No confundir ㅓ con ㅗ.']],k:['Aprende primero las vocales: son líneas con un trazo corto.','Lee en voz alta cada bloque.'],
+r:[['Restaurante','김치 주세요.','(gimchi juseyo) Kimchi, por favor.']],
+q:[['mc','¿Cómo se lee 나?',['na','ma','da'],0,'ㄴ+ㅏ.'],['mc','¿Cómo se lee ㅗ?',['eo','o','u'],1,'ㅗ = o.'],['mc','바다 significa…',['árbol','mar','niño'],1,'bada = mar.'],['gap','아이 se lee ___',['ai'],'ㅇ no suena al inicio.'],['gap','마 se lee ___',['ma'],'ㅁ+ㅏ.'],['ord','김치 주세요','Kimchi, por favor.']]},
+{id:'ko_intro',lv:'A1',ic:'🙇',t:'Saludos y presentarse',f:'안녕하세요 · 저는 ~입니다 · 감사합니다',why:'Las frases de cortesía que usarás desde el primer día.',
+c:[['Saludos','안녕하세요 (annyeonghaseyo) · 감사합니다 (gamsahamnida) · 안녕히 가세요 (annyeonghi gaseyo)',[['안녕하세요!','(annyeonghaseyo) ¡Hola!'],['감사합니다.','(gamsahamnida) Gracias.']],'안녕하세요 sirve a cualquier hora.'],['Presentarte','저는 ~입니다 / 이에요',[['저는 마리아입니다.','(jeoneun Maria-imnida) Soy María.'],['저는 페루 사람이에요.','(jeoneun Peru saramieyo) Soy peruana.']],'País + 사람 (saram) = persona de ese país.']],
+e:[['나는 마리아예요 (a un desconocido)','저는 마리아예요','Con desconocidos usa 저 (forma humilde).']],k:['만나서 반갑습니다 (mannaseo bangapseumnida) = encantado.'],
+r:[['Primer encuentro','안녕하세요. 저는 루이스입니다. 만나서 반갑습니다.','(annyeonghaseyo. jeoneun Luiseu-imnida. mannaseo bangapseumnida) Hola, soy Luis. Encantado.']],
+q:[['mc','“Gracias” =',['안녕하세요','감사합니다','저는'],1,'gamsahamnida.'],['mc','사람 significa…',['persona','país','nombre'],0,'saram = persona.'],['gap','저는 학생___. (soy)',['입니다','이에요','imnida','ieyo'],'~입니다 / 이에요.'],['gap','“Hola” = 안녕하___',['세요','seyo'],'안녕하세요.'],['ord','저는 멕시코 사람이에요','Soy mexicano.']]}];
+COURSES.it=[
+{id:'it_essere',lv:'A1',ic:'👋',t:'Saludos y el verbo ESSERE',f:'io sono · tu sei · lui è · noi siamo',why:'Presentarte y decir de dónde eres.',
+c:[['Saludos','Ciao · Buongiorno · Buonasera · Arrivederci · Grazie',[['Ciao, come stai?','Hola, ¿cómo estás?'],['Buongiorno, signora!','¡Buenos días, señora!']],'Ciao es informal; Buongiorno, formal.'],['ESSERE','io sono · tu sei · lui/lei è · noi siamo · voi siete · loro sono',[['Sono peruviano.','Soy peruano.'],['Lei è stanca.','Ella está cansada.']],'Essere es ser y también estar (en estados).']],
+e:[['Io è studente.','Io sono studente.','Io → sono.'],['Loro siamo amici.','Loro sono amici.','Loro → sono.']],k:['La c ante e/i suena “ch”: ciao = “chao”.'],
+r:[['Presentación','Ciao, mi chiamo Ana. Sono di Lima.','Hola, me llamo Ana. Soy de Lima.']],
+q:[['mc','Noi ___ amici.',['siamo','siete','sono'],0,'Noi → siamo.'],['mc','Tu ___ italiano?',['sei','è','sono'],0,'Tu → sei.'],['mc','“Gracias” =',['Prego','Grazie','Ciao'],1,'Grazie.'],['gap','Voi ___ di Roma?',['siete'],'Voi → siete.'],['gap','Io ___ stanco.',['sono'],'Io → sono.'],['fix','Lei sono medico.','sono','è','Lei → è.'],['ord','Mi chiamo Luca e sono di Milano','Me llamo Luca y soy de Milán.']]},
+{id:'it_art',lv:'A1',ic:'🅰️',t:'Artículos y género',f:'il · lo · la · l’ · i · gli · le · un · una',why:'El artículo cambia según la primera letra de la palabra.',
+c:[['Masculino','il libro · lo studente/zaino · l’amico · i libri · gli studenti',[['Il libro è nuovo.','El libro es nuevo.'],['Lo zaino è pesante.','La mochila es pesada.']],'Lo y gli van antes de s+consonante, z, gn, ps.'],['Femenino','la casa · l’amica · le case · una ragazza',[['La casa è grande.','La casa es grande.']],'Plural femenino: le.']],
+e:[['Il studente','Lo studente','s+consonante → lo.'],['I amici','Gli amici','Vocal → gli.']],k:['Un/uno/una funcionan igual: uno studente, un’amica.'],
+r:[['En el bar','Un caffè e una brioche, per favore.','Un café y un croissant, por favor.']],
+q:[['mc','___ zio (tío)',['Il','Lo','La'],1,'z → lo.'],['mc','___ amici',['I','Gli','Le'],1,'Vocal → gli.'],['gap','___ casa è bella.',['la'],'Femenino → la.'],['fix','Il studente è bravo.','Il','Lo','s+consonante → lo.'],['ord','Il gatto è sul divano','El gato está en el sofá.']]}];
+COURSES.hi=[
+{id:'hi_dev',lv:'A1',ic:'अ',t:'Devanagari: vocales y primeras consonantes',f:'अ आ इ ई उ ऊ · क ख ग न म',why:'Con el alfabeto devanagari lees hindi tal como se pronuncia.',
+c:[['Vocales','अ a · आ ā · इ i · ई ī · उ u · ऊ ū · ए e · ओ o',[['आम','(ām) mango'],['ऊपर','(ūpar) arriba']],'La raya superior (shirorekha) une las letras de una palabra.'],['Consonantes','क ka · ग ga · न na · म ma · र ra · स sa',[['नमक','(namak) sal'],['कमरा','(kamrā) cuarto']],'Cada consonante lleva una “a” incluida: क = ka.']],
+e:[['क = k','क = ka','La a está incluida.']],k:['Los signos de vocal (matras) se pegan a la consonante: का = kā.'],
+r:[['Saludo','नमस्ते!','(namaste) ¡Hola!']],
+q:[['mc','¿Cómo se lee म?',['ma','na','ka'],0,'म = ma.'],['mc','आम significa…',['agua','mango','sal'],1,'ām = mango.'],['gap','नमक se lee ___',['namak'],'na-ma-k.'],['gap','क se lee ___',['ka'],'Incluye la a.'],['ord','आप कैसे हैं','¿Cómo está usted?']]},
+{id:'hi_intro',lv:'A1',ic:'🙏',t:'Saludos y el verbo होना (ser)',f:'मैं हूँ · आप हैं · वह है',why:'Presentarte y decir de dónde eres.',
+c:[['Saludos','नमस्ते (namaste) · धन्यवाद (dhanyavād) · फिर मिलेंगे (phir milenge)',[['नमस्ते, आप कैसे हैं?','(namaste, āp kaise haiṃ) Hola, ¿cómo está?'],['मैं ठीक हूँ।','(maiṃ ṭhīk hūṃ) Estoy bien.']],'आप (āp) es el “usted” respetuoso.'],['होना: ser/estar','मैं हूँ · तुम हो · आप हैं · वह है · हम हैं',[['मैं पेरू से हूँ।','(maiṃ Perū se hūṃ) Soy de Perú.'],['वह डॉक्टर है।','(vah ḍŏkṭar hai) Él/ella es doctor.']],'El verbo va al FINAL de la frase.']],
+e:[['मैं है','मैं हूँ','Con मैं va हूँ.']],k:['El orden es sujeto–objeto–verbo: मैं चाय पीता हूँ (yo té bebo).'],
+r:[['Presentación','मेरा नाम आना है।','(merā nām Ānā hai) Me llamo Ana.']],
+q:[['mc','मैं ठीक ___।',['हूँ','है','हैं'],0,'मैं → हूँ.'],['mc','“Gracias” =',['नमस्ते','धन्यवाद','ठीक'],1,'dhanyavād.'],['gap','आप कैसे ___? (son/está)',['हैं','haiṃ','hain'],'आप → हैं.'],['fix','मैं डॉक्टर है।','है','हूँ','मैं → हूँ.'],['ord','मेरा नाम राहुल है','Me llamo Rahul.']]}];
+COURSES.ar=[
+{id:'ar_abc',lv:'A1',ic:'ا',t:'Alfabeto árabe: primeras letras',f:'ا ب ت ث · ن م ل',why:'El árabe se escribe de derecha a izquierda y las letras se unen entre sí.',
+c:[['Primeras letras','ا ā · ب b · ت t · ث th · ن n · م m · ل l',[['باب','(bāb) puerta'],['بنت','(bint) niña']],'La mayoría de letras cambian un poco de forma al unirse.'],['Vocales cortas','ـَ a · ـُ u · ـِ i (fatha, damma, kasra)',[['كَتَبَ','(kataba) escribió'],['مِن','(min) de/desde']],'En textos normales las vocales cortas no se escriben.']],
+e:[['Leer de izquierda a derecha','Leer de derecha a izquierda','Empieza siempre por la derecha.']],k:['ب, ت y ث tienen la misma forma: solo cambian los puntos.'],
+r:[['Saludo','السلام عليكم','(as-salāmu ʿalaykum) La paz sea con ustedes (hola).']],
+q:[['mc','¿Qué letra es b?',['ب','ت','ن'],0,'ب = b (un punto abajo).'],['mc','باب significa…',['niña','puerta','casa'],1,'bāb = puerta.'],['mc','El árabe se lee…',['de izquierda a derecha','de derecha a izquierda'],1,'De derecha a izquierda.'],['gap','بنت se lee ___',['bint'],'b-i-n-t.'],['ord','أنا من بيرو','Soy de Perú.']]},
+{id:'ar_intro',lv:'A1',ic:'🤝',t:'Saludos y presentarse',f:'مرحبا · أنا … · شكراً',why:'Las frases que usarás desde el primer día.',
+c:[['Saludos','مرحبا (marḥaban) · السلام عليكم · شكراً (shukran) · مع السلامة (maʿa s-salāma)',[['مرحبا! كيف حالك؟','(marḥaban! kayfa ḥāluk?) ¡Hola! ¿Cómo estás?'],['شكراً جزيلاً.','(shukran jazīlan) Muchas gracias.']],'A السلام عليكم se responde وعليكم السلام.'],['Presentarte','أنا … (anā …) — sin verbo “ser”',[['أنا ماريا.','(anā Māriyā) Soy María.'],['أنا من المكسيك.','(anā min al-Maksīk) Soy de México.']],'En presente no hay verbo “ser”: “yo María”.']],
+e:[['أنا هو طالب','أنا طالب','No se usa verbo “ser” en presente.']],k:['اسمي … (ismī) = me llamo …'],
+r:[['Presentación','اسمي أحمد، أنا من مصر.','(ismī Aḥmad, anā min Miṣr) Me llamo Ahmed, soy de Egipto.']],
+q:[['mc','“Gracias” =',['مرحبا','شكراً','أنا'],1,'shukran.'],['mc','اسمي significa…',['me llamo','soy de','gracias'],0,'ismī = mi nombre.'],['gap','___ من بيرو. (yo)',['أنا','ana','anā'],'أنا = yo.'],['ord','اسمي سارة','Me llamo Sara.']]}];
+
+/* temario: gramática propia de cada idioma + temas comunes */
+const TL_GEN={A1:[['🗓️','Días, meses y fechas','Vocabulario y frases clave'],['🔢','Números, precios y la hora','Vocabulario y frases clave'],['👨‍👩‍👧','La familia y los posesivos','Vocabulario y frases clave'],['🍽️','Comida y restaurante','Vocabulario y frases clave'],['🏠','La casa y preposiciones de lugar','Vocabulario y frases clave'],['⏰','Rutina diaria','Vocabulario y frases clave'],['🧭','Pedir direcciones','Vocabulario y frases clave']],
+ A2:[['🛍️','De compras: ropa y precios','Vocabulario y frases clave'],['🌦️','El clima y las estaciones','Vocabulario y frases clave'],['✈️','Viajes, hotel y transporte','Vocabulario y frases clave'],['🩺','Salud y el cuerpo','Vocabulario y frases clave'],['🔗','Conectores básicos','Vocabulario y frases clave'],['🎉','Invitaciones y planes','Vocabulario y frases clave'],['📞','Llamadas y mensajes','Vocabulario y frases clave']],
+ B1:[['💼','Trabajo y entrevistas','Vocabulario y frases clave'],['🗣️','Opinar y debatir','Vocabulario y frases clave'],['🎭','Expresiones coloquiales','Vocabulario y frases clave'],['📰','Leer noticias','Vocabulario y frases clave']],
+ B2:[['✍️','Escribir un texto argumentativo','Estructura y conectores'],['💡','Expresiones idiomáticas','Vocabulario y frases clave'],['🎙️','Registro formal e informal','Vocabulario y frases clave']],
+ C1:[['📚','Estilo académico','Estructuras formales'],['🎨','Matices y atenuación','Estructuras formales'],['🗞️','Lenguaje periodístico','Vocabulario y frases clave'],['🖋️','Cohesión en textos largos','Conectores avanzados']]};
+const TL_SPEC={
+es:{A1:[['🔁','Presente regular: -ar, -er, -ir','hablo · como · vivo'],['🌀','Irregulares: tener, ir, hacer, poder','tengo · voy · hago · puedo'],['❤️','GUSTAR y verbos similares','me gusta · me encantan · me duele'],['🎨','Adjetivos y concordancia','bonito/bonita · bonitos'],['❓','Preguntas: qué, dónde, cuándo, quién','¿Dónde vives?'],['🪞','Verbos reflexivos','me levanto · se ducha']],
+ A2:[['🧩','Pretérito perfecto','he comido · has visto'],['⏪','Pretérito indefinido','comí · fui · tuve'],['🔁','Imperfecto','comía · era · iba'],['⏩','IR A + infinitivo','voy a estudiar'],['👉','Pronombres de objeto','lo · la · le · se lo'],['📏','Comparativos y superlativos','más… que · el mejor']],
+ B1:[['⚖️','Indefinido vs. imperfecto','Estaba durmiendo cuando sonó'],['🔮','Futuro simple y condicional','hablaré · hablaría'],['🙏','Imperativo','¡Habla! · ¡No hables!'],['💭','Presente de subjuntivo','Quiero que vengas'],['↔️','POR y PARA','por la mañana · para ti'],['🔗','Pronombres relativos','que · quien · donde · lo que'],['💬','Estilo indirecto','Dijo que estaba cansado'],['📍','SER y ESTAR avanzado','es listo / está listo']],
+ B2:[['🎯','Imperfecto de subjuntivo y condicionales','Si tuviera tiempo, viajaría'],['🔄','Voz pasiva y SE impersonal','fue construido · se vende'],['🧱','Perífrasis verbales','acabar de · volver a · llevar + gerundio'],['🔗','Conectores avanzados','aunque · sin embargo · a medida que'],['🌀','Subjuntivo en oraciones de relativo','Busco a alguien que sepa…'],['🌎','Variantes: España y Latinoamérica','vosotros/ustedes · coche/carro'],['🧠','Pluscuamperfecto de subjuntivo','Si hubiera sabido…']],
+ C1:[['🧠','Subjuntivo avanzado y concordancia','No creo que lo haya hecho'],['🧭','Marcadores del discurso','no obstante · en definitiva'],['🎓','Registro académico','cabe destacar · cabe señalar']]},
+ko:{A1:[['가','Hangul: sílabas y batchim','가 · 각 · 한 · 밥'],['🏷️','Partículas de tema y sujeto','은/는 · 이/가'],['🧩','이에요/예요 y 아니에요','학생이에요 · 의사가 아니에요'],['🔢','Números sino-coreanos y nativos','일 이 삼 · 하나 둘 셋'],['📍','Aquí, ahí y dónde','여기 · 거기 · 어디예요?'],['🛒','Pedir y comprar: 주세요','이거 주세요 · 얼마예요?']],
+ A2:[['🔁','Presente cortés -아요/어요','가요 · 먹어요 · 해요'],['🎯','Partículas 을/를, 에, 에서','학교에 가요 · 집에서 먹어요'],['⏪','Pasado -았어요/었어요','갔어요 · 먹었어요'],['⏩','Futuro -(으)ㄹ 거예요','갈 거예요'],['🚫','Negación 안 y -지 않아요','안 가요 · 가지 않아요'],['💭','Querer: -고 싶어요','먹고 싶어요']],
+ B1:[['🙇','Honoríficos -(으)시-','가세요 · 드세요 · 계세요'],['🔗','Conectores -고, -아서/어서, -지만','비가 와서 · 좋지만'],['💪','Poder: -(으)ㄹ 수 있어요','할 수 있어요'],['🔀','Condicional -(으)면','시간이 있으면'],['💬','Estilo informal (반말)','먹어 · 가 · 뭐 해?'],['🔗','Modificadores -는/-(으)ㄴ/-(으)ㄹ','먹는 사람 · 먹은 음식'],['🎯','Intención -(으)려고 하다','공부하려고 해요'],['🤝','Sugerir -(으)ㅂ시다 · -(으)ㄹ까요?','갈까요? · 갑시다']],
+ B2:[['💬','Discurso indirecto -다고 하다','간다고 했어요'],['🔄','Pasiva y causativa','보이다 · 먹이다 · 열리다'],['🌀','-는데 y -더라고요','비가 오는데 · 맛있더라고요'],['🤔','Suposición -(으)ㄹ 것 같다','비가 올 것 같아요'],['💡','-거든요 y -잖아요','바쁘거든요 · 알잖아요'],['✍️','Escritura formal -다/-ㄴ다','한국은 아름답다'],['🀄','Hanja básico','學 학 · 生 생 · 人 인']],
+ C1:[['🧠','Gramática TOPIK II avanzada','-는 바람에 · -(으)ㄹ수록'],['📚','Nominalización -기 / -(으)ㅁ','공부하기 · 만남'],['🐉','Refranes y 사자성어','일석이조 · 금강산도 식후경']]},
+it:{A1:[['🙋','Pronombres y tu/Lei','io · tu · lui · lei · Lei · noi'],['🔁','Presente -are, -ere, -ire','parlo · prendo · dormo'],['🤝','AVERE y expresiones con avere','ho fame · ho 20 anni'],['❓','Preguntas: chi, che cosa, dove, quando','Dove abiti?'],['🎨','Adjetivos y concordancia','bello/bella · belli/belle'],['❤️','PIACERE','mi piace · mi piacciono']],
+ A2:[['⏪','Passato prossimo con avere y essere','ho mangiato · sono andato'],['📍','Preposiciones articuladas','del · nel · sul · dal · al'],['🪞','Verbos reflexivos','mi alzo · si veste'],['🔁','Imperfetto','parlavo · ero · facevo'],['👉','Pronombres directos e indirectos','lo · la · gli · le'],['📏','Comparativos y superlativos','più… di · il migliore']],
+ B1:[['🔮','Futuro semplice','parlerò · andrò'],['💭','Condizionale presente','vorrei · potrei'],['🙏','Imperativo','Parla! · Non parlare!'],['🌀','Congiuntivo presente','Penso che sia vero'],['📍','Pronombres CI y NE','ci vado · ne voglio due'],['🔗','Pronombres relativos','che · cui · il quale'],['⏳','Trapassato prossimo','avevo finito'],['💬','Discurso indirecto','Ha detto che era stanco']],
+ B2:[['🎯','Congiuntivo imperfetto y periodo ipotetico','Se avessi tempo, viaggerei'],['🔄','Forma passiva y si passivante','è stato costruito · si vende'],['⏱️','Gerundio y participio','camminando · finito il lavoro'],['🧩','Pronombres combinados','glielo · me ne · te la'],['🔗','Conectores avanzados','benché · tuttavia · man mano che'],['⚠️','Falsos amigos con el español','burro · caldo · salire'],['🇮🇹','Italiano regional','Nord e Sud · dialetti']],
+ C1:[['📖','Passato remoto (lectura literaria)','fu · andò · dissero'],['🧠','Congiuntivo trapassato','Se avessi saputo…'],['📚','Nominalización y estilo formal','la realizzazione di']]},
+hi:{A1:[['का','Devanagari: matras y conjuntos','का कि की · क्ष त्र ज्ञ'],['👤','Pronombres y respeto','मैं · तुम · आप · वह · हम'],['⚧','Género de los sustantivos','लड़का · लड़की · कमरा'],['📍','Posposiciones का/की/के, में, पर','मेरा घर · घर में'],['❓','Preguntas: क्या, कहाँ, कब, कौन','आप कहाँ रहते हैं?'],['🎨','Adjetivos que cambian (-ā/-ī/-e)','अच्छा · अच्छी · अच्छे']],
+ A2:[['🔁','Presente habitual','मैं खाता हूँ · वह पढ़ती है'],['🏃','Presente continuo','मैं खा रहा हूँ'],['⏪','Pasado de होना','था · थी · थे'],['⏩','Futuro','करूँगा · करेगी · करेंगे'],['🙏','Imperativo cortés','कीजिए · करो · कर'],['💪','Querer y poder','चाहना · सकना']],
+ B1:[['⏪','Pasado perfectivo y ने','मैंने खाना खाया'],['🧩','Verbos compuestos','कर लेना · खा जाना · दे देना'],['💭','Subjuntivo','मैं जाऊँ? · शायद वह आए'],['🔀','Condicionales','अगर … तो …'],['🔗','Relativos: जो … वह','जो आया, वह मेरा भाई है'],['📌','Obligación','मुझे जाना है · जाना पड़ता है'],['⏱️','Participios','करते हुए · बैठे-बैठे'],['📏','Comparativos','से ज़्यादा · सबसे अच्छा']],
+ B2:[['🔄','Voz pasiva','किया जाता है'],['👉','Causativos','करवाना · पढ़ाना'],['🔗','Conectores avanzados','हालाँकि · इसलिए · बल्कि'],['🗣️','Hindi formal vs. coloquial','शुद्ध हिंदी · हिंदुस्तानी'],['📜','Vocabulario persa y urdu','ज़िंदगी · दोस्त · शुक्रिया'],['💡','Modismos (मुहावरे)','नाक में दम करना'],['🎙️','Registro formal','कृपया · आदरणीय']],
+ C1:[['📰','Hindi periodístico y literario','समाचार · साहित्य'],['📚','Estilo académico (tatsama)','अध्ययन · विश्लेषण'],['🖋️','Cohesión avanzada','अतः · फलस्वरूप']]},
+ar:{A1:[['ـَ','Vocales cortas y largas','حركات · ا و ي'],['👤','Pronombres personales','أنا · أنتَ · أنتِ · هو · هي'],['☀️','El artículo ال y las letras solares','الكتاب · الشمس'],['🧩','La frase nominal (sin verbo ser)','البيت كبير'],['❓','Preguntas: ما، أين، متى، من','أين تسكن؟'],['🔤','Letras: formas inicial, media y final','ع عـ ـعـ ـع']],
+ A2:[['⚧','Género y plural','كتاب/كتب · معلم/معلمة'],['🔁','El presente (المضارع)','يكتب · تكتب · أكتب'],['⏪','El pasado (الماضي)','كتب · كتبت · كتبنا'],['🧷','Posesivos sufijos','كتابي · كتابك · كتابه'],['🔢','Números y concordancia','ثلاثة كتب · خمس سيارات'],['🚫','Negación','لا · ما · ليس']],
+ B1:[['⏩','El futuro (سـ / سوف)','سأكتب · سوف نذهب'],['🔗','La idafa','باب البيت · مدينة القاهرة'],['🎨','Adjetivos y concordancia','بيت كبير · سيارة كبيرة'],['🌱','Raíces y patrones','ك ت ب → كاتب · مكتب · مكتبة'],['🔗','Oraciones relativas','الذي · التي · الذين'],['🙏','Imperativo','اكتب! · اذهبي!'],['🧩','Formas verbales II–IV','درّس · سافر · أرسل'],['🗺️','Árabe estándar vs. dialectos','فصحى · عامية']],
+ B2:[['🌀','Subjuntivo y yusivo','أن يكتب · لم يكتب · لن يكتب'],['🔄','La voz pasiva','كُتِب · يُكتَب'],['📛','El masdar (nombre verbal)','كتابة · دراسة · سفر'],['🧩','Formas verbales V–X','تعلّم · اجتمع · استخدم'],['🔗','Conectores','لكن · لذلك · بالرغم من'],['📺','Árabe de los medios','أفادت · صرّح · وفقاً لـ'],['💡','Expresiones idiomáticas','على قدم وساق']],
+ C1:[['🧠','Análisis gramatical (إعراب)','مرفوع · منصوب · مجرور'],['🎨','Retórica y estilo formal','إنّ · قد · لقد'],['📜','Lenguaje literario y clásico','شعر · نثر']]}};
+['es','ko','it','hi','ar'].forEach(c=>{TL_OUT[c]=[];['A1','A2','B1','B2','C1'].forEach(lv=>{(TL_SPEC[c][lv]||[]).forEach(x=>TL_OUT[c].push([lv,x[0],x[1],x[2]]));(TL_GEN[lv]||[]).forEach(x=>TL_OUT[c].push([lv,x[0],x[1],x[2]]))})});
+
+/* ---------- Aprender: Gramática | Vocabulario ---------- */
+function lxAreaHtml(){const g=lxS(),a=g.area||'gram',nG=GRAM.length,lv=cLv(),nV=Object.keys(cDone(lv)).length;
+  return '<div class="lx-area"><button class="'+(a==='gram'?'on':'')+'" onclick="lxArea(\'gram\')"><span class="la-ic">📘</span><span><b>Gramática</b><small>'+nG+' clases · reglas, práctica y examen</small></span></button><button class="'+(a==='voc'?'on':'')+'" onclick="lxArea(\'voc\')"><span class="la-ic">📗</span><span><b>Vocabulario</b><small>12 unidades por nivel · '+lv+': '+nV+'/12</small></span></button></div>'}
+function lxArea(a){const g=lxS();g.area=a;LX=null;if(a==='voc'){S.course.view='map';S.course.lv=S.course.lv||S.level;if(G&&G.host==='course'){try{gStopAudio()}catch(e){}G=null}}save();renderLearn();window.scrollTo({top:0})}
+{const _rl=renderLearn;renderLearn=function(){const g=lxS(),nav=$('lnav');
+  if(g.area==='voc'&&!LX){if(nav){nav.innerHTML=lxAreaHtml();nav.classList.remove('hide')}return renderCourse()}
+  const r=_rl();if(nav&&!LX&&!nav.querySelector('.lx-area'))nav.insertAdjacentHTML('afterbegin',lxAreaHtml());return r}}
+/* el curso de vocabulario usa la IA en idiomas distintos del inglés */
+{const _rc=renderCourse;renderCourse=function(){const r=_rc();if(window._tlx){const f=document.querySelector('#learn .fine');if(f)f.textContent='✨ En '+TLS[TL()].n.toLowerCase()+' cada unidad se prepara con IA la primera vez que la abres y queda guardada (también sin conexión). Tu progreso se guarda solo.'}
+  const nav=$('lnav');if(nav&&lxS().area==='voc'&&!nav.querySelector('.lx-area')){nav.innerHTML=lxAreaHtml();nav.classList.remove('hide')}return r}}
+
+/* ---------- Ajustes: botón “Guardar cambios” ---------- */
+async function stSaveAll(btn){if(btn){btn.disabled=true;btn.textContent='Guardando…'}
+  try{await persistNow(true)}catch(e){}let cloud=false;try{if(typeof ACC!=='undefined'&&ACC.user&&typeof syncPush==='function'){await syncPush();cloud=true}}catch(e){}
+  if(btn){btn.disabled=false;btn.textContent='✓ Guardado';setTimeout(()=>{btn.textContent='💾 Guardar cambios'},1800)}
+  toast(cloud?'✓ Cambios guardados en este dispositivo y en tu cuenta':'✓ Cambios guardados en este dispositivo');try{sfx('ok')}catch(e){}}
+(function(){const w=document.querySelector('#v-settings .setwrap');if(!w||$('st-savebar'))return;const d=document.createElement('div');d.id='st-savebar';d.innerHTML='<span class="msg grow">Todo se guarda solo, pero puedes confirmarlo aquí.</span><button class="og-cta" onclick="stSaveAll(this)">💾 Guardar cambios</button>';w.appendChild(d)})();
+
+/* ---------- español como idioma de estudio ---------- */
+{const _sw=tlSwitch;tlSwitch=function(code,quiet){_sw(code,quiet);if(code==='es'&&NAT()==='es')setTimeout(()=>toast('ℹ️ Para estudiar español, elige en Ajustes → “Idioma de las traducciones” tu idioma nativo (por ejemplo, English o Português).'),900)}}
+
+tlInit();tlApplyGram();tlHdr();tlLibs();
 </script>
 </body>
 </html>
