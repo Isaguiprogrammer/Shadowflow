@@ -94,7 +94,25 @@ pre{background:var(--bg);padding:8px;border-radius:8px;overflow:auto;font-size:.
 .ef{border-left:3px solid var(--r);padding:6px 10px;margin:6px 0;background:#080808;border-radius:6px}
 .ef.flash{background:#f8717140}
 .tf{border:1px solid var(--b);border-radius:8px;padding:8px;margin:6px 0;background:#080808}
-#w-text{height:300px;font-family:system-ui,sans-serif;font-size:1rem;line-height:1.6}
+#w-text{height:340px;font-family:system-ui,sans-serif;font-size:1.02rem;line-height:1.7;padding:14px 16px}
+.wrhead{margin-bottom:12px;padding:16px 18px}
+.wrtop{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}.wrtop>div:first-child{flex:1;min-width:200px}
+.wrttl{font-size:1.25rem;font-weight:800}
+.wrai{font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid var(--b)}
+.wrai.on{color:#4ade80;border-color:#14532d;background:#052e16}.wrai.off{color:#fbbf24;border-color:#713f12;background:#1c1405}
+.wrgrid{display:grid;grid-template-columns:2fr 1fr 1.4fr;gap:12px}
+@media(max-width:800px){.wrgrid{grid-template-columns:1fr}}
+.wrf{display:flex;flex-direction:column;gap:4px;min-width:0}.wrf select{width:100%}
+.wrl{font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--m)}
+.wrseg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.wrseg button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;font-size:.82rem}
+.wrseg button i{font-style:normal;font-size:1.25rem}
+.wract{margin-top:12px}.big2{padding:10px 20px;font-size:.95rem}
+.wrempty{text-align:center;padding:26px 14px;border:1px dashed var(--b);border-radius:16px;margin-bottom:12px}
+.wrempty .ic{font-size:2rem}
+.wrtips{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:12px;text-align:left}
+.wrtips div{background:rgba(255,255,255,.03);border:1px solid var(--b);border-radius:12px;padding:8px 10px;font-size:.82rem}
+.wrnote{font-size:.8rem;color:#fbbf24;background:#1c1405;border:1px solid #713f12;border-radius:10px;padding:6px 10px;margin:8px 0}
 #r-text p{margin:0 0 12px;line-height:1.8;font-size:1.15rem}
 .rw{cursor:pointer}.rw:hover{text-decoration:underline}.rw.saved{background:#4ade8033;border-bottom:1px solid var(--g);border-radius:3px}
 .qcard{background:var(--p);border:1px solid var(--b);border-radius:10px;padding:10px;margin:10px 0}
@@ -734,29 +752,35 @@ button{transition:transform .12s,background .2s,box-shadow .2s}button:active{tra
 </section>
 
 <section id="v-writing" class="hide">
-  <div class="row">
-    <select id="w-level" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
-    <select id="w-len" title="Extensión del boceto modelo" onchange="S.wr.len=this.value;save();wrCount()"></select>
-    <select id="w-type"><option>Essay</option><option>Email</option><option>Review</option><option>Story</option></select>
-    <button onclick="wrPick()">🎲 3 al azar</button>
-    <button onclick="pkOpen('wr')">🔎 Elegir mis palabras</button>
-    <button class="on" onclick="wrGuide()">✨ Generar guía + boceto</button>
-    <button id="w-sbtn" onclick="wrToggleSample()">👁 Ocultar boceto</button>
-    <button id="w-hbtn" onclick="wrHistToggle()">📜 Historial (<span id="w-hn">0</span>)</button>
+  <div class="sheet wrhead">
+    <div class="wrtop">
+      <div><div class="wrttl">✍️ Writing</div><div class="msg" style="margin:2px 0 0">Elige el tipo de texto, crea una tarea, escribe y pulsa Revisar.</div></div>
+      <span id="w-ai" class="wrai"></span>
+      <button id="w-hbtn" onclick="wrHistToggle()">📜 Historial (<span id="w-hn">0</span>)</button>
+    </div>
+    <div class="wrgrid">
+      <div class="wrf"><span class="wrl">1 · Tipo de texto</span><div id="w-types" class="wrseg"></div>
+        <select id="w-type" class="hide"><option>Essay</option><option>Email</option><option>Review</option><option>Story</option></select></div>
+      <div class="wrf"><span class="wrl">2 · Nivel</span><select id="w-level" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select></div>
+      <div class="wrf"><span class="wrl">3 · Extensión</span><select id="w-len" title="Extensión del boceto modelo" onchange="S.wr.len=this.value;save();wrCount();renderWrGuide()"></select></div>
+    </div>
+    <div class="wrf" style="margin-top:10px"><span class="wrl">4 · Palabras que quieres usar (opcional)</span>
+      <div class="row" style="margin:4px 0 0"><button onclick="wrPick()">🎲 3 al azar</button><button onclick="pkOpen('wr')">🔎 Elegir mis palabras</button><div id="w-words" class="row grow" style="margin:0"></div></div>
+    </div>
+    <div id="wr-pick" class="hide sheet" style="margin:10px 0 0"></div>
+    <div class="row wract"><button class="on big2" onclick="wrGuide()">✨ Crear tarea</button><button id="w-sbtn" onclick="wrToggleSample()">👁 Ocultar boceto</button></div>
   </div>
   <div id="w-hist" class="sheet hide" style="margin-bottom:10px"></div>
-  <div id="w-words" class="row"></div>
-  <div id="wr-pick" class="hide sheet" style="margin-bottom:10px"></div>
   <div id="w-guide"></div>
   <div class="sheets">
     <div class="sheet">
-      <div class="sh">Your essay</div>
+      <div class="sh" id="w-tlabel">Tu texto</div>
       <textarea id="w-text" placeholder="Write your text here... (deja una línea en blanco entre párrafos)" autocapitalize="sentences"></textarea>
       <div id="w-view" class="annot hide"></div>
-      <div class="row" style="margin-top:8px"><span id="w-count" class="msg"></span><span class="grow"></span><button id="w-edit" class="hide" onclick="wrEdit()">✏ Editar</button><button class="on" onclick="wrCheck()">✔ Check</button></div>
+      <div class="row" style="margin-top:8px"><span id="w-count" class="msg"></span><span class="grow"></span><button id="w-edit" class="hide" onclick="wrEdit()">✏ Editar</button><button class="on" onclick="wrCheck()">✔ Revisar</button></div>
       <div id="w-legend" class="msg hide"><span class="hr">rojo</span> errores · <span class="hy">amarillo</span> repetidas/básicas · <span class="hb">azul</span> buenos conectores</div>
     </div>
-    <div class="sheet"><div class="sh">Analysis</div><div id="w-analysis"><p class="msg">Escribe tu texto y pulsa Check.</p></div></div>
+    <div class="sheet"><div class="sh">Corrección</div><div id="w-analysis"><p class="msg">Escribe tu texto y pulsa Revisar.</p></div></div>
   </div>
 </section>
 
@@ -2073,7 +2097,7 @@ async function aiJSON(system,user,maxTok,ms){
   try{return parseLoose(t)}catch(e){throw new Error('Gemini devolvió un formato inválido. Pulsa de nuevo.')}
 }
 function aiErr(el,e){
-  el.innerHTML=e.message==='NOKEY'?'<span class="err">Agrega tu API Key de Google Gemini en ⚙ para usar esta función.</span> <button onclick="show(\'settings\')">Ir a ⚙</button>':'<span class="err">'+esc(e.message)+'</span>';
+  el.innerHTML=e.message==='NOKEY'?'<span class="err">La IA todavía no está conectada'+(isOwner()?': agrega la clave de Gemini en ⚙.':'.')+'</span>'+(isOwner()?' <button onclick="show(\'settings\')">Ir a ⚙</button>':''):'<span class="err">'+esc(e.message)+'</span>';
 }
 const reEsc=t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 
@@ -2137,8 +2161,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.class
 function wrToggleSample(){S.wr.showSample=!S.wr.showSample;save();renderWrGuide()}
 async function wrGuide(){
   wrRead();
-  if(!S.wr.words.length&&Object.keys(S.vocab).length)wrPick();
-  const box=$('w-guide');box.innerHTML='<p class="msg">⏳ Generando guía y boceto...</p>';
+  const box=$('w-guide');
+  if(!hasG()){wrLocalTask();return}
+  box.innerHTML='<div class="sheet" style="margin-bottom:12px"><p class="msg">⏳ Creando la tarea y el boceto modelo...</p></div>';
   const lv=S.wr.level,ty=S.wr.type,[lo,hi]=WR_RANGE[lv],sl={A1:'35-45',A2:'65-80',B1:'110-130',B2:'160-180',C1:'230-250',C2:'290-310'}[lv]||'160-180';
   const u='Create a Cambridge-style writing task.\nLevel: '+lv+'. Text type: '+ty+'. Target length: '+lo+'-'+hi+' words.\n'+(S.wr.words.length?'The student must naturally include these words: '+S.wr.words.join(', ')+'.\n':'')+
    'The answer must have EXACTLY '+wrParas(lv)+' paragraphs, one idea per paragraph. The model answer must be a REAL, complete answer of about '+wrTarget(lv)+' words in total (about '+Math.round(wrTarget(lv)/wrParas(lv))+' words per paragraph, never fewer than '+lo+' words in total), with vocabulary and grammar typical of a strong '+lv+' candidate.\nReturn JSON: {"task":"the exam question in English (2-3 sentences with a clear situation and what to include; mention the length '+lo+'-'+hi+' words)","points":["EXACTLY '+wrParas(lv)+' items in Spanish, one per paragraph, each a SHORT title (max 8 words) of the ONE idea that paragraph must contain'+(S.wr.words.length?', and where to use each required word':'')+'; do not number them"],"paragraphs":["EXACTLY '+wrParas(lv)+' model paragraphs in English at level '+lv+', paragraph i develops point i fully (about '+Math.round(wrTarget(lv)/wrParas(lv))+' words each, '+wrTarget(lv)+' words in total)'+(S.wr.words.length?', using the required words naturally':'')+'"],"useful":["6-8 useful English phrases or connectors for this type and level"],"sample":"a model answer of about '+sl+' words in English at level '+lv+(S.wr.words.length?' that uses the required words naturally':'')+'"}';
@@ -2152,20 +2177,23 @@ async function wrGuide(){
     }
     Object.assign(S.wr,{task:String(j.task||''),points:pts,useful:(j.useful||[]).map(String),sample:pars.length?pars.join('\n\n'):String(j.sample||''),sampleP:pars,analysis:null,view:false,checked:''});
     save();renderWr();
-  }catch(e){aiErr(box,e)}
+  }catch(e){wrLocalTask(e.message==='NOKEY'?'':'La IA no respondió ('+e.message+'). Te dejo una tarea sin boceto modelo.')}
 }
 function renderWrGuide(){
   const w=S.wr;try{libQueue(uniqWords((w.sampleP||[]).join(' ')).slice(0,250))}catch(e){}
-  if(!w.task){$('w-guide').innerHTML='';return}
+  wrAiBadge();
+  if(!w.task){$('w-guide').innerHTML=wrEmptyGuide();$('w-sbtn').classList.add('hide');return}
   let h='<div class="sheet" style="margin-bottom:10px"><div class="sh">Task · '+esc(w.level)+' '+esc(w.type)+'</div><p>'+esc(w.task)+'</p>';
   const [lo,hi]=WR_RANGE[w.level]||WR_RANGE.B2;
   h+='<div class="msg">📏 Extensión '+esc(w.level)+': <b>'+lo+'–'+hi+' palabras</b> · recomendado <b>'+wrRec(w.level)+'</b> · boceto de ~'+wrTarget(w.level)+' · '+(w.points.length||wrParas(w.level))+' párrafos</div>';
   h+='<div class="sh" style="margin-top:10px">Guía · un párrafo por punto</div><div class="wpts">'+w.points.map((p,i)=>'<div class="wpt"><span>'+(i+1)+'</span><div>'+esc(p.replace(/^\s*(?:\d+[.)-]\s*)+/,''))+'</div></div>').join('')+'</div>';
   if(w.useful.length)h+='<div class="sh" style="margin-top:10px">Frases útiles</div><div class="row">'+w.useful.map(x=>'<span class="badge" style="background:#10303f;color:var(--a)">'+esc(x)+'</span>').join('')+'</div>';
+  if(w.note)h+='<div class="wrnote">'+esc(w.note)+'</div>';
   if(w.sample){const P=(w.sampleP&&w.sampleP.length)?w.sampleP:w.sample.split(/\n\s*\n/);
     h+='<div class="sh" style="margin-top:10px">Boceto modelo · '+P.length+' párrafos · '+P.reduce((a,x)=>a+wrWords(x),0)+' palabras</div>'+(w.showSample?'<div class="wsample">'+P.map((p,i)=>'<div class="wpar"><div class="wpl">Párrafo '+(i+1)+(w.points[i]?' · '+esc(w.points[i].replace(/^\s*(?:\d+[.)-]\s*)+/,'')):'')+'</div><p>'+cwHtml(p)+'</p><div class="kbd">'+wrWords(p)+' palabras</div></div>').join('')+'</div>':'<p class="msg">Oculto. Pulsa "Mostrar boceto".</p>')}
+  else h+='<div class="msg" style="margin-top:10px">✍️ Boceto modelo: '+(hasG()?'pulsa “Crear tarea” otra vez para generar uno con IA.':'disponible cuando la IA esté conectada.')+'</div>';
   $('w-guide').innerHTML=h+'</div>';
-  $('w-sbtn').textContent=w.showSample?'👁 Ocultar boceto':'👁 Mostrar boceto';
+  $('w-sbtn').textContent=w.showSample?'👁 Ocultar boceto':'👁 Mostrar boceto';$('w-sbtn').classList.toggle('hide',!w.sample);
 }
 function cwHtml(t){return String(t).split(/([A-Za-z][A-Za-z'’-]*)/).map((x,i)=>i%2?'<span class="cw'+(S.vocab[clean(x)]?' sv':'')+'">'+esc(x)+'</span>':esc(x)).join('')}
 document.addEventListener('click',e=>{const w=e.target.closest&&e.target.closest('.cw');if(!w)return;const k=clean(w.textContent);if(!k)return;const p=w.closest('p');let ctx=p?p.textContent:'';const m=ctx.match(new RegExp('[^.!?]*\\b'+reEsc(w.textContent)+'\\b[^.!?]*[.!?]?'));if(m)ctx=m[0].trim();openWord(k,ctx,0,'write')});
@@ -2186,10 +2214,10 @@ function renderWr(){
   {const hn=$('w-hn');if(hn)hn.textContent=S.wrhist.length;}
   $('w-level').value=S.wr.level;$('w-type').value=S.wr.type;
   $('w-text').value=S.wr.text||'';
-  wrLenOpts();renderWrWords();renderWrGuide();wrCount();
+  wrLenOpts();wrTypeBtns();renderWrWords();renderWrGuide();wrCount();
   if(S.wr.analysis&&S.wr.view&&S.wr.checked)renderWrAnalysis();
   else{$('w-text').classList.remove('hide');$('w-view').classList.add('hide');$('w-edit').classList.add('hide');$('w-legend').classList.add('hide');
-    if(!S.wr.analysis)$('w-analysis').innerHTML='<p class="msg">Escribe tu texto y pulsa Check.</p>'}
+    if(!S.wr.analysis)$('w-analysis').innerHTML=wrEmptyAnalysis()}
 }
 function wrEdit(){S.wr.view=false;save();$('w-text').classList.remove('hide');$('w-view').classList.add('hide');$('w-edit').classList.add('hide');$('w-legend').classList.add('hide')}
 function normAnalysis(j){
@@ -2203,18 +2231,24 @@ async function wrCheck(){
   const text=$('w-text').value.trim();S.wr.text=text;save();
   const n=wrWords(text);
   if(n<15){toast('Escribe un poco más (mínimo ~15 palabras)');return}
-  const out=$('w-analysis');out.innerHTML='<p class="msg">⏳ El profesor está revisando tu texto...</p>';
+  const out=$('w-analysis');
   const lv=S.wr.level,[lo,hi]=WR_RANGE[lv];
+  if(!hasG()){wrSaveAnalysis(wrLocalCheck(text,lv),text,lv);return}
+  out.innerHTML='<p class="msg">⏳ El profesor está revisando tu texto...</p>';
   const u='Mark this student text like a strict Cambridge examiner.\nTarget level: '+lv+'. Text type: '+S.wr.type+'.\nTask: '+(S.wr.task||'(free topic, judge coherence of the text itself)')+'\nRequired words (should appear naturally): '+(S.wr.words.join(', ')||'none')+'\nWord count: '+n+' (target '+lo+'-'+hi+').\nStudent text:\n"""\n'+text+'\n"""\n\n'+
    'Scoring: 5 criteria, each an integer 0-4 (4 = almost flawless for the level; be demanding). task = content/task achievement and word count; organisation = paragraphing, cohesion, connectors; vocabulary = range and precision; language = grammar range and accuracy; mechanics = spelling, punctuation, capitalisation. If far under the minimum words, task max 2.\n'+
    'Return JSON: {"level":"A2|B1|B2|C1","summary":"2-3 sentences in Spanish, strict teacher tone","scores":{"task":{"score":0,"comment":"1 sentence in Spanish"},"organisation":{"score":0,"comment":""},"vocabulary":{"score":0,"comment":""},"language":{"score":0,"comment":""},"mechanics":{"score":0,"comment":""}},"strengths":["3-4 items in Spanish"],"errors":[{"text":"EXACT short substring copied from the student text (max 8 words)","fix":"corrected version","type":"grammar|spelling|punctuation|word choice","why":"explanation in Spanish, max 25 words"}],"connectors_used":["connectors found in the text"],"transformations":[{"original":"basic or repeated phrase copied exactly from the student text","b2":"better B2 version","c1":"C1 version with more advanced vocabulary and structure","note":"short Spanish note on what was upgraded"}],"tips":["3 short teacher tips in Spanish"]}\nGive up to 12 errors (most important first) and 3-5 transformations.';
   try{
-    const A=normAnalysis(await aiJSON(TEACHER,u,3800,90000));
+    wrSaveAnalysis(normAnalysis(await aiJSON(TEACHER,u,3800,90000)),text,lv);
+  }catch(e){const A=wrLocalCheck(text,lv);A.summary='La IA no respondió, así que hice una revisión rápida. '+A.summary;wrSaveAnalysis(A,text,lv)}
+}
+function wrSaveAnalysis(A,text,lv){
+  {
     S.wr.analysis=A;S.wr.checked=text;S.wr.view=true;
     S.hist.wr.push({d:Date.now(),level:lv,type:S.wr.type,total:A.total});S.hist.wr=S.hist.wr.slice(-30);
     S.wrhist.unshift({id:'w'+Date.now(),d:Date.now(),level:lv,type:S.wr.type,task:S.wr.task||'',words:S.wr.words.slice(),text,analysis:A});S.wrhist=S.wrhist.slice(0,60);{const hn=$('w-hn');if(hn)hn.textContent=S.wrhist.length}
     save();bumpStats(Math.round(A.total/20*100));renderWrAnalysis();
-  }catch(e){aiErr(out,e)}
+  }
 }
 function annotate(text,errs,conns){
   const n=text.length,cls=new Array(n).fill(''),eid=new Array(n).fill(-1),low=text.toLowerCase();
@@ -2246,7 +2280,7 @@ function renderWrAnalysis(){
   $('w-text').classList.add('hide');$('w-view').classList.remove('hide');
   $('w-view').innerHTML=annotate(txt,A.errors,A.connectors);
   $('w-edit').classList.remove('hide');$('w-legend').classList.remove('hide');
-  let h='<div class="sh">Cambridge-style result · orientativo, no oficial</div><div class="row"><span class="big">'+A.total+'<small>/20</small></span><span class="badge" style="font-size:1rem">Nivel estimado: '+esc(A.level)+'</span></div>';
+  let h='<div class="sh">'+(A.local?'Revisión rápida sin IA · orientativa':'Cambridge-style result · orientativo, no oficial')+'</div><div class="row"><span class="big">'+A.total+'<small>/20</small></span>'+(A.local?'':'<span class="badge" style="font-size:1rem">Nivel estimado: '+esc(A.level)+'</span>')+'</div>';
   const last=S.hist.wr.slice(-6,-1).map(x=>x.total);
   if(last.length)h+='<div class="msg">Notas anteriores: '+last.join(' · ')+'</div>';
   h+='<p style="margin:8px 0">'+esc(A.summary)+'</p>';
@@ -2261,6 +2295,95 @@ function renderWrAnalysis(){
   h+=A.transformations.map(t=>'<div class="tf"><div class="msg">Tu frase:</div><div>“'+esc(t.original)+'”</div><div style="margin-top:4px"><span class="badge">B2</span> '+esc(t.b2||'')+'</div><div style="margin-top:4px"><span class="badge" style="background:var(--hl)">C1</span> '+esc(t.c1||'')+'</div><div class="msg">'+esc(t.note||'')+'</div></div>').join('')||'<p class="msg">—</p>';
   if(A.tips.length)h+='<div class="sh" style="margin-top:12px">Teacher tips</div>'+A.tips.map(x=>'<div>💡 '+esc(x)+'</div>').join('');
   $('w-analysis').innerHTML=h;
+}
+
+
+/* ---- Writing sin IA: tareas y revisión local ---- */
+const WR_TYPES=[['Essay','📝','Ensayo'],['Email','✉️','Email'],['Review','⭐','Reseña'],['Story','📖','Historia']];
+const WR_TOP={
+ Essay:['Students should wear a school uniform','Social media does more harm than good','Everyone should learn a second language','It is better to live in a city than in the countryside','Homework should be banned','Video games can be good for young people','People should work four days a week','Cars should not be allowed in city centres','Online classes are as good as classes at school','Tourism is good for small towns'],
+ Email:['Your English friend is going to visit your city next month and asks what to do there.','You bought a pair of headphones online and they stopped working after a week.','A friend invited you to a party but you cannot go.','You want to join a sports club and need information about prices and times.','Your cousin is starting at your school and asks for advice.','You lost your jacket on a bus and want the company to help you find it.'],
+ Review:['a film you watched recently','a restaurant or café in your town','a video game you have played','a book you enjoyed (or did not enjoy)','a mobile app you use every day','a concert or event you went to'],
+ Story:['When I opened the door, I could not believe my eyes.','It was the last bus of the night, and I was the only passenger.','The message on my phone said: "Don\'t go home."','Nobody in my family knew about the old box in the attic.','I had never been so late in my life.','The dog would not stop barking at the empty chair.']};
+const WR_PTS={
+ Essay:['Introducción: presenta el tema y di tu opinión','Primera razón, con un ejemplo','Segunda razón, con un ejemplo','La otra opinión y por qué no la compartes','Conclusión: resume y repite tu opinión'],
+ Email:['Saludo y motivo del email','Primer detalle o explicación','Segundo detalle o explicación','Tu pregunta o petición','Despedida amable'],
+ Review:['Qué es, dónde y cuándo lo viste o usaste','Lo que más te gustó','Lo que no te gustó','Para quién lo recomiendas y por qué','Valoración final'],
+ Story:['Comienzo: personajes, lugar y momento','El problema o algo inesperado','Qué pasó después','El momento más intenso','Final: cómo terminó y cómo se sintió']};
+const WR_USE={
+ Essay:{A:['I think that…','First,…','Also,…','Because…','In conclusion,…'],B:['In my opinion,…','Firstly,…','On the other hand,…','For example,…','To sum up,…','What is more,…'],C:['It could be argued that…','Admittedly,…','Nevertheless,…','A case in point is…','All things considered,…','This is not to say that…']},
+ Email:{A:['Hi …,','Thanks for your email.','Can you…?','See you soon,'],B:['Dear …,','I am writing to…','I was wondering if…','I look forward to hearing from you.','Best wishes,'],C:['I am writing with regard to…','I would be grateful if…','Please do not hesitate to…','I trust this will be resolved promptly.','Kind regards,']},
+ Review:{A:['I liked…','It was very…','The best part was…','I recommend it.'],B:['What I liked most was…','The only thing I didn\'t like was…','It is definitely worth…','I would recommend it to…'],C:['What sets it apart is…','My only reservation is…','It falls short when it comes to…','Whether you are … or …, it is well worth…']},
+ Story:{A:['One day,…','Then…','Suddenly,…','In the end,…'],B:['As soon as…','A few minutes later,…','To my surprise,…','Finally,…','I will never forget…'],C:['No sooner had … than…','Little did I know that…','Out of nowhere,…','It was only then that I realised…']}};
+function wrPtsFor(ty,n){const P=WR_PTS[ty]||WR_PTS.Essay;return n>=5?P.slice():n===4?[P[0],P[1],P[2],P[4]]:[P[0],P[1]+' y '+P[2].toLowerCase(),P[4]]}
+function wrLocalTask(note){
+  wrRead();const lv=S.wr.level,ty=S.wr.type,[lo,hi]=WR_RANGE[lv],L=WR_TOP[ty]||WR_TOP.Essay;
+  let t;do{t=L[Math.floor(Math.random()*L.length)]}while(L.length>1&&t===S.wr._lt);S.wr._lt=t;
+  const w=S.wr.words.length?' Use these words: '+S.wr.words.join(', ')+'.':'';
+  const task=ty==='Essay'?'Your teacher has asked you to write an essay: "'+t+'". Do you agree or disagree? Give reasons and examples.'+w+' Write '+lo+'–'+hi+' words.'
+   :ty==='Email'?t+' Write an email of '+lo+'–'+hi+' words.'+w
+   :ty==='Review'?'A website is asking readers to review '+t+'. Describe it, say what you liked and did not like, and who you would recommend it to.'+w+' Write '+lo+'–'+hi+' words.'
+   :'Write a story that begins with this sentence: "'+t+'"'+w+' Write '+lo+'–'+hi+' words.';
+  const g=/^A/.test(lv)?'A':/^B/.test(lv)?'B':'C';
+  Object.assign(S.wr,{task,points:wrPtsFor(ty,wrParas(lv)),useful:(WR_USE[ty]||WR_USE.Essay)[g],sample:'',sampleP:[],analysis:null,view:false,checked:'',note:note||''});
+  save();renderWr();
+}
+function wrAiBadge(){const e=$('w-ai');if(!e)return;const on=hasG();e.className='wrai '+(on?'on':'off');e.textContent=on?'🤖 IA conectada':'⚡ Sin IA: tareas y revisión básica';e.title=on?'La IA crea bocetos modelo y corrige como un examinador.':'Funciona igual: tareas listas y revisión de ortografía, extensión, conectores y errores comunes. Con la IA conectada tendrás boceto modelo y corrección completa.'}
+function wrTypeBtns(){const e=$('w-types');if(!e)return;e.innerHTML=WR_TYPES.map(([k,ic,n])=>'<button data-ty="'+k+'" class="'+(S.wr.type===k?'on':'')+'"><i>'+ic+'</i>'+n+'</button>').join('');const tl=$('w-tlabel');if(tl)tl.textContent='Tu '+({Essay:'ensayo',Email:'email',Review:'reseña',Story:'historia'})[S.wr.type||'Essay']}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#w-types [data-ty]');if(!b)return;$('w-type').value=b.dataset.ty;wrRead();wrTypeBtns()});
+function wrEmptyGuide(){
+  return '<div class="wrempty"><div class="ic">📝</div><b>Pulsa “✨ Crear tarea” para empezar</b><div class="msg">Te daré una consigna tipo examen, la guía párrafo por párrafo y frases útiles. También puedes escribir sobre lo que quieras, sin tarea.</div>'+
+   '<div class="wrtips"><div>✅ Un párrafo por idea, con una línea en blanco entre párrafos.</div><div>🔗 Usa conectores: first, however, for example…</div><div>📏 Respeta la extensión del nivel.</div><div>🔁 Evita repetir very, good, thing…</div></div></div>';
+}
+function wrEmptyAnalysis(){return '<p class="msg">Escribe tu texto y pulsa <b>✔ Revisar</b>. Verás tus errores marcados en el texto, la nota por criterios y cómo mejorar tus frases.</p>'}
+const WR_SP={writting:'writing',becouse:'because',beacuse:'because',beatiful:'beautiful',untill:'until',wich:'which',alot:'a lot',recieve:'receive',definately:'definitely',goverment:'government',enviroment:'environment',tomorow:'tomorrow',begining:'beginning',sucess:'success',succes:'success',freind:'friend',beleive:'believe',realy:'really',finaly:'finally',diferent:'different',dificult:'difficult',adress:'address',acommodation:'accommodation',accomodation:'accommodation',neccesary:'necessary',necesary:'necessary',wierd:'weird',thier:'their',truely:'truly',familly:'family',hapy:'happy',studing:'studying',arround:'around',allways:'always',exemple:'example',opinon:'opinion',dont:"don't",doesnt:"doesn't",didnt:"didn't",cant:"can't",wont:"won't",isnt:"isn't",im:"I'm",ive:"I've",thats:"that's",whats:"what's"};
+const WR_GR=[
+ [/(^|[.!?,]\s+)(Is|Was) (so|very|too|really|not|a|an|the|important|necessary|difficult|easy|good|bad)\b[^.!?,]*/g,m=>m.replace(/(Is|Was)/,x=>'It '+x.toLowerCase()),'grammar','En inglés la frase necesita sujeto: “It is…”, no solo “Is…”.'],
+ [/\bpeople is\b/gi,()=>'people are','grammar','“People” es plural: people are.'],
+ [/\bmore (better|worse|easier|bigger|smaller|faster)\b/gi,(m,a)=>a,'grammar','No uses “more” con comparativos que ya terminan en -er.'],
+ [/\bexplain me\b/gi,()=>'explain to me','grammar','Se dice “explain to me” (o “explain something to me”).'],
+ [/\bdepends? of\b/gi,m=>m.replace(/of/i,'on'),'grammar','Se dice “depend on”.'],
+ [/\bdiscuss about\b/gi,()=>'discuss','grammar','“Discuss” no lleva “about”.'],
+ [/\bin the other hand\b/gi,()=>'on the other hand','word choice','La expresión es “on the other hand”.'],
+ [/\bI have (\d+) years\b/gi,(m,n)=>'I am '+n+' years old','grammar','La edad se dice con “be”: I am 20 years old.'],
+ [/\bI am agree\b/gi,()=>'I agree','grammar','“Agree” es un verbo: I agree.'],
+ [/\bsince (\d+|two|three|four|five|ten) (years|months|days|weeks)\b/gi,m=>m.replace(/since/i,'for'),'grammar','Para duraciones usa “for”: for 3 years.'],
+ [/\b(he|she|it) (have|do|go|want|like|need)\b/gi,(m,a,b)=>a+' '+(b==='have'?'has':b==='do'?'does':b==='go'?'goes':b+'s'),'grammar','Con he/she/it el verbo lleva -s.'],
+ [/\b(he|she|it) don't\b/gi,(m,a)=>a+" doesn't",'grammar',"Con he/she/it se usa doesn't."],
+ [/\bmake (a )?homework\b/gi,()=>'do homework','word choice','Se dice “do homework”.'],
+ [/\bassist(ed)? to\b/gi,m=>/ed/.test(m)?'attended':'attend','word choice','“Asistir a” es “attend”.'],
+ [/\s,/g,()=>',','punctuation','No dejes espacio antes de la coma.'],
+ [/\bi\b(?!['’])\s+[a-z]+/g,m=>'I'+m.slice(1),'mechanics','“I” siempre va en mayúscula.']];
+const WR_UP={'very good':['excellent','outstanding'],'very bad':['terrible','awful'],'very big':['huge','enormous'],'very small':['tiny','minute'],'very important':['essential','crucial'],'very difficult':['challenging','extremely demanding'],'very happy':['delighted','thrilled'],'very tired':['exhausted','worn out'],'a lot of':['plenty of','a great deal of'],'good':['positive','beneficial'],'bad':['harmful','negative'],'nice':['pleasant','delightful'],'thing':['aspect','issue'],'things':['aspects','issues'],'big':['significant','considerable'],'think':['believe','consider'],'get':['obtain','receive']};
+function wrLocalCheck(text,lv){
+  const [lo,hi]=WR_RANGE[lv]||WR_RANGE.B2,n=wrWords(text),paras=text.split(/\n\s*\n/).filter(x=>x.trim()),np=paras.length,need=wrParas(lv);
+  const errs=[],seen=new Set();const add=(t,fix,type,why)=>{const k=t.toLowerCase();if(seen.has(k)||errs.length>=14)return;seen.add(k);errs.push({text:t,fix,type,why})};
+  (text.match(/[A-Za-z’']+/g)||[]).forEach(w=>{const f=WR_SP[w.toLowerCase()];if(f&&!(w==='Im'&&false))add(w,f,'spelling','Ortografía: se escribe “'+f+'”.')});
+  WR_GR.forEach(([re,fx,type,why])=>{const r=new RegExp(re.source,re.flags);let m;while((m=r.exec(text))){const raw=m[0].replace(/^[.!?,]\s+/,'').trim();if(!raw)continue;const t=raw.split(/\s+/).slice(0,8).join(' ');add(t,String(fx(raw,...m.slice(1))).split(/\s+/).slice(0,10).join(' '),type,why);if(!r.global)break}});
+  const sents=text.split(/(?<=[.!?])\s+/).map(x=>x.trim()).filter(Boolean);let lower=0,longS=0;
+  sents.forEach(x=>{if(/^[a-z]/.test(x)){lower++;add(x.split(/\s+/).slice(0,4).join(' '),x[0].toUpperCase()+x.split(/\s+/).slice(0,4).join(' ').slice(1),'mechanics','Empieza cada oración con mayúscula.')}if(wrWords(x)>35)longS++});
+  if(text.trim()&&!/[.!?]["'”)]?\s*$/.test(text.trim()))add(text.trim().split(/\s+/).slice(-3).join(' '),text.trim().split(/\s+/).slice(-3).join(' ')+'.','punctuation','Termina el texto con un punto.');
+  const low=text.toLowerCase(),conns=WR_CONN.filter(c=>new RegExp('\\b'+reEsc(c)+'\\b').test(low)),simpleC=['first','also','but','because','then','finally','for example','so','in conclusion','to sum up','in my opinion'].filter(c=>new RegExp('\\b'+c+'\\b').test(low));
+  const cnt={};(low.match(/[a-z']+/g)||[]).forEach(w=>{if(w.length>=4&&!STOP.has(w))cnt[w]=(cnt[w]||0)+1});const rep=Object.entries(cnt).filter(x=>x[1]>=3).sort((a,b)=>b[1]-a[1]);
+  const words=(low.match(/[a-z']+/g)||[]),variety=words.length?new Set(words).size/words.length:0;
+  let basic=Object.keys(WR_UP).filter(k=>new RegExp('\\b'+reEsc(k)+'\\b').test(low));basic=basic.filter(k=>!basic.some(o=>o!==k&&o.includes(' ')&&new RegExp('\\b'+reEsc(k)+'\\b').test(o)&&!new RegExp('\\b'+reEsc(k)+'\\b').test(low.replace(new RegExp('\\b'+reEsc(o)+'\\b','g'),''))));
+  const req=S.wr.words||[],used=req.filter(w=>new RegExp('\\b'+reEsc(w),'i').test(text));
+  const cl=x=>Math.max(0,Math.min(4,Math.round(x)));
+  const sTask=cl((n>=lo&&n<=hi*1.15?3:n>=lo*0.75?2:n>=lo*0.5?1:0)+(req.length&&used.length===req.length?1:!req.length&&n>=lo&&np>=need-1?1:0));
+  const sOrg=cl((np>=need?2:np>=2?1:0)+(conns.length+simpleC.length>=4?2:conns.length+simpleC.length>=2?1:0));
+  const sVoc=cl(1+(variety>0.55?1:0)+(variety>0.65?1:0)+(basic.length<=1?1:0)-(rep.length>=3?1:0));
+  const gramE=errs.filter(e=>e.type==='grammar'||e.type==='word choice').length,mechE=errs.length-gramE;
+  const sLang=cl(4-gramE-(longS?1:0)),sMech=cl(4-Math.ceil(mechE/2));
+  const sc={task:{score:sTask,comment:n<lo?'Te faltan '+(lo-n)+' palabras para el mínimo ('+lo+').':n>hi*1.15?'Te pasaste de la extensión ('+hi+' máx.).':'Extensión correcta ('+n+' palabras).'},
+   organisation:{score:sOrg,comment:np+' párrafo(s) de '+need+' recomendados · '+(conns.length+simpleC.length)+' conector(es).'},
+   vocabulary:{score:sVoc,comment:rep.length?'Repites: '+rep.slice(0,3).map(x=>x[0]+' ('+x[1]+')').join(', ')+'.':'Buena variedad de palabras.'},
+   language:{score:sLang,comment:gramE?gramE+' error(es) de gramática detectados.':'No encontré errores gramaticales comunes.'},
+   mechanics:{score:sMech,comment:mechE?mechE+' detalle(s) de ortografía, mayúsculas o puntuación.':'Ortografía y puntuación correctas en lo revisado.'}};
+  const total=Object.values(sc).reduce((a,x)=>a+x.score,0);
+  const strengths=[];if(n>=lo)strengths.push('Cumples la extensión mínima.');if(np>=need)strengths.push('Organizas el texto en párrafos.');if(conns.length)strengths.push('Usas buenos conectores: '+conns.slice(0,3).join(', ')+'.');if(variety>0.6)strengths.push('Vocabulario variado.');if(!errs.length)strengths.push('No encontré errores comunes.');if(!strengths.length)strengths.push('¡Buen comienzo! Sigue escribiendo.');
+  const tips=[];if(np<need)tips.push('Divide tu texto en '+need+' párrafos (deja una línea en blanco entre ellos).');if(conns.length+simpleC.length<3)tips.push('Añade conectores como “However”, “For example” o “In conclusion”.');if(n<lo)tips.push('Desarrolla cada idea con un ejemplo para llegar a '+lo+' palabras.');if(basic.length)tips.push('Cambia palabras básicas por otras más precisas (mira “Transformaciones”).');if(req.length&&used.length<req.length)tips.push('Te faltó usar: '+req.filter(w=>!used.includes(w)).join(', ')+'.');tips.push('Conecta la IA para una corrección completa tipo examen y un boceto modelo.');
+  const transformations=basic.slice(0,5).map(k=>{const m=text.match(new RegExp('(?:\\S+\\s+){0,4}\\b'+reEsc(k)+'\\b(?:\\s+\\S+){0,5}','i'));const o=m?m[0].trim():k;return{original:o,b2:o.replace(new RegExp('\\b'+reEsc(k)+'\\b','i'),WR_UP[k][0]),c1:o.replace(new RegExp('\\b'+reEsc(k)+'\\b','i'),WR_UP[k][1]),note:'“'+k+'” es muy básico: prueba “'+WR_UP[k].join('” o “')+'”.'}});
+  return{local:true,level:'—',summary:'Revisé extensión, párrafos, conectores, ortografía, mayúsculas, repeticiones y errores típicos de hispanohablantes. Nota: '+total+'/20.',scores:sc,total,strengths,errors:errs,connectors:conns.concat(simpleC),transformations,tips};
 }
 
 /* ===================== 15. READING ===================== */
