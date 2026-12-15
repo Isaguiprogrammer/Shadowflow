@@ -1,6 +1,6 @@
 // ShadowFlow · service worker: abre la app aunque la señal sea mala.
 // Solo guarda los archivos propios de la app; nunca las llamadas a YouTube, Gemini u otros servicios.
-const CACHE='shadowflow-v25';
+const CACHE='shadowflow-v26';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).catch(()=>{}));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
