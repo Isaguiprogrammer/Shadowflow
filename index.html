@@ -1103,11 +1103,16 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
 .alp-steps .ok{color:#86efac;border-color:rgba(74,222,128,.4)}.alp-steps .on{color:#fff;border-color:#8b5cf6;background:rgba(139,92,246,.2);animation:pulse 1.6s infinite}
 .al-prac{border-radius:12px;padding:9px 14px;font-weight:700}
 @media(max-width:900px){.al-now{flex-wrap:wrap}.al-now #l-name{flex-basis:100%}.al-prac,.al-save{flex:1;white-space:nowrap}}
+.rd-src{margin-bottom:10px;grid-template-columns:1fr 1fr!important}
+.wr-lvchip{border:1px solid var(--b2);border-radius:12px;padding:9px 12px;background:var(--p2)}
+.vhead{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:4px 0 14px}.vh-l{flex:1;min-width:220px}.vh-l h2{margin:0;font-size:1.5rem;letter-spacing:-.03em}.vh-l .msg{margin:4px 0 0}
+.vh-k{display:flex;gap:8px}.vh-k div{border:1px solid var(--b);background:var(--p);border-radius:14px;padding:8px 14px;text-align:center;min-width:78px}.vh-k b{display:block;font-size:1.3rem}.vh-k span{font-size:.7rem;color:var(--m)}.vh-k .hot{border-color:rgba(251,146,60,.6)}
+@media(max-width:900px){.vh-k{width:100%}.vh-k div{flex:1}.vhead .og-cta{width:100%}}
 </style>
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v34</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v35</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1149,6 +1154,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
 <section id="v-favs" class="hide"><div class="lhead"><div class="grow"><h2>⭐ Guardados</h2><p class="msg">Organiza tus videos en carpetas: música, podcasts, tu nivel... Toca ☆/⭐ en un video para elegir su carpeta.</p></div><button class="on" onclick="fdNew()">＋ Nueva carpeta</button></div><div id="fdbar" class="fdbar"></div><div id="favgrid" class="grid"></div></section>
 
 <section id="v-vocab" class="hide">
+  <div id="vhead" class="vhead"></div>
   <div id="vtabs" class="row seg"></div>
   <div id="vbody"></div>
 </section>
@@ -1225,7 +1231,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v34</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v35</span></div>
  </div>
 </section>
 
@@ -1241,18 +1247,25 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
   </div>
   <div id="rd-saved" class="hide"></div>
   <div id="rd-main">
-  <div class="row">
-    <select id="r-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
-    <input id="r-topic" class="grow" placeholder="Tema (ej: space travel, a haunted hotel...) — vacío = sorpresa">
-    <label class="msg"><input type="checkbox" id="r-saved" checked> 🎲 palabras guardadas al azar</label>
-    <button onclick="pkOpen('rd')">🔎 Elegir mis palabras</button>
-    <label class="msg">Preguntas <select id="r-n" onchange="S.rd.n=+this.value;save()"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5" selected>5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></label>
-    <button class="on" onclick="rdGen()">✨ Generar historia</button>
-    <button onclick="document.getElementById('r-own').classList.toggle('hide')">📝 Pegar mi texto</button>
+  <select id="r-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
+  <div class="al-head" style="margin-top:2px"><div class="grow"><h2>📖 Reading</h2><p class="msg">Lecturas a tu nivel con audio, palabras que puedes tocar y preguntas tipo examen.</p></div></div>
+  <div class="al-src rd-src">
+    <button class="al-sb ai" id="rd-aib" onclick="rdPanel('ai')"><span class="al-si">✨</span><div><b>Crear lectura con IA</b><small>Una historia a tu nivel, con tus palabras</small></div></button>
+    <button class="al-sb" id="rd-ownb" onclick="rdPanel('own')"><span class="al-si">📝</span><div><b>Usar mi propio texto</b><small>Artículo, noticia o capítulo</small></div></button>
+  </div>
+  <div id="rd-ai" class="al-aip hide">
+    <div class="al-aih"><b>Crear una lectura nueva</b><span class="msg">Nivel <b class="rd-lv"></b></span></div>
+    <div class="al-lab">1 · Tema (opcional)</div><input id="r-topic" class="al-in" placeholder="Escribe un tema o elige uno — vacío = sorpresa">
+    <div class="qchips" style="margin-top:8px"><button class="qchip" onclick="$('r-topic').value='a mystery in Lima'">a mystery in Lima</button><button class="qchip" onclick="$('r-topic').value='space travel'">space travel</button><button class="qchip" onclick="$('r-topic').value='a haunted hotel'">a haunted hotel</button><button class="qchip" onclick="$('r-topic').value='football final'">football final</button><button class="qchip" onclick="$('r-topic').value='first job'">first job</button><button class="qchip" onclick="$('r-topic').value='climate change'">climate change</button><button class="qchip" onclick="$('r-topic').value='a road trip'">a road trip</button><button class="qchip" onclick="$('r-topic').value='artificial intelligence'">artificial intelligence</button></div>
+    <div class="al-lab">2 · Palabras para practicar</div>
+    <div class="row" style="margin:0"><label class="msg" style="display:flex;align-items:center;gap:8px"><span class="sw"><input type="checkbox" id="r-saved" checked><i></i></span> 🎲 Usar mis palabras guardadas al azar</label><button onclick="pkOpen('rd')">🔎 Elegir mis palabras</button></div>
+    <div class="al-lab">3 · Preguntas</div>
+    <label class="msg" style="display:flex;align-items:center;gap:8px">Cantidad <select id="r-n" onchange="S.rd.n=+this.value;save()"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5" selected>5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></label>
+    <div class="row" style="justify-content:flex-end;margin-top:12px"><button onclick="rdPanel()">Cancelar</button><button class="og-cta hm-go" onclick="rdPanel();rdGen()">✨ Crear lectura y preguntas</button></div>
   </div>
   <div id="rd-words" class="row"></div>
   <div id="rd-pick" class="hide sheet" style="margin-bottom:10px"></div>
-  <div id="r-own" class="hide"><textarea id="r-owntext" style="height:140px;font-family:system-ui" placeholder="Pega aquí tu propio texto (artículo, capítulo, noticia...)"></textarea><div class="row"><button class="on" onclick="rdOwn()">Usar este texto + generar preguntas</button></div></div>
+  <div id="r-own" class="al-aip hide"><div class="al-aih"><b>Usar mi propio texto</b><span class="msg">Se crean preguntas automáticamente</span></div><textarea id="r-owntext" style="height:160px;width:100%;font-family:system-ui;border-radius:12px" placeholder="Pega aquí tu texto en inglés (artículo, capítulo, noticia...)"></textarea><div class="row" style="justify-content:flex-end;margin-top:10px"><button onclick="rdPanel()">Cancelar</button><button class="og-cta hm-go" onclick="rdPanel();rdOwn()">Usar este texto</button></div></div>
   <p id="r-msg" class="msg"></p>
   <article id="r-text" class="sheet hide" data-src="read"></article>
   <div id="r-ttsbar" class="row hide" style="margin-top:6px">
@@ -1344,7 +1357,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
     <div class="wrgrid">
       <div class="wrf"><span class="wrl">1 · Tipo de texto</span><div id="w-types" class="wrseg"></div>
         <select id="w-type" class="hide"><option>Essay</option><option>Email</option><option>Review</option><option>Story</option></select></div>
-      <div class="wrf"><span class="wrl">2 · Nivel</span><select id="w-level" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select></div>
+      <div class="wrf"><span class="wrl">2 · Nivel</span><div class="wr-lvchip">Tu nivel: <b class="rd-lv"></b> <small class="msg">(cámbialo arriba)</small></div><select id="w-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select></div>
       <div class="wrf"><span class="wrl">3 · Extensión</span><select id="w-len" title="Extensión del boceto modelo" onchange="S.wr.len=this.value;save();wrCount();renderWrGuide()"></select></div>
     </div>
     <div class="wrf" style="margin-top:10px"><span class="wrl">4 · Palabras que quieres usar (opcional)</span>
@@ -2213,7 +2226,8 @@ function filBar(items,getLv){
 }
 function renderVocab(){
   const nW=Object.keys(S.vocab).length,nP=S.phrases.length,nD=dueItems().length,nT=todayItems().length;
-  $('vtabs').innerHTML=[['words','Palabras ('+nW+')'],['phrases','Frases ('+nP+')'],['review','Repasar ('+nD+')'],['today','⚡ Hoy ('+nT+')'],['games','🎮 Juegos'],['tutor','🤖 Tutor']].map(([k,l])=>'<button class="'+((vtab===k||(k==='today'&&vtab==='review'&&RV.mode==='today'))&&!(k==='review'&&RV.mode==='today')?'on':'')+'" onclick="'+(k==='today'?'setVtab(\'review\',\'today\')':'setVtab(\''+k+'\')')+'">'+l+'</button>').join('')+'<span class="grow"></span><button onclick="exportData()" title="Exportar respaldo .json">⬇ JSON</button><label class="msg" style="cursor:pointer" title="Importar respaldo .json"><span class="badge" style="background:var(--p2);color:var(--t)">⬆ JSON</span><input type="file" accept=".json,application/json" class="hide" onchange="importData(this.files[0])"></label>';
+  {const vh=$('vhead');if(vh)vh.innerHTML='<div class="vh-l"><h2>📚 Vocabulario</h2><p class="msg">Todas las palabras y frases que guardas en videos, lecturas y clases.</p></div><div class="vh-k"><div><b>'+nW+'</b><span>palabras</span></div><div><b>'+nP+'</b><span>frases</span></div><div class="'+(nD?'hot':'')+'"><b>'+nD+'</b><span>por repasar</span></div></div>'+(nD?'<button class="og-cta hm-go" onclick="setVtab(\'review\')">🔁 Repasar '+nD+' ahora</button>':'')}
+  $('vtabs').innerHTML=[['words','Palabras ('+nW+')'],['phrases','Frases ('+nP+')'],['review','Repasar ('+nD+')'],['today','⚡ Hoy ('+nT+')'],['games','🎮 Juegos'],['tutor','🤖 Tutor']].map(([k,l])=>'<button class="'+((vtab===k||(k==='today'&&vtab==='review'&&RV.mode==='today'))&&!(k==='review'&&RV.mode==='today')?'on':'')+'" onclick="'+(k==='today'?'setVtab(\'review\',\'today\')':'setVtab(\''+k+'\')')+'">'+l+'</button>').join('')+'';
   const el=$('vbody');
   if(vtab==='words'){
     const all=Object.values(S.vocab).sort((a,b)=>b.added-a.added),list=all.filter(v=>S.vfil==='all'||wLevel(v.w)===S.vfil),miss=all.filter(v=>!wLevel(v.w)).length;
@@ -7928,6 +7942,9 @@ async function alAutoRun(){if(alAutoBusy||!S.ex||!S.ex.name||S.ex.ai)return;alAu
   catch(e){}finally{alAutoBusy=false;alProgOff()}}
 function alPractice(){if(!exFile){toast('Primero sube o elige un audio');return}openLocal(exFile,true)}
 
+
+function rdPanel(w){const ai=$('rd-ai'),own=$('r-own');const showAi=w==='ai'&&ai.classList.contains('hide'),showOwn=w==='own'&&own.classList.contains('hide');ai.classList.toggle('hide',!showAi);own.classList.toggle('hide',!showOwn);$('rd-aib').classList.toggle('on',showAi);$('rd-ownb').classList.toggle('on',showOwn);document.querySelectorAll('.rd-lv').forEach(e=>e.textContent=S.level)}
+setInterval(()=>{document.querySelectorAll('.rd-lv').forEach(e=>{if(e.textContent!==S.level)e.textContent=S.level})},1500);
 </script>
 </body>
 </html>
