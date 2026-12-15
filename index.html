@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" type="image/png" href="icon-192.png">
 <style>
 :root{--bg:#000;--p:#0c0c0c;--p2:#181818;--t:#f1f5f9;--m:#8b95a5;--a:#38bdf8;--hl:#fde047;--b:#262626;--r:#f87171;--g:#4ade80}
 *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,sans-serif}
@@ -931,11 +931,67 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
 .hub-nav button{display:flex;align-items:center;gap:10px;max-width:48%;text-align:left;padding:12px 14px;border-radius:14px;background:transparent;border:1px solid var(--b);box-shadow:none}
 .hub-nav button.r{text-align:right;margin-left:auto}.hub-nav small{display:block;color:var(--m);font-size:.7rem}.hub-nav b{font-size:.86rem}
 @media(max-width:800px){.hub-opts{grid-template-columns:1fr}.wb-rc{flex-direction:column;gap:4px}.wb-rc .ctx{min-width:0}.hub-nav b{font-size:.78rem}}
+/* ===== v32 ===== */
+.sfmark.sf2{filter:drop-shadow(0 14px 30px rgba(124,58,237,.5))}
+.sfmark.sf2.talk .b{transform-origin:50% 50%;animation:sfTalk2 1.2s ease-in-out infinite}
+.sfmark.sf2 .sp{transform-box:fill-box;transform-origin:50% 50%;animation:sfSpark 2.4s ease-in-out infinite}
+@keyframes sfTalk2{0%,100%{transform:scaleY(1)}40%{transform:scaleY(.55)}70%{transform:scaleY(1.12)}}
+@keyframes sfSpark{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.25) rotate(20deg)}}
+/* entrada */
+#splash{position:fixed;inset:0;z-index:300;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#07060d;overflow:hidden;transition:opacity .6s var(--ease),transform .6s var(--ease)}
+#splash.out{opacity:0;transform:scale(1.04);pointer-events:none}
+.sp-glow{position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,.45),rgba(236,72,153,.18) 40%,transparent 70%);filter:blur(10px);animation:spGlow 2s var(--ease) both}
+@keyframes spGlow{from{transform:scale(.3);opacity:0}to{transform:scale(1);opacity:1}}
+.sp-ring{position:absolute;width:150px;height:150px;border-radius:40px;border:2px solid rgba(167,139,250,.6);animation:spRing 1.6s .25s ease-out both}.sp-ring.r2{animation-delay:.55s;border-color:rgba(34,211,238,.5)}
+@keyframes spRing{from{transform:scale(.8);opacity:.9}to{transform:scale(2.6);opacity:0}}
+.sp-mark{position:relative;animation:spPop .8s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes spPop{0%{transform:scale(.3) rotate(-14deg);opacity:0}60%{opacity:1}100%{transform:none}}
+.sp-word{position:relative;font-size:2.6rem;font-weight:800;letter-spacing:-.045em;display:flex;margin-top:14px}
+.sp-word span{display:inline-block;animation:spUp .5s var(--ease) both}.sp-word span.g{background:linear-gradient(135deg,#a78bfa,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes spUp{from{transform:translateY(22px);opacity:0}to{transform:none;opacity:1}}
+.sp-tag{position:relative;color:#b8b4d6;font-weight:600;animation:spUp .5s .85s var(--ease) both}
+.sp-bar{position:relative;width:120px;height:4px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;margin-top:18px;animation:spUp .4s 1s both}
+.sp-bar i{display:block;height:100%;width:40%;border-radius:99px;background:linear-gradient(90deg,#8b5cf6,#ec4899,#22d3ee);animation:spLoad 1s 1s ease-in-out both}
+@keyframes spLoad{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
+@media(prefers-reduced-motion:reduce){#splash *{animation:none!important}}
+/* examen v2 */
+.ex2 .lx-top{gap:10px}.ex-time{font-weight:800;font-variant-numeric:tabular-nums;border:1px solid var(--b);border-radius:10px;padding:6px 10px}.ex-time.hot{color:#fb7185;border-color:#fb7185;animation:pulse 1s infinite}
+.lx-top .ex-sub,.ex2 .lx-top .ex-sub{width:auto!important;height:auto!important;min-width:0;border-radius:12px!important;padding:9px 16px!important;font-size:.88rem;flex:none}.ex2{max-width:860px}
+.ex-parts{display:flex;flex-wrap:wrap;gap:8px;padding:8px 0 12px;scrollbar-width:none}.ex-parts::-webkit-scrollbar{display:none}
+.ex-pt{flex:none;border:1px solid var(--b);border-radius:14px;padding:8px 10px;background:var(--p)}.ex-pt.on{border-color:#8b5cf6;background:rgba(139,92,246,.08)}
+.ex-pt small{display:block;font-size:.66rem;font-weight:800;color:var(--m);text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px}
+.ex-nums{display:flex;gap:5px}.ex-nums button{width:30px;height:30px;padding:0;border-radius:9px;font-size:.78rem;font-weight:800;background:#1a1d27;border:1px solid var(--b);box-shadow:none}
+.ex-nums button.ok{background:rgba(139,92,246,.3);border-color:rgba(139,92,246,.6)}.ex-nums button.cur{outline:2px solid #38bdf8;outline-offset:1px}.ex-nums button.fl{box-shadow:inset 0 -3px 0 #fbbf24}
+.ex-card{border:1px solid var(--b);background:var(--p);border-radius:20px;padding:18px}
+.ex-text{border:1px solid var(--b);border-radius:14px;background:var(--p2);margin:0 0 14px}.ex-text summary{cursor:pointer;padding:12px 14px;font-weight:700}.ex-text>div{padding:0 16px 16px;line-height:1.7;font-size:1rem;color:#e2e8f0;max-height:300px;overflow:auto}
+.ex-audio{display:flex;align-items:center;gap:14px;margin:0 0 14px;padding:12px;border-radius:14px;background:var(--p2);border:1px solid var(--b)}.ex-audio small{display:block;color:var(--m)}.ex-audio .og-pbig{width:62px;height:62px;border-radius:18px}.ex-audio .og-pbig[disabled]{opacity:.35}
+.ex-q{display:flex;gap:12px;align-items:flex-start}.ex-n{width:30px;height:30px;border-radius:10px;background:var(--grad);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none;color:#fff}
+.ex-opts{display:flex;flex-direction:column;gap:8px;margin-top:12px}.ex-opts button{display:flex;align-items:center;gap:12px;text-align:left;padding:13px 14px;border-radius:14px;border:1.5px solid var(--b2);background:transparent;font-size:1rem;box-shadow:none}
+.ex-opts button span{width:26px;height:26px;border-radius:8px;border:1.5px solid var(--b2);display:grid;place-items:center;font-size:.75rem;font-weight:800;color:var(--m);flex:none}
+.ex-opts button.on{border-color:#8b5cf6;background:rgba(139,92,246,.12)}.ex-opts button.on span{background:#8b5cf6;border-color:#8b5cf6;color:#fff}
+.ex-in{display:inline-block;width:150px;margin:0 4px;padding:6px 10px;border-radius:10px;border:1.5px solid #8b5cf6;background:rgba(139,92,246,.08);font-size:1rem}.ex-in.w{width:min(320px,90%)}
+.ex-fix{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.ex-fix button{padding:8px 11px;border-radius:10px;border:1.5px solid var(--b2);background:transparent;font-size:1rem;box-shadow:none}.ex-fix button.on{border-color:#fb7185;background:rgba(251,113,133,.14);text-decoration:line-through}
+.ex-nav button.fl{color:#fbbf24;border-color:rgba(251,191,36,.6)}
+.ex-modal{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.65);display:grid;place-items:center;padding:16px;backdrop-filter:blur(4px)}
+.ex-mc{width:min(420px,100%);border-radius:22px;background:#0f1117;border:1px solid var(--b2);padding:22px;animation:ogUp .3s var(--ease)}.ex-mc h3{margin:0 0 8px}.ex-mc .row{justify-content:flex-end;gap:8px;margin-top:14px}
+.ex-res{display:flex;align-items:center;gap:20px;flex-wrap:wrap;border-radius:22px;padding:22px;border:1px solid var(--b);position:relative;background:radial-gradient(500px 220px at 0 0,rgba(74,222,128,.15),transparent 70%),var(--p)}
+.ex-res.no{background:radial-gradient(500px 220px at 0 0,rgba(251,113,133,.14),transparent 70%),var(--p)}.ex-res h2{margin:4px 0}
+.ex-ring{transform:rotate(-90deg)}.ex-ring circle{fill:none;stroke-width:10}.ex-ring .b{stroke:#1f2330}.ex-ring .f{stroke:url(#rg2);stroke-linecap:round;stroke:#8b5cf6;transition:stroke-dashoffset 1.2s var(--ease)}
+.ex-res.ok .ex-ring .f{stroke:#4ade80}.ex-res.no .ex-ring .f{stroke:#fb7185}
+.ex-rv{position:absolute;left:22px;width:128px;height:128px;display:flex;flex-direction:column;align-items:center;justify-content:center}.ex-rv b{font-size:1.9rem}.ex-rv small{color:var(--m)}
+.ex-bd{display:flex;flex-direction:column;gap:8px;margin-top:14px;border:1px solid var(--b);border-radius:18px;padding:14px;background:var(--p)}
+.ex-bd>div{display:grid;grid-template-columns:190px 1fr 46px;gap:10px;align-items:center;font-size:.86rem}.ex-bd b{text-align:right}
+.ex-rev{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}.ex-rev button{display:flex;align-items:center;gap:10px;text-align:left;padding:12px;border-radius:14px;background:var(--p);border:1px solid rgba(251,113,133,.35);box-shadow:none}.ex-rev small{display:block;color:var(--m)}
+.ex-list{display:flex;flex-direction:column;gap:8px}.ex-it{border:1px solid var(--b);border-radius:14px;background:var(--p)}.ex-it.no{border-color:rgba(251,113,133,.35)}
+.ex-it summary{display:flex;align-items:center;gap:10px;padding:12px;cursor:pointer;list-style:none}.ex-it summary::-webkit-details-marker{display:none}.ex-it.ok summary{color:#cbd5e1}.ex-it.ok summary>:last-child{color:var(--g)}.ex-it.no summary>:last-child{color:var(--r)}
+.ex-d{padding:0 14px 14px 52px;display:flex;flex-direction:column;gap:6px}.ex-d small{display:block;font-size:.68rem;font-weight:800;color:var(--m);text-transform:uppercase;letter-spacing:.05em}.ex-d .g{color:#86efac}.ex-d .r{color:#fda4af}.ex-d p{margin:4px 0;color:#cbd5e1}
+.ex-btns{display:flex;flex-direction:column;gap:8px;min-width:220px}
+@media(max-width:800px){.ex-parts{flex-wrap:nowrap;overflow-x:auto}.ex-bd>div{grid-template-columns:1fr 70px 40px}.ex-bd span{font-size:.76rem}.ex-d{padding-left:14px}.ex2 .lx-top .msg{display:none}.ex-btns{width:100%}}
 </style>
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo"><svg class="sfmark" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="sfgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs><rect width="512" height="512" rx="120" fill="url(#sfgh)"/><path fill="#fff" d="M118 254a18 18 0 0 1 36 0v28a18 18 0 0 1-36 0zM178 190a18 18 0 0 1 36 0v92a18 18 0 0 1-36 0zM238 122a18 18 0 0 1 36 0v160a18 18 0 0 1-36 0zM298 178a18 18 0 0 1 36 0v104a18 18 0 0 1-36 0zM358 234a18 18 0 0 1 36 0v48a18 18 0 0 1-36 0z"/><g fill="#fff" opacity=".34"><rect x="118" y="318" width="36" height="27" rx="18"/><rect x="178" y="318" width="36" height="54" rx="18"/><rect x="238" y="318" width="36" height="82" rx="18"/><rect x="298" y="318" width="36" height="59" rx="18"/><rect x="358" y="318" width="36" height="35" rx="18"/></g></svg></div><div class="bname">ShadowFlow <small>v31</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v32</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1053,7 +1109,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v31</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v32</span></div>
  </div>
 </section>
 
@@ -1501,6 +1557,7 @@ function getDur(){try{if(cur.type==='yt'&&ytp&&ytp.getDuration)return ytp.getDur
 function setSpeed(v){v=parseFloat(v);try{cur.type==='yt'?ytp&&ytp.setPlaybackRate&&ytp.setPlaybackRate(v):($('locvid').playbackRate=v)}catch(e){}}
 
 function openYT(v,at=0){
+  if(!vidGate(v.id))return;
   {const r=S.resume[v.id];if(!at&&r&&r.t>8&&(!r.d||r.t<r.d-15)){at=Math.max(0,r.t-2);setTimeout(()=>resumeBar(at),600)}else setTimeout(()=>{const b=$('resbar');if(b)b.classList.add('hide')},0)}
   cur={type:'yt',id:v.id,title:v.title,thumb:v.thumb,ch:v.ch};
   addVHist({type:'yt',id:v.id,title:v.title,thumb:v.thumb||('https://i.ytimg.com/vi/'+v.id+'/mqdefault.jpg'),ch:v.ch||''});
@@ -1550,7 +1607,7 @@ async function handleBlocked(){
 }
 const blockedMsg=()=>'⛔ Ninguna versión permite reproducirse aquí. <button onclick="document.getElementById(\'file2\').click()">📁 Cargar audio/video local</button> (la letra se conserva).';
 function openLocal(f,keep){
-  if(!f)return;
+  if(!f)return;if(!keep&&!vidGate('file:'+f.name+':'+f.size))return;
   curFile=f;
   const old=cur&&cur.id,had=keep&&cur&&cur.type==='yt'&&subs.length;
   cur={type:'file',id:'file:'+f.name,title:f.name};
@@ -4134,10 +4191,6 @@ function cCopy(k){const x=S.course.saved[k];if(gSaveOne(x)){save();toast('📚 �
 function cCopyAll(){let n=0;S.course.saved.forEach(x=>{if(gSaveOne(x))n++});save();toast(n?'📚 '+n+' palabras copiadas a Vocabulario':'Ya estaban todas')}
 
 /* ===================== 39. PRESENTACIÓN INICIAL (v28) ===================== */
-function SF_MARK(s,talk){const H=[64,128,196,140,84],X=[118,178,238,298,358];
-  return '<svg class="sfmark'+(talk?' talk':'')+'" width="'+s+'" height="'+s+'" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="sfg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs><rect width="512" height="512" rx="120" fill="url(#sfg)"/>'
-  +H.map((h,i)=>'<rect class="b" style="animation-delay:'+(i*.11)+'s" x="'+X[i]+'" y="'+(300-h)+'" width="36" height="'+h+'" rx="18" fill="#fff"/>').join('')
-  +H.map((h,i)=>'<rect class="r" style="animation-delay:'+(i*.11)+'s" x="'+X[i]+'" y="318" width="36" height="'+Math.round(h*.42)+'" rx="18" fill="#fff" opacity=".34"/>').join('')+'</svg>'}
 const IC={
  home:'<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
  head:'<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/>',
@@ -4237,23 +4290,6 @@ function obFinish(lesson){const k=$('ob-key');if(k&&k.value.trim()){S.gkey=k.val
   if(lesson){obEnd('learn');try{lxOpen(lxNext().id)}catch(e){}}else obEnd('home')}
 
 /* prueba de nivel adaptativa */
-function obPool(){const P={};GRAM.forEach(t=>{if(!LEVELS.includes(t.lv))return;(t.q||[]).forEach(q=>{if(q[0]==='mc'&&q[2].length>=3)(P[t.lv]=P[t.lv]||[]).push(q)})});return P}
-function obTestStart(){S.onb.test=1;save();const st=['A1','A2','B1','B2','C1'];let li=Math.max(0,st.indexOf(S.onb.self||'A2'));
-  OBT={P:obPool(),st,li,n:10,k:0,ok:0,used:new Set(),log:[],pick:null,fb:null,t0:Date.now()};obNextQ();OBK='test';renderOb()}
-function obNextQ(){const lv=OBT.st[OBT.li],pool=(OBT.P[lv]||[]).filter(q=>!OBT.used.has(q));const q=pool[Math.floor(Math.random()*pool.length)];OBT.used.add(q);
-  const ord=q[2].map((x,i)=>i).sort(()=>Math.random()-.5);OBT.q={lv,stem:q[1],opts:ord.map(i=>q[2][i]),ans:ord.indexOf(q[3]),why:q[4]};OBT.pick=null;OBT.fb=null}
-function obTestHtml(){const q=OBT.q,fb=OBT.fb;
-  let h='<div class="og-qh"><span>Pregunta '+(OBT.k+1)+' de '+OBT.n+'</span><span class="og-lv">'+q.lv+'</span></div><h2 class="og-stem">'+esc(q.stem).replace(/_{2,}/g,'<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>')+'</h2><p class="msg" style="margin:0 0 14px">Elige la opción correcta.</p>'
-   +'<div class="og-list">'+q.opts.map((x,i)=>{let c='og-opt';if(fb){if(i===q.ans)c+=' ok';else if(i===OBT.pick)c+=' bad';else c+=' dim'}else if(OBT.pick===i)c+=' on';return '<button class="'+c+'" '+(fb?'disabled':'')+' onclick="OBT.pick='+i+';renderOb()"><span class="og-key">'+(i+1)+'</span><b>'+esc(x)+'</b></button>'}).join('')+'</div>'
-   +(fb?'':'<button class="og-link" onclick="OBT.pick=-1;obCheck()">No lo sé</button>');
-  if(fb)h+='<div class="og-fb '+(fb.ok?'ok':'bad')+'"><div class="og-fbh">'+ic(fb.ok?'check':'x',20)+'<b>'+(fb.ok?['¡Excelente!','¡Correcto!','¡Muy bien!'][OBT.k%3]:'Respuesta correcta: '+esc(q.opts[q.ans]))+'</b></div>'+(q.why?'<small>'+esc(q.why)+'</small>':'')+'<button class="og-cta" onclick="obAfter()">Continuar</button></div>';
-  else h+=obCta('Comprobar',OBT.pick!==null,'obCheck()');
-  return '<div class="og-body test">'+h+'</div>'}
-function obCheck(){const q=OBT.q,ok=OBT.pick===q.ans;OBT.fb={ok};OBT.log.push([q.lv,ok]);if(ok)OBT.ok++;try{sfx(ok?'ok':'bad')}catch(e){}renderOb()}
-function obAfter(){const ok=OBT.fb.ok;OBT.k++;OBT.li=Math.max(0,Math.min(4,OBT.li+(ok?1:-1)));
-  if(OBT.k>=OBT.n){const by={};OBT.log.forEach(([l,o])=>{by[l]=by[l]||[0,0];by[l][o?0:1]++});let r='A1';OBT.st.forEach(l=>{const x=by[l];if(x&&x[0]>=1&&x[0]>=x[1])r=l});
-    if(r==='C1'&&by.C1&&by.C1[1]===0&&by.C1[0]>=2)r='C2';OBT.res=r;setLevel(r);S.onb.placed=r;save();OBK='res';try{sfx('ok')}catch(e){}return renderOb()}
-  obNextQ();renderOb()}
 function obQuitTest(){OBK='mcer';S.onb.test=0;renderOb()}
 
 /* cuenta desde la presentación */
@@ -6523,14 +6559,389 @@ q:[["mc","“Worked” ends with the sound ___.",["/t/","/d/","/ɪd/"],0,"Despu�
 ["ord","She finished the project yesterday","Terminó el proyecto ayer."],
 ["fix","I work-ed all day (2 sílabas).","work-ed","workt","Una sílaba."]]}
 );
-{const ORD=['be','sit_hi','pron','there','art','dem','have','qw','pres','imp','can','adjs','gen','prep','time','sit_cafe','sit_shop','pastbe','letsug','sit_dir','past','irr','comp','adv','count','too','freq','seq','fut','plans','ppexp','mod1','verbing','refl','prepm','sit_phone','sit_plans','sit_doc','sit_hotel','pp','ppc','usedto','cond1','sit_op','gerinf','adjing','prepadj','pas1','rel','indq','phr','tags','shoulda','futcont','make','con1','sit_job','sit_email','sit_comp','perf','cond2','wish','compadv','pas2','caus','rep','ded','better','relred','artadv','both','ever','phr2','con2','sit_meet','sit_pres','sit_neg','sit_essay','futp','inv','cleft','part','hedge','nomin','front','likely','condalt','pas3','con3','phr3','c1w','sit_graph','sit_deb','subj','emph','nuance','ellip','reg','disc','neg2','wform','idiom','humour','sit_rep','red1','red2','weak','pal','flap','link','stress','inton','th','ed'];
+
+GRAM.push(
+{id:"alph",lv:"A1",ic:"🔤",t:"El alfabeto y deletrear",f:"A /eɪ/ · E /iː/ · I /aɪ/ · How do you spell…?",why:"Deletrear tu nombre, tu correo y entender códigos.",
+c:[["Las letras difíciles","A /eɪ/ · E /iː/ · I /aɪ/ · G /dʒiː/ · J /dʒeɪ/ · Y /waɪ/",[["My name is Eva: E-V-A.","Me llamo Eva: E-V-A."],["G as in Germany, J as in Japan.","G de Alemania, J de Japón."],["Is that Y or I?","¿Es Y o I?"]],"La E se dice “i” y la I se dice “ai”: ¡al revés que en español!"],
+["Deletrear","How do you spell…? · double · at · dot",[["How do you spell your surname?","¿Cómo se escribe tu apellido?"],["It's double L: Wells.","Es doble L: Wells."],["ana dot ruiz at gmail dot com","ana.ruiz@gmail.com"]],"@ = at · . = dot · _ = underscore · - = dash."]],
+e:[["My email is ana arroba gmail…","My email is ana at gmail dot com.","@ = at."],["How do you write your name? (deletrear)","How do you spell your name?","Deletrear = spell."]],
+k:["Practica deletreando tu nombre completo y tu correo en voz alta."],
+r:[["📞 Llamada","Could you spell that for me, please?","¿Me lo podría deletrear, por favor?"],["🏨 Hotel","My booking reference is K-7-Q-2.","Mi código de reserva es K-7-Q-2."],["📧 Formulario","It's info underscore shop at yahoo dot com.","Es info_shop@yahoo.com."]],
+q:[["mc","How do you ___ your name?",["write","spell","say"],1,"Deletrear = spell."],
+["mc","The @ symbol is read as ___.",["arroba","at","in"],1,"@ = at."],
+["mc","“ll” in “Wells” is read as ___.",["two L","double L","L L"],1,"Double L."],
+["lis","E for Egypt.","¿Qué letra escuchaste?",["E","I","A"],0,"E se pronuncia /iː/."],
+["gap","My email is luis ___ hotmail dot com.",["at"],"@ = at."],
+["gap","Could you ___ your surname, please?",["spell"],"Spell."],
+["ord","How do you spell your surname","¿Cómo se escribe tu apellido?"],
+["fix","How do you write your name letter by letter?","write","spell","Deletrear = spell."]]},
+{id:"num",lv:"A1",ic:"💲",t:"Números, precios y cantidades",f:"thirteen vs thirty · $4.99 · a hundred and five",why:"Comprar, pagar, dar teléfonos y entender precios.",
+c:[["Números clave","13 thirteen · 30 thirty · 100 a hundred · 1,000 a thousand",[["fifteen (15) – fifty (50)","quince – cincuenta"],["one hundred and twenty (120)","ciento veinte"],["two thousand twenty-six (2026)","dos mil veintiséis"]],"-teen: acento al final (fifTEEN). -ty: acento al inicio (FIFty)."],
+["Precios y teléfonos","$4.99 = four ninety-nine · 0 = “oh” en teléfonos",[["It's twelve fifty.","Son doce cincuenta."],["My number is nine-eight-seven, oh-four…","Mi número es 987, 04…"],["That's thirty soles, please.","Son treinta soles, por favor."]],""]],
+e:[["One hundred twenty","One hundred and twenty","En británico va and."],["Twenty dollar","Twenty dollars","Plural."]],
+k:["Si dudas entre 15 y 50, pregunta: Is that one-five or five-zero?"],
+r:[["🛒 Caja","That comes to nineteen ninety-five.","Son diecinueve noventa y cinco."],["📱 Teléfono","Can you repeat the last three numbers?","¿Puede repetir los últimos tres números?"],["🏠 Dirección","I live at 340 Pine Street.","Vivo en el 340 de la calle Pine."]],
+q:[["mc","15 is ___.",["fifty","fifteen","fiveteen"],1,"15 = fifteen."],
+["mc","$3.50 is read as ___.",["three fifty","thirty-five","three five zero"],0,"Three fifty."],
+["mc","How ___ is this bag?",["many","much","cost"],1,"Precio → how much."],
+["lis","It costs forty dollars.","¿Cuánto cuesta?",["$40","$14","$4"],0,"Forty = 40."],
+["gap","1,000 = a ___.",["thousand"],"Thousand."],
+["gap","Two ___ (dollar), please.",["dollars"],"Plural."],
+["ord","How much are these tickets","¿Cuánto cuestan estas entradas?"],
+["tr","Son veinte dólares.","DOLLARS","It's ___.",["twenty dollars"],"Twenty dollars."]]},
+{id:"fam",lv:"A1",ic:"👨‍👩‍👧",t:"La familia y describir personas",f:"my brother · she's tall · he has got blue eyes",why:"Hablar de tu familia y describir cómo son las personas.",
+c:[["La familia","mother/father · brother/sister · son/daughter · aunt/uncle · cousin · grandparents",[["I have two brothers and a sister.","Tengo dos hermanos y una hermana."],["My cousin lives in Spain.","Mi primo vive en España."],["My parents are retired.","Mis padres están jubilados."]],"Parents = padres (papá y mamá). Relatives = parientes."],
+["Describir","be + tall/short/young · have got + hair/eyes",[["She's tall and slim.","Es alta y delgada."],["He has got short dark hair.","Tiene el pelo corto y oscuro."],["My grandma is very kind.","Mi abuela es muy amable."]],"Pelo y ojos con have got: She's got green eyes."]],
+e:[["My fathers are teachers.","My parents are teachers.","Padres = parents."],["She is blue eyes.","She has got blue eyes.","Ojos con have got."]],
+k:["Orden para describir: altura → cuerpo → pelo → ojos → personalidad."],
+r:[["📸 Foto","This is my sister on her wedding day.","Esta es mi hermana el día de su boda."],["🗣️ Conversación","Do you have any brothers or sisters? — No, I'm an only child.","¿Tienes hermanos? — No, soy hijo único."],["🔎 Descripción","He's in his thirties, with a beard and glasses.","Tiene unos treinta y tantos, con barba y lentes."]],
+q:[["mc","My mother's sister is my ___.",["cousin","aunt","niece"],1,"Aunt = tía."],
+["mc","My ___ are my mother and father.",["fathers","parents","relatives"],1,"Parents."],
+["mc","She ___ long curly hair.",["is","has got","have"],1,"Has got."],
+["gap","I'm an ___ child. I have no brothers or sisters.",["only"],"Only child."],
+["gap","My uncle's son is my ___.",["cousin"],"Cousin."],
+["fix","He is green eyes.","is","has got","Ojos con have got."],
+["ord","My brother is taller than me","Mi hermano es más alto que yo."],
+["tr","Tengo dos hermanas.","SISTERS","I have ___.",["two sisters","got two sisters"],"Two sisters."]]},
+{id:"routine",lv:"A1",ic:"⏰",t:"Tu rutina diaria",f:"I get up · I have breakfast · I go to work",why:"Contar tu día con verbos y expresiones de todos los días.",
+c:[["Mañana","wake up · get up · have a shower · have breakfast · go to work",[["I wake up at six and get up at six fifteen.","Me despierto a las seis y me levanto a las seis y cuarto."],["I have a shower and get dressed.","Me ducho y me visto."],["I go to work by bus.","Voy al trabajo en bus."]],"Have breakfast/lunch/dinner (sin the)."],
+["Tarde y noche","finish work · get home · cook dinner · go to bed",[["I finish work at five.","Termino de trabajar a las cinco."],["I get home at about seven.","Llego a casa a eso de las siete."],["I usually go to bed at eleven.","Normalmente me acuesto a las once."]],"Get home (sin to): I get home late."]],
+e:[["I go to the bed at 11.","I go to bed at 11.","Sin the."],["I arrive to home.","I get home.","Get home."]],
+k:["Cuenta tu rutina cada mañana en voz baja mientras te preparas: práctica gratis."],
+r:[["📱 Chat","I'm getting ready, see you in 20!","Me estoy alistando, ¡te veo en 20!"],["💼 Entrevista","I usually start work at 8 and finish at 5.","Normalmente empiezo a las 8 y termino a las 5."],["🏋️ Hábitos","I go to the gym before work.","Voy al gimnasio antes del trabajo."]],
+q:[["mc","I ___ breakfast at seven.",["take","have","do"],1,"Have breakfast."],
+["mc","I go to ___ at eleven.",["the bed","bed","a bed"],1,"Go to bed."],
+["mc","She ___ home at 6 p.m.",["gets","arrives","goes to"],0,"Get home."],
+["gap","I wake ___ at 6 a.m.",["up"],"Wake up."],
+["gap","He ___ dressed quickly.",["gets"],"Get dressed."],
+["fix","I arrive to home at eight.","arrive to home","get home","Get home."],
+["ord","I have a shower every morning","Me ducho todas las mañanas."],
+["lis","I usually have lunch at one.","¿Qué escuchaste?",["I usually have lunch at one.","I usually have lunch alone.","I usually had lunch at one."],0,"Have lunch at one."]]},
+{id:"weather",lv:"A2",ic:"🌦️",t:"El clima y la charla casual",f:"It's sunny · It's going to rain · Lovely day, isn't it?",why:"El tema número uno para empezar una conversación.",
+c:[["Describir el clima","It's + sunny/cloudy/windy/rainy · It's raining · It's freezing",[["It's sunny but a bit windy.","Hace sol pero un poco de viento."],["It's pouring with rain!","¡Está lloviendo a cántaros!"],["It's freezing this morning.","Hace un frío tremendo esta mañana."]],"Adjetivo con -y: sun → sunny, cloud → cloudy."],
+["Charla casual","Lovely day, isn't it? · What's the forecast? · It's supposed to…",[["Lovely day, isn't it?","Lindo día, ¿no?"],["What's the forecast for tomorrow?","¿Cuál es el pronóstico para mañana?"],["It's supposed to rain later.","Se supone que lloverá más tarde."]],""]],
+e:[["Is raining.","It's raining.","Sujeto it."],["Today makes cold.","It's cold today.","Clima con be."]],
+k:["El clima con it + be: nunca “makes” como en español (hace frío)."],
+r:[["🏢 Ascensor","Terrible weather today, isn't it?","Qué clima tan feo hoy, ¿no?"],["✈️ Viaje","Pack a jacket, it gets chilly at night.","Lleva una chaqueta, de noche refresca."],["📺 Noticias","Heavy rain is expected in the north.","Se esperan lluvias fuertes en el norte."]],
+q:[["mc","It's very ___ today. Take your sunglasses.",["sun","sunny","sunning"],1,"Sunny."],
+["mc","Take an umbrella. It's going to ___.",["rain","raining","rainy"],0,"Going to + verbo."],
+["mc","Today ___ cold.",["makes","is","it is"],1,"It's cold → is."],
+["gap","What's the ___ for the weekend? — Sunny!",["forecast"],"Forecast."],
+["gap","It's ___ (freeze). I can't feel my fingers!",["freezing"],"Freezing."],
+["fix","Today makes a lot of heat.","makes a lot of heat","is very hot","It's very hot."],
+["ord","It is supposed to rain later","Se supone que lloverá más tarde."],
+["tr","Hace mucho viento.","WINDY","It's ___.",["very windy","really windy"],"Windy."]]},
+{id:"house",lv:"A2",ic:"🏡",t:"La casa: alquilar y describir",f:"two-bedroom flat · Is it furnished? · The rent is…",why:"Buscar dónde vivir y describir tu casa.",
+c:[["Describir","a two-bedroom flat · living room · kitchen · balcony · furnished",[["It's a two-bedroom flat near the centre.","Es un depa de dos dormitorios cerca del centro."],["The kitchen is small but modern.","La cocina es pequeña pero moderna."],["It has a balcony with a view.","Tiene un balcón con vista."]],"Flat (británico) = apartment (americano)."],
+["Alquilar","How much is the rent? · Are bills included? · When is it available?",[["How much is the rent a month?","¿Cuánto es el alquiler al mes?"],["Are bills included?","¿Los servicios están incluidos?"],["Can I see it this weekend?","¿Puedo verlo este fin de semana?"]],"Deposit = garantía. Landlord = arrendador."]],
+e:[["A flat of two bedrooms.","A two-bedroom flat.","Adjetivo compuesto sin -s."],["The rent costs 500.","The rent is 500.","Rent is."]],
+k:["Adjetivos compuestos con número nunca llevan -s: a two-bedroom flat, a five-minute walk."],
+r:[["📲 Anuncio","Bright studio, fully furnished, close to the metro.","Estudio luminoso, amoblado, cerca del metro."],["📞 Llamada","Is the flat still available?","¿El depa sigue disponible?"],["🏠 Visita","Is there much noise at night?","¿Hay mucho ruido de noche?"]],
+q:[["mc","It's a ___ flat.",["three-bedrooms","three-bedroom","three bedroom's"],1,"Sin -s."],
+["mc","Are the bills ___?",["include","included","including"],1,"Included."],
+["mc","The person who owns the flat is the ___.",["landlord","tenant","neighbour"],0,"Landlord."],
+["gap","How much is the ___ a month?",["rent"],"Rent."],
+["gap","Is the flat still ___? I'd like to see it.",["available"],"Available."],
+["fix","I'm looking for a flat of two bedrooms.","a flat of two bedrooms","a two-bedroom flat","Compuesto."],
+["ord","Can I see the flat this weekend","¿Puedo ver el depa este fin de semana?"],
+["tr","El depa está amoblado.","FURNISHED","The flat ___.",["is furnished"],"Is furnished."]]},
+{id:"sit_trans",lv:"A2",ic:"🚇",t:"Situación real: transporte público",f:"A single to…, please · Which platform? · Does this bus go to…?",why:"Moverte en bus, metro y tren sin perderte.",
+c:[["Comprar y preguntar","a single/return ticket · Which platform…? · Does this bus go to…?",[["A return ticket to Oxford, please.","Un boleto de ida y vuelta a Oxford, por favor."],["Which platform does it leave from?","¿De qué andén sale?"],["Does this bus go to the airport?","¿Este bus va al aeropuerto?"]],"Single = solo ida · return = ida y vuelta."],
+["En el viaje","get on / get off · change at · next stop",[["Get off at the third stop.","Bájate en la tercera parada."],["Change at Central for the green line.","Cambia en Central a la línea verde."],["Is this seat taken?","¿Este asiento está ocupado?"]],"Get on/off para bus, tren y avión; get in/out para auto y taxi."]],
+e:[["Go down from the bus.","Get off the bus.","Bajarse → get off."],["A ticket of return.","A return ticket.","Return ticket."]],
+k:["Pregunta siempre el andén (platform) y la parada (stop) donde bajas."],
+r:[["🚌 Bus","Could you tell me when we get to the museum?","¿Me avisa cuando lleguemos al museo?"],["🚆 Estación","The 10:15 to Madrid is delayed by 20 minutes.","El de las 10:15 a Madrid tiene 20 minutos de retraso."],["🚕 Taxi","Can you drop me off at the corner?","¿Me deja en la esquina?"]],
+q:[["mc","I need to ___ the bus at the next stop.",["go down","get off","get out"],1,"Get off."],
+["mc","A ___ ticket to Lima, please. I'm coming back tomorrow.",["single","return","one"],1,"Ida y vuelta → return."],
+["mc","Which ___ does the train leave from?",["platform","door","station"],0,"Platform."],
+["gap","You need to change ___ Central Station.",["at"],"Change at."],
+["gap","Is this seat ___? — No, go ahead.",["taken","free"],"Is this seat taken?"],
+["fix","We need to go down of the train here.","go down of","get off","Get off."],
+["ord","Does this bus go to the city centre","¿Este bus va al centro?"],
+["lis","The next train to the airport leaves from platform four.","¿De qué andén sale?",["4","14","40"],0,"Platform four."]]},
+{id:"mustnt",lv:"A2",ic:"🚫",t:"Must, have to, mustn't, don't have to",f:"mustn't = prohibido · don't have to = no es necesario",why:"Una diferencia clave que confunde a casi todos.",
+c:[["Obligación","must (lo siento yo / reglas escritas) · have to (obligación externa)",[["I must call my mum.","Tengo que llamar a mi mamá (yo lo siento)."],["I have to wear a uniform at work.","Tengo que usar uniforme en el trabajo."],["Passengers must show their passports.","Los pasajeros deben mostrar su pasaporte."]],"En pasado solo had to."],
+["¡Ojo con el negativo!","mustn't = prohibido · don't have to = no es necesario",[["You mustn't smoke here.","No puedes fumar aquí (prohibido)."],["You don't have to come if you're tired.","No tienes que venir si estás cansado."],["We didn't have to pay. It was free.","No tuvimos que pagar. Era gratis."]],""]],
+e:[["You don't have to touch it! (peligroso)","You mustn't touch it!","Prohibido → mustn't."],["I musted go.","I had to go.","Pasado → had to."]],
+k:["Mustn't = ⛔ · Don't have to = 🤷 (opcional)."],
+r:[["🏊 Piscina","You mustn't run near the pool.","No se puede correr cerca de la piscina."],["💼 Trabajo","You don't have to wear a tie on Fridays.","Los viernes no es necesario usar corbata."],["✈️ Aeropuerto","You have to check in two hours before.","Tienes que hacer el check-in dos horas antes."]],
+q:[["mc","You ___ use your phone during the exam. It's forbidden.",["don't have to","mustn't","haven't to"],1,"Prohibido → mustn't."],
+["mc","It's Sunday. I ___ get up early.",["mustn't","don't have to","must"],1,"No necesario → don't have to."],
+["mc","Yesterday I ___ work late.",["must","had to","have to"],1,"Pasado → had to."],
+["gap","Students ___ (have) to wear a uniform.",["have"],"Have to."],
+["gap","You ___ tell anyone. It's a secret!",["mustn't","must not"],"Prohibido."],
+["fix","You don't have to cross when the light is red.","don't have to","mustn't","Prohibido → mustn't."],
+["ord","You don't have to bring anything","No tienes que traer nada."],
+["tr","No es necesario que pagues.","HAVE","You ___.",["don't have to pay","do not have to pay"],"Don't have to."]]},
+{id:"subjq",lv:"B1",ic:"🎯",t:"Preguntas de sujeto y de objeto",f:"Who called you? · Who did you call?",why:"Una diferencia sutil que cambia totalmente la pregunta.",
+c:[["Pregunta de objeto","Wh- + auxiliar + sujeto + verbo",[["Who did you call?","¿A quién llamaste?"],["What did she buy?","¿Qué compró ella?"],["Which team do you support?","¿A qué equipo apoyas?"]],""],
+["Pregunta de sujeto","Wh- (sujeto) + verbo (sin auxiliar)",[["Who called you?","¿Quién te llamó?"],["What happened?","¿Qué pasó?"],["Which team won?","¿Qué equipo ganó?"]],"Si la palabra Wh- ES el sujeto, no hay do/does/did."]],
+e:[["What did happen?","What happened?","Sujeto → sin did."],["Who did break the window?","Who broke the window?","Sujeto → sin did."]],
+k:["Pregúntate: ¿la respuesta es quien HACE la acción? → pregunta de sujeto, sin auxiliar."],
+r:[["🚨 Noticia","What caused the accident?","¿Qué causó el accidente?"],["🏢 Oficina","Who took my stapler?","¿Quién se llevó mi engrapadora?"],["📺 Serie","Who are you talking to?","¿Con quién estás hablando?"]],
+q:[["mc","Who ___ the cake? — Ana made it.",["did make","made","does make"],1,"Sujeto → sin did."],
+["mc","Who ___ invite to the party? — I invited Leo.",["you did","did you","you"],1,"Objeto → did you."],
+["mc","What ___? — There was an accident.",["happened","did happen","happens did"],0,"Sujeto → happened."],
+["gap","Which team ___ (win) the match yesterday?",["won"],"Sujeto → won."],
+["gap","What ___ you say? I didn't hear.",["did"],"Objeto → did."],
+["fix","Who did tell you that?","did tell","told","Sujeto → told."],
+["ord","Who lives in that house","¿Quién vive en esa casa?"],
+["tr","¿Quién te ayudó?","HELPED","Who ___?",["helped you"],"Sujeto → helped."]]},
+{id:"still",lv:"B1",ic:"⌛",t:"Still, yet, already, just",f:"already done · not … yet · still · just",why:"Matizar el tiempo: lo que ya pasó, lo que falta y lo que sigue.",
+c:[["Already, yet, just","already (ya, antes de lo esperado) · yet (todavía no / ya en preguntas) · just (recién)",[["I've already finished.","Ya terminé."],["Have you eaten yet?","¿Ya comiste?"],["She's just left.","Se acaba de ir."]],"Yet va al final; already y just van antes del participio."],
+["Still","still = todavía (sigue pasando)",[["I'm still waiting.","Todavía estoy esperando."],["He still lives with his parents.","Todavía vive con sus padres."],["I still haven't decided.","Todavía no he decidido."]],"Still haven't = más impaciencia que haven't … yet."]],
+e:[["I didn't finish yet.","I haven't finished yet.","Con yet, presente perfecto (británico)."],["I yet haven't seen it.","I haven't seen it yet.","Yet al final."]],
+k:["Yet → al final. Already/just → en medio. Still → antes del verbo."],
+r:[["📦 Pedido","My order still hasn't arrived.","Mi pedido todavía no llega."],["💬 Chat","Have you seen the new episode yet?","¿Ya viste el nuevo episodio?"],["🏢 Trabajo","I've just sent you the file.","Te acabo de enviar el archivo."]],
+q:[["mc","Have you finished ___?",["already","yet","still"],1,"Pregunta → yet al final."],
+["mc","I've ___ eaten, thanks. I'm full.",["yet","already","still"],1,"Ya → already."],
+["mc","It's 10 p.m. and he's ___ working.",["yet","still","already"],1,"Sigue → still."],
+["gap","She has ___ left. You missed her by a minute.",["just"],"Recién → just."],
+["gap","We haven't decided ___.",["yet"],"Todavía no → yet."],
+["fix","I didn't see the film yet.","didn't see","haven't seen","Presente perfecto."],
+["ord","I still have not found my keys","Todavía no encuentro mis llaves."],
+["tr","Ya lo hice.","ALREADY","I've ___.",["already done it"],"Already + participio."]]},
+{id:"sonei",lv:"B1",ic:"🤝",t:"So do I / Neither do I",f:"So + aux + I · Neither + aux + I",why:"Decir “yo también” y “yo tampoco” como un nativo.",
+c:[["Yo también","afirmativo → So + auxiliar + sujeto",[["I love pizza. — So do I.","Me encanta la pizza. — A mí también."],["I'm tired. — So am I.","Estoy cansado. — Yo también."],["She went to Cusco. — So did I.","Ella fue a Cusco. — Yo también."]],"El auxiliar copia el tiempo de la frase original."],
+["Yo tampoco","negativo → Neither + auxiliar + sujeto",[["I can't swim. — Neither can I.","No sé nadar. — Yo tampoco."],["I didn't like it. — Neither did I.","No me gustó. — A mí tampoco."],["I haven't been there. — Neither have I.","No he ido. — Yo tampoco."]],"Informal: Me too / Me neither."]],
+e:[["I like jazz. — So I do.","So do I.","Orden: So + aux + sujeto."],["I don't smoke. — Me too.","Me neither. / Neither do I.","Negativo → neither."]],
+k:["Busca el auxiliar escondido: I love → do, I went → did, I'm → am."],
+r:[["☕ Charla","I could use a coffee. — So could I!","Me vendría bien un café. — ¡A mí también!"],["🎬 Cine","I didn't understand the ending. — Neither did I.","No entendí el final. — Yo tampoco."],["💼 Reunión","I've read the report. — So have I.","He leído el informe. — Yo también."]],
+q:[["mc","I'm hungry. — So ___ I.",["do","am","have"],1,"Am."],
+["mc","I don't like horror films. — ___.",["So do I","Neither do I","Neither I do"],1,"Negativo → neither."],
+["mc","She went to the concert. — So ___ we.",["did","went","do"],0,"Pasado → did."],
+["gap","I can't cook. — Neither ___ I.",["can"],"Can."],
+["gap","I've never been to Japan. — Neither ___ I.",["have"],"Have."],
+["fix","I like coffee. — So I do.","So I do","So do I","Orden."],
+["ord","Neither did I","Yo tampoco."],
+["lis","I've finished my homework. — So have I.","¿Qué significa la respuesta?",["Yo también terminé.","Yo no terminé.","¿Terminaste?"],0,"So have I = yo también."]]},
+{id:"sit_small",lv:"B1",ic:"💭",t:"Situación real: mantener una conversación",f:"How come? · Really? Tell me more · By the way…",why:"Que la conversación no muera después del “Fine, thanks”.",
+c:[["Mostrar interés","Really? · Oh, how come? · That sounds… · What was it like?",[["Really? How come?","¿En serio? ¿Y eso?"],["That sounds amazing!","¡Suena increíble!"],["What was it like?","¿Qué tal estuvo?"]],"Preguntas abiertas (What, How) alargan la charla."],
+["Cambiar y cerrar","By the way… · Anyway… · It was great talking to you",[["By the way, how's your new job?","Por cierto, ¿cómo va tu nuevo trabajo?"],["Anyway, I should get going.","Bueno, ya me tengo que ir."],["It was great talking to you!","¡Fue genial hablar contigo!"]],""]],
+e:[["Yes. (y silencio)","Yes, I love it! What about you?","Devuelve la pregunta."],["How was it like?","What was it like?","What … like."]],
+k:["Regla de oro: responde + añade un detalle + devuelve una pregunta."],
+r:[["🎉 Fiesta","So, how do you know the host?","¿Y de dónde conoces al anfitrión?"],["🏢 Café de oficina","Did you do anything nice at the weekend?","¿Hiciste algo bonito el fin de semana?"],["✈️ Avión","Are you travelling for work or pleasure?","¿Viajas por trabajo o por placer?"]],
+q:[["mc","I went to Japan last month. — Wow! What was it ___?",["how","like","as"],1,"What was it like?"],
+["mc","I quit my job. — Really? How ___?",["come","so","why"],0,"How come?"],
+["mc","___ the way, did you call Ana?",["In","By","On"],1,"By the way."],
+["gap","That ___ amazing! I'd love to go.",["sounds"],"Sounds."],
+["gap","It was great ___ to you. See you soon!",["talking"],"Talking."],
+["fix","How was the party like?","How","What","What was it like."],
+["ord","Did you do anything nice at the weekend","¿Hiciste algo bonito el fin de semana?"],
+["tr","Bueno, me tengo que ir.","GOING","Anyway, I should ___.",["get going"],"Get going."]]},
+{id:"reportq",lv:"B2",ic:"🗨️",t:"Preguntas y órdenes en estilo indirecto",f:"She asked me where I lived · He told me to wait",why:"Contar lo que te preguntaron o pidieron.",
+c:[["Preguntas indirectas","asked (me) + wh-/if + sujeto + verbo (un tiempo atrás)",[["“Where do you live?” → She asked me where I lived.","Me preguntó dónde vivía."],["“Are you OK?” → He asked if I was OK.","Me preguntó si estaba bien."],["“What time is it?” → She wanted to know what time it was.","Quería saber qué hora era."]],"Sin do/did y con orden de afirmación."],
+["Órdenes y pedidos","told/asked + persona + (not) to + verbo",[["“Wait here.” → He told me to wait there.","Me dijo que esperara ahí."],["“Don't be late.” → She told us not to be late.","Nos dijo que no llegáramos tarde."],["“Could you help me?” → He asked me to help him.","Me pidió que lo ayudara."]],""]],
+e:[["She asked me where did I live.","She asked me where I lived.","Sin did."],["He told me that I wait.","He told me to wait.","Told + to."]],
+k:["Preguntas → asked + if/wh-. Órdenes → told + to."],
+r:[["🛂 Migración","The officer asked me how long I was staying.","El oficial me preguntó cuánto tiempo me quedaba."],["🏥 Clínica","The doctor told me to rest for a week.","El doctor me dijo que descansara una semana."],["💼 Entrevista","They asked if I could start on Monday.","Me preguntaron si podía empezar el lunes."]],
+q:[["mc","She asked me where ___.",["did I work","I worked","do I work"],1,"Orden de afirmación."],
+["mc","He asked ___ I was hungry.",["that","if","what"],1,"Sí/no → if."],
+["mc","My boss told me ___ the report again.",["check","to check","checking"],1,"Told + to."],
+["gap","The teacher told us ___ to talk during the test.",["not"],"Not to."],
+["gap","They asked me ___ I had any experience.",["if","whether"],"If."],
+["fix","She asked me what time was it.","was it","it was","Orden de afirmación."],
+["ord","He asked me to call him back","Me pidió que le devolviera la llamada."],
+["tr","“¿Dónde está el banco?”, me preguntó.","ASKED","He ___.",["asked me where the bank was"],"Asked + where + sujeto + verbo."]]},
+{id:"gradable",lv:"B2",ic:"🌡️",t:"Adjetivos extremos y graduables",f:"very cold · absolutely freezing",why:"Sonar expresivo y natural sin errores de combinación.",
+c:[["Graduables","very / really / a bit / extremely + good, cold, tired, big",[["It's very cold.","Hace mucho frío."],["I'm a bit tired.","Estoy un poco cansado."],["The test was extremely hard.","El examen fue extremadamente difícil."]],""],
+["Extremos","absolutely / really / totally + freezing, exhausted, starving, huge, terrible",[["It's absolutely freezing!","¡Hace un frío glacial!"],["I'm starving.","Me muero de hambre."],["Their house is enormous.","Su casa es enorme."]],"Never very + extremo: very exhausted ✗."]],
+e:[["very delicious","absolutely delicious","Extremo → absolutely."],["absolutely tired","absolutely exhausted / very tired","Combina bien."]],
+k:["Parejas útiles: tired → exhausted, hungry → starving, big → huge, good → amazing, bad → awful."],
+r:[["🍽️ Restaurante","The food was absolutely delicious!","¡La comida estuvo deliciosa!"],["🏃 Deporte","After the race I was completely exhausted.","Después de la carrera estaba agotado."],["🏙️ Viaje","New York is huge, you need more than three days.","Nueva York es enorme, necesitas más de tres días."]],
+q:[["mc","The view was ___ amazing.",["very","absolutely","a bit"],1,"Extremo → absolutely."],
+["mc","I'm ___ hungry. Let's eat.",["absolutely","really","completely"],1,"Graduable → really/very."],
+["mc","A very big house is ___.",["huge","tiny","fine"],0,"Huge."],
+["gap","I haven't eaten all day. I'm ___!",["starving"],"Starving."],
+["gap","It's absolutely ___ outside. Wear a coat.",["freezing"],"Freezing."],
+["fix","The film was very fantastic.","very","absolutely","Extremo → absolutely."],
+["ord","I was absolutely exhausted after work","Estaba agotadísimo después del trabajo."],
+["tr","La comida estuvo deliciosa.","ABSOLUTELY","The food was ___.",["absolutely delicious"],"Absolutely + extremo."]]},
+{id:"getuses",lv:"B2",ic:"🔀",t:"Los mil usos de get",f:"get = conseguir · llegar · volverse · entender",why:"El verbo más versátil del inglés hablado.",
+c:[["Significados","get + objeto (conseguir) · get + lugar (llegar) · get + adjetivo (volverse)",[["I got a new job.","Conseguí un nuevo trabajo."],["What time did you get home?","¿A qué hora llegaste a casa?"],["It's getting dark.","Está oscureciendo."]],""],
+["Expresiones","get it (entender) · get married · get better · get rid of · get on with",[["I don't get it.","No lo entiendo."],["They got married in June.","Se casaron en junio."],["I need to get rid of old clothes.","Necesito deshacerme de ropa vieja."]],""]],
+e:[["I arrived to home.","I got home.","Get home."],["Me married in 2020.","I got married in 2020.","Get married."]],
+k:["Si no sabes qué verbo usar en una conversación, muchas veces “get” funciona."],
+r:[["🤒 Salud","I hope you get better soon!","¡Que te mejores pronto!"],["😂 Chiste","Oh, now I get it!","¡Ah, ahora lo entiendo!"],["🛒 Compras","Can you get some bread on your way home?","¿Puedes comprar pan de camino a casa?"]],
+q:[["mc","It's ___ cold. Close the window.",["getting","going","making"],0,"Get + adj = volverse."],
+["mc","I'm sorry, I don't ___ the joke.",["take","get","have"],1,"Get = entender."],
+["mc","When did they ___ married?",["get","do","make"],0,"Get married."],
+["gap","I need to get ___ of this old sofa.",["rid"],"Get rid of."],
+["gap","What time did you ___ to the airport?",["get"],"Get to = llegar."],
+["fix","I hope you make better soon.","make","get","Get better."],
+["ord","It is getting late","Se está haciendo tarde."],
+["tr","Conseguí entradas para el concierto.","GOT","I ___ for the concert.",["got tickets"],"Got = conseguí."]]},
+{id:"sit_cust",lv:"B2",ic:"🎧",t:"Situación real: atención al cliente",f:"How can I help? · I do apologise · Let me look into that",why:"Atender o reclamar como profesional.",
+c:[["Atender","How can I help you? · Could I have your order number? · Let me look into that",[["Could I have your order number, please?","¿Me da su número de pedido, por favor?"],["Let me look into that for you.","Déjeme revisarlo."],["Bear with me a moment.","Un momento, por favor."]],""],
+["Resolver","I do apologise · I completely understand · What I can do is…",[["I do apologise for the inconvenience.","Le pido disculpas por las molestias."],["I completely understand your frustration.","Entiendo totalmente su frustración."],["What I can do is offer you a refund.","Lo que puedo hacer es ofrecerle un reembolso."]],"Ofrece una solución concreta, no solo disculpas."]],
+e:[["Wait.","Bear with me a moment, please.","Más cortés."],["Is not my problem.","Let me see what I can do.","Actitud de servicio."]],
+k:["Fórmula: empatía + disculpa + solución + plazo."],
+r:[["📞 Call center","Is there anything else I can help you with?","¿Hay algo más en que pueda ayudarle?"],["🛍️ Tienda","We can exchange it or give you store credit.","Podemos cambiarlo o darle saldo en la tienda."],["💬 Chat","I've escalated your case to our technical team.","He derivado su caso a nuestro equipo técnico."]],
+q:[["mc","___ with me a moment while I check.",["Bear","Bare","Wait"],0,"Bear with me."],
+["mc","Let me look ___ that for you.",["at","into","for"],1,"Look into = investigar."],
+["mc","I do ___ for the delay.",["sorry","apologise","excuse"],1,"I do apologise."],
+["gap","What I ___ do is send you a new one.",["can"],"What I can do is…"],
+["gap","Is there anything ___ I can help you with?",["else"],"Anything else."],
+["fix","I comprehend your frustration totally.","comprehend your frustration totally","completely understand your frustration","Expresión natural."],
+["ord","Could I have your order number please","¿Me da su número de pedido, por favor?"],
+["lis","I've escalated your complaint to my manager.","¿Qué hizo el agente?",["Pasó la queja a su jefe.","Cerró la queja.","Rechazó la queja."],0,"Escalate = derivar."]]},
+{id:"futpast",lv:"C1",ic:"🕰️",t:"El futuro en el pasado",f:"was going to · would · was about to · was to",why:"Hablar de planes que tenías (y quizás no se cumplieron).",
+c:[["Planes del pasado","was/were going to · was about to · was planning to",[["I was going to call you, but I forgot.","Te iba a llamar, pero me olvidé."],["We were about to leave when it started to rain.","Estábamos por salir cuando empezó a llover."],["She was planning to study abroad.","Planeaba estudiar en el extranjero."]],""],
+["Destino y narración","would · was to · was to have + V3",[["He knew he would never see her again.","Sabía que nunca la volvería a ver."],["It was to be his last film.","Iba a ser su última película."],["They were to have married in May.","Se iban a casar en mayo (y no pasó)."]],"Was to = registro literario y periodístico."]],
+e:[["I will call you, but I forgot.","I was going to call you, but I forgot.","Futuro en pasado."],["I was about leaving.","I was about to leave.","About to + verbo."]],
+k:["“Iba a…” en español = was going to en inglés."],
+r:[["💬 Disculpa","I was going to tell you, I promise.","Te lo iba a decir, te lo prometo."],["📖 Biografía","Little did she know that she would become president.","Poco sabía que llegaría a ser presidenta."],["📰 Noticia","The match was to have been played yesterday.","El partido debía jugarse ayer."]],
+q:[["mc","I ___ buy it, but it was sold out.",["will","was going to","am going to"],1,"Plan pasado."],
+["mc","We were ___ to leave when the phone rang.",["about","going","near"],0,"About to."],
+["mc","He didn't know then that he ___ famous.",["will become","would become","becomes"],1,"Would = futuro en pasado."],
+["gap","I was ___ to call you, sorry!",["going"],"Was going to."],
+["gap","It ___ to be her greatest success.",["was"],"Was to be."],
+["fix","I will visit you, but I got sick.","will visit","was going to visit","Futuro en pasado."],
+["ord","We were about to give up","Estábamos a punto de rendirnos."],
+["tr","Iba a estudiar, pero me dormí.","GOING","I ___ but I fell asleep.",["was going to study,","was going to study"],"Was going to."]]},
+{id:"compound",lv:"C1",ic:"🧱",t:"Adjetivos compuestos",f:"well-known · time-consuming · open-minded · a ten-minute walk",why:"Decir mucho con pocas palabras, como en artículos y CVs.",
+c:[["Tipos frecuentes","adv + participio (well-paid) · sust + -ing (time-consuming) · adj + sust-ed (open-minded)",[["She's a well-known writer.","Es una escritora conocida."],["It's a time-consuming task.","Es una tarea que consume tiempo."],["He's very open-minded.","Es muy abierto de mente."]],"Llevan guion cuando van antes del sustantivo."],
+["Con números","número + sustantivo singular",[["a ten-minute walk","una caminata de diez minutos"],["a three-day conference","una conferencia de tres días"],["a five-star hotel","un hotel de cinco estrellas"]],"Sin -s: a two-hour film (no: two-hours)."]],
+e:[["a two-hours meeting","a two-hour meeting","Sin -s."],["a well paid job","a well-paid job","Con guion antes del sustantivo."]],
+k:["Para tu CV: hard-working, self-motivated, detail-oriented."],
+r:[["💼 CV","I'm a self-motivated, detail-oriented professional.","Soy un profesional automotivado y detallista."],["🏨 Viaje","It's a five-minute walk from the beach.","Está a cinco minutos caminando de la playa."],["📰 Noticia","A long-awaited sequel finally hits cinemas.","Llega a los cines la esperada secuela."]],
+q:[["mc","It's a ___ drive from here.",["two-hours","two-hour","two hour's"],1,"Sin -s."],
+["mc","Someone who works hard is ___.",["hard-working","hardly working","hard-worked"],0,"Hard-working."],
+["mc","A job that pays well is ___.",["well-paying","well-paid","paid-well"],1,"Well-paid."],
+["gap","Filling in forms is so time-___.",["consuming"],"Time-consuming."],
+["gap","She's very open-___; she accepts new ideas.",["minded"],"Open-minded."],
+["fix","We booked a five-stars hotel.","five-stars","five-star","Sin -s."],
+["ord","It is a ten minute walk from here","Está a diez minutos caminando de aquí."],
+["tr","Un vuelo de doce horas.","HOUR","A ___ flight.",["twelve-hour","12-hour"],"Número + hour."]]},
+{id:"sit_feed",lv:"C1",ic:"🧭",t:"Situación real: dar y recibir feedback",f:"What worked well… · One thing to consider… · I'd suggest…",why:"Liderar, evaluar y crecer sin herir a nadie.",
+c:[["Dar feedback","What worked really well was… · One thing you might consider… · I'd suggest…",[["What worked really well was your opening.","Lo que funcionó muy bien fue tu introducción."],["One thing you might consider is shortening the slides.","Algo que podrías considerar es acortar las diapositivas."],["Going forward, I'd suggest checking the figures twice.","De ahora en adelante, sugeriría revisar las cifras dos veces."]],"Concreto + observable + sugerencia."],
+["Recibir feedback","That's helpful, thanks · Could you give me an example? · I'll work on that",[["That's really helpful, thank you.","Eso me ayuda mucho, gracias."],["Could you give me a specific example?","¿Me podrías dar un ejemplo concreto?"],["Fair point. I'll work on that.","Buen punto. Lo trabajaré."]],""]],
+e:[["Your work is bad.","There are a few areas we could improve.","Constructivo."],["You always make mistakes.","I noticed a couple of errors in section 3.","Concreto, sin “always”."]],
+k:["Evita “but” después de un elogio: usa “and” → Great job, and next time…"],
+r:[["🏢 Evaluación anual","Your client feedback has been outstanding this year.","Los comentarios de tus clientes han sido excelentes este año."],["🎓 Tesis","The argument is strong; the conclusion could be tighter.","El argumento es sólido; la conclusión podría ser más precisa."],["👥 Equipo","How do you think the meeting went?","¿Cómo crees que salió la reunión?"]],
+q:[["mc","One thing you might ___ is adding more examples.",["consider","think","propose"],0,"Might consider."],
+["mc","Which is more constructive?",["Your report is terrible.","The report would be clearer with a summary.","You never write well."],1,"Concreto y útil."],
+["mc","Could you give me a ___ example?",["specific","special","specify"],0,"Specific example."],
+["gap","Going ___, I'd suggest double-checking the data.",["forward"],"Going forward."],
+["gap","Fair ___. I'll work on that.",["point"],"Fair point."],
+["fix","You always are late with reports.","always are late","were late with the last two","Concreto, sin always."],
+["ord","What worked really well was your introduction","Lo que funcionó muy bien fue tu introducción."],
+["lis","I'd love some feedback on my presentation.","¿Qué pide la persona?",["Comentarios sobre su presentación","Ayuda para hacer la presentación","Más tiempo para presentar"],0,"Feedback = comentarios."]]},
+{id:"sit_apol",lv:"C1",ic:"🙇",t:"Situación real: disculpas y mensajes delicados",f:"Please accept my apologies · Unfortunately… · I appreciate your patience",why:"Rechazar, disculparte o dar malas noticias con elegancia.",
+c:[["Disculpas formales","Please accept my apologies for… · I sincerely apologise · This was an oversight on my part",[["Please accept my apologies for the delay.","Le ruego acepte mis disculpas por la demora."],["This was an oversight on my part.","Fue un descuido de mi parte."],["I appreciate your patience.","Agradezco su paciencia."]],""],
+["Rechazar y dar malas noticias","Unfortunately… · We regret to inform you… · I'm afraid we're unable to…",[["Unfortunately, we won't be able to attend.","Lamentablemente, no podremos asistir."],["We regret to inform you that the position has been filled.","Lamentamos informarle que el puesto ya fue cubierto."],["I'm afraid that won't be possible.","Me temo que no será posible."]],"Suaviza con unfortunately / I'm afraid y ofrece una alternativa."]],
+e:[["Sorry for the delay, bro.","Please accept my apologies for the delay.","Registro formal."],["We can't.","Unfortunately, we're unable to…","Más cortés."]],
+k:["Fórmula: disculpa + responsabilidad + solución + agradecimiento."],
+r:[["📧 Cliente","Please accept our apologies for any inconvenience caused.","Le pedimos disculpas por cualquier inconveniente causado."],["💼 RR. HH.","We were impressed by your profile; however, …","Su perfil nos impresionó; sin embargo, …"],["📅 Evento","Regrettably, I have a prior commitment.","Lamentablemente, tengo un compromiso previo."]],
+q:[["mc","Please ___ my apologies for the error.",["take","accept","receive"],1,"Accept my apologies."],
+["mc","We ___ to inform you that your application was unsuccessful.",["regret","sorry","apologise"],0,"Regret to inform."],
+["mc","It was an ___ on my part.",["oversight","overlook","overview"],0,"Oversight = descuido."],
+["gap","I ___ your patience while we resolve this.",["appreciate"],"Appreciate."],
+["gap","I'm ___ we're unable to offer a refund.",["afraid"],"I'm afraid."],
+["fix","Sorry, we can't do nothing.","we can't do nothing","unfortunately, there is nothing we can do","Formal y correcto."],
+["ord","Unfortunately I have a prior commitment","Lamentablemente, tengo un compromiso previo."],
+["tr","Lamentamos informarle que el vuelo fue cancelado.","REGRET","We ___ the flight has been cancelled.",["regret to inform you that"],"Regret to inform you that."]]},
+{id:"proverb",lv:"C2",ic:"🦉",t:"Refranes y su equivalente",f:"Better late than never · The early bird catches the worm",why:"Refranes con traducción natural (no literal) para sonar culto.",
+c:[["Equivalencias","refrán inglés ≈ refrán español",[["The early bird catches the worm.","Al que madruga, Dios lo ayuda."],["Don't count your chickens before they hatch.","No vendas la piel del oso antes de cazarlo."],["Every cloud has a silver lining.","No hay mal que por bien no venga."]],"Casi nunca se traducen palabra por palabra."],
+["En conversación","se suelen acortar: Every cloud… · When in Rome…",[["When in Rome, do as the Romans do.","Donde fueres, haz lo que vieres."],["Actions speak louder than words.","Obras son amores, que no buenas razones."],["It's a small world!","¡El mundo es un pañuelo!"]],"Un nativo dice solo la primera mitad y espera que entiendas."]],
+e:[["To who gets up early, God helps him.","The early bird catches the worm.","No traduzcas literal."],["The world is a handkerchief.","It's a small world.","Equivalente."]],
+k:["Aprende 1 refrán por semana y úsalo una vez en una conversación."],
+r:[["💼 Trabajo","Well, better late than never!","Bueno, ¡más vale tarde que nunca!"],["✈️ Viaje","When in Rome… let's try the local food.","Donde fueres… probemos la comida local."],["💬 Amigos","Don't put all your eggs in one basket.","No pongas todos los huevos en la misma canasta."]],
+q:[["mc","“Al que madruga, Dios lo ayuda” =",["The early bird catches the worm.","God helps early people.","Wake up early, win."],0,"Equivalente."],
+["mc","“El mundo es un pañuelo” =",["The world is a tissue.","It's a small world.","World is little."],1,"It's a small world."],
+["mc","“Every cloud has a silver lining” means ___.",["something good comes from bad situations","it will rain","silver is valuable"],0,"No hay mal que por bien no venga."],
+["gap","Actions speak louder than ___.",["words"],"Actions speak louder than words."],
+["gap","Better late than ___.",["never"],"Better late than never."],
+["fix","Don't count your chickens before they eat.","eat","hatch","Hatch = salir del cascarón."],
+["ord","When in Rome do as the Romans do","Donde fueres, haz lo que vieres."],
+["lis","Don't put all your eggs in one basket.","¿Qué aconseja?",["Diversificar y no arriesgarlo todo","Comprar más huevos","Ser cuidadoso al cocinar"],0,"Diversificar."]]},
+{id:"sit_speech",lv:"C2",ic:"🎙️",t:"Situación real: discurso y storytelling",f:"Hook → story → message → call to action",why:"Hablar en público con una estructura que engancha.",
+c:[["La secuencia","1 gancho + 2 historia + 3 mensaje + 4 llamada a la acción",[["Picture this: it's 3 a.m. and your phone rings.","Imaginen esto: son las 3 a. m. y suena su teléfono."],["Let me tell you about the day everything changed.","Déjenme contarles el día en que todo cambió."],["So here's what I'd ask of you…","Así que esto es lo que les pediría…"]],"El gancho debe durar menos de 15 segundos."],
+["Recursos","regla de tres · pausa · pregunta retórica · contraste",[["We came, we saw, we learned.","Vinimos, vimos, aprendimos."],["Have you ever wondered why…?","¿Alguna vez se han preguntado por qué…?"],["It wasn't about the money. It was about trust.","No se trataba del dinero. Se trataba de la confianza."]],""]],
+e:[["Hello, my name is… and today I will talk about…","Picture this: …","Empieza con un gancho, no con tu nombre."],["In conclusion, that's all.","So here's my challenge to you…","Cierra con acción."]],
+k:["Practica tu discurso grabándote: escucha dónde pierdes energía."],
+r:[["🎓 Graduación","Ten years from now, nobody will remember your grades.","Dentro de diez años, nadie recordará sus notas."],["🏢 Lanzamiento","What if your phone could read your mood?","¿Y si tu teléfono pudiera leer tu estado de ánimo?"],["💍 Boda","I'd like to raise a glass to the happy couple.","Me gustaría brindar por los novios."]],
+q:[["mc","The best way to open a speech is usually ___.",["a hook","your full CV","an apology"],0,"Gancho."],
+["mc","“We came, we saw, we learned” is an example of ___.",["the rule of three","a question","a conclusion"],0,"Regla de tres."],
+["mc","A good ending usually includes ___.",["a call to action","new data","your name"],0,"Llamada a la acción."],
+["gap","___ this: it's midnight and you're alone. (Imaginen)",["picture","imagine"],"Picture this."],
+["gap","I'd like to raise a ___ to the bride and groom.",["glass"],"Raise a glass."],
+["fix","In conclusion, that's all, thank you.","that's all","here's my challenge to you","Cierre con acción."],
+["ord","Have you ever wondered why we dream","¿Alguna vez se han preguntado por qué soñamos?"],
+["tr","No se trataba del dinero.","ABOUT","It ___ the money.",["wasn't about","was not about"],"Wasn't about."]]},
+{id:"contr",lv:"Habla",ic:"🔗",t:"Contracciones que debes reconocer",f:"I'd · you'll · would've · it's · wasn't",why:"Las palabras “pegadas” que oyes en todo momento.",
+c:[["Las comunes","I'm · you're · he's · we'll · they'd · isn't · won't",[["I'd = I would / I had","I'd like… / I'd seen…"],["He's = he is / he has","He's tired. / He's gone."],["Won't = will not","I won't tell anyone."]],"Distingue por lo que sigue: I'd + verbo base = would; I'd + participio = had."],
+["Dobles y habladas","would've · could've · shouldn't've · y'all · it'd",[["I would've called you.","Te habría llamado."],["You shouldn't've done that.","No deberías haber hecho eso."],["It'd be great!","¡Sería genial!"]],"Would've suena como “woulda”: NO es “would of”."]],
+e:[["I would of gone.","I would have gone / I would've gone.","Of no existe aquí."],["I'd like (=I had like)","I'd like = I would like","Contexto."]],
+k:["Si escuchas “woulda / coulda / shoulda” = would/could/should have."],
+r:[["🎵 Canción","I'd rather be with you.","Preferiría estar contigo."],["📺 Serie","You should've told me!","¡Me lo hubieras dicho!"],["💬 Chat","It'll be fine, don't worry.","Todo saldrá bien, no te preocupes."]],
+q:[["mc","“I'd finished” means ___.",["I would finished","I had finished","I did finish"],1,"I'd + participio = had."],
+["mc","“I'd go” means ___.",["I had go","I would go","I did go"],1,"I'd + base = would."],
+["mc","“Won't” is ___.",["would not","will not","want not"],1,"Won't = will not."],
+["lis","I would've helped you.","¿Qué escuchaste?",["I would've helped you.","I will help you.","I would help you."],0,"Would've."],
+["gap","“Shoulda” = should ___.",["have"],"Should have."],
+["gap","“It'll” = it ___.",["will"],"It will."],
+["fix","I would of told you.","would of","would have","No existe would of."],
+["ord","It would be great to see you","Sería genial verte."]]},
+{id:"slang",lv:"Habla",ic:"🤙",t:"Slang y expresiones de series",f:"I'm down · No way! · It's a vibe · Spill the tea",why:"Lo que dicen en series, TikTok y chats (y cuándo NO usarlo).",
+c:[["Muy comunes","I'm down · No way! · My bad · I'm good · Kinda / sorta",[["Pizza tonight? — I'm down!","¿Pizza esta noche? — ¡Me apunto!"],["My bad, I forgot.","Mi culpa, se me olvidó."],["More coffee? — I'm good, thanks.","¿Más café? — Así estoy bien, gracias."]],"I'm good también significa “no, gracias”."],
+["De internet y series","spill the tea · lowkey · it's giving… · no cap · touch grass",[["Spill the tea! What happened?","¡Cuéntame el chisme! ¿Qué pasó?"],["I lowkey love this song.","Medio que me encanta esta canción."],["No cap, it was the best day ever.","Sin mentir, fue el mejor día."]],"Úsalo con amigos, nunca en un email de trabajo."]],
+e:[["Dear Mr Smith, I'm down for the meeting.","Dear Mr Smith, I'm available for the meeting.","Slang ≠ formal."],["I'm good (=estoy bien de salud)","Depende: también es “no, gracias”.","Contexto."]],
+k:["Aprende el slang para ENTENDER; úsalo solo cuando estés seguro del contexto."],
+r:[["📱 TikTok","This outfit is giving main character energy.","Este outfit da energía de protagonista."],["💬 WhatsApp","Movie later? — Down!","¿Peli más tarde? — ¡Va!"],["📺 Serie","No way! You're kidding me!","¡No puede ser! ¡Me estás tomando el pelo!"]],
+q:[["mc","Beach this weekend? — I'm ___!",["up","down","on"],1,"I'm down = me apunto."],
+["mc","“My bad” means ___.",["My fault","I'm bad","Bad luck"],0,"Mi culpa."],
+["mc","More cake? — I'm good, thanks. This means ___.",["Yes, please","No, thank you","I'm healthy"],1,"No, gracias."],
+["gap","Spill the ___! Tell me everything.",["tea"],"Spill the tea."],
+["gap","No ___, it was amazing. (sin mentir)",["cap"],"No cap."],
+["fix","Dear Professor, I'm down to meet tomorrow.","I'm down to meet","I'm available to meet","Formal."],
+["ord","I lowkey love this song","Medio que me encanta esta canción."],
+["lis","No way! You're kidding me!","¿Qué expresa?",["Sorpresa e incredulidad","Enojo","Aburrimiento"],0,"No way = ¡No puede ser!"]]}
+);
+
+const EXR={
+A1:{read:[
+{t:"A message from Lucy",txt:"Hi Marta!\nI'm in Cusco with my sister. The city is beautiful but it's very cold at night. Our hotel is small and quiet. Tomorrow we're going to Machu Picchu by train. The train leaves at six in the morning! I have a lot of photos for you.\nSee you on Sunday,\nLucy",q:[["Where is Lucy?",["In Lima","In Cusco","At Machu Picchu"],1,"“I'm in Cusco with my sister.”"],["How is the weather at night?",["Hot","Cold","Rainy"],1,"“it's very cold at night”."],["When does the train leave?",["At 6 a.m.","At 6 p.m.","On Sunday"],0,"“The train leaves at six in the morning”."]]},
+{t:"My neighbour Tom",txt:"My neighbour is called Tom. He is 70 years old and he lives alone with his dog, Max. Every morning Tom walks in the park with Max. He doesn't drive, so he goes to the supermarket by bus. On Saturdays his grandchildren visit him. They play cards and eat pizza together. Tom is very friendly and he always says hello.",q:[["Who lives with Tom?",["His wife","His dog","His grandchildren"],1,"“he lives alone with his dog, Max”."],["How does Tom go to the supermarket?",["By car","On foot","By bus"],2,"“he goes to the supermarket by bus”."],["What do they do on Saturdays?",["Play cards and eat pizza","Walk in the park","Go shopping"],0,"“They play cards and eat pizza together.”"]]}],
+lis:[
+{t:"At the café",txt:"Hello! Can I have a large coffee and a chocolate cake, please? Oh, and a glass of water. That's all, thanks. How much is it? Eight dollars fifty? Here you are. Thank you!",q:[["What size is the coffee?",["Small","Medium","Large"],2,"“a large coffee”."],["What does the person eat?",["A sandwich","A chocolate cake","A pizza"],1,"“a chocolate cake”."],["How much is it?",["$8.50","$5.80","$18.50"],0,"“Eight dollars fifty”."]]},
+{t:"A phone message",txt:"Hi Peter, it's Anna. I can't go to the cinema tonight, sorry. I'm very tired and I have an exam tomorrow morning. Can we go on Friday? Call me after five. Bye!",q:[["Why can't Anna go tonight?",["She is ill","She is tired and has an exam","She is working"],1,"“I'm very tired and I have an exam”."],["Which day does she suggest?",["Thursday","Friday","Saturday"],1,"“Can we go on Friday?”"],["When can Peter call her?",["Before five","After five","In the morning"],1,"“Call me after five.”"]]}]},
+A2:{read:[
+{t:"A weekend in Paracas",txt:"Last weekend my friends and I went to Paracas. We left Lima early on Saturday and arrived at lunchtime. In the afternoon we took a boat to the Ballestas Islands and saw hundreds of sea lions and penguins. The sea was a bit rough, so my friend Diego felt sick! On Sunday we rented bikes and rode through the national reserve. It was windy but the views were amazing. I'd love to go back next summer.",q:[["When did they arrive in Paracas?",["In the morning","At lunchtime","At night"],1,"“arrived at lunchtime”."],["Why did Diego feel sick?",["He ate too much","The sea was rough","He was tired"],1,"“The sea was a bit rough, so… Diego felt sick”."],["What did they do on Sunday?",["They took a boat","They rode bikes","They went swimming"],1,"“On Sunday we rented bikes”."]]},
+{t:"Job advert",txt:"SUMMER JOB: We are looking for friendly people to work in our ice-cream shop in Miraflores from January to March. You must be over 18 and speak basic English, because many of our customers are tourists. You don't need experience: we give training. Hours: 4 p.m. to 10 p.m., five days a week. Send your CV to jobs@frio.pe before 15th December.",q:[["How long is the job?",["One month","Three months","All year"],1,"January to March = three months."],["Why do you need English?",["For the training","Because many customers are tourists","To write the CV"],1,"“many of our customers are tourists”."],["Which sentence is true?",["You need experience","They give you training","You work in the morning"],1,"“we give training”."]]}],
+lis:[
+{t:"Directions to the museum",txt:"Excuse me, how do I get to the National Museum? — Sure. Go straight on along this street until you see a big church. Turn left there and walk for about five minutes. The museum is on the right, opposite a small park. It's free on Sundays, by the way.",q:[["Where do you turn left?",["At the park","At the church","At the station"],1,"“until you see a big church. Turn left there”."],["Where is the museum?",["Next to the church","Opposite a small park","Behind the station"],1,"“opposite a small park”."],["When is it free?",["On Saturdays","On Sundays","Every day"],1,"“It's free on Sundays”."]]},
+{t:"At the doctor's",txt:"So, what's the problem? — I've had a terrible headache for three days and I feel very tired. — Do you have a temperature? — No, I don't think so. — OK. You should drink more water and rest. Take one of these tablets twice a day, after meals. If you don't feel better in a week, come back.",q:[["How long has the patient had a headache?",["Two days","Three days","A week"],1,"“for three days”."],["How often should the patient take the tablets?",["Once a day","Twice a day","Three times a day"],1,"“twice a day”."],["When should the patient come back?",["Tomorrow","If he doesn't feel better in a week","After meals"],1,"“If you don't feel better in a week, come back”."]]}]},
+B1:{read:[
+{t:"Learning online",txt:"When Sofía lost her job in 2023, she decided to use the free time to learn programming. At first she followed free videos on YouTube, but she found it hard to stay motivated without a teacher. Then she joined an online community where students share their projects and help each other. 'Having people who expected my work every week changed everything,' she says. After a year she had built three small apps and found a job as a junior developer. Her advice? Don't try to learn everything at once: choose one small project and finish it.",q:[["Why did Sofía start learning programming?",["Her company paid for a course","She had free time after losing her job","A friend recommended it"],1,"She lost her job and used the free time."],["What was her main problem at first?",["The videos were expensive","She found it hard to stay motivated","She didn't have a computer"],1,"“she found it hard to stay motivated without a teacher”."],["What does she recommend?",["Learning many languages at once","Finishing one small project","Studying only with videos"],1,"“choose one small project and finish it”."]]},
+{t:"Hotel review",txt:"We stayed at the Sunset Hotel for four nights. The location is perfect – just two minutes from the beach – and the staff were really helpful. However, our room was much smaller than it looked in the photos and the Wi-Fi only worked in the lobby. Breakfast was good but always crowded, so get there early. Would I stay here again? Probably yes, but I'd ask for a sea-view room, which costs a little more but is definitely worth it.",q:[["What was the best thing about the hotel?",["The room","The location","The Wi-Fi"],1,"“The location is perfect”."],["What problem did the writer have?",["The staff were rude","The room was smaller than in the photos","Breakfast was expensive"],1,"“much smaller than it looked in the photos”."],["What would the writer do next time?",["Choose another hotel","Ask for a sea-view room","Skip breakfast"],1,"“I'd ask for a sea-view room”."]]}],
+lis:[
+{t:"Podcast: sleeping better",txt:"Welcome back to Healthy Habits. Today's tip is about sleep. Many of us look at our phones in bed, but the light from the screen tells our brain it's still daytime. Experts recommend switching off screens at least one hour before going to bed. Another tip: try to go to bed and wake up at the same time every day, even at weekends. It might be hard at first, but after two weeks most people notice they have more energy.",q:[["Why is using a phone in bed a problem?",["It makes noise","The light tells the brain it's daytime","It uses too much battery"],1,"“the light… tells our brain it's still daytime”."],["When should you switch off screens?",["Thirty minutes before bed","At least one hour before bed","At midnight"],1,"“at least one hour before going to bed”."],["What happens after two weeks?",["People sleep less","People notice more energy","People stop using phones"],1,"“most people notice they have more energy”."]]},
+{t:"Voicemail from a landlord",txt:"Hi, this is Mr Ramos, your landlord. I'm calling about the heating problem you reported. A technician will come on Thursday between nine and twelve. If you can't be at home, please leave the key with the neighbour in flat 3B. Also, remember that the rent increases next month, as we discussed. Thanks, bye.",q:[["Why is Mr Ramos calling?",["About the rent only","About the heating problem","About a new neighbour"],1,"“about the heating problem you reported”."],["When will the technician come?",["Thursday morning","Thursday afternoon","Friday morning"],0,"“Thursday between nine and twelve”."],["What should the tenant do if they're out?",["Call the technician","Leave the key with the neighbour","Change the day"],1,"“leave the key with the neighbour in flat 3B”."]]}]},
+B2:{read:[
+{t:"The four-day week",txt:"In 2022 dozens of British companies took part in a six-month trial of a four-day working week, with no reduction in pay. The results surprised many sceptics. Most companies reported that productivity stayed the same or even improved, while employees said they felt less stressed and took fewer sick days. Not everyone was convinced, though. Some managers pointed out that the model is harder to apply in sectors such as healthcare or retail, where staff need to be physically present. Nevertheless, the majority of participating companies decided to continue with the scheme after the trial ended.",q:[["What happened to salaries during the trial?",["They went down","They stayed the same","They went up"],1,"“with no reduction in pay”."],["According to the text, which sectors find the model harder?",["Technology and banking","Healthcare and retail","Education and media"],1,"“healthcare or retail, where staff need to be physically present”."],["What did most companies decide after the trial?",["To return to five days","To continue with the scheme","To reduce pay"],1,"“the majority… decided to continue with the scheme”."]]},
+{t:"Fast fashion",txt:"Buying a T-shirt for the price of a coffee may seem like a bargain, but critics argue that the real cost is paid elsewhere. Fast-fashion brands produce huge quantities of cheap clothes that are often worn only a few times before being thrown away. The industry is responsible for a significant share of global water pollution, and many garment workers earn far less than a living wage. In response, a growing number of consumers are turning to second-hand shops, clothes-swapping events and repair services. Whether this trend can seriously challenge the giants of the industry, however, remains to be seen.",q:[["What is the writer's main point?",["Cheap clothes have hidden costs","Coffee is too expensive","Second-hand shops are cheaper"],0,"“the real cost is paid elsewhere”."],["Which is NOT mentioned as a response?",["Second-hand shops","Clothes-swapping","Boycotting brands online"],2,"Boycotts are not mentioned."],["What does “remains to be seen” suggest?",["The writer is sure it will succeed","It is not yet clear","It has already failed"],1,"It is uncertain."]]}],
+lis:[
+{t:"Radio interview: remote work",txt:"So, Laura, you've been working remotely for three years now. Has it been what you expected? — Honestly, yes and no. I love not wasting two hours a day commuting, and I'm definitely more productive in the mornings. What I didn't expect was how lonely it would feel at times. That's why I now go to a co-working space twice a week. It's not about the desk; it's about having people around. My advice to anyone starting out would be to set clear working hours, otherwise work slowly takes over your whole life.",q:[["What does Laura like most about remote work?",["Not commuting","Working at night","Higher salary"],0,"“not wasting two hours a day commuting”."],["Why does she go to a co-working space?",["Her internet is slow","To have people around","Her company pays for it"],1,"“it's about having people around”."],["What is her advice?",["Work more hours","Set clear working hours","Avoid co-working spaces"],1,"“set clear working hours”."]]},
+{t:"Museum announcement",txt:"Good afternoon, visitors. Please note that due to essential maintenance, the second floor of the museum, including the Inca textiles exhibition, will be closed from tomorrow until the end of the month. The temporary exhibition on the ground floor will remain open as usual. Visitors who have already bought tickets for the textiles tour may exchange them at the information desk or request a full refund online. We apologise for any inconvenience.",q:[["Why is the second floor closing?",["A private event","Essential maintenance","A new exhibition"],1,"“due to essential maintenance”."],["What will remain open?",["The second floor","The temporary exhibition","The textiles tour"],1,"“The temporary exhibition… will remain open”."],["What can people with textiles tour tickets do?",["Nothing","Exchange them or get a refund","Use them next year only"],1,"“exchange them… or request a full refund”."]]}]},
+C1:{read:[
+{t:"The paradox of choice",txt:"Conventional wisdom holds that more choice leads to greater satisfaction. Yet a growing body of research suggests the opposite may be true. In a well-known experiment, shoppers presented with twenty-four varieties of jam were far less likely to make a purchase than those offered just six. Psychologists attribute this to 'choice overload': when options multiply, the effort required to compare them increases, as does the fear of making the wrong decision. Paradoxically, those who do choose from a vast range often report lower satisfaction, haunted by the alternatives they rejected. This is not to say that choice is inherently harmful; rather, its benefits appear to diminish beyond a certain point.",q:[["What does the experiment suggest?",["People buy more with more options","Fewer options can lead to more purchases","Jam is not popular"],1,"Fewer varieties → more purchases."],["Why might people feel less satisfied with many options?",["They pay more","They think about the alternatives they rejected","They don't like the product"],1,"“haunted by the alternatives they rejected”."],["What is the writer's final position?",["Choice is always harmful","Choice is beneficial only up to a point","Choice has no effect"],1,"“its benefits appear to diminish beyond a certain point”."]]},
+{t:"Urban rewilding",txt:"Across Europe, city councils are quietly letting nature back in. Lawns that were once mown every fortnight are being left to grow into meadows; concrete riverbanks are being replaced with reeds and wetlands. Proponents argue that such 'rewilding' not only boosts biodiversity but also cools streets during heatwaves and reduces flooding. Critics, however, complain that the results can look untidy and attract pests. Interestingly, surveys indicate that residents' attitudes tend to shift once the initial changes settle in: what was dismissed as neglect is increasingly perceived as a deliberate and attractive design choice.",q:[["Which benefit is NOT mentioned?",["Cooler streets","Less flooding","Lower taxes"],2,"Taxes are not mentioned."],["What do critics complain about?",["The cost","An untidy appearance and pests","The noise"],1,"“look untidy and attract pests”."],["How do residents' attitudes tend to change?",["They become more negative","They come to see it as deliberate design","They ignore it"],1,"“perceived as a deliberate and attractive design choice”."]]}],
+lis:[
+{t:"Lecture extract: memory",txt:"One of the most persistent myths about memory is that it works like a video recorder, faithfully storing events as they happen. In reality, every time we recall something, we reconstruct it, and in doing so we may unknowingly alter it. This is why eyewitness testimony, however confident, can be strikingly inaccurate. Interestingly, the more often a memory is retrieved, the more vivid it becomes, but not necessarily the more accurate. So confidence, it turns out, is a poor guide to truth.",q:[["What myth does the speaker mention?",["Memory improves with age","Memory works like a video recorder","Memory is stored in one place"],1,"“memory… works like a video recorder”."],["What happens when we recall a memory?",["We reconstruct and may change it","We delete it","We store a copy"],0,"“we reconstruct it… may unknowingly alter it”."],["What is the speaker's conclusion?",["Confident witnesses are reliable","Confidence does not guarantee accuracy","Vivid memories are always true"],1,"“confidence… is a poor guide to truth”."]]},
+{t:"Business podcast: failure",txt:"We tend to celebrate founders whose companies succeed, but we rarely hear from those whose start-ups collapsed. That's a pity, because failure is arguably the richer teacher. My guest today closed her first business after eighteen months. She told me that the hardest part wasn't losing money, but telling the team. Looking back, she believes she should have tested the idea with real customers far earlier instead of perfecting the product in isolation.",q:[["Why does the host think failure stories are useful?",["They are entertaining","Failure may teach more","They are rare"],1,"“failure is arguably the richer teacher”."],["What was hardest for the guest?",["Losing money","Telling the team","Finding a new job"],1,"“the hardest part… was… telling the team”."],["What does she regret?",["Not testing the idea with customers earlier","Hiring too many people","Spending too much on marketing"],0,"“should have tested the idea with real customers far earlier”."]]}]},
+C2:{read:[
+{t:"On translation",txt:"It is often said that something is always lost in translation, yet this commonplace obscures as much as it reveals. A skilled translator does not merely transpose words from one language into another; she negotiates between two systems of thought, each with its own blind spots and idiosyncrasies. What appears to be loss may, on closer inspection, be transformation: a pun that cannot survive the crossing might be replaced by another that works only in the target language. To insist on literal fidelity, then, is to misunderstand the enterprise altogether. The question is not whether the translation is identical to the original, but whether it does in its new language what the original did in its own.",q:[["How does the writer view the idea that 'something is always lost'?",["As completely accurate","As a simplification","As irrelevant to translators"],1,"“obscures as much as it reveals”."],["What can happen to a pun, according to the text?",["It must be explained in a footnote","It may be replaced by another","It should be translated literally"],1,"“might be replaced by another that works only in the target language”."],["What is the best measure of a translation, for the writer?",["Literal fidelity","The same effect in the new language","The number of words"],1,"“does in its new language what the original did in its own”."]]},
+{t:"The attention economy",txt:"Few commodities are as fiercely contested as human attention. Platforms whose revenues depend on advertising are, in effect, in the business of harvesting it, and their designers have become adept at exploiting quirks of our psychology: the variable reward of a refreshed feed, the social pressure of a notification badge. Critics warn that the cumulative effect may be an erosion of our capacity for sustained concentration. Defenders counter that technology merely amplifies tendencies that were always present. Both camps, however, concede that the burden of resistance currently falls disproportionately on the individual, rather than on the companies that profit from distraction.",q:[["What are platforms 'in the business of', according to the writer?",["Selling devices","Harvesting attention","Protecting privacy"],1,"“in the business of harvesting it”."],["What do defenders of technology argue?",["It creates new problems","It amplifies existing tendencies","It improves concentration"],1,"“technology merely amplifies tendencies that were always present”."],["On what point do both sides agree?",["The individual bears most of the burden","Companies are innocent","Concentration is improving"],0,"“the burden of resistance… falls… on the individual”."]]}],
+lis:[
+{t:"Talk: the value of boredom",txt:"We've become remarkably intolerant of boredom. The moment a queue slows down, out comes the phone. And yet, there's mounting evidence that boredom serves a purpose. It's a kind of signal, nudging us to seek something more meaningful, and, crucially, it gives the mind space to wander. Some of our most original ideas emerge precisely in those idle moments. So the next time you're waiting for the kettle to boil, you might resist the urge to scroll, and see where your thoughts take you.",q:[["What is the speaker's attitude to boredom?",["It should be avoided","It can be useful","It is dangerous"],1,"“boredom serves a purpose”."],["According to the speaker, what does boredom give the mind?",["Rest from emotions","Space to wander","More discipline"],1,"“it gives the mind space to wander”."],["What does the speaker suggest?",["Using the phone in queues","Resisting the urge to scroll","Avoiding waiting"],1,"“resist the urge to scroll”."]]},
+{t:"Panel discussion: AI and work",txt:"I'd take issue with the assumption that automation simply destroys jobs. Historically, it has tended to reshape them. That said, I'm not entirely sanguine about this transition. The pace is unprecedented, and the people most exposed are often the least equipped to retrain. So the question isn't whether new roles will emerge, they almost certainly will, but whether our institutions can adapt quickly enough to prevent a generation from being left behind.",q:[["What assumption does the speaker challenge?",["That automation only destroys jobs","That AI is expensive","That jobs never change"],0,"“automation simply destroys jobs” is challenged."],["What does “not entirely sanguine” mean here?",["Completely optimistic","Somewhat worried","Totally indifferent"],1,"Not fully optimistic → somewhat worried."],["What is the speaker's main concern?",["No new roles will appear","Institutions may not adapt quickly enough","Workers don't want to retrain"],1,"“whether our institutions can adapt quickly enough”."]]}]}
+};
+{const ORD=['be','sit_hi','pron','alph','num','fam','there','art','dem','have','qw','pres','routine','imp','can','adjs','gen','prep','time','sit_cafe','sit_shop','pastbe','letsug','sit_dir','past','irr','comp','adv','count','too','weather','freq','seq','fut','plans','ppexp','mod1','mustnt','verbing','refl','prepm','house','sit_trans','sit_phone','sit_plans','sit_doc','sit_hotel','pp','ppc','still','usedto','cond1','sit_op','sonei','gerinf','adjing','prepadj','pas1','rel','subjq','indq','phr','tags','shoulda','futcont','make','con1','sit_small','sit_job','sit_email','sit_comp','perf','cond2','wish','compadv','gradable','pas2','caus','rep','reportq','ded','better','relred','artadv','both','ever','getuses','phr2','con2','sit_meet','sit_pres','sit_neg','sit_cust','sit_essay','futp','futpast','inv','cleft','part','hedge','nomin','compound','front','likely','condalt','pas3','con3','phr3','c1w','sit_graph','sit_deb','sit_feed','sit_apol','subj','emph','nuance','ellip','reg','disc','neg2','wform','idiom','proverb','humour','sit_rep','sit_speech','red1','red2','weak','contr','pal','flap','link','stress','inton','th','ed','slang'];
  const LV=['A1','A2','B1','B2','C1','C2','Habla'];GRAM.sort((a,b)=>(LV.indexOf(a.lv)-LV.indexOf(b.lv))||(ORD.indexOf(a.id)-ORD.indexOf(b.id)));}
 
 /* ===================== 41c. APRENDER v30: niveles, pizarra, progreso y Premium ===================== */
 const LX_ALL=['A1','A2','B1','B2','C1','C2'],LX_FREE_LV=['A1','A2','B1'];
-function isPrem(){return !S.simFree&&(!!S.premium||isOwner())}
-function lxFree(t){if(!t||isPrem())return true;if(t.lv==='Habla')return GRAM.filter(x=>x.lv==='Habla').indexOf(t)<2;if(!LX_FREE_LV.includes(t.lv))return false;return GRAM.filter(x=>x.lv===t.lv).indexOf(t)<3}
-function lxLvLocked(l){return !isPrem()&&!LX_FREE_LV.includes(l)&&l!=='Habla'}
 const LVF={A1:'Te presentas, pides cosas y entiendes frases básicas.',A2:'Hablas de tu rutina, tu pasado y tus planes.',B1:'Te defiendes viajando, cuentas experiencias y opinas.',B2:'Debates, entiendes series sin subtítulos y escribes con claridad.',C1:'Te expresas con fluidez y precisión en el trabajo y la universidad.',C2:'Dominas matices, registro formal y expresiones idiomáticas.',Habla:'Reducciones y sonidos reales para entender canciones y series.'};
 function lxNext(){const lv=LX_ALL.includes(S.level)?S.level:'B1';const ix=LX_ALL.indexOf(lv);
   const order=[...GRAM.filter(t=>t.lv===lv),...GRAM.filter(t=>LX_ALL.indexOf(t.lv)>-1&&LX_ALL.indexOf(t.lv)<ix),...GRAM.filter(t=>LX_ALL.indexOf(t.lv)>ix)];
@@ -6540,13 +6951,6 @@ function lxLvStat(l){const ts=GRAM.filter(t=>t.lv===l),m=ts.filter(t=>(lxP(t.id)
 function lxLog(o){const g=lxS();g.log=(g.log||[]).concat(Object.assign({d:dayKey(),t:Date.now()},o)).slice(-800)}
 
 /* ---------- Premium (vista previa: los pagos llegan después) ---------- */
-function pwShow(lv){let el=$('pw');if(!el){el=document.createElement('div');el.id='pw';document.body.appendChild(el)}
-  const F=[['cap','Todas las clases de A1 a C2',GRAM.length+' clases en pizarra, con práctica y prueba'],['spark','B2, C1 y C2 completos','Lo que piden Cambridge, IELTS y las empresas'],['check','Exámenes de todos los niveles','Simulacros cronometrados con nota'],['pen','Writing y Reading con IA sin límite','Corrección y textos nuevos cuando quieras'],['head','Videos y audios sin límite','Con subtítulos que siguen la voz'],['cards','Sin anuncios','Solo tú y el inglés']];
-  el.innerHTML='<div class="pw-bg" onclick="pwHide()"></div><div class="pw-card"><button class="og-ico pw-x" onclick="pwHide()">'+ic('x')+'</button><div class="pw-top">'+SF_MARK(64,true)+'<div><span class="pw-badge">PREMIUM</span><h2>Desbloquea'+(lv?' '+esc(lv):'')+' y todo ShadowFlow</h2><p class="msg">'+(lv&&lv!=='Habla'?'Las clases de '+esc(lv)+' son parte de Premium.':'Esta clase es parte de Premium.')+' Con el plan gratis tienes 3 clases por nivel de A1 a B1.</p></div></div>'
-   +'<div class="pw-feat">'+F.map(f=>'<div><span class="hm-ti" style="--c:#a78bfa">'+ic(f[0],18)+'</span><div><b>'+f[1]+'</b><small>'+f[2]+'</small></div></div>').join('')+'</div>'
-   +'<div class="pw-plans"><button class="pw-plan" onclick="pwPick(this)"><b>Mensual</b><span class="pw-pr">US$ 4.99</span><small>al mes</small></button><button class="pw-plan on" onclick="pwPick(this)"><i class="pw-best">Ahorra 33%</i><b>Anual</b><span class="pw-pr">US$ 39.99</span><small>US$ 3.33 al mes</small></button></div>'
-   +'<button class="og-cta" disabled>Muy pronto</button><p class="msg pw-note">Vista previa: los pagos todavía no están activos. Precios de ejemplo.</p><button class="og-sec" onclick="pwHide()">Seguir con el plan gratis</button></div>';
-  el.classList.add('on');document.body.classList.add('obopen')}
 function pwPick(b){b.parentNode.querySelectorAll('.pw-plan').forEach(x=>x.classList.toggle('on',x===b))}
 function pwHide(){const el=$('pw');if(el)el.classList.remove('on');document.body.classList.remove('obopen')}
 
@@ -6573,9 +6977,9 @@ function lxSub(s){const g=lxS();g.sub=s;save();renderLearn()}
 function lxFolders(){
   const cur=LX_ALL.includes(S.level)?S.level:'B1';
   let h='<div class="lf-head"><h2>Tu curso de inglés</h2><p class="msg">De A1 a C2 según el MCER. Cada nivel tiene sus clases, su vocabulario y su examen final.</p></div><div class="lf-grid">';
-  LX_ALL.concat(['Habla']).forEach((l,i)=>{const st=lxLvStat(l),lk=lxLvLocked(l),me=l===cur,C=2*Math.PI*22,free=!isPrem()&&LX_FREE_LV.includes(l);
+  LX_ALL.concat(['Habla']).forEach((l,i)=>{const st=lxLvStat(l),lk=lxLvLocked(l),me=l===cur,C=2*Math.PI*22,free=!isPrem()&&FREE_N[l];
     h+='<button class="lf-card'+(me?' me':'')+(lk?' lk':'')+'" style="--i:'+i+'" onclick="lxFold(\''+l+'\')"><div class="lf-tab"></div><div class="lf-row"><span class="lf-code">'+(l==='Habla'?'🗣':l)+'</span><svg class="lf-ring" width="54" height="54"><circle cx="27" cy="27" r="22" class="b"/><circle cx="27" cy="27" r="22" class="f" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+(C*(1-st.pct/100)).toFixed(1)+'"/></svg><span class="lf-pct">'+st.pct+'%</span></div>'
-     +'<b class="lf-name">'+(l==='Habla'?'Habla nativa':(LVINFO[l]||[''])[0])+'</b><small>'+LVF[l]+'</small><div class="lf-meta"><span>'+st.n+' clases</span><span>'+st.m+' dominadas</span>'+(me?'<span class="lf-me">Tu nivel</span>':'')+(lk?'<span class="pw-badge sm">PREMIUM</span>':free?'<span class="lf-free">3 gratis</span>':'')+'</div></button>'});
+     +'<b class="lf-name">'+(l==='Habla'?'Habla nativa':(LVINFO[l]||[''])[0])+'</b><small>'+LVF[l]+'</small><div class="lf-meta"><span>'+st.n+' clases</span><span>'+st.m+' dominadas</span>'+(me?'<span class="lf-me">Tu nivel</span>':'')+(lk?'<span class="pw-badge sm">PREMIUM</span>':free?'<span class="lf-free">'+FREE_N[l]+' gratis</span>':'')+'</div></button>'});
   return h+'</div>'}
 function lxFoldCls(l){
   const ts=GRAM.filter(t=>t.lv===l),st=lxLvStat(l),nx=ts.find(t=>lxFree(t)&&(lxP(t.id).stars||0)<2);
@@ -6586,12 +6990,6 @@ function lxFoldCls(l){
   h+='</div>';
   if(l!=='Habla')h+='<button class="lf-exam" onclick="lxSub(\'exam\')"><span class="hm-ti" style="--c:#fbbf24">'+ic('spark',20)+'</span><div class="grow"><b>Examen final '+l+'</b><small>20 preguntas · 15 minutos · tipo Cambridge</small></div>'+ic('back',18).replace('class="ic"','class="ic flip"')+'</button>';
   return h}
-function lxFoldExam(l){const g=lxS(),hs=g.ex.filter(e=>e.lv===l).slice(-8).reverse(),r=lxLvStat(l).pct,lk=lxLvLocked(l);
-  let h='<div class="lf-hero ex"><div class="grow"><div class="hm-k">Examen final · '+l+'</div><h2>Simulacro tipo Cambridge</h2><p class="msg">4 partes: opción múltiple, completar, corregir errores y transformar frases. 20 preguntas en 15 minutos. Apruebas con 60 % y logras distinción con 80 %.</p>'
-   +'<div class="lf-pbar"><i style="width:'+r+'%"></i></div><small class="msg">Preparación: '+r+'% '+(r>=70?'· ¡Estás listo!':'· Recomendado desde 70 %')+'</small></div><button class="og-cta hm-go" onclick="lxExamStart(\''+l+'\')">'+(lk?'🔒 ':'')+'Empezar examen</button></div>';
-  h+='<div class="hm-sec in" style="margin-top:18px">Tus intentos</div>'+(hs.length?'<div class="lf-hist">'+hs.map(e=>'<div><b class="'+(e.score>=80?'g':e.score>=60?'y':'r')+'">'+e.score+'%</b><span>'+new Date(e.d).toLocaleDateString('es',{day:'numeric',month:'short',year:'numeric'})+'</span><small>'+(e.score>=80?'Distinción':e.score>=60?'Aprobado':'Sigue practicando')+'</small></div>').join('')+'</div>':'<p class="msg">Aún no has dado este examen.</p>');
-  return h}
-
 /* ---------- Hoy ---------- */
 function lxHome2(){
   const nx=lxNext(),np=lxP(nx.id),due=lxDue(),g=lxS(),today=new Date();
@@ -6644,7 +7042,7 @@ function lxReal(t){const out=(t.r||[]).map(x=>({c:x[0],en:x[1],es:x[2]})),has=e=
     if(en&&!/[—]/.test(en)&&!/^(In|Which|Where is the stress|When is|To make|A flat|“)/.test(en)&&!has(en))out.push({c:'🎯 En contexto',en:en.charAt(0).toUpperCase()+en.slice(1),es:''})});return out}
 function lxSlideIx(id,k){return lxSlides(lxT(id)).findIndex(s=>s.k===k)}
 function lxSvGet(id){const g=lxS();g.sv=g.sv||{};return g.sv[id]}
-function lxSave(){try{if(!LX||LX.kind!=='lesson'||LX.res)return;const g=lxS();g.sv=g.sv||{};const c=JSON.parse(JSON.stringify(LX));if(c.kq)c.kq=null;g.sv[LX.id]={lx:c,t:Date.now()};save();clearTimeout(_st);persistNow()}catch(e){}}
+function lxSave(){try{if(LX&&LX.kind==='ex2'&&!LX.res2){const g=lxS();g.svx=g.svx||{};const c=JSON.parse(JSON.stringify(LX));c.el=Date.now()-LX.t0;c.conf=0;g.svx[LX.lv]=c;save();clearTimeout(_st);persistNow();return}if(!LX||LX.kind!=='lesson'||LX.res)return;const g=lxS();g.sv=g.sv||{};const c=JSON.parse(JSON.stringify(LX));if(c.kq)c.kq=null;g.sv[LX.id]={lx:c,t:Date.now()};save();clearTimeout(_st);persistNow()}catch(e){}}
 function lxSvDrop(id){const g=lxS();if(g.sv&&g.sv[id]){delete g.sv[id];save()}}
 function lxSvDesc(sv){const x=sv.lx,t=lxT(x.id);if(x.step==='learn'){const n=lxSlides(t).length;return 'Pizarra · paso '+(Math.min(x.ci,n-1)+1)+' de '+n}return (x.step==='prac'?'Práctica':'Prueba')+' · pregunta '+((x.k||0)+1)+' de '+((x.q||[]).length||'?')}
 function lxResume(id){const sv=lxSvGet(id);if(!sv)return lxBoard(id);LX=JSON.parse(JSON.stringify(sv.lx));renderLearn();window.scrollTo({top:0});const s=LX.sl&&LX.sl[LX.ci];if(LX.step==='learn'&&s&&s.k==='quiz')lxKStart()}
@@ -6752,6 +7150,7 @@ function lxSteps(cur){const st=[['learn','Entiende'],['prac','Practica'],['test'
 function lxChips(f){return String(f).split(/\s+·\s+|\s+\+\s+/).map((x,i,a)=>'<span class="lx-chip">'+esc(x)+'</span>').join('<span class="lx-plus">·</span>')}
 function lxRender(){
   const el=$('learn');if(!LX)return;
+  if(LX.kind==='ex2')return el.innerHTML=LX.res2?exResHtml():exHtml();
   if(LX.kind==='hub')return el.innerHTML=lxHubHtml();
   if(LX.kind==='lesson'&&LX.step==='learn')return el.innerHTML=lxLearnHtml();
   if(LX.q)return el.innerHTML=lxQHtml();
@@ -6837,16 +7236,6 @@ function lxExamHome(){
   h+='</div>';
   if(g.ex.length)h+='<div class="sheet" style="margin-top:12px"><div class="sh">Historial</div>'+g.ex.slice(-8).reverse().map(x=>'<div class="lx-rrow"><b>'+x.lv+'</b><div class="lx-bar"><i style="width:'+x.score+'%"></i></div><span>'+x.score+'%</span><small class="msg">'+new Date(x.d).toLocaleDateString()+'</small></div>').join('')+'</div>';
   return h;
-}
-function lxExamStart(lv){
-  if(lxLvLocked(lv))return pwShow(lv);
-  const ix=LX_LV.indexOf(lv),pool=GRAM.filter(t=>t.lv===lv||(ix>0&&t.lv===LX_LV[ix-1])),items=[];
-  pool.forEach(t=>t.q.forEach((q,i)=>items.push({tid:t.id,i,q,own:t.lv===lv})));
-  const pick=(types,n)=>shuffle(items.filter(x=>types.includes(x.q[0]))).sort((a,b)=>b.own-a.own+(Math.random()-.5)*0.8).slice(0,n);
-  let q=[...pick(['mc'],7),...pick(['gap'],5),...pick(['fix'],4),...pick(['tr'],3)];
-  if(q.length<20)q=q.concat(pick(['ord'],20-q.length));
-  LX={kind:'exam',lv,q,k:0,first:{},ok:0,tries:0,wrong:[],end:Date.now()+15*60e3,ans:null};lxS().tab='exam';renderLearn();window.scrollTo({top:0});
-  clearInterval(lxTimer);lxTimer=setInterval(lxTick,1000);
 }
 function lxTick(){const e=$('lx-timer');if(!LX||LX.kind!=='exam'){clearInterval(lxTimer);return}const s=Math.max(0,Math.round((LX.end-Date.now())/1000));if(e){e.textContent='⏱ '+Math.floor(s/60)+':'+String(s%60).padStart(2,'0');e.classList.toggle('low',s<120)}if(!s){toast('⏱ Se acabó el tiempo');lxFinish()}}
 /* ---------- resultados ---------- */
@@ -7167,6 +7556,137 @@ function renderAcct(){
   el.innerHTML=h+m+'</div>';
 }
 idbReady.then(()=>{if(FB_CFG)setTimeout(()=>fbInit().catch(e=>console.warn('Firebase',e)),1200)});
+
+
+/* ===================== v32: marca, entrada, prueba de 5, límites y examen ===================== */
+function SF_MARK(s,talk){const H=[56,104,150,96,60],X=[163,203,243,283,323];
+  return '<svg class="sfmark sf2'+(talk?' talk':'')+'" width="'+s+'" height="'+s+'" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="sf2g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d28d9"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><linearGradient id="sf2b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#ec4899"/></linearGradient><radialGradient id="sf2h" cx=".25" cy=".15" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>'
+  +'<rect width="512" height="512" rx="120" fill="url(#sf2g)"/><rect width="512" height="512" rx="120" fill="url(#sf2h)"/>'
+  +'<path d="M176 120h160a80 80 0 0 1 80 80v64a80 80 0 0 1-80 80H214l-62 50c-8 6-18-1-16-10l10-42a80 80 0 0 1-50-74v-68a80 80 0 0 1 80-80z" fill="#fff"/>'
+  +H.map((h,i)=>'<rect class="b" style="animation-delay:'+(i*.11)+'s" x="'+X[i]+'" y="'+(232-h/2)+'" width="26" height="'+h+'" rx="13" fill="url(#sf2b)"/>').join('')
+  +'<path class="sp" d="M392 104l9 25 25 9-25 9-9 25-9-25-25-9 25-9z" fill="#fde047"/><circle cx="432" cy="190" r="9" fill="#fde047" opacity=".9"/></svg>'}
+
+/* ---------- pantalla de entrada ---------- */
+try{const h=$('hlogo');if(h)h.innerHTML=SF_MARK(34)}catch(e){}
+(function(){try{const el=document.createElement('div');el.id='splash';const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  el.innerHTML='<div class="sp-glow"></div><div class="sp-ring"></div><div class="sp-ring r2"></div><div class="sp-mark">'+SF_MARK(132,true)+'</div><div class="sp-word">'+'ShadowFlow'.split('').map((c,i)=>'<span style="animation-delay:'+(0.35+i*0.04)+'s"'+(i>5?' class="g"':'')+'>'+c+'</span>').join('')+'</div><div class="sp-tag">Inglés real, a tu ritmo</div><div class="sp-bar"><i></i></div>';
+  document.body.appendChild(el);const done=()=>{if(el._d)return;el._d=1;el.classList.add('out');setTimeout(()=>el.remove(),650)};el.onclick=done;setTimeout(done,rm?500:1900)}catch(e){}})();
+
+/* ---------- presentación: prueba de nivel de 5 preguntas interactivas ---------- */
+const OB_TT=['mc','lis','chip','ord','mc'];
+function obPool(){const P={};GRAM.forEach(t=>{if(!['A1','A2','B1','B2','C1'].includes(t.lv))return;const p=P[t.lv]=P[t.lv]||{mc:[],ord:[],lis:[]};
+  t.q.forEach(q=>{if(q[0]==='mc'&&q[2].length>=3&&q[2].length<=4&&/_{2,}/.test(q[1]))p.mc.push(q);else if(q[0]==='ord'&&lxTok(q[1]).length>=4&&lxTok(q[1]).length<=9)p.ord.push(q);else if(q[0]==='lis'&&/escuchaste/i.test(q[2]))p.lis.push(q)})});return P}
+function obTestStart(){S.onb.test=1;save();const st=['A1','A2','B1','B2','C1'];let li=Math.max(0,st.indexOf(S.onb.self||'A2'));
+  OBT={P:obPool(),st,li,n:5,k:0,ok:0,used:new Set(),log:[],pick:null,fb:null,t0:Date.now()};obNextQ();OBK='test';renderOb()}
+function obTake(arr){const a=arr.filter(q=>!OBT.used.has(q));const q=a[Math.floor(Math.random()*a.length)]||arr[0];OBT.used.add(q);return q}
+function obNextQ(){const lv=OBT.st[OBT.li],ty=OB_TT[OBT.k]||'mc',P=OBT.P[lv];OBT.pick=null;OBT.fb=null;
+  if(ty==='ord'&&P.ord.length){const q=obTake(P.ord),tk=lxTok(q[1]);OBT.q={ty,lv,en:q[1],es:q[2],pool:obShuf(tk.map((w,i)=>({w,i,used:0}))),built:[]};return}
+  if(ty==='lis'){if(P.lis.length){const q=obTake(P.lis),ord=obShuf(q[3].map((x,i)=>i));OBT.q={ty,lv,audio:q[1],opts:ord.map(i=>q[3][i]),ans:ord.indexOf(q[4]),why:q[5]}}
+    else{const a=obShuf(P.ord).slice(0,3);a.forEach(q=>OBT.used.add(q));const ord=[0,1,2];OBT.q={ty,lv,audio:a[0][1]+'.',opts:obShuf(a.map(q=>q[1]+'.')),why:'Escucha las palabras clave.'};OBT.q.ans=OBT.q.opts.indexOf(a[0][1]+'.')}
+    setTimeout(()=>{try{say(OBT.q.audio)}catch(e){}},400);return}
+  const q=obTake(P.mc),ord=obShuf(q[2].map((x,i)=>i));OBT.q={ty:ty==='chip'?'chip':'mc',lv,stem:q[1],opts:ord.map(i=>q[2][i]),ans:ord.indexOf(q[3]),why:q[4]}}
+function obTestHtml(){const q=OBT.q,fb=OBT.fb,tag={mc:'ELIGE LA CORRECTA',lis:'ESCUCHA',chip:'COMPLETA LA FRASE',ord:'ORDENA LA FRASE'}[q.ty];
+  let h='<div class="og-qh"><span>Pregunta '+(OBT.k+1)+' de '+OBT.n+'</span><span class="og-lv">'+q.lv+'</span></div><div class="og-tagx">'+tag+'</div>';
+  const opts=()=>'<div class="og-list">'+q.opts.map((x,i)=>{let c='og-opt';if(fb){if(i===q.ans)c+=' ok';else if(i===OBT.pick)c+=' bad';else c+=' dim'}else if(OBT.pick===i)c+=' on';return '<button class="'+c+'" '+(fb?'disabled':'')+' onclick="OBT.pick='+i+';renderOb()"><span class="og-key">'+(i+1)+'</span><b>'+esc(x)+'</b></button>'}).join('')+'</div>';
+  if(q.ty==='mc')h+='<h2 class="og-stem">'+esc(q.stem).replace(/_{2,}/g,'<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>')+'</h2>'+opts();
+  else if(q.ty==='lis')h+='<h2 class="og-stem">¿Qué escuchaste?</h2><div class="og-play"><button class="og-pbig" onclick="say(OBT.q.audio)" aria-label="Escuchar">'+ic('head',30)+'</button><button class="og-pslow" onclick="say(OBT.q.audio,.65)">🐢 Lento</button></div>'+opts();
+  else if(q.ty==='chip'){const f=OBT.pick!=null?q.opts[OBT.pick]:'';h+='<h2 class="og-stem">'+esc(q.stem).replace(/_{2,}/,'<span class="og-blank'+(f?' f':'')+(fb?(fb.ok?' ok':' bad'):'')+'">'+(f?esc(f):'&nbsp;')+'</span>')+'</h2><p class="msg">Toca la palabra que falta.</p><div class="og-chips">'+q.opts.map((o,i)=>'<button class="og-chip'+(OBT.pick===i?' used':'')+'" '+(fb?'disabled':'')+' onclick="OBT.pick='+i+';renderOb()">'+esc(o)+'</button>').join('')+'</div>'}
+  else{h+='<div class="og-say"><b>'+esc(q.es)+'</b></div><div class="og-built'+(fb?(fb.ok?' ok':' bad'):'')+'">'+(q.built.length?q.built.map((t,j)=>'<button class="og-chip" '+(fb?'disabled':'')+' onclick="obTUnb('+j+')">'+esc(t.w)+'</button>').join(''):'<span class="msg">Toca las palabras en orden</span>')+'</div><div class="og-chips">'+q.pool.map(t=>'<button class="og-chip'+(t.used?' used':'')+'" '+(t.used||fb?'disabled':'')+' onclick="obTBld('+t.i+')">'+esc(t.w)+'</button>').join('')+'</div>'}
+  if(!fb)h+='<button class="og-link" onclick="obSkipQ()">No lo sé</button>';
+  if(fb){const sol=q.ty==='ord'?q.en:q.ty==='chip'?q.stem.replace(/_{2,}/,q.opts[q.ans]):q.opts[q.ans];h+='<div class="og-fb '+(fb.ok?'ok':'bad')+'"><div class="og-fbh">'+ic(fb.ok?'check':'x',20)+'<b>'+(fb.ok?['¡Excelente!','¡Correcto!','¡Muy bien!','¡Así es!','¡Perfecto!'][OBT.k%5]:'Respuesta correcta:')+'</b></div><small>'+(fb.ok?'':esc(sol)+' · ')+esc(q.why||'')+'</small><button class="og-cta" onclick="obAfter()">Continuar</button></div>'}
+  else h+=obCta('Comprobar',q.ty==='ord'?q.built.length>0:OBT.pick!==null,'obCheck()');
+  return '<div class="og-body test">'+h+'</div>'}
+function obTBld(i){const t=OBT.q.pool.find(x=>x.i===i);t.used=1;OBT.q.built.push(t);renderOb()}
+function obTUnb(j){const t=OBT.q.built.splice(j,1)[0];t.used=0;renderOb()}
+function obSkipQ(){if(OBT.q.ty==='ord'){OBT.q.built=[{w:'—'}]}else OBT.pick=-1;obCheck()}
+function obCheck(){const q=OBT.q;let ok;if(q.ty==='ord')ok=lxNorm(q.built.map(t=>t.w).join(' '))===lxNorm(q.en);else ok=OBT.pick===q.ans;
+  OBT.fb={ok};OBT.log.push([OBT.li,ok]);if(ok)OBT.ok++;try{sfx(ok?'ok':'bad')}catch(e){}renderOb()}
+function obAfter(){const ok=OBT.fb.ok;OBT.k++;OBT.li=Math.max(0,Math.min(4,OBT.li+(ok?1:-1)));
+  if(OBT.k>=OBT.n){const good=OBT.log.filter(x=>x[1]).map(x=>x[0]);let r=good.length?Math.max(...good):0;
+    const bad=OBT.log.filter(x=>!x[1]&&x[0]<=r).length;if(good.length&&bad>=2)r=Math.max(0,r-1);
+    let L=OBT.st[r];if(L==='C1'&&OBT.ok===OBT.n)L='C2';OBT.res=L;setLevel(L);S.onb.placed=L;save();OBK='res';try{sfx('ok')}catch(e){}return renderOb()}
+  obNextQ();renderOb()}
+
+/* ---------- plan gratis vs Premium ---------- */
+const PREMIUM_LIMITS=true; // false = todo libre para todos (pruebas)
+const FREE_N={A1:5,A2:5,B1:3,Habla:2},FREE_EX=['A1','A2'],FREE_VID=3;
+function isPrem(){return !PREMIUM_LIMITS||(!S.simFree&&(!!S.premium||isOwner()))}
+function lxFree(t){if(!t||isPrem())return true;return GRAM.filter(x=>x.lv===t.lv).indexOf(t)<(FREE_N[t.lv]||0)}
+function lxLvLocked(l){return !isPrem()&&!FREE_N[l]}
+function lxExLocked(l){return !isPrem()&&!FREE_EX.includes(l)}
+function vidGate(id){if(isPrem())return true;S.vidU=S.vidU||[];if(S.vidU.includes(id))return true;
+  if(S.vidU.length<FREE_VID){S.vidU.push(id);save();const left=FREE_VID-S.vidU.length;toast(left?'🎬 Video gratis: te quedan '+left+' de '+FREE_VID:'🎬 Este es tu último video gratis');return true}
+  pwShow('videos');return false}
+function pwShow(lv){let el=$('pw');if(!el){el=document.createElement('div');el.id='pw';document.body.appendChild(el)}
+  const why=lv==='videos'?'Ya usaste tus '+FREE_VID+' videos gratis.':lv==='exam'?'Este examen es parte de Premium.':lv&&lv!=='Habla'?'Las clases de '+esc(lv)+' que siguen son parte de Premium.':'Esta clase es parte de Premium.';
+  const F=[['cap','Las '+GRAM.length+' clases de A1 a C2','Pizarra, práctica, prueba y casos reales'],['spark','B1, B2, C1 y C2 completos','Lo que piden Cambridge, IELTS y las empresas'],['check','Exámenes de todos los niveles','Con lectura, audio y revisión de errores'],['head','Videos y audios sin límite','Con subtítulos que siguen la voz'],['pen','Writing y Reading con IA','Corrección y textos nuevos cuando quieras'],['cards','Sin anuncios','Solo tú y el inglés']];
+  el.innerHTML='<div class="pw-bg" onclick="pwHide()"></div><div class="pw-card"><button class="og-ico pw-x" onclick="pwHide()">'+ic('x')+'</button><div class="pw-top">'+SF_MARK(64,true)+'<div><span class="pw-badge">PREMIUM</span><h2>Desbloquea todo ShadowFlow</h2><p class="msg">'+why+' Gratis tienes: 5 clases de A1, 5 de A2, 3 de B1, los exámenes A1–A2 y '+FREE_VID+' videos.</p></div></div>'
+   +'<div class="pw-feat">'+F.map(f=>'<div><span class="hm-ti" style="--c:#a78bfa">'+ic(f[0],18)+'</span><div><b>'+f[1]+'</b><small>'+f[2]+'</small></div></div>').join('')+'</div>'
+   +'<div class="pw-plans"><button class="pw-plan" onclick="pwPick(this)"><b>Mensual</b><span class="pw-pr">US$ 4.99</span><small>al mes</small></button><button class="pw-plan on" onclick="pwPick(this)"><i class="pw-best">Ahorra 33%</i><b>Anual</b><span class="pw-pr">US$ 39.99</span><small>US$ 3.33 al mes</small></button></div>'
+   +'<button class="og-cta" disabled>Muy pronto</button><p class="msg pw-note">Vista previa: los pagos todavía no están activos. Precios de ejemplo.</p><button class="og-sec" onclick="pwHide()">Seguir con el plan gratis</button></div>';
+  el.classList.add('on');document.body.classList.add('obopen')}
+
+/* ---------- examen v2: 6 partes, lectura y audio, navegación libre y revisión ---------- */
+const EX_PASS=70,EX_MIN=25;
+const EX_PN=[['Opción múltiple','Elige la palabra o frase correcta.'],['Huecos abiertos','Escribe UNA palabra o expresión en cada hueco.'],['Corrige el error','Toca la parte incorrecta de cada frase.'],['Transformación','Completa la segunda frase con la palabra clave, sin cambiarla.'],['Comprensión lectora','Lee el texto y responde.'],['Comprensión auditiva','Escucha el audio (máximo 2 veces) y responde.']];
+function lxExamStart(lv){if(lxExLocked(lv))return pwShow('exam');const g=lxS();g.svx=g.svx||{};if(g.svx[lv]){LX=JSON.parse(JSON.stringify(g.svx[lv]));LX.t0=Date.now()-(LX.el||0);exTimer();renderLearn();return}
+  const ix=LX_ALL.indexOf(lv),pool=GRAM.filter(t=>t.lv===lv||(ix>0&&t.lv===LX_ALL[ix-1])),items=[];pool.forEach(t=>t.q.forEach((q,i)=>items.push({tid:t.id,i,q,own:t.lv===lv})));
+  const used=new Set(),pick=(ty,n)=>{const r=shuffle(items.filter(x=>x.q[0]===ty&&!used.has(x))).sort((a,b)=>b.own-a.own+(Math.random()-.5)*0.9).slice(0,n);r.forEach(x=>used.add(x));return r};
+  let P=[pick('mc',5),pick('gap',4),pick('fix',3),pick('tr',2)];if(P[3].length<2)P[3]=P[3].concat(pick('gap',2-P[3].length));
+  const X=EXR[lv]||EXR.B1,rd=X.read[Math.floor(Math.random()*X.read.length)],ls=X.lis[Math.floor(Math.random()*X.lis.length)];
+  const it=[];P.forEach((a,p)=>a.forEach(x=>it.push({p,ty:x.q[0],q:x.q,tid:x.tid,i:x.i})));
+  rd.q.forEach(q=>it.push({p:4,ty:'rq',q}));ls.q.forEach(q=>it.push({p:5,ty:'lq',q}));
+  LX={kind:'ex2',lv,it,rd:{t:rd.t,txt:rd.txt},ls:{t:ls.t,txt:ls.txt},a:{},fl:{},k:0,t0:Date.now(),plays:0,conf:0};exTimer();renderLearn();window.scrollTo({top:0})}
+function exTimer(){clearInterval(lxTimer);lxTimer=setInterval(()=>{if(!LX||LX.kind!=='ex2'||LX.res2)return clearInterval(lxTimer);const left=EX_MIN*60-Math.floor((Date.now()-LX.t0)/1000),e=$('ex-time');if(e){e.textContent=fmt(Math.max(0,left));e.classList.toggle('hot',left<120)}if(left<=0){clearInterval(lxTimer);exGrade()}},1000)}
+function exDone(k){const v=LX.a[k];return v!=null&&v!==''}
+function exHtml(){const L=LX,x=L.it[L.k],n=L.it.length,ans=L.a[L.k],left=EX_MIN*60-Math.floor((Date.now()-L.t0)/1000),done=Object.keys(L.a).filter(k=>exDone(k)).length;
+  let h='<div class="lx-wrap ex2"><div class="lx-top"><button onclick="exQuit()" title="Salir y guardar">✕</button><div class="grow"><b>🎯 Examen '+L.lv+'</b> <span class="msg">· '+done+'/'+n+' respondidas</span></div><span class="ex-time" id="ex-time">'+fmt(Math.max(0,left))+'</span><button class="og-cta ex-sub" onclick="exAsk()">Entregar</button></div>';
+  h+='<div class="ex-parts">'+EX_PN.map((pn,p)=>{const ks=L.it.map((y,i)=>y.p===p?i:-1).filter(i=>i>=0);if(!ks.length)return '';return '<div class="ex-pt'+(x.p===p?' on':'')+'"><small>Parte '+(p+1)+'</small><div class="ex-nums">'+ks.map(i=>'<button class="'+(i===L.k?'cur ':'')+(exDone(i)?'ok ':'')+(L.fl[i]?'fl':'')+'" onclick="exGo('+i+')">'+(i+1)+'</button>').join('')+'</div></div>'}).join('')+'</div>';
+  h+='<div class="ex-card"><div class="lx-kick">Parte '+(x.p+1)+' · '+EX_PN[x.p][0]+'</div><p class="msg" style="margin:2px 0 12px">'+EX_PN[x.p][1]+'</p>';
+  if(x.ty==='rq')h+='<details class="ex-text" open><summary>📄 '+esc(L.rd.t)+'</summary><div>'+esc(L.rd.txt).replace(/\n/g,'<br>')+'</div></details>';
+  if(x.ty==='lq')h+='<div class="ex-audio"><button class="og-pbig" '+(L.plays>=2?'disabled':'')+' onclick="exPlay()">'+ic('head',28)+'</button><div><b>'+esc(L.ls.t)+'</b><small>'+(L.plays>=2?'Ya escuchaste el audio 2 veces.':'Puedes escucharlo '+(2-L.plays)+' '+(2-L.plays===1?'vez':'veces')+' más.')+'</small></div></div>';
+  const q=x.q;h+='<div class="ex-q"><span class="ex-n">'+(L.k+1)+'</span><div class="grow">';
+  if(x.ty==='mc'||x.ty==='rq'||x.ty==='lq'){const stem=x.ty==='mc'?q[1]:q[0],opts=x.ty==='mc'?q[2]:q[1];h+='<div class="lx-stem">'+lxBlank(stem)+'</div><div class="ex-opts">'+opts.map((o,i)=>'<button class="'+(ans===i?'on':'')+'" onclick="exSet('+i+')"><span>'+'ABCD'[i]+'</span>'+esc(o)+'</button>').join('')+'</div>'}
+  else if(x.ty==='gap')h+='<div class="lx-stem">'+esc(q[1]).replace(/_{2,}/,'<input id="ex-in" class="ex-in" autocomplete="off" autocapitalize="off" spellcheck="false" value="'+esc(ans||'')+'" oninput="exSet(this.value,1)">')+'</div>';
+  else if(x.ty==='tr')h+='<div class="lx-orig">'+esc(q[1])+'</div><div class="lx-key">'+esc(q[2])+'</div><div class="lx-stem">'+esc(q[3]).replace(/_{2,}/,'<input id="ex-in" class="ex-in w" autocomplete="off" autocapitalize="off" spellcheck="false" value="'+esc(ans||'')+'" oninput="exSet(this.value,1)">')+'</div>';
+  else if(x.ty==='fix')h+='<div class="ex-fix">'+q[1].split(/\s+/).map((w,i)=>'<button class="'+(ans===i?'on':'')+'" onclick="exSet('+i+')">'+esc(w)+'</button>').join('')+'</div>';
+  h+='</div></div></div>';
+  h+='<div class="row lx-nav ex-nav"><button onclick="exGo('+(L.k-1)+')"'+(L.k?'':' disabled')+'>◀ Anterior</button><button class="'+(L.fl[L.k]?'fl':'')+'" onclick="LX.fl[LX.k]=!LX.fl[LX.k];lxRender()">⚑ '+(L.fl[L.k]?'Marcada':'Revisar luego')+'</button><span class="grow"></span>'+(L.k<n-1?'<button class="og-cta hm-go" onclick="exGo('+(L.k+1)+')">'+(exDone(L.k)?'Siguiente':'Saltar')+' ▶</button>':'<button class="og-cta hm-go" onclick="exAsk()">Revisar y entregar</button>')+'</div>';
+  if(L.conf){const miss=n-done,fl=Object.keys(L.fl).filter(k=>L.fl[k]).length;h+='<div class="ex-modal"><div class="ex-mc"><h3>¿Entregar el examen?</h3><p>'+(miss?'Te faltan <b>'+miss+'</b> pregunta'+(miss>1?'s':'')+' sin responder.':'Respondiste todas las preguntas.')+(fl?' Tienes <b>'+fl+'</b> marcada'+(fl>1?'s':'')+' para revisar.':'')+'</p><p class="msg">Necesitas '+EX_PASS+' % para aprobar.</p><div class="row"><button onclick="LX.conf=0;lxRender()">Seguir revisando</button><button class="og-cta hm-go" onclick="exGrade()">Entregar</button></div></div></div>'}
+  return h+'</div>'}
+function exSet(v,typed){LX.a[LX.k]=v;if(typed){const e=document.querySelector('.ex-q');return}try{sfx('tap')}catch(e){}lxRender()}
+function exGo(k){if(k<0||k>=LX.it.length)return;LX.k=k;lxRender();const i=$('ex-in');if(i&&innerWidth>800)i.focus()}
+function exPlay(){if(LX.plays>=2)return;LX.plays++;try{say(LX.ls.txt,.95)}catch(e){}lxRender()}
+function exAsk(){LX.conf=1;lxRender()}
+function exQuit(){if(LX&&LX.kind==='ex2'&&!LX.res2){const g=lxS();g.svx=g.svx||{};const c=JSON.parse(JSON.stringify(LX));c.el=Date.now()-LX.t0;c.conf=0;g.svx[LX.lv]=c;save();toast('💾 Examen guardado: puedes continuarlo luego')}clearInterval(lxTimer);LX=null;renderLearn()}
+function exIsOk(x,a){const q=x.q;if(a==null||a==='')return false;
+  if(x.ty==='mc')return a===q[3];if(x.ty==='rq'||x.ty==='lq')return a===q[2];
+  if(x.ty==='gap'||x.ty==='tr'){const acc=(x.ty==='gap'?q[2]:q[4]).map(lxNorm),v=lxNorm(a);return acc.includes(v)||acc.includes(v.replace(/^(i|we|you|they|he|she|it) /,''))}
+  if(x.ty==='fix'){const sp=lxFixSpan(q);return a>=sp[0]&&a<=sp[1]}return false}
+function exGrade(){const L=LX;clearInterval(lxTimer);const res=L.it.map((x,k)=>exIsOk(x,L.a[k])),ok=res.filter(Boolean).length,score=Math.round(ok/L.it.length*100);
+  const parts=EX_PN.map((_,p)=>{const ks=L.it.map((x,k)=>x.p===p?k:-1).filter(k=>k>=0);return ks.length?Math.round(ks.filter(k=>res[k]).length/ks.length*100):null});
+  L.it.forEach((x,k)=>{if(!res[k]&&x.tid!=null)try{lxAddRev(x.tid,x.i)}catch(e){}});
+  const g=lxS();g.ex.push({lv:L.lv,score,d:Date.now(),parts});g.ex=g.ex.slice(-60);if(g.svx)delete g.svx[L.lv];try{lxLog({k:'exam',lv:L.lv,s:score})}catch(e){}save();try{bumpStats(score)}catch(e){}
+  L.res2={score,res,parts,sec:Math.floor((Date.now()-L.t0)/1000)};L.conf=0;if(score>=EX_PASS)try{confetti(140)}catch(e){};lxRender();window.scrollTo({top:0})}
+function exAnsTxt(x,a){const q=x.q;if(a==null||a==='')return '<i>sin responder</i>';if(x.ty==='mc')return esc(q[2][a]);if(x.ty==='rq'||x.ty==='lq')return esc(q[1][a]);if(x.ty==='fix')return esc(q[1].split(/\s+/)[a]||'');return esc(a)}
+function exSolTxt(x){const q=x.q;if(x.ty==='mc')return esc(q[1].replace(/_{2,}/,q[2][q[3]]));if(x.ty==='rq'||x.ty==='lq')return esc(q[1][q[2]]);if(x.ty==='gap')return esc(q[1].replace(/_{2,}/,q[2][0]).replace(/\s*\([^)]*\)/,''));if(x.ty==='tr')return esc(q[3].replace(/_{2,}/,q[4][0]));if(x.ty==='fix')return '<s>'+esc(q[2])+'</s> → <b>'+esc(q[3])+'</b>';return ''}
+function exResHtml(){const L=LX,R=L.res2,s=R.score,pass=s>=EX_PASS,C=2*Math.PI*52,wrongT={};
+  L.it.forEach((x,k)=>{if(!R.res[k]&&x.tid)wrongT[x.tid]=(wrongT[x.tid]||0)+1});
+  let h='<div class="lx-wrap ex2"><div class="ex-res '+(pass?'ok':'no')+'"><svg width="128" height="128" class="ex-ring"><circle cx="64" cy="64" r="52" class="b"/><circle cx="64" cy="64" r="52" class="f" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+(C*(1-s/100)).toFixed(1)+'"/></svg><div class="ex-rv"><b>'+s+'%</b><small>'+R.res.filter(Boolean).length+'/'+L.it.length+'</small></div>'
+   +'<div class="grow"><div class="hm-k">Examen '+L.lv+' · '+fmt(R.sec)+'</div><h2>'+(s>=85?'🏆 ¡Aprobado con distinción!':pass?'✅ ¡Aprobado!':'📚 Aún no apruebas')+'</h2><p class="msg">'+(pass?'Superaste el '+EX_PASS+' % necesario.':'Necesitas '+EX_PASS+' % para aprobar. Te faltaron '+Math.max(1,Math.ceil(EX_PASS/100*L.it.length)-R.res.filter(Boolean).length)+' respuestas.')+' Tus errores ya están en el Repaso.</p></div></div>';
+  h+='<div class="ex-bd">'+EX_PN.map((pn,p)=>R.parts[p]==null?'':'<div><span>'+(p+1)+'. '+pn[0]+'</span><div class="lx-bar"><i style="width:'+R.parts[p]+'%;background:'+(R.parts[p]>=70?'var(--g)':R.parts[p]>=50?'#fbbf24':'var(--r)')+'"></i></div><b>'+R.parts[p]+'%</b></div>').join('')+'</div>';
+  const wt=Object.keys(wrongT).map(lxT).filter(Boolean);
+  if(wt.length)h+='<div class="hm-sec in" style="margin-top:16px">Clases para repasar</div><div class="ex-rev">'+wt.map(t=>'<button onclick="lxOpen(\''+t.id+'\')"><span>'+t.ic+'</span><div class="grow"><b>'+esc(t.t)+'</b><small>'+t.lv+' · '+wrongT[t.id]+' error'+(wrongT[t.id]>1?'es':'')+'</small></div>▶</button>').join('')+'</div>';
+  h+='<div class="hm-sec in" style="margin-top:16px">Revisión pregunta por pregunta</div><div class="ex-list">'+L.it.map((x,k)=>{const ok=R.res[k],q=x.q,stem=x.ty==='mc'?q[1]:x.ty==='gap'?q[1]:x.ty==='tr'?q[1]+' → '+q[3]:x.ty==='fix'?q[1]:q[0];const why=x.ty==='mc'?q[4]:x.ty==='gap'?q[3]:x.ty==='tr'?q[5]:x.ty==='fix'?q[4]:q[3];
+    return '<details class="ex-it '+(ok?'ok':'no')+'"'+(ok?'':' open')+'><summary><span class="ex-n">'+(k+1)+'</span><span class="grow">'+esc(stem)+'</span>'+(ok?'✓':'✗')+'</summary><div class="ex-d"><div><small>Tu respuesta</small><span class="'+(ok?'g':'r')+'">'+exAnsTxt(x,L.a[k])+'</span></div>'+(ok?'':'<div><small>Correcto</small><span class="g">'+exSolTxt(x)+'</span></div>')+(why?'<p>💡 '+esc(why)+'</p>':'')+(x.tid&&lxT(x.tid)?'<button class="lx-link" onclick="lxOpen(\''+x.tid+'\')">Repasar la clase: '+esc(lxT(x.tid).t)+'</button>':'')+'</div></details>'}).join('')+'</div>';
+  h+='<details class="ex-text"><summary>📄 Texto de la lectura</summary><div>'+esc(L.rd.txt).replace(/\n/g,'<br>')+'</div></details><details class="ex-text"><summary>🎧 Transcripción del audio</summary><div>'+esc(L.ls.txt)+'</div></details>';
+  h+='<div class="row lx-nav"><button onclick="LX=null;lxExamStart(\''+L.lv+'\')">↺ Nuevo examen '+L.lv+'</button><span class="grow"></span><button class="og-cta hm-go" onclick="LX=null;renderLearn()">Terminar</button></div></div>';
+  return h}
+function lxFoldExam(l){const g=lxS(),hs=g.ex.filter(e=>e.lv===l).slice(-8).reverse(),r=lxLvStat(l).pct,lk=lxExLocked(l),sv=g.svx&&g.svx[l],best=hs.length?Math.max(...hs.map(e=>e.score)):0;
+  let h='<div class="lf-hero ex"><div class="grow"><div class="hm-k">Examen final · '+l+'</div><h2>Simulacro tipo Cambridge</h2><p class="msg">6 partes: opción múltiple, huecos, corregir errores, transformaciones, <b>lectura</b> y <b>audio</b>. Unas 20 preguntas en '+EX_MIN+' minutos. Puedes saltar y volver a cualquier pregunta. Apruebas con <b>'+EX_PASS+' %</b> y al final ves cada error con su explicación.</p>'
+   +'<div class="lf-pbar"><i style="width:'+r+'%"></i></div><small class="msg">Preparación del nivel: '+r+'%'+(best?' · Mejor nota: '+best+'%':'')+'</small></div><div class="ex-btns">'+(sv?'<button class="og-cta hm-go" onclick="lxExamStart(\''+l+'\')">▶ Continuar (pregunta '+(sv.k+1)+')</button><button class="og-sec" onclick="delete lxS().svx[\''+l+'\'];save();lxExamStart(\''+l+'\')">Empezar uno nuevo</button>':'<button class="og-cta hm-go" onclick="lxExamStart(\''+l+'\')">'+(lk?'🔒 ':'')+'Empezar examen</button>')+'</div></div>';
+  h+='<div class="hm-sec in" style="margin-top:18px">Tus intentos</div>'+(hs.length?'<div class="lf-hist">'+hs.map(e=>'<div><b class="'+(e.score>=85?'g':e.score>=EX_PASS?'y':'r')+'">'+e.score+'%</b><span>'+new Date(e.d).toLocaleDateString('es',{day:'numeric',month:'short',year:'numeric'})+'</span><small>'+(e.score>=85?'Distinción':e.score>=EX_PASS?'Aprobado':'No aprobado')+'</small></div>').join('')+'</div>':'<p class="msg">Aún no has dado este examen.</p>');
+  return h}
 
 </script>
 </body>
