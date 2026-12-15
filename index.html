@@ -1056,11 +1056,58 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
 .al-check{margin-top:12px}
 #exl-files .hero{display:none}
 @media(max-width:900px){.al-grid{grid-template-columns:1fr}.al-media{position:static}.al-src{grid-template-columns:repeat(3,1fr);gap:8px}.al-sb{position:relative;flex-direction:column;justify-content:center;text-align:center;gap:6px;padding:12px 6px}.al-sb small{display:none}.al-sb b{font-size:.8rem}.al-sb select{position:absolute;inset:0;opacity:0;margin:0;height:100%}.al-si{width:38px;height:38px}.al-fmts{grid-template-columns:1fr 1fr}.sfp-host{border-radius:14px}.al-tabs{width:100%}.al-tabs button{flex:1;font-size:.78rem;padding:8px 4px}}
+/* ===== v34: Mochi ===== */
+.sfmark.panda{filter:drop-shadow(0 10px 26px rgba(76,29,149,.5))}
+.sfmark.panda .pd-eyes{transform-box:fill-box;transform-origin:50% 50%;animation:eBlink 5s infinite}
+.sfmark.panda.talk .pd-w{animation:eW 1.3s ease-in-out infinite}.sfmark.panda.talk .pd-w.r{animation-delay:.3s}
+.sfmark.panda.talk .pd-head{transform-box:fill-box;transform-origin:50% 90%;animation:pdBob 2.4s ease-in-out infinite}
+@keyframes pdBob{0%,100%{transform:rotate(0)}30%{transform:rotate(-2.5deg)}70%{transform:rotate(2.5deg)}}
+/* intro */
+#splash{position:fixed;inset:0;z-index:300;background:#05040a;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:opacity .7s var(--ease),transform .7s var(--ease)}
+#splash.out{opacity:0;transform:scale(1.05);pointer-events:none}
+.sp-stage{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;animation:spBW .7s 2.55s var(--ease) forwards}
+@keyframes spBW{to{filter:grayscale(1) contrast(1.15)}}
+.sp-stage .sp-glow{position:absolute;top:-60px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,.5),rgba(34,211,238,.18) 45%,transparent 70%);animation:spGlow 1.6s .6s var(--ease) both}
+.sp-panda{position:relative;width:min(240px,58vw);height:min(240px,58vw);animation:spPop2 .7s 1s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes spPop2{0%{transform:scale(.92)}60%{transform:scale(1.06)}100%{transform:scale(1)}}
+.sp-panda svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
+.intro .dr{stroke:#fff;stroke-width:5;fill-opacity:0;stroke-dasharray:1;stroke-dashoffset:1;animation:spDraw .8s var(--d,0s) ease-in-out forwards,spFill .45s calc(var(--d,0s) + .75s) ease forwards}
+.intro .dr{vector-effect:non-scaling-stroke}
+.intro path.dr,.intro ellipse.dr,.intro circle.dr{stroke-dasharray:1200;stroke-dashoffset:1200}
+@keyframes spDraw{to{stroke-dashoffset:0}}
+@keyframes spFill{to{fill-opacity:1;stroke-opacity:0}}
+.intro .ln{stroke-dasharray:900;stroke-dashoffset:900;animation:spDraw .7s var(--d,0s) ease-in-out forwards}
+.intro .fi{opacity:0;animation:spFade .4s 1.05s forwards}
+@keyframes spFade{to{opacity:1}}
+.sfmark.panda.intro .pd-eyes{transform-box:fill-box;transform-origin:50% 50%;transform:scaleY(.05);opacity:0;animation:spEyes .4s 1.45s cubic-bezier(.2,1.6,.4,1) forwards}
+@keyframes spEyes{0%{opacity:1;transform:scaleY(.05)}100%{opacity:1;transform:scaleY(1)}}
+.intro .pd-cup{transform-box:fill-box;transform-origin:50% 50%;transform:scale(0);animation:spCup .5s 1.15s cubic-bezier(.2,1.6,.4,1) forwards}.intro .pd-cup.r{animation-delay:1.25s}
+@keyframes spCup{to{transform:scale(1)}}
+.intro .pd-w{opacity:0;animation:spWave 1s 1.6s ease-out 2}
+@keyframes spWave{0%{opacity:0;transform:translateX(0)}40%{opacity:1}100%{opacity:0}}
+.intro .pd-w.l{animation-name:spWaveL}.intro .pd-w.r{animation-name:spWaveR}
+@keyframes spWaveL{0%{opacity:0;transform:translateX(10px)}40%{opacity:1}100%{opacity:0;transform:translateX(-14px)}}
+@keyframes spWaveR{0%{opacity:0;transform:translateX(-10px)}40%{opacity:1}100%{opacity:0;transform:translateX(14px)}}
+.sp-stage .sp-word{margin-top:10px}
+.sp-stage .sp-tag{animation:spUp .5s 2.25s var(--ease) both;letter-spacing:.04em}
+.sp-skip{position:absolute;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#cbd5e1;border-radius:99px;padding:7px 14px;font-weight:700;font-size:.8rem;box-shadow:none}
+/* progreso */
+.al-prog{border:1px solid rgba(139,92,246,.45);border-radius:18px;padding:14px 16px;margin:8px 0 12px;background:linear-gradient(135deg,rgba(139,92,246,.12),rgba(34,211,238,.06)),var(--p);animation:ogUp .3s var(--ease)}
+.alp-top{display:flex;align-items:center;gap:12px}.alp-top b{display:block}.alp-top small{color:var(--m);font-size:.8rem;transition:opacity .3s}
+.alp-mk{flex:none}.alp-pc{font-weight:800;font-size:1.1rem;font-variant-numeric:tabular-nums;color:#c4b5fd}
+.alp-bar{height:8px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:12px;position:relative}
+.alp-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#8b5cf6,#ec4899,#22d3ee);background-size:200% 100%;animation:alpSh 1.6s linear infinite;transition:width .4s var(--ease)}
+.alp-bar.ind i{position:absolute;animation:alpInd 1.3s ease-in-out infinite,alpSh 1.6s linear infinite}
+@keyframes alpSh{to{background-position:-200% 0}}@keyframes alpInd{0%{left:-40%}100%{left:100%}}
+.alp-steps{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.alp-steps span{font-size:.72rem;font-weight:700;color:var(--m);border:1px solid var(--b);border-radius:99px;padding:4px 9px}
+.alp-steps .ok{color:#86efac;border-color:rgba(74,222,128,.4)}.alp-steps .on{color:#fff;border-color:#8b5cf6;background:rgba(139,92,246,.2);animation:pulse 1.6s infinite}
+.al-prac{border-radius:12px;padding:9px 14px;font-weight:700}
+@media(max-width:900px){.al-now{flex-wrap:wrap}.al-now #l-name{flex-basis:100%}.al-prac,.al-save{flex:1;white-space:nowrap}}
 </style>
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v33</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v34</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1178,7 +1225,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v33</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v34</span></div>
  </div>
 </section>
 
@@ -1223,7 +1270,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
   <div id="ex-listen" class="hide">
     <div class="vbar"></div>
     <div class="al-head"><div class="grow"><h2>🎧 Audios locales</h2><p class="msg">Sube un audio o video, o crea uno con IA: se transcribe solo y te hace preguntas tipo Cambridge.</p></div>
-      <div class="seg al-tabs"><button id="exs-cur" class="on" onclick="exlSub('cur')">🎯 Practicar</button><button id="exs-files" onclick="exlSub('files')">📁 Mis archivos</button><button id="exs-sav" onclick="exlSub('sav')">💾 Guardados (<span id="exs-n">0</span>)</button></div></div>
+      <div class="seg al-tabs"><button id="exs-cur" class="on" onclick="exlSub('cur')">🎯 Practicar</button><button id="exs-sav" onclick="exlSub('sav')">💾 Guardados (<span id="exs-n">0</span>)</button></div></div>
     <div id="exl-cur">
       <div class="al-src">
         <button class="al-sb" onclick="$('l-file').click()"><span class="al-si">📁</span><div><b>Subir audio o video</b><small>mp3, mp4, m4a, wav, mov</small></div></button>
@@ -1238,7 +1285,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
         <select id="l-fmt" class="hide"><option value="dialogue">dialogue</option><option value="trio">trio</option><option value="interview">interview</option><option value="news">news</option><option value="story">story</option><option value="monologue">monologue</option></select>
       </div>
       <input type="file" id="l-file" class="hide" accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,audio/*,video/*" onchange="exLoad(this.files[0])">
-      <div class="al-now"><span id="l-name" class="grow"></span><button class="al-save" onclick="alSaveBtn()">💾 Guardar</button>
+      <div class="al-now"><span id="l-name" class="grow"></span><button class="al-prac" onclick="alPractice()" title="Abrir con subtítulos para hacer shadowing">▶ Shadowing</button><button class="al-save" onclick="alSaveBtn()">💾 Guardar</button>
         <div class="al-more"><button onclick="alMenu(event)" title="Más opciones">⋯</button>
           <div id="al-menu" class="al-menu hide">
             <button id="l-sbtn" onclick="exToggleSol()">💡 Mostrar solución</button>
@@ -1251,6 +1298,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
         <input type="file" id="l-file2" class="hide" accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,audio/*,video/*" onchange="exMount(this.files[0])">
       </div>
       <p id="l-msg" class="msg"></p>
+      <div id="al-prog" class="al-prog hide"></div>
       <div class="al-grid">
         <div class="al-media">
           <div class="sfp-host" id="l-player"><video id="l-media" playsinline></video></div>
@@ -1282,7 +1330,6 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
         </div>
       </div>
     </div>
-    <div id="exl-files" class="hide"><div id="files"></div></div>
     <div id="exl-sav" class="hide"></div>
   </div>
 </section>
@@ -1324,7 +1371,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
 
 <section id="v-progress" class="hide"><div id="acct"></div><div id="pf"></div><div id="pg"></div></section>
 
-<section id="v-files" class="hide"><div class="vbar"></div></section>
+<section id="v-files" class="hide"><div class="vbar"></div><div id="files" class="hide"></div><div id="exl-files" class="hide"></div><button id="exs-files" class="hide"></button></section>
 <section id="v-vhist" class="hide"><div class="vbar"></div><div id="vhist"></div></section>
 <section id="v-study" class="hide">
   <div class="vbar"></div>
@@ -1547,7 +1594,7 @@ function cefrOf(w){w=String(w||'').toLowerCase().replace(/[’‘]/g,"'").trim()
 
 /* ===================== 3. NAVEGACIÓN ===================== */
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(b.dataset.v));
-function show(v){if(v==='files'){show('listening');try{exlSub('files')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
+function show(v){if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
   if(v==='study'&&!cur)v='search';
   const sec=v==='listening'?'reading':v,grp={search:'study',files:'study',vhist:'study',listening:'study'}[v]||v;
   ['home','search','study','reading','writing','learn','progress','favs','vocab','settings','files','vhist'].forEach(x=>$('v-'+x).classList.toggle('hide',x!==sec));
@@ -3274,7 +3321,7 @@ function exSub(t){
   $('ex-tabR').classList.toggle('on',t==='read');$('ex-tabL').classList.toggle('on',t==='listen');
   if(t==='listen')renderExL();
 }
-function exMsg(t,err){const e=$('l-msg');e.className='msg'+(err?' err':'');e.textContent=t}
+function exMsg(t,err){const e=$('l-msg');e.className='msg'+(err?' err':'');t=String(t||'');if(/^[⏳🤖✨🎙]/u.test(t)&&!err){try{alProg(t.replace(/^[⏳🤖✨🎙]\uFE0F?\s*/u,''),null)}catch(x){}e.textContent='';return}try{if(ALP.on&&!alAutoBusy&&!ALW.busy)alProgOff()}catch(x){}e.textContent=t}
 function exArr(){const k=S.ex.name&&('file:'+S.ex.name);return k&&Array.isArray(S.cache[k])&&S.cache[k].length?S.cache[k]:null}
 function exMountFile(f){exFile=f;$('l-media').src=URL.createObjectURL(f)}
 function exRestore(sv){
@@ -3329,7 +3376,7 @@ function exlSub(t){
   S.exsub=t;
   $('exl-cur').classList.toggle('hide',t!=='cur');$('exl-sav').classList.toggle('hide',t!=='sav');$('exl-files').classList.toggle('hide',t!=='files');
   $('exs-cur').classList.toggle('on',t==='cur');$('exs-sav').classList.toggle('on',t==='sav');$('exs-files').classList.toggle('on',t==='files');
-  if(t==='files')return renderFiles();
+  if(t==='files'){t='cur'}
   if(t==='sav')renderExSaved();else renderExL();
 }
 function renderExSaved(){
@@ -3411,7 +3458,9 @@ setInterval(()=>{
   if(i<0)return;
   exMarkLine(i,!m.paused);
   const x=a[i],row=$('l-trans').querySelector('.tl[data-i="'+i+'"]');if(!row)return;
-  const ws=row.querySelectorAll('.rw'),end=Math.max(x.s+0.3,x.e||(a[i+1]?a[i+1].s:x.s+4)),p=Math.min(1,Math.max(0,(t-x.s)/(end-x.s))),n=Math.ceil(p*ws.length);
+  const ws=row.querySelectorAll('.rw'),end=Math.max(x.s+0.3,x.e||(a[i+1]?a[i+1].s:x.s+4));let n=0;
+  if(x.a&&x.a.length===ws.length){for(const v of x.a){if(v<=t+0.05)n++;else break}}
+  else{const off=wordTimes({t:x.t,s:x.s,e:end});const c=off.filter(o=>x.s+o<=t+0.05).length;n=off.length?Math.round(c*ws.length/off.length):0}
   ws.forEach((w,k)=>w.classList.toggle('said',k<n));
 },100);
 let exLoopIdx=-1;
@@ -7643,9 +7692,7 @@ idbReady.then(()=>{if(FB_CFG)setTimeout(()=>fbInit().catch(e=>console.warn('Fire
 /* ===================== v32: marca, entrada, prueba de 5, límites y examen ===================== */
 /* ---------- pantalla de entrada ---------- */
 try{const h=$('hlogo');if(h)h.innerHTML=SF_MARK(34)}catch(e){}
-(function(){try{const el=document.createElement('div');el.id='splash';const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  el.innerHTML='<div class="sp-glow"></div><div class="sp-ring"></div><div class="sp-ring r2"></div><div class="sp-mark">'+SF_MARK(132,true)+'</div><div class="sp-word">'+'ShadowFlow'.split('').map((c,i)=>'<span style="animation-delay:'+(0.35+i*0.04)+'s"'+(i>5?' class="g"':'')+'>'+c+'</span>').join('')+'</div><div class="sp-tag">Inglés real, a tu ritmo</div><div class="sp-bar"><i></i></div>';
-  document.body.appendChild(el);const done=()=>{if(el._d)return;el._d=1;el.classList.add('out');setTimeout(()=>el.remove(),650)};el.onclick=done;setTimeout(done,rm?500:1900)}catch(e){}})();
+
 
 /* ---------- presentación: prueba de nivel de 5 preguntas interactivas ---------- */
 const OB_TT=['mc','lis','chip','ord','mc'];
@@ -7765,25 +7812,6 @@ function lxFoldExam(l){const g=lxS(),hs=g.ex.filter(e=>e.lv===l).slice(-8).rever
 
 
 /* ===================== v33: Echo (mascota), reproductor propio y Audios locales ===================== */
-function SF_MARK(s,talk){
-  return '<svg class="sfmark echo'+(talk?' talk':'')+'" width="'+s+'" height="'+s+'" viewBox="0 0 512 512" aria-hidden="true"><defs>'
-  +'<linearGradient id="eBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset=".55" stop-color="#4c1d95"/><stop offset="1" stop-color="#0e7490"/></linearGradient>'
-  +'<radialGradient id="eGl" cx=".72" cy=".38" r=".55"><stop offset="0" stop-color="#22d3ee" stop-opacity=".5"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>'
-  +'<linearGradient id="eHd" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#d8b4fe"/><stop offset=".45" stop-color="#a78bfa"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>'
-  +'<linearGradient id="eWg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d28d9"/><stop offset="1" stop-color="#3b0764"/></linearGradient>'
-  +'<linearGradient id="eBk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fef08a"/><stop offset=".5" stop-color="#fbbf24"/><stop offset="1" stop-color="#f97316"/></linearGradient>'
-  +'<linearGradient id="eCr" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ec4899"/><stop offset="1" stop-color="#fb923c"/></linearGradient></defs>'
-  +'<rect width="512" height="512" rx="120" fill="url(#eBg)"/><rect width="512" height="512" rx="120" fill="url(#eGl)"/><g transform="translate(-14 6)"><g class="crest">'
-  +'<path d="M202 140 C184 94 202 58 246 42 C234 80 242 110 256 132 Z" fill="url(#eCr)"/><path d="M176 162 C140 122 142 86 172 60 C174 100 188 130 208 148 Z" fill="#f472b6"/><path d="M236 130 C246 90 274 68 310 66 C288 94 282 116 284 134 Z" fill="#fbbf24"/></g>'
-  +'<path d="M140 476 C112 390 104 304 132 232 C156 168 206 130 266 128 C334 126 380 172 376 238 C372 290 338 322 306 340 C304 386 314 436 330 476 Z" fill="url(#eHd)"/>'
-  +'<path d="M140 476 C128 420 132 370 160 336 C190 300 236 300 260 330 C282 360 284 420 276 476 Z" fill="url(#eWg)"/>'
-  +'<path d="M176 372 q30 -14 62 0 M170 404 q36 -16 74 0 M168 438 q40 -16 80 0" stroke="#a78bfa" stroke-width="7" fill="none" stroke-linecap="round" opacity=".55"/>'
-  +'<ellipse cx="300" cy="204" rx="48" ry="42" fill="#fff"/><path d="M266 240 q12 7 24 2 M272 256 q12 7 22 2 M282 271 q10 5 18 1" stroke="#c4b5fd" stroke-width="6" fill="none" stroke-linecap="round"/>'
-  +'<g class="eye"><circle cx="306" cy="200" r="18" fill="#0f172a"/><circle cx="313" cy="193" r="6.5" fill="#fff"/><circle cx="300" cy="208" r="2.5" fill="#fff" opacity=".7"/></g>'
-  +'<path class="jaw" d="M346 268 C372 268 392 280 390 300 C384 318 356 318 338 300 Z" fill="#1e1b4b"/>'
-  +'<path d="M330 196 C366 170 432 176 446 236 C452 266 444 296 424 312 C414 320 402 312 406 298 C412 276 404 256 380 250 C362 246 346 252 334 258 C322 236 320 212 330 196 Z" fill="url(#eBk)"/>'
-  +'<path d="M352 214 C380 204 410 212 424 236" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".55"/></g>'
-  +'<path class="w1" d="M452 222 Q474 256 452 290" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" opacity=".95"/><path class="w2" d="M476 200 Q506 256 476 312" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" opacity=".5"/></svg>'}
 try{const h=$('hlogo');if(h)h.innerHTML=SF_MARK(34);document.querySelectorAll('#splash .sp-mark').forEach(e=>e.innerHTML=SF_MARK(140,true))}catch(e){}
 
 /* ---------- reproductor propio: botón central, pantalla negra y barra completa ---------- */
@@ -7821,11 +7849,85 @@ document.addEventListener('click',e=>{const m=$('al-menu');if(m&&!m.classList.co
 function alCfg(e){if(e)e.stopPropagation();$('al-cfg').classList.toggle('hide')}
 function alCfgLbl(){const b=$('al-qcfg');if(b)b.innerHTML='⚙ '+(Math.max(1,Math.min(10,+S.exn||5)))+' · '+esc((QTYPE_L[S.extype]||'Opción múltiple').split(' /')[0])+' · '+S.level}
 let alAutoBusy=false;
-async function alAutoRun(){if(alAutoBusy||!S.ex||!S.ex.name||S.ex.ai)return;if(!hasG()){exMsg('Audio listo. Para transcribirlo y crear preguntas automáticamente se necesita la IA (Gemini).');return}
-  alAutoBusy=true;try{let a=exArr();if(!a&&exFile){exMsg('🤖 Transcribiendo automáticamente…');a=await exTranscribe()}if(a&&!(S.ex.qs&&S.ex.qs.length)){exMsg('✨ Creando las preguntas…');await exGen()}}catch(e){}alAutoBusy=false}
 function alSaveBtn(){exSave();toast('💾 Guardado en tus audios guardados');updExN()}
 
 try{sfpAttach($('l-media'),$('l-player'),{hideHost:true});const lv=$('locvid');if(lv)sfpAttach(lv,lv.parentNode)}catch(e){console.warn(e)}
+
+/* ===================== v34: Mochi (panda), intro animada, Whisper en Audios locales y progreso ===================== */
+function pandaSVG(o){o=o||{};const u=o.uid||'pm',bg=o.bg!==false;
+  return '<svg class="sfmark panda'+(o.talk?' talk':'')+(o.cls?' '+o.cls:'')+'" '+(o.size?'width="'+o.size+'" height="'+o.size+'" ':'')+'viewBox="0 0 512 512" aria-hidden="true"><defs>'
+  +'<linearGradient id="'+u+'bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset=".55" stop-color="#4c1d95"/><stop offset="1" stop-color="#0e7490"/></linearGradient>'
+  +'<radialGradient id="'+u+'gl" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#a78bfa" stop-opacity=".45"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>'
+  +'<linearGradient id="'+u+'hp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>'
+  +'<linearGradient id="'+u+'cp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>'
+  +'<radialGradient id="'+u+'fc" cx=".45" cy=".35" r=".75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e5e7eb"/></radialGradient></defs>'
+  +(bg?'<rect width="512" height="512" rx="120" fill="url(#'+u+'bg)"/><rect width="512" height="512" rx="120" fill="url(#'+u+'gl)"/>':'')
+  +'<g class="pd-head"><g class="pd-ears"><circle class="dr" style="--d:.05s" cx="150" cy="150" r="56" fill="#111827"/><circle class="dr" style="--d:.1s" cx="362" cy="150" r="56" fill="#111827"/><circle cx="150" cy="150" r="26" fill="#374151" class="fi"/><circle cx="362" cy="150" r="26" fill="#374151" class="fi"/></g>'
+  +'<ellipse class="dr" style="--d:.15s" cx="256" cy="282" rx="168" ry="152" fill="url(#'+u+'fc)"/>'
+  +'<ellipse class="dr" style="--d:.35s" cx="196" cy="272" rx="44" ry="60" transform="rotate(32 196 272)" fill="#111827"/><ellipse class="dr" style="--d:.4s" cx="316" cy="272" rx="44" ry="60" transform="rotate(-32 316 272)" fill="#111827"/>'
+  +'<g class="pd-eyes"><circle cx="204" cy="264" r="17" fill="#fff"/><circle cx="208" cy="266" r="10" fill="#111827"/><circle cx="212" cy="261" r="4" fill="#fff"/><circle cx="308" cy="264" r="17" fill="#fff"/><circle cx="304" cy="266" r="10" fill="#111827"/><circle cx="308" cy="261" r="4" fill="#fff"/></g>'
+  +'<g class="fi"><circle cx="170" cy="338" r="18" fill="#f9a8d4" opacity=".55"/><circle cx="342" cy="338" r="18" fill="#f9a8d4" opacity=".55"/></g>'
+  +'<path class="dr" style="--d:.5s" d="M236 318 Q256 306 276 318 Q270 336 256 338 Q242 336 236 318 Z" fill="#111827"/>'
+  +'<path class="pd-mouth ln" style="--d:.55s" d="M256 338 v12 M232 352 q12 14 24 0 q12 14 24 0" stroke="#111827" stroke-width="7" fill="none" stroke-linecap="round"/></g>'
+  +'<g class="pd-hp"><path class="ln" style="--d:.7s" d="M92 262 C92 92 420 92 420 262" stroke="url(#'+u+'hp)" stroke-width="26" fill="none" stroke-linecap="round"/>'
+  +'<g class="pd-cup l"><rect x="58" y="222" width="62" height="112" rx="28" fill="url(#'+u+'cp)"/><rect x="72" y="244" width="20" height="68" rx="10" fill="#fff" opacity=".35"/></g><g class="pd-cup r"><rect x="392" y="222" width="62" height="112" rx="28" fill="url(#'+u+'cp)"/></g></g>'
+  +'<path class="pd-w l" d="M36 250 q-16 28 0 56" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" opacity=".8"/><path class="pd-w r" d="M476 250 q16 28 0 56" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" opacity=".8"/></svg>'}
+function SF_MARK(s,talk){return pandaSVG({size:s,talk,uid:'pm'+(s|0)})}
+
+/* ---------- intro: dibujo → color → audífonos → ojos → nombre → blanco y negro ---------- */
+(function(){try{const old=$('splash');if(old)old.remove();
+  const el=document.createElement('div');el.id='splash';const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  el.innerHTML='<div class="sp-stage"><div class="sp-glow"></div><div class="sp-panda">'+pandaSVG({bg:false,uid:'spx',cls:'intro'})+'</div><div class="sp-word">'+'ShadowFlow'.split('').map((c,i)=>'<span style="animation-delay:'+(1.75+i*0.045)+'s"'+(i>5?' class="g"':'')+'>'+c+'</span>').join('')+'</div><div class="sp-tag">Escucha. Repite. Domina.</div></div><button class="sp-skip">Saltar</button>';
+  document.body.appendChild(el);const done=()=>{if(el._d)return;el._d=1;el.classList.add('out');setTimeout(()=>el.remove(),700)};el.onclick=done;setTimeout(done,rm?600:3700)}catch(e){}})();
+try{const h=$('hlogo');if(h)h.innerHTML=SF_MARK(34)}catch(e){}
+
+/* ---------- progreso bonito para tareas largas ---------- */
+const AL_TIPS=['Escuchar con la transcripción oculta entrena más tu oído.','Repite cada frase en voz alta: eso es shadowing.','Toca una palabra de la transcripción para ver su significado.','Usa el bucle de línea para las frases difíciles.','Primero escucha completo, luego responde las preguntas.'];
+let ALP={on:false,pct:null,label:'',t:0,tip:0};
+function alProg(label,pct,step){const el=$('al-prog');if(!el)return;ALP.on=true;ALP.label=label;ALP.pct=pct==null?null:Math.max(0,Math.min(100,Math.round(pct)));if(step!=null)ALP.step=step;
+  const st=[['Audio listo','📥'],['Transcribiendo','📝'],['Sincronizando palabra por palabra','🎯'],['Creando preguntas','✨']],cur=ALP.step==null?1:ALP.step;
+  el.innerHTML='<div class="alp-top"><div class="alp-mk">'+SF_MARK(54,true)+'</div><div class="grow"><b>'+esc(label)+'</b><small>'+esc(AL_TIPS[ALP.tip%AL_TIPS.length])+'</small></div><span class="alp-pc">'+(ALP.pct==null?'':ALP.pct+'%')+'</span></div><div class="alp-bar'+(ALP.pct==null?' ind':'')+'"><i style="width:'+(ALP.pct==null?40:ALP.pct)+'%"></i></div>'
+   +(ALP.step!=null&&ALP.step>=0?'<div class="alp-steps">'+st.map((s,i)=>'<span class="'+(i<cur?'ok':i===cur?'on':'')+'">'+(i<cur?'✓':s[1])+' '+s[0]+'</span>').join('')+'</div>':'');
+  el.classList.remove('hide')}
+function alProgOff(){ALP.on=false;ALP.step=null;const el=$('al-prog');if(el)el.classList.add('hide')}
+setInterval(()=>{if(ALP.on){ALP.tip++;const s=$('al-prog')&&$('al-prog').querySelector('small');if(s)s.textContent=AL_TIPS[ALP.tip%AL_TIPS.length]}},4500);
+
+/* ---------- Whisper en Audios locales: transcribe gratis y sincroniza palabra por palabra ---------- */
+let ALW={busy:false};
+async function alAudioPCM(f){const buf=await f.arrayBuffer();const ac=new (window.AudioContext||window.webkitAudioContext)({sampleRate:16000});let ab;try{ab=await ac.decodeAudioData(buf)}finally{try{ac.close()}catch(e){}}
+  const n=ab.length,ch=ab.numberOfChannels,out=new Float32Array(n);for(let c=0;c<ch;c++){const d=ab.getChannelData(c);for(let i=0;i<n;i++)out[i]+=d[i]/ch}return {pcm:out,rate:ab.sampleRate}}
+function alWhKey(f){return 'wh:ex:'+f.name+':'+f.size}
+async function alWhisper(){if(ALW.busy||!exFile||S.ex.ai)return false;if(PRE.busy){toast('Whisper está ocupado con otro audio');return false}
+  const f=exFile,name=S.ex.name,key=alWhKey(f);ALW.busy=true;
+  try{let cached=IDB.ok?await idbGet('blob',key).catch(()=>null):null;let words=(cached&&cached.words)||[];
+    if(!(cached&&cached.done)){
+      alProg('Preparando el reconocimiento de voz…',null,exArr()?2:1);
+      if(!PRE.ready){alProg('Descargando Whisper (solo la primera vez, ~40 MB)…',null);const r=await whCall({type:'load',models:WH_MODELS,webgpu:!!navigator.gpu},'ready');PRE.ready=true;PRE.dev=r.dev}
+      const {pcm,rate}=await alAudioPCM(f);const step=30*rate,N=Math.ceil(pcm.length/step);let k0=(cached&&cached.k)||0;
+      for(let k=k0;k<N;k++){if(!S.ex||S.ex.name!==name){await idbPut('blob',key,{words,k,done:false}).catch(()=>{});return false}
+        alProg(exArr()?'Sincronizando palabra por palabra…':'Transcribiendo en tu dispositivo (gratis)…',k/N*100,exArr()?2:1);
+        const r=await whCall({type:'run',audio:pcm.slice(k*step,Math.min(pcm.length,(k+1)*step)),seq:k,off:k*30},'res');
+        r.ch.forEach(([txt,t])=>{if(t==null)return;const at=k*30+t;String(txt).trim().split(/\s+/).filter(Boolean).forEach(w=>words.push({t:at,w}))});
+        if(k%4===3)await idbPut('blob',key,{words,k:k+1,done:false}).catch(()=>{})}
+      await idbPut('blob',key,{words,k:N,done:true}).catch(()=>{})}
+    if(!words.length)return false;
+    const a=exArr(),d=exDur()||0;let lines=null;
+    if(a&&a.length){const res=preAlign(a.map(x=>({t:x.t,s0:x.s,e0:x.e})),words,d);
+      if(res&&res.lines)lines=res.lines.map((L,i)=>{const aa=(L.a||[]).map(v=>v==null?null:Math.round(v*100)/100);const s0=aa.find(v=>v!=null);return {t:L.t,s:s0!=null?Math.max(0,s0-0.08):a[i].s,e:a[i].e,a:aa.some(v=>v==null)?null:aa}})}
+    if(!lines&&!(a&&a.length)){lines=[];let L=null;words.forEach((x,i)=>{const gap=i?x.t-words[i-1].t:0;if(!L||L.a.length>=14||gap>1.2||(L.a.length>=5&&/[.!?]$/.test(words[i-1].w))){L={t:'',a:[],s:x.t};lines.push(L)}L.t+=(L.t?' ':'')+x.w;L.a.push(Math.round(x.t*100)/100)});
+      lines.forEach((L,i)=>{L.s=Math.max(0,L.a[0]-0.08);const nx=lines[i+1];L.e=nx?nx.a[0]-0.05:L.a[L.a.length-1]+1.5})}
+    if(!lines)return false;
+    S.cache['file:'+name]=lines;S.ex.wsync=1;save();renderExTrans();toast('🎯 Sincronía palabra por palabra lista');return true}
+  catch(e){console.warn(e);toast('⚠ No se pudo usar Whisper: '+(e.message||e));return false}
+  finally{ALW.busy=false;alProgOff()}}
+async function alAutoRun(){if(alAutoBusy||!S.ex||!S.ex.name||S.ex.ai)return;alAutoBusy=true;
+  try{let a=exArr();
+    if(!a&&exFile&&hasG()){alProg('Transcribiendo con IA…',null,1);a=await exTranscribe()}
+    if(exFile&&!S.ex.wsync){const ok=await alWhisper();a=exArr()}
+    if(a&&!(S.ex.qs&&S.ex.qs.length)){if(hasG()){alProg('Creando las preguntas…',null,3);await exGen()}else exMsg('✓ Transcripción lista. Para crear preguntas automáticas se necesita la IA (Gemini).')}}
+  catch(e){}finally{alAutoBusy=false;alProgOff()}}
+function alPractice(){if(!exFile){toast('Primero sube o elige un audio');return}openLocal(exFile,true)}
+
 </script>
 </body>
 </html>
