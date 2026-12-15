@@ -731,13 +731,15 @@ button{transition:transform .12s,background .2s,box-shadow .2s}button:active{tra
     <select id="w-level" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
     <select id="w-len" title="Extensión del boceto modelo" onchange="S.wr.len=this.value;save();wrCount()"></select>
     <select id="w-type"><option>Essay</option><option>Email</option><option>Review</option><option>Story</option></select>
-    <button onclick="wrPick()">🎲 3 palabras guardadas</button>
+    <button onclick="wrPick()">🎲 3 al azar</button>
+    <button onclick="wrOpenPick()">🔎 Elegir mis palabras</button>
     <button class="on" onclick="wrGuide()">✨ Generar guía + boceto</button>
     <button id="w-sbtn" onclick="wrToggleSample()">👁 Ocultar boceto</button>
     <button id="w-hbtn" onclick="wrHistToggle()">📜 Historial (<span id="w-hn">0</span>)</button>
   </div>
   <div id="w-hist" class="sheet hide" style="margin-bottom:10px"></div>
   <div id="w-words" class="row"></div>
+  <div id="w-pick" class="hide sheet" style="margin-bottom:10px"></div>
   <div id="w-guide"></div>
   <div class="sheets">
     <div class="sheet">
@@ -2078,8 +2080,30 @@ const wrWords=t=>(t.match(/[A-Za-z0-9'’-]+/g)||[]).length;
 function wrRead(){S.wr.level=$('w-level').value;S.wr.type=$('w-type').value;save()}
 function wrPick(){
   const k=Object.keys(S.vocab);
-  if(!k.length){toast('Aún no tienes palabras guardadas (toca una palabra en Listening o Reading)');return}
+  if(!k.length){toast('No tienes palabras guardadas: usa 🔎 para escribir las tuyas');return}
   S.wr.words=shuffle(k).slice(0,3);save();renderWrWords();
+}
+function wrOpenPick(){
+  const p=$('w-pick');
+  if(!p.classList.contains('hide')){p.classList.add('hide');return}
+  p.classList.remove('hide');
+  p.innerHTML='<input id="w-q" class="grow" placeholder="Buscar en mis palabras guardadas (inglés o español)…" oninput="wrPickList()"><div id="w-plist" class="row" style="flex-wrap:wrap;margin-top:8px"></div><p class="msg" style="margin:6px 0 0">Toca para elegir (máximo 10). Ya elegidas: '+S.wr.words.length+'.</p>';
+  p.onclick=e=>{const b=e.target.closest('[data-w]');if(b)wrToggleWord(b.dataset.w)};
+  wrPickList();$('w-q').focus();
+}
+function wrPickList(){
+  const box=$('w-plist');if(!box)return;
+  const q=(($('w-q')&&$('w-q').value)||'').trim().toLowerCase();
+  const list=Object.keys(S.vocab).filter(w=>!q||w.toLowerCase().includes(q)||String((S.vocab[w]&&S.vocab[w].es)||'').toLowerCase().includes(q)).slice(0,80);
+  box.innerHTML=list.length?list.map(w=>'<button data-w="'+esc(w)+'" class="'+(S.wr.words.includes(w)?'on':'')+'">'+esc(w)+(S.vocab[w]&&S.vocab[w].es?' · '+esc(S.vocab[w].es):'')+'</button>').join(''):'<span class="msg">Sin coincidencias. Puedes generar el boceto sin palabras.</span>';
+}
+function wrToggleWord(w){
+  const i=S.wr.words.indexOf(w);
+  if(i>=0)S.wr.words.splice(i,1);
+  else if(S.wr.words.length>=10){toast('Máximo 10 palabras');return}
+  else S.wr.words.push(w);
+  save();renderWrWords();wrPickList();
+  const c=$('w-pick')&&$('w-pick').querySelector('p.msg');if(c)c.textContent='Toca para elegir (máximo 10). Ya elegidas: '+S.wr.words.length+'.';
 }
 function renderWrWords(){
   $('w-words').innerHTML=S.wr.words.map(w=>'<span class="badge">'+esc(w)+(S.vocab[w]&&S.vocab[w].es?' · '+esc(S.vocab[w].es):'')+'</span>').join(' ')||'<span class="msg">Sin palabras seleccionadas (opcional).</span>';
