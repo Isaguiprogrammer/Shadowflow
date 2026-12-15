@@ -137,10 +137,6 @@ select.lvsel{font:700 .75rem system-ui,sans-serif;padding:3px 6px;border-radius:
 .syn button{padding:3px 9px;border-radius:14px;font-size:.85rem;background:#10303f;border-color:#164e63}
 .syn button small{color:var(--m);margin-left:4px}
 .vidw{position:relative;width:min(100%,calc(44vh*16/9));margin:12px auto 6px}
-#vtap{position:absolute;inset:0;z-index:4;cursor:pointer;background:transparent}
-.vidw.uih .vbadge{opacity:0;pointer-events:none;transition:opacity .25s}
-.vidw .vbadge{transition:opacity .25s}
-.vidw.uih #vtap{background:transparent}
 .vidw .vid{width:100%;margin:0}
 .vbadge{position:absolute;top:-11px;right:10px;z-index:5;display:flex;gap:4px;align-items:center;background:#000;border:1px solid var(--b);border-radius:8px;padding:2px 4px;box-shadow:0 2px 8px #0008}
 .vbadge small{color:var(--m);font-size:.65rem}
@@ -769,7 +765,7 @@ button{transition:transform .12s,background .2s,box-shadow .2s}button:active{tra
   <div id="studywrap" class="hide">
     <div id="studymain">
       <div class="row" style="margin-bottom:2px"><b id="vtitle" class="grow ell"></b></div>
-      <div class="vidw"><div class="vbadge" title="Nivel estimado del video (toca para cambiarlo)"><small id="vlv-src"></small><select id="vlv" class="lvsel" onchange="setVidLv(this.value)"></select></div><div class="vid"><div id="ytbox"><div id="ytp"></div></div><video id="locvid" class="hide" controls playsinline></video><div id="vtap" title="Toca para ocultar o mostrar la barra" onclick="vidTap()"></div></div></div>
+      <div class="vidw"><div class="vbadge" title="Nivel estimado del video (toca para cambiarlo)"><small id="vlv-src"></small><select id="vlv" class="lvsel" onchange="setVidLv(this.value)"></select></div><div class="vid"><div id="ytbox"><div id="ytp"></div></div><video id="locvid" class="hide" controls playsinline></video></div></div>
       <p id="verr" class="msg err"></p>
       <div id="resbar" class="resbar hide"></div>
       <div class="mini">
@@ -2112,7 +2108,6 @@ function wrToggleWord(w){
 function renderWrWords(){
   $('w-words').innerHTML=S.wr.words.map(w=>'<span class="badge">'+esc(w)+(S.vocab[w]&&S.vocab[w].es?' · '+esc(S.vocab[w].es):'')+'</span>').join(' ')||'<span class="msg">Sin palabras seleccionadas (opcional).</span>';
 }
-function vidTap(){const w=document.querySelector(".vidw");if(w)w.classList.toggle("uih")}
 function wrToggleSample(){S.wr.showSample=!S.wr.showSample;save();renderWrGuide()}
 async function wrGuide(){
   wrRead();
