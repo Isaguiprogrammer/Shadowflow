@@ -708,11 +708,72 @@ body.obopen{overflow:hidden}
   .hm-search button{display:none}
   .og{padding-left:16px;padding-right:16px}.og-word{font-size:2.2rem}.og-fb{margin-left:-16px;margin-right:-16px}
 }
+/* v28 ajustes */
+.st2{max-width:760px;gap:14px}
+.st-head{display:flex;align-items:flex-end;gap:12px}.st-head h2{margin:0;font-size:1.6rem;letter-spacing:-.03em}.st-head .msg{margin:2px 0 0}
+.st-saved{font-size:.82rem;font-weight:700;color:var(--g);opacity:0;transition:opacity .3s}.st-saved.on{opacity:1}
+.st-card{background:var(--p);border:1px solid var(--b);border-radius:20px;padding:6px 18px 10px}
+.st-title{font-weight:800;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:#a5b4fc;padding:12px 0 4px;display:flex;align-items:center;gap:8px}
+.st-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--b);flex-wrap:wrap}.st-title+.st-row{border-top:none}
+.st-row b{display:block;font-size:.95rem}.st-row small{display:block;color:var(--m);font-size:.78rem;margin-top:2px;line-height:1.35}
+.st-ic{width:36px;height:36px;border-radius:11px;background:rgba(255,255,255,.05);display:grid;place-items:center;font-size:1.05rem;flex:none}
+.st-sel{border-radius:12px;padding:9px 12px;background:var(--p2);max-width:220px}.st-wide{max-width:260px}
+.st-range{width:200px;accent-color:#8b5cf6}
+.st-btn{border-radius:12px;padding:9px 14px;font-weight:700;background:var(--p2)}
+.seg{display:flex;background:var(--p2);border:1px solid var(--b);border-radius:12px;padding:3px;gap:2px}
+.seg button{border:none;background:transparent;padding:7px 11px;border-radius:9px;font-weight:700;color:var(--m);box-shadow:none}
+.seg button.on{background:var(--grad);color:#fff}
+.sw{position:relative;width:48px;height:28px;flex:none;cursor:pointer}.sw input{display:none}
+.sw i{position:absolute;inset:0;border-radius:99px;background:#2a2f3d;transition:background .2s}
+.sw i:after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .2s var(--ease)}
+.sw input:checked+i{background:#8b5cf6}.sw input:checked+i:after{transform:translateX(20px)}
+.stepper{display:flex;align-items:center;border:1px solid var(--b);border-radius:12px;overflow:hidden;background:var(--p2)}
+.stepper button{border:none;border-radius:0;background:transparent;width:38px;height:38px;font-size:1.1rem;padding:0;box-shadow:none}
+.stepper input{width:38px;text-align:center;border:none;background:transparent;font-weight:800;padding:0;-moz-appearance:textfield}
+.stepper input::-webkit-inner-spin-button{display:none}
+.st-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:6px 0 12px}
+.st-stats div{border:1px solid var(--b);border-radius:14px;padding:10px 4px;text-align:center;background:var(--p2)}.st-stats b{display:block;font-size:1.25rem}.st-stats span{font-size:.7rem;color:var(--m)}
+.st-accl{display:flex;align-items:center;gap:10px;border-radius:14px;padding:11px 14px;margin-bottom:12px;font-size:.88rem;background:rgba(74,222,128,.07);border:1px solid rgba(74,222,128,.25)}
+.st-accl.no{background:rgba(251,191,36,.07);border-color:rgba(251,191,36,.3)}.st-accl .grow{line-height:1.4}
+.st-acts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.st-act{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;padding:14px;border-radius:16px;border:1px solid var(--b);background:var(--p2);cursor:pointer;transition:border-color .15s,transform .12s;box-shadow:none}
+.st-act:hover{border-color:rgba(139,92,246,.5);transform:translateY(-1px)}.st-act b{font-size:.92rem}.st-act small{color:var(--m);font-size:.76rem;line-height:1.35}
+.st-ai{width:34px;height:34px;border-radius:10px;background:rgba(139,92,246,.15);display:grid;place-items:center;margin-bottom:6px}
+.st-adv{border-top:1px solid var(--b);padding:12px 0 4px}.st-card .st-adv:first-of-type{border-top:none}
+.st-adv summary{cursor:pointer;font-weight:700;display:flex;align-items:center;gap:8px;list-style:none}.st-adv summary::-webkit-details-marker{display:none}
+.st-adv summary:after{content:'›';margin-left:auto;color:var(--m);font-size:1.3rem;transition:transform .2s}.st-adv[open] summary:after{transform:rotate(90deg)}
+.st-acts+.st-adv{margin-top:12px}
+.st-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:4px 2px 20px}
+@media(max-width:800px){.st-stats{gap:6px}.st-stats div{padding:9px 2px}.st-stats b{font-size:1.05rem}.st-stats span{font-size:.62rem}.st-acts{grid-template-columns:1fr}.st-act{flex-direction:row;align-items:center;gap:12px}.st-act .st-ai{margin:0}.st-act b{white-space:nowrap}.st-act small{display:none}.st-range{width:100%}.st-sel{max-width:none}.st-row .st-wide{width:100%}}
+/* v28 presentación: omitir, recorrido y primera lección */
+.og-skip{margin-left:auto;border:none;background:transparent;color:var(--m);font-weight:700;padding:8px 6px;box-shadow:none}.og-skip:hover{color:var(--t)}
+.og-tour{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.og-tc{border:1px solid var(--b);border-radius:16px;padding:13px;background:rgba(255,255,255,.025);display:flex;flex-direction:column;gap:3px;animation:ogUp .45s var(--ease) both}
+.og-tc .hm-ti{width:34px;height:34px;margin-bottom:6px}.og-tc b{font-size:.92rem}.og-tc small{color:var(--m);font-size:.76rem;line-height:1.35}
+.og-tagx{font-size:.74rem;font-weight:800;letter-spacing:.08em;color:#c4b5fd;margin:4px 0 6px}
+.og-match{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.og-match>div{display:flex;flex-direction:column;gap:10px}
+.og-mt{padding:15px 10px;border-radius:14px;border:1.5px solid rgba(255,255,255,.12);background:rgba(255,255,255,.02);font-weight:700;font-size:.98rem;transition:all .15s;box-shadow:none}
+.og-mt.on{border-color:#38bdf8;background:rgba(56,189,248,.12)}.og-mt.ok{border-color:rgba(74,222,128,.4);color:rgba(74,222,128,.6);background:transparent}.og-mt.bad{border-color:var(--r);animation:ogShake .3s}
+@keyframes ogShake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.og-play{display:flex;align-items:center;gap:12px;margin:8px 0 16px}
+.og-pbig{width:76px;height:76px;border-radius:22px;border:none;background:var(--grad);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -10px rgba(139,92,246,.9);padding:0}
+.og-pslow{border-radius:14px;padding:10px 14px;font-weight:700}
+.og-blank{display:inline-block;min-width:70px;border-bottom:2.5px solid #8b5cf6;text-align:center;color:#c4b5fd;padding:0 6px}.og-blank.ok{color:var(--g);border-color:var(--g)}.og-blank.bad{color:var(--r);border-color:var(--r)}
+.og-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.og-chip{padding:11px 15px;border-radius:13px;border:1.5px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03);font-weight:700;font-size:1rem;box-shadow:0 3px 0 rgba(255,255,255,.07)}
+.og-chip.used{opacity:.25}
+.og-say{display:flex;align-items:center;gap:10px;margin:6px 0 12px;font-size:1.15rem}.og-say .og-ico{background:rgba(139,92,246,.15);color:#c4b5fd}
+.og-built{min-height:62px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 0;border-bottom:1.5px solid rgba(255,255,255,.12);border-top:1.5px solid rgba(255,255,255,.12)}
+.og-built.ok{border-color:var(--g)}.og-built.bad{border-color:var(--r)}
+.og-mini{border:none;background:none;padding:0 4px;box-shadow:none}
+.og-kpis.wide{width:100%;margin-top:14px}.og-kpis.wide .k1{border-color:#fbbf24}.og-kpis.wide .k2{border-color:#4ade80}.og-kpis.wide .k3{border-color:#38bdf8}
+@media(max-width:800px){.og-tour{gap:8px}.og-tc{padding:11px}}
+.og-body.test .og-foot{margin-top:auto}
 </style>
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo"><svg class="sfmark" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="sfgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs><rect width="512" height="512" rx="120" fill="url(#sfgh)"/><path fill="#fff" d="M118 254a18 18 0 0 1 36 0v28a18 18 0 0 1-36 0zM178 190a18 18 0 0 1 36 0v92a18 18 0 0 1-36 0zM238 122a18 18 0 0 1 36 0v160a18 18 0 0 1-36 0zM298 178a18 18 0 0 1 36 0v104a18 18 0 0 1-36 0zM358 234a18 18 0 0 1 36 0v48a18 18 0 0 1-36 0z"/><g fill="#fff" opacity=".34"><rect x="118" y="318" width="36" height="27" rx="18"/><rect x="178" y="318" width="36" height="54" rx="18"/><rect x="238" y="318" width="36" height="82" rx="18"/><rect x="298" y="318" width="36" height="59" rx="18"/><rect x="358" y="318" width="36" height="35" rx="18"/></g></svg></div><div class="bname">ShadowFlow <small>v28</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo"><svg class="sfmark" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="sfgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs><rect width="512" height="512" rx="120" fill="url(#sfgh)"/><path fill="#fff" d="M118 254a18 18 0 0 1 36 0v28a18 18 0 0 1-36 0zM178 190a18 18 0 0 1 36 0v92a18 18 0 0 1-36 0zM238 122a18 18 0 0 1 36 0v160a18 18 0 0 1-36 0zM298 178a18 18 0 0 1 36 0v104a18 18 0 0 1-36 0zM358 234a18 18 0 0 1 36 0v48a18 18 0 0 1-36 0z"/><g fill="#fff" opacity=".34"><rect x="118" y="318" width="36" height="27" rx="18"/><rect x="178" y="318" width="36" height="54" rx="18"/><rect x="238" y="318" width="36" height="82" rx="18"/><rect x="298" y="318" width="36" height="59" rx="18"/><rect x="358" y="318" width="36" height="35" rx="18"/></g></svg></div><div class="bname">ShadowFlow <small>v29</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -759,87 +820,75 @@ body.obopen{overflow:hidden}
 </section>
 
 <section id="v-settings" class="hide">
- <div class="setwrap">
-  <div class="set">
-    <div class="seth"><span class="seti">🌍</span><div class="grow"><b>General</b><div class="msg">Tu idioma, volumen, tamaño de letra y nivel</div></div></div>
-    <label class="lab">Tu idioma nativo · traducciones y explicaciones</label>
-    <select id="s-nat" style="width:100%"></select>
-    <label class="lab">Volumen de voces y sonidos · <span id="s-volv"></span></label>
-    <input id="s-vol" type="range" min="0" max="100" step="5" style="width:100%" oninput="S.vol=this.value/100;$('s-volv').textContent=this.value+'%'">
-    <div class="row" style="margin-top:6px"><div class="grow"><label class="lab">Tamaño del texto</label><select id="s-fs" style="width:100%" onchange="S.fs=+this.value;applyFs()"><option value="0.9">Pequeño</option><option value="1">Normal</option><option value="1.1">Grande</option><option value="1.2">Muy grande</option></select></div>
-    <div class="grow"><label class="lab">Tu nivel</label><select id="s-lv" style="width:100%" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></select></div></div>
-  </div>
-  <div class="own">
-  <div class="set">
-    <div class="seth"><span class="seti">🧠</span><div class="grow"><b>IA para Writing y Reading</b><div class="msg">Google Gemini · corrige tus textos, crea historias y preguntas</div></div><span id="c-g" class="chip"></span></div>
-    <label class="lab">API Key de Google Gemini</label>
-    <div class="row"><input id="s-gkey" type="password" class="grow" placeholder="AIza... o AQ...." autocomplete="off"><button onclick="togglePw('s-gkey')" title="Mostrar/ocultar">👁</button></div>
-    <label class="lab">Modelo</label>
-    <input id="s-gmodel" style="width:100%" placeholder="gemini-3.5-flash-lite">
-    <div class="row" style="margin-top:8px"><button onclick="testGemini()">⚡ Probar conexión</button><span id="g-test" class="msg"></span></div>
-    <p class="msg">La clave se obtiene en Google AI Studio (aistudio.google.com → Get API key). Puede tener límites de uso por minuto/día según tu plan.</p>
-    <p class="msg">🔒 <b>Protege tus claves</b>: en Google Cloud Console → APIs y servicios → Credenciales, edita cada clave (Gemini y YouTube) y en "Restricciones de aplicaciones" elige <i>Sitios web</i> y añade <code>https://isaguiprogrammer.github.io/*</code> y <code>http://localhost:8790/*</code>. Así nadie más puede usarlas aunque las vea.</p>
+ <div class="setwrap st2">
+  <div class="st-head"><div class="grow"><h2>Ajustes</h2><p class="msg">Los cambios se guardan solos.</p></div><span id="s-msg" class="st-saved"></span></div>
+
+  <div class="st-card">
+    <div class="st-title">General</div>
+    <div class="st-row"><span class="st-ic">🌍</span><div class="grow"><b>Idioma de las traducciones</b><small>Tu idioma nativo</small></div><select id="s-nat" class="st-sel"></select></div>
+    <div class="st-row"><span class="st-ic">🔤</span><div class="grow"><b>Tamaño del texto</b></div><div class="seg" id="s-fsseg"></div><select id="s-fs" hidden><option value="0.9">Pequeño</option><option value="1">Normal</option><option value="1.1">Grande</option><option value="1.2">Muy grande</option></select></div>
+    <div class="st-row"><span class="st-ic">🔈</span><div class="grow"><b>Volumen</b><small id="s-volv"></small></div><input id="s-vol" class="st-range" type="range" min="0" max="100" step="5" oninput="S.vol=this.value/100;$('s-volv').textContent=this.value+'%'"></div>
+    <div class="st-row"><span class="st-ic">🎉</span><div class="grow"><b>Sonidos y celebraciones</b><small>Efectos al acertar y confeti</small></div><label class="sw"><input type="checkbox" id="s-sfx"><i></i></label></div>
   </div>
 
-  <div class="set">
-    <div class="seth"><span class="seti">🔎</span><div class="grow"><b>Búsqueda en YouTube</b><div class="msg">YouTube Data API v3 · sugerencias y resultados</div></div><span id="c-y" class="chip"></span></div>
-    <label class="lab">API Key de YouTube</label>
-    <div class="row"><input id="s-api" type="password" class="grow" placeholder="AIza..." autocomplete="off"><button onclick="togglePw('s-api')" title="Mostrar/ocultar">👁</button></div>
-    <p class="msg">Cada búsqueda gasta 100 de las 10.000 unidades diarias (≈100 búsquedas). En Google Cloud limita la clave a tu dominio.</p>
+  <div class="st-card">
+    <div class="st-title">Voz</div>
+    <div class="st-row"><span class="st-ic">🗣</span><div class="grow"><b>Motor de voz</b><small>La IA suena más natural; la del navegador funciona sin internet</small></div><select id="s-eng" class="st-sel"><option value="browser">Navegador</option><option value="gemini">IA natural</option></select></div>
+    <div class="st-row"><span class="st-ic">🎙</span><div class="grow"><b>Voz del navegador</b></div><select id="s-voice" class="st-sel st-wide"></select></div>
+    <div class="st-row"><span class="st-ic">⏩</span><div class="grow"><b>Velocidad</b></div><select id="s-vrate" class="st-sel"><option value="0.6">0.6x</option><option value="0.75">0.75x</option><option value="0.9">0.9x</option><option value="1">1x</option><option value="1.15">1.15x</option></select></div>
+    <div class="st-row own"><span class="st-ic">✨</span><div class="grow"><b>Voces IA</b><small>Modelo · femenina · masculina</small></div><input id="s-tmodel" class="st-sel" placeholder="gemini-3.8-flash-tts"><select id="s-gvf" class="st-sel"></select><select id="s-gvm" class="st-sel"></select></div>
+    <div class="st-row"><button class="st-btn" onclick="testVoice()">▶ Probar voz</button><span id="v-test" class="msg"></span></div>
   </div>
 
-  <div class="set">
-    <div class="seth"><span class="seti">☁</span><div class="grow"><b>Subtítulos automáticos</b><div class="msg">Cloudflare Worker · proxy para traer subtítulos de YouTube</div></div><span id="c-w" class="chip"></span></div>
-    <label class="lab">URL del Worker</label>
-    <input id="s-worker" style="width:100%" placeholder="https://tu-worker.tu-usuario.workers.dev (con el paquete local ya va incluido)">
-    <details style="margin-top:8px"><summary>¿Cómo crearlo gratis? (5 pasos)</summary>
-      <p class="msg">1) dash.cloudflare.com → Workers &amp; Pages → Create → Worker. 2) Deploy y luego "Edit code". 3) Borra todo y pega este código. 4) Deploy. 5) Copia la URL (termina en .workers.dev) y pégala arriba.</p>
-      <pre id="wcode"></pre><button onclick="copyWorker()">Copiar código</button>
+  <div class="st-card">
+    <div class="st-title">Ejercicios con videos</div>
+    <div class="st-row"><span class="st-ic">✂️</span><div class="grow"><b>Palabras por frase</b><small>Cómo se cortan las frases en Hablar, Dictado, Ordenar y Completar</small></div><div class="stepper"><button onclick="stStep(-1)">−</button><input id="s-chunk" type="number" min="3" max="9" readonly><button onclick="stStep(1)">+</button></div></div>
+  </div>
+
+  <div class="st-card">
+    <div class="st-title">Tus datos</div>
+    <div id="s-stats" class="st-stats"></div>
+    <div id="s-acc" class="st-accl"></div>
+    <div class="st-acts">
+      <button class="st-act" onclick="exportData()"><span class="st-ai">⬇</span><b>Exportar copia</b><small>Descarga un archivo con todo tu progreso</small></button>
+      <label class="st-act"><input type="file" accept=".json" hidden onchange="importData(this.files[0])"><span class="st-ai">⬆</span><b>Importar copia</b><small>Restaura tu progreso desde ese archivo</small></label>
+      <button class="st-act" onclick="askPersist()"><span class="st-ai">🛡</span><b>Proteger datos</b><small>Pide al navegador que no los borre</small></button>
+    </div>
+    <details class="st-adv"><summary>Almacenamiento y audio sin conexión</summary>
+      <div id="s-store" class="msg" style="margin:8px 0"></div>
+      <p id="s-lib" class="msg"></p>
+      <div class="row"><button class="st-btn" onclick="libAll();setTimeout(fillLib,500)">⬇ Guardar la pronunciación de mis palabras</button><button class="st-btn" onclick="clearCache()">🧹 Limpiar caché</button></div>
+      <p class="msg">Limpiar caché borra traducciones y diccionario temporales; tus palabras, progreso y archivos se conservan. El reconocimiento de voz funciona en Chrome, Edge y Safari; Brave suele desactivarlo.</p>
     </details>
   </div>
 
-  <div class="set">
-    <div class="seth"><span class="seti">💬</span><div class="grow"><b>Tutor, explicaciones y transcripción</b><div class="msg">Usan la misma clave y modelo de Gemini de arriba</div></div></div>
-    <p class="msg">El Tutor del vocabulario, el botón "Explicar" y la transcripción con IA de audios locales usan Gemini. La transcripción envía el audio a Google.</p>
-  </div>
-  <div class="set">
-    <div class="seth"><span class="seti">🔐</span><div class="grow"><b>IA para todos sin mostrar tus claves</b><div class="msg">Solo tú ves esta sección (administrador)</div></div><span id="c-wk" class="chip"></span></div>
-    <p class="msg">1) Copia el código del Worker de arriba y vuelve a desplegarlo en Cloudflare. 2) En tu Worker → <b>Settings → Variables and Secrets</b> añade dos secretos: <code>GEMINI_KEY</code> y <code>YT_KEY</code> con tus claves. 3) Listo: quien abra tu página tendrá IA y búsqueda de YouTube <b>sin ver tus claves</b> (están guardadas en Cloudflare, no en la página). Las personas sin acceso de administrador no ven esta sección ni tus claves.</p>
-    <div class="row"><button onclick="wPing().then(updChips)">🔄 Comprobar Worker</button><button onclick="S.owner=false;save();toast('Ajustes de administrador ocultos. Para verlos otra vez abre la página con #admin al final del enlace');fillSettings()">🙈 Ocultar ajustes de administrador</button></div>
-  </div>
-  </div>
-
-  <div class="set">
-    <div class="seth"><span class="seti">🔊</span><div class="grow"><b>Voz y pronunciación</b><div class="msg">Voz de las palabras, la lectura en Examen y el audio IA de Listening</div></div></div>
-    <label class="lab">Motor de voz</label>
-    <select id="s-eng" style="width:100%"><option value="browser">Voz del navegador (gratis, sin internet)</option><option value="gemini">Voz natural IA · Gemini TTS (recomendada)</option></select>
-    <label class="lab">Voz del navegador</label>
-    <div class="row"><select id="s-voice" class="grow"></select><select id="s-vrate"><option value="0.6">0.6x</option><option value="0.75">0.75x</option><option value="0.9">0.9x</option><option value="1">1x</option><option value="1.15">1.15x</option></select></div>
-    <label class="lab own">Gemini TTS · modelo y voces (femenina / masculina)</label>
-    <input id="s-tmodel" class="own" style="width:100%" placeholder="gemini-3.8-flash-tts">
-    <div class="row own" style="margin-top:6px"><select id="s-gvf" class="grow"></select><select id="s-gvm" class="grow"></select></div>
-    <div class="row" style="margin-top:6px"><button onclick="testVoice()">▶ Probar voz</button><span id="v-test" class="msg"></span></div>
-    <p class="msg">Con Gemini TTS el audio IA de Listening se genera como un audio real (con barra de tiempo) y las palabras suenan con voz natural. Si falla, se usa la voz del navegador automáticamente. La lectura de Examen → Reading y los minijuegos también usan la voz natural. Los audios se guardan, así que la segunda vez suenan al instante. Recomendadas por sonar más naturales: Kore, Aoede o Leda (femeninas) y Charon, Puck u Orus (masculinas). Si no tienes clave o falla, se usa la mejor voz de tu navegador.</p>
-  </div>
-
-  <div class="set">
-    <div class="seth"><span class="seti">🎯</span><div class="grow"><b>Práctica</b><div class="msg">Cómo se agrupan las frases en los modos Hablar, Dictado, Ordenar y Completar</div></div></div>
-    <label class="lab">Palabras mínimas por frase (3–9)</label>
-    <input id="s-chunk" type="number" min="3" max="9" style="width:90px">
-    <label class="lab">Meta diaria</label>
-    <select id="s-goal"><option value="5">5 min · relajada</option><option value="10">10 min · normal</option><option value="15">15 min · seria</option><option value="20">20 min · intensa</option><option value="30">30 min · máxima</option></select>
-    <label class="msg" style="display:block;margin-top:8px"><input type="checkbox" id="s-sfx"> 🔔 Sonidos y animaciones de celebración</label>
+  <div class="st-card own">
+    <div class="st-title">Administrador <span class="chip">solo tú lo ves</span></div>
+    <details class="st-adv" open><summary>🧠 IA (Gemini) <span id="c-g" class="chip"></span></summary>
+      <label class="lab">API Key de Google Gemini</label>
+      <div class="row"><input id="s-gkey" type="password" class="grow" placeholder="AIza... o AQ...." autocomplete="off"><button onclick="togglePw('s-gkey')" title="Mostrar/ocultar">👁</button></div>
+      <label class="lab">Modelo</label><input id="s-gmodel" style="width:100%" placeholder="gemini-3.5-flash-lite">
+      <div class="row" style="margin-top:8px"><button class="st-btn" onclick="testGemini()">⚡ Probar conexión</button><span id="g-test" class="msg"></span></div>
+      <p class="msg">También la usan el Tutor, "Explicar" y la transcripción de audios. La clave sale de aistudio.google.com → Get API key.</p>
+    </details>
+    <details class="st-adv"><summary>🔎 Búsqueda en YouTube <span id="c-y" class="chip"></span></summary>
+      <label class="lab">API Key de YouTube</label>
+      <div class="row"><input id="s-api" type="password" class="grow" placeholder="AIza..." autocomplete="off"><button onclick="togglePw('s-api')" title="Mostrar/ocultar">👁</button></div>
+      <p class="msg">Cada búsqueda gasta 100 de 10.000 unidades diarias (≈100 búsquedas).</p>
+    </details>
+    <details class="st-adv"><summary>☁ Worker de Cloudflare <span id="c-w" class="chip"></span></summary>
+      <label class="lab">URL del Worker</label><input id="s-worker" style="width:100%" placeholder="https://tu-worker.tu-usuario.workers.dev">
+      <p class="msg">Para crearlo: dash.cloudflare.com → Workers &amp; Pages → Create → Worker → Edit code, pega este código y Deploy.</p>
+      <pre id="wcode"></pre><button class="st-btn" onclick="copyWorker()">Copiar código</button>
+    </details>
+    <details class="st-adv"><summary>🔐 IA para todos sin mostrar tus claves <span id="c-wk" class="chip"></span></summary>
+      <p class="msg">En tu Worker → Settings → Variables and Secrets añade <code>GEMINI_KEY</code> y <code>YT_KEY</code>. Así cualquier persona que abra tu página tiene IA y búsqueda sin configurar nada y sin ver tus claves.</p>
+      <p class="msg">🔒 En Google Cloud → Credenciales, limita cada clave a <code>https://isaguiprogrammer.github.io/*</code>.</p>
+      <div class="row"><button class="st-btn" onclick="wPing().then(updChips)">🔄 Comprobar Worker</button><button class="st-btn" onclick="S.owner=false;save();toast('Ajustes de administrador ocultos. Para verlos otra vez abre la página con #admin al final del enlace');fillSettings()">🙈 Ocultar esta sección</button></div>
+    </details>
   </div>
 
-  <div class="set">
-    <div class="seth"><span class="seti">💾</span><div class="grow"><b>Tus datos</b><div class="msg" id="s-stats"></div></div></div>
-    <div class="row"><button onclick="exportData()">⬇ Exportar copia</button><label class="msg">⬆ Importar: <input type="file" accept=".json" onchange="importData(this.files[0])"></label><button onclick="clearCache()">🧹 Limpiar caché</button></div>
-    <div id="s-store" class="msg" style="margin:6px 0"></div><div class="row"><span id="s-lib" class="msg grow"></span><button onclick="libAll();setTimeout(fillLib,500)">⬇ Guardar la pronunciación de todas mis palabras</button></div><div class="row"><button onclick="askPersist()">🛡 Proteger mis datos (almacenamiento persistente)</button></div>
-    <p class="msg">Lo pesado (transcripciones, diccionario, textos, audios IA, historial) se guarda en IndexedDB, con mucho más espacio que antes; los ajustes, en localStorage. Haz copias con "Exportar". Sincronizar PC y celular automáticamente no está disponible: usa Exportar en uno e Importar en el otro. Reconocimiento de voz: funciona en Chrome/Edge/Safari; Brave suele desactivarlo (usa "Grabar mi voz" o autoevaluación).</p>
-  </div>
-
-  <div class="row"><button onclick="showOnboarding(0)">👋 Ver la presentación otra vez</button></div>
-  <div class="savebar"><button class="on" onclick="saveSettings()">💾 Guardar ajustes</button><span id="s-msg" class="msg"></span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v29</span></div>
  </div>
 </section>
 
@@ -2194,8 +2243,8 @@ const WORKER_CODE=workerCode();
 function fillSettings(){
   fillLib();
   document.body.classList.toggle('noown',!isOwner());
-  $('s-nat').innerHTML=LANGS.map(l=>'<option value="'+l[0]+'"'+(l[0]===NAT()?' selected':'')+'>'+l[2]+' '+l[1]+'</option>').join('');$('s-vol').value=Math.round(vol()*100);$('s-volv').textContent=Math.round(vol()*100)+'%';$('s-fs').value=String(S.fs||1);$('s-lv').value=S.level;
-  $('s-api').value=S.apikey;$('s-worker').value=S.worker;$('s-chunk').value=S.chunkMin;$('wcode').textContent=WORKER_CODE;$('s-gkey').value=S.gkey||'';$('s-gmodel').value=S.gmodel||'gemini-3.5-flash-lite';$('g-test').textContent='';updChips();fillVoice();storeInfo();$('s-goal').value=String(S.goal||10);$('s-sfx').checked=S.sfx!==false;
+  $('s-nat').innerHTML=LANGS.map(l=>'<option value="'+l[0]+'"'+(l[0]===NAT()?' selected':'')+'>'+l[2]+' '+l[1]+'</option>').join('');$('s-vol').value=Math.round(vol()*100);$('s-volv').textContent=Math.round(vol()*100)+'%';$('s-fs').value=String(S.fs||1);stFsSeg();stAcc();
+  $('s-api').value=S.apikey;$('s-worker').value=S.worker;$('s-chunk').value=S.chunkMin;$('wcode').textContent=WORKER_CODE;$('s-gkey').value=S.gkey||'';$('s-gmodel').value=S.gmodel||'gemini-3.5-flash-lite';$('g-test').textContent='';updChips();fillVoice();storeInfo();$('s-sfx').checked=S.sfx!==false;
 }
 function fillLib(){const e=$('s-lib');if(e)e.textContent='🔊 Audio integrado: '+Object.keys(PACK).length+'/27 paquetes listos en este dispositivo · 📚 Biblioteca extra: '+Object.keys(S.dict).length+' palabras del diccionario · '+(S.libn||0)+' pronunciaciones guardadas · '+Object.values(S.wmeta).filter(m=>m&&m.syn).length+' listas de sinónimos'+(LIBQ.length?' · descargando '+LIBQ.length+'...':'')+'. Los niveles y sinónimos de ~26.000 palabras ya vienen incluidos.'}
 function applyFs(){try{document.documentElement.style.fontSize=(100*(+S.fs||1))+'%'}catch(e){}}
@@ -2204,7 +2253,7 @@ function chip(id,ok,t1,t2){const e=$(id);if(!e)return;e.className='chip'+(ok?' o
 function updChips(){
   chip('c-g',!!S.gkey,'✔ Configurada','Sin clave');chip('c-y',!!S.apikey,'✔ Configurada','Sin clave');
   chip('c-w',!!S.worker,'✔ Activo','Opcional');chip('c-wk',!!(S.wcap&&S.wcap.gem),'✔ IA compartida activa','Falta configurar');
-  $('s-stats').textContent=Object.keys(S.vocab).length+' palabras · '+S.phrases.length+' frases · '+S.favs.length+' favoritos · '+S.hist.wr.length+' writings · '+S.hist.rd.length+' readings';
+  $('s-stats').innerHTML=[[Object.keys(S.vocab).length,'palabras'],[S.phrases.length,'frases'],[S.favs.length,'favoritos'],[S.hist.wr.length,'writings'],[S.hist.rd.length,'readings']].map(x=>'<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('');
 }
 async function testGemini(){
   saveSettings();const o=$('g-test');o.className='msg';o.textContent='⏳ Probando...';
@@ -2212,10 +2261,14 @@ async function testGemini(){
   catch(e){o.className='msg err';o.textContent=e.message==='NOKEY'?'Falta la API Key.':e.message}
 }
 function copyWorker(){try{navigator.clipboard.writeText(WORKER_CODE);toast('Código copiado')}catch(e){toast('Selecciónalo y cópialo manualmente')}}
+function stFsSeg(){const e=$('s-fsseg');if(!e)return;const v=String(S.fs||1);e.innerHTML=[['0.9','A−'],['1','A'],['1.1','A+'],['1.2','A++']].map(x=>'<button class="'+(x[0]===v?'on':'')+'" onclick="$(\'s-fs\').value=\''+x[0]+'\';S.fs='+x[0]+';applyFs();saveSettings();stFsSeg()">'+x[1]+'</button>').join('')}
+function stStep(d){const e=$('s-chunk');e.value=Math.max(3,Math.min(9,(+e.value||5)+d));saveSettings()}
+function stAcc(){const e=$('s-acc');if(!e)return;const u=typeof ACC!=='undefined'&&ACC.user;e.className='st-accl'+(u?'':' no');e.innerHTML=u?'<span>☁</span><div class="grow"><b>Sincronizado con tu cuenta</b><br><small>'+esc(u.email||'')+' · todo se guarda solo en la nube</small></div><button class="st-btn" onclick="show(\'progress\')">Ver cuenta</button>':'<span>⚠</span><div class="grow"><b>Tus datos solo están en este dispositivo</b><br><small>Crea una cuenta gratis para no perderlos y usarlos en celular y PC.</small></div><button class="st-btn" onclick="show(\'progress\')">Crear cuenta</button>'}
+document.addEventListener('change',e=>{const t=e.target;if(t&&t.closest&&t.closest('#v-settings')&&t.type!=='file')saveSettings()});
 function saveSettings(){
   S.apikey=$('s-api').value.trim();S.worker=$('s-worker').value.trim();S.gkey=$('s-gkey').value.trim();S.ttsEng=$('s-eng').value;S.ttsChosen=true;S.voice=$('s-voice').value;S.vrate=+$('s-vrate').value||1;S.ttsModel=$('s-tmodel').value.trim()||'gemini-3.8-flash-tts';S.gvoiceF=$('s-gvf').value;S.gvoiceM=$('s-gvm').value;S.gmodel=$('s-gmodel').value.trim()||'gemini-3.5-flash-lite';
   S.nat=$('s-nat').value||'es';S.vol=(+$('s-vol').value)/100;S.fs=+$('s-fs').value||1;applyFs();if(S.worker||S.gkey)wPing().then(updChips);
-  S.chunkMin=Math.max(3,Math.min(9,+$('s-chunk').value||5));S.goal=+$('s-goal').value||10;S.sfx=$('s-sfx').checked;save();buildChunks();$('s-msg').textContent='Guardado ✔';updChips();
+  S.chunkMin=Math.max(3,Math.min(9,+$('s-chunk').value||5));S.sfx=$('s-sfx').checked;save();buildChunks();const m=$('s-msg');m.textContent='✓ Guardado';m.classList.add('on');clearTimeout(m._t);m._t=setTimeout(()=>m.classList.remove('on'),1400);updChips();
 }
 async function exportData(){
   await idbReady;await persistNow();
@@ -3940,7 +3993,7 @@ let OBK='hi',OBT=null,OBM='';
 const OB_WHY=[['media','🎬','Entender series, música y videos'],['work','💼','Crecer en mi trabajo'],['study','🎓','Aprobar un examen o estudiar'],['travel','✈️','Viajar con confianza'],['people','💬','Hablar con personas'],['mind','🧠','Ejercitar mi mente']];
 const OB_SELF=[['A1','Estoy empezando desde cero',1],['A2','Conozco algunas palabras y frases',2],['B1','Puedo mantener conversaciones simples',3],['B2','Puedo conversar sobre varios temas',4],['C1','Puedo debatir en detalle casi cualquier tema',5]];
 const OB_GOAL=[[5,'Relajado'],[10,'Normal'],[15,'Serio'],[20,'Intenso'],[30,'Máximo']];
-function obSteps(){const s=['hi','lang','why','lvl','mcer'];if(S.onb&&S.onb.test)s.push('test','res');s.push('goal','plan');return s}
+function obSteps(){const s=['hi','lang','why','lvl','mcer'];if(S.onb&&S.onb.test)s.push('test','res');s.push('goal','tour','lesson','done','plan');return s}
 function showOnboarding(){OBK='hi';OBM='';S.onb=Object.assign({why:[]},S.onb||{});$('onb').classList.remove('hide');document.body.classList.add('obopen');renderOb()}
 function obGo(d){const s=obSteps();let i=s.indexOf(OBK)+d;if(i<0){OBK='hi';return renderOb()}if(i>=s.length)return obEnd();OBK=s[i];try{sfx('tap')}catch(e){}renderOb()}
 function obTo(k){OBK=k;OBM='';renderOb()}
@@ -3951,7 +4004,7 @@ function obCta(label,ok,on){return '<div class="og-foot"><button class="og-cta"'
 
 function renderOb(){
   const el=$('onb'),st=obSteps(),i=st.indexOf(OBK),o=S.onb;let h='';
-  const top=(OBK!=='hi')?'<div class="og-top"><button class="og-ico" onclick="'+(OBK==='acct'?"obTo('hi')":OBK==='test'?'obQuitTest()':'obGo(-1)')+'" aria-label="Atrás">'+ic('back')+'</button>'+(i>0?'<div class="og-prog"><i style="width:'+Math.round(i/(st.length-1)*100)+'%"></i></div>':'<div class="grow"></div>')+'</div>':'';
+  if(OBK==='lesson'&&!OBL)return obLessonStart();const top=(OBK!=='hi')?'<div class="og-top"><button class="og-ico" onclick="'+(OBK==='acct'?"obTo('hi')":OBK==='test'?'obQuitTest()':'obGo(-1)')+'" aria-label="Atrás">'+ic('back')+'</button>'+(i>0?'<div class="og-prog"><i style="width:'+Math.round(i/(st.length-1)*100)+'%"></i></div>':'<div class="grow"></div>')+(['plan','done'].includes(OBK)?'':'<button class="og-skip" onclick="obSkip()">Omitir</button>')+'</div>':'<div class="og-top"><div class="grow"></div><button class="og-skip" onclick="obSkip()">Omitir</button></div>';
   if(OBK==='hi'){
     h='<div class="og-hi"><div class="og-hilogo">'+SF_MARK(112,true)+'</div><h1 class="og-word">Shadow<span>Flow</span></h1><p class="og-tag">Aprende inglés con lo que ya amas:<br>música, series y conversaciones reales.</p><div class="og-pills"><span>MCER A1 → C2</span><span>Sin límites</span><span>Gratis</span></div></div>'
      +'<div class="og-foot col"><button class="og-cta" onclick="obGo(1)">Empezar</button><button class="og-sec" onclick="obTo(\'acct\')">Ya tengo una cuenta</button></div>';
@@ -3991,18 +4044,26 @@ function renderOb(){
     h=obGuide('¿Cuánto tiempo al día?','La constancia gana: pocos minutos diarios valen más que horas sueltas.')
      +'<div class="og-body"><div class="og-list">'+OB_GOAL.map(x=>'<button class="og-opt'+(g===x[0]?' on':'')+'" onclick="S.goal='+x[0]+';save();renderOb()"><b>'+x[0]+' min/día</b><span class="og-lv wide">'+x[1]+'</span></button>').join('')+'</div>'
      +'<div class="og-info row1"><span class="og-big">'+hrs+' h</span><span>de inglés al año con <b>'+g+' min</b> diarios. Tu racha 🔥 crece cada día que cumples.</span></div></div>'+obCta('Mantener mi compromiso',true);
+  }else if(OBK==='tour'){
+    h=obGuide('Esto es todo lo que tienes','Sin límites de uso. Todo se adapta a tu nivel '+S.level+'.')
+     +'<div class="og-body"><div class="og-tour">'+OB_TOUR.map((t,k)=>'<div class="og-tc" style="--c:'+t[1]+';animation-delay:'+(k*.06)+'s"><span class="hm-ti">'+ic(t[0],20)+'</span><b>'+t[2]+'</b><small>'+t[3]+'</small></div>').join('')+'</div></div>'+obCta('Probar mi primera lección',true,'obLessonStart()');
+  }else if(OBK==='lesson'){h=obLHtml()
+  }else if(OBK==='done'){
+    h='<div class="og-hi"><div class="og-hilogo">'+SF_MARK(104,true)+'</div><h1 class="og-word" style="font-size:2rem">¡Primera lección <span>lista!</span></h1><p class="og-tag">Acabas de practicar inglés de '+(OB_TN[OBL.theme]||'tu tema').toLowerCase()+'. Así se siente cada día en ShadowFlow.</p>'
+     +'<div class="og-kpis wide"><div class="k1"><b>⚡ '+Math.max(6,Math.round(Math.max(60,OBL.pct)/10))+'</b><span>XP ganados</span></div><div class="k2"><b>🎯 '+OBL.pct+'%</b><span>precisión</span></div><div class="k3"><b>⏱ '+fmt(OBL.sec)+'</b><span>tiempo</span></div></div>'
+     +'<button class="og-sec" style="margin-top:16px" onclick="obSaveWords(this)">☆ Guardar las '+OBL.words.length+' palabras nuevas en mi Vocabulario</button></div>'+obCta('Ver mi plan',true);
   }else if(OBK==='plan'){
     let nx=null;try{nx=lxNext()}catch(e){}
     const M={media:['head','Series, música y videos con subtítulos que siguen la voz',"obEnd('search')"],work:['pen','Writing: emails y textos corregidos al instante',"obEnd('writing')"],study:['cap','Simulacro de examen tipo Cambridge',"obEnd('learn');lxTab('exam')"],travel:['play','Listening: escucha situaciones reales de viaje',"obEnd('search');goSearch('travel english conversation')"],people:['mic','Habla nativa: gonna, wanna y el inglés conectado',"obEnd('learn')"],mind:['game','Juegos de memoria con tus palabras',"obEnd('vocab');setVtab('games')"]};
-    const steps=[];if(nx)steps.push(['cap','Primera lección: '+nx.t,nx.f]);o.why.slice(0,3).forEach(w=>M[w]&&steps.push([M[w][0],M[w][1],'']));
+    const steps=[];if(nx)steps.push(['cap','Tu lección de hoy: '+nx.t,nx.f]);o.why.slice(0,3).forEach(w=>M[w]&&steps.push([M[w][0],M[w][1],'']));
     h=obGuide('¡Tu plan está listo!','Hecho a tu medida. Lo ajustamos a medida que avances.')
      +'<div class="og-body"><div class="og-sum"><div><b>'+S.level+'</b><span>nivel MCER</span></div><div><b>'+(S.goal||10)+' min</b><span>al día</span></div><div><b>'+(LANGS.find(l=>l[0]===NAT())||['','','🌍'])[2]+'</b><span>tu idioma</span></div></div>'
      +'<div class="og-route">'+steps.map((s,k)=>'<div class="og-rs" style="animation-delay:'+(k*.12)+'s"><span class="og-rn">'+ic(s[0],18)+'</span><div><b>'+esc(s[1])+'</b>'+(s[2]?'<small>'+esc(s[2])+'</small>':'')+'</div></div>').join('')+'</div>'
      +(isOwner()&&!hasG()?'<input id="ob-key" class="og-in" type="password" placeholder="(Administrador) API Key de Gemini, opcional" autocomplete="off">':'')+'</div>'
-     +'<div class="og-foot col"><button class="og-cta" onclick="obFinish(1)">Empezar mi primera lección</button><button class="og-sec" onclick="obFinish(0)">Explorar por mi cuenta</button></div>';
+     +'<div class="og-foot col"><button class="og-cta" onclick="obFinish(1)">Empezar a aprender</button><button class="og-sec" onclick="obFinish(0)">Explorar por mi cuenta</button></div>';
   }
   el.innerHTML='<div class="og" data-k="'+OBK+'">'+top+'<div class="og-main">'+h+'</div></div>';
-  if(OBK==='plan')try{confetti(90)}catch(e){}
+  if(OBK==='done')try{confetti(110)}catch(e){}
   if(OBK==='res')requestAnimationFrame(()=>requestAnimationFrame(()=>{const a=el.querySelector('.og-garc');if(a)a.style.strokeDashoffset=a.dataset.off}));
 }
 function obWhy(k){const w=S.onb.why,i=w.indexOf(k);i<0?w.push(k):w.splice(i,1);save();try{sfx('tap')}catch(e){}renderOb()}
@@ -4038,6 +4099,62 @@ async function obEmail(){const em=($('ob-em').value||'').trim(),pw=$('ob-pw').va
   try{OBM='⏳ Entrando…';const f=await fbInit();await f.auth.signInWithEmailAndPassword(f.A,em,pw);obEnd('home');toast('✅ Sesión iniciada. Sincronizando tus datos…')}
   catch(e){const c=e.code||'';OBM='⚠ '+(/invalid-credential|wrong-password|user-not-found/.test(c)?'Correo o contraseña incorrectos.':/invalid-email/.test(c)?'Ese correo no es válido.':/network/.test(c)?'Sin conexión. Inténtalo otra vez.':(e.message||c));renderOb();const x=$('ob-em');if(x)x.value=em}}
 document.addEventListener('keydown',e=>{if(e.key!=='Enter'||$('onb').classList.contains('hide'))return;const b=$('onb').querySelector('.og-fb .og-cta')||$('onb').querySelector('.og-foot .og-cta:not([disabled])');if(b&&!/^(INPUT)$/.test((e.target||{}).tagName||'')||b&&OBK==='acct'){e.preventDefault();b.click()}});
+
+/* primera lección de la presentación: ejercicios según motivo y nivel */
+const OBC={
+ media:{b:{w:[['watch','ver'],['song','canción'],['movie','película'],['funny','gracioso'],['singer','cantante']],tr:['canción','song',['singer','movie']],lis:['I love this song.',['I lost this song.','I love the sun.']],gap:[['We ___ a movie every Friday.','watch',['watches','watching']],['She is my favourite ___.','singer',['sing','song']]],ord:[['I like this movie','Me gusta esta película'],['Turn on the subtitles','Activa los subtítulos']]},
+        a:{w:[['episode','episodio'],['plot','trama'],['subtitles','subtítulos'],['lyrics','letra (de canción)'],['release','estrenar']],tr:['trama','plot',['spoiler','episode']],lis:["I've been binge-watching this series all weekend.",["I was watching this series last weekend.","I've been watching this series all week."]],gap:[['The new season ___ released next month.','will be',['is been','has']],['I wish I ___ understand songs without the lyrics.','could',['can','would']]],ord:[['The plot twist caught me off guard','El giro de la trama me tomó por sorpresa'],['Have you seen the latest episode','¿Has visto el último episodio?']]}},
+ work:{b:{w:[['meeting','reunión'],['boss','jefe'],['salary','sueldo'],['schedule','horario'],['office','oficina']],tr:['reunión','meeting',['boss','office']],lis:['I have a meeting at nine.',['I had a meeting at night.','I have a meeting at five.']],gap:[['I ___ in an office.','work',['works','working']],['Can you send me an ___?','email',['boss','salary']]],ord:[['I start work at eight','Empiezo a trabajar a las ocho'],['Can I ask a question','¿Puedo hacer una pregunta?']]},
+        a:{w:[['deadline','fecha límite'],['skills','habilidades'],['negotiate','negociar'],['colleague','colega'],['outcome','resultado']],tr:['fecha límite','deadline',['headline','timeline']],lis:['Could we push the deadline to Friday?',['Could we push the headline to Friday?','Can we pass the deadline on Friday?']],gap:[['I look forward to ___ from you.','hearing',['hear','heard']],['If I ___ more experience, I would apply.','had',['have','would have']]],ord:[['I am responsible for managing the team','Soy responsable de dirigir el equipo'],['Let me get back to you on that','Déjame responderte sobre eso luego']]}},
+ study:{b:{w:[['homework','tarea'],['exam','examen'],['teacher','profesor'],['learn','aprender'],['pass','aprobar']],tr:['examen','exam',['example','teacher']],lis:['I study English every day.',['I studied English yesterday.','I study English in the day.']],gap:[['She ___ to school by bus.','goes',['go','going']],["I didn't ___ my homework.",'do',['did','done']]],ord:[['I want to pass the exam','Quiero aprobar el examen'],['What does this word mean','¿Qué significa esta palabra?']]},
+        a:{w:[['essay','ensayo'],['research','investigación'],['achieve','lograr'],['degree','título universitario'],['scholarship','beca']],tr:['lograr','achieve',['archive','arrive']],lis:['I need to hand in my essay by Monday.',['I need to hand on my essay by Monday.','I needed to hand in my essay on Monday.']],gap:[['By the time I graduate, I ___ English for five years.','will have studied',['will study','have studied']],['The results ___ published next week.','will be',['will','are be']]],ord:[['This essay argues that technology improves education','Este ensayo argumenta que la tecnología mejora la educación'],['I am applying for a scholarship','Estoy postulando a una beca']]}},
+ travel:{b:{w:[['airport','aeropuerto'],['ticket','boleto'],['luggage','equipaje'],['left','izquierda'],['beach','playa']],tr:['equipaje','luggage',['ticket','language']],lis:['Where is the train station?',['Where is the rain station?','Where was the train station?']],gap:[['How ___ is this ticket?','much',['many','long']],["I'd ___ a coffee, please.",'like',['likes','liking']]],ord:[['Where is the bathroom','¿Dónde está el baño?'],['I need a taxi to the airport','Necesito un taxi al aeropuerto']]},
+        a:{w:[['delayed','retrasado'],['layover','escala'],['boarding pass','tarjeta de embarque'],['refund','reembolso'],['sightseeing','turismo']],tr:['escala','layover',['layout','takeover']],lis:['My flight has been delayed by two hours.',['My flight was delayed by two days.','My fly has been delayed by two hours.']],gap:[["I'd like to ___ a complaint about my room.",'make',['do','say']],['If I had known, I ___ booked earlier.','would have',['will have','would']]],ord:[['Could you recommend a good place to eat','¿Podría recomendarme un buen lugar para comer?'],['I would like a refund please','Quisiera un reembolso, por favor']]}},
+ people:{b:{w:[['friend','amigo'],['family','familia'],['name','nombre'],['happy','feliz'],['talk','hablar']],tr:['amigo','friend',['family','free']],lis:['Nice to meet you.',['Nice to eat you.','Nice to meet them.']],gap:[['What ___ your name?','is',['are','am']],['I ___ from Peru.','am',['is','are']]],ord:[['Where are you from','¿De dónde eres?'],['Do you want to hang out','¿Quieres salir un rato?']]},
+        a:{w:[['catch up','ponerse al día'],['get along','llevarse bien'],['awkward','incómodo'],['hang out','pasar el rato'],['gonna','voy a (informal)']],tr:['llevarse bien','get along',['get away','get over']],lis:["I'm gonna grab a coffee, wanna come?",["I'm going to grab a coffee, want some?","I'm gonna grab a copy, wanna come?"]],gap:[['We should ___ up sometime.','catch',['take','get']],["I don't mind ___ you a hand.",'giving',['give','to giving']]],ord:[['It was great catching up with you','Fue genial ponerme al día contigo'],['What do you do for fun','¿Qué haces para divertirte?']]}},
+ mind:{b:{w:[['brain','cerebro'],['remember','recordar'],['think','pensar'],['easy','fácil'],['word','palabra']],tr:['recordar','remember',['forget','repeat']],lis:['I think in English now.',['I thought in English now.','I think in English, no.']],gap:[['This game is ___ than the last one.','easier',['more easy','easiest']],["I can't ___ the word.",'remember',['remembers','remembered']]],ord:[['Learning a language is good for your brain','Aprender un idioma es bueno para tu cerebro'],['Practice a little every day','Practica un poco cada día']]},
+        a:{w:[['challenge','reto'],['focus','concentrarse'],['memory','memoria'],['improve','mejorar'],['habit','hábito']],tr:['hábito','habit',['habitat','hobby']],lis:['Consistency matters more than intensity.',['Consistency matters more than intention.','Consistency mattered more than intensity.']],gap:[['The more you practise, the ___ you get.','better',['best','good']],["I'm used to ___ early.",'waking up',['wake up','woke up']]],ord:[['Small habits lead to big results','Los pequeños hábitos llevan a grandes resultados'],['I am trying to improve my focus','Estoy intentando mejorar mi concentración']]}}
+};
+const OB_TOUR=[['head','#38bdf8','Videos con letra viva','YouTube, tus audios y podcasts con subtítulos que siguen la voz palabra por palabra.'],['mic','#22d3ee','Shadowing','Repite cada frase, graba tu voz y compárala con la original.'],['book','#34d399','Reading','Lecturas de tu nivel con preguntas tipo examen.'],['pen','#f472b6','Writing','Escribe y recibe corrección con rúbrica y una versión mejorada.'],['cap','#a78bfa','Aprender','28 temas de gramática y habla nativa, pruebas y simulacros tipo Cambridge.'],['cards','#fbbf24','Vocabulario','Guarda palabras desde cualquier parte y repásalas a tiempo.'],['game','#fb923c','Juegos','Memoria, emparejar y dictado con tus propias palabras.'],['spark','#4ade80','Racha y cuenta','Tu progreso se guarda en tu cuenta, en el celular y en la PC.']];
+const OB_TN={media:'Series y música',work:'Trabajo',study:'Estudios',travel:'Viajes',people:'Conversación',mind:'Mente'};
+let OBL=null;
+function obShuf(a){return a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1])}
+function obLessonStart(){const w=(S.onb.why&&S.onb.why.length?S.onb.why:['media']),t1=w[0],t2=w[1]||w[0],band=['A1','A2'].includes(S.level)?'b':'a',A=OBC[t1][band],B=OBC[t2][band];
+  const it=[{ty:'match',w:A.w},{ty:'tr',q:A.tr},{ty:'lis',q:A.lis},{ty:'gap',q:A.gap[0]},{ty:'ord',q:A.ord[0]},{ty:'gap',q:B.gap[t2===t1?1:0]},{ty:'ord',q:B.ord[t2===t1?1:0]}];
+  OBL={it,k:0,ok:0,n:0,t0:Date.now(),theme:t1,words:A.w,redo:new Set()};obLPrep();OBK='lesson';renderOb()}
+function obLPrep(){const x=OBL.it[OBL.k];OBL.fb=null;OBL.pick=null;
+  if(x.ty==='tr')x.opts=x.opts||obShuf([x.q[1]].concat(x.q[2]));
+  if(x.ty==='lis'){x.opts=x.opts||obShuf([x.q[0]].concat(x.q[1]));setTimeout(()=>{try{say(x.q[0])}catch(e){}},350)}
+  if(x.ty==='gap')x.opts=x.opts||obShuf([x.q[1]].concat(x.q[2]));
+  if(x.ty==='ord'){const tk=x.q[0].split(' '),extra=obShuf(OBL.words.map(w=>w[0]).filter(w=>!/\s/.test(w)&&!tk.includes(w))).slice(0,2);x.pool=obShuf(tk.concat(extra)).map((w,i)=>({w,i,used:0}));x.built=[]}
+  if(x.ty==='match'){x.L=obShuf(x.w.map(p=>p[0]));x.R=obShuf(x.w.map(p=>p[1]));x.done=new Set();x.sel=null;x.err=0;x.bad=null}}
+function obLHtml(){const x=OBL.it[OBL.k],fb=OBL.fb,tot=OBL.it.length;let h='';
+  const opt=(arr,ans)=>'<div class="og-list">'+arr.map((o,i)=>{let c='og-opt';if(fb){if(o===ans)c+=' ok';else if(i===OBL.pick)c+=' bad';else c+=' dim'}else if(OBL.pick===i)c+=' on';return '<button class="'+c+'" '+(fb?'disabled':'')+' onclick="OBL.pick='+i+';renderOb()"><span class="og-key">'+(i+1)+'</span><b>'+esc(o)+'</b></button>'}).join('')+'</div>';
+  const tag=t=>'<div class="og-tagx">'+t+'</div>';
+  if(x.ty==='match'){h=tag('✨ PALABRAS NUEVAS')+'<h2 class="og-stem">Une cada palabra con su significado</h2><div class="og-match"><div>'+x.L.map(w=>{const d=x.done.has(w);return '<button class="og-mt'+(d?' ok':'')+(x.sel===w?' on':'')+'" '+(d?'disabled':'')+' onclick="obMatch(\'L\',\''+esc(w).replace(/'/g,"\\'")+'\')">'+esc(w)+'</button>'}).join('')+'</div><div>'+x.R.map(w=>{const d=[...x.done].some(e=>x.w.find(p=>p[0]===e)[1]===w);return '<button class="og-mt'+(d?' ok':'')+(x.bad===w?' bad':'')+'" '+(d?'disabled':'')+' onclick="obMatch(\'R\',\''+esc(w).replace(/'/g,"\\'")+'\')">'+esc(w)+'</button>'}).join('')+'</div></div>'}
+  else if(x.ty==='tr')h=tag('TRADUCE')+'<h2 class="og-stem">¿Cómo se dice «'+esc(x.q[0])+'»?</h2>'+opt(x.opts,x.q[1]);
+  else if(x.ty==='lis')h=tag('ESCUCHA')+'<h2 class="og-stem">¿Qué escuchaste?</h2><div class="og-play"><button class="og-pbig" onclick="say(OBL.it[OBL.k].q[0])" aria-label="Escuchar">'+ic('head',30)+'</button><button class="og-pslow" onclick="say(OBL.it[OBL.k].q[0],.6)">🐢 Lento</button></div>'+opt(x.opts,x.q[0]);
+  else if(x.ty==='gap'){const fill=OBL.pick!=null?x.opts[OBL.pick]:'';h=tag('COMPLETA')+'<h2 class="og-stem">'+esc(x.q[0]).replace('___','<span class="og-blank'+(fill?' f':'')+(fb?(fb.ok?' ok':' bad'):'')+'">'+(fill?esc(fill):'&nbsp;')+'</span>')+'</h2><p class="msg">Toca la palabra que falta.</p><div class="og-chips">'+x.opts.map((o,i)=>'<button class="og-chip'+(OBL.pick===i?' used':'')+'" '+(fb?'disabled':'')+' onclick="OBL.pick='+i+';renderOb()">'+esc(o)+'</button>').join('')+'</div>'}
+  else if(x.ty==='ord')h=tag('ESCRIBE EN INGLÉS')+'<div class="og-say"><button class="og-ico" onclick="say(\''+esc(x.q[0]).replace(/'/g,"\\'")+'\')">'+ic('head',20)+'</button><b>'+esc(x.q[1])+'</b></div><div class="og-built'+(fb?(fb.ok?' ok':' bad'):'')+'">'+(x.built.length?x.built.map((t,j)=>'<button class="og-chip" '+(fb?'disabled':'')+' onclick="obUnb('+j+')">'+esc(t.w)+'</button>').join(''):'<span class="msg">Toca las palabras en orden</span>')+'</div><div class="og-chips">'+x.pool.map(t=>'<button class="og-chip'+(t.used?' used':'')+'" '+(t.used||fb?'disabled':'')+' onclick="obBld('+t.i+')">'+esc(t.w)+'</button>').join('')+'</div>';
+  const ans=x.ty==='tr'?x.q[1]:x.ty==='lis'?x.q[0]:x.ty==='gap'?x.q[0].replace('___',x.q[1]):x.ty==='ord'?x.q[0]:'';
+  if(fb)h+='<div class="og-fb '+(fb.ok?'ok':'bad')+'"><div class="og-fbh">'+ic(fb.ok?'check':'x',20)+'<b>'+(fb.ok?['¡Excelente!','¡Así se hace!','¡Perfecto!','¡Muy bien!'][OBL.k%4]:'Solución correcta:')+'</b></div>'+(ans?'<small>'+esc(ans)+(x.ty==='ord'||x.ty==='gap'?' · <button class="og-mini" onclick="say(\''+esc(ans).replace(/'/g,"\\'")+'\')">🔊</button>':'')+'</small>':'')+'<button class="og-cta" onclick="obLNext()">Continuar</button></div>';
+  else if(x.ty!=='match'){const can=x.ty==='ord'?x.built.length>0:OBL.pick!=null;h+=obCta('Comprobar',can,'obLCheck()')}
+  return '<div class="og-body test">'+h+'</div>'}
+function obMatch(side,w){const x=OBL.it[OBL.k];x.bad=null;
+  if(side==='L'){x.sel=w;try{say(w)}catch(e){}return renderOb()}
+  if(!x.sel){x.bad=w;renderOb();return}
+  const p=x.w.find(q=>q[0]===x.sel);if(p[1]===w){x.done.add(x.sel);x.sel=null;try{sfx('tap')}catch(e){}if(x.done.size===x.w.length){OBL.n++;const ok=x.err<=1;if(ok)OBL.ok++;OBL.fb={ok:true};try{sfx('ok')}catch(e){}}}
+  else{x.err++;x.bad=w;try{sfx('bad')}catch(e){}}renderOb()}
+function obBld(i){const x=OBL.it[OBL.k],t=x.pool.find(q=>q.i===i);t.used=1;x.built.push(t);try{say(t.w)}catch(e){}renderOb()}
+function obUnb(j){const x=OBL.it[OBL.k],t=x.built.splice(j,1)[0];t.used=0;renderOb()}
+function obLCheck(){const x=OBL.it[OBL.k];let ok;
+  const nrm=s=>s.toLowerCase().replace(/[^a-z' ]/g,'').trim();
+  if(x.ty==='tr')ok=x.opts[OBL.pick]===x.q[1];else if(x.ty==='lis')ok=x.opts[OBL.pick]===x.q[0];else if(x.ty==='gap')ok=x.opts[OBL.pick]===x.q[1];else ok=nrm(x.built.map(t=>t.w).join(' '))===nrm(x.q[0]);
+  OBL.fb={ok};OBL.n++;if(ok)OBL.ok++;else if(!OBL.redo.has(x)){OBL.redo.add(x);const c=Object.assign({},x,{opts:null});OBL.it.push(c)}
+  try{sfx(ok?'ok':'bad')}catch(e){}renderOb()}
+function obLNext(){OBL.k++;if(OBL.k>=OBL.it.length){OBL.sec=Math.round((Date.now()-OBL.t0)/1000);OBL.pct=Math.round(OBL.ok/Math.max(1,OBL.n)*100);try{bumpStats(Math.max(60,OBL.pct))}catch(e){}OBK='done';return renderOb()}obLPrep();renderOb()}
+function obSaveWords(b){let n=0;OBL.words.forEach(p=>{if(gSaveOne({w:p[0],es:p[1],lv:S.level}))n++});save();b.disabled=true;b.textContent=n?'✓ '+n+' palabras guardadas en tu Vocabulario':'✓ Ya estaban en tu Vocabulario'}
+function obSkip(){if(S.onb&&S.onb.self&&!S.onb.placed&&OBK!=='hi')try{setLevel(S.onb.self)}catch(e){}obEnd('home')}
 
 /* ===================== 40. PERFIL ===================== */
 const AVS=['🦊','🐼','🦁','🐯','🐸','🐙','🦄','🐧','🦉','🐨','🚀','🎧'];
