@@ -987,11 +987,80 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
 .ex-d{padding:0 14px 14px 52px;display:flex;flex-direction:column;gap:6px}.ex-d small{display:block;font-size:.68rem;font-weight:800;color:var(--m);text-transform:uppercase;letter-spacing:.05em}.ex-d .g{color:#86efac}.ex-d .r{color:#fda4af}.ex-d p{margin:4px 0;color:#cbd5e1}
 .ex-btns{display:flex;flex-direction:column;gap:8px;min-width:220px}
 @media(max-width:800px){.ex-parts{flex-wrap:nowrap;overflow-x:auto}.ex-bd>div{grid-template-columns:1fr 70px 40px}.ex-bd span{font-size:.76rem}.ex-d{padding-left:14px}.ex2 .lx-top .msg{display:none}.ex-btns{width:100%}}
+/* ===== v33 ===== */
+.sfmark.echo{filter:drop-shadow(0 12px 28px rgba(76,29,149,.55))}
+.sfmark.echo .jaw{transform-box:fill-box;transform-origin:20% 0}
+.sfmark.echo.talk .jaw{animation:eJaw .9s ease-in-out infinite}
+.sfmark.echo.talk .w1{animation:eW 1.4s ease-in-out infinite}.sfmark.echo.talk .w2{animation:eW 1.4s .25s ease-in-out infinite}
+.sfmark.echo.talk .crest{transform-box:fill-box;transform-origin:60% 100%;animation:eCrest 2.8s ease-in-out infinite}
+.sfmark.echo .eye{transform-box:fill-box;transform-origin:50% 50%;animation:eBlink 5s infinite}
+@keyframes eJaw{0%,100%{transform:rotate(0)}50%{transform:rotate(14deg)}}
+@keyframes eW{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes eCrest{0%,100%{transform:rotate(0)}50%{transform:rotate(-5deg)}}
+@keyframes eBlink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}
+/* reproductor */
+.sfp-host{position:relative;border-radius:18px;overflow:hidden;background:#000;aspect-ratio:16/9;max-height:420px;width:100%}
+.sfp-host video{width:100%;height:100%;object-fit:contain;display:block;background:#000}
+.sfp-ov{position:absolute;inset:0;z-index:3;display:flex;align-items:center;justify-content:center;color:#fff;cursor:pointer;background:linear-gradient(transparent 60%,rgba(0,0,0,.55))}
+.sfp-vis{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(400px 220px at 50% 40%,rgba(124,58,237,.35),transparent 70%),#000}
+.sfp-ov.audio .sfp-vis,.sfp-ov.empty .sfp-vis{display:flex}
+.sfp-mk{opacity:.95}.sfp-ov.playing .sfp-mk .sfmark .jaw{animation:eJaw .9s ease-in-out infinite}.sfp-ov.playing .sfp-mk .w1,.sfp-ov.playing .sfp-mk .w2{animation:eW 1.2s ease-in-out infinite}
+.sfp-eq{display:flex;gap:5px;align-items:flex-end;height:34px}.sfp-eq i{width:5px;height:6px;border-radius:3px;background:linear-gradient(#22d3ee,#8b5cf6)}
+.sfp-ov.playing .sfp-eq i{animation:wv .9s ease-in-out infinite}.sfp-eq i:nth-child(2n){animation-delay:.15s!important}.sfp-eq i:nth-child(3n){animation-delay:.3s!important}.sfp-eq i:nth-child(5n){animation-delay:.45s!important}
+.sfp-nm{color:#c4b5fd;font-weight:700;max-width:80%;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sfp-big{position:relative;z-index:2;width:76px;height:76px;border-radius:50%;border:none;padding:22px 20px 22px 24px;background:rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.4);transition:transform .15s,opacity .3s,background .2s}
+.sfp-big:hover{background:rgba(139,92,246,.75);transform:scale(1.06)}
+.sfp-ov.playing .sfp-big{padding:22px;opacity:0}.sfp-ov.playing:hover .sfp-big{opacity:1}
+.sfp-host.aud{aspect-ratio:auto;height:290px}
+.sfp-ov.audio .sfp-vis,.sfp-ov.empty .sfp-vis{justify-content:flex-start;padding-top:22px;gap:10px}
+.sfp-ov.audio .sfp-big,.sfp-ov.empty .sfp-big{position:absolute;left:50%;bottom:62px;transform:translateX(-50%);width:60px;height:60px;padding:17px 15px 17px 19px;background:var(--grad)}.sfp-ov.audio .sfp-big:hover,.sfp-ov.empty .sfp-big:hover{transform:translateX(-50%) scale(1.06)}.sfp-ov.audio.playing .sfp-big{opacity:1;padding:17px}
+.sfp-bar{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;align-items:center;gap:6px;padding:10px 12px;background:linear-gradient(transparent,rgba(0,0,0,.75));transition:opacity .3s}
+.sfp-bar button{border:none;background:transparent;color:#fff;padding:6px 8px;border-radius:8px;font-weight:800;font-size:.8rem;box-shadow:none;min-width:0}
+.sfp-bar button:hover{background:rgba(255,255,255,.14);transform:none}.sfp-pp{width:34px;height:34px;padding:7px!important}
+.sfp-t,.sfp-d{font-size:.78rem;font-variant-numeric:tabular-nums;color:#e5e7eb;min-width:34px}
+.sfp-seek{flex:1;accent-color:#a78bfa;height:4px;padding:0;background:transparent;border:none}
+.sfp-ov.idle{cursor:none}.sfp-ov.idle .sfp-bar{opacity:0}
+.sfp-ov.empty .sfp-bar{opacity:.4;pointer-events:none}
+.vid .sfp-ov{border-radius:inherit}
+/* Audios locales */
+.al-head{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin:6px 0 14px}.al-head h2{margin:0;font-size:1.5rem;letter-spacing:-.03em}.al-head .msg{margin:4px 0 0}
+.al-tabs button{white-space:nowrap}
+.al-src{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.al-sb{display:flex;align-items:center;gap:12px;text-align:left;padding:14px;border-radius:16px;background:var(--p);border:1px solid var(--b);cursor:pointer;transition:border-color .15s,transform .12s;box-shadow:none}
+.al-sb:hover{border-color:rgba(139,92,246,.55);transform:translateY(-1px)}.al-sb.ai{background:linear-gradient(135deg,rgba(139,92,246,.16),rgba(34,211,238,.08)),var(--p)}.al-sb.on{border-color:#8b5cf6}
+.al-si{width:42px;height:42px;border-radius:13px;background:rgba(255,255,255,.06);display:grid;place-items:center;font-size:1.3rem;flex:none}
+.al-sb b{display:block}.al-sb small{color:var(--m);font-size:.76rem}.al-sb select{width:100%;margin-top:4px;padding:5px 8px;border-radius:9px;font-size:.8rem;background:var(--p2)}
+.al-aip{margin-top:10px;border:1px solid rgba(139,92,246,.4);border-radius:18px;padding:16px;background:var(--p);animation:ogUp .3s var(--ease)}
+.al-aih{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.al-lab{font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#a5b4fc;margin:12px 0 8px}
+.al-fmts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.al-fmt{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:12px;border-radius:14px;border:1.5px solid var(--b2);background:transparent;box-shadow:none}
+.al-fmt span{font-size:1.3rem}.al-fmt small{color:var(--m);font-size:.74rem}.al-fmt.on{border-color:#8b5cf6;background:rgba(139,92,246,.12)}
+.al-in{width:100%;padding:12px 14px;border-radius:12px}
+.al-now{display:flex;align-items:center;gap:8px;margin:14px 0 4px;min-height:40px}
+.al-chip{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:middle;font-weight:700;border:1px solid var(--b2);border-radius:99px;padding:6px 12px;background:var(--p)}.al-chip.warn{border-color:rgba(251,191,36,.5)}
+.al-save{border-radius:12px;padding:9px 14px;font-weight:700}
+.al-more{position:relative}.al-more>button{width:40px;height:40px;padding:0;border-radius:12px;font-size:1.2rem;font-weight:800}
+.al-menu{position:absolute;right:0;top:46px;z-index:30;min-width:250px;display:flex;flex-direction:column;gap:2px;padding:6px;border-radius:16px;background:#12141c;border:1px solid var(--b2);box-shadow:0 20px 50px -10px #000;animation:ogUp .2s var(--ease)}
+.al-menu>button,.al-menu summary{text-align:left;border:none;background:transparent;padding:10px 12px;border-radius:10px;box-shadow:none;cursor:pointer;font-size:.9rem}
+.al-menu>button:hover,.al-menu summary:hover{background:rgba(255,255,255,.06);transform:none}.al-menu details textarea{width:100%;margin:6px 0}
+.al-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:start}
+.al-media{display:flex;flex-direction:column;gap:10px;position:sticky;top:76px}
+.al-tools{display:flex;gap:8px;flex-wrap:wrap}.al-tools button{border-radius:12px;padding:8px 12px;font-size:.85rem}
+#l-trans{max-height:340px;overflow-y:auto;position:relative;border:1px solid var(--b);border-radius:16px;padding:12px;background:var(--p)}
+.al-qs{border:1px solid var(--b);border-radius:20px;padding:14px;background:var(--p)}
+.al-qh{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.al-qh b{font-size:1.05rem}
+.al-qcfg{border-radius:99px;padding:6px 12px;font-size:.78rem;font-weight:700}
+.al-cfg{display:flex;flex-direction:column;gap:8px;border:1px solid var(--b2);border-radius:14px;padding:12px;margin-bottom:10px;background:var(--p2)}
+.al-cfg label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.88rem}
+.al-check{margin-top:12px}
+#exl-files .hero{display:none}
+@media(max-width:900px){.al-grid{grid-template-columns:1fr}.al-media{position:static}.al-src{grid-template-columns:repeat(3,1fr);gap:8px}.al-sb{position:relative;flex-direction:column;justify-content:center;text-align:center;gap:6px;padding:12px 6px}.al-sb small{display:none}.al-sb b{font-size:.8rem}.al-sb select{position:absolute;inset:0;opacity:0;margin:0;height:100%}.al-si{width:38px;height:38px}.al-fmts{grid-template-columns:1fr 1fr}.sfp-host{border-radius:14px}.al-tabs{width:100%}.al-tabs button{flex:1;font-size:.78rem;padding:8px 4px}}
 </style>
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v32</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v33</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1109,7 +1178,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v32</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v33</span></div>
  </div>
 </section>
 
@@ -1126,7 +1195,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
   <div id="rd-saved" class="hide"></div>
   <div id="rd-main">
   <div class="row">
-    <select id="r-level" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
+    <select id="r-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
     <input id="r-topic" class="grow" placeholder="Tema (ej: space travel, a haunted hotel...) — vacío = sorpresa">
     <label class="msg"><input type="checkbox" id="r-saved" checked> 🎲 palabras guardadas al azar</label>
     <button onclick="pkOpen('rd')">🔎 Elegir mis palabras</button>
@@ -1153,56 +1222,67 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
   </div>
   <div id="ex-listen" class="hide">
     <div class="vbar"></div>
-    <div class="row seg"><button id="exs-cur" class="on" onclick="exlSub('cur')">▶ Práctica actual</button><button id="exs-sav" onclick="exlSub('sav')">💾 Guardados (<span id="exs-n">0</span>)</button></div>
+    <div class="al-head"><div class="grow"><h2>🎧 Audios locales</h2><p class="msg">Sube un audio o video, o crea uno con IA: se transcribe solo y te hace preguntas tipo Cambridge.</p></div>
+      <div class="seg al-tabs"><button id="exs-cur" class="on" onclick="exlSub('cur')">🎯 Practicar</button><button id="exs-files" onclick="exlSub('files')">📁 Mis archivos</button><button id="exs-sav" onclick="exlSub('sav')">💾 Guardados (<span id="exs-n">0</span>)</button></div></div>
     <div id="exl-cur">
-    <div class="row">
-      <select id="l-level" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
-      <label class="msg">Preguntas <select id="l-n" onchange="S.exn=+this.value;save()"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5" selected>5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></label>
-      <select id="l-type" onchange="S.extype=this.value;save()" title="Tipo de pregunta"><option value="mcq">Opción múltiple / Inferencia</option><option value="gap">Completar / Rellenar (_____)</option><option value="mix">Mixto</option></select>
-      <button class="on" onclick="document.getElementById('l-file').click()">📁 Cargar audio</button><select id="ex-pick" title="Usar un audio de Mis audios y videos" onchange="exPickGo(this.value);this.value=''"></select>
-      <span class="msg">o</span>
-      <select id="l-fmt" onchange="S.lfmt=this.value;save()"><option value="dialogue">Diálogo (2 personas)</option><option value="monologue">Monólogo</option></select>
-      <input id="l-topic" style="min-width:150px" placeholder="Tema del audio IA (opcional)" oninput="S.ltopic=this.value;save()">
-      <button class="on" onclick="exGenAI()">🎙 Generar audio con IA</button>
-      <input type="file" id="l-file" class="hide" accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,audio/*,video/*" onchange="exLoad(this.files[0])">
-      <span id="l-name" class="msg"></span>
-    </div>
-    <p id="l-msg" class="msg"></p>
-    <div class="exgrid">
-      <div class="exmedia sheet">
-        <div class="sh">Audio · estilo Navigate</div>
-        <video id="l-media" controls playsinline style="width:100%;max-height:240px;background:#000;border-radius:8px"></video>
-        <div id="l-ai" class="aiplay hide">
-          <div class="row"><b class="grow">🎙 Audio generado con IA</b><span id="lt-st" class="msg"></span></div>
-          <div id="lt-now" class="now msg">Pulsa ▶ para escuchar. La transcripción está oculta hasta que pulses "Mostrar transcripción".</div>
-          <div class="row">
-            <button id="lt-play" class="on" onclick="ltToggle()">▶ Play</button>
-            <button onclick="ltBack()" title="Volver a la frase anterior">⏮ Retroceder</button>
-            <button onclick="ltRepeat()" title="Repetir la frase actual">🔂 Repetir frase</button>
-            <button onclick="ltRestart()" title="Desde el principio">↺ Desde el inicio</button>
-            <select id="lt-rate" onchange="ltRate(this.value)"><option value="0.6">🐢 0.6x</option><option value="0.75">0.75x</option><option value="0.9">0.9x</option><option value="1" selected>1x</option><option value="1.15">1.15x</option><option value="1.3">1.3x</option></select>
-          </div>
-        </div>
-        <div id="l-trans" class="hide" data-src="listen" style="margin-top:10px;max-height:340px;overflow-y:auto;position:relative"></div>
+      <div class="al-src">
+        <button class="al-sb" onclick="$('l-file').click()"><span class="al-si">📁</span><div><b>Subir audio o video</b><small>mp3, mp4, m4a, wav, mov</small></div></button>
+        <label class="al-sb"><span class="al-si">🎵</span><div class="grow"><b>Mis audios</b><select id="ex-pick" onchange="exPickGo(this.value);this.value=''"></select></div></label>
+        <button class="al-sb ai" id="al-aibtn" onclick="alAi()"><span class="al-si">✨</span><div><b>Crear con IA</b><small>Diálogos, entrevistas, noticias…</small></div></button>
       </div>
-      <aside class="exside sheet">
-        <div class="sh">Opciones</div>
-        <button class="on" onclick="exCheck()">✔ Check</button>
-        <button id="l-tbtn" onclick="exToggleTrans()">📜 Mostrar transcripción</button>
-        <button id="l-sbtn" onclick="exToggleSol()">💡 Mostrar solución</button>
-        <button onclick="exTranscribe()">🤖 Transcribir con IA [MM:SS]</button>
-        <button onclick="exGen()">✨ Generar preguntas</button>
-        <button id="l-loop" onclick="exLoopToggle()" title="Repite la línea actual sin parar">🔂 Bucle de línea</button>
-        <button onclick="exReset()">↻ Reiniciar respuestas</button>
-        <button onclick="exSave()">💾 Guardar avance</button>
-        <button id="l-mount" class="hide" onclick="document.getElementById('l-file2').click()">📎 Elegir archivo de este ítem</button>
+      <div id="al-ai" class="al-aip hide">
+        <div class="al-aih"><b>Crear un audio nuevo con IA</b><span class="msg">Nivel <b id="al-ailv"></b> · <span id="al-ainq"></span></span></div>
+        <div class="al-lab">1 · Tipo de audio</div><div id="al-fmts" class="al-fmts"></div>
+        <div class="al-lab">2 · Tema (opcional)</div><input id="l-topic" class="al-in" placeholder="Escribe un tema o elige uno: viajes, trabajo, cine…" oninput="S.ltopic=this.value;save()"><div id="al-tops" class="qchips" style="margin-top:8px"></div>
+        <div class="row" style="justify-content:flex-end;margin-top:14px"><button onclick="alAi(false)">Cancelar</button><button class="og-cta hm-go" onclick="alAi(false);exGenAI()">✨ Crear audio y preguntas</button></div>
+        <select id="l-fmt" class="hide"><option value="dialogue">dialogue</option><option value="trio">trio</option><option value="interview">interview</option><option value="news">news</option><option value="story">story</option><option value="monologue">monologue</option></select>
+      </div>
+      <input type="file" id="l-file" class="hide" accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,audio/*,video/*" onchange="exLoad(this.files[0])">
+      <div class="al-now"><span id="l-name" class="grow"></span><button class="al-save" onclick="alSaveBtn()">💾 Guardar</button>
+        <div class="al-more"><button onclick="alMenu(event)" title="Más opciones">⋯</button>
+          <div id="al-menu" class="al-menu hide">
+            <button id="l-sbtn" onclick="exToggleSol()">💡 Mostrar solución</button>
+            <button onclick="exReset()">↻ Reiniciar respuestas</button>
+            <button onclick="exGen()">✨ Nuevas preguntas</button>
+            <button onclick="exTranscribe()">🤖 Transcribir de nuevo</button>
+            <button id="l-mount" class="hide" onclick="$('l-file2').click()">📎 Elegir el archivo de este audio</button>
+            <details><summary>📋 Pegar transcripción</summary><textarea id="l-raw" style="height:90px" placeholder="[00:05] texto..."></textarea><button onclick="exApplyRaw()">Aplicar</button></details>
+          </div></div>
         <input type="file" id="l-file2" class="hide" accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,audio/*,video/*" onchange="exMount(this.files[0])">
-        <select id="l-speed" onchange="document.getElementById('l-media').preservesPitch=true;document.getElementById('l-media').playbackRate=parseFloat(this.value)"><option value="0.6">🐢 0.6x</option><option value="0.75">0.75x</option><option value="0.9">0.9x</option><option value="1" selected>1x</option><option value="1.15">1.15x</option><option value="1.25">1.25x</option></select>
-        <details><summary>Pegar transcripción</summary><textarea id="l-raw" style="height:90px" placeholder="[00:05] texto..."></textarea><button onclick="exApplyRaw()">Aplicar</button></details>
-      </aside>
-      <div class="exqs" id="l-qs"></div>
+      </div>
+      <p id="l-msg" class="msg"></p>
+      <div class="al-grid">
+        <div class="al-media">
+          <div class="sfp-host" id="l-player"><video id="l-media" playsinline></video></div>
+          <div id="l-ai" class="aiplay hide">
+            <div class="row"><b class="grow">🎙 Audio generado con IA</b><span id="lt-st" class="msg"></span></div>
+            <div id="lt-now" class="now msg">Pulsa ▶ para escuchar.</div>
+            <div class="row">
+              <button id="lt-play" class="on" onclick="ltToggle()">▶ Play</button>
+              <button onclick="ltBack()" title="Frase anterior">⏮</button>
+              <button onclick="ltRepeat()" title="Repetir la frase">🔂</button>
+              <button onclick="ltRestart()" title="Desde el inicio">↺</button>
+              <select id="lt-rate" onchange="ltRate(this.value)"><option value="0.6">🐢 0.6x</option><option value="0.75">0.75x</option><option value="0.9">0.9x</option><option value="1" selected>1x</option><option value="1.15">1.15x</option><option value="1.3">1.3x</option></select>
+            </div>
+          </div>
+          <div class="al-tools"><button id="l-tbtn" onclick="exToggleTrans()">📜 Mostrar transcripción</button><button id="l-loop" onclick="exLoopToggle()" title="Repite la línea actual">🔂 Bucle de línea</button>
+            <select id="l-speed" class="hide" onchange="$('l-media').preservesPitch=true;$('l-media').playbackRate=parseFloat(this.value)"><option value="0.6">0.6x</option><option value="0.75">0.75x</option><option value="0.9">0.9x</option><option value="1" selected>1x</option><option value="1.15">1.15x</option><option value="1.25">1.25x</option></select></div>
+          <div id="l-trans" class="hide" data-src="listen"></div>
+        </div>
+        <div class="al-qs">
+          <div class="al-qh"><b>Preguntas</b><button id="al-qcfg" class="al-qcfg" onclick="alCfg(event)">⚙</button></div>
+          <div id="al-cfg" class="al-cfg hide">
+            <label>Cantidad <select id="l-n" onchange="S.exn=+this.value;save();alCfgLbl()"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5" selected>5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></label>
+            <label>Tipo <select id="l-type" onchange="S.extype=this.value;save();alCfgLbl()"><option value="mcq">Opción múltiple / Inferencia</option><option value="gap">Completar (_____)</option><option value="mix">Mixto</option></select></label>
+            <select id="l-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
+            <small class="msg">El nivel es el de tu perfil (arriba). Los cambios se aplican al crear preguntas nuevas.</small>
+          </div>
+          <div class="exqs" id="l-qs"></div>
+          <button class="og-cta al-check" onclick="exCheck()">✔ Revisar respuestas</button>
+        </div>
+      </div>
     </div>
-    </div>
+    <div id="exl-files" class="hide"><div id="files"></div></div>
     <div id="exl-sav" class="hide"></div>
   </div>
 </section>
@@ -1244,7 +1324,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
 
 <section id="v-progress" class="hide"><div id="acct"></div><div id="pf"></div><div id="pg"></div></section>
 
-<section id="v-files" class="hide"><div class="vbar"></div><div id="files"></div></section>
+<section id="v-files" class="hide"><div class="vbar"></div></section>
 <section id="v-vhist" class="hide"><div class="vbar"></div><div id="vhist"></div></section>
 <section id="v-study" class="hide">
   <div class="vbar"></div>
@@ -1467,7 +1547,7 @@ function cefrOf(w){w=String(w||'').toLowerCase().replace(/[’‘]/g,"'").trim()
 
 /* ===================== 3. NAVEGACIÓN ===================== */
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(b.dataset.v));
-function show(v){if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
+function show(v){if(v==='files'){show('listening');try{exlSub('files')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
   if(v==='study'&&!cur)v='search';
   const sec=v==='listening'?'reading':v,grp={search:'study',files:'study',vhist:'study',listening:'study'}[v]||v;
   ['home','search','study','reading','writing','learn','progress','favs','vocab','settings','files','vhist'].forEach(x=>$('v-'+x).classList.toggle('hide',x!==sec));
@@ -1493,8 +1573,8 @@ function show(v){if(document.body.classList.contains('cine')&&v!=='study')docume
 function updHdr(){const s=S.stats;$('hdr').innerHTML='<span title="Racha">🔥 '+s.streak+'</span><span title="XP">⚡ '+s.xp+'</span>'}
 
 /* ===================== 3b. LISTENING: barra, archivos e historial ===================== */
-function renderVbar(v){const items=[...(cur?[['study','▶ Volver al video']]:[]),['search','🔎 YouTube'],['files','📁 Mis audios y videos'],['vhist','🕘 Historial'],['listening','🎯 Examen']];
-  const h='<div class="row seg vseg">'+items.map(([k,t])=>'<button class="'+(k===v?'on':'')+'"'+(k==='study'&&!cur?' disabled style="opacity:.45" title="Abre primero un video o audio"':'')+' onclick="show(\''+k+'\')">'+t+(k==='study'&&cur?' <small class="ell" style="max-width:140px;display:inline-block;vertical-align:bottom;opacity:.75">· '+esc(cur.title)+'</small>':'')+'</button>').join('')+(v==='study'&&cur&&cur.type==='file'?'<span class="grow"></span><button class="on" onclick="vhExamCur()">🎯 Hacer examen con este audio</button>':'')+'</div>';
+function renderVbar(v){const items=[...(cur?[['study','▶ Volver al video']]:[]),['search','🔎 YouTube'],['listening','🎧 Audios locales'],['vhist','🕘 Historial']];
+  const h='<div class="row seg vseg">'+items.map(([k,t])=>'<button class="'+(k===v?'on':'')+'"'+(k==='study'&&!cur?' disabled style="opacity:.45" title="Abre primero un video o audio"':'')+' onclick="show(\''+k+'\')">'+t+(k==='study'&&cur?' <small class="ell" style="max-width:140px;display:inline-block;vertical-align:bottom;opacity:.75">· '+esc(cur.title)+'</small>':'')+'</button>').join('')+(v==='study'&&cur&&cur.type==='file'?'<span class="grow"></span><button class="on" onclick="vhExamCur()">🎯 Preguntas con este audio</button>':'')+'</div>';
   document.querySelectorAll('.vbar').forEach(e=>e.innerHTML=h)}
 function addVHist(e){e.ts=Date.now();S.vhist=[e].concat((S.vhist||[]).filter(x=>x.id!==e.id)).slice(0,80);save()}
 const fsz=n=>n>1e6?(n/1e6).toFixed(1)+' MB':Math.round(n/1e3)+' KB';
@@ -1502,7 +1582,7 @@ let VHSEL=new Set(),VHFD='all';
 function vhRow(x,i){const r=S.resume[x.id],tr=S.cache[x.id]||S.trans[x.id],n=Array.isArray(tr)?tr.length:0,sv=x.type==='file'&&S.exsaved[x.title],lv=S.vlv[x.id];
   return '<div class="bk vrow'+(VHSEL.has(i)?' sel':'')+'"><input type="checkbox" class="vchk" '+(VHSEL.has(i)?'checked':'')+' onclick="vhSel('+i+',this.checked)" title="Seleccionar">'+(x.type==='yt'?'<img src="'+esc(x.thumb)+'" alt="" style="width:96px;height:54px;object-fit:cover;border-radius:8px">':'<span class="bkic">'+(/\.(mp4|webm|mov)$/i.test(x.title)?'🎬':'🎵')+'</span>')+
   '<div class="grow" style="min-width:0"><b class="ell" style="display:block">'+(lv&&lv.lv?lvTag(lv.lv)+' ':'')+esc(x.title)+'</b><div class="msg">'+(x.fd?'<span class="vfdtag">'+esc(fdName(x.fd))+'</span> ':'')+(x.type==='yt'?'YouTube'+(x.ch?' · '+esc(x.ch):''):'Archivo'+(x.size?' · '+fsz(x.size):''))+' · '+new Date(x.ts).toLocaleDateString()+(r&&r.t>8?' · ⏯ '+fmt(r.t):'')+(n?' · 📝 '+n+' líneas':x.type==='file'?' · sin transcripción':'')+(sv?' · 🎯 examen'+(sv.checked?' corregido':' en curso'):'')+'</div></div>'+
-  '<button class="on" onclick="vhOpen('+i+')" title="Escuchar con subtítulos">▶ Practicar</button>'+(x.type==='file'?'<button onclick="vhExam('+i+')" title="Preguntas tipo examen con este audio">🎯 Examen</button>':'')+'<button title="Mover a carpeta" onclick="vhFolderPick('+i+',this)">📂</button><button title="Borrar" onclick="vhDel('+i+')">🗑</button></div>'}
+  '<button class="on" onclick="vhOpen('+i+')" title="Escuchar con subtítulos">▶ Practicar</button>'+(x.type==='file'?'<button onclick="vhExam('+i+')" title="Preguntas tipo examen con este audio">🎯 Preguntas</button>':'')+'<button title="Mover a carpeta" onclick="vhFolderPick('+i+',this)">📂</button><button title="Borrar" onclick="vhDel('+i+')">🗑</button></div>'}
 function vhSel(i,on){on?VHSEL.add(i):VHSEL.delete(i);vhRefresh()}
 function vhRefresh(){if(!$('v-files').classList.contains('hide'))renderFiles();else if(!$('v-vhist').classList.contains('hide'))renderVHist()}
 function vhBar(kind){
@@ -1524,7 +1604,7 @@ async function vhExam(i){const x=(S.vhist||[])[i];if(!x)return;const f=await vhF
 function vhExamCur(){if(!cur||cur.type!=='file'||!curFile){toast('El examen funciona con audios o videos que subes');return}pauseP();show('listening');exLoad(curFile)}
 function renderFiles(){
   const L=vhVisible('files');
-  $('files').innerHTML='<div class="hero"><h2>📁 Tus audios y videos</h2><p class="msg">Sube un audio o video: la IA lo transcribe sola. Luego elige <b>▶ Practicar</b> (subtítulos línea por línea) o <b>🎯 Examen</b> (preguntas tipo Cambridge con el mismo audio). Todo queda guardado en este dispositivo.</p></div>'+
+  $('files').innerHTML='<div class="hero"><h2>📁 Tus audios y videos</h2><p class="msg">Sube un audio o video: la IA lo transcribe sola. Luego elige <b>▶ Practicar</b> (subtítulos línea por línea) o <b>🎯 Preguntas</b> (preguntas tipo Cambridge con el mismo audio). Todo queda guardado en este dispositivo.</p></div>'+
    '<label class="drop" id="fdrop"><input type="file" accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,.ogg,audio/*,video/*" class="hide" onchange="openLocal(this.files[0])"><span style="font-size:2.4rem">⬆️</span><b>Toca para elegir un archivo</b><span class="msg">o arrástralo aquí · hasta 45 min</span></label>'+
    '<div style="margin-top:14px">'+vhBar('files')+'</div>'+(L.length?L.map(([x,i])=>vhRow(x,i)).join(''):'<p class="msg" style="margin-top:12px">'+((S.vhist||[]).some(x=>x.type==='file')?'Esta carpeta está vacía.':'Aún no has subido archivos.')+'</p>');
   const d=$('fdrop');d.ondragover=e=>{e.preventDefault();d.classList.add('over')};d.ondragleave=()=>d.classList.remove('over');d.ondrop=e=>{e.preventDefault();d.classList.remove('over');const f=e.dataTransfer.files[0];if(f)openLocal(f)};
@@ -1618,7 +1698,7 @@ function openLocal(f,keep){
   $('ytbox').classList.add('hide');
   const v=$('locvid');v.classList.remove('hide');v.src=URL.createObjectURL(f);
   v.onloadedmetadata=()=>{dur=v.duration;relayoutPlain();const r=S.resume[cur.id];if(r&&r.t>8&&r.t<v.duration-15){v.currentTime=Math.max(0,r.t-2);resumeBar(r.t-2)}else $('resbar').classList.add('hide')};
-  if(!hasSource()){if(hasG()&&!trBusy)setTimeout(()=>aiTranscribeStudy(),150);else openDrawer()}
+  if(!hasSource()){if(hasG()&&!trBusy)setTimeout(()=>aiTranscribeStudy(),150)}
 }
 function hasSource(){return !!(S.trans[cur.id]||S.cache[cur.id])}
 function startStudy(){
@@ -3181,7 +3261,7 @@ async function aiTranscribeStudy(){
   trBusy=false;
 }
 function noSubsHtml(){
-  if(cur&&cur.type==='file')return '<p class="msg">Este archivo no tiene subtítulos cargados.</p><button class="on" onclick="aiTranscribeStudy()">🤖 Usar IA para transcribir ([MM:SS])</button><p class="msg">También puedes cargar un .srt/.vtt/.lrc o pegar texto en ☰ Opciones.</p>';
+  if(cur&&cur.type==='file')return (trBusy?'<p class="msg">🤖 Transcribiendo automáticamente…</p>':hasG()?'<p class="msg">Este archivo aún no tiene subtítulos.</p><button class="on" onclick="aiTranscribeStudy()">🤖 Transcribir con IA</button>':'<p class="msg">Este archivo aún no tiene subtítulos.</p><button class="on" onclick="try{preStart(1)}catch(e){openDrawer()}">🎯 Transcribir en este dispositivo (gratis)</button>')+'<p class="msg">También puedes cargar un .srt/.vtt/.lrc o pegar texto en ☰ Opciones.</p>';
   if(cur&&cur.type==='yt')return '<p class="msg">Sin subtítulos para este video.</p><button class="on" onclick="aiTranscribeStudy()">🤖 Transcribir con IA ([MM:SS])</button><p class="msg">Gemini intentará leer el audio desde YouTube; si no puede, te lo diré y podrás pegar las líneas [MM:SS] en ☰ → Fuente.</p>';
   return '<p class="msg">Sin subtítulos.</p>';
 }
@@ -3218,11 +3298,11 @@ function exLoad(f){
   if(S.ex.name)exSave(true);
   const sv=S.exsaved[name];
   if(sv)exRestore(sv);
-  else{const q=S.exq[name];S.ex={name,level:S.level,dur:0,qs:q?q.qs:[],ans:[],checked:false,sol:false,trans:false}}
+  else{const q=S.exq[name];S.ex={name,level:S.level,dur:0,qs:q?q.qs:[],ans:[],checked:false,sol:false,trans:!!S.ltrans}}
   exMountFile(f);save();
   const a=exArr();
-  exMsg(sv?'Audio guardado reabierto: se restauró tu avance.':(a?'Transcripción guardada ('+a.length+' líneas). Pulsa ✨ Generar preguntas.':'Archivo cargado. Pulsa 🤖 Transcribir con IA [MM:SS] y luego ✨ Generar preguntas.'));
-  renderExL();
+  exMsg(sv?'Audio guardado reabierto: se restauró tu avance.':(a?'Transcripción guardada ('+a.length+' líneas).':'Archivo cargado.'));
+  renderExL();if(!sv)setTimeout(alAutoRun,300);
 }
 function exMount(f){
   if(!f)return;
@@ -3247,8 +3327,9 @@ function exSave(silent){
 function exAuto(){if(S.ex.name&&S.exsaved[S.ex.name])exSave(true)}
 function exlSub(t){
   S.exsub=t;
-  $('exl-cur').classList.toggle('hide',t!=='cur');$('exl-sav').classList.toggle('hide',t!=='sav');
-  $('exs-cur').classList.toggle('on',t==='cur');$('exs-sav').classList.toggle('on',t==='sav');
+  $('exl-cur').classList.toggle('hide',t!=='cur');$('exl-sav').classList.toggle('hide',t!=='sav');$('exl-files').classList.toggle('hide',t!=='files');
+  $('exs-cur').classList.toggle('on',t==='cur');$('exs-sav').classList.toggle('on',t==='sav');$('exs-files').classList.toggle('on',t==='files');
+  if(t==='files')return renderFiles();
   if(t==='sav')renderExSaved();else renderExL();
 }
 function renderExSaved(){
@@ -3284,11 +3365,12 @@ function renderExL(){
   $('l-level').value=S.level;$('l-n').value=String(Math.max(1,Math.min(10,Math.round(+S.exn||5))));$('l-type').value=QTYPE_L[S.extype]?S.extype:'mcq';
   const isAI=!!S.ex.ai,un=!!S.ex.name&&!exFile&&!isAI;
   $('l-media').classList.toggle('hide',isAI&&!(S.ex.ai&&S.ex.ai.audio));$('l-ai').classList.toggle('hide',!isAI);if(isAI&&S.ex.ai.audio)aiAudioMount(S.ex.name);$('l-fmt').value=S.lfmt||'dialogue';if(document.activeElement!==$('l-topic'))$('l-topic').value=S.ltopic||'';ltUpd();
-  $('l-name').textContent=isAI?'🎙 '+S.ex.name:exFile?'🎵 '+exFile.name:(S.ex.name?'Restaurado: '+S.ex.name+' — elige el archivo con 📎 para reproducirlo':'Elige primero un audio o video');
+  $('l-name').innerHTML=isAI?'<span class="al-chip">🎙 '+esc(S.ex.name)+'</span>':exFile?'<span class="al-chip">🎵 '+esc(exFile.name)+'</span>':(S.ex.name?'<span class="al-chip warn">'+esc(S.ex.name)+'</span> <span class="msg">Elige el archivo en ⋯ para escucharlo</span>':'<span class="msg">Elige un audio para empezar 👆</span>');
   $('l-mount').classList.toggle('hide',!un);
   $('l-tbtn').textContent=S.ex.trans?'📜 Ocultar transcripción':'📜 Mostrar transcripción';
   $('l-sbtn').textContent=S.ex.sol?'💡 Ocultar solución':'💡 Mostrar solución';
   updExN();renderExTrans();renderExQs();{const lb=$('l-loop');if(lb)lb.classList.toggle('on',!!S.exLoop)}
+  try{const ck=document.querySelector('.al-check');if(ck)ck.classList.toggle('hide',!(S.ex.qs&&S.ex.qs.length));alCfgLbl();const m=$('l-media');if(m._sfpName)m._sfpName(isAI?S.ex.name:exFile?exFile.name:'')}catch(e){}
 }
 function renderExTrans(){
   const el=$('l-trans');
@@ -3334,7 +3416,7 @@ setInterval(()=>{
 },100);
 let exLoopIdx=-1;
 function exLoopToggle(){S.exLoop=!S.exLoop;exLoopIdx=S.exLoop?Math.max(0,exAct):-1;save();$('l-loop').classList.toggle('on',S.exLoop);toast(S.exLoop?'🔂 La línea actual se repetirá sin parar':'Bucle desactivado')}
-function exToggleTrans(){S.ex.trans=!S.ex.trans;save();renderExL()}
+function exToggleTrans(){S.ex.trans=!S.ex.trans;S.ltrans=S.ex.trans;save();renderExL()}
 function exToggleSol(){S.ex.sol=!S.ex.sol;save();renderExL()}
 function exReset(){S.ex.ans=[];S.ex.checked=false;S.ex.sol=false;save();renderExL();exAuto()}
 async function exTranscribe(){
@@ -3417,7 +3499,7 @@ function gapOk(q,a){const x=normGap(a);return !!x&&[q.answer].concat(q.alt||[]).
 const exOk=(q,a)=>q.kind==='gap'?gapOk(q,a):a===q.answer;
 function renderExQs(){
   const el=$('l-qs'),qs=S.ex.qs;
-  if(!qs.length){el.innerHTML='<p class="msg">Aún no hay preguntas. Elige cantidad y tipo, carga un audio y pulsa "✨ Generar preguntas".</p>';return}
+  if(!qs.length){el.innerHTML='<p class="msg">Aún no hay preguntas. Sube o elige un audio: la transcripción y las preguntas se crean solas (o crea uno con ✨ IA).</p>';return}
   const chk=S.ex.checked,sol=chk||S.ex.sol,L='ABCD';
   let h='<div class="sh">Questions · '+qs.length+' · '+esc(QTYPE_L[S.ex.qtype]||'Mixto')+' · '+esc(S.ex.level||S.level)+'</div>';
   qs.forEach((q,i)=>{
@@ -4838,16 +4920,16 @@ function ltRate(v){LT.rate=parseFloat(v)||1;{const m=ltM();if(m){m.playbackRate=
 async function exGenAI(){
   if(exBusy){toast('Ya hay una tarea en curso');return}
   if(!hasG()){exMsg('Agrega tu API Key de Google Gemini en ⚙.',true);return}
-  const n=Math.max(1,Math.min(10,Math.round(+S.exn||5))),kind=QTYPE_L[S.extype]?S.extype:'mcq',lv=S.level,dlg=(S.lfmt||'dialogue')==='dialogue';
+  const n=Math.max(1,Math.min(10,Math.round(+S.exn||5))),kind=QTYPE_L[S.extype]?S.extype:'mcq',lv=S.level,dlg=['dialogue','trio','interview'].includes(S.lfmt||'dialogue');
   const words={A1:'90-130',A2:'150-200',C2:'500-550',B1:'230-280',B2:'330-380',C1:'430-480'}[lv]||'330-380';
   const style={A1:'very simple everyday situation (introductions, family, shopping), slow and clear speech, very short sentences, basic vocabulary',A2:'everyday situation (plans, directions, booking a room), clear speech, simple linking words',C2:'sophisticated discussion, lecture or podcast with fast idiomatic native speech, irony, implicit meaning and specialised vocabulary',B1:'everyday situation, clear and fairly slow speech, common vocabulary, simple linking',B2:'realistic situation (interview, radio segment, discussion), natural speech with some hesitation markers, phrasal verbs and opinions',C1:'authentic-sounding discussion, lecture extract or podcast, nuanced opinions, idioms, implicit attitudes, fast natural rhythm'}[lv];
   if(S.ex.name)exSave(true);
-  exBusy=true;ltStop();exMsg('⏳ Gemini está creando el guion ('+(dlg?'diálogo':'monólogo')+', '+lv+') y '+n+' pregunta'+(n>1?'s':'')+'...');
+  exBusy=true;ltStop();exMsg('⏳ Creando el audio ('+((AL_FMT.find(x=>x[0]===(S.lfmt||'dialogue'))||[0,0,'diálogo'])[2]).toLowerCase()+', '+lv+') y '+n+' pregunta'+(n>1?'s':'')+'...');
   const {spec,ex}=exQSpec(n,kind);
-  const u='Create an original, realistic English LISTENING recording script for CEFR level '+lv+' in the style of Navigate (Oxford) / Cambridge listening tracks'+(S.ltopic?' about: '+S.ltopic:' on an interesting everyday or academic topic you choose')+'.\nFormat: '+(dlg?'a DIALOGUE between 2 speakers (one female, one male) with natural turn-taking':'a MONOLOGUE by 1 speaker (podcast, talk, voicemail, announcement or story)')+'. Length: '+words+' words in total. Style: '+style+'. Each line = one sentence or short turn (max 30 words). Include concrete details (names, numbers, places, reasons, opinions) so the questions are answerable only by listening. Do not include stage directions or sound effects.\nThen, based ONLY on this script, '+spec.replace('Write EXACTLY','write EXACTLY').replace(/\[MM:SS\] time/g,'speaker who says it')+'\nReturn JSON: {"title":"short title","speakers":[{"id":"A","name":"Emma","gender":"female"}'+(dlg?',{"id":"B","name":"Tom","gender":"male"}':'')+'],"lines":[{"sp":"A","t":"..."}],"questions":['+ex+']}';
+  const u='Create an original, realistic English LISTENING recording script for CEFR level '+lv+' in the style of Navigate (Oxford) / Cambridge listening tracks'+(S.ltopic?' about: '+S.ltopic:' on an interesting everyday or academic topic you choose')+'.\nFormat: '+(AL_FMT_EN[S.lfmt||'dialogue']||AL_FMT_EN.dialogue)+'. Length: '+words+' words in total. Style: '+style+'. Each line = one sentence or short turn (max 30 words). Include concrete details (names, numbers, places, reasons, opinions) so the questions are answerable only by listening. Do not include stage directions or sound effects.\nThen, based ONLY on this script, '+spec.replace('Write EXACTLY','write EXACTLY').replace(/\[MM:SS\] time/g,'speaker who says it')+'\nReturn JSON: {"title":"short title","speakers":[{"id":"A","name":"Emma","gender":"female"}'+(dlg?',{"id":"B","name":"Tom","gender":"male"}':'')+((S.lfmt==='trio')?',{"id":"C","name":"Priya","gender":"female"}':'')+'],"lines":[{"sp":"A","t":"..."}],"questions":['+ex+']}';
   try{
     const j=await aiJSON(TEACHER,u,4000+n*450,150000);
-    const speakers=(Array.isArray(j.speakers)?j.speakers:[]).slice(0,2).map((x,i)=>({id:String(x.id||'AB'[i]),name:String(x.name||('Speaker '+(i+1))),gender:String(x.gender||'')}));
+    const speakers=(Array.isArray(j.speakers)?j.speakers:[]).slice(0,3).map((x,i)=>({id:String(x.id||'ABC'[i]),name:String(x.name||('Speaker '+(i+1))),gender:String(x.gender||'')}));
     if(!speakers.length)speakers.push({id:'A',name:'Speaker',gender:'female'});
     const lines=(Array.isArray(j.lines)?j.lines:[]).map(l=>({sp:String(l&&l.sp||speakers[0].id),t:String(l&&l.t||'').trim()})).filter(l=>l.t);
     if(lines.length<3)throw new Error('La IA no devolvió un guion válido. Pulsa de nuevo.');
@@ -7559,13 +7641,6 @@ idbReady.then(()=>{if(FB_CFG)setTimeout(()=>fbInit().catch(e=>console.warn('Fire
 
 
 /* ===================== v32: marca, entrada, prueba de 5, límites y examen ===================== */
-function SF_MARK(s,talk){const H=[56,104,150,96,60],X=[163,203,243,283,323];
-  return '<svg class="sfmark sf2'+(talk?' talk':'')+'" width="'+s+'" height="'+s+'" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="sf2g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d28d9"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><linearGradient id="sf2b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#ec4899"/></linearGradient><radialGradient id="sf2h" cx=".25" cy=".15" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>'
-  +'<rect width="512" height="512" rx="120" fill="url(#sf2g)"/><rect width="512" height="512" rx="120" fill="url(#sf2h)"/>'
-  +'<path d="M176 120h160a80 80 0 0 1 80 80v64a80 80 0 0 1-80 80H214l-62 50c-8 6-18-1-16-10l10-42a80 80 0 0 1-50-74v-68a80 80 0 0 1 80-80z" fill="#fff"/>'
-  +H.map((h,i)=>'<rect class="b" style="animation-delay:'+(i*.11)+'s" x="'+X[i]+'" y="'+(232-h/2)+'" width="26" height="'+h+'" rx="13" fill="url(#sf2b)"/>').join('')
-  +'<path class="sp" d="M392 104l9 25 25 9-25 9-9 25-9-25-25-9 25-9z" fill="#fde047"/><circle cx="432" cy="190" r="9" fill="#fde047" opacity=".9"/></svg>'}
-
 /* ---------- pantalla de entrada ---------- */
 try{const h=$('hlogo');if(h)h.innerHTML=SF_MARK(34)}catch(e){}
 (function(){try{const el=document.createElement('div');el.id='splash';const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -7688,6 +7763,69 @@ function lxFoldExam(l){const g=lxS(),hs=g.ex.filter(e=>e.lv===l).slice(-8).rever
   h+='<div class="hm-sec in" style="margin-top:18px">Tus intentos</div>'+(hs.length?'<div class="lf-hist">'+hs.map(e=>'<div><b class="'+(e.score>=85?'g':e.score>=EX_PASS?'y':'r')+'">'+e.score+'%</b><span>'+new Date(e.d).toLocaleDateString('es',{day:'numeric',month:'short',year:'numeric'})+'</span><small>'+(e.score>=85?'Distinción':e.score>=EX_PASS?'Aprobado':'No aprobado')+'</small></div>').join('')+'</div>':'<p class="msg">Aún no has dado este examen.</p>');
   return h}
 
+
+/* ===================== v33: Echo (mascota), reproductor propio y Audios locales ===================== */
+function SF_MARK(s,talk){
+  return '<svg class="sfmark echo'+(talk?' talk':'')+'" width="'+s+'" height="'+s+'" viewBox="0 0 512 512" aria-hidden="true"><defs>'
+  +'<linearGradient id="eBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset=".55" stop-color="#4c1d95"/><stop offset="1" stop-color="#0e7490"/></linearGradient>'
+  +'<radialGradient id="eGl" cx=".72" cy=".38" r=".55"><stop offset="0" stop-color="#22d3ee" stop-opacity=".5"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>'
+  +'<linearGradient id="eHd" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#d8b4fe"/><stop offset=".45" stop-color="#a78bfa"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>'
+  +'<linearGradient id="eWg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d28d9"/><stop offset="1" stop-color="#3b0764"/></linearGradient>'
+  +'<linearGradient id="eBk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fef08a"/><stop offset=".5" stop-color="#fbbf24"/><stop offset="1" stop-color="#f97316"/></linearGradient>'
+  +'<linearGradient id="eCr" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ec4899"/><stop offset="1" stop-color="#fb923c"/></linearGradient></defs>'
+  +'<rect width="512" height="512" rx="120" fill="url(#eBg)"/><rect width="512" height="512" rx="120" fill="url(#eGl)"/><g transform="translate(-14 6)"><g class="crest">'
+  +'<path d="M202 140 C184 94 202 58 246 42 C234 80 242 110 256 132 Z" fill="url(#eCr)"/><path d="M176 162 C140 122 142 86 172 60 C174 100 188 130 208 148 Z" fill="#f472b6"/><path d="M236 130 C246 90 274 68 310 66 C288 94 282 116 284 134 Z" fill="#fbbf24"/></g>'
+  +'<path d="M140 476 C112 390 104 304 132 232 C156 168 206 130 266 128 C334 126 380 172 376 238 C372 290 338 322 306 340 C304 386 314 436 330 476 Z" fill="url(#eHd)"/>'
+  +'<path d="M140 476 C128 420 132 370 160 336 C190 300 236 300 260 330 C282 360 284 420 276 476 Z" fill="url(#eWg)"/>'
+  +'<path d="M176 372 q30 -14 62 0 M170 404 q36 -16 74 0 M168 438 q40 -16 80 0" stroke="#a78bfa" stroke-width="7" fill="none" stroke-linecap="round" opacity=".55"/>'
+  +'<ellipse cx="300" cy="204" rx="48" ry="42" fill="#fff"/><path d="M266 240 q12 7 24 2 M272 256 q12 7 22 2 M282 271 q10 5 18 1" stroke="#c4b5fd" stroke-width="6" fill="none" stroke-linecap="round"/>'
+  +'<g class="eye"><circle cx="306" cy="200" r="18" fill="#0f172a"/><circle cx="313" cy="193" r="6.5" fill="#fff"/><circle cx="300" cy="208" r="2.5" fill="#fff" opacity=".7"/></g>'
+  +'<path class="jaw" d="M346 268 C372 268 392 280 390 300 C384 318 356 318 338 300 Z" fill="#1e1b4b"/>'
+  +'<path d="M330 196 C366 170 432 176 446 236 C452 266 444 296 424 312 C414 320 402 312 406 298 C412 276 404 256 380 250 C362 246 346 252 334 258 C322 236 320 212 330 196 Z" fill="url(#eBk)"/>'
+  +'<path d="M352 214 C380 204 410 212 424 236" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".55"/></g>'
+  +'<path class="w1" d="M452 222 Q474 256 452 290" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" opacity=".95"/><path class="w2" d="M476 200 Q506 256 476 312" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" opacity=".5"/></svg>'}
+try{const h=$('hlogo');if(h)h.innerHTML=SF_MARK(34);document.querySelectorAll('#splash .sp-mark').forEach(e=>e.innerHTML=SF_MARK(140,true))}catch(e){}
+
+/* ---------- reproductor propio: botón central, pantalla negra y barra completa ---------- */
+const SFP_I={play:'<svg viewBox="0 0 24 24" width="100%" height="100%"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg>',pause:'<svg viewBox="0 0 24 24" width="100%" height="100%"><rect x="6" y="4.5" width="4.2" height="15" rx="1.4" fill="currentColor"/><rect x="13.8" y="4.5" width="4.2" height="15" rx="1.4" fill="currentColor"/></svg>'};
+function sfpAttach(m,host,opt){if(!m||!host||m._sfp)return;m._sfp=1;opt=opt||{};m.controls=false;m.removeAttribute('controls');
+  const ov=document.createElement('div');ov.className='sfp-ov empty';
+  ov.innerHTML='<div class="sfp-vis"><div class="sfp-mk">'+SF_MARK(76)+'</div><div class="sfp-eq">'+'<i></i>'.repeat(11)+'</div><small class="sfp-nm"></small></div><button class="sfp-big" aria-label="Reproducir">'+SFP_I.play+'</button>'
+   +'<div class="sfp-bar"><button data-a="b" title="Atrás 5 s">↺5</button><button data-a="p" class="sfp-pp" title="Reproducir / pausa">'+SFP_I.play+'</button><button data-a="f" title="Adelante 5 s">5↻</button><span class="sfp-t">0:00</span><input type="range" class="sfp-seek" min="0" max="1000" value="0" aria-label="Posición"><span class="sfp-d">0:00</span><button data-a="r" class="sfp-rate" title="Velocidad">1x</button>'+(opt.fs===false?'':'<button data-a="fs" title="Pantalla completa">⛶</button>')+'</div>';
+  host.appendChild(ov);const $q=s=>ov.querySelector(s),big=$q('.sfp-big'),pp=$q('.sfp-pp'),seek=$q('.sfp-seek'),tt=$q('.sfp-t'),dd=$q('.sfp-d'),rt=$q('.sfp-rate');let drag=false,hideT=null;
+  const tog=()=>{if(!m.currentSrc){toast('Primero elige un audio o video');return}if(m.paused)m.play().catch(()=>{});else m.pause()};
+  big.onclick=e=>{e.stopPropagation();tog()};ov.addEventListener('click',e=>{if(e.target===ov||e.target.closest('.sfp-vis'))tog()});
+  ov.querySelector('.sfp-bar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;e.stopPropagation();const a=b.dataset.a;
+    if(a==='p')tog();else if(a==='b')m.currentTime=Math.max(0,m.currentTime-5);else if(a==='f')m.currentTime=Math.min(m.duration||1e9,m.currentTime+5);
+    else if(a==='r'){const R=[0.75,0.9,1,1.15,1.25],i=(R.indexOf(m.playbackRate)+1)%R.length;m.preservesPitch=true;m.playbackRate=R[i];const s=$('l-speed');if(s&&m.id==='l-media')s.value=String(R[i])}
+    else if(a==='fs'){const el=opt.fsEl||host;try{document.fullscreenElement?document.exitFullscreen():(el.requestFullscreen||el.webkitRequestFullscreen).call(el)}catch(x){}}});
+  seek.oninput=()=>{drag=true;if(isFinite(m.duration))tt.textContent=fmt(seek.value/1000*m.duration)};seek.onchange=()=>{if(isFinite(m.duration))m.currentTime=seek.value/1000*m.duration;drag=false};
+  const upd=()=>{const pl=!m.paused&&!m.ended;ov.classList.toggle('playing',pl);big.innerHTML=pl?SFP_I.pause:SFP_I.play;pp.innerHTML=big.innerHTML;
+    const d=m.duration;if(!drag){tt.textContent=fmt(m.currentTime||0);if(isFinite(d)&&d>0)seek.value=Math.round(m.currentTime/d*1000)}dd.textContent=isFinite(d)&&d>0?fmt(d):'0:00';rt.textContent=(m.playbackRate||1)+'x';
+    ov.classList.toggle('empty',!m.currentSrc);ov.classList.toggle('audio',!m.videoWidth);if(opt.hideHost)host.classList.toggle('aud',!m.videoWidth);if(pl){clearTimeout(hideT);hideT=setTimeout(()=>ov.classList.add('idle'),2200)}else ov.classList.remove('idle')};
+  ['play','pause','timeupdate','loadedmetadata','emptied','ratechange','ended','loadeddata'].forEach(ev=>m.addEventListener(ev,upd));
+  ov.addEventListener('mousemove',()=>{ov.classList.remove('idle');if(!m.paused){clearTimeout(hideT);hideT=setTimeout(()=>ov.classList.add('idle'),2200)}});
+  const vis=()=>{const h=m.classList.contains('hide');ov.style.display=h?'none':'';if(opt.hideHost)host.style.display=h?'none':''};new MutationObserver(vis).observe(m,{attributes:true,attributeFilter:['class']});vis();
+  m._sfpName=n=>{const e=$q('.sfp-nm');if(e)e.textContent=n||''};upd()}
+
+/* ---------- Audios locales: menús agrupados y todo automático ---------- */
+const AL_FMT=[['dialogue','👥','Diálogo','2 personas'],['trio','🗣️','Conversación','3 personas'],['interview','🎤','Entrevista','Presentador e invitado'],['news','📻','Noticia / radio','1 presentador'],['story','📖','Historia','Relato personal'],['monologue','🎙️','Charla / podcast','1 persona']];
+const AL_TOP=['viajes','trabajo','tecnología','salud','cine y series','deportes','comida','medio ambiente','dinero','ciencia'];
+const AL_FMT_EN={dialogue:'a DIALOGUE between 2 speakers (one female, one male) with natural turn-taking',trio:'a CONVERSATION between 3 speakers (A, B and C; mix of genders) with natural turn-taking, interruptions and agreement/disagreement',interview:'an INTERVIEW between a host (A) and a guest (B), with real questions and detailed answers',news:'a RADIO NEWS report or announcement by 1 presenter, clear and informative',story:'a personal STORY or anecdote told by 1 speaker, with a beginning, a problem and an ending',monologue:'a MONOLOGUE by 1 speaker (podcast, talk, voicemail or announcement)'};
+function alAi(on){const p=$('al-ai');if(!p)return;const show=on!=null?on:p.classList.contains('hide');p.classList.toggle('hide',!show);if(show)alAiRender();$('al-aibtn').classList.toggle('on',show)}
+function alAiRender(){const f=S.lfmt||'dialogue';$('al-fmts').innerHTML=AL_FMT.map(x=>'<button class="al-fmt'+(f===x[0]?' on':'')+'" onclick="S.lfmt=\''+x[0]+'\';save();alAiRender()"><span>'+x[1]+'</span><b>'+x[2]+'</b><small>'+x[3]+'</small></button>').join('');
+  $('al-tops').innerHTML=AL_TOP.map(t=>'<button class="qchip" onclick="$(\'l-topic\').value=\''+t+'\';S.ltopic=\''+t+'\';save()">'+t+'</button>').join('');$('al-ailv').textContent=S.level;
+  $('al-ainq').textContent=(Math.max(1,Math.min(10,+S.exn||5)))+' preguntas · '+(QTYPE_L[S.extype]||'Opción múltiple')}
+function alMenu(e){if(e)e.stopPropagation();$('al-menu').classList.toggle('hide')}
+document.addEventListener('click',e=>{const m=$('al-menu');if(m&&!m.classList.contains('hide')&&!e.target.closest('.al-more'))m.classList.add('hide');const c=$('al-cfg');if(c&&!c.classList.contains('hide')&&!e.target.closest('.al-qh')&&!e.target.closest('#al-cfg'))c.classList.add('hide')});
+function alCfg(e){if(e)e.stopPropagation();$('al-cfg').classList.toggle('hide')}
+function alCfgLbl(){const b=$('al-qcfg');if(b)b.innerHTML='⚙ '+(Math.max(1,Math.min(10,+S.exn||5)))+' · '+esc((QTYPE_L[S.extype]||'Opción múltiple').split(' /')[0])+' · '+S.level}
+let alAutoBusy=false;
+async function alAutoRun(){if(alAutoBusy||!S.ex||!S.ex.name||S.ex.ai)return;if(!hasG()){exMsg('Audio listo. Para transcribirlo y crear preguntas automáticamente se necesita la IA (Gemini).');return}
+  alAutoBusy=true;try{let a=exArr();if(!a&&exFile){exMsg('🤖 Transcribiendo automáticamente…');a=await exTranscribe()}if(a&&!(S.ex.qs&&S.ex.qs.length)){exMsg('✨ Creando las preguntas…');await exGen()}}catch(e){}alAutoBusy=false}
+function alSaveBtn(){exSave();toast('💾 Guardado en tus audios guardados');updExN()}
+
+try{sfpAttach($('l-media'),$('l-player'),{hideHost:true});const lv=$('locvid');if(lv)sfpAttach(lv,lv.parentNode)}catch(e){console.warn(e)}
 </script>
 </body>
 </html>
