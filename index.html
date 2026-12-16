@@ -1375,7 +1375,7 @@ body.lwbody{overflow:hidden}
 #learn.lwon .lw-tile{border:1.5px solid #d1d5db;background:#fff;color:#111;border-radius:10px;padding:7px 13px;font:inherit;font-weight:700;font-size:15.5px;cursor:pointer}#learn.lwon .lw-tile.on{background:#111;color:#fff;border-color:#111}
 .lw-prow{display:flex;gap:8px;margin-top:10px}.lw-prow .lw-btn.go{margin-left:0}
 @media(max-width:760px){.lw-how{grid-template-columns:1fr}}
-/* ===== v44.2: clase en azul oscuro apagado (sobrescribe el blanco) ===== */
+/* ===== v44.3: clase en azul oscuro apagado (sobrescribe el blanco) ===== */
 #learn.lwon{background:#1d2739;color:#e3e9f3;color-scheme:dark}
 .lw{background:#1d2739;color:#e3e9f3}
 .lw-top,.lw-agenda td,.lw-tab td,.lw-foot,#learn.lwon .lx-top{border-color:#2d3b53}
@@ -1429,7 +1429,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.2</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.3</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1550,7 +1550,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.2</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.3</span></div>
  </div>
 </section>
 
@@ -5385,10 +5385,10 @@ updHdr();renderFavs();
 
 const GRAM=[
 {id:'pron',lv:'A1',ic:'👤',t:'Pronombres y posesivos',f:'I · me · my · mine',why:'Cuatro familias para hablar de personas y de quién es cada cosa.',
-c:[['Sujeto: hace la acción','I · you · he · she · it · we · they  + verbo',[['She is a hero.','Ella es una heroína.'],['They are watching a film.','Ellos están viendo una película.']],'Van ANTES del verbo. En inglés nunca se omite el sujeto.'],
-['Objeto: recibe la acción','me · you · him · her · it · us · them',[['Give me your jacket.','Dame tu chaqueta.'],['I\'ll wait for you at the park.','Te esperaré en el parque.']],'Van DESPUÉS del verbo o de una preposición (with, to, for, about).'],
-['Adjetivo posesivo + cosa','my · your · his · her · its · our · their  + sustantivo',[['My car is red.','Mi carro es rojo.'],['I don\'t have her number.','No tengo su número (de ella).']],'Siempre llevan un sustantivo a la derecha.'],
-['Pronombre posesivo (solo)','mine · yours · his · hers · ours · theirs',[['The car is mine.','El carro es mío.'],['It\'s not my fault, it\'s hers.','No es mi culpa, es de ella.']],'Reemplazan a la cosa para no repetirla. Casi todos = posesivo + s (mine es el único distinto).']],
+c:[['Sujeto: hace la acción','I · you · he · she · it · we · they  + verbo',[['She is a hero.','Ella es una heroína.'],['They are watching a film.','Ellos están viendo una película.']],'Van ANTES del verbo. En inglés nunca se omite el sujeto.',null,{p:[['b',"Nosotros somos felices.","We are happy."],['b',"Él es mi amigo.","He is my friend."],['c',"___ are happy. (nosotros)",["We","Us","Our"],0],['m',"They are watching TV.",["Ellos están viendo tele.","Ella mira tele.","Nosotros vemos tele."],0]],lead:"Antes del verbo va el sujeto. Aquí practicas quién hace la acción."}],
+['Objeto: recibe la acción','me · you · him · her · it · us · them',[['Give me your jacket.','Dame tu chaqueta.'],['I\'ll wait for you at the park.','Te esperaré en el parque.']],'Van DESPUÉS del verbo o de una preposición (with, to, for, about).',null,{p:[['b',"Ayúdame, por favor.","Help me, please."],['b',"Te quiero.","I love you."],['c',"Please call ___ later. (nosotros)",["us","we","our"],0],['c',"I see ___ at school. (ellos)",["them","they","their"],0],['m',"She loves him.",["Ella lo ama.","Él la ama.","Ellos la aman."],0]],lead:"Después del verbo va el pronombre objeto: me, you, him, her, us, them."}],
+['Adjetivo posesivo + cosa','my · your · his · her · its · our · their  + sustantivo',[['My car is red.','Mi carro es rojo.'],['I don\'t have her number.','No tengo su número (de ella).']],'Siempre llevan un sustantivo a la derecha.',null,{p:[['b',"Nuestro coche es rojo.","Our car is red."],['b',"Tus amigos están aquí.","Your friends are here."],['c',"This is ___ phone. (mi)",["my","me","mine"],0],['c',"The dog is eating ___ food. (su, de él)",["his","he","him"],0],['m',"Our teacher is here.",["Nuestro profesor está aquí.","Nosotros somos profesores.","Su profesor está allí."],0]],lead:"Posesivo + sustantivo: my car, your friends. Nunca va solo."}],
+['Pronombre posesivo (solo)','mine · yours · his · hers · ours · theirs',[['The car is mine.','El carro es mío.'],['It\'s not my fault, it\'s hers.','No es mi culpa, es de ella.']],'Reemplazan a la cosa para no repetirla. Casi todos = posesivo + s (mine es el único distinto).',null,{p:[['b',"El carro es mío.","The car is mine."],['b',"El libro es tuyo.","The book is yours."],['c',"This pen is ___. (de ella)",["hers","her","she"],0],['c',"Those seats are ___. (nuestros)",["ours","our","we"],0],['m',"The phone is theirs.",["El teléfono es de ellos.","El teléfono es mío.","El teléfono es nuestro."],0]],lead:"Sin sustantivo detrás usas mine, yours, hers, ours, theirs."}]],
 e:[['Is very cold.','It is very cold.','El inglés siempre necesita sujeto: It is…'],['I love she.','I love her.','Después del verbo va el pronombre objeto.'],['The book is my.','The book is mine.','Sin sustantivo detrás usamos mine, yours, hers…']],
 k:['Truco: si puedes poner una cosa después → my/your/her… Si va solo al final → mine/yours/hers…','“Her” sirve para dos cosas: objeto (I see her) y posesivo (her car).'],
 q:[['mc','___ is my best friend.',['He','Him','His'],0,'Hace la acción → pronombre sujeto.'],
@@ -7094,8 +7094,8 @@ q:[["mc","“Worked” ends with the sound ___.",["/t/","/d/","/ɪd/"],0,"Despu�
 
 GRAM.push(
 {id:"alph",lv:"A1",ic:"🔤",t:"El alfabeto y deletrear",f:"A /eɪ/ · E /iː/ · I /aɪ/ · How do you spell…?",why:"Deletrear tu nombre, tu correo y entender códigos.",
-c:[["Las letras difíciles","A /eɪ/ · E /iː/ · I /aɪ/ · G /dʒiː/ · J /dʒeɪ/ · Y /waɪ/",[["My name is Eva: E-V-A.","Me llamo Eva: E-V-A."],["G as in Germany, J as in Japan.","G de Alemania, J de Japón."],["Is that Y or I?","¿Es Y o I?"]],"La E se dice “i” y la I se dice “ai”: ¡al revés que en español!"],
-["Deletrear","How do you spell…? · double · at · dot",[["How do you spell your surname?","¿Cómo se escribe tu apellido?"],["It's double L: Wells.","Es doble L: Wells."],["ana dot ruiz at gmail dot com","ana.ruiz@gmail.com"]],"@ = at · . = dot · _ = underscore · - = dash."]],
+c:[["Las letras difíciles","A /eɪ/ · E /iː/ · I /aɪ/ · G /dʒiː/ · J /dʒeɪ/ · Y /waɪ/",[["My name is Eva: E-V-A.","Me llamo Eva: E-V-A."],["G as in Germany, J as in Japan.","G de Alemania, J de Japón."],["Is that Y or I?","¿Es Y o I?"]],"La E se dice “i” y la I se dice “ai”: ¡al revés que en español!",null,{p:[['b',"Me llamo Eva: E-V-A.","My name is Eva: E-V-A."],['b',"Es doble L: Wells.","It is double L: Wells."],['c',"Is that Y ___ I?",["or","and","is"],0],['m',"G as in Germany.",["G de Alemania.","J de Japón.","Ge de germen."],0]],lead:"Las letras que se pronuncian distinto de lo que parecen: A, E, I, G, J, Y."}],
+["Deletrear","How do you spell…? · double · at · dot",[["How do you spell your surname?","¿Cómo se escribe tu apellido?"],["It's double L: Wells.","Es doble L: Wells."],["ana dot ruiz at gmail dot com","ana.ruiz@gmail.com"]],"@ = at · . = dot · _ = underscore · - = dash.",null,{p:[['b',"¿Cómo se escribe tu nombre?","How do you spell your name?"],['c',"It is ana ___ gmail dot com.",["at","dot","double"],0],['m',"double",["doble","arroba","punto"],0]],lead:"Al dictar un correo: @ se dice at y el punto se dice dot."}]],
 e:[["My email is ana arroba gmail…","My email is ana at gmail dot com.","@ = at."],["How do you write your name? (deletrear)","How do you spell your name?","Deletrear = spell."]],
 k:["Practica deletreando tu nombre completo y tu correo en voz alta."],
 r:[["📞 Llamada","Could you spell that for me, please?","¿Me lo podría deletrear, por favor?"],["🏨 Hotel","My booking reference is K-7-Q-2.","Mi código de reserva es K-7-Q-2."],["📧 Formulario","It's info underscore shop at yahoo dot com.","Es info_shop@yahoo.com."]],
@@ -7108,8 +7108,8 @@ q:[["mc","How do you ___ your name?",["write","spell","say"],1,"Deletrear = spel
 ["ord","How do you spell your surname","¿Cómo se escribe tu apellido?"],
 ["fix","How do you write your name letter by letter?","write","spell","Deletrear = spell."]]},
 {id:"num",lv:"A1",ic:"💲",t:"Números, precios y cantidades",f:"thirteen vs thirty · $4.99 · a hundred and five",why:"Comprar, pagar, dar teléfonos y entender precios.",
-c:[["Números clave","13 thirteen · 30 thirty · 100 a hundred · 1,000 a thousand",[["fifteen (15) – fifty (50)","quince – cincuenta"],["one hundred and twenty (120)","ciento veinte"],["two thousand twenty-six (2026)","dos mil veintiséis"]],"-teen: acento al final (fifTEEN). -ty: acento al inicio (FIFty)."],
-["Precios y teléfonos","$4.99 = four ninety-nine · 0 = “oh” en teléfonos",[["It's twelve fifty.","Son doce cincuenta."],["My number is nine-eight-seven, oh-four…","Mi número es 987, 04…"],["That's thirty soles, please.","Son treinta soles, por favor."]],""]],
+c:[["Números clave","13 thirteen · 30 thirty · 100 a hundred · 1,000 a thousand",[["fifteen (15) – fifty (50)","quince – cincuenta"],["one hundred and twenty (120)","ciento veinte"],["two thousand twenty-six (2026)","dos mil veintiséis"]],"-teen: acento al final (fifTEEN). -ty: acento al inicio (FIFty).",null,{p:[['b',"Tengo treinta años.","I am thirty."],['c',"I have ___ dollars. (quince)",["fifteen","fifty","fifty-five"],0],['m',"one hundred",["cien","mil","cincuenta"],0]],lead:"Con -teen el acento cae al final (fifTEEN); con -ty cae al inicio (FIFty)."}],
+["Precios y teléfonos","$4.99 = four ninety-nine · 0 = “oh” en teléfonos",[["It's twelve fifty.","Son doce cincuenta."],["My number is nine-eight-seven, oh-four…","Mi número es 987, 04…"],["That's thirty soles, please.","Son treinta soles, por favor."]],"",null,{p:[['b',"Son cuatro con noventa y nueve.","It is four ninety-nine."],['c',"It costs ___ dollars. (dos)",["two","to","too"],0],['m',"oh-four (en teléfonos)",["cero cuatro","cuatro cero","cuarenta"],0]]}]],
 e:[["One hundred twenty","One hundred and twenty","En británico va and."],["Twenty dollar","Twenty dollars","Plural."]],
 k:["Si dudas entre 15 y 50, pregunta: Is that one-five or five-zero?"],
 r:[["🛒 Caja","That comes to nineteen ninety-five.","Son diecinueve noventa y cinco."],["📱 Teléfono","Can you repeat the last three numbers?","¿Puede repetir los últimos tres números?"],["🏠 Dirección","I live at 340 Pine Street.","Vivo en el 340 de la calle Pine."]],
