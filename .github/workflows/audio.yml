@@ -6,11 +6,13 @@ on:
     paths: ['tools/tlaudio.py', '.github/workflows/audio.yml']
 permissions:
   contents: write
-concurrency: audio-idiomas
+concurrency:
+  group: audio-idiomas
+  cancel-in-progress: true
 jobs:
   gen:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     strategy:
       fail-fast: false
       matrix:
@@ -35,7 +37,7 @@ jobs:
           B=https://huggingface.co/rhasspy/piper-voices/resolve/main
           curl -fsSL -o v.onnx "$B/$P.onnx"
           curl -fsSL -o v.onnx.json "$B/$P.onnx.json"
-      - run: python tools/tlaudio.py ${{ matrix.lang }} v.onnx 8000
+      - run: python tools/tlaudio.py ${{ matrix.lang }} v.onnx 21000
       - uses: actions/upload-artifact@v4
         with:
           name: audio-${{ matrix.lang }}

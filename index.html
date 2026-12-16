@@ -1272,7 +1272,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v40.1</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v40.2</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1393,7 +1393,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v40.1</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v40.2</span></div>
  </div>
 </section>
 
@@ -2865,6 +2865,7 @@ function parseLoose(t){
   return JSON.parse(t.slice(a,b+1));
 }
 let _gn;
+let LASTTAP=0;addEventListener('pointerdown',()=>{LASTTAP=Date.now()},true);const GQ={until:0};
 function gemNote(t){const e=$('gembar');if(!e)return;if(!t){e.classList.add('hide');return}e.textContent=t;e.classList.remove('hide')}
 /* Petición a Gemini con hasta 2 reintentos (1.5 s y 3 s) si hay saturación temporal (503 / 429 / "high demand") */
 async function gemRequest(model,bodyObj,ms,quiet){
@@ -2876,6 +2877,7 @@ async function gemRequest(model,bodyObj,ms,quiet){
   }
   const body=JSON.stringify(bodyObj);
   const url='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent';
+  if(GQ.until>Date.now()){const e=new Error('La IA de Gemini no tiene cuota disponible ahora. Se renueva cada día (3:00 a. m. en Lima).');e.quota=true;throw e}
   const hd={'content-type':'application/json'},waits=[1500,3000];if(S.gkey)hd['x-goog-api-key']=S.gkey;
   try{
     for(let n=0;;n++){
@@ -2889,8 +2891,9 @@ async function gemRequest(model,bodyObj,ms,quiet){
       let j=null;try{j=await r.json()}catch(e){}
       const er=j&&j.error,code=r.status||(er&&er.code);
       const busy=code===503||code===429||(er&&(er.code===503||er.code===429||/high demand|overloaded/i.test(er.message||'')));
+      const qm=String((er&&er.message)||'');if(code===429&&/quota|exhaust|per ?day|limit/i.test(qm)){GQ.until=Date.now()+(/day/i.test(qm)?30*60e3:60e3);const e=new Error('La IA de Gemini no tiene cuota disponible ahora. Se renueva cada día (3:00 a. m. en Lima).');e.quota=true;throw e}
       if(busy&&n<waits.length){
-        if(!quiet)gemNote('⏳ Cargando…');
+        if(!quiet&&Date.now()-LASTTAP<5000)gemNote('⏳ La IA está ocupada, reintentando…');
         await sleep(waits[n]);continue;
       }
       if(!j&&viaW&&(r.status===403||r.status===400))throw new Error('La conexión directa con Gemini falló y tu Worker rechazó la petición (HTTP '+r.status+'). Vuelve a desplegar el código del Worker que está en ⚙ (incluye Gemini y tu dominio) o revisa tu conexión.');
@@ -8797,8 +8800,8 @@ async function libBatch(){if(LIB.run){LIB.run=false;LIB.msg='Pausando…';libRen
   LEVELS.filter(l=>tlLvOk(l,c)).forEach(lv=>SYL[lv].forEach((s,u)=>{if(c==='en'&&u<12&&COURSE[lv]&&COURSE[lv][u])return;if(((S.gvoc||{})[c]||{})[lv+':'+u])return;jobs.push(['Vocabulario '+lv,s[2],()=>libVocab(lv,u)])}));
   if(c!=='en')LEVELS.filter(l=>tlLvOk(l,c)).forEach(lv=>{for(let i=(((S.gexl||{})[c]||{})[lv]||[]).length;i<3;i++)jobs.push(['Examen '+lv,'lectura, audio y ejercicios',()=>tlExamPack(lv)])});
   LIB.tot=jobs.length;libRender();
-  for(const [k,n,f] of jobs){if(!LIB.run||TL()!==c)break;LIB.msg=k+' · '+n;libRender();try{await f()}catch(e){LIB.err++}LIB.done++;if(LIB.done%10===0)await libPublish(c,true);await sleep(500)}
-  LIB.run=false;LIB.msg=LIB.done>=LIB.tot?'✓ Biblioteca completa':'En pausa: continúa cuando quieras';const ok=await libPublish(c,true);libRender();toast('📦 '+LIB.done+' elementos creados'+(ok?' y publicados para todos':''))}
+  let noQ=false;for(const [k,n,f] of jobs){if(!LIB.run||TL()!==c)break;LIB.msg=k+' · '+n;libRender();try{await f()}catch(e){if(e&&(e.quota||/cuota|quota/i.test(e.message||''))){noQ=true;break}LIB.err++}LIB.done++;if(LIB.done%10===0)await libPublish(c,true);await sleep(500)}
+  LIB.run=false;LIB.msg=noQ?'⏸ Se acabó la cuota de Gemini por hoy: lo hecho queda guardado. Vuelve a pulsar «Generar» después de las 3:00 a. m.':LIB.done>=LIB.tot?'✓ Biblioteca completa':'En pausa: continúa cuando quieras';const ok=await libPublish(c,true);libRender();toast('📦 '+LIB.done+' elementos creados'+(ok?' y publicados para todos':''))}
 function libRender(){const el=$('s-libx');if(!el)return;const c=TL(),s=libStats(c),bar=(a,b)=>'<div class="lib-bar"><i style="width:'+(b?Math.round(a/b*100):100)+'%"></i></div><small>'+(b?a+' / '+b:'incluido')+'</small>';
   el.innerHTML='<div class="lib-head">'+tlFlag(c,16)+' <b>'+TLS[c].n+'</b><span class="msg"> · hasta '+TL_MAX[c]+'</span></div><div class="lib-grid"><div><b>📘 Clases</b>'+bar(...s.cls)+'</div><div><b>✍️ Práctica extra</b>'+bar(...s.ext)+'</div><div><b>📗 Vocabulario</b>'+bar(...s.voc)+'</div><div><b>🎯 Exámenes</b>'+bar(...s.exm)+'</div></div>'
    +(LIB.tot?'<div class="lib-run"><div class="lib-bar big"><i style="width:'+Math.round(LIB.done/Math.max(1,LIB.tot)*100)+'%"></i></div><small>'+LIB.done+' / '+LIB.tot+' · '+esc(LIB.msg)+(LIB.err?' · '+LIB.err+' reintentos pendientes':'')+'</small></div>':'')

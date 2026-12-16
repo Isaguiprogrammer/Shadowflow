@@ -32,7 +32,12 @@ def main():
     def mp3(a):
         e = lameenc.Encoder(); e.set_bit_rate(24); e.set_in_sample_rate(SR); e.set_channels(1); e.set_quality(2)
         return e.encode(a.tobytes()) + e.flush()
-    ws = words(code, n); packs = [dict() for _ in range(NB)]; t = time.time(); ok = 0
+    ws = words(code, n)
+    EL = {'fr': ["l'", "d'", "j'", "n'", "qu'", "c'", "s'", "m'", "t'"], 'it': ["l'", "d'", "un'", "all'", "dell'", "nell'", "dall'", "sull'"]}
+    if code in EL:
+        base = [w for w in ws[:2500] if re.match(r"^[aeiouhàâéèêëîïôûùüœy]", w) and "'" not in w][:1500]
+        have = set(ws); ws += [p + w for w in base for p in EL[code] if p + w not in have]
+    packs = [dict() for _ in range(NB)]; t = time.time(); ok = 0
     for i, w in enumerate(ws):
         try:
             b = mp3(synth(w))
