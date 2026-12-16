@@ -49,7 +49,7 @@ CLS = {
   ["mc", "___ conclusion, le télétravail est utile.", ["En", "À", "De"], 0, "En conclusion."],
   ["gap", "Il fait gagner du temps ; de ___, il réduit le stress.", ["plus"], "De plus."],
   ["gap", "___ revanche, il isole les employés.", ["En"], "En revanche."],
-  ["fix", "Je pense que c'est génial !", "génial", "positif", "Registro formal."],
+  ["fix", "Salut, je vous écris pour postuler.", "Salut,", "Madame, Monsieur,", "Registro formal."],
   ["fix", "Alors, d'abord, il réduit le stress.", "Alors,", "—", "Conector formal."],
   ["ord", "De nos jours le télétravail se développe", "Hoy en día el teletrabajo se desarrolla."],
   ["ord", "En conclusion un équilibre est nécessaire", "En conclusión, es necesario un equilibrio."]
@@ -106,7 +106,7 @@ CLS = {
   ["gap", "Madame, ___ , je vous écris au sujet de…", ["Monsieur"], "Madame, Monsieur."],
   ["gap", "Je ___ sais pas. (formal: ne)", ["ne"], "Ne… pas."],
   ["fix", "Salut Monsieur le directeur.", "Salut", "Bonjour", "Formal."],
-  ["fix", "Je sais pas (carta formal).", "sais pas", "ne sais pas", "Formal."],
+  ["fix", "Je sais pas répondre, Madame.", "sais pas", "ne sais pas", "Formal."],
   ["ord", "Madame Monsieur je vous écris au sujet de votre offre", "Señores, les escribo acerca de su oferta."],
   ["ord", "Salut tu viens ce soir", "Hola, ¿vienes esta noche?"]
  ]
@@ -133,8 +133,8 @@ CLS = {
   ["mc", "En Quebec, « magasiner » = ___.", ["ir de compras", "almacenar", "revisar"], 0, "Faire les courses."],
   ["gap", "En Bélgica, 90 = ___.", ["nonante"], "Nonante."],
   ["gap", "Un petit magasin en Quebec: un ___.", ["dépanneur"], "Dépanneur."],
-  ["fix", "En Suiza: soixante-dix francs.", "soixante-dix", "septante", "Suiza."],
-  ["fix", "En Quebec: je prends ma voiture (coloquial).", "voiture", "char", "Quebec."],
+  ["fix", "Ça coûte soixante-dix francs à Genève.", "soixante-dix", "septante", "Suiza."],
+  ["fix", "Je prends ma voiture à Montréal.", "voiture", "char", "Quebec."],
   ["ord", "On va magasiner ce week-end", "Vamos de compras este fin de semana."],
   ["ord", "Ça coûte septante francs", "Cuesta setenta francos."]
  ]

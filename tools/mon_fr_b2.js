@@ -1,0 +1,1 @@
+MON.fr=MON.fr||{};MON.fr.B2=[['fr_g32','fr_cond3','fr_hypo','fr_futant'],['fr_g33','fr_g34','fr_g35','fr_g36'],['fr_subjp','fr_g37','fr_pron3','fr_mise'],['fr_g38','fr_nomin','fr_concess','fr_neg2'],['fr_g39','fr_g40','fr_discind2','fr_vprep'],['fr_g41','fr_inv','fr_acc2','fr_comp2']];
