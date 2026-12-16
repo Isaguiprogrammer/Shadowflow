@@ -158,8 +158,8 @@ function lxMexStart(lv,m){const cs=monCls(lv,m);if(!cs.length)return toast('Este
   LX={kind:'mex',lv,m,blocks:B2,b:0,a:{},res:null,plays:0};lxRender();window.scrollTo({top:0})}
 function mexPts(B){const W={rd:15,ls:15,g1:20,g2:20,voc:20,fix:15,ord:10};let tot=B.reduce((a,b)=>a+W[b.k],0);
   B.forEach(b=>{b.pts=Math.round(W[b.k]*100/tot)});let s=B.reduce((a,b)=>a+b.pts,0);B[1].pts+=100-s;B.forEach(b=>{b.each=b.pts/b.items.length})}
-function mexVoc(lv,m){const U=cUnits(lv);let words=[];monVoc(lv,m).forEach(u=>{const it=(U[u]&&U[u].items)||((COURSE[lv]||[])[u]||[]).map(([w,es])=>({w,es}));words.push(...it.filter(x=>x.w&&x.es))});
-  if(words.length<10){(COURSE[lv]||[]).forEach(a=>(a||[]).forEach(([w,es])=>words.push({w,es})))}
+function mexVoc(lv,m){const U=cUnits(lv),G=(TL()!=='en'&&S.gvoc&&S.gvoc[TL()])||null;let words=[];monVoc(lv,m).forEach(u=>{const it=G?(((G[lv+':'+u]||{}).items)||(U[u]&&U[u].items)||[]):((U[u]&&U[u].items)||((COURSE[lv]||[])[u]||[]).map(([w,es])=>({w,es})));words.push(...it.filter(x=>x.w&&x.es))});
+  if(words.length<10){if(G){Object.keys(G).filter(k=>k.indexOf(lv+':')===0).forEach(k=>((G[k]||{}).items||[]).forEach(x=>{if(x.w&&x.es)words.push({w:x.w,es:x.es})}))}else(COURSE[lv]||[]).forEach(a=>(a||[]).forEach(([w,es])=>words.push({w,es})))}
   words=words.filter((x,i,a)=>a.findIndex(y=>y.w===x.w)===i);const pick=shuffle(words).slice(0,10);
   return pick.map(x=>{const wr=shuffle(words.filter(y=>y.es!==x.es)).slice(0,2).map(y=>y.es),o=shuffle([x.es].concat(wr));return {ty:'vq',q:['vq','“'+x.w+'” significa…',o,o.indexOf(x.es),x.w+' = '+x.es]}})}
 function mexGo(d){LX.b+=d;mexPaint();$('learn').scrollTop=0}
