@@ -141,7 +141,7 @@ CLS = {
   ["fix", "Não foi fracasso, senão um ajuste.", "senão", "e sim", "E sim."],
   ["fix", "Ficou aquém de expectativas.", "aquém de expectativas", "aquém das expectativas", "Das."],
   ["ord", "Tudo indica que a tendência vai se manter.", "Todo indica que la tendencia se mantendrá."],
-  ["ord", "Admito que há riscos, mas o custo de não agir é maior.", "Admito que hay riesgos, pero el coste de no actuar es mayor."]],
+  ["ord", "Admito que há riscos, mas o custo é maior.", "Admito que hay riesgos, pero el coste es mayor."]],
  [["mc", "Lacuna = ___", ["laguna, vacío", "lago", "lacio"], 0, "Lacuna."],
   ["gap", "Não é possível afirmar ___. (categóricamente)", ["categoricamente"], "Categoricamente."],
   ["mc", "Mérito = ___", ["mérito", "merienda", "meta"], 0, "Mérito."],
