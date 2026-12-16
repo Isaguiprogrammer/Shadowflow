@@ -1429,7 +1429,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.8</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.9</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1550,7 +1550,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.8</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.9</span></div>
  </div>
 </section>
 
@@ -10000,7 +10000,7 @@ stress:[
 };
 if(typeof lwPP==='function'){const _lwPP0=lwPP;lwPP=function(t,i){const key=TL()+':'+t.id+':'+i;const pr=TL()==='en'&&PRAC[t.id]&&PRAC[t.id][i];if(pr&&!(t.c[i][5]&&t.c[i][5].p&&t.c[i][5].p.length)){if(LWPP[key])return LWPP[key];return LWPP[key]=pr.map(x=>x[0]==='b'?{ty:'b',es:x[1],en:x[2]}:x[0]==='c'?{ty:'c',st:x[1],o:x[2],a:x[3]}:{ty:'m',en:x[1],o:x[2],a:x[3]})}return _lwPP0(t,i)}}
 
-/* v44.8: práctica a mano A2 M1-M4 */
+/* v44.7: práctica a mano A2 M1-M4 */
 Object.assign(PRAC,{
 past:[
  [['b','Ayer trabajé hasta tarde.','I worked late yesterday.'],['b','No fuimos a la fiesta.','We didn\'t go to the party.'],['c','She ___ to Cusco last year.',['went','goes','go'],0],['c','They ___ watch the film.',['didn\'t','don\'t','weren\'t'],0]],
@@ -10061,7 +10061,7 @@ weak:[
  [['m','Yes, I can!',['"can" se dice fuerte','"can" se dice débil','"can" no se pronuncia'],0],['m','Where are you from?',['"from" es fuerte al final','"from" es débil al final','"from" desaparece'],0]]]
 });
 
-/* v44.8: práctica a mano A2 M5-M6 y B1 M1-M2 */
+/* v44.9: práctica a mano A2 M5-M6 y B1 M1-M2 */
 Object.assign(PRAC,{
 ppexp:[
  [['b','¿Alguna vez has ido a México?','Have you ever been to Mexico?'],['b','Nunca he comido sushi.','I have never eaten sushi.'],['c','She ___ visited ten countries.',['has','have','is'],0],['c','___ you ever seen snow?',['Have','Has','Did'],0]],
@@ -10121,6 +10121,164 @@ sonei:[
 inton:[
  [['m','Are you ready?',['La voz sube ↗','La voz baja ↘','La voz es plana'],0],['m','Where do you live?',['La voz baja ↘','La voz sube ↗','La voz es plana'],0]],
  [['m','I bought apples, bread and milk.',['Sube en cada elemento y baja en el último','Siempre baja','Siempre es plana'],0],['m','Great. (plano)',['Sin entusiasmo','Con mucha emoción','Es una pregunta'],0]]]
+});
+
+/* v44.9: práctica a mano B1 M3-M6 */
+Object.assign(PRAC,{
+gerinf:[
+ [['b','Evito comer azúcar.','I avoid eating sugar.'],['c','Would you mind ___ the door?',['closing','close','to close'],0],['c','She enjoys ___.',['swimming','to swim','swim'],0]],
+ [['b','Decidieron mudarse a Canadá.','They decided to move to Canada.'],['c','I managed ___ on time.',['to finish','finishing','finish'],0],['c','He refused ___ the contract.',['to sign','signing','sign'],0]],
+ [['b','Dejé de fumar.','I stopped smoking.'],['m','I stopped to smoke.',['Me detuve para fumar.','Dejé de fumar.','Fumé mucho.'],0],['m','I remember locking the door.',['Recuerdo haber cerrado la puerta.','Recuerdo que debo cerrar.','Olvidé cerrar.'],0]]],
+adjing:[
+ [['b','Estoy aburrido.','I am bored.'],['b','Estamos emocionados por el viaje.','We are excited about the trip.'],['c','She was ___ by the news.',['surprised','surprising','surprise'],0],['c','I\'m ___ in history.',['interested','interesting','interest'],0]],
+ [['b','La clase es aburrida.','The class is boring.'],['b','Fue un día agotador.','It was a tiring day.'],['c','What an ___ match!',['exciting','excited','excite'],0],['c','The film was ___.',['interesting','interested','interest'],0]]],
+prepadj:[
+ [['b','Es buena en matemáticas.','She is good at maths.'],['b','Le tengo miedo a las arañas.','I am afraid of spiders.'],['c','He is worried ___ the exam.',['about','of','at'],0],['c','I\'m interested ___ music.',['in','at','of'],0]],
+ [['b','Está casada con un médico.','She is married to a doctor.'],['c','Lima is famous ___ its food.',['for','of','at'],0],['c','I am responsible ___ sales.',['for','of','to'],0],['c','It is different ___ mine.',['from','to of','at'],0]]],
+quant:[
+ [['b','Tengo unos pocos amigos en Londres.','I have a few friends in London.'],['b','Vino poca gente.','Few people came.'],['c','Few people ___ the answer. (casi nadie)',['know','knows','knowing'],0],['m','a few apples',['unas pocas manzanas','ninguna manzana','muchas manzanas'],0]],
+ [['b','¿Me das un poco de azúcar?','Can I have a little sugar?'],['b','Queda poco tiempo.','There is little time left.'],['c','I have ___ money. (casi nada)',['little','a few','few'],0],['c','Add ___ salt.',['a little','a few','many'],0]],
+ [['b','Tenemos tiempo de sobra.','We have plenty of time.'],['b','Casi no queda leche.','There is hardly any milk left.'],['m','hardly any',['casi ninguno','muchísimos','algunos'],0],['c','There are ___ seats. (de sobra)',['plenty of','hardly any','little'],0]]],
+pas1:[
+ [['b','Los datos se analizan a diario.','The data is analyzed daily.'],['c','English ___ spoken here.',['is','are','was'],0],['c','These cars ___ made in Japan.',['are','is','be'],0]],
+ [['b','El contrato fue firmado por el gerente.','The contract was signed by the manager.'],['c','The house ___ built in 1990.',['was','were','is'],0],['c','The letters ___ sent yesterday.',['were','was','are'],0]],
+ [['m','They built this house in 1990.',['This house was built in 1990.','This house built in 1990.','They were built in 1990.'],0],['m','Someone stole my bag.',['My bag was stolen.','My bag stole.','My bag is stealing.'],0]]],
+rel:[
+ [['b','Tengo un hermano que me ayuda a estudiar.','I have a brother who helps me study.'],['c','The book ___ I read was great.',['that','who','whose'],0],['c','The woman ___ lives next door is a doctor.',['who','which','where'],0]],
+ [['b','Conocí a un estudiante cuyos apuntes eran increíbles.','I met a student whose notes were amazing.'],['c','This is the school ___ I study.',['where','whose','who'],0],['c','The man ___ car was stolen called the police.',['whose','who','where'],0]],
+ [['m','This is the game I play on Steam.',['Se puede omitir "that".','Falta un verbo.','Es incorrecto.'],0],['m','The girl I met was kind.',['Se omitió "that".','Falta "who".','Es incorrecto.'],0]]],
+subjq:[
+ [['b','¿A quién llamaste?','Who did you call?'],['b','¿Qué compró ella?','What did she buy?'],['c','Which team ___ you support?',['do','does','did you'],0],['c','What ___ you do last night?',['did','do','does'],0]],
+ [['b','¿Quién te llamó?','Who called you?'],['b','¿Qué pasó?','What happened?'],['c','Who ___ the match?',['won','did win','does win'],0],['m','Who lives here?',['¿Quién vive aquí?','¿Dónde vives?','¿Con quién vives?'],0]]],
+indq:[
+ [['b','¿Me podría decir dónde están los baños?','Could you tell me where the toilets are?'],['b','¿Sabe a qué hora empieza?','Do you know what time it starts?'],['c','Do you know where she ___?',['lives','does live','live'],0],['c','Could you tell me what time ___ ?',['it is','is it','does it'],0]],
+ [['b','¿Sabe si la tienda está abierta?','Do you know if the shop is open?'],['c','Can you tell me ___ it is free?',['whether','where','who'],0],['m','I wonder if he knows.',['Me pregunto si él sabe.','Sé que él sabe.','Él me preguntó.'],0]]],
+phr:[
+ [['b','Dejé el azúcar.','I gave up sugar.'],['b','¿Puedes apagar la tele?','Can you turn off the TV?'],['c','I\'m ___ for my keys.',['looking','looking at','seeing'],0],['m','find out',['averiguar','encontrar un lugar','salir'],0]],
+ [['b','Apágalo.','Turn it off.'],['b','Recógeme a las ocho.','Pick me up at eight.'],['c','Put ___ on. (la chaqueta)',['it','on it','up it'],0],['c','Turn the lights ___.',['off','of','to'],0]],
+ [['b','Ella cuida a su abuela.','She looks after her grandmother.'],['m','get over it',['superarlo','levantarse','pasar por encima'],0],['m','run into a friend',['encontrarse con un amigo','correr hacia un amigo','huir de un amigo'],0]]],
+tags:[
+ [['b','Hace frío, ¿no?','It is cold, isn\'t it?'],['b','No comes carne, ¿verdad?','You don\'t eat meat, do you?'],['c','She is tired, ___ she?',['isn\'t','is','does'],0],['c','You can swim, ___ you?',['can\'t','can','don\'t'],0]],
+ [['b','Ella vive aquí, ¿no?','She lives here, doesn\'t she?'],['b','Te llamaron, ¿verdad?','They called you, didn\'t they?'],['c','He works here, ___ he?',['doesn\'t','isn\'t','don\'t'],0],['c','You went home, ___ you?',['didn\'t','don\'t','weren\'t'],0]]],
+modded:[
+ [['b','Debe de estar cansada.','She must be tired.'],['c','The lights are on. They ___ be at home.',['must','can\'t','might not'],0],['m','He must be rich.',['Debe de ser rico.','Tiene que ser rico.','Quiere ser rico.'],0]],
+ [['b','Puede que llueva.','It might rain.'],['c','He ___ be in a meeting. (no seguro)',['may','must','can\'t'],0],['c','That ___ be the answer.',['could','must be','shall'],0]],
+ [['b','Ese no puede ser Tom.','That can\'t be Tom.'],['c','You ___ be hungry. You just ate!',['can\'t','must','might'],0],['m','She can\'t be at home.',['Es imposible que esté en casa.','Debe de estar en casa.','Quizá esté en casa.'],0]]],
+shoulda:[
+ [['b','Debería haber estudiado más.','I should have studied more.'],['b','No deberías haber dicho eso.','You shouldn\'t have said that.'],['c','We ___ left earlier.',['should have','should','must'],0],['c','He shouldn\'t have ___ that.',['said','say','saying'],0]],
+ [['b','¡Me podrías haber llamado!','You could have called me!'],['b','Pudo haber sido peor.','It could have been worse.'],['c','I ___ won, but I fell.',['could have','can have','must have'],0],['m','It could have been worse.',['Pudo haber sido peor.','Será peor.','Fue peor.'],0]]],
+futcont:[
+ [['b','Mañana a esta hora estaré volando.','This time tomorrow I will be flying.'],['b','No llames a las ocho, estaré cenando.','Don\'t call at eight, I will be having dinner.'],['c','At ten tomorrow I ___ working.',['will be','will','am'],0],['m','She\'ll be working at nine.',['Estará trabajando a las nueve.','Trabajó a las nueve.','Trabaja a las nueve.'],0]],
+ [['b','¿Vas a usar el carro esta noche?','Will you be using the car tonight?'],['b','¿Nos acompañarás al almuerzo?','Will you be joining us for lunch?'],['c','___ you be using the laptop?',['Will','Do','Are'],0],['m','Will you be using it?',['¿Lo vas a usar? (cortés)','¿Lo usaste?','¿Lo usas siempre?'],0]]],
+make:[
+ [['b','Mi jefe me hizo trabajar hasta tarde.','My boss made me work late.'],['b','Mis papás me dejan salir.','My parents let me go out.'],['c','That film made me ___.',['cry','to cry','crying'],0],['c','They let us ___ early.',['leave','to leave','leaving'],0]],
+ [['b','No nos permiten usar celulares.','They don\'t allow us to use phones.'],['b','¿Está permitido estacionar aquí?','Are we allowed to park here?'],['c','You aren\'t allowed ___ smoke inside.',['to','for','—'],0],['c','They allow us ___ phones.',['to use','use','using'],0]]],
+con1:[
+ [['b','Me quedé en casa porque llovía.','I stayed home because it was raining.'],['c','I like coffee, ___ my brother prefers tea.',['and','so','because'],0],['c','She stayed ___ she was ill.',['since','therefore','however'],0]],
+ [['b','Estaba cansado, así que me dormí.','I was tired, so I went to sleep.'],['c','I didn\'t study. ___, I failed.',['Therefore','Although','But'],0],['m','therefore',['por lo tanto','sin embargo','aunque'],0]],
+ [['b','Quería ir, pero empezó a llover.','I wanted to go, but it started to rain.'],['c','She studied hard. ___, the exam was difficult.',['However','So','Because'],0],['c','___ it was late, we stayed.',['Although','Because','Therefore'],0]]],
+red2:[
+ [['m','I shoulda called.',['I should have called.','I should call.','I shall call.'],0],['m','He musta forgotten.',['He must have forgotten.','He must forget.','He might forget.'],0]],
+ [['m','It\'s kinda weird.',['It\'s kind of weird.','It\'s kindly weird.','It\'s king weird.'],0],['m','Get outta here!',['Get out of here!','Get out here!','Get over here!'],0]],
+ [['m','Gimme that.',['Give me that.','Give him that.','Get me that.'],0],['m','I dunno.',['I don\'t know.','I do know.','I didn\'t know.'],0],['m','Lemme see.',['Let me see.','Let him see.','Leave me see.'],0]]]
+});
+
+/* v44.9: práctica a mano B2 M1-M3 */
+Object.assign(PRAC,{
+perf:[
+ [['b','Cuando llegué, la película ya había empezado.','When I arrived, the film had already started.'],['c','She ___ left before I called.',['had','has','was'],0],['c','By nine, they ___ finished.',['had','have','were'],0]],
+ [['b','Llevaba semanas investigando.','She had been investigating for weeks.'],['c','He was tired because he ___ working all day.',['had been','has been','was'],0],['m','We had been waiting for hours.',['Llevábamos horas esperando.','Esperamos horas.','Estamos esperando.'],0]],
+ [['b','Después de terminar, me fui a casa.','After finishing, I went home.'],['c','Before she left, she ___ called me.',['had','has','have'],0],['c','After ___ the report, he relaxed.',['writing','write','wrote'],0]]],
+cond2:[
+ [['b','Si hubiera estudiado, habría aprobado.','If I had studied, I would have passed.'],['c','If she ___ earlier, she would have caught the bus.',['had left','left','leaves'],0],['c','We would have won if we ___ harder.',['had played','played','would play'],0]],
+ [['b','Si hubiera aceptado ese trabajo, ahora sería rico.','If I had accepted that job, I would be rich now.'],['c','If I had eaten, I ___ hungry now.',['wouldn\'t be','wouldn\'t have been','won\'t be'],0],['m','mixto: pasado → presente',['If + had + V3, would + verbo','If + pasado, would have + V3','If + presente, will'],0]],
+ [['b','Si no fuera tan tímida, le habría hablado.','If she weren\'t so shy, she would have spoken to him.'],['c','If I ___ more experience, I would have got the job.',['had','have','would have'],0],['m','mixto: presente → pasado',['If + pasado, would have + V3','If + had + V3, would + verbo','If + presente, would'],0]]],
+wish:[
+ [['b','Ojalá tuviera más tiempo.','I wish I had more time.'],['b','Ojalá fuera más alto.','I wish I were taller.'],['c','I wish I ___ a car.',['had','have','will have'],0],['c','She wishes she ___ here.',['were','is','be'],0]],
+ [['b','Ojalá hubiera estudiado más.','I wish I had studied more.'],['b','¡Si tan solo no lo hubiera dicho!','If only I hadn\'t said that!'],['c','I wish I ___ the exam.',['had passed','passed','pass'],0],['m','If only I had known!',['¡Si tan solo lo hubiera sabido!','¡Sé la respuesta!','¡No lo sabré!'],0]],
+ [['b','Ojalá dejaras de gritar.','I wish you would stop shouting.'],['c','I wish he ___ be quiet.',['would','will','would to'],0],['m','I wish it would stop raining.',['Ojalá dejara de llover.','Ojalá lloviera.','Llovió ayer.'],0]]],
+link:[
+ [['m','Turn it off.',['Se une: /ter-ni-tof/','Se pronuncia palabra por palabra','Se omite "it"'],0],['m','Check it out!',['Se une: /che-ki-raut/','Cada palabra por separado','Se omite "out"'],0]],
+ [['m','rock and roll',['"and" suena como /n/','"and" se pronuncia fuerte','"and" desaparece'],0],['m','you and me',['/iu-n-mi/','/iu-and-mi/','/iu-mi/'],0]],
+ [['m','tell him',['La H casi no se oye: /té-lim/','La H se pronuncia fuerte','La H se vuelve S'],0],['m','ask her',['La H casi no se oye','La H es fuerte','La H se vuelve K'],0]],
+ [['m','do it',['Se inserta una W: /du-wit/','Se inserta una S','No se une'],0],['m','be able',['Se inserta una Y: /bi-yei-bl/','Se inserta una W','No se une'],0]]],
+compadv:[
+ [['b','Este teléfono es mucho mejor.','This phone is far better.'],['b','Es un poco más barato online.','It is slightly cheaper online.'],['c','It\'s ___ more expensive than that one.',['much','very','so'],0],['c','She is ___ taller than me. (un poco)',['a bit','far','much more'],0]],
+ [['b','Cuanto más practicas, mejor te vuelves.','The more you practise, the better you get.'],['b','Cuanto antes, mejor.','The sooner, the better.'],['c','The ___ you study, the better.',['more','most','much'],0],['m','It gets colder and colder.',['Cada vez hace más frío.','Hace menos frío.','Hace mucho frío.'],0]]],
+gradable:[
+ [['b','Hace mucho frío.','It is very cold.'],['b','El examen fue extremadamente difícil.','The test was extremely hard.'],['c','I\'m ___ tired. (un poco)',['a bit','absolutely','totally'],0],['c','She is really ___.',['good','exhausted','starving'],0]],
+ [['b','Hace un frío glacial.','It is absolutely freezing.'],['b','Me muero de hambre.','I am starving.'],['c','The house is ___ huge.',['absolutely','very','a bit'],0],['m','exhausted',['agotado','un poco cansado','aburrido'],0]]],
+pas2:[
+ [['b','La campaña ha sido lanzada.','The campaign has been launched.'],['c','The results ___ been announced.',['have','has','are'],0],['c','The window ___ been broken.',['has','have','was been'],0]],
+ [['b','El informe debe entregarse el viernes.','The report must be submitted on Friday.'],['c','This can ___ done online.',['be','being','been'],0],['c','The form should ___ signed.',['be','is','been'],0]],
+ [['b','Los resultados se anunciarán mañana.','The results will be announced tomorrow.'],['c','The decision ___ been made before the meeting.',['had','has','was'],0],['m','It had been decided.',['Ya se había decidido.','Se decidirá.','Se decide.'],0]]],
+caus:[
+ [['b','Me corté el pelo ayer.','I had my hair cut yesterday.'],['b','Nos están arreglando el carro.','We are getting the car repaired.'],['c','She ___ her nails done every week.',['has','makes','does'],0],['c','I need to have my phone ___.',['repaired','repair','repairing'],0]],
+ [['b','Le robaron el teléfono.','She had her phone stolen.'],['m','He had his bag stolen.',['Le robaron la bolsa.','Él robó una bolsa.','Compró una bolsa.'],0]],
+ [['b','Haré que mi asistente te llame.','I will have my assistant call you.'],['b','Conseguí que mi hermano me ayudara.','I got my brother to help me.'],['c','I got him ___ the car.',['to wash','wash','washing'],0],['c','I\'ll have her ___ you.',['call','to call','calling'],0]]],
+rep:[
+ [['b','Dijo que quería simplificar el proceso.','He said he wanted to simplify the process.'],['c','"I am tired." → She said she ___ tired.',['was','is','were'],0],['c','"I will help." → He said he ___ help.',['would','will','can'],0]],
+ [['b','Dijeron que habían reprobado.','They said they had failed.'],['c','"We went home." → They said they ___ gone home.',['had','have','were'],0],['m','She said she had finished.',['Dijo que había terminado.','Dijo que terminaría.','Dijo que termina.'],0]],
+ [['b','Dijo que me llamaría al día siguiente.','She said she would call me the next day.'],['c','"I\'ll see you tomorrow." → He said he\'d see me ___.',['the next day','tomorrow','yesterday'],0],['c','"I live here." → She said she lived ___.',['there','here','now'],0]]],
+reportq:[
+ [['b','Me preguntó dónde vivía.','She asked me where I lived.'],['b','Me preguntó si estaba bien.','He asked if I was OK.'],['c','"Where do you work?" → She asked where I ___.',['worked','work','do work'],0],['c','"Are you ready?" → He asked ___ I was ready.',['if','what','that'],0]],
+ [['b','Me dijo que esperara ahí.','He told me to wait there.'],['b','Nos dijo que no llegáramos tarde.','She told us not to be late.'],['c','"Sit down." → He told me ___ down.',['to sit','sit','sitting'],0],['c','"Don\'t touch it." → She told me ___ touch it.',['not to','to not','don\'t'],0]]],
+ded:[
+ [['b','Seguro que hubo un error.','There must have been a mistake.'],['c','He ___ have forgotten. (seguro)',['must','might not','can\'t'],0],['m','She must have left.',['Seguro que se fue.','Quizá se fue.','No pudo irse.'],0]],
+ [['b','Puede que haya perdido el bus.','She might have missed the bus.'],['c','They ___ have got lost. (quizá)',['might','must','can\'t'],0],['m','He may have forgotten.',['Puede que lo haya olvidado.','Seguro lo olvidó.','No lo olvidó.'],0]],
+ [['b','No pueden habernos visto.','They can\'t have seen us.'],['c','She ___ have done it. She was away.',['can\'t','must','might'],0],['m','He couldn\'t have known.',['No pudo haberlo sabido.','Debió saberlo.','Quizá lo supo.'],0]],
+ [['b','Ese no puede ser el carro del jefe.','That can\'t be the boss\'s car.'],['b','Deben de estar en casa.','They must be at home.'],['c','He ___ be at work. It\'s Sunday. (imposible)',['can\'t','must','might'],0],['c','She ___ be asleep. (quizá)',['might','can\'t','must have'],0]]],
+flap:[
+ [['m','water, better',['La T suena como una R suave','La T es muy fuerte','La T desaparece'],0],['m','get out of',['/ge-rau-rof/','/get-aut-of/','/ge-aut-ov/'],0]],
+ [['m','button, important',['La T se corta en la garganta','La T es una S','La T es una D fuerte'],0],['m','tonight',['/t\'nai\'/','/to-night/','/tu-nait/'],0]],
+ [['m','text message',['La T se cae: /teks mé-sich/','La T es fuerte','Se escribe sin T'],0],['m','second',['La D se pierde: /secon/','Se oye una D fuerte','Se oye una T'],0]]]
+});
+
+/* v44.9: práctica a mano B2 M4-M6 */
+Object.assign(PRAC,{
+better:[
+ [['b','Más vale que te apures.','You had better hurry.'],['b','Mejor no se lo digamos.','We had better not tell her.'],['c','You\'d better ___ now.',['go','to go','going'],0],['c','We ___ better not be late.',['had','have','are'],0]],
+ [['b','Se supone que debes usar casco.','You are supposed to wear a helmet.'],['b','Dicen que la película es genial.','The film is meant to be great.'],['c','We were ___ to arrive at nine.',['supposed','suppose','supposing'],0],['m','It\'s meant to rain.',['Se supone que va a llover.','Llovió mucho.','Quiere llover.'],0]]],
+relred:[
+ [['b','Esa es la mujer cuyo hijo ganó.','That is the woman whose son won.'],['b','La empresa para la que trabajo es española.','The company for which I work is Spanish.'],['c','The man ___ car was stolen is angry.',['whose','who','which'],0],['c','The city in ___ I was born is small.',['which','that','whose'],0]],
+ [['b','Mi hermana, que vive en España, es médica.','My sister, who lives in Spain, is a doctor.'],['b','Aprobó, lo cual sorprendió a todos.','He passed, which surprised everyone.'],['c','Lima, ___ is the capital, is huge.',['which','that','who'],0],['m','"that" no se usa después de coma.',['Cierto','Falso','Solo en pasado'],0]]],
+artadv:[
+ [['b','Los perros son leales.','Dogs are loyal.'],['b','Los perros de al lado ladran.','The dogs next door bark.'],['c','___ life is short. (en general)',['—','The','A'],0],['c','Pass me ___ salt on the table.',['the','a','—'],0]],
+ [['b','Los Andes y el Amazonas.','The Andes and the Amazon.'],['m','the rich',['los ricos (grupo)','el rico','riqueza'],0],['c','We visited ___ United States.',['the','a','—'],0],['c','I climbed ___ Mount Fuji.',['—','the','a'],0]]],
+both:[
+ [['b','Ambas opciones son buenas.','Both options are good.'],['b','Ninguna respuesta es correcta.','Neither answer is correct.'],['c','___ of them is right. (ninguno)',['Neither','Both','Either'],0],['m','Either is fine.',['Cualquiera está bien.','Ninguno está bien.','Los dos están mal.'],0]],
+ [['b','Habla inglés y francés.','She speaks both English and French.'],['b','Puedes llamarme o escribirme.','You can either call or text me.'],['c','He is ___ tired nor hungry.',['neither','either','both'],0],['c','You can ___ stay or leave.',['either','both','neither'],0]],
+ [['b','Vinieron todos mis amigos.','All of my friends came.'],['b','Ninguno de nosotros lo sabía.','None of us knew.'],['c','___ of the students passed. (ninguno)',['None','All of','Both'],0],['m','every day',['todos los días','cada semana','dos días'],0]]],
+ever:[
+ [['b','Come lo que quieras.','Eat whatever you like.'],['b','Quien termine primero gana.','Whoever finishes first wins.'],['c','Take ___ seat you want.',['whichever','whoever','whenever'],0],['c','___ called, say I\'m busy.',['Whoever','Whatever','Whenever'],0]],
+ [['b','Te seguiré a donde vayas.','I will follow you wherever you go.'],['b','Llámame cuando quieras.','Call me whenever you want.'],['c','___ hard I try, I fail.',['However','Whenever','Wherever'],0],['c','Sit ___ you like.',['wherever','whoever','however'],0]]],
+getuses:[
+ [['b','Conseguí un nuevo trabajo.','I got a new job.'],['b','¿A qué hora llegaste a casa?','What time did you get home?'],['c','It\'s getting ___.',['dark','darkly','darkness'],0],['m','get tired',['cansarse','conseguir cansancio','cansado siempre'],0]],
+ [['b','No lo entiendo.','I don\'t get it.'],['b','Se casaron en junio.','They got married in June.'],['c','I need to get ___ of these clothes.',['rid','out','up'],0],['m','get better',['mejorar','empeorar','conseguir algo'],0]]],
+phr2:[
+ [['b','Realizamos una encuesta.','We carried out a survey.'],['b','No lo pospongas.','Don\'t put it off.'],['c','She came ___ with a great idea.',['up','out','in'],0],['m','deal with',['ocuparse de','repartir','dar con'],0]],
+ [['b','Me llevo bien con mi jefe.','I get along with my boss.'],['b','Terminaron el mes pasado.','They broke up last month.'],['c','I look ___ to my teacher.',['up','down','out'],0],['m','let down',['decepcionar','soltar','dejar entrar'],0]]],
+beused:[
+ [['b','Estoy acostumbrado a trabajar de noche.','I am used to working at night.'],['b','No está acostumbrada al frío.','She isn\'t used to the cold.'],['c','I\'m used to ___ early.',['getting up','get up','got up'],0],['c','He is used ___ the noise.',['to','for','with'],0]],
+ [['b','Te acostumbrarás a conducir por la izquierda.','You will get used to driving on the left.'],['b','Me tomó meses acostumbrarme a la comida.','It took months to get used to the food.'],['c','I\'m getting used ___ the heat.',['to','for','at'],0]],
+ [['b','Antes vivía en Cusco.','I used to live in Cusco.'],['m','I\'m used to living alone.',['Estoy acostumbrado a vivir solo.','Antes vivía solo.','Voy a vivir solo.'],0],['c','I ___ play tennis every day. (antes)',['used to','am used to','get used to'],0]]],
+con2:[
+ [['b','Debido a la lluvia, nos quedamos en casa.','Due to the rain, we stayed home.'],['b','Se levantó temprano para tomar el tren.','He woke up early in order to catch the train.'],['c','___ the traffic, we were late.',['Due to','In order to','Despite'],0],['c','I study ___ I can pass.',['so that','in order','due'],0]],
+ [['b','Perdió el bus. Como resultado, llegó tarde.','He missed the bus. As a result, he was late.'],['c','Bad habits can ___ to problems.',['lead','make','do'],0],['m','as a result',['como resultado','a pesar de','por ejemplo'],0]],
+ [['b','A pesar de la lluvia, jugamos.','Despite the rain, we played.'],['c','___ he practised hard, he lost.',['Even though','Despite','Due to'],0],['c','Despite ___ tired, she worked.',['being','be','was'],0]],
+ [['b','En mi opinión, es más productivo.','In my view, it is more productive.'],['b','En resumen, fue un éxito.','To sum up, it was a success.'],['m','overall',['en general','por lo tanto','sin embargo'],0]]],
+gerinf2:[
+ [['b','Recuerdo haberla conocido en 2019.','I remember meeting her in 2019.'],['b','Acuérdate de llamar a tu mamá.','Remember to call your mum.'],['c','Don\'t forget ___ the door. (no olvides hacerlo)',['to lock','locking','lock'],0],['m','I forgot locking it.',['Olvidé que lo había cerrado.','Olvidé cerrarlo.','No lo cerré.'],0]],
+ [['b','Dejé de fumar.','I stopped smoking.'],['b','Paramos para comprar agua.','We stopped to buy water.'],['c','She stopped ___ coffee. (lo dejó)',['drinking','to drink','drink'],0],['c','He stopped ___ a text. (paró para)',['to read','reading','read'],0]],
+ [['b','Intenté abrir la ventana.','I tried to open the window.'],['b','Prueba apagar el wifi.','Try turning off the wifi.'],['m','I regret telling him.',['Me arrepiento de habérselo dicho.','Lamento informar.','Le diré.'],0],['m','We regret to inform you.',['Lamentamos informarle.','Nos arrepentimos de decirlo.','Informamos mucho.'],0]]],
+linkpurp:[
+ [['b','Ahorro para comprar un carro.','I am saving money to buy a car.'],['b','Salimos temprano para evitar el tráfico.','We left early in order to avoid the traffic.'],['c','She studies hard ___ pass the exam.',['to','for','so'],0],['c','I called so ___ to arrange the meeting.',['as','that','what'],0]],
+ [['b','Te mando el archivo para que lo revises.','I will send you the file so that you can check it.'],['c','He spoke slowly so that everyone ___ understand.',['could','can to','would to'],0],['c','Write it down so that you ___ forget.',['don\'t','not','won\'t to'],0]],
+ [['b','La película fue tan aburrida que me dormí.','The film was so boring that I fell asleep.'],['b','Fue una película tan aburrida que me dormí.','It was such a boring film that I fell asleep.'],['c','It was ___ a cold day that we stayed in.',['such','so','very'],0],['c','She is ___ kind that everyone loves her.',['so','such','too'],0]]],
+pal:[
+ [['m','want you → wanchu',['T + Y suena como /ch/','T + Y suena como /s/','T se omite'],0],['m','nice to meet you',['"meet you" suena /mí-chu/','"meet you" suena /mi-tiu/','se omite "you"'],0]],
+ [['m','did you → didja',['D + Y suena como /j/','D + Y suena como /t/','D se omite'],0],['m','would you → wouldja',['"would you" suena /wú-ja/','"would you" suena /wud-iu/','se omite "would"'],0]],
+ [['m','bless you → blesh-u',['S + Y suena como /sh/','S + Y suena como /z/','S se omite'],0],['m','is your → izhor',['Z + Y suena como /zh/','Z + Y suena como /s/','Z se omite'],0]]]
 });
 
 /*MONJS-END*/
