@@ -68,7 +68,7 @@ CLS = {
    [["D'abord, c'est moins cher.", "En primer lugar, es más barato."], ["De plus, c'est plus rapide.", "Además, es más rápido."], ["En revanche, c'est moins confortable.", "En cambio, es menos cómodo."]],
    "Estructura clásica: introducción, argumentos con d'abord / de plus / en revanche, conclusión con enfin o pour conclure."]
  ],
- "e": [["Je pense que tu as tort.", "Je pense que tu as tort.", "Correcto."], ["Je ne pense pas que tu as raison.", "Je ne pense pas que tu aies raison.", "Negativo: subjuntivo."], ["Je suis d'accord à toi.", "Je suis d'accord avec toi.", "Avec."]],
+ "e": [["Je suis pas d'accord avec toi.", "Je ne suis pas d'accord avec toi.", "Formal: ne… pas."], ["Je ne pense pas que tu as raison.", "Je ne pense pas que tu aies raison.", "Negativo: subjuntivo."], ["Je suis d'accord à toi.", "Je suis d'accord avec toi.", "Avec."]],
  "k": ["Evita decir seulement non; suaviza con je comprends, mais…", "Pour conclure, en conclusion."],
  "r": [["Debate", "À mon avis, il faut agir maintenant.", "En mi opinión, hay que actuar ahora."], ["Desacuerdo", "Je comprends, mais je ne suis pas d'accord.", "Entiendo, pero no estoy de acuerdo."]],
  "q": [
@@ -77,7 +77,7 @@ CLS = {
   ["mc", "___, c'est plus rapide. (además)", ["De plus", "Pourtant", "Alors"], 0, "Añadir."],
   ["gap", "Je suis d'accord ___ toi.", ["avec"], "Avec."],
   ["gap", "En ___, c'est moins confortable. (en cambio)", ["revanche"], "En revanche."],
-  ["fix", "Je pense que tu as tort.", "pense", "ne pense pas", "Si es negativo, subjuntivo."],
+  ["fix", "Je ne pense pas que tu as raison.", "as", "aies", "Subjuntivo tras negación."],
   ["fix", "Je suis d'accord à toi.", "à", "avec", "Avec."],
   ["ord", "À mon avis il faut agir maintenant", "En mi opinión, hay que actuar ahora."],
   ["ord", "Je comprends mais je ne suis pas d'accord", "Entiendo, pero no estoy de acuerdo."]
@@ -96,7 +96,7 @@ CLS = {
    [["Je sais pas.", "No sé."], ["T'as vu ça ?", "¿Has visto eso?"], ["Y a pas de problème.", "No hay problema."]],
    "En la lengua hablada se omite ne y se contraen los pronombres: T'es où ? = Tu es où ? Lo escrito formal mantiene ne."]
  ],
- "e": [["Je ne sais pas (conversación).", "Je sais pas.", "Hablado: sin ne."], ["Je bosse demain (formal).", "Je travaille demain.", "En registro formal."], ["Ouais, merci, monsieur le directeur.", "Oui, merci, monsieur le directeur.", "Registro formal."]],
+ "e": [["Je sais pas (formal).", "Je ne sais pas.", "En formal: ne… pas."], ["Je bosse demain (formal).", "Je travaille demain.", "En registro formal."], ["Ouais, merci, monsieur le directeur.", "Oui, merci, monsieur le directeur.", "Registro formal."]],
  "k": ["Adapta el registro a la persona.", "Verlan: meuf (femme), keum (mec)."],
  "r": [["Con amigos", "T'as vu ? C'est trop bien !", "¿Has visto? ¡Está genial!"], ["Rápido", "Je bosse demain, on bouffe ensemble ?", "Mañana trabajo, ¿comemos juntos?"]],
  "q": [
@@ -105,7 +105,7 @@ CLS = {
   ["mc", "Ce film est ___. (malo)", ["nul", "cool", "super"], 0, "Nul."],
   ["gap", "On va ___ ? (comer, coloquial)", ["bouffer"], "Bouffer."],
   ["gap", "T'___ vu ça ? (has)", ["as"], "T'as."],
-  ["fix", "Je ne sais pas (hablado).", "ne sais pas", "sais pas", "Sin ne."],
+  ["fix", "Ouais, je suis d'accord (formal).", "Ouais,", "Oui,", "Registro formal."],
   ["fix", "Je bosse demain (formal).", "bosse", "travaille", "Formal."],
   ["ord", "C'est trop bien ce film", "Esta película es genial."],
   ["ord", "T'as vu ça", "¿Has visto eso?"]
@@ -133,7 +133,7 @@ CLS = {
   ["mc", "Je vais à la ___ pour lire. (biblioteca)", ["bibliothèque", "librairie", "école"], 0, "Bibliothèque."],
   ["gap", "J'___ à la réunion. (asisto)", ["assiste"], "Assister à."],
   ["gap", "Une ___ de café. (taza)", ["tasse"], "Tasse."],
-  ["fix", "Il m'embrasse très fort (abrazo).", "embrasse", "serre dans ses bras", "Embrasser = besar."],
+  ["fix", "J'assiste le bus.", "assiste", "attends", "Esperar: attendre."],
   ["fix", "J'espère le bus.", "espère", "attends", "Esperar el bus: attendre."],
   ["ord", "Je voudrais la carte s'il vous plaît", "Quisiera la carta, por favor."],
   ["ord", "J'assiste à la réunion demain", "Asisto a la reunión mañana."]
@@ -152,7 +152,7 @@ CLS = {
    [["Le ministre a déclaré que…", "El ministro declaró que…"], ["Selon les chiffres, le chômage baisse.", "Según las cifras, el paro baja."], ["Un accord a été signé.", "Se firmó un acuerdo."]],
    "Annoncer, déclarer, affirmer, confirmer introducen citas. A été + participio = pasiva: un accord a été signé."]
  ],
- "e": [["Selon que le journal.", "Selon le journal.", "Selon + sustantivo."], ["Il paraît que le prix va augmenter.", "Il paraît que le prix va augmenter.", "Correcto."], ["Un accord a signé.", "Un accord a été signé.", "Pasiva: a été + participio."]],
+ "e": [["Selon que le journal.", "Selon le journal.", "Selon + sustantivo."], ["Selon à le journal, il pleut.", "Selon le journal, il pleut.", "Sin preposición."], ["Un accord a signé.", "Un accord a été signé.", "Pasiva: a été + participio."]],
  "k": ["Lee primero el titular y el primer párrafo.", "Selon + sustantivo; selon que + frase es poco común."],
  "r": [["Resumiendo", "Selon le journal, le prix augmente.", "Según el periódico, el precio sube."], ["Comentando", "Il paraît que la grève continue.", "Parece que la huelga continúa."]],
  "q": [
