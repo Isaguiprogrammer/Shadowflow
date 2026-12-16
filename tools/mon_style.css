@@ -101,3 +101,51 @@ body.lwbody{overflow:hidden}
 #learn.lwon .lw-tile{border:1.5px solid #d1d5db;background:#fff;color:#111;border-radius:10px;padding:7px 13px;font:inherit;font-weight:700;font-size:15.5px;cursor:pointer}#learn.lwon .lw-tile.on{background:#111;color:#fff;border-color:#111}
 .lw-prow{display:flex;gap:8px;margin-top:10px}.lw-prow .lw-btn.go{margin-left:0}
 @media(max-width:760px){.lw-how{grid-template-columns:1fr}}
+/* ===== v44.2: clase en azul oscuro apagado (sobrescribe el blanco) ===== */
+#learn.lwon{background:#1d2739;color:#e3e9f3;color-scheme:dark}
+.lw{background:#1d2739;color:#e3e9f3}
+.lw-top,.lw-agenda td,.lw-tab td,.lw-foot,#learn.lwon .lx-top{border-color:#2d3b53}
+.lw-foot{background:#1d2739}
+.lw-t{color:#eef3fa}.lw-t small,.lw-kick,.lw-mut,.lw-stats div,.lw-agenda td:last-child,.lw-tab small,.lw-tab td.pr,.lw-mx,.lw-ex .pr,.lw-how div{color:#9fb0c8}
+.lw h1,.lw h2,.lw h3,.lw-stats b,.lw-agenda td,.lw-tab td,.lw-ex .en,#learn.lwon .lx-top b{color:#eef3fa}
+.lw-lead,.lw-ex .es,.lw-box,.lw-how div{color:#d3dbe8}
+.lw-steps span{border-color:#3a4a64;color:#9fb0c8}.lw-steps span.on{background:#7aa2f7;color:#0f1a2e;border-color:#7aa2f7}
+.lw-x,.lw-say,#learn.lwon .lw-x,#learn.lwon .lw-say{background:#2a3850;color:#eef3fa;border:1.5px solid #4a5b78}
+.lw-x:hover,.lw-say:hover,.lw-btn:hover{background:#33435f}
+.lw-bar{background:#2a3850}.lw-bar i{background:#7aa2f7}
+.lw-tab th{color:#9fb0c8;border-bottom-color:#7aa2f7}
+.lw-chip{border-color:#7aa2f7;color:#eef3fa}.lw-chip i{color:#9fb0c8}
+.lw-box{background:#243249;border-left-color:#7aa2f7}
+.lw-box.bad{background:#3a2430;border-color:#f87171}.lw-box.bad s{color:#fca5a5}.lw-box .ok{color:#6ee7b7}.lw-box small{color:#9fb0c8}
+.lw-ex{border-bottom-color:#2d3b53}
+.lw-formula span{border-color:#7aa2f7;color:#eef3fa}.lw-formula em{color:#9fb0c8}
+.lw-red,#learn.lwon .lw-red{color:#f87171}.lw-blue{color:#7aa2f7}.lw-green{color:#6ee7b7}.lw-amber{color:#fcd34d}.lw-violet{color:#c4b5fd}
+.lw-btn,#learn.lwon .lw-btn,#learn.lwon .lx-wrap button{background:#2a3850;color:#eef3fa;border:1.5px solid #4a5b78;box-shadow:none}
+.lw-btn.go,#learn.lwon .lw-btn.go,#learn.lwon .lx-wrap button.on,#learn.lwon .lx-res button.on,#learn.lwon .lx-opts button.sel,#learn.lwon .lx-fix button.sel,#learn.lwon .mx-opts button.sel{background:#7aa2f7;color:#0f1a2e;border-color:#7aa2f7}
+.lw-btn.go:hover,#learn.lwon .lw-btn.go:hover{background:#93b4fa}
+#learn.lwon .lw-tile{background:#2a3850;color:#eef3fa;border-color:#4a5b78}#learn.lwon .lw-tile.on{background:#7aa2f7;color:#0f1a2e;border-color:#7aa2f7}
+#learn.lwon .lx-wrap{background:transparent;color:#e3e9f3}
+#learn.lwon .lx-steps span{border-color:#3a4a64;color:#9fb0c8;background:transparent}#learn.lwon .lx-steps span.on{background:#7aa2f7;color:#0f1a2e;border-color:#7aa2f7}#learn.lwon .lx-steps span.ok{color:#6ee7b7;border-color:#34d399}
+#learn.lwon .lx-bar{background:#2a3850}#learn.lwon .lx-bar i{background:#7aa2f7}
+#learn.lwon .msg,#learn.lwon .lx-kick,#learn.lwon small{color:#9fb0c8}
+#learn.lwon .lx-stem,#learn.lwon .lx-orig,#learn.lwon .lx-q,#learn.lwon .lx-res,#learn.lwon .lx-res h2,#learn.lwon .lx-err,#learn.lwon .sheet{color:#e3e9f3}
+#learn.lwon .lx-tile2{background:#2a3850;border-color:#4a5b78;color:#eef3fa}
+#learn.lwon .lw-line,#learn.lwon .lx-line{background:#243249;border-color:#4a5b78}
+#learn.lwon .lx-opts button,#learn.lwon .lx-fix button{background:#2a3850;color:#eef3fa;border-color:#4a5b78}
+#learn.lwon .lx-opts button.ok,#learn.lwon .lx-fix button.ok{border-color:#34d399;background:#163a33;color:#6ee7b7}
+#learn.lwon .lx-opts button.no,#learn.lwon .lx-fix button.no{border-color:#f87171;background:#3a2430;color:#fca5a5}
+#learn.lwon .lx-fb{background:#243249;color:#e3e9f3;border-color:#3a4a64}#learn.lwon .lx-fb.ok{background:#163a33;border-color:#34d399}#learn.lwon .lx-fb.no{background:#3a2430;border-color:#f87171}
+#learn.lwon .sheet{background:#243249;border-color:#3a4a64}#learn.lwon .lx-err{border-color:#3a4a64}#learn.lwon .lx-err .good{color:#6ee7b7}
+#learn.lwon .lx-blank,#learn.lwon .kq-blank{color:#eef3fa;border-color:#7aa2f7}
+#learn.lwon input{background:#243249;color:#eef3fa;border:1.5px solid #4a5b78}
+.lw-how div,.mx-blk,.mx-q,.mx-text{background:#243249;border-color:#3a4a64;color:#e3e9f3}
+.mx-blk.on{border-color:#7aa2f7;box-shadow:0 0 0 1px #7aa2f7 inset}.mx-blk.done{background:#2a3850}
+.mx-blk small,.mx-qh .n,.mx-qh .pts,.mx-lbl,.mx-bh{color:#9fb0c8}.mx-blk span{color:#c8d2e3}
+.mx-q.ok{border-color:#34d399;background:#163a33}.mx-q.no{border-color:#f87171;background:#3a2430}
+.mx-opts button{background:#2a3850;color:#eef3fa;border:1.5px solid #4a5b78}.mx-opts button.sel{background:#7aa2f7;color:#0f1a2e;border-color:#7aa2f7}
+.mx-opts button.right{border-color:#34d399;box-shadow:0 0 0 2px #34d399 inset}
+.mx-in{background:#1d2739;color:#eef3fa;border-color:#4a5b78}
+.mx-pool span{background:#2f3f59;color:#eef3fa}.mx-fix{color:#6ee7b7}
+.mx-score{color:#eef3fa}.mx-meter{background:#2a3850}.mx-meter i{background:#7aa2f7}.mx-meter u{border-left-color:#f87171}
+.mx-pass{background:#059669}.mx-pass.no{background:#dc2626}
+.lw-line{background:#243249}
