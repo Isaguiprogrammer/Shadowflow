@@ -1247,11 +1247,31 @@ html.light .og-cta,html.light .hm-go{color:#fff}
 @media(max-width:700px){#st-savebar{bottom:calc(84px + env(safe-area-inset-bottom))}}
 html.tlx .wl,html.tlx .sn,html.tlx .lx-stem,html.tlx .lx-orig,html.tlx .ex-fix,html.tlx .gword,html.tlx .lx-ex,html.tlx .ex-text div{unicode-bidi:plaintext}
 html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
+/* v39 */
+.ownv{display:none}body.isowner .ownv{display:block}
+#s-viewcard{border-color:rgba(251,191,36,.45);background:linear-gradient(135deg,rgba(251,191,36,.08),transparent 60%),var(--p)}
+#vwpill{position:fixed;left:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9000;border-radius:999px;padding:8px 14px;font-size:.78rem;font-weight:800;background:#fbbf24!important;color:#1c1917!important;border:none;box-shadow:0 10px 24px -8px rgba(0,0,0,.6)}
+@media(max-width:700px){#vwpill{bottom:calc(84px + env(safe-area-inset-bottom))}}
+.lib-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.lib-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}@media(max-width:700px){.lib-grid{grid-template-columns:1fr 1fr}}
+.lib-grid>div{background:var(--p2);border:1px solid var(--b);border-radius:12px;padding:10px}.lib-grid b{font-size:.82rem}.lib-grid small{color:var(--m);font-size:.72rem}
+.lib-bar{height:6px;border-radius:9px;background:var(--p3);overflow:hidden;margin:6px 0 3px}.lib-bar i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#8b5cf6);border-radius:9px}.lib-bar.big{height:9px}
+.lib-run{margin-top:10px}
+.pw-lvb{font-size:.7rem;font-weight:800;padding:2px 8px;border-radius:999px;background:#38bdf8;color:#00131f;margin-left:6px}
+.pw-lvb.lv-A1{background:#4ade80}.pw-lvb.lv-A2{background:#a3e635}.pw-lvb.lv-B1{background:#38bdf8}.pw-lvb.lv-B2{background:#818cf8}.pw-lvb.lv-C1{background:#f472b6}.pw-lvb.lv-C2{background:#f87171}
+#tut{position:fixed;inset:0;z-index:9800;display:none}#tut.on{display:block}
+.tut-hole{position:fixed;border-radius:14px;box-shadow:0 0 0 9999px rgba(3,4,8,.72);border:2px solid #38bdf8;transition:all .25s cubic-bezier(.2,.9,.3,1);pointer-events:none}
+.tut-bub{position:fixed;width:min(320px,calc(100vw - 20px));background:var(--p);border:1px solid var(--b2);border-radius:16px;padding:14px 16px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7);animation:tutIn .25s ease}
+.tut-bub b{font-size:1rem}.tut-bub p{margin:6px 0 10px;color:var(--m);font-size:.88rem;line-height:1.45}.tut-k{font-size:.7rem;font-weight:800;color:#38bdf8;letter-spacing:.06em}
+@keyframes tutIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+#st-tutbtn{white-space:nowrap}
+.tut-act{display:flex;gap:8px;justify-content:space-between;align-items:center}
+#st-savebar{flex-wrap:wrap}#st-savebar .msg{min-width:180px}
 </style>
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v38</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v39</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1372,7 +1392,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v38</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v39</span></div>
  </div>
 </section>
 
@@ -1601,7 +1621,7 @@ try{const o=JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('shadowfl
 if(S.gmodel==='gemini-2.5-flash')S.gmodel='gemini-3.5-flash-lite';
 if(!S.ttsChosen){S.ttsEng='gemini';if(!S.ttsModel||S.ttsModel==='gemini-3.8-flash-lite-tts')S.ttsModel='gemini-3.8-flash-tts'}
 let _st;
-const HEAVY=['L','gcls','gexam','cache','dict','wmeta','trmap','exsaved','rdsaved','chat','docs','exq','wrhist','course','ghist'];
+const HEAVY=['L','gcls','gexam','gx','gvoc','gexl','cache','dict','wmeta','trmap','exsaved','rdsaved','chat','docs','exq','wrhist','course','ghist'];
 const IDB={db:null,ok:false,loaded:false,failed:false,last:{}};
 function idbOpen(){return new Promise((res,rej)=>{try{const r=indexedDB.open('shadowflow',1);r.onupgradeneeded=()=>{r.result.createObjectStore('kv');r.result.createObjectStore('blob')};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
 function idbReq(store,mode,fn){return new Promise((res,rej)=>{const tx=IDB.db.transaction(store,mode),st=tx.objectStore(store);let out;const q=fn(st);if(q)q.onsuccess=()=>{out=q.result};tx.oncomplete=()=>res(out);tx.onerror=tx.onabort=()=>rej(tx.error)})}
@@ -2304,10 +2324,10 @@ async function openWord(k,ctx,time,src){
   pauseP();
   PW={k,ctx:ctx||'',time:time||0,src:src||'',es:'',def:'',ex:'',ipa:''};
   const pc=$('popc');pc.innerHTML='<h2>'+esc(k)+'</h2><p class="msg">Cargando...</p>';$('pop').classList.remove('hide');
-  if(S.dict[dk(k)]===undefined){const fp=fetchWord(k);await Promise.race([fp,sleep(2000)]);if(S.dict[dk(k)]===undefined)fp.then(()=>{if(PW&&PW.k===k&&S.dict[dk(k)]&&!PW.def&&!$('pop').classList.contains('hide'))openWord(k,PW.ctx,PW.time,PW.src)})}
+  if(S.dict[dk(k)]===undefined){const fp=fetchWord(k);await Promise.race([fp,sleep(window._tlx?700:2000)]);if(S.dict[dk(k)]===undefined)fp.then(()=>{if(PW&&PW.k===k&&S.dict[dk(k)]&&!PW.def&&!$('pop').classList.contains('hide'))openWord(k,PW.ctx,PW.time,PW.src)})}
   const d=S.dict[dk(k)];PW.ipa=ipaOf(k);
   if(d&&d.meanings.length){PW.def=d.meanings[0].d[0].d;PW.ex=d.meanings[0].d[0].e}
-  let h='<div class="pwh"><h2>'+esc(k)+' <button id="pw-say">🔊</button></h2>'+(window._tlx?'<span class="pw-tl">'+tlFlag(TL(),14)+' '+TLS[TL()].n+'</span><select id="pw-lv" hidden></select>':lvSelect('pw-lv',wLevel(k),true))+'</div>';
+  let h='<div class="pwh"><h2>'+esc(k)+' <button id="pw-say">🔊</button></h2>'+(window._tlx?'<span class="pw-tl">'+tlFlag(TL(),14)+' '+TLS[TL()].n+(tlFreqLv(k)?'<span class="pw-lvb lv-'+tlFreqLv(k)+'" title="Palabra n.º '+tlRank(k)+' más usada">'+tlFreqLv(k)+'</span>':'')+'</span><select id="pw-lv" hidden></select>':lvSelect('pw-lv',wLevel(k),true))+'</div>';
   if(PW.ipa)h+='<div class="pi">/'+esc(PW.ipa)+'/</div>';
   h+='<div class="es" id="pes">…</div>';
   if(d&&d.meanings.length)d.meanings.forEach(m=>{h+='<div class="pos">'+esc(m.p)+'</div>';m.d.forEach(x=>{h+='<div>• '+esc(x.d)+'</div>';if(x.e)h+='<div class="ex">“'+esc(x.e)+'”</div>'})});
@@ -2746,7 +2766,7 @@ return new Response(await r.arrayBuffer(),{status:r.status,headers:o});
 const WORKER_CODE=workerCode();
 function fillSettings(){
   fillLib();
-  document.body.classList.toggle('noown',!isOwner());
+  try{vwApply()}catch(e){document.body.classList.toggle('noown',!isOwner())}
   $('s-nat').innerHTML=LANGS.map(l=>'<option value="'+l[0]+'"'+(l[0]===NAT()?' selected':'')+'>'+l[2]+' '+l[1]+'</option>').join('');$('s-vol').value=Math.round(vol()*100);$('s-volv').textContent=Math.round(vol()*100)+'%';$('s-fs').value=String(S.fs||1);stFsSeg();stAcc();{const x=$('s-simfree');if(x)x.checked=!!S.simFree}
   $('s-api').value=S.apikey;$('s-worker').value=S.worker;$('s-chunk').value=S.chunkMin;$('wcode').textContent=WORKER_CODE;$('s-gkey').value=S.gkey||'';$('s-gmodel').value=S.gmodel||'gemini-3.5-flash-lite';$('g-test').textContent='';updChips();fillVoice();storeInfo();$('s-sfx').checked=S.sfx!==false;
 }
@@ -2875,7 +2895,7 @@ const WR_BASIC=['people','good','bad','think','thing','things','very','nice','re
 const WR_CONN=['however','moreover','furthermore','in addition','on the other hand','therefore','nevertheless','although','even though','despite','in spite of','in contrast','as a result','for instance','for example','firstly','secondly','finally','in conclusion','to sum up','whereas','while','consequently','besides','what is more','on the whole','as far as i am concerned','in my opinion','not only','as well as','unless','otherwise','that is why','owing to','due to'];
 const STOP=new Set('that this with have from they their would there about which been were will your what when then than them these those because also just more most some such into over only other very much many even still while where being does done make made like'.split(' '));
 const RUB=[['task','Task achievement'],['organisation','Organización'],['vocabulary','Vocabulario'],['language','Language use'],['mechanics','Mechanics']];
-const wrWords=t=>(t.match(/[A-Za-z0-9'’-]+/g)||[]).length;
+const wrWords=t=>window._tlx?tlTokens(t).filter(w=>/[\p{L}\p{N}]/u.test(w)).length:(t.match(/[A-Za-z0-9'’-]+/g)||[]).length;
 function wrRead(){S.wr.level=$('w-level').value;S.wr.type=$('w-type').value;save()}
 function wrPick(){
   const k=Object.keys(S.vocab);
@@ -2930,7 +2950,7 @@ function wrToggleSample(){S.wr.showSample=!S.wr.showSample;save();renderWrGuide(
 async function wrGuide(){
   wrRead();
   const box=$('w-guide');
-  if(!hasG()){if(window._tlx){toast('✍ Para '+TLS[TL()].n.toLowerCase()+', Writing necesita la IA (Gemini) para crear tareas y corregir.');return}wrLocalTask();return}
+  if(!hasG()){if(window._tlx){wrLocalTaskX();return}wrLocalTask();return}
   box.innerHTML='<div class="sheet" style="margin-bottom:12px"><p class="msg">⏳ Creando la tarea y el boceto modelo...</p></div>';
   const lv=S.wr.level,ty=S.wr.type,[lo,hi]=WR_RANGE[lv],sl={A1:'35-45',A2:'65-80',B1:'110-130',B2:'160-180',C1:'230-250',C2:'290-310'}[lv]||'160-180';
   const u='Create a Cambridge-style writing task.\nLevel: '+lv+'. Text type: '+ty+'. Target length: '+lo+'-'+hi+' words.\n'+(S.wr.words.length?'The student must naturally include these words: '+S.wr.words.join(', ')+'.\n':'')+
@@ -3001,7 +3021,7 @@ async function wrCheck(){
   if(n<15){toast('Escribe un poco más (mínimo ~15 palabras)');return}
   const out=$('w-analysis');
   const lv=S.wr.level,[lo,hi]=WR_RANGE[lv];
-  if(!hasG()){if(window._tlx){toast('✍ La corrección en '+TLS[TL()].n.toLowerCase()+' necesita la IA (Gemini).');return}wrSaveAnalysis(wrLocalCheck(text,lv),text,lv);return}
+  if(!hasG()){wrSaveAnalysis(window._tlx?wrLocalCheckX(text,lv):wrLocalCheck(text,lv),text,lv);return}
   out.innerHTML='<p class="msg">⏳ El profesor está revisando tu texto...</p>';
   const u='Mark this student text like a strict Cambridge examiner.\nTarget level: '+lv+'. Text type: '+S.wr.type+'.\nTask: '+(S.wr.task||'(free topic, judge coherence of the text itself)')+'\nRequired words (should appear naturally): '+(S.wr.words.join(', ')||'none')+'\nWord count: '+n+' (target '+lo+'-'+hi+').\nStudent text:\n"""\n'+text+'\n"""\n\n'+
    'Scoring: 5 criteria, each an integer 0-4 (4 = almost flawless for the level; be demanding). task = content/task achievement and word count; organisation = paragraphing, cohesion, connectors; vocabulary = range and precision; language = grammar range and accuracy; mechanics = spelling, punctuation, capitalisation. If far under the minimum words, task max 2.\n'+
@@ -4341,7 +4361,7 @@ const CSTEP={learn:'Aprende',practice:'Practica',test:'Prueba final'};
 function cLv(){return LEVELS.includes(S.course.lv)?S.course.lv:S.level}
 function cProg(lv){S.course.prog=S.course.prog||{};return S.course.prog[lv]||(S.course.prog[lv]={u:0,step:'learn',i:0,ok:0,seq:null})}
 function cDone(lv){S.course.done=S.course.done||{};return S.course.done[lv]||(S.course.done[lv]={})}
-function cFront(lv){const d=cDone(lv);let u=0;while(u<12&&d[u]!=null)u++;return u}
+function cFront(lv){const d=cDone(lv);let u=0;while(u<SYL[lv].length&&d[u]!=null)u++;return u}
 function cUnlocked(lv,u){return true}
 function cUnits(lv){S.course.units=S.course.units||{};return S.course.units[lv]||(S.course.units[lv]={})}
 function cSetLv(l){S.course.lv=l;S.course.view='map';save();renderCourse()}
@@ -4349,7 +4369,7 @@ const COURSE={"A1":[[["hello","hola","Hello, my name is Anna.","hɛˈloʊ"],["na
 function cExesFill(lv,u){const U=cUnits(lv)[u];if(!U||U.exesDone===NAT())return;const its=U.items;
   Promise.all([trList(its.map(x=>x.ex)),NAT()==='es'?Promise.resolve(null):trList(its.map(x=>x.w))]).then(([a,b])=>{its.forEach((x,i)=>{if(a[i])x.exes=a[i];if(b&&b[i])x.es=b[i]});U.exesDone=NAT();save();if(S.course.view==='learn')cRenderLearn()}).catch(()=>{})}
 async function cLesson(lv,u){
-  const U=cUnits(lv);
+  const U=cUnits(lv);{const gv=((S.gvoc||{})[TL()]||{})[lv+':'+u];if(gv&&!(U[u]&&U[u].items&&U[u].items.length))U[u]=JSON.parse(JSON.stringify(gv))}
   if(!window._tlx&&COURSE[lv]&&COURSE[lv][u]&&!(U[u]&&U[u].pre===2)){
     U[u]={pre:2,intro:'Unidad '+(u+1)+': '+SYL[lv][u][2]+'. Escucha cada palabra (🔊), mira el ejemplo y guarda las que quieras repasar.',items:COURSE[lv][u].map(([w,es,ex,ipa])=>({w,es,ipa:ipa||'',ex,exes:'',type:/\s/.test(w.trim())?'phrase':'word',src:'c',lv,unit:u})),ts:Date.now()};save();
   }
@@ -4357,11 +4377,11 @@ async function cLesson(lv,u){
   if(U[u]&&U[u].items&&U[u].items.length)return U[u];
   if(!hasG())throw new Error('NOKEY');
   const used=Object.values(U).flatMap(x=>(x.items||[]).map(y=>y.w)).slice(-120),t=SYL[lv][u];
-  const q='You are writing lesson '+(u+1)+' of 12 of a CEFR '+lv+' English vocabulary course based on the Cambridge English Vocabulary Profile and the official Cambridge exam word lists for that level.\nTopic: '+t[1]+'.\nGive the 8 most useful '+lv+'-level WORDS for this topic and 4 useful PHRASES or chunks (collocations, fixed expressions'+(lv>='B1'?', phrasal verbs':'')+') that learners at this level really need. Order them from most to least frequent.'+(used.length?'\nDo NOT repeat these, already taught: '+used.join(', '):'')+'\nReturn JSON: {"intro":"one short Spanish sentence introducing the lesson","items":[{"w":"word or phrase exactly as used","es":"short Spanish translation","ipa":"IPA without slashes (words only)","ex":"natural example sentence at level '+lv+' that contains the exact word or phrase","exes":"Spanish translation of the example","type":"word|phrase"}]}';
+  const q='You are writing lesson '+(u+1)+' of '+SYL[lv].length+' of a CEFR '+lv+' English vocabulary course based on the Cambridge English Vocabulary Profile and the official Cambridge exam word lists for that level.\nTopic: '+t[1]+'.\nGive the 8 most useful '+lv+'-level WORDS for this topic and 4 useful PHRASES or chunks (collocations, fixed expressions'+(lv>='B1'?', phrasal verbs':'')+') that learners at this level really need. Order them from most to least frequent.'+(used.length?'\nDo NOT repeat these, already taught: '+used.join(', '):'')+'\nReturn JSON: {"intro":"one short Spanish sentence introducing the lesson","items":[{"w":"word or phrase exactly as used","es":"short Spanish translation","ipa":"IPA without slashes (words only)","ex":"natural example sentence at level '+lv+' that contains the exact word or phrase","exes":"Spanish translation of the example","type":"word|phrase"}]}';
   const j=await aiJSON('You are an expert Cambridge English course writer. Reply with ONE valid JSON object only.',q,3000,90000);
   const items=(j.items||[]).filter(x=>x&&x.w&&x.es).slice(0,12).map(x=>({w:String(x.w).trim(),es:String(x.es),ipa:String(x.ipa||'').replace(/^\/|\/$/g,''),ex:String(x.ex||''),exes:String(x.exes||''),type:x.type==='phrase'||/\s/.test(String(x.w).trim())?'phrase':'word',src:'c',lv,unit:u}));
   if(items.length<6)throw new Error('La IA no devolvió suficientes palabras. Pulsa de nuevo.');
-  U[u]={intro:String(j.intro||''),items,ts:Date.now()};save();return U[u];
+  U[u]={intro:String(j.intro||''),items,ts:Date.now()};S.gvoc=S.gvoc||{};(S.gvoc[TL()]=S.gvoc[TL()]||{})[lv+':'+u]=U[u];save();return U[u];
 }
 function cIsSaved(w){return S.course.saved.some(x=>x.w===w)}
 function cToggleSave(lv,u,k){const it=cUnits(lv)[u].items[k];const i=S.course.saved.findIndex(x=>x.w===it.w);if(i>=0)S.course.saved.splice(i,1);else S.course.saved.unshift(Object.assign({},it,{added:Date.now()}));save();renderCourse();toast(i>=0?'Quitada de tus palabras del curso':'⭐ Guardada en tus palabras del curso')}
@@ -4373,15 +4393,15 @@ function renderCourse(){
   if(S.course.view==='learn')return cRenderLearn();
   if(S.course.view==='saved')return cRenderSaved();
   const learned=Object.values(S.course.learned||{}).filter(x=>x.lv===lv).length,due=cDueN();
-  const pu=Math.min(11,P.u),pt=SYL[lv][pu],isDone=D[P.u]!=null&&P.step==='learn'&&!P.i;
-  const cu=isDone?Math.min(11,front):pu,ct=SYL[lv][cu];
-  let h='<div class="lhead"><div class="grow"><h2>🎓 Curso de inglés</h2><p class="msg">12 unidades por nivel con el vocabulario que recomienda Cambridge. Avanza en orden: tu progreso se guarda en cada paso.</p></div></div>';
-  h+='<div class="lvchips">'+LEVELS.map(l=>{const n=Object.keys(cDone(l)).length;return'<button class="'+(l===lv?'on':'')+'" onclick="cSetLv(\''+l+'\')" title="'+LVINFO[l][0]+'">'+l+(n?' <small style="opacity:.7">'+n+'/12</small>':'')+'</button>'}).join('')+'</div>';
-  h+='<div class="chero"><div style="font-size:3rem">'+ct[0]+'</div><div class="grow"><div class="msg">'+lv+' · '+LVINFO[lv][0]+' · '+Object.keys(D).length+'/12 unidades · '+learned+' palabras aprendidas</div><h2>Unidad '+(cu+1)+': '+esc(ct[2])+'</h2><div class="msg">'+esc(ct[1])+(cu===P.u&&!isDone?' · vas en: <b>'+CSTEP[P.step]+'</b>'+(P.i?' ('+P.i+' hechos)':''):'')+'</div></div>';
-  h+=front>=12&&isDone?'<div><b>🏆 ¡Nivel completado!</b><br><button class="on cgo" onclick="cSetLv(\''+(LEVELS[LEVELS.indexOf(lv)+1]||lv)+'\')">Siguiente nivel ▶</button></div>':'<button class="on cgo" onclick="cOpen('+cu+')">▶ '+(cu===P.u&&(P.i||P.step!=='learn')?'Continuar':'Empezar')+'</button>';
+  const pu=Math.min(SYL[lv].length-1,P.u),pt=SYL[lv][pu],isDone=D[P.u]!=null&&P.step==='learn'&&!P.i;
+  const cu=isDone?Math.min(SYL[lv].length-1,front):pu,ct=SYL[lv][cu];
+  let h='<div class="lhead"><div class="grow"><h2>🎓 Curso de inglés</h2><p class="msg">'+SYL[lv].length+' unidades por nivel con el vocabulario que recomienda Cambridge. Avanza en orden: tu progreso se guarda en cada paso.</p></div></div>';
+  h+='<div class="lvchips">'+LEVELS.filter(l=>tlLvOk(l)).map(l=>{const n=Object.keys(cDone(l)).length;return'<button class="'+(l===lv?'on':'')+'" onclick="cSetLv(\''+l+'\')" title="'+LVINFO[l][0]+'">'+l+(n?' <small style="opacity:.7">'+n+'/'+SYL[l].length+'</small>':'')+'</button>'}).join('')+'</div>';
+  h+='<div class="chero"><div style="font-size:3rem">'+ct[0]+'</div><div class="grow"><div class="msg">'+lv+' · '+LVINFO[lv][0]+' · '+Object.keys(D).length+'/'+SYL[lv].length+' unidades · '+learned+' palabras aprendidas</div><h2>Unidad '+(cu+1)+': '+esc(ct[2])+'</h2><div class="msg">'+esc(ct[1])+(cu===P.u&&!isDone?' · vas en: <b>'+CSTEP[P.step]+'</b>'+(P.i?' ('+P.i+' hechos)':''):'')+'</div></div>';
+  h+=front>=SYL[lv].length&&isDone?'<div><b>🏆 ¡Nivel completado!</b><br><button class="on cgo" onclick="cSetLv(\''+(LEVELS[LEVELS.indexOf(lv)+1]||lv)+'\')">Siguiente nivel ▶</button></div>':'<button class="on cgo" onclick="cOpen('+cu+')">▶ '+(cu===P.u&&(P.i||P.step!=='learn')?'Continuar':'Empezar')+'</button>';
   h+='</div>';
   h+='<div class="row"><button onclick="S.course.view=\'saved\';renderCourse()">⭐ Mis palabras del curso ('+S.course.saved.length+')</button><button'+(due?' class="on"':'')+' onclick="cReview()">🔁 Repaso del curso ('+due+' pendientes)</button></div>';
-  h+='<p class="fine">✅ Las 72 unidades ya vienen listas, con audio de cada palabra, frase y ejemplo (funcionan sin IA y sin esperar). Puedes entrar a cualquier unidad.</p>';
+  h+='<p class="fine">✅ Las primeras 12 unidades de cada nivel vienen listas con audio (sin IA y sin esperar); las demás llegan ya hechas desde la biblioteca. Puedes entrar a cualquier unidad.</p>';
   h+='<div class="cpath">'+SYL[lv].map((t,u)=>{const st=D[u]!=null?'done':u===front?'cur':'open';return'<div class="cu '+st+'" onclick="cOpen('+u+')"><div class="cnode">'+(st==='lock'?'🔒':t[0])+'</div><div><b>'+(u+1)+'. '+esc(t[2])+'</b><small>'+esc(t[1])+'</small>'+(D[u]!=null?'<div class="stars">'+'★'.repeat(D[u])+'☆'.repeat(3-D[u])+'</div>':u===P.u&&(P.i||P.step!=='learn')?'<div class="kbd">en curso · '+CSTEP[P.step]+'</div>':'')+'</div></div>'}).join('')+'</div>';
   el.innerHTML=h;
 }
@@ -4451,7 +4471,7 @@ function cStepDone(pct){
   if(pct>=60){
     const stars=pct>=90?3:pct>=75?2:1,D=cDone(lv);D[u]=Math.max(D[u]||0,stars);
     L.items.forEach(x=>{if(!S.course.learned[x.w])S.course.learned[x.w]=Object.assign({},x,{box:1,due:dueIn(1)})});
-    const next=Math.min(11,u+1);S.course.prog[lv]=u<11?{u:next,step:'learn',i:0,ok:0,seq:null}:{u,step:'learn',i:0,ok:0,seq:null};S.course.view='map';save();
+    const next=Math.min(SYL[lv].length-1,u+1);S.course.prog[lv]=u<SYL[lv].length-1?{u:next,step:'learn',i:0,ok:0,seq:null}:{u,step:'learn',i:0,ok:0,seq:null};S.course.view='map';save();
     el.innerHTML='<div class="gwrap"><div class="gcard gend"><div style="font-size:3rem">🏆</div><div class="stars" style="font-size:2.2rem">'+'★'.repeat(stars)+'☆'.repeat(3-stars)+'</div><div class="big">'+pct+'<small>%</small></div><p class="gsub">¡Unidad '+(u+1)+' completada! '+L.items.length+' palabras nuevas pasan a tu repaso del curso.</p><div class="gwords">'+L.items.map(x=>'<span onclick="say(\''+esc(x.w).replace(/'/g,"\\'")+'\')">🔊 '+esc(x.w)+'</span>').join('')+'</div><div class="row" style="justify-content:center;margin-top:12px">'+(u<11?'<button class="on" onclick="cOpen('+next+')">▶ Unidad '+(next+1)+': '+esc(SYL[lv][next][2])+'</button>':'<button class="on" onclick="S.course.view=\'map\';renderCourse()">🏆 Ver nivel completado</button>')+'<button onclick="S.course.view=\'map\';renderCourse()">Volver al mapa</button></div></div></div>';
     bumpStats(Math.max(pct,80));
   }else{
@@ -4657,7 +4677,7 @@ function renderProfile(){
   const tile=(v,k)=>'<div class="sheet"><div class="v">'+v+'</div><div class="k">'+k+'</div></div>';
   h+='<div class="pgt">'+tile('⚡ '+S.stats.xp,'XP total')+tile('🔥 '+S.stats.streak,'días de racha')+tile(Math.round(tsec/60)+' min','practicados en total')+tile(Object.keys(S.vocab).length,'palabras guardadas')+tile(plays,'partidas jugadas')+tile(acc==null?'—':acc+'%','precisión en juegos')+'</div>';
   h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🎮 Estadísticas por juego</div><div class="pgames">'+GAMES.map(g=>{const st=S.gstats[g.id];return'<div class="pgm'+(st?'':' off')+'"><span class="gi2">'+g.ic+'</span><b>'+g.n+'</b><div class="kbd">'+(st?st.n+' partida'+(st.n>1?'s':'')+' · mejor '+st.best+(g.id==='rush'?' pts':'%')+' · media '+Math.round(st.sum/st.n)+'%<br>última: '+new Date(st.last).toLocaleDateString():'Sin jugar todavía')+'</div>'+(st?'<div class="bar2"><i style="width:'+Math.round(st.sum/st.n)+'%"></i></div>':'')+'</div>'}).join('')+'</div></div>';
-  h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🎓 Curso por nivel</div>'+LEVELS.map(l=>{const d=(S.course.done||{})[l]||{},n=Object.keys(d).length,stars=Object.values(d).reduce((a,x)=>a+x,0);return'<div class="hrow" style="grid-template-columns:60px 1fr 120px"><span>'+lvTag(l)+'</span><div class="tr2"><i style="width:'+Math.round(n/12*100)+'%"></i></div><b>'+n+'/12 · '+stars+'★</b></div>'}).join('')+'</div>';
+  h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🎓 Curso por nivel</div>'+LEVELS.map(l=>{const d=(S.course.done||{})[l]||{},n=Object.keys(d).length,stars=Object.values(d).reduce((a,x)=>a+x,0);return'<div class="hrow" style="grid-template-columns:60px 1fr 120px"><span>'+lvTag(l)+'</span><div class="tr2"><i style="width:'+Math.round(n/SYL[l].length*100)+'%"></i></div><b>'+n+'/'+SYL[l].length+' · '+stars+'★</b></div>'}).join('')+'</div>';
   const GN=Object.fromEntries(GAMES.map(g=>[g.id,g]));
   h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🕘 Historial de partidas</div>'+(S.ghist.length?S.ghist.slice(0,25).map(r=>{const g=GN[r.id]||{ic:'🎮',n:r.id},er=(r.log||[]).filter(x=>!x.ok);return'<details class="vi"><summary>'+g.ic+' <b>'+esc(g.n)+'</b> <span class="badge">'+(r.id==='rush'?r.ok+' pts':r.pct+'%')+'</span> <span class="kbd">'+new Date(r.ts).toLocaleString()+' · '+r.ok+'/'+r.tot+(er.length?' · '+er.length+' errores':'')+'</span></summary>'+((r.log||[]).length?(r.log.map(x=>'<div class="rrow '+(x.ok?'ok':'no')+'"><span>'+(x.ok?'✔':'✘')+'</span><div class="grow"><b>'+esc(x.w)+'</b> <small>'+esc(x.es)+'</small>'+(x.ok?'':'<div class="kbd">Tu respuesta: <s>'+esc(x.y||'—')+'</s> · Correcta: <b>'+esc(x.c||x.w)+'</b></div>')+'</div></div>').join('')):'<p class="msg">Sin detalle.</p>')+'</details>'}).join(''):'<p class="msg">Aún no juegas. Ve a 📚 Vocabulario → 🎮 Juegos.</p>')+'</div>';
   h+='<div class="sh" style="margin:6px 0 10px">📈 Tu progreso</div>';
@@ -8485,10 +8505,10 @@ async function tlExamPack(lv){const c=TL(),L=TLS[c];
   const P={read:{t:String(j.read&&j.read.t||'Lectura'),txt:String(j.read&&j.read.txt||''),q:qq(j.read&&j.read.q)},lis:{t:String(j.lis&&j.lis.t||'Audio'),txt:String(j.lis&&j.lis.txt||''),q:qq(j.lis&&j.lis.q)},
     mc:(j.mc||[]).map(q=>tlQ({t:'mc',stem:q[0],opts:q[1],ans:q[2],why:q[3]})).filter(Boolean),gap:(j.gap||[]).map(q=>tlQ({t:'gap',stem:q[0],acc:q[1],why:q[2]})).filter(Boolean),fix:(j.fix||[]).map(q=>tlQ({t:'fix',s:q[0],wrong:q[1],right:q[2],why:q[3]})).filter(Boolean)};
   if(!P.read.txt||P.read.q.length<2)throw new Error('La IA no devolvió el examen completo.');
-  S.gexam=S.gexam||{};S.gexam[c+lv]=P;save();return P}
+  S.gexam=S.gexam||{};S.gexam[c+lv]=P;S.gexl=S.gexl||{};{const L2=(S.gexl[c]=S.gexl[c]||{});(L2[lv]=L2[lv]||[]).push(P);if(L2[lv].length>6)L2[lv].shift()}save();return P}
 {const _exs=lxExamStart;lxExamStart=async function(lv){TLPACK=null;
-  if(window._tlx&&!lxExLocked(lv)&&!(lxS().svx&&lxS().svx[lv])){TLPACK=(S.gexam&&S.gexam[TL()+lv])||null;
-    if(hasG()){tlGenOverlay(true,'Preparando tu examen '+lv+' con lectura y audio…');try{TLPACK=await tlExamPack(lv)}catch(e){if(!TLPACK)toast('⚠ No se pudo crear la lectura y el audio: haré el examen con los ejercicios del curso.')}tlGenOverlay(false)}}
+  if(window._tlx&&!lxExLocked(lv)&&!(lxS().svx&&lxS().svx[lv])){TLPACK=tlPackPick(lv);
+    if(!TLPACK&&hasG()){tlGenOverlay(true,'Preparando tu examen '+lv+' con lectura y audio…');try{TLPACK=await tlExamPack(lv)}catch(e){if(!TLPACK)toast('⚠ No se pudo crear la lectura y el audio: haré el examen con los ejercicios del curso.')}tlGenOverlay(false)}}
   return _exs(lv)}}
 
 /* ---------- tarjeta de palabra en el idioma que estudias ---------- */
@@ -8500,7 +8520,7 @@ const dk=k=>window._tlx?TL()+':'+k:k;
     let M=(j[12]||[]).slice(0,3).map(m=>({p:String(m[0]||''),d:(m[1]||[]).slice(0,2).map(d=>({d:String(d[0]||''),e:String(d[2]||'')}))})).filter(m=>m.d.length);
     if(!M.length)M=(j[1]||[]).slice(0,3).map(b=>({p:String(b[0]||''),d:[{d:(b[1]||[]).slice(0,6).join(', '),e:''}]})).filter(m=>m.d[0].d);
     const ex=((j[13]||[])[0]||[]).map(x=>String(x[0]||'').replace(/<\/?b>/g,'')).filter(Boolean);if(ex.length&&M.length&&!M[0].d[0].e)M[0].d[0].e=ex[0];
-    S.dict[key]={ipa:(TLCJK()?(rom||tlRom(k)):''),audio:'',meanings:M};save()}catch(e){}}}
+    S.dict[key]={ipa:(TL_ROMX.includes(TL())?(rom||tlRom(k)):''),audio:'',meanings:M};{const tr=s0.map(x=>x&&x[0]).filter(x=>typeof x==='string').join('');if(tr&&!S.trmap[trK(k)])S.trmap[trK(k)]=tr}save()}catch(e){}}}
 
 /* ---------- textos de la interfaz que nombran el idioma o el examen ---------- */
 function tlTxt(s){if(!window._tlx)return s;const L=TLS[TL()],ex=TL_EXS[TL()];
@@ -8650,7 +8670,7 @@ ar:{A1:[['ـَ','Vocales cortas y largas','حركات · ا و ي'],['👤','Pro
 
 /* ---------- Aprender: Gramática | Vocabulario ---------- */
 function lxAreaHtml(){const g=lxS(),a=g.area||'gram',nG=GRAM.length,lv=cLv(),nV=Object.keys(cDone(lv)).length;
-  return '<div class="lx-area"><button class="'+(a==='gram'?'on':'')+'" onclick="lxArea(\'gram\')"><span class="la-ic">📘</span><span><b>Gramática</b><small>'+nG+' clases · reglas, práctica y examen</small></span></button><button class="'+(a==='voc'?'on':'')+'" onclick="lxArea(\'voc\')"><span class="la-ic">📗</span><span><b>Vocabulario</b><small>12 unidades por nivel · '+lv+': '+nV+'/12</small></span></button></div>'}
+  return '<div class="lx-area"><button class="'+(a==='gram'?'on':'')+'" onclick="lxArea(\'gram\')"><span class="la-ic">📘</span><span><b>Gramática</b><small>'+nG+' clases · reglas, práctica y examen</small></span></button><button class="'+(a==='voc'?'on':'')+'" onclick="lxArea(\'voc\')"><span class="la-ic">📗</span><span><b>Vocabulario</b><small>'+SYL[lv].length+' unidades por nivel · '+lv+': '+nV+'/'+SYL[lv].length+'</small></span></button></div>'}
 function lxArea(a){const g=lxS();g.area=a;LX=null;if(a==='voc'){S.course.view='map';S.course.lv=S.course.lv||S.level;if(G&&G.host==='course'){try{gStopAudio()}catch(e){}G=null}}save();renderLearn();window.scrollTo({top:0})}
 {const _rl=renderLearn;renderLearn=function(){const g=lxS(),nav=$('lnav');
   if(g.area==='voc'&&!LX){if(nav){nav.innerHTML=lxAreaHtml();nav.classList.remove('hide')}return renderCourse()}
@@ -8670,6 +8690,152 @@ async function stSaveAll(btn){if(btn){btn.disabled=true;btn.textContent='Guardan
 {const _sw=tlSwitch;tlSwitch=function(code,quiet){_sw(code,quiet);if(code==='es'&&NAT()==='es')setTimeout(()=>toast('ℹ️ Para estudiar español, elige en Ajustes → “Idioma de las traducciones” tu idioma nativo (por ejemplo, English o Português).'),900)}}
 
 tlInit();tlApplyGram();tlHdr();tlLibs();
+
+/* ===================== v39: biblioteca compartida, material ×3, niveles por idioma, vistas, tutoriales ===================== */
+/* ---------- hasta qué nivel llega cada idioma ---------- */
+const TL_MAX={en:'C2',es:'C2',pt:'C1',fr:'C1',de:'C1',it:'C1',zh:'B2',ja:'B2',ko:'B2',ar:'B2',hi:'B2'};
+function tlLvOk(lv,c){const L=['A1','A2','B1','B2','C1','C2'];return lv==='Habla'||L.indexOf(lv)<=L.indexOf(TL_MAX[c||TL()]||'C2')}
+/* ---------- situaciones reales: una serie extra de clases para todos los idiomas ---------- */
+const TL_SIT={A1:[['✈️','En el aeropuerto'],['🏨','Registrarse en un hotel'],['🛒','En el supermercado'],['🚕','Tomar un taxi'],['☕','En la cafetería'],['📱','Dar tu número y tu correo'],['🎂','Cumpleaños y felicitaciones'],['🆘','Pedir ayuda']],
+ A2:[['🏥','En el médico'],['🏦','En el banco'],['📦','Devolver un producto'],['🍳','Seguir una receta'],['🚆','Comprar billetes de tren o bus'],['🏠','Alquilar una habitación'],['💬','Contar una anécdota'],['🗺️','Planear un viaje con amigos']],
+ B1:[['💼','Una entrevista de trabajo'],['📧','Escribir un email formal'],['🤝','Resolver un malentendido'],['📢','Quejarse con educación'],['🎤','Hacer una presentación corta'],['🧑‍💻','Reunión por videollamada'],['📚','Hablar de un libro o una película'],['🏡','Describir tu ciudad ideal']],
+ B2:[['⚖️','Debatir un tema polémico'],['💰','Negociar un precio o un salario'],['📰','Comentar una noticia'],['🧠','Explicar un proceso complejo'],['🎓','Escribir un ensayo de opinión'],['🌍','Hablar de problemas globales'],['🎙️','Dar una charla persuasiva'],['🧾','Redactar un informe']],
+ C1:[['🏛️','Lenguaje académico en una conferencia'],['📑','Redactar una propuesta profesional'],['🎭','Ironía, humor y doble sentido'],['🧩','Argumentar con matices'],['🗞️','Analizar un editorial'],['🤵','Comunicación diplomática']],
+ C2:[['🖋️','Estilo literario'],['⚖️','Lenguaje jurídico'],['🔬','Escritura científica'],['🎨','Crítica de arte y cultura'],['🗣️','Variedades regionales y registros'],['🧠','Retórica avanzada']]};
+function tlSitStubs(c){const out=[];Object.keys(TL_SIT).forEach(lv=>{if(!tlLvOk(lv,c))return;TL_SIT[lv].forEach((x,i)=>out.push({id:c+'_s'+lv+i,lv,ic:x[0],t:'Situación real: '+x[1],f:'Diálogo modelo · frases clave · gramática en uso',why:'Una situación de la vida real paso a paso: el diálogo, las frases que necesitas y la gramática que aparece.',c:[],e:[],k:[],r:[],q:[],gen:1}))});return out}
+tlApplyGram=function(){const c=TL(),cache=(S.gcls&&S.gcls[c])||{},gx=(S.gx&&S.gx[c])||{};
+  const fill=t=>{if(t.gen&&cache[t.id])Object.assign(t,cache[t.id],{gen:2});const x=gx[t.id];if(x&&x.q&&x.q.length){t.q0=t.q0||t.q.slice();t.q=t.q0.concat(x.q)}return t};
+  let base=c==='en'?GRAM_EN.slice():(COURSES[c]||[]).concat(tlOutline(c).filter(t=>tlLvOk(t.lv,c)));
+  base=base.concat(tlSitStubs(c)).map(fill);const ord=LEVELS.concat(['Habla']);
+  base=base.map((t,i)=>[t,i]).sort((a,b)=>(ord.indexOf(a[0].lv)-ord.indexOf(b[0].lv))||(a[1]-b[1])).map(x=>x[0]);GRAM.length=0;base.forEach(t=>GRAM.push(t))};
+tlPrefetch=async function(){if(TLPF||!hasG()||!isOwner())return;const lv=S.level,next=GRAM.filter(t=>t.lv===lv&&tlNeedsGen(t)&&lxFree(t)).slice(0,2);if(!next.length)return;TLPF=1;try{for(const t of next){try{await tlGenClass(t)}catch(e){break}}}finally{TLPF=0}};
+
+/* ---------- práctica extra: 12 ejercicios nuevos por clase (refuerzo + desafío) ---------- */
+async function tlGenExtra(t){const c=TL(),L=TLS[c],cjk=TLCJK(),rom=c==='ja'?'romaji':c==='zh'?'pinyin':'romanization';
+  const sys='You are an expert '+L.en+' teacher writing exercises for Spanish-speaking learners. Reply with ONE valid JSON object only.';
+  const u='Write 12 NEW practice exercises for the lesson "'+t.t+'" (key forms: '+t.f+') of a '+L.en+' course, CEFR '+t.lv+'. They must be different from these existing ones: '+t.q.slice(0,8).map(q=>q[1]).join(' | ')+'.\nExercise sentences and answers in '+L.en+(cjk?' (native script; in "ord" separate words with spaces; in "acc" also accept the '+rom+')':'')+'; explanations ("why") in Spanish. Make 6 of them easy-medium (refuerzo) and 6 harder (desafío) with realistic contexts.\nReturn JSON {"q":[...]} with 4 items like {"t":"mc","stem":"sentence with ___","opts":["","",""],"ans":0,"why":""}, 4 like {"t":"gap","stem":"sentence with ___ (hint in Spanish)","acc":["answer"],"why":""}, 2 like {"t":"fix","s":"sentence with ONE error","wrong":"wrong part copied exactly","right":"correction","why":""} and 2 like {"t":"ord","s":"correct sentence of 4-9 words","es":"Spanish translation"}.';
+  const j=await aiJSON(sys,u,4000,90000),Q=(j.q||[]).map(tlQ).filter(Boolean);if(Q.length<6)throw new Error('ejercicios incompletos');
+  S.gx=S.gx||{};(S.gx[c]=S.gx[c]||{})[t.id]={q:Q};t.q0=t.q0||t.q.slice();t.q=t.q0.concat(Q);save();return t}
+
+/* ---------- vocabulario ×3: 36 unidades por nivel ---------- */
+const SYL_X={A1:[['🎨','Colours & clothes','Colores y ropa'],['🦵','The body','El cuerpo'],['🐶','Animals','Animales'],['☀️','Weather basics','El tiempo (básico)'],['👩‍🍳','Jobs','Profesiones'],['🏙️','Places in town','Lugares de la ciudad'],['🚌','Transport','Transporte'],['🎸','Hobbies','Pasatiempos'],['⚽','Sports','Deportes'],['📅','Days & months','Días y meses'],['🛍️','Shopping basics','Compras básicas'],['😊','Feelings','Sentimientos'],['✏️','School things','Cosas de la escuela'],['🍴','In the kitchen','En la cocina'],['🛋️','Furniture','Muebles'],['🍌','Fruit & vegetables','Frutas y verduras'],['🥤','Drinks & cafés','Bebidas y cafeterías'],['🌳','Nature','Naturaleza'],['🧹','Housework','Tareas de la casa'],['🌎','Countries & nationalities','Países y nacionalidades'],['📏','Basic adjectives','Adjetivos básicos'],['🏃','Everyday verbs','Verbos de cada día'],['🕒','Telling the time','Decir la hora'],['🎉','Holidays & celebrations','Fiestas y celebraciones']],
+ A2:[['👕','Clothes & sizes','Ropa y tallas'],['🍂','Seasons & weather','Estaciones y clima'],['🧭','Directions','Direcciones'],['🎮','Free time','Tiempo libre'],['📱','Phones & technology','Teléfonos y tecnología'],['🎬','Music & films','Música y cine'],['😢','Emotions','Emociones'],['🧑','Personality','Personalidad'],['🧔','Describing people','Describir personas'],['🏞️','City & countryside','Ciudad y campo'],['🥘','Cooking','Cocinar'],['🏋️','Fitness','Ejercicio'],['🎊','Celebrations','Celebraciones'],['🧸','Childhood','La infancia'],['🔮','Plans & future','Planes y futuro'],['🐱','Pets','Mascotas'],['💵','Money & prices','Dinero y precios'],['🚑','Emergencies','Emergencias'],['🛎️','Hotel problems','Problemas en el hotel'],['👍','Social media','Redes sociales'],['🏘️','Neighbours','Vecinos'],['🚦','Traffic & travel problems','Problemas de transporte'],['💌','Invitations','Invitaciones'],['🗨️','Useful expressions','Expresiones útiles']],
+ B1:[['🧳','Travel experiences','Experiencias de viaje'],['🏢','The office','La oficina'],['🥗','Healthy lifestyle','Vida sana'],['💞','Relationships','Relaciones'],['🌐','The internet','Internet'],['🚓','Crime & law','Delito y ley'],['🏮','Culture & traditions','Cultura y tradiciones'],['🍱','Eating habits','Hábitos de comida'],['🔑','Renting a home','Alquilar vivienda'],['🛒','Consumerism','Consumo'],['🏆','Competition','Competencia'],['📖','Books & reading','Libros y lectura'],['🔭','Science basics','Ciencia básica'],['🌡️','Climate','El clima'],['🤲','Volunteering','Voluntariado'],['🗣️','Learning languages','Aprender idiomas'],['🌆','Urban life','Vida urbana'],['📺','Advertising','Publicidad'],['🌟','Fame','La fama'],['🛠️','Problems & solutions','Problemas y soluciones'],['😤','Complaints','Quejas'],['☎️','Customer service','Atención al cliente'],['🔁','Everyday expressions','Expresiones cotidianas'],['🧲','Common collocations','Combinaciones frecuentes']],
+ B2:[['🌍','Global issues','Problemas globales'],['🗳️','Politics','Política'],['📈','Economy & business','Economía y negocios'],['🧠','Psychology','Psicología'],['🖼️','Arts & design','Arte y diseño'],['📰','The media','Los medios'],['🚀','Start-ups & innovation','Emprendimiento'],['⚕️','Health care','Salud pública'],['🎓','Education','Educación'],['🧳','Migration','Migración'],['🤖','Technology & ethics','Tecnología y ética'],['♻️','Climate solutions','Soluciones climáticas'],['🏖️','Tourism','Turismo'],['⚖️','Work-life balance','Equilibrio vida-trabajo'],['🤝','Negotiation','Negociación'],['📊','Presentations','Presentaciones'],['💡','Common idioms','Modismos frecuentes'],['🔁','Advanced expressions','Expresiones avanzadas'],['✉️','Formal emails','Emails formales'],['🎙️','Debate language','Lenguaje para debatir'],['🔬','Research','Investigación'],['🏛️','Law & justice','Ley y justicia'],['✊','Social change','Cambio social'],['🧲','Advanced collocations','Combinaciones avanzadas']],
+ C1:[['📚','Academic vocabulary','Vocabulario académico'],['💭','Abstract ideas','Ideas abstractas'],['🦉','Philosophy','Filosofía'],['📜','Literature','Literatura'],['💹','Finance','Finanzas'],['🕊️','Diplomacy','Diplomacia'],['🩺','Medicine','Medicina'],['🔤','Linguistics','Lingüística'],['🏗️','Architecture','Arquitectura'],['🏺','History','Historia'],['👥','Sociology','Sociología'],['🌱','Environmental policy','Política ambiental'],['🧭','Leadership','Liderazgo'],['🎯','Persuasion','Persuasión'],['🌫️','Nuance & hedging','Matices'],['🎩','Formal register','Registro formal'],['🐉','Advanced idioms','Modismos avanzados'],['🧩','Word formation','Formación de palabras'],['🌈','Metaphors','Metáforas'],['🗞️','Journalism','Periodismo'],['🛰️','Tech ethics','Ética tecnológica'],['🌐','Globalisation','Globalización'],['🏙️','Urban planning','Urbanismo'],['🔍','Critical thinking','Pensamiento crítico']],
+ C2:[['🖋️','Literary style','Estilo literario'],['🦄','Rare idioms','Modismos poco comunes'],['📿','Proverbs','Refranes'],['😂','Wordplay & humour','Juegos de palabras'],['⚖️','Legal language','Lenguaje jurídico'],['🧪','Scientific writing','Escritura científica'],['🎤','Political rhetoric','Retórica política'],['🗺️','Regional varieties','Variedades regionales'],['🛹','Slang & registers','Jerga y registros'],['🤐','Euphemisms','Eufemismos'],['🎭','Connotation','Connotación'],['📯','Archaic & formal words','Palabras cultas'],['🎯','Precise verbs','Verbos precisos'],['🧲','Expert collocations','Combinaciones expertas'],['🏛️','Academic debate','Debate académico'],['🖼️','Art criticism','Crítica de arte'],['📉','Advanced economics','Economía avanzada'],['🦉','Advanced philosophy','Filosofía avanzada'],['🎼','Poetic language','Lenguaje poético'],['🎬','Cultural references','Referencias culturales'],['🃏','Satire','Sátira'],['🔬','Precision vocabulary','Vocabulario preciso'],['🔄','Paraphrasing','Parafrasear'],['🎨','Stylistic devices','Recursos estilísticos']]};
+Object.keys(SYL_X).forEach(l=>{if(SYL[l]&&SYL[l].length<=12)SYL[l].push(...SYL_X[l])});
+async function libVocab(lv,u){return cLesson(lv,u)}
+
+/* ---------- biblioteca compartida: se crea una vez y todos la usan sin IA ---------- */
+const LIBK=['g','x','v','e'];
+function libObj(c){return {g:(S.gcls||{})[c]||{},x:(S.gx||{})[c]||{},v:(S.gvoc||{})[c]||{},e:(S.gexl||{})[c]||{}}}
+function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[root]=S[root]||{};const d=(S[root][c]=S[root][c]||{});Object.keys(src||{}).forEach(id=>{if(list){const a=d[id]||(d[id]=[]),seen=new Set(a.map(x=>x.read&&x.read.t));(src[id]||[]).forEach(p=>{if(!seen.has(p.read&&p.read.t)){a.push(p);n++}})}else if(!d[id]){d[id]=src[id];n++}})};
+  put('gcls','g',o.g);put('gx','x',o.x);put('gvoc','v',o.v);put('gexl','e',o.e,true);return n}
+async function libStatic(c){try{const r=await fetch('content/'+c+'.json',{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
+async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
+  snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
+async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};if(!force&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();
+  const [a,b]=await Promise.all([libStatic(c),libCloud(c)]);const n=libMerge(c,a)+libMerge(c,b);
+  if(n){save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}}return n}
+async function libPublish(c,quiet){try{if(!ACC.user){if(!quiet)toast('Inicia sesión con tu cuenta de dueño para publicar.');return false}const f=await fbInit(),{fs,D}=f,o=libObj(c),CHK=700000;
+  for(const k of LIBK){const js=JSON.stringify(o[k]||{}),parts=[];for(let i=0;i<js.length;i+=CHK)parts.push(js.slice(i,i+CHK));if(!parts.length)parts.push('{}');
+    const b=fs.writeBatch(D);parts.forEach((d,i)=>b.set(fs.doc(D,'sflib',c+'_'+k+'_'+i),{lang:c,kind:k,part:i,d,t:Date.now()}));for(let i=parts.length;i<parts.length+3;i++)b.delete(fs.doc(D,'sflib',c+'_'+k+'_'+i));await b.commit()}
+  if(!quiet)toast('☁ Publicado: todos los usuarios ya tienen este contenido sin IA');return true}
+  catch(e){toast('⚠ No se pudo publicar ('+(e.code||e.message)+'). Revisa las reglas de Firestore para la colección “sflib”.');return false}}
+function libExport(c){c=c||TL();const blob=new Blob([JSON.stringify(libObj(c))],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=c+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+function libStats(c){c=c||TL();const g=GRAM,gen=g.filter(t=>t.gen),genOk=gen.filter(t=>t.gen===2).length,gx=(S.gx||{})[c]||{},ex=g.filter(t=>gx[t.id]).length,lvls=LEVELS.filter(l=>tlLvOk(l,c)),gv=(S.gvoc||{})[c]||{};
+  let vt=0,vh=0;lvls.forEach(lv=>SYL[lv].forEach((s,u)=>{vt++;if((c==='en'&&u<12&&COURSE[lv]&&COURSE[lv][u])||gv[lv+':'+u])vh++}));
+  const el=(S.gexl||{})[c]||{},et=c==='en'?0:lvls.length*3,eh=c==='en'?0:lvls.reduce((a,l)=>a+Math.min(3,(el[l]||[]).length),0);
+  return {cls:[g.length-gen.length+genOk,g.length],ext:[ex,g.length],voc:[vh,vt],exm:[eh,et]}}
+let LIB={run:false,done:0,tot:0,msg:'',err:0};
+async function libBatch(){if(LIB.run){LIB.run=false;LIB.msg='Pausando…';libRender();return}if(!hasG()){toast('Conecta la IA (Gemini) para generar la biblioteca.');return}
+  const c=TL(),jobs=[];LIB={run:true,done:0,tot:0,msg:'Preparando…',err:0};
+  GRAM.filter(tlNeedsGen).forEach(t=>jobs.push(['Clase',t.t,()=>tlGenClass(t)]));
+  GRAM.forEach(t=>{if(!((S.gx||{})[c]||{})[t.id])jobs.push(['Práctica extra',t.t,async()=>{if(tlNeedsGen(t))await tlGenClass(t);await tlGenExtra(t)}])});
+  LEVELS.filter(l=>tlLvOk(l,c)).forEach(lv=>SYL[lv].forEach((s,u)=>{if(c==='en'&&u<12&&COURSE[lv]&&COURSE[lv][u])return;if(((S.gvoc||{})[c]||{})[lv+':'+u])return;jobs.push(['Vocabulario '+lv,s[2],()=>libVocab(lv,u)])}));
+  if(c!=='en')LEVELS.filter(l=>tlLvOk(l,c)).forEach(lv=>{for(let i=(((S.gexl||{})[c]||{})[lv]||[]).length;i<3;i++)jobs.push(['Examen '+lv,'lectura, audio y ejercicios',()=>tlExamPack(lv)])});
+  LIB.tot=jobs.length;libRender();
+  for(const [k,n,f] of jobs){if(!LIB.run||TL()!==c)break;LIB.msg=k+' · '+n;libRender();try{await f()}catch(e){LIB.err++}LIB.done++;if(LIB.done%10===0)await libPublish(c,true);await sleep(500)}
+  LIB.run=false;LIB.msg=LIB.done>=LIB.tot?'✓ Biblioteca completa':'En pausa: continúa cuando quieras';const ok=await libPublish(c,true);libRender();toast('📦 '+LIB.done+' elementos creados'+(ok?' y publicados para todos':''))}
+function libRender(){const el=$('s-libx');if(!el)return;const c=TL(),s=libStats(c),bar=(a,b)=>'<div class="lib-bar"><i style="width:'+(b?Math.round(a/b*100):100)+'%"></i></div><small>'+(b?a+' / '+b:'incluido')+'</small>';
+  el.innerHTML='<div class="lib-head">'+tlFlag(c,16)+' <b>'+TLS[c].n+'</b><span class="msg"> · hasta '+TL_MAX[c]+'</span></div><div class="lib-grid"><div><b>📘 Clases</b>'+bar(...s.cls)+'</div><div><b>✍️ Práctica extra</b>'+bar(...s.ext)+'</div><div><b>📗 Vocabulario</b>'+bar(...s.voc)+'</div><div><b>🎯 Exámenes</b>'+bar(...s.exm)+'</div></div>'
+   +(LIB.tot?'<div class="lib-run"><div class="lib-bar big"><i style="width:'+Math.round(LIB.done/Math.max(1,LIB.tot)*100)+'%"></i></div><small>'+LIB.done+' / '+LIB.tot+' · '+esc(LIB.msg)+(LIB.err?' · '+LIB.err+' reintentos pendientes':'')+'</small></div>':'')
+   +'<div class="row" style="margin-top:10px"><button class="og-cta" style="width:auto" onclick="libBatch()">'+(LIB.run?'⏸ Pausar':'⚙ Generar todo lo que falta')+'</button><button onclick="libPublish(TL())">☁ Publicar para todos</button><button onclick="libExport()">⬇ Exportar paquete</button><button onclick="libLoad(TL(),true).then(n=>toast(n?\'📥 \'+n+\' elementos nuevos\':\'Ya tienes todo lo publicado\'))">📥 Traer lo publicado</button></div>'
+   +'<p class="msg" style="margin-top:8px">Genera una sola vez el contenido de '+TLS[c].n+' con tu IA y publícalo: todos los usuarios lo reciben ya hecho, al instante y sin gastar IA. Para otro idioma, cámbialo arriba y vuelve aquí.</p>'}
+
+/* ---------- exámenes: primero la biblioteca, la IA solo si no hay nada ---------- */
+function tlPackPick(lv){const c=TL(),L=(((S.gexl||{})[c]||{})[lv]||[]);if(L.length){const u=S.exUsed=S.exUsed||{},k=c+lv,i=((u[k]||0)+1)%L.length;u[k]=i;return L[i]}return (S.gexam&&S.gexam[c+lv])||null}
+
+/* ---------- tarjeta de palabra: nivel al instante (frecuencia) y precarga ---------- */
+const TLFQ={};
+function tlFreqMap(c){if(TLFQ[c])return TLFQ[c];const raw=window.SF_FREQ&&SF_FREQ[c];if(!raw)return null;const m=new Map();raw.split('\n').forEach((w,i)=>{if(!m.has(w))m.set(w,i+1)});return TLFQ[c]=m}
+function tlRank(k){const m=tlFreqMap(TL());return m?m.get(String(k).toLowerCase())||0:0}
+function tlFreqLv(k){const r=tlRank(k);if(!r)return '';return r<=800?'A1':r<=2000?'A2':r<=4500?'B1':r<=9000?'B2':r<=16000?'C1':'C2'}
+{const _wl=wLevel;wLevel=function(k){if(!window._tlx)return _wl(k);const m=S.wmeta[dk(k)];if(m&&m.manual&&LEVELS.includes(m.lv))return m.lv;return tlFreqLv(k)}}
+{const _ll=tlLibs;tlLibs=function(){_ll();const c=TL();if(c!=='en'&&!(window.SF_FREQ&&SF_FREQ[c])&&!TLLIB['f'+c]){TLLIB['f'+c]=1;const s=document.createElement('script');s.src='lib/freq/'+c+'.js';document.head.appendChild(s)}}}
+const TLWQ=[],TLWS=new Set();let TLWR=0;
+function tlWarm(k){if(!window._tlx||!k||TLWS.has(TL()+k)||S.dict[dk(k)]!==undefined)return;TLWS.add(TL()+k);TLWQ.push(k);if(TLWQ.length>300)TLWQ.shift();tlWarmRun()}
+async function tlWarmRun(){if(TLWR)return;TLWR=1;try{while(TLWQ.length&&window._tlx){const k=TLWQ.shift();if(S.dict[dk(k)]===undefined){try{await fetchWord(k)}catch(e){}}await sleep(220)}}finally{TLWR=0}}
+new MutationObserver(ms=>{if(!window._tlx)return;let n=0;for(const m of ms)for(const x of m.addedNodes){if(x.nodeType!==1)continue;const els=x.matches&&x.matches('.rw,.w')?[x]:x.querySelectorAll?x.querySelectorAll('.rw,.w'):[];for(const e of els){if(n++>80)return;tlWarm(e.dataset.k||clean(e.textContent))}}}).observe(document.body,{childList:true,subtree:true});
+
+/* ---------- Writing sin IA en todos los idiomas ---------- */
+const TL_CONN={es:['primero','además','sin embargo','por ejemplo','por eso','en conclusión','aunque','también'],pt:['primeiro','além disso','porém','por exemplo','por isso','em conclusão','embora','também'],fr:['d’abord','de plus','cependant','par exemple','donc','en conclusion','bien que','aussi'],de:['zuerst','außerdem','aber','zum beispiel','deshalb','zum schluss','obwohl','auch'],it:['prima','inoltre','però','per esempio','quindi','in conclusione','anche se','anche'],ja:['まず','それから','しかし','たとえば','だから','つまり','でも','また'],zh:['首先','然后','但是','比如','所以','总之','虽然','而且'],ko:['먼저','그리고','하지만','예를 들어','그래서','결론적으로','또한','그런데'],hi:['पहले','इसके अलावा','लेकिन','उदाहरण के लिए','इसलिए','अंत में','हालाँकि','भी'],ar:['أولاً','بالإضافة إلى ذلك','لكن','مثلاً','لذلك','في الختام','رغم','أيضاً']};
+const WR_TOPX={Essay:['La tecnología nos hace más felices','Es mejor vivir en la ciudad que en el campo','Los estudiantes deberían llevar uniforme','Viajar es la mejor forma de aprender','Las redes sociales hacen más mal que bien','Todos deberían aprender un segundo idioma'],
+ Email:['Escribe un email a un amigo contándole tu último fin de semana','Escribe un email a tu profesor para explicar por qué faltaste a clase','Escribe un email a un hotel para reservar una habitación y hacer dos preguntas','Escribe un email a un amigo para invitarlo a tu cumpleaños','Escribe un email para quejarte de un producto que compraste'],
+ Review:['una película que viste hace poco','un restaurante de tu ciudad','un libro que te gustó','una aplicación que usas cada día','un lugar turístico que visitaste'],
+ Story:['Cuando abrí la puerta, no podía creer lo que veía.','Era un día normal hasta que sonó el teléfono.','Perdí el último tren a casa.','Encontré una carta antigua en la calle.','Aquella mañana todo salió mal.']};
+function wrLocalTaskX(){wrRead();const lv=S.wr.level,ty=S.wr.type,[lo,hi]=WR_RANGE[lv],L=WR_TOPX[ty]||WR_TOPX.Essay,n=TLS[TL()].n.toLowerCase();let t;do{t=L[Math.floor(Math.random()*L.length)]}while(L.length>1&&t===S.wr._lt);S.wr._lt=t;
+  const w=S.wr.words.length?' Usa estas palabras: '+S.wr.words.join(', ')+'.':'';
+  const task=ty==='Essay'?'Escribe en '+n+' un ensayo sobre: «'+t+'». ¿Estás de acuerdo? Da razones y ejemplos.'+w+' Extensión: '+lo+'–'+hi+' palabras.':ty==='Email'?t+' (en '+n+'). Extensión: '+lo+'–'+hi+' palabras.'+w:ty==='Review'?'Escribe en '+n+' una reseña sobre '+t+': descríbelo, di qué te gustó y qué no, y a quién se lo recomendarías.'+w+' Extensión: '+lo+'–'+hi+' palabras.':'Escribe en '+n+' una historia que empiece así: «'+t+'» (tradúcela tú).'+w+' Extensión: '+lo+'–'+hi+' palabras.';
+  const C=TL_CONN[TL()]||[];Object.assign(S.wr,{task,points:wrPtsFor(ty,wrParas(lv)),useful:C.slice(0,6),sample:'',sampleP:[],analysis:null,view:false,checked:'',note:'Tarea lista sin IA. Con la IA conectada también tendrás un texto modelo.'});save();renderWr()}
+function wrLocalCheckX(text,lv){const [lo,hi]=WR_RANGE[lv]||WR_RANGE.B2,n=wrWords(text),paras=text.split(/\n\s*\n/).filter(x=>x.trim()),np=paras.length,need=wrParas(lv),low=text.toLowerCase(),C=TL_CONN[TL()]||[],conns=C.filter(c=>low.includes(c));
+  const toks=tlTokens(low).map(w=>w.replace(/[^\p{L}\p{M}]/gu,'')).filter(w=>w.length>=(TLCJK()?2:4)),cnt={};toks.forEach(w=>cnt[w]=(cnt[w]||0)+1);const rep=Object.entries(cnt).filter(x=>x[1]>=3).sort((a,b)=>b[1]-a[1]),variety=toks.length?new Set(toks).size/toks.length:0;
+  const errs=[];if(text.trim()&&!/[.!?。！？।؟]["'”)]?\s*$/.test(text.trim()))errs.push({text:text.trim().split(/\s+/).slice(-3).join(' '),fix:text.trim().split(/\s+/).slice(-3).join(' ')+'.',type:'punctuation',why:'Termina el texto con un signo de puntuación.'});
+  const req=S.wr.words||[],used=req.filter(w=>low.includes(String(w).toLowerCase())),cl=x=>Math.max(0,Math.min(4,Math.round(x)));
+  const sc={task:{score:cl((n>=lo&&n<=hi*1.15?3:n>=lo*.75?2:n>=lo*.5?1:0)+(req.length?used.length===req.length?1:0:n>=lo?1:0)),comment:n<lo?'Te faltan '+(lo-n)+' palabras para el mínimo ('+lo+').':n>hi*1.15?'Te pasaste de la extensión ('+hi+' máx.).':'Extensión correcta ('+n+' palabras).'},
+   organisation:{score:cl((np>=need?2:np>=2?1:0)+(conns.length>=3?2:conns.length?1:0)),comment:np+' párrafo(s) de '+need+' recomendados · '+conns.length+' conector(es).'},
+   vocabulary:{score:cl(1+(variety>.55)+(variety>.65)+(rep.length<2)-(rep.length>=3)),comment:rep.length?'Repites: '+rep.slice(0,3).map(x=>x[0]+' ('+x[1]+')').join(', ')+'.':'Buena variedad de palabras.'},
+   language:{score:3,comment:'La gramática completa la revisa la IA. Aquí revisamos estructura, extensión y variedad.'},mechanics:{score:cl(4-errs.length),comment:errs.length?'Revisa la puntuación final.':'Puntuación correcta en lo revisado.'}};
+  const total=Object.values(sc).reduce((a,x)=>a+x.score,0),tips=[];if(np<need)tips.push('Divide tu texto en '+need+' párrafos.');if(conns.length<3)tips.push('Usa conectores como: '+C.slice(0,4).join(', ')+'.');if(n<lo)tips.push('Desarrolla cada idea con un ejemplo para llegar a '+lo+' palabras.');
+  return {local:true,level:'—',summary:'Revisión rápida sin IA: extensión, párrafos, conectores, repeticiones y puntuación. Nota orientativa: '+total+'/20.',scores:sc,total,strengths:[n>=lo?'Cumples la extensión mínima.':'',np>=need?'Organizas el texto en párrafos.':'',conns.length?'Usas conectores: '+conns.slice(0,3).join(', ')+'.':''].filter(Boolean),errors:errs,connectors:conns,transformations:[],tips}}
+
+/* ---------- vistas del dueño: Dueño · Gratis · Premium ---------- */
+function vwMode(){return S.simView||(S.simFree?'free':'owner')}
+function ownerRaw(){const v=S.simView;S.simView='owner';const o=isOwner();S.simView=v;return o}
+{const _ip=isPrem;isPrem=function(){if(ownerRaw()){const v=vwMode();if(v==='free')return false;if(v==='prem')return true}return _ip()}}
+function vwSet(v){S.simView=v;S.simFree=v==='free';save();vwApply();toast({owner:'👑 Vista de dueño: ves todo',free:'👤 Vista de usuario gratis',prem:'⭐ Vista de usuario Premium'}[v]);try{const cur=document.querySelector('main section:not(.hide)');show(cur?cur.id.replace('v-',''):'home')}catch(e){}}
+function vwApply(){const own=ownerRaw(),v=vwMode();document.body.classList.toggle('isowner',own);document.body.classList.toggle('noown',!own||v!=='owner');document.querySelectorAll('#s-view button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
+  let p=$('vwpill');if(own&&v!=='owner'){if(!p){p=document.createElement('button');p.id='vwpill';p.onclick=()=>vwSet(vwMode()==='free'?'prem':'owner');document.body.appendChild(p)}p.textContent=(v==='free'?'👤 Viendo como GRATIS':'⭐ Viendo como PREMIUM')+' · cambiar';p.classList.remove('hide')}else if(p)p.classList.add('hide')}
+(function(){const g=document.querySelector('#v-settings .st-card');if(!g||$('s-viewcard'))return;const d=document.createElement('div');d.className='st-card ownv';d.id='s-viewcard';
+  d.innerHTML='<div class="st-title">👑 Solo tú (dueño)</div><div class="st-row"><span class="st-ic">👁</span><div class="grow"><b>Ver la app como</b><small>Revisa exactamente lo que ve cada tipo de usuario</small></div><div class="seg" id="s-view"><button data-v="owner" onclick="vwSet(\'owner\')">👑 Dueño</button><button data-v="free" onclick="vwSet(\'free\')">👤 Gratis</button><button data-v="prem" onclick="vwSet(\'prem\')">⭐ Premium</button></div></div>'
+   +'<div class="st-row" style="display:block"><div class="row" style="margin:0 0 6px"><span class="st-ic">📦</span><div class="grow"><b>Biblioteca de contenido</b><small>Clases, práctica extra, vocabulario y exámenes ya hechos para todos</small></div></div><div id="s-libx"></div></div>';
+  g.parentNode.insertBefore(d,g);libRender()})();
+
+/* ---------- tutorial por pestaña (solo la primera vez que entras) ---------- */
+const TUT={home:[['#q','Busca lo que quieras','Escribe una canción, serie o tema: verás videos con subtítulos que siguen la voz.'],['#tlbtn','Idioma que estudias','Toca aquí para cambiar de idioma. Cada idioma guarda su propio progreso.'],['#h-level','Tu nivel','Cambia tu nivel MCER: clases, lecturas y videos se adaptan.'],['header .tab.icon:last-child','Ajustes','Tema claro u oscuro, voz, idioma nativo, tu cuenta y tutoriales.']],
+ listening:[['.al-src','Sube o crea un audio','Sube un audio o video tuyo, o crea uno con IA: se transcribe solo y te hace preguntas.'],['#l-player','Reproductor','Pausa, retrocede, cambia la velocidad y repite una línea en bucle.'],['#l-tbtn','Transcripción','Las palabras se iluminan mientras suenan. Toca cualquiera para traducirla.'],['#l-qs','Preguntas tipo examen','Comprueba si entendiste. Tus resultados se guardan.']],
+ reading:[['.rd-src','Elige qué leer','Crea una lectura a tu nivel o pega tu propio texto. Toca cualquier palabra para ver qué significa.'],['#rv-saved','Tus textos','Todo lo que lees queda guardado aquí.']],
+ writing:[['#w-types','Tipo de texto','Ensayo, email, reseña o historia.'],['#w-words','Tus palabras','Elige palabras de tu vocabulario para practicarlas al escribir.'],['#w-guide','La tarea','Crea una consigna tipo examen con guía párrafo por párrafo.'],['#w-text','Escribe aquí','Pulsa Revisar al terminar: verás tus errores marcados y tu nota.']],
+ learn:[['.lx-area','Gramática y vocabulario','Dos caminos: clases de gramática o unidades de vocabulario. Puedes alternarlos.'],['.lx-tabs','Tus pestañas','Hoy: tu clase del día. Niveles: todas las clases y el examen de cada nivel. Repaso y Progreso.'],['#learn','Tu clase de hoy','Cada clase tiene pizarra, práctica, prueba y casos reales. Si sales, se guarda donde te quedaste.']],
+ vocab:[['#vhead','Tus palabras','Cuántas palabras y frases llevas y cuántas toca repasar hoy.'],['#vtabs','Repasa y juega','Palabras, frases, repaso espaciado, juegos y tutor.']],
+ settings:[['#s-theme','Tema','Cambia entre oscuro y claro.'],['#s-tl','Idioma que estudias','Cambia de idioma sin perder nada.'],['#s-nat','Tu idioma nativo','Las traducciones y explicaciones salen en este idioma.'],['#st-savebar','Guardar','Todo se guarda solo; aquí puedes confirmarlo.']]};
+let TUTS=null;
+function tutVis(e){if(!e)return false;const r=e.getBoundingClientRect();return r.width>8&&r.height>8&&getComputedStyle(e).visibility!=='hidden'}
+function tutStart(v,force){const st=(TUT[v]||[]).filter(s=>tutVis(document.querySelector(s[0])));S.tut=S.tut||{};if(!st.length||(!force&&S.tut[v]))return;if(document.body.classList.contains('obopen')||$('splash'))return;S.tut[v]=1;save();TUTS={v,st,i:0};tutDraw()}
+function tutDraw(){let o=$('tut');if(!o){o=document.createElement('div');o.id='tut';document.body.appendChild(o)}if(!TUTS){o.classList.remove('on');return}
+  const [sel,t,d]=TUTS.st[TUTS.i],e=document.querySelector(sel);if(!e){return tutNext()}e.scrollIntoView({block:'center',behavior:'instant'});
+  requestAnimationFrame(()=>{const r=e.getBoundingClientRect(),pad=6,vw=innerWidth,vh=innerHeight,below=r.bottom+170<vh;
+    o.innerHTML='<div class="tut-hole" style="left:'+(r.left-pad)+'px;top:'+(r.top-pad)+'px;width:'+(r.width+pad*2)+'px;height:'+(r.height+pad*2)+'px"></div><div class="tut-bub" style="left:'+Math.max(10,Math.min(vw-330,r.left))+'px;'+(below?'top:'+(r.bottom+14):'top:'+Math.max(10,r.top-160))+'px"><div class="tut-k">'+(TUTS.i+1)+' / '+TUTS.st.length+'</div><b>'+t+'</b><p>'+d+'</p><div class="tut-act"><button onclick="tutEnd()">Saltar</button><button class="on" onclick="tutNext()">'+(TUTS.i<TUTS.st.length-1?'Siguiente':'¡Entendido!')+'</button></div></div>';o.classList.add('on')})}
+function tutNext(){if(!TUTS)return;TUTS.i++;if(TUTS.i>=TUTS.st.length)return tutEnd();tutDraw()}
+function tutEnd(){TUTS=null;tutDraw()}
+function tutReset(){S.tut={};save();toast('🎓 Los tutoriales volverán a aparecer al entrar en cada pestaña');const cur=document.querySelector('main section:not(.hide)');if(cur)setTimeout(()=>tutStart(cur.id.replace('v-',''),true),400)}
+{const _sh=show;show=function(v,...a){const r=_sh(v,...a);if(TUTS)tutEnd();const k=v==='files'?'listening':v;setTimeout(()=>{const cur=document.querySelector('main section:not(.hide)');if(cur&&(cur.id==='v-'+k||k==='listening'))tutStart(k)},900);return r}}
+addEventListener('resize',()=>{if(TUTS)tutDraw()});
+(function(){const sb=$('st-savebar');if(sb&&!$('st-tutbtn')){const b=document.createElement('button');b.id='st-tutbtn';b.textContent='🎓 Ver tutoriales otra vez';b.onclick=tutReset;sb.insertBefore(b,sb.querySelector('.og-cta'))}})();
+
+vwApply();tlApplyGram();setTimeout(()=>{libLoad(TL()).catch(()=>{})},3500);
+{const _sw2=tlSwitch;tlSwitch=function(code,quiet){_sw2(code,quiet);setTimeout(()=>{libLoad(code).catch(()=>{});libRender()},300)}}
 </script>
 </body>
 </html>
