@@ -1429,7 +1429,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.11</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.12</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1550,7 +1550,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.11</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.12</span></div>
  </div>
 </section>
 
@@ -10281,7 +10281,7 @@ pal:[
  [['m','bless you → blesh-u',['S + Y suena como /sh/','S + Y suena como /z/','S se omite'],0],['m','is your → izhor',['Z + Y suena como /zh/','Z + Y suena como /s/','Z se omite'],0]]]
 });
 
-/* v44.11: práctica a mano C1 M1-M4 */
+/* v44.10: práctica a mano C1 M1-M4 */
 Object.assign(PRAC,{
 futp:[
  [['b','Mañana a las nueve estaré trabajando.','At nine tomorrow I will be working.'],['c','This time next week I ___ lying on a beach.',['will be','will','am'],0],['m','She will be sleeping.',['Estará durmiendo.','Dormirá ya.','Duerme.'],0]],
@@ -10343,7 +10343,7 @@ reportv:[
  [['b','Insistió en pagar la cuenta.','She insisted on paying the bill.'],['b','Sugirió ir al cine.','He suggested going to the cinema.'],['c','He apologised ___ being late.',['for','of','to'],0],['c','I suggest that he ___ early.',['leave','leaves','to leave'],0]]]
 });
 
-/* v44.11: práctica a mano C1 M5-M6 y C2 M1-M2 */
+/* v44.10: práctica a mano C1 M5-M6 y C2 M1-M2 */
 Object.assign(PRAC,{
 con3:[
  [['b','La tarea era compleja; sin embargo, terminaron a tiempo.','The task was complex; nevertheless, they finished on time.'],['c','It works, ___ slowly.',['albeit','whereas','unless'],0],['m','conversely',['por el contrario','por consiguiente','además'],0]],
@@ -10410,7 +10410,7 @@ compc2:[
  [['b','Cuanto más practicas, más fácil resulta.','The more you practise, the easier it gets.'],['c','I felt ___ the better for resting.',['all','very','so'],0],['m','all the more',['aún más','nada más','todo menos'],0]]]
 });
 
-/* v44.11: práctica a mano C2 M3-M6 */
+/* v44.10: práctica a mano C2 M3-M6 */
 Object.assign(PRAC,{
 reg:[
  [['b','Los solicitantes deben obtener una visa.','Applicants must obtain a visa.'],['c','The ceremony will ___ at noon. (formal)',['commence','start up','get going'],0],['m','purchase (formal)',['comprar','vender','prestar'],0]],
@@ -10472,7 +10472,7 @@ litdev:[
  [['b','¡Te lo he dicho mil veces!','I have told you a million times!'],['m','a million times',['Hipérbole','Understatement','Símil'],0],['m','It\'s a bit chilly. (con −10 °C)',['Understatement','Hipérbole','Metáfora'],0]]]
 });
 
-/* v44.11: traducciones al español de los ejemplos del vocabulario nuevo (unidades 13-36). EXES[nivel][unidad 1-based]=[10 frases en el orden de COURSE] */
+/* v44.12: traducciones al español de los ejemplos del vocabulario nuevo (unidades 13-36). EXES[nivel][unidad 1-based]=[10 frases en el orden de COURSE] */
 var EXES=(typeof EXES!=='undefined')?EXES:{};
 if(typeof cExesFill==='function'){const _ef2=cExesFill;cExesFill=function(lv,u){const T=EXES[lv]&&EXES[lv][u+1];if(T&&u>=12){const U=cUnits(lv)[u];if(U&&U.items&&U.items.length){U.items.forEach((x,i)=>{if(T[i]&&!x.exes)x.exes=T[i]});U.exesDone=NAT();return}}return _ef2(lv,u)}}
 
@@ -10637,6 +10637,50 @@ Object.assign(EXES,{C2:{
 35:["Parafrasea la oración.","Reformula tu pregunta.","Reformula el párrafo.","Resume el argumento.","Condensa el texto.","Elabora tu idea.","Expuso su teoría.","Glosa el término brevemente.","Transmite el significado con claridad.","Traduce el texto con fidelidad."],
 36:["El poema se construye sobre la metáfora.","La anáfora da ritmo.","«Lo justo es injusto» es un quiasmo.","«Silencio ensordecedor» es un oxímoron.","«No está mal» es una letotes.","«Todos a cubierta» es una sinécdoque.","La hipérbole exagera para dar efecto.","La apóstrofe se dirige a un oyente ausente.","Fue una pregunta retórica.","El presagio genera suspenso."]
 }});
+
+/* v44.12: introducción por regla (lead) y pronunciación de ejemplos para clases antiguas. LP[id]={lead:[por regla], pron:[[por ejemplo]...]} */
+var LP=(typeof LP!=='undefined')?LP:{};
+function lpPatch(t){if(!t||t._lp||!t.c)return t;const d=LP[t.id];t._lp=1;if(!d)return t;
+  t.c.forEach((c,i)=>{c[5]=c[5]||{};if(d.lead&&d.lead[i]&&!c[5].lead)c[5].lead=d.lead[i];
+    const pr=d.pron&&d.pron[i];if(pr)(c[2]||[]).forEach((e,k)=>{if(pr[k]&&!e[2])e[2]=pr[k]})});return t}
+if(typeof lxSlides==='function'){const _s=lxSlides;lxSlides=function(t){lpPatch(t);return _s.apply(this,arguments)}}
+if(typeof lxLearnHtml==='function'){const _l=lxLearnHtml;lxLearnHtml=function(t){lpPatch(t);return _l.apply(this,arguments)}}
+if(typeof lwPP==='function'){const _p=lwPP;lwPP=function(t){lpPatch(t);return _p.apply(this,arguments)}}
+
+Object.assign(LP,{
+fam:{lead:['Estas son las palabras para hablar de tu familia. Las vas a usar en casi toda presentación.','Para describir a alguien usas be (es, está) o have got (tiene).'],
+ pron:[['ái jav tu bróders and e sísler','mái cásin lívs in spéin','mái pérents ar ritáierd'],['shis tol and slim','ji jas got short darc jer','mái gráma is véri káind']]},
+have:{lead:['Have significa «tener». Con he, she o it cambia a has.','En inglés británico también se dice have got. Significa lo mismo.'],
+ pron:[['ái jav e bródər','shi jas long jer'],['áiv got e niú fóun','jas shi got éni bróders']]},
+there:{lead:['Para decir que algo existe o hay en un lugar: there is (uno) y there are (varios).','Para negar o preguntar, cambia el orden: There isn\'t… / Is there…?'],
+ pron:[['der is e bank nír jíer','der ar tu cats in de gárden'],['der ísent éni milk','ar der éni cuésches']]},
+art:{lead:['Usa the cuando los dos sabemos de qué cosa hablamos.','Usa a o an para «uno cualquiera» y para decir tu profesión.','A veces no se usa artículo: cuando hablas en general.'],
+ pron:[['de láptop iú lent mi is greit','de san is véri bráit tudéi'],['ái uónt tu bi an administréitor','shi is e dóctor'],['ái láik vídeo guéims','lov is impórtant','lets jav brékfast','ái góu tu iunivérsiti']]},
+dem:{lead:['This y these son para lo que está cerca. That y those son para lo que está lejos.','Para el plural, casi siempre se agrega -s. Algunas palabras cambian.'],
+ pron:[['dis cófi is jot','dóus shus ar náis'],['tu bóxis · zri síties','uán cháild → tu children']]},
+qw:{lead:['Estas seis palabras abren casi todas las preguntas: what, where, when, who, why y how.','Después de la palabra interrogativa va do, does o be, y luego la persona.'],
+ pron:[['uér du iú liv','uái ar iú sad'],['uát das shi du','jáu mach is dis']]},
+pres:{lead:['Presente simple: lo que haces siempre o lo que siempre es verdad.','Presente continuo: lo que está pasando ahora mismo.','Para preguntar y negar, el auxiliar es lo que cambia.'],
+ pron:[['de éiyensi invéstigeits froud','uóter bóils at uán jándred digrís'],['de éiyensi is invéstigueitin froud','áim stádiin for mái egzám'],['is shi uérkin náu','ji dásent láik cófi']]},
+routine:{lead:['Así cuentas cómo empieza tu día.','Así cuentas cómo termina tu día.'],
+ pron:[['ái uéik ap at six and guet ap at six fiftín','ái jav e sháuer and guet drest','ái góu tu uérk bái bas'],['ái fínish uérk at fáiv','ái guet jóum at ebáut séven','ái iúsuali góu tu bed at iléven']]},
+imp:{lead:['Para dar una orden o una instrucción, usa el verbo solo, sin pronombre.','Para prohibir usa Don\'t. Para proponer algo usa Let\'s.'],
+ pron:[['óupen ior buks','tern left at de bank','ad tu egs and mics'],['dóunt tach dat','lets teik e breik','plis dóunt bi leit']]},
+can:{lead:['Can sirve para decir lo que sabes o puedes hacer. Después va el verbo, sin to.','También sirve para pedir cosas y pedir permiso.'],
+ pron:[['ái can suím','shi cant dráiv'],['can ái óupen de uíndou','can iú jelp mi plis']]},
+adjs:{lead:['En inglés el adjetivo va antes del sustantivo. Nunca cambia de forma.','Very y really aumentan. Too significa «demasiado».'],
+ pron:[['shi jas e red car','de film uas bórin','déi ar náis pípol'],['its véri could tudéi','dis cófi is tu jot tu drinc','de test uas ríli ísi']]},
+gen:{lead:['Para decir de quién es algo, agrega \'s a la persona.','Para preguntar de quién es algo, usa whose.'],
+ pron:[['dis is ánas fóun','mái bródors néim is luís','de chíldrens tois ar jíer'],['jus bag is dis','jus kis ar díis','its máin']]},
+prep:{lead:['In se usa con lo más grande: años, meses, ciudades.','On se usa con días, fechas y superficies.','At se usa con la hora y los puntos exactos.'],
+ pron:[['in tu zóusan twenti sics / in yulái / in de mórnin','ái liv in lima in perú'],['on mánde / on mái bérzdei / on yulái fiftín','de kis ar on de téibol','ái so it on de fóun'],['at séven ei em / at náit / at dis móument','ueit for mi at de bas stop','uí met at e párti']]},
+time:{lead:['Así se dice la hora: It\'s + número. Past es «y», to es «para».','Así se dicen las fechas y los números ordinales (first, second, third…).'],
+ pron:[['its séven oclóc','its cuórter past zri','its tuénti tu náin'],['mái bérzdei is on tuélfz march','ái uas born in tu zóusan uan','its de zérd táim']]},
+pastbe:{lead:['El pasado de be: was (I, he, she, it) y were (you, we, they).','Para preguntar pones was o were primero. There was / were significa «había».'],
+ pron:[['ái uas at jóum iésterdei','déi uer véri jápi','de film uásent gud'],['uer iú at de párti','der uas e próblem','der uer méni pípol']]},
+letsug:{lead:['Para proponer un plan usa Let\'s, Why don\'t we o How about.','Así aceptas o dices que no.'],
+ pron:[['lets órder pítsa','uái dóunt uí góu tu de bich','jáu ebáut uóchin e múvi'],['dat sáunds greit','sóri ái cant tunáit','méibi anóder táim']]}
+});
 
 /*MONJS-END*/
 </script>
