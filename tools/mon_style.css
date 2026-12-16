@@ -94,3 +94,10 @@ body.lwbody{overflow:hidden}
 #learn.lwon .lw-btn{background:#fff;color:#111;border:1.5px solid #d1d5db}#learn.lwon .lw-btn.go{background:#111;color:#fff;border-color:#111}#learn.lwon .lw-btn.go:hover{background:#333}
 #learn.lwon .mx-opts button{background:#fff;color:#111;border:1.5px solid #d1d5db}#learn.lwon .mx-opts button.sel{background:#111;color:#fff;border-color:#111}#learn.lwon .mx-opts button.right{border-color:#10b981;box-shadow:0 0 0 2px #10b981 inset}
 #learn.lwon .lw-x,#learn.lwon .lw-say{background:#fff;color:#111;border:1.5px solid #d1d5db}
+
+.lw-how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}.lw-how div{border:1.5px solid #e5e7eb;border-radius:14px;padding:16px;color:#111;font-size:15px;line-height:1.5}.lw-how b{display:block;font-family:'Caveat',cursive;font-size:34px;line-height:1;margin-bottom:6px}
+.lw-line{min-height:48px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;border:1.5px dashed #d1d5db;border-radius:12px;padding:8px;margin-top:10px;background:#fafafa}
+.lw-pool{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+#learn.lwon .lw-tile{border:1.5px solid #d1d5db;background:#fff;color:#111;border-radius:10px;padding:7px 13px;font:inherit;font-weight:700;font-size:15.5px;cursor:pointer}#learn.lwon .lw-tile.on{background:#111;color:#fff;border-color:#111}
+.lw-prow{display:flex;gap:8px;margin-top:10px}.lw-prow .lw-btn.go{margin-left:0}
+@media(max-width:760px){.lw-how{grid-template-columns:1fr}}
