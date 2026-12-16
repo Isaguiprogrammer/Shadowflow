@@ -1,7 +1,7 @@
 # Inserta tools/mon_style.css y tools/mon_module.js en index.html (entre marcadores; se puede re-ejecutar)
 import re,os
 D=os.path.dirname(os.path.abspath(__file__));H=os.path.join(D,'..','index.html')
-h=open(H,encoding='utf8').read();css=open(os.path.join(D,'mon_style.css'),encoding='utf8').read();js=open(os.path.join(D,'mon_module.js'),encoding='utf8').read()+'\n'+open(os.path.join(D,'mon_texts.js'),encoding='utf8').read()
+h=open(H,encoding='utf8').read();css=open(os.path.join(D,'mon_style.css'),encoding='utf8').read();js=open(os.path.join(D,'mon_module.js'),encoding='utf8').read()+'\n'+open(os.path.join(D,'mon_texts.js'),encoding='utf8').read()+'\n'+open(os.path.join(D,'mon_vocab.js'),encoding='utf8').read()
 def put(h,a,b,body,anchor):
     if a in h: return re.sub(re.escape(a)+'.*?'+re.escape(b),lambda m:a+'\n'+body+'\n'+b,h,flags=re.S)
     i=h.index(anchor);return h[:i]+a+'\n'+body+'\n'+b+'\n'+h[i:]
