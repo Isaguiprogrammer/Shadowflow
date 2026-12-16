@@ -1272,7 +1272,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v41.1</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v42</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1393,7 +1393,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v41.1</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v42</span></div>
  </div>
 </section>
 
@@ -1612,6 +1612,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
 <div id="toast" class="hide"></div>
 
 <script>
+var NO_EXAM=true;
 /* ===================== 1. ALMACÉN ===================== */
 const KEY='shadowflow_v5';
 const DEF={apikey:'',worker:'',aikey:'',aimodel:'claude-haiku-5-5',chunkMin:5,level:'B2',docs:[],learn:{sel:[]},chat:{learn:[],vocab:[]},ex:{name:'',qs:[],ans:[],checked:false,sol:false,trans:false},exq:{},exsaved:{},ghist:[],vhist:[],books:[],libn:0,nat:'es',vol:1,fs:1,wcap:{},gstats:{},pname:'',pav:'🦊',onboarded:false,folders:[],favFolder:'all',resume:{},course:{lv:'',units:{},prog:{},done:{},saved:[],learned:{},view:'map'},sdur:'all',newWords:[],gbest:{},gdeck:'mine',exLoop:false,ttsChosen:false,goal:10,sfx:true,lastVid:null,goalDay:'',wrhist:[],daily:{},tscale:{},ttsEng:'browser',voice:'',vrate:1,ttsModel:'gemini-3.8-flash-lite-tts',gvoiceF:'Kore',gvoiceM:'Puck',rdsaved:[],rdview:'main',lfmt:'dialogue',ltopic:'',wmeta:{},vlv:{},vfil:'all',rvsize:5,rvlv:'all',clozeKey:false,exn:5,extype:'mcq',extab:'read',gkey:'',gmodel:'gemini-3.5-flash-lite',wr:{level:'B2',type:'Essay',words:[],task:'',points:[],useful:[],sample:'',showSample:true,text:'',checked:'',view:false,analysis:null},rd:{level:'B2',topic:'',useSaved:true,story:null,answers:[],graded:false},hist:{wr:[],rd:[]},blocked:{},qd:{day:'',n:0},favs:[],trans:{},cache:{},src:{},off:{},trmap:{},dict:{},vocab:{},phrases:[],stats:{xp:0,done:0,day:'',streak:0}};
@@ -4506,13 +4507,13 @@ function cStepDone(pct){
   G=null;
   if(step==='review'){save();el.innerHTML='<div class="gwrap"><div class="gcard gend"><div style="font-size:3rem">🔁</div><div class="big">'+pct+'<small>%</small></div><p class="gsub">Repaso del curso terminado</p><div class="row" style="justify-content:center;margin-top:12px"><button class="on" onclick="S.course.view=\'map\';renderCourse()">Volver al curso</button></div></div></div>';bumpStats(pct);return}
   const P=cProg(lv),L=cUnits(lv)[u];
-  if(step==='practice'){
+  if(step==='practice'&&!NO_EXAM){
     P.step='test';P.i=0;P.ok=0;P.seq=null;save();
     bumpStats(pct);toast('💪 ¡Práctica completada! Empieza la prueba final');setTimeout(()=>cStartStep('test'),900);
     el.innerHTML='<div class="gwrap">'+cStepper('test')+'<div class="gcard gend"><div style="font-size:3rem">💪</div><div class="big">'+pct+'<small>%</small></div><p class="gsub">¡Práctica completada! Ahora la prueba final: 8 preguntas sin ayudas.</p><div class="row" style="justify-content:center;margin-top:12px"><button class="on" onclick="cStartStep(\'test\')">📝 Hacer la prueba</button><button onclick="S.course.view=\'map\';renderCourse()">Más tarde</button></div></div></div>';
     return;
   }
-  if(pct>=60){
+  if(pct>=60||NO_EXAM){
     const stars=pct>=90?3:pct>=75?2:1,D=cDone(lv);D[u]=Math.max(D[u]||0,stars);
     L.items.forEach(x=>{if(!S.course.learned[x.w])S.course.learned[x.w]=Object.assign({},x,{box:1,due:dueIn(1)})});
     const next=Math.min(SYL[lv].length-1,u+1);S.course.prog[lv]=u<SYL[lv].length-1?{u:next,step:'learn',i:0,ok:0,seq:null}:{u,step:'learn',i:0,ok:0,seq:null};S.course.view='map';save();
@@ -7311,11 +7312,11 @@ function pwHide(){const el=$('pw');if(el)el.classList.remove('on');document.body
 /* ---------- navegación de Aprender ---------- */
 function renderLearn(){
   const g=lxS(),nav=$('lnav');
-  if(['gram','habla','exam','vocab'].includes(g.tab)){g.fold=g.tab==='habla'?'Habla':g.fold||null;if(g.tab==='vocab'){g.fold=g.fold||cLv();g.sub='voc'}if(g.tab==='exam'){g.fold=g.fold||(LX_ALL.includes(S.level)?S.level:'B1');g.sub='exam'}g.tab='lv'}
+  if(['gram','habla','exam','vocab'].includes(g.tab)){g.fold=g.tab==='habla'?'Habla':g.fold||null;if(g.tab==='vocab'){g.fold=g.fold||cLv();g.sub='voc'}if(g.tab==='exam'){g.fold=g.fold||(LX_ALL.includes(S.level)?S.level:'B1');g.sub=NO_EXAM?'cls':'exam'}g.tab='lv'}
   const due=lxDue();
   if(nav){const tabs=[['home','home','Hoy'],['lv','cap','Niveles'],['rev','cards','Repaso'+(due?' · '+due:'')],['cal','spark','Progreso']];
     let h='<div class="lx-tabs lx2">'+tabs.map(t=>'<button class="'+(g.tab===t[0]?'on':'')+'" onclick="lxTab(\''+t[0]+'\')">'+ic(t[1],18)+'<span>'+t[2]+'</span></button>').join('')+'</div>';
-    if(g.tab==='lv'&&g.fold&&!LX){const f=g.fold,lk=lxLvLocked(f),subs=f==='Habla'?[['cls','Clases']]:[['cls','Clases'],['voc','Vocabulario'],['exam','Examen']];
+    if(g.tab==='lv'&&g.fold&&!LX){const f=g.fold,lk=lxLvLocked(f),subs=f==='Habla'?[['cls','Clases']]:[['cls','Clases'],['voc','Vocabulario']].concat(NO_EXAM?[]:[['exam','Examen']]);
       h+='<div class="lf-bar"><button class="og-ico" onclick="lxFold(null)" aria-label="Volver">'+ic('back')+'</button><span class="lf-lv">'+(f==='Habla'?'🗣':f)+'</span><div class="grow"><b>'+(f==='Habla'?'Habla nativa':f+' · '+(LVINFO[f]||[''])[0])+'</b>'+(lk?' <span class="pw-badge sm">PREMIUM</span>':'')+'</div><div class="seg lf-seg">'+subs.map(s=>'<button class="'+((g.sub||'cls')===s[0]?'on':'')+'" onclick="lxSub(\''+s[0]+'\')">'+s[1]+'</button>').join('')+'</div></div>'}
     nav.innerHTML=h;nav.classList.toggle('hide',!!LX)}
   if(LX)return lxRender();
@@ -7419,7 +7420,7 @@ function lxHubHtml(){
     ['check','#4ade80','Hacer la prueba','8 preguntas sin pistas · consigue ★★★',"lxDirect('"+t.id+"','test')",!sv&&p.prac>=70&&stars<3],
     ['spark','#fbbf24','Ver solo el resumen','Las fórmulas de la clase en un vistazo',"lxBoard('"+t.id+"',lxSlideIx('"+t.id+"','sum'))",false],
     ['head','#38bdf8','Casos reales','Ejemplos de uso en la vida real ('+nr+')',"lxBoard('"+t.id+"',lxSlideIx('"+t.id+"','real'))",false]];
-  h+='<div class="hub-opts">'+O.map(o=>'<button class="hub-o'+(o[5]?' rec':'')+'" style="--c:'+o[1]+'" onclick="'+o[4]+'"><span class="hm-ti">'+ic(o[0],20)+'</span><div class="grow"><b>'+o[2]+(o[5]?' <span class="hub-rec">Recomendado</span>':'')+'</b><small>'+o[3]+'</small></div>'+ic('back',16).replace('class="ic"','class="ic flip"')+'</button>').join('')+'</div>';
+  h+='<div class="hub-opts">'+O.filter(o=>!(NO_EXAM&&o[4].indexOf("'test'")>=0)).map(o=>'<button class="hub-o'+(o[5]?' rec':'')+'" style="--c:'+o[1]+'" onclick="'+o[4]+'"><span class="hm-ti">'+ic(o[0],20)+'</span><div class="grow"><b>'+o[2]+(o[5]?' <span class="hub-rec">Recomendado</span>':'')+'</b><small>'+o[3]+'</small></div>'+ic('back',16).replace('class="ic"','class="ic flip"')+'</button>').join('')+'</div>';
   h+='<div class="hub-nav">'+(prv?'<button onclick="lxOpen(\''+prv.id+'\')">'+ic('back',16)+'<div><small>Clase anterior</small><b>'+esc(prv.t)+'</b></div></button>':'<span></span>')+(nxt?'<button class="r" onclick="lxOpen(\''+nxt.id+'\')"><div><small>Siguiente clase</small><b>'+esc(nxt.t)+'</b></div>'+ic('back',16).replace('class="ic"','class="ic flip"')+'</button>':'')+'</div>';
   return h+'</div>'}
 
@@ -7445,7 +7446,7 @@ function lxLearnHtml(){
   else body='<div class="wb-kick">Resumen de la clase</div><h3 class="wb-h">Lo que aprendiste hoy</h3><div class="wb-sum">'+t.c.map((c,k)=>'<div><span>'+(k+1)+'</span><div><b>'+esc(c[0])+'</b><div class="wb-formula sm">'+lxChips(c[1])+'</div></div></div>').join('')+'</div>'+(LX.pts?'<div class="wb-score">⚡ '+LX.pts+' puntos en los retos rápidos</div>':'')+'<p class="wb-p">Ahora a practicar: '+t.q.length+' ejercicios. Lo que falles se repetirá al final.</p>'+(lxNb(t,1)?'<button class="wb-next" onclick="lxOpen(\''+lxNb(t,1).id+'\')"><div class="grow"><small>Después: clase '+(lxCls(t)+1)+'</small><b>'+esc(lxNb(t,1).t)+'</b></div>→</button>':'');
   h+='<div class="wb'+(s.k==='quiz'?' quiz':'')+'" data-k="'+s.k+'"><div class="wb-in" key="'+i+'-'+LX.rv+'">'+body+'</div></div>';
   if(s.k!=='quiz'||(LX.kq&&LX.kq.done))h+='<div class="row lx-nav"><button onclick="lxWb(-1)"'+(i?'':' disabled')+'>◀ Atrás</button><span class="grow"></span>'+(s.k==='sum'?'<button class="og-cta hm-go" onclick="lxStart(\'prac\')">✍️ Practicar ahora</button>':'<button class="og-cta hm-go" onclick="lxWb(1)">'+(s.k==='intro'?'Empezar la clase':more?'Siguiente ejemplo':'Continuar')+' ▶</button>')+'</div>';
-  if(s.k==='intro')h+='<div class="row" style="justify-content:center;margin-top:6px"><button class="lx-link" onclick="lxStart(\'test\')">¿Ya lo sabes? Ir directo a la prueba</button></div>';
+  if(s.k==='intro'&&!NO_EXAM)h+='<div class="row" style="justify-content:center;margin-top:6px"><button class="lx-link" onclick="lxStart(\'test\')">¿Ya lo sabes? Ir directo a la prueba</button></div>';
   return h+'</div>'}
 function lxWb(d){const t=lxT(LX.id),s=LX.sl[LX.ci];clearInterval(KT);
   if(d>0&&s.k==='rule'){const steps=1+s.c[2].length+(s.c[3]?1:0);if(LX.rv<steps-1){LX.rv++;return lxRender()}}
@@ -7457,7 +7458,7 @@ function lxQuizHtml(s){const q=s.q,K=LX.kq||{},T=20;
    +q[2].map((o,k)=>{let c='kq-o';if(K.done){c+=k===q[3]?' ok':k===K.pick?' bad':' dim'}return '<button class="'+c+'" style="--kc:'+KSH[k][1]+'" '+(K.done?'disabled':'')+' onclick="lxKPick('+k+')"><span class="kq-sh">'+KSH[k][0]+'</span><b>'+esc(o)+'</b></button>'}).join('')+'</div>';
   if(K.done)h+='<div class="kq-fb '+(K.ok?'ok':'bad')+'"><b>'+(K.ok?'¡Correcto! +'+K.gain+' puntos':K.pick<0?'¡Se acabó el tiempo!':'Casi…')+'</b><small>'+esc(q[4]||'')+'</small></div>';
   return h}
-function lxKStart(){LX.kq={t0:Date.now(),done:false};clearInterval(KT);KT=setInterval(()=>{if(!LX||!LX.kq||LX.kq.done)return clearInterval(KT);const left=Math.max(0,20-(Date.now()-LX.kq.t0)/1000),b=$('kq-bar'),tx=$('kq-time');if(b)b.style.width=(left/20*100)+'%';if(tx)tx.textContent=Math.ceil(left);if(left<=0)lxKPick(-1)},100)}
+function lxKStart(){LX.kq={t0:Date.now(),done:false};clearInterval(KT);KT=setInterval(()=>{if(!LX||!LX.kq||LX.kq.done)return clearInterval(KT);const left=Math.max(0,20-(Date.now()-LX.kq.t0)/1000),b=$('kq-bar'),tx=$('kq-time');if(b)b.style.width=(left/20*100)+'%';if(tx)tx.textContent=Math.ceil(left);if(left<=0){clearInterval(KT);if(tx)tx.textContent=''}},100)}
 function lxKPick(k){const s=LX.sl[LX.ci],K=LX.kq||(LX.kq={t0:Date.now()});if(K.done)return;clearInterval(KT);const left=Math.max(0,20-(Date.now()-K.t0)/1000);K.done=true;K.pick=k;K.ok=k===s.q[3];K.gain=K.ok?500+Math.round(left/20*500):0;LX.pts=(LX.pts||0)+K.gain;
   if(!K.ok&&k>=0)try{lxAddRev(LX.id,s.qi)}catch(e){}try{sfx(K.ok?'ok':'bad')}catch(e){}lxRender()}
 document.addEventListener('keydown',e=>{if(!LX||LX.kind!=='lesson'||LX.step!=='learn'||$('v-learn').classList.contains('hide'))return;if(/INPUT|TEXTAREA|SELECT/.test((e.target||{}).tagName||''))return;const s=LX.sl&&LX.sl[LX.ci];if(!s)return;
@@ -7500,7 +7501,7 @@ function lxMap(track){
   return h;
 }
 /* ---------- lección ---------- */
-function lxSteps(cur){const st=[['learn','Entiende'],['prac','Practica'],['test','Prueba']];const k=st.findIndex(x=>x[0]===cur);return '<div class="lx-steps">'+st.map((x,i)=>'<span class="'+(i<k?'ok':i===k?'on':'')+'">'+(i<k?'✓':i+1)+' '+x[1]+'</span>').join('<i></i>')+'</div>'}
+function lxSteps(cur){const st=[['learn','Entiende'],['prac','Practica']].concat(NO_EXAM?[]:[['test','Prueba']]);const k=st.findIndex(x=>x[0]===cur);return '<div class="lx-steps">'+st.map((x,i)=>'<span class="'+(i<k?'ok':i===k?'on':'')+'">'+(i<k?'✓':i+1)+' '+x[1]+'</span>').join('<i></i>')+'</div>'}
 function lxChips(f){return String(f).split(/\s+·\s+|\s+\+\s+/).map((x,i,a)=>'<span class="lx-chip">'+esc(x)+'</span>').join('<span class="lx-plus">·</span>')}
 function lxRender(){
   const el=$('learn');if(!LX)return;
@@ -7561,9 +7562,9 @@ function lxCheck(){if(LX.fb)return;const q=lxCur().q,ty=q[0];
 function lxMark(ok){
   const it=lxCur(),key=it.tid+':'+it.i;LX.fb={ok};LX.tries++;
   if(LX.first[key]==null){LX.first[key]=ok;if(ok)LX.ok++}
-  if(!ok){LX.wrong.push(it);lxAddRev(it.tid,it.i);if(LX.kind==='lesson'&&LX.step==='prac')LX.q.push(it)}
+  if(!ok){LX.wrong.push(it);lxAddRev(it.tid,it.i);if(LX.kind==='lesson'&&LX.step==='prac'&&!NO_EXAM)LX.q.push(it)}
   else if(LX.kind==='rev')lxRevOk(it.tid,it.i);
-  if(LX.kind==='exam'){LX.fb=null;LX.ans=null;LX.pick=null;LX.typed='';LX.k++;if(LX.k>=LX.q.length)return lxFinish();return lxRender()}
+  if(LX.kind==='exam'||(LX.kind==='lesson'&&LX.step==='prac'&&NO_EXAM)){LX.fb=null;LX.ans=null;LX.pick=null;LX.typed='';LX.k++;if(LX.k>=LX.q.length)return lxFinish();return lxRender()}
   try{sfx(ok?'ok':'bad')}catch(e){}
   lxRender();
 }
@@ -7603,7 +7604,7 @@ function lxFinish(){
     if(LX.step==='prac'){p.prac=Math.max(p.prac||0,score);p.stars=Math.max(p.stars||0,1)}
     else{p.test=Math.max(p.test||0,score);p.stars=Math.max(p.stars||0,score>=90?3:score>=70?2:1)}
     save();try{bumpStats(score)}catch(e){}
-    if(LX.step==='prac'){toast('✅ Práctica completada: ahora la prueba');setTimeout(()=>{if(LX&&LX.res&&LX.step==='prac')lxStart('test')},1600)}
+    if(LX.step==='prac'&&!NO_EXAM){toast('✅ Práctica completada: ahora la prueba');setTimeout(()=>{if(LX&&LX.res&&LX.step==='prac')lxStart('test')},1600)}
   }else if(LX.kind==='exam'){const g=lxS();g.ex.push({lv:LX.lv,score,d:Date.now()});g.ex=g.ex.slice(-40);save();try{bumpStats(score)}catch(e){}}
   else{save();try{bumpStats(score,true)}catch(e){}}
   lxRender();window.scrollTo({top:0});
@@ -7613,16 +7614,17 @@ function lxResHtml(){
   let ttl,sub,emo;
   if(LX.kind==='exam'){emo=s>=80?'🏆':s>=60?'✅':'📚';ttl='Examen '+LX.lv+': '+s+'%';sub=s>=80?'¡Distinción! Estás listo para este nivel.':s>=60?'Aprobado. Repasa tus errores para asegurar el nivel.':'Aún no. Practica los temas marcados y vuelve a intentarlo.'}
   else if(LX.kind==='rev'){emo='🔁';ttl='Repaso: '+s+'%';sub='Los aciertos se espaciarán más; los errores volverán pronto.'}
-  else if(LX.step==='prac'){emo='✍️';ttl='Práctica: '+s+'% a la primera';sub='Ahora viene la prueba final…'}
+  else if(LX.step==='prac'){emo='✍️';ttl='Práctica: '+s+'% a la primera';sub=NO_EXAM?'Estas son tus estadísticas. Puedes revisar tus errores o seguir.':'Ahora viene la prueba final…'}
   else{const st=s>=90?3:s>=70?2:1;emo='★'.repeat(st)+'☆'.repeat(3-st);ttl='Prueba: '+s+'%';sub=s>=90?'¡Dominado!':s>=70?'¡Muy bien! Con 90 % consigues ★★★.':'Repasa la regla y vuelve a intentarlo.'}
   let h='<div class="lx-wrap"><div class="lx-res"><div class="lx-emo">'+emo+'</div><h2>'+ttl+'</h2><p class="msg">'+sub+'</p>';
   if(LX.kind==='exam'){const parts={};LX.qAll=LX.qAll||[];}
   h+='<div class="row" style="justify-content:center">';
+  if(NO_EXAM&&LX.kind==='lesson'&&LX.step==='prac'){const nx=GRAM[GRAM.findIndex(x=>x.id===LX.id)+1];if(!LX.showFix&&wr.length)h+='<button onclick="LX.showFix=1;lxRender()">🔍 Ver correcciones ('+wr.length+')</button>';h+=(nx?'<button class="on" onclick="lxOpen(\''+nx.id+'\')">Seguir: '+esc(nx.t)+' ▶</button>':'<button class="on" onclick="lxClose()">Seguir ▶</button>')}
   if(LX.kind==='lesson'&&LX.step==='test'){const i=GRAM.findIndex(x=>x.id===LX.id),nx=GRAM[i+1];h+=(nx?'<button class="on" onclick="lxOpen(\''+nx.id+'\')">Siguiente tema: '+esc(nx.t)+' ▶</button>':'')+'<button onclick="lxOpen(\''+LX.id+'\')">↺ Repetir lección</button>'}
   if(LX.kind==='exam')h+='<button class="on" onclick="lxExamStart(\''+LX.lv+'\')">↺ Otro simulacro '+LX.lv+'</button>';
   if(LX.kind==='rev')h+='<button class="on" onclick="LX=null;lxTab(\'rev\')">Volver al repaso</button>';
   h+=(LX.kind==='lesson'?'<button onclick="lxOpen(\''+LX.id+'\')">📋 Opciones de la clase</button>':'')+'<button onclick="lxClose()">Volver</button></div></div>';
-  if(wr.length)h+='<div class="sheet"><div class="sh">Tus errores ('+wr.length+') · ya están en tu repaso</div>'+wr.map(x=>{const tt=lxT(x.tid);return '<div class="lx-err"><div class="msg">'+tt.ic+' '+esc(tt.t)+'</div><div>'+esc(x.q[0]==='lis'?x.q[2]+' — “'+x.q[1]+'”':x.q[0]==='tr'?x.q[1]+' ('+x.q[2]+') → '+x.q[3]:x.q[0]==='ord'?x.q[2]:x.q[1])+'</div><div class="good">✅ '+esc(lxAnsText(x.q))+'</div><div class="msg">'+esc(lxWhy(x.q))+'</div></div>'}).join('')+'</div>';
+  if(wr.length&&(LX.showFix||LX.kind!=='lesson'||LX.step!=='prac'))h+='<div class="sheet"><div class="sh">Tus errores ('+wr.length+') · ya están en tu repaso</div>'+wr.map(x=>{const tt=lxT(x.tid);return '<div class="lx-err"><div class="msg">'+tt.ic+' '+esc(tt.t)+'</div><div>'+esc(x.q[0]==='lis'?x.q[2]+' — “'+x.q[1]+'”':x.q[0]==='tr'?x.q[1]+' ('+x.q[2]+') → '+x.q[3]:x.q[0]==='ord'?x.q[2]:x.q[1])+'</div><div class="good">✅ '+esc(lxAnsText(x.q))+'</div><div class="msg">'+esc(lxWhy(x.q))+'</div></div>'}).join('')+'</div>';
   return h+'</div>';
 }
 
