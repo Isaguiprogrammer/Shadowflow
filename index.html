@@ -10123,7 +10123,7 @@ inton:[
  [['m','I bought apples, bread and milk.',['Sube en cada elemento y baja en el último','Siempre baja','Siempre es plana'],0],['m','Great. (plano)',['Sin entusiasmo','Con mucha emoción','Es una pregunta'],0]]]
 });
 
-/* v44.10: práctica a mano B1 M3-M6 */
+/* v44.9: práctica a mano B1 M3-M6 */
 Object.assign(PRAC,{
 gerinf:[
  [['b','Evito comer azúcar.','I avoid eating sugar.'],['c','Would you mind ___ the door?',['closing','close','to close'],0],['c','She enjoys ___.',['swimming','to swim','swim'],0]],
@@ -10183,7 +10183,7 @@ red2:[
  [['m','Gimme that.',['Give me that.','Give him that.','Get me that.'],0],['m','I dunno.',['I don\'t know.','I do know.','I didn\'t know.'],0],['m','Lemme see.',['Let me see.','Let him see.','Leave me see.'],0]]]
 });
 
-/* v44.10: práctica a mano B2 M1-M3 */
+/* v44.9: práctica a mano B2 M1-M3 */
 Object.assign(PRAC,{
 perf:[
  [['b','Cuando llegué, la película ya había empezado.','When I arrived, the film had already started.'],['c','She ___ left before I called.',['had','has','was'],0],['c','By nine, they ___ finished.',['had','have','were'],0]],
@@ -10234,7 +10234,7 @@ flap:[
  [['m','text message',['La T se cae: /teks mé-sich/','La T es fuerte','Se escribe sin T'],0],['m','second',['La D se pierde: /secon/','Se oye una D fuerte','Se oye una T'],0]]]
 });
 
-/* v44.10: práctica a mano B2 M4-M6 */
+/* v44.9: práctica a mano B2 M4-M6 */
 Object.assign(PRAC,{
 better:[
  [['b','Más vale que te apures.','You had better hurry.'],['b','Mejor no se lo digamos.','We had better not tell her.'],['c','You\'d better ___ now.',['go','to go','going'],0],['c','We ___ better not be late.',['had','have','are'],0]],
@@ -10471,6 +10471,64 @@ litdev:[
  [['b','Falleció el año pasado.','He passed away last year.'],['b','La empresa está despidiendo gente.','The company is letting people go.'],['m','pass away',['Eufemismo de "morir"','Hipérbole','Metáfora de "ir"'],0],['m','let people go',['Eufemismo de "despedir"','Dejar libres a las personas','Una orden'],0]],
  [['b','¡Te lo he dicho mil veces!','I have told you a million times!'],['m','a million times',['Hipérbole','Understatement','Símil'],0],['m','It\'s a bit chilly. (con −10 °C)',['Understatement','Hipérbole','Metáfora'],0]]]
 });
+
+/* v44.11: traducciones al español de los ejemplos del vocabulario nuevo (unidades 13-36). EXES[nivel][unidad 1-based]=[10 frases en el orden de COURSE] */
+var EXES=(typeof EXES!=='undefined')?EXES:{};
+if(typeof cExesFill==='function'){const _ef2=cExesFill;cExesFill=function(lv,u){const T=EXES[lv]&&EXES[lv][u+1];if(T&&u>=12){const U=cUnits(lv)[u];if(U&&U.items&&U.items.length){U.items.forEach((x,i)=>{if(T[i]&&!x.exes)x.exes=T[i]});U.exesDone=NAT();return}}return _ef2(lv,u)}}
+
+Object.assign(EXES,{A1:{
+13:["El carro es rojo.","Su vestido es azul.","El pasto es verde.","El sol es amarillo.","Mis zapatos son negros.","La casa es blanca.","Me gusta esta camisa.","Ella usa una falda larga.","Estos zapatos son nuevos.","Lleva tu chaqueta."],
+14:["Me duele la cabeza.","Lávate las manos.","Tiene un brazo roto.","Mi pierna es larga.","Ella tiene ojos azules.","Tu nariz está roja.","Abre la boca.","Me duele el oído.","Tengo los pies fríos.","Mi estómago está vacío."],
+15:["El perro es grande.","El gato duerme todo el día.","El pájaro canta.","El pez está en el agua.","Monto a caballo.","La vaca come pasto.","El cerdo está en el barro.","El conejo es blanco.","El león es fuerte.","El mono come plátanos."],
+16:["El sol está caliente.","Está lloviendo.","Está nevando.","Hace mucho viento.","Hay una nube.","Hoy hace calor.","Hace frío.","En verano hace calorcito.","Es un día soleado.","Está nublado."],
+17:["Ella es médica.","Él es enfermero.","Mi padre es ingeniero.","Él es conductor.","El cocinero hace pizza.","El granjero trabaja afuera.","El policía es amable.","El camarero trae la carta.","El piloto maneja el avión.","Ella es una buena artista."],
+18:["El banco está cerca de aquí.","La biblioteca es silenciosa.","Caminamos en el parque.","El hospital es grande.","La estación está lejos.","Mi escuela está cerca.","El mercado está lleno de gente.","La oficina de correos está abierta.","El museo es antiguo.","El cine está en el centro."],
+19:["Mi carro es rojo.","Tomo el bus.","Ella anda en bicicleta.","El tren es rápido.","Necesitamos un taxi.","El avión está en el cielo.","El barco es azul.","El metro está lleno.","Él tiene una moto.","Camino al trabajo."],
+20:["Me gusta pintar.","Leo todas las noches.","Ellos bailan el viernes.","Ella canta bien.","Preparo la cena.","Toco la guitarra.","Él dibuja gatos.","Nado en verano.","Ella toma fotos.","Trabajo en el jardín."],
+21:["Jugamos fútbol.","Él juega tenis.","Me gusta el baloncesto.","El voleibol es divertido.","Corro todas las mañanas.","¡Salta alto!","Nuestro equipo gana.","El partido empieza a las cinco.","Ganamos el partido.","Ellos pierden el partido."],
+22:["El lunes es mi día libre.","Nos vemos el viernes.","Descansamos el domingo.","Mi cumpleaños es en enero.","En mayo hace calor.","Viajamos en julio.","La Navidad es en diciembre.","¿Qué día es hoy?","Nos vemos mañana.","La semana es larga."],
+23:["¿Cuál es el precio?","No tengo dinero.","Esto es barato.","Esa bolsa es cara.","Quiero comprarlo.","Venden pan.","Pago en efectivo.","Aquí está tu bolsa.","Guarda el recibo.","¿Puedo pagar con tarjeta?"],
+24:["Hoy está triste.","Ella está enojada.","¡Estoy emocionado!","El perro está asustado.","Estoy aburrido.","Él está nervioso.","Mantén la calma.","¡Estoy sorprendido!","Tengo hambre.","Ella tiene sed."],
+25:["Toma un bolígrafo.","Mi lápiz está roto.","Abre tu libro.","Escribo en mi cuaderno.","Usa la regla.","¿Dónde está la goma?","Mi mochila pesa.","Siéntate en tu pupitre.","Escribe en la pizarra.","Tengo tarea."],
+26:["La cocina está limpia.","La leche está en la nevera.","Prende el horno.","Los platos están en el lavabo.","Ponlo en el plato.","Mi taza está vacía.","Dame un tenedor.","Usa un cuchillo.","Una cuchara, por favor.","La sartén está caliente."],
+27:["El sofá es cómodo.","Ponlo sobre la mesa.","Toma una silla.","La cama es suave.","Cuélgalo en el armario.","Prende la lámpara.","Mírate en el espejo.","El libro está en el estante.","La alfombra es azul.","Cierra la puerta."],
+28:["Como una manzana.","El plátano es amarillo.","Me gusta el jugo de naranja.","Las uvas son dulces.","Las fresas son rojas.","Agrega un poco de limón.","El tomate es rojo.","Me gustan las papas.","Cómete tu zanahoria.","Agrega una cebolla."],
+29:["¿Me das agua?","Quiero un café.","Té, por favor.","Agrega leche.","Jugo de naranja, por favor.","Una gaseosa, por favor.","¿Puedo ver la carta?","El pastel es dulce.","Quiero un sándwich.","¿Me trae la cuenta?"],
+30:["El árbol es alto.","La flor es bonita.","El río es largo.","La montaña es alta.","El mar es azul.","Caminamos por el bosque.","El lago está tranquilo.","Vamos a la playa.","El pasto está mojado.","Siéntate en la roca."],
+31:["Limpia tu cuarto.","Lavo los platos.","Barre el suelo.","Plancho mi camisa.","Ordena tu cuarto.","Lava los platos.","La ropa para lavar está lista.","Saca la basura.","Mi cuarto es pequeño.","El suelo está limpio."],
+32:["Soy de Perú.","Ella es de España.","Él es de México.","Ellos son de Brasil.","La comida es de China.","Me gusta Japón.","Ella vive en Alemania.","Visitamos Italia.","Él es peruano.","Ella habla español."],
+33:["Es grande.","Es pequeño.","Es bueno.","Es malo.","Es nuevo.","Es viejo.","Es largo.","Es corto.","Es fácil.","Es difícil."],
+34:["Voy a la escuela.","Ven aquí.","Desayuno.","Bebo agua.","Duermo a las diez.","Me despierto temprano.","Trabajo todos los días.","Estudio inglés.","Veo televisión.","Toma asiento."],
+35:["¿Qué hora es?","Espera un minuto.","Son las dos en punto.","Son las dos y media.","Son las seis y cuarto.","¡Buenos días!","Buenas tardes.","Buenas noches.","Buenas noches.","El reloj está en la pared."],
+36:["¡Feliz cumpleaños!","Tenemos una fiesta.","Tengo un regalo.","¡Feliz Navidad!","Es feriado.","¡Feliz Año Nuevo!","La boda es en junio.","Me gusta la música.","Apaga las velas.","Viajamos en verano."]
+}});
+
+Object.assign(EXES,{A2:{
+13:["Mis vaqueros son nuevos.","Ella usa un vestido rojo.","Ponte el abrigo.","Este suéter es abrigador.","Necesito calcetines limpios.","¿Qué talla eres?","Quiero una mediana.","¿Lo tiene en talla grande?","¿Puedo probármelo?","Me queda bien."],
+14:["La primavera es verde.","El verano es caluroso.","Las hojas caen en otoño.","El invierno es frío.","Hay una tormenta esta noche.","La niebla es espesa.","La temperatura es de veinte grados.","Hay diez grados.","Hoy hace humedad.","Afuera hace un frío helado."],
+15:["Gira a la izquierda en el banco.","Gira a la derecha aquí.","Sigue recto.","El parque está al norte.","Está en la esquina.","Cruza la calle por el cruce peatonal.","El banco está al lado del hotel.","La tienda está frente al parque.","Para en el semáforo.","¿Queda lejos?"],
+16:["Me relajo los fines de semana.","Pasamos el rato en el centro comercial.","Salgamos esta noche.","Vemos una película.","El concierto estuvo genial.","Visitamos a mi tía.","Acampamos junto al lago.","Hacemos senderismo el domingo.","Hacemos un picnic.","Juguemos un juego de mesa."],
+17:["Mi teléfono necesita un cargador.","La batería está baja.","La pantalla está rota.","Descarga la aplicación.","Ingresa tu contraseña.","¿Cuál es la contraseña del wifi?","Actualiza tu teléfono.","Descargo música.","Haz clic aquí.","Mi portátil está lento."],
+18:["Esta canción es genial.","El álbum es nuevo.","Ella es una cantante famosa.","Él es un buen actor.","Ella es una actriz talentosa.","Me gustan las películas de comedia.","Las películas de terror me asustan.","Esa escena es graciosa.","Dos entradas, por favor.","La banda sonora es hermosa."],
+19:["Estoy preocupado por ti.","Ella está molesta.","Estoy orgulloso de ti.","Se siente solo.","No tengas celos.","Estoy confundido.","Estoy aliviado.","Ella se sintió avergonzada.","Estábamos asombrados.","Él está decepcionado."],
+20:["Ella es muy amable.","Él es gracioso.","Soy tímido en las fiestas.","Sé educado.","Él es honesto.","No soy perezoso.","Ella es generosa.","Ten paciencia.","Ellos son amigables.","¡Ten cuidado!"],
+21:["Él es alto.","Ella es baja.","Él es delgado.","Mi hermana es joven.","Él es de mediana edad.","Él tiene barba.","Ella usa lentes.","Ella tiene el pelo rizado.","Él es rubio.","Mi tío es calvo."],
+22:["Vivimos en un pueblo.","La granja es grande.","La ciudad es ruidosa.","Me gusta el campo.","Viven en las afueras.","Hay mucho tráfico.","La calle es ruidosa.","El pueblo es tranquilo.","El bus está lleno de gente.","La ciudad está limpia."],
+23:["Sigue la receta.","Pica la cebolla.","Hierve el agua.","Fríe los huevos.","Horneo pan.","Mezcla la harina.","Agrega un poco de especias.","Agrega sal.","Tomo azúcar.","Necesitamos harina."],
+24:["Voy al gimnasio.","Hago ejercicio a diario.","Estira antes de correr.","Él levanta pesas.","Come comida saludable.","Tengo mucha energía.","Sudo mucho.","Ella hace yoga.","Estoy a dieta.","Ahora es más fuerte."],
+25:["Es nuestro aniversario.","Te invito a mi fiesta.","Hay veinte invitados.","Hagamos un brindis.","Decoramos la casa.","Uso un disfraz.","Los fuegos artificiales son hermosos.","Celebramos juntos.","¡Es una sorpresa!","La cena está lista."],
+26:["El niño está feliz.","Mi infancia fue divertida.","Crecí en Lima.","El juguete es nuevo.","El patio de juegos es grande.","Los niños aprenden rápido.","Recuerdo mi escuela.","Mi maestra era amable.","Aprendí a andar en bici.","Me encantaban los dibujos animados."],
+27:["¿Cuál es tu plan?","Te llamaré.","Voy a estudiar.","Decidí mudarme.","Lo prometo.","Espero que funcione.","Podría llover.","Mi sueño es viajar.","Mi meta es hablar con fluidez.","Ella tiene una buena carrera."],
+28:["Mi mascota es un perro.","El hámster es pequeño.","El pez dorado es naranja.","El loro habla.","Dale de comer al gato.","Toma la correa.","Vamos al veterinario.","El perro tiene collar.","Adoptamos un gato.","El perro ladra."],
+29:["¿Cuánto cuesta?","Ahorro dinero.","No gastes demasiado.","Mi salario es bueno.","Hay un descuento.","Quédate con el cambio.","Pedí un préstamo.","Tenemos un presupuesto.","Él es rico.","Ellos son pobres."],
+30:["Esto es una emergencia.","¡Llamen a una ambulancia!","¡Hay un incendio!","Hubo un accidente.","Él está herido.","¡Ayuda!","Llamen a la policía.","Estoy perdido.","Perdí mi billetera.","¿Te duele?"],
+31:["Tengo una reserva.","Aquí está la llave de su habitación.","El televisor está roto.","La habitación está sucia.","El aire acondicionado no funciona.","Necesito otra toalla.","¿A qué hora es la salida?","¿A qué hora es el registro?","Tengo una queja.","¿Puedo mejorar mi habitación?"],
+32:["Publico fotos.","¡Sígueme!","Dale un me gusta.","Deja un comentario.","Comparte este video.","Actualiza tu perfil.","Crea una cuenta.","Envíame un mensaje.","Mira este video.","El video se hizo viral."],
+33:["Mi vecino es amable.","¡Demasiado ruido!","¿Puedo pedir prestado un bolígrafo?","¿Puedes prestarme dinero?","La cerca es blanca.","Cierra la reja.","El alquiler es alto.","Nos mudamos la próxima semana.","Cierra la puerta con llave.","Corto el césped."],
+34:["El tren tiene un retraso.","Cancelaron el vuelo.","Mi vuelo es a las seis.","Mi equipaje se perdió.","Muestra tu pasaporte.","Hay un atasco.","Llego tarde.","Perdí el bus.","El tren está en el andén dos.","El túnel es largo."],
+35:["Gracias por la invitación.","¿Estás disponible?","Cena con nosotros.","¡Ven con nosotros!","¡Claro, me encantaría!","Estoy ocupado esta noche.","Quizás la próxima vez.","Por favor responde pronto.","Por favor confirma tu asistencia.","Preferiría quedarme en casa."],
+36:["Por cierto, ¿dónde estás?","¡Por supuesto!","¡No hay problema!","Ya veo.","¡Cuídate!","¡Adelante!","De hecho, estoy de acuerdo.","Eso es.","Por favor llámame lo antes posible.","No importa."]
+}});
 
 /*MONJS-END*/
 </script>
