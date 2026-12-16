@@ -1267,11 +1267,12 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
 #st-tutbtn{white-space:nowrap}
 .tut-act{display:flex;gap:8px;justify-content:space-between;align-items:center}
 #st-savebar{flex-wrap:wrap}#st-savebar .msg{min-width:180px}
+.tg-steps{display:flex;flex-direction:column;gap:4px;font-size:.82rem;color:var(--m);align-self:stretch;text-align:left;background:var(--p2);border-radius:12px;padding:10px 12px}.tg-bg{margin-top:4px;font-size:.8rem}
 </style>
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v39</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v39.1</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1392,7 +1393,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v39</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v39.1</span></div>
  </div>
 </section>
 
@@ -8489,7 +8490,7 @@ async function tlGenClass(t){const c=TL(),L=TLS[c],cjk=TLCJK(),rom=c==='ja'?'rom
 function tlNeedsGen(t){return t&&t.gen===1&&!(t.q&&t.q.length)}
 ['lxOpen','lxBoard','lxDirect','lxResume'].forEach(n=>{const f=window[n];if(!f)return;window[n]=function(id,...a){const t=lxT(id);
   if(tlNeedsGen(t)&&lxFree(t)){if(!hasG()){toast('✨ Esta clase se crea con IA la primera vez. Conecta la IA (Gemini) en Ajustes para abrirla.');return}
-    tlGenOverlay(true,'Preparando «'+t.t+'»…');tlGenClass(t).then(()=>{tlGenOverlay(false);f(id,...a);tlPrefetch()}).catch(e=>{tlGenOverlay(false);toast('⚠ '+(e.message||'No se pudo crear la clase'))});return}
+    tlGenOverlay(true,'Preparando «'+t.t+'»…');const t0=Date.now();tlGenClass(t).then(()=>{const bg=TLGEN.cancel>t0;tlGenOverlay(false);if(!bg){f(id,...a);tlPrefetch()}else toast('✅ «'+t.t+'» ya está lista. Ábrela cuando quieras.')}).catch(e=>{const bg=TLGEN.cancel>t0;tlGenOverlay(false);toast('⚠ '+(bg?'«'+t.t+'»: ':'')+(e.message||'No se pudo crear la clase'))});return}
   const r=f(id,...a);setTimeout(tlPrefetch,1500);return r}});
 let TLPF=0;
 async function tlPrefetch(){if(TLPF||!window._tlx||!hasG())return;const lv=S.level,ord=GRAM.filter(t=>t.lv===lv).concat(GRAM.filter(t=>t.lv!==lv));
@@ -8836,6 +8837,23 @@ addEventListener('resize',()=>{if(TUTS)tutDraw()});
 
 vwApply();tlApplyGram();setTimeout(()=>{libLoad(TL()).catch(()=>{})},3500);
 {const _sw2=tlSwitch;tlSwitch=function(code,quiet){_sw2(code,quiet);setTimeout(()=>{libLoad(code).catch(()=>{});libRender()},300)}}
+
+/* ---------- v39.1: clases con IA más rápidas (2 partes en paralelo) y aviso que no bloquea ---------- */
+tlGenOverlay=function(on,txt){let el=$('tlgen');if(!el){el=document.createElement('div');el.id='tlgen';document.body.appendChild(el)}clearInterval(TLGEN.tm);if(!on){el.classList.remove('on');return}
+  const t0=Date.now();el.innerHTML='<div class="tg-card">'+SF_MARK(72,true)+'<b>'+esc(txt||'Preparando tu clase…')+'</b><div class="tg-steps"><span id="tg-a">⏳ Explicación y ejemplos</span><span id="tg-b">⏳ Ejercicios</span></div><div class="tg-bar"><i></i></div><small id="tg-t">Se crea una sola vez y queda guardada para siempre.</small><button class="tg-bg" onclick="TLGEN.cancel=Date.now();tlGenOverlay(false);toast(\'Sigue usando la app: te aviso cuando la clase esté lista\')">Seguir usando la app mientras tanto</button></div>';el.classList.add('on');
+  TLGEN.tm=setInterval(()=>{const s=Math.round((Date.now()-t0)/1000),e=$('tg-t');if(e)e.textContent=s<8?'Se crea una sola vez y queda guardada para siempre.':s+' s · la IA está escribiendo tu clase…'},1000)};
+tlGenClass=async function(t){const c=TL(),L=TLS[c],cjk=TLCJK(),rom=c==='ja'?'romaji':c==='zh'?'pinyin with tone marks':'romanization';
+  if(TLGEN.busy[t.id])return TLGEN.busy[t.id];
+  const run=(async()=>{const sys='You are an expert '+L.en+' teacher and course writer for Spanish-speaking learners. Reply with ONE valid JSON object only: no markdown.';
+    const ctx='the lesson "'+t.t+'" (key forms: '+t.f+') of a '+L.en+' course, CEFR level '+t.lv+(L.sc?' ('+L.sc[t.lv]+')':'')+'. Titles, explanations, notes, tips and translations in Spanish; every example, exercise and answer in '+L.en+(cjk?' (native script; start each Spanish translation with the '+rom+' in parentheses; in "ord" separate words with spaces)':'')+'. Common, useful vocabulary and realistic situations.';
+    const pa=aiJSON(sys,'Write the explanation part of '+ctx+'\nReturn JSON: {"why":"one sentence: what the learner will be able to do","c":[{"title":"","formula":"","ex":[["'+L.en+' example","Spanish translation"]],"note":""}],"e":[["typical wrong sentence","correct sentence","why"]],"k":["tip"],"r":[["real-life situation","'+L.en+' line","Spanish translation"]]} with 3 sections in "c" (2-3 examples each), 3 items in "e", 2 in "k" and 3 in "r".',2600,70000).then(j=>{const e=$('tg-a');if(e)e.textContent='✅ Explicación y ejemplos';return j});
+    const pb=aiJSON(sys,'Write the exercises for '+ctx+'\nReturn JSON {"q":[...]} with EXACTLY 12 items: 5 like {"t":"mc","stem":"sentence with ___","opts":["","",""],"ans":0,"why":"Spanish"}, 3 like {"t":"gap","stem":"sentence with ___ (hint in Spanish)","acc":["answer"'+(cjk?',"its '+rom+'"':'')+'],"why":""}, 2 like {"t":"fix","s":"sentence with ONE error","wrong":"wrong part copied exactly","right":"correction","why":""}, 2 like {"t":"ord","s":"correct sentence of 4-8 words","es":"Spanish translation"}.',2600,70000).then(j=>{const e=$('tg-b');if(e)e.textContent='✅ Ejercicios';return j});
+    const [ja,jb]=await Promise.all([pa,pb]);
+    const C=(ja.c||[]).map(s=>[String(s.title||''),String(s.formula||''),(s.ex||[]).filter(x=>x&&x[0]).map(x=>[String(x[0]),String(x[1]||'')]),String(s.note||'')]).filter(s=>s[0]&&s[2].length),Q=(jb.q||[]).map(tlQ).filter(Boolean);
+    if(C.length<2||Q.length<6)throw new Error('La IA devolvió una clase incompleta. Toca de nuevo para reintentar.');
+    const out={why:String(ja.why||t.why),c:C,e:(ja.e||[]).filter(x=>x&&x[0]&&x[1]).map(x=>[String(x[0]),String(x[1]),String(x[2]||'')]),k:(ja.k||[]).map(String).filter(Boolean),r:(ja.r||[]).filter(x=>x&&x[1]).map(x=>[String(x[0]||''),String(x[1]),String(x[2]||'')]),q:Q};
+    S.gcls=S.gcls||{};S.gcls[c]=S.gcls[c]||{};S.gcls[c][t.id]=out;Object.assign(t,out,{gen:2});save();return t})();
+  TLGEN.busy[t.id]=run;try{return await run}finally{delete TLGEN.busy[t.id]}};
 </script>
 </body>
 </html>
