@@ -1133,6 +1133,8 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .tl-opt{display:flex;align-items:center;gap:12px;text-align:left;background:#15131f;border:1.5px solid #2a2540;border-radius:14px;padding:12px 14px;color:#f4f4f5}
 .tl-opt b{display:block;font-size:15px}.tl-opt small{display:block;color:#a1a1aa;font-size:12.5px;margin-top:2px;line-height:1.35}
 .tl-opt.on{border-color:#8b5cf6;background:rgba(139,92,246,.12)}
+.tl-opt.soon,.og-opt.soon{opacity:.45;cursor:default;filter:grayscale(.6)}.tl-sep{font-size:12px;color:#a1a1aa;margin:10px 2px 2px;text-transform:uppercase;letter-spacing:.06em}
+body:not(.natpick) .nat-pick{display:none!important}
 .tl-opt:hover{border-color:#a78bfa}
 .tl-f{font-size:28px}.ic.flip{transform:rotate(180deg);opacity:.5}
 .st-tlbtn{background:rgba(139,92,246,.16);border:1px solid #8b5cf6;color:#ede9fe;border-radius:10px;padding:8px 12px;font-weight:700}
@@ -1273,7 +1275,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v42.2</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v43</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1328,7 +1330,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
     <div class="st-title">General</div>
     <div class="st-row"><span class="st-ic">🌓</span><div class="grow"><b>Tema</b><small>Oscuro o claro</small></div><div class="seg" id="s-theme"><button data-t="dark" onclick="thSet('dark')">🌙 Oscuro</button><button data-t="light" onclick="thSet('light')">☀️ Claro</button></div></div>
     <div class="st-row"><span class="st-ic">🎓</span><div class="grow"><b>Idioma que estudias</b><small>Cada idioma guarda su propio progreso</small></div><button id="s-tl" class="st-tlbtn" onclick="tlPicker()">🇬🇧 Inglés</button></div>
-    <div class="st-row"><span class="st-ic">🌍</span><div class="grow"><b>Idioma de las traducciones</b><small>Tu idioma nativo</small></div><select id="s-nat" class="st-sel"></select></div>
+    <div class="st-row nat-pick"><span class="st-ic">🌍</span><div class="grow"><b>Idioma de las traducciones</b><small>Tu idioma nativo</small></div><select id="s-nat" class="st-sel"></select></div>
     <div class="st-row"><span class="st-ic">🔤</span><div class="grow"><b>Tamaño del texto</b></div><div class="seg" id="s-fsseg"></div><select id="s-fs" hidden><option value="0.9">Pequeño</option><option value="1">Normal</option><option value="1.1">Grande</option><option value="1.2">Muy grande</option></select></div>
     <div class="st-row"><span class="st-ic">🔈</span><div class="grow"><b>Volumen</b><small id="s-volv"></small></div><input id="s-vol" class="st-range" type="range" min="0" max="100" step="5" oninput="S.vol=this.value/100;$('s-volv').textContent=this.value+'%'"></div>
     <div class="st-row"><span class="st-ic">🎉</span><div class="grow"><b>Sonidos y celebraciones</b><small>Efectos al acertar y confeti</small></div><label class="sw"><input type="checkbox" id="s-sfx"><i></i></label></div>
@@ -1394,7 +1396,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v42.2</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v43</span></div>
  </div>
 </section>
 
@@ -2834,7 +2836,7 @@ function stAcc(){const e=$('s-acc');if(!e)return;const u=typeof ACC!=='undefined
 document.addEventListener('change',e=>{const t=e.target;if(t&&t.closest&&t.closest('#v-settings')&&t.type!=='file')saveSettings()});
 function saveSettings(){
   S.apikey=$('s-api').value.trim();S.worker=$('s-worker').value.trim();S.gkey=$('s-gkey').value.trim();S.ttsEng=$('s-eng').value;S.ttsChosen=true;S.voice=$('s-voice').value;S.vrate=+$('s-vrate').value||1;S.ttsModel=$('s-tmodel').value.trim()||'gemini-3.8-flash-tts';S.gvoiceF=$('s-gvf').value;S.gvoiceM=$('s-gvm').value;S.gmodel=$('s-gmodel').value.trim()||'gemini-3.5-flash-lite';
-  S.nat=$('s-nat').value||'es';S.vol=(+$('s-vol').value)/100;S.fs=+$('s-fs').value||1;applyFs();if(S.worker||S.gkey)wPing().then(updChips);
+  S.nat=NAT_PICK?($('s-nat').value||'es'):'es';S.vol=(+$('s-vol').value)/100;S.fs=+$('s-fs').value||1;applyFs();if(S.worker||S.gkey)wPing().then(updChips);
   S.chunkMin=Math.max(3,Math.min(9,+$('s-chunk').value||5));S.sfx=$('s-sfx').checked;save();buildChunks();const m=$('s-msg');m.textContent='✓ Guardado';m.classList.add('on');clearTimeout(m._t);m._t=setTimeout(()=>m.classList.remove('on'),1400);updChips();
 }
 async function exportData(){
@@ -2906,7 +2908,9 @@ async function gemRequest(model,bodyObj,ms,quiet){
   }finally{if(!quiet)gemNote('')}
 }
 const LANGS=[['es','Español','🇪🇸','Spanish'],['pt','Português','🇧🇷','Portuguese'],['fr','Français','🇫🇷','French'],['it','Italiano','🇮🇹','Italian'],['de','Deutsch','🇩🇪','German'],['ru','Русский','🇷🇺','Russian'],['uk','Українська','🇺🇦','Ukrainian'],['pl','Polski','🇵🇱','Polish'],['nl','Nederlands','🇳🇱','Dutch'],['tr','Türkçe','🇹🇷','Turkish'],['ar','العربية','🇸🇦','Arabic'],['hi','हिन्दी','🇮🇳','Hindi'],['zh-CN','中文','🇨🇳','Chinese (Simplified)'],['ja','日本語','🇯🇵','Japanese'],['ko','한국어','🇰🇷','Korean'],['vi','Tiếng Việt','🇻🇳','Vietnamese'],['id','Bahasa Indonesia','🇮🇩','Indonesian']];
-function NAT(){return S.nat||'es'}
+/* Idioma del usuario: fijo en español. Para reactivar otros idiomas base, poner NAT_PICK=true (selector, paso de bienvenida y tutorial vuelven solos). */
+const NAT_PICK=false;
+function NAT(){return NAT_PICK?(S.nat||'es'):'es'}
 function natL(){return LANGS.find(l=>l[0]===NAT())||LANGS[0]}
 function natFlag(){return natL()[2]}
 const trK=t=>NAT()==='es'?t:NAT()+'|'+t;
@@ -4564,7 +4568,7 @@ let OBK='hi',OBT=null,OBM='';
 const OB_WHY=[['media','🎬','Entender series, música y videos'],['work','💼','Crecer en mi trabajo'],['study','🎓','Aprobar un examen o estudiar'],['travel','✈️','Viajar con confianza'],['people','💬','Hablar con personas'],['mind','🧠','Ejercitar mi mente']];
 const OB_SELF=[['A1','Estoy empezando desde cero',1],['A2','Conozco algunas palabras y frases',2],['B1','Puedo mantener conversaciones simples',3],['B2','Puedo conversar sobre varios temas',4],['C1','Puedo debatir en detalle casi cualquier tema',5]];
 const OB_GOAL=[[5,'Relajado'],[10,'Normal'],[15,'Serio'],[20,'Intenso'],[30,'Máximo']];
-function obSteps(){if(window._tlx)return ['hi','tl','lang','why','lvl','goal','tour','done','plan'];const s=['hi','tl','lang','why','lvl','mcer'];if(S.onb&&S.onb.test)s.push('test','res');s.push('goal','tour','lesson','done','plan');return s}
+function obSteps(){const f=a=>NAT_PICK?a:a.filter(k=>k!=='lang');if(window._tlx)return f(['hi','tl','lang','why','lvl','goal','tour','done','plan']);const s=['hi','tl','lang','why','lvl','mcer'];if(S.onb&&S.onb.test)s.push('test','res');s.push('goal','tour','lesson','done','plan');return f(s)}
 function showOnboarding(){OBK='hi';OBM='';S.onb=Object.assign({why:[]},S.onb||{});$('onb').classList.remove('hide');document.body.classList.add('obopen');renderOb()}
 function obGo(d){const s=obSteps();let i=s.indexOf(OBK)+d;if(i<0){OBK='hi';return renderOb()}if(i>=s.length)return obEnd();OBK=s[i];try{sfx('tap')}catch(e){}renderOb()}
 function obTo(k){OBK=k;OBM='';renderOb()}
@@ -4587,7 +4591,7 @@ function renderOb(){
      +obCta('Entrar',true,'obEmail()');
   }else if(OBK==='tl'){
     h=obGuide('¿Qué idioma quieres aprender?','La app sigue en español. Puedes cambiarlo cuando quieras en Ajustes, sin perder tu progreso.')
-     +'<div class="og-body"><div class="og-list">'+Object.keys(TLS).map(k=>'<button class="og-opt'+(TL()===k?' on':'')+'" onclick="tlSwitch(\''+k+'\',1);renderOb()"><span class="og-em">'+tlFlag(k,20)+'</span><b>'+TLS[k].n+'<small style="display:block;font-weight:500;color:#a1a1aa;font-size:12px;margin-top:2px">'+TLS[k].use+'</small></b></button>').join('')+'</div></div>'+obCta('Continuar',true);
+     +'<div class="og-body"><div class="og-list">'+tlList().map(k=>'<button class="og-opt'+(TL()===k?' on':'')+'" onclick="tlSwitch(\''+k+'\',1);renderOb()"><span class="og-em">'+tlFlag(k,20)+'</span><b>'+TLS[k].n+(TL_PREP[k]?' · en preparación':'')+'<small style="display:block;font-weight:500;color:#a1a1aa;font-size:12px;margin-top:2px">'+TLS[k].use+'</small></b></button>').join('')+'</div></div>'+obCta('Continuar',true);
   }else if(OBK==='lang'){
     const n=NAT();
     h=obGuide('¿Desde qué idioma aprendes '+TLS[TL()].n.toLowerCase()+'?','Traducciones y explicaciones saldrán en ese idioma.')
@@ -8187,6 +8191,12 @@ const TLS={
  de:{n:'Alemán',f:'🇩🇪',en:'German',tts:'de-DE',g:'de',yt:'deutsch',ex:'Goethe-Zertifikat German',use:'Alemania, Austria y Suiza. Ingeniería, universidades gratuitas y trabajo en Europa.'},
  ja:{n:'Japonés',f:'🇯🇵',en:'Japanese',tts:'ja-JP',g:'ja',yt:'日本語',ex:'JLPT Japanese',sc:{A1:'N5',A2:'N4',B1:'N3',B2:'N2',C1:'N1',C2:'N1+'},use:'Anime, videojuegos y tecnología. Tres escrituras: hiragana, katakana y kanji.'},
  zh:{n:'Chino mandarín',f:'🇨🇳',en:'Mandarin Chinese',tts:'zh-CN',g:'zh-CN',yt:'中文',ex:'HSK Mandarin Chinese',sc:{A1:'HSK 1-2',A2:'HSK 3',B1:'HSK 4',B2:'HSK 5',C1:'HSK 6',C2:'HSK 7-9'},use:'El idioma más hablado del mundo. Comercio, negocios y viajes por Asia. Tiene tonos y caracteres.'}};
+/* Catálogo activo. Los demás idiomas de TLS siguen en el código y con sus datos: salen como «Próximamente». */
+const TL_ACTIVE=['en','pt','zh','fr','de','ja'],TL_PREP={fr:1,de:1,ja:1};
+function tlOn(k){return TL_ACTIVE.includes(k)||k===TL()}
+function tlList(){return TL_ACTIVE.filter(k=>TLS[k]).concat(Object.keys(TLS).filter(k=>!TL_ACTIVE.includes(k)&&k===TL()))}
+function tlSoon(){return Object.keys(TLS).filter(k=>!tlOn(k))}
+function tlTag(k){return k===TL()?' <span class="lf-pill go">Actual</span>':TL_PREP[k]?' <span class="lf-pill">En preparación</span>':(S.L&&S.L[k])?' <span class="lf-pill">Con progreso</span>':''}
 const TL_KEYS=['gram','vocab','phrases','level','course','rd','wr','hist','exq','ex','favs','lastVid','wrhist','phr'];
 function TL(){return TLS[S.tl]?S.tl:'en'}
 function TLN(){return TLS[TL()].en}
@@ -8203,7 +8213,8 @@ function tlSwitch(code,quiet){setTimeout(tpAll,4000);if(!TLS[code])return;const 
 function tlHdr(){const b=$('tlbtn');if(b){b.textContent=TLS[TL()].f;b.title='Estás aprendiendo '+TLS[TL()].n+' · toca para cambiar'}}
 function tlPicker(){let el=$('tlpk');if(!el){el=document.createElement('div');el.id='tlpk';document.body.appendChild(el)}
   el.innerHTML='<div class="pw-bg" onclick="tlPickClose()"></div><div class="tl-card"><div class="row"><h3 class="grow" style="margin:0">¿Qué idioma quieres aprender?</h3><button class="og-ico" onclick="tlPickClose()">'+ic('x')+'</button></div><p class="msg">La app sigue en español. Cada idioma tiene sus propias clases, vocabulario y progreso: cambiar de idioma no borra nada.</p><div class="tl-list">'
-   +Object.keys(TLS).map(k=>{const L=TLS[k],has=k===TL()||(S.L&&S.L[k]);return '<button class="tl-opt'+(k===TL()?' on':'')+'" onclick="tlPickClose();tlSwitch(\''+k+'\')"><span class="tl-f">'+tlFlag(k,22)+'</span><div class="grow"><b>'+L.n+(k===TL()?' <span class="lf-pill go">Actual</span>':has?' <span class="lf-pill">Con progreso</span>':'')+'</b><small>'+L.use+'</small></div>'+ic('back',16).replace('class="ic"','class="ic flip"')+'</button>'}).join('')+'</div></div>';
+   +tlList().map(k=>{const L=TLS[k];return '<button class="tl-opt'+(k===TL()?' on':'')+'" onclick="tlPickClose();tlSwitch(\''+k+'\')"><span class="tl-f">'+tlFlag(k,22)+'</span><div class="grow"><b>'+L.n+tlTag(k)+'</b><small>'+L.use+'</small></div>'+ic('back',16).replace('class="ic"','class="ic flip"')+'</button>'}).join('')
+   +(tlSoon().length?'<div class="tl-sep">Próximamente</div>'+tlSoon().map(k=>'<button class="tl-opt soon" disabled><span class="tl-f">'+tlFlag(k,22)+'</span><div class="grow"><b>'+TLS[k].n+' <span class="lf-pill">Próximamente</span></b></div></button>').join(''):'')+'</div></div>';
   el.classList.add('on');document.body.classList.add('obopen')}
 function tlPickClose(){const el=$('tlpk');if(el)el.classList.remove('on');document.body.classList.remove('obopen')}
 /* bibliotecas: pinyin (chino) y romaji (japonés) */
@@ -8555,7 +8566,7 @@ async function tlGenClass(t){const c=TL(),L=TLS[c],cjk=TLCJK(),rom=c==='ja'?'rom
   TLGEN.busy[t.id]=run;try{return await run}finally{delete TLGEN.busy[t.id]}}
 function tlNeedsGen(t){return t&&t.gen===1&&!(t.q&&t.q.length)}
 ['lxOpen','lxBoard','lxDirect','lxResume'].forEach(n=>{const f=window[n];if(!f)return;window[n]=function(id,...a){const t=lxT(id);
-  if(tlNeedsGen(t)&&lxFree(t)){if(!hasG()){toast('✨ Esta clase se crea con IA la primera vez. Conecta la IA (Gemini) en Ajustes para abrirla.');return}
+  if(tlNeedsGen(t)&&lxFree(t)){if(!hasG()||!isOwner()){toast(isOwner()?'✨ Esta clase se crea con IA la primera vez. Conecta la IA (Gemini) en Ajustes para abrirla.':'🛠 Esta clase está en preparación. Pronto estará lista; mientras tanto sigue con las demás.');return}
     tlGenOverlay(true,'Preparando «'+t.t+'»…');const t0=Date.now();tlGenClass(t).then(()=>{const bg=TLGEN.cancel>t0;tlGenOverlay(false);if(!bg){f(id,...a);tlPrefetch()}else toast('✅ «'+t.t+'» ya está lista. Ábrela cuando quieras.')}).catch(e=>{const bg=TLGEN.cancel>t0;tlGenOverlay(false);toast('⚠ '+(bg?'«'+t.t+'»: ':'')+(e.message||'No se pudo crear la clase'))});return}
   const r=f(id,...a);setTimeout(tlPrefetch,1500);return r}});
 let TLPF=0;
@@ -8804,8 +8815,9 @@ async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {f
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
 const LIBCV='42d';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
-  const [a,b]=await Promise.all([libStatic(c),libCloud(c)]);const n=libMerge(c,a)+libMerge(c,b);
-  if(n){save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}}return n}
+  const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
+  const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
+  const m=libMerge(c,await cl);if(m)ap();return n+m}
 async function libPublish(c,quiet){try{if(!ACC.user){if(!quiet)toast('Inicia sesión con tu cuenta de dueño para publicar.');return false}const f=await fbInit(),{fs,D}=f,o=libObj(c),CHK=700000;
   for(const k of LIBK){const js=JSON.stringify(o[k]||{}),parts=[];for(let i=0;i<js.length;i+=CHK)parts.push(js.slice(i,i+CHK));if(!parts.length)parts.push('{}');
     const b=fs.writeBatch(D);parts.forEach((d,i)=>b.set(fs.doc(D,'sflib',c+'_'+k+'_'+i),{lang:c,kind:k,part:i,d,t:Date.now()}));for(let i=parts.length;i<parts.length+3;i++)b.delete(fs.doc(D,'sflib',c+'_'+k+'_'+i));await b.commit()}
@@ -8887,7 +8899,7 @@ const TUT={home:[['#q','Busca lo que quieras','Escribe una canción, serie o tem
  writing:[['#w-types','Tipo de texto','Ensayo, email, reseña o historia.'],['#w-words','Tus palabras','Elige palabras de tu vocabulario para practicarlas al escribir.'],['#w-guide','La tarea','Crea una consigna tipo examen con guía párrafo por párrafo.'],['#w-text','Escribe aquí','Pulsa Revisar al terminar: verás tus errores marcados y tu nota.']],
  learn:[['.lx-area','Gramática y vocabulario','Dos caminos: clases de gramática o unidades de vocabulario. Puedes alternarlos.'],['.lx-tabs','Tus pestañas','Hoy: tu clase del día. Niveles: todas las clases y el examen de cada nivel. Repaso y Progreso.'],['#learn','Tu clase de hoy','Cada clase tiene pizarra, práctica, prueba y casos reales. Si sales, se guarda donde te quedaste.']],
  vocab:[['#vhead','Tus palabras','Cuántas palabras y frases llevas y cuántas toca repasar hoy.'],['#vtabs','Repasa y juega','Palabras, frases, repaso espaciado, juegos y tutor.']],
- settings:[['#s-theme','Tema','Cambia entre oscuro y claro.'],['#s-tl','Idioma que estudias','Cambia de idioma sin perder nada.'],['#s-nat','Tu idioma nativo','Las traducciones y explicaciones salen en este idioma.'],['#st-savebar','Guardar','Todo se guarda solo; aquí puedes confirmarlo.']]};
+ settings:[['#s-theme','Tema','Cambia entre oscuro y claro.'],['#s-tl','Idioma que estudias','Cambia de idioma sin perder nada.'],['#st-savebar','Guardar','Todo se guarda solo; aquí puedes confirmarlo.']]};
 let TUTS=null;
 function tutVis(e){if(!e)return false;const r=e.getBoundingClientRect();return r.width>8&&r.height>8&&getComputedStyle(e).visibility!=='hidden'}
 function tutStart(v,force){const st=(TUT[v]||[]).filter(s=>tutVis(document.querySelector(s[0])));S.tut=S.tut||{};if(!st.length||(!force&&S.tut[v]))return;if(document.body.classList.contains('obopen')||$('splash'))return;S.tut[v]=1;save();TUTS={v,st,i:0};tutDraw()}
@@ -8902,7 +8914,7 @@ function tutReset(){S.tut={};save();toast('🎓 Los tutoriales volverán a apare
 addEventListener('resize',()=>{if(TUTS)tutDraw()});
 (function(){const sb=$('st-savebar');if(sb&&!$('st-tutbtn')){const b=document.createElement('button');b.id='st-tutbtn';b.textContent='🎓 Ver tutoriales otra vez';b.onclick=tutReset;sb.insertBefore(b,sb.querySelector('.og-cta'))}})();
 
-vwApply();tlApplyGram();setTimeout(()=>{libLoad(TL()).catch(()=>{})},3500);
+vwApply();tlApplyGram();setTimeout(()=>{libLoad(TL()).catch(()=>{})},300);
 {const _sw2=tlSwitch;tlSwitch=function(code,quiet){_sw2(code,quiet);setTimeout(()=>{libLoad(code).catch(()=>{});libRender()},300)}}
 
 /* ---------- v39.1: clases con IA más rápidas (2 partes en paralelo) y aviso que no bloquea ---------- */
