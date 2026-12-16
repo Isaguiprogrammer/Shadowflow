@@ -1429,7 +1429,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.12</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.13</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1550,7 +1550,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.12</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.13</span></div>
  </div>
 </section>
 
@@ -10638,7 +10638,7 @@ Object.assign(EXES,{C2:{
 36:["El poema se construye sobre la metáfora.","La anáfora da ritmo.","«Lo justo es injusto» es un quiasmo.","«Silencio ensordecedor» es un oxímoron.","«No está mal» es una letotes.","«Todos a cubierta» es una sinécdoque.","La hipérbole exagera para dar efecto.","La apóstrofe se dirige a un oyente ausente.","Fue una pregunta retórica.","El presagio genera suspenso."]
 }});
 
-/* v44.12: introducción por regla (lead) y pronunciación de ejemplos para clases antiguas. LP[id]={lead:[por regla], pron:[[por ejemplo]...]} */
+/* v44.13: introducción por regla (lead) y pronunciación de ejemplos para clases antiguas. LP[id]={lead:[por regla], pron:[[por ejemplo]...]} */
 var LP=(typeof LP!=='undefined')?LP:{};
 function lpPatch(t){if(!t||t._lp||!t.c)return t;const d=LP[t.id];t._lp=1;if(!d)return t;
   t.c.forEach((c,i)=>{c[5]=c[5]||{};if(d.lead&&d.lead[i]&&!c[5].lead)c[5].lead=d.lead[i];
@@ -10722,6 +10722,80 @@ prepm:{lead:['Estas preposiciones indican hacia dónde te mueves: into, out of, 
 house:{lead:['Así se describe una casa o un departamento.','Estas son las preguntas clave para alquilar.'],
  pron:[['its e tu-bédrum flat nír de séntar','de quítchen is smol bat módern','it jas e bálconi uíz e viú'],['jáu mach is de rent e manz','ar bils inclúdid','can ái si it dis uíkend']]},
 contr:{lead:['Estas contracciones las oirás todo el tiempo. Algunas tienen dos significados.','Estas contracciones dobles aparecen mucho en el habla.']}
+});
+
+/* v44.13: introducción por regla B1-C2 (clases antiguas) */
+Object.assign(LP,{
+pp:{lead:['El presente perfecto une el pasado con el presente: have/has + participio.','Estas palabras dan matiz al presente perfecto: ever, never, already, just y yet.','For indica cuánto tiempo; since indica desde cuándo.','Con have been + -ing destacas cuánto tiempo viene pasando algo.']},
+ppc:{lead:['Úsalo para algo que empezó en el pasado y sigue hasta ahora, con for o since.','También sirve para explicar algo que se nota ahora: «estás cansado, ¿has estado corriendo?».','El simple resalta el resultado; el continuo, el proceso.']},
+still:{lead:['Already, yet y just dicen cómo se relaciona algo con el momento actual.','Still significa «todavía»: la situación sigue igual.']},
+red1:{lead:['Estas reducciones son habladas: gonna, wanna, gotta. No se escriben en textos formales.','Have to es neutro y de rutina; gotta es informal y urgente.','Hay más reducciones: usta, supposta, hasta.']},
+usedto:{lead:['Used to habla de hábitos o estados del pasado que ya no existen.','Would también habla de hábitos del pasado, pero solo de acciones repetidas.','Cuidado: be used to es «estar acostumbrado», y no es lo mismo que used to.']},
+cond1:{lead:['El condicional cero habla de verdades siempre ciertas.','El primer condicional habla de algo posible en el futuro.','El segundo condicional habla de situaciones imaginarias o poco probables.']},
+sonei:{lead:['Para decir «yo también» con algo afirmativo: So + auxiliar + sujeto.','Para decir «yo tampoco» con algo negativo: Neither + auxiliar + sujeto.']},
+inton:{lead:['La entonación cambia el sentido: las preguntas de sí/no suben y las de wh- bajan.','En listas, la voz sube y baja al final. Las emociones cambian el tono.']},
+gerinf:{lead:['Algunos verbos van seguidos de -ing: enjoy, avoid, finish.','Otros van seguidos de to + verbo: decide, hope, plan.','Con stop, remember, forget y try, el significado cambia según uses -ing o to.']},
+adjing:{lead:['Los adjetivos en -ed dicen cómo te sientes tú.','Los adjetivos en -ing dicen cómo es algo o alguien.']},
+prepadj:{lead:['Cada adjetivo suele ir con una preposición fija: good at, afraid of, interested in.','Estas combinaciones también son fijas: married to, different from, famous for.']},
+pas1:{lead:['La voz pasiva en presente usa am/is/are + participio: lo importante es el objeto.','En pasado usa was/were + participio, y puedes agregar by + quien lo hizo.','Para convertirla: el objeto pasa al inicio, be toma el tiempo del verbo original y el verbo va en participio.']},
+rel:{lead:['Who, which y that unen dos ideas en una sola frase.','Whose, where y whom añaden posesión, lugar o la persona que recibe la acción.','Cuando el relativo no es sujeto, puedes omitirlo.']},
+subjq:{lead:['En las preguntas de objeto, el auxiliar va antes del sujeto.','En las preguntas de sujeto no se usa auxiliar: Who called you?']},
+indq:{lead:['Para preguntar con cortesía, el orden vuelve al de una oración normal.','Para preguntas de sí/no, usa if o whether.']},
+phr:{lead:['Estos phrasal verbs son los más útiles para conversar.','En los separables, el pronombre va en medio: turn it off.','En los inseparables, el verbo y la partícula no se separan.']},
+tags:{lead:['Los question tags son preguntas cortas al final: si la frase es afirmativa, el tag es negativo, y al revés.','Si no hay auxiliar visible, el tag usa do, does o did.']},
+shoulda:{lead:['Should have + participio expresa arrepentimiento o crítica sobre el pasado.','Could have + participio habla de algo que era posible pero no pasó.']},
+futcont:{lead:['Will be + -ing describe algo que estará en progreso en un momento del futuro.','También sirve para preguntar con cortesía por los planes de otra persona.']},
+make:{lead:['Make obliga y let deja: ambos van con persona + verbo sin to.','Allow y be allowed to son formas más formales de permitir.']},
+con1:{lead:['Estas palabras suman ideas o dan razones.','So y therefore expresan el resultado.','But, however y although expresan contraste.']},
+red2:{lead:['Los modales con have se reducen en el habla: shoulda, coulda, woulda.','También se reducen kind of, out of y a lot of: kinda, outta, lotta.','Y estas reducciones aparecen todos los días: gimme, lemme, dunno.']},
+perf:{lead:['El pasado perfecto (had + participio) habla de algo que pasó antes que otra acción pasada.','El pasado perfecto continuo destaca cuánto tiempo duraba algo antes de otro hecho.','After y before pueden ir con -ing o con una oración completa.']},
+cond2:{lead:['El tercer condicional imagina algo que no ocurrió en el pasado.','En el mixto 1, una condición pasada tiene resultado en el presente.','En el mixto 2, una condición presente habría cambiado el pasado.']},
+wish:{lead:['Wish + pasado simple expresa un deseo sobre el presente.','Wish + had + participio expresa arrepentimiento sobre el pasado.','Wish + would se usa para quejarte de lo que hacen otros.']},
+link:{lead:['En el habla, la consonante final se une con la vocal siguiente.','And suele sonar solo como /n/.','La h de him, her y have casi desaparece.','A veces se inserta un sonido w o y entre vocales.']},
+compadv:{lead:['Much, far y a bit modifican el comparativo.','El doble comparativo expresa que algo cambia a medida que otra cosa cambia.']},
+gradable:{lead:['Los adjetivos graduables aceptan very, really y a bit.','Los adjetivos extremos van con absolutely o totally, no con very.']},
+pas2:{lead:['El presente perfecto pasivo usa has/have been + participio.','La pasiva con modales usa modal + be + participio.','También hay pasiva en pasado perfecto y en futuro.']},
+caus:{lead:['Have/get + objeto + participio significa que otra persona hace algo por ti.','Con experiencias negativas, have + objeto + participio indica que algo te pasó.','Have someone do y get someone to do significan hacer que alguien actúe.']},
+rep:{lead:['En el estilo indirecto el verbo retrocede un tiempo.','El pasado y el presente perfecto pasan a pasado perfecto.','También cambian las expresiones de tiempo y lugar.']},
+reportq:{lead:['Al reportar preguntas, el orden vuelve al de una oración normal.','Para reportar órdenes y pedidos usa told/asked + persona + to.']},
+ded:{lead:['Must have + participio: estás casi seguro de que pasó.','Might have + participio: es posible que haya pasado.','Can\'t have + participio: es imposible que haya pasado.','En el presente se usan must be, might be y can\'t be.']},
+flap:{lead:['La t entre vocales suena como una r suave.','En algunas palabras la t se corta en la garganta.','A veces la t y la d desaparecen al hablar rápido.']},
+better:{lead:['Had better da un consejo con advertencia.','Be supposed to y be meant to expresan lo que se espera de algo o alguien.']},
+relred:{lead:['Whose y las preposiciones + which/whom hacen la frase más formal.','Las relativas no definidas añaden información extra entre comas.']},
+artadv:{lead:['Sin artículo hablas en general; con the hablas de algo específico.','The va con ríos, mares y grupos; la mayoría de países y montañas van sin artículo.']},
+both:{lead:['Both, either y neither se usan para hablar de dos cosas.','Both… and, either… or y neither… nor unen dos elementos.','All, none, each y every se usan para más de dos.']},
+ever:{lead:['Whatever, whoever y whichever significan «lo que sea», «quien sea» y «el que sea».','Wherever, whenever y however añaden «donde sea», «cuando sea» y «por más que».']},
+getuses:{lead:['Get tiene muchos significados: conseguir, llegar, volverse.','Estas expresiones con get son muy comunes en el habla.']},
+phr2:{lead:['Estos phrasal verbs aparecen mucho en el trabajo.','Y estos aparecen en las relaciones personales.']},
+con2:{lead:['Estos conectores expresan causa y propósito.','Estos expresan el resultado de algo.','Estos expresan contraste.','Y estos sirven para dar tu opinión y concluir.']},
+pal:{lead:['Cuando t y y se juntan, suenan como /ch/.','Cuando d y y se juntan, suenan como /j/.','Cuando s o z se juntan con y, suenan como /sh/ o /zh/.']},
+futp:{lead:['Will be + -ing describe una acción en progreso en un momento del futuro.','Will have + participio habla de algo que estará terminado para cierto momento.','Will have been + -ing destaca cuánto tiempo llevará haciéndose algo.']},
+futpast:{lead:['Estas estructuras hablan de planes del pasado que quizá no se cumplieron.','Would y was to se usan para narrar lo que iba a ocurrir después.']},
+inv:{lead:['Con adverbios negativos al inicio, el auxiliar va antes del sujeto.','Not only y no sooner también invierten el orden.','Con only + tiempo y under no circumstances, el auxiliar va antes del sujeto.']},
+cleft:{lead:['It is/was… that/who pone el foco en una parte de la frase.','What… is/was destaca lo que hace, necesita o sorprende.','What + sujeto + did + was… destaca una acción.']},
+part:{lead:['El participio presente (-ing) expresa acciones simultáneas o la causa.','El participio pasado tiene sentido pasivo.','Having + participio expresa una acción terminada antes de otra.']},
+hedge:{lead:['Estas expresiones suavizan lo que dices para sonar más prudente.','Estos modales y adverbios indican que no estás totalmente seguro.']},
+nomin:{lead:['Convertir un verbo en sustantivo hace el texto más formal y académico.','Cada sustantivo suele ir con una preposición fija.']},
+compound:{lead:['Los adjetivos compuestos unen dos palabras con un guion.','Con números, el sustantivo va en singular: a ten-minute walk.']},
+front:{lead:['Adjetivo + as + sujeto + verbo significa «aunque».','Poner algo al inicio de la frase añade énfasis o dramatismo.']},
+likely:{lead:['Estas expresiones indican cuán seguro estás de que algo ocurra.','Estas expresiones hablan de lo previsto o lo inminente.']},
+condalt:{lead:['Unless, as long as y provided that expresan condiciones.','In case, otherwise y suppose expresan prevención o alternativa.']},
+pas3:{lead:['La pasiva impersonal con it habla de lo que la gente cree o dice.','La pasiva con to + infinitivo pone al sujeto como centro.','Have/get something done es para lo que otra persona hace por ti.','Being + participio y to be + participio son las formas pasivas del gerundio e infinitivo.']},
+con3:{lead:['Estos conectores marcan contrastes avanzados.','Estos expresan consecuencias de manera formal.','Estos explican origen y causa.','Estos sirven para opinar y añadir ideas.']},
+phr3:{lead:['Estos phrasal verbs expresan causa y efecto.','Y estos sirven para evaluar y valorar.']},
+c1w:{lead:['La fórmula C1 para opinar tiene sujeto, modal, verbo, idea abstracta y contexto.','El contexto aclara dónde, cuándo y bajo qué condiciones.','Estos ejemplos aplican la fórmula a distintos temas.']},
+slang:{lead:['Estas expresiones son muy comunes en la conversación informal.','Estas aparecen en internet y en series.']},
+subj:{lead:['El subjuntivo usa el verbo base después de suggest, insist o essential that.','Were, had y should al inicio forman condicionales formales.','Estas fórmulas fijas aparecen en textos escritos.']},
+emph:{lead:['Do/does/did antes del verbo añade énfasis.','So y such intensifican adjetivos y sustantivos.','Estas palabras dan un énfasis más preciso.']},
+nuance:{lead:['Needn\'t have y didn\'t need to hablan de lo innecesario.','Would rather expresa preferencias.','Might as well, should have y could have expresan resignación o crítica.']},
+ellip:{lead:['So y not sustituyen una oración completa.','So do I y neither do I expresan acuerdo.','En inglés se omite lo que ya se entiende.']},
+reg:{lead:['Los verbos formales se usan en textos escritos y oficiales.','Los verbos informales se usan en conversación con amigos.']},
+disc:{lead:['Estas expresiones matizan o corrigen lo que acabas de decir.','Estas sirven para recordar algo o cambiar de tema.']},
+neg2:{lead:['Estas expresiones niegan con más fuerza.','Estas indican «casi nada» o «lejos de».']},
+wform:{lead:['Los prefijos cambian el significado de una palabra.','Los sufijos cambian la clase de palabra: sustantivo, verbo o adjetivo.']},
+idiom:{lead:['Estas colocaciones suenan naturales porque los nativos las usan siempre.','Los idioms tienen un significado figurado.','Estas expresiones aparecen mucho en el trabajo.']},
+proverb:{lead:['Muchos refranes en inglés tienen un equivalente en español.','En una conversación a veces se dice solo la primera parte.']},
+humour:{lead:['El understatement dice menos de lo que se piensa, con ironía.','La hipérbole exagera y la ironía dice lo contrario de lo que se piensa.']}
 });
 
 /*MONJS-END*/
