@@ -1,5 +1,5 @@
 """Junta los archivos de contenido escritos a mano y genera content/<lang>.json validado."""
-import json, sys, glob, importlib.util, re
+import json, sys, glob, importlib.util, re, os
 
 def tok(s): return [w for w in re.sub(r'[.!?。！？]+$', '', s).split() if w]
 
@@ -19,7 +19,7 @@ def chk_q(q, where):
 
 def build(lang):
     out = {'g': {}, 'x': {}, 'v': {}, 'e': {}}
-    for f in sorted(glob.glob(f'/tmp/v41/{lang}_*.py')):
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), f'{lang}_*.py'))):
         sp = importlib.util.spec_from_file_location('m', f); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
         for cid, c in getattr(m, 'CLS', {}).items():
             if 'c' in c:
