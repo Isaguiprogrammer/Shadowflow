@@ -1272,7 +1272,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v40</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v40.1</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1393,7 +1393,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v40</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v40.1</span></div>
  </div>
 </section>
 
@@ -1750,9 +1750,26 @@ function gtAudio(q,l){l=l||gtLang();const k=l+'|'+q.toLowerCase();let a=GT.mem.g
   GT.mem.set(k,a);if(GT.mem.size>300)GT.mem.delete(GT.mem.keys().next().value);
   if(workerBase())setTimeout(()=>{idbReady.then(()=>IDB.ok&&idbGet('blob','gt:'+k)).then(b=>{if(b)return;return fetch(W(gtUrl(q,l))).then(r=>r.ok&&/audio/.test(r.headers.get('content-type')||'')?r.blob():null).then(b2=>{if(b2&&b2.size>200)idbPut('blob','gt:'+k,b2).catch(()=>{})})}).catch(()=>{})},400);
   return a}
-function gtWarm(t){if(!window._tlx||GT.fail>=3)return;t=String(t||'').trim();if(t&&t.length<=180)gtAudio(t)}
+function gtWarm(t){if(window._tlx)tpUrl(t).catch(()=>{});if(!window._tlx||GT.fail>=3)return;t=String(t||'').trim();if(t&&t.length<=180)gtAudio(t)}
+/* v40.1: paquetes de audio propios por idioma (Piper), como el inglés: suenan al instante sin internet. */
+const TPK={man:{},pk:{},u:new Map()};
+function tpBucket(w){let h=0;for(const ch of w)h=(Math.imul(h,31)+ch.codePointAt(0))>>>0;return h%32}
+function tpMan(c){if(TPK.man[c]!==undefined)return TPK.man[c];TPK.man[c]=fetch('audio/'+c+'/manifest.json?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);return TPK.man[c]}
+function tpLoad(c,b){const key=c+':'+b;if(TPK.pk[key])return TPK.pk[key];
+  TPK.pk[key]=(async()=>{const m=await tpMan(c);if(!m)return null;const id='tp:'+c+':'+m.v+':'+b;let buf=null;
+    try{await idbReady;if(IDB.ok){const x=await idbGet('blob',id);if(x)buf=x instanceof ArrayBuffer?x:await new Response(x).arrayBuffer()}}catch(e){}
+    if(!buf||buf.byteLength<8){const r=await fetch('audio/'+c+'/'+String(b).padStart(2,'0')+'.bin?'+m.v);if(!r.ok)return null;buf=await r.arrayBuffer();try{if(IDB.ok)idbPut('blob',id,new Blob([buf])).catch(()=>{})}catch(e){}}
+    return pkParse(buf)})();
+  TPK.pk[key].catch(()=>{delete TPK.pk[key]});return TPK.pk[key]}
+async function tpUrl(t){const c=tlCode(),k=clean(t);if(!k||k.length>24||/\s/.test(k))return '';const key=c+'|'+k;if(TPK.u.has(key))return TPK.u.get(key);
+  const P=await tpLoad(c,tpBucket(k)).catch(()=>null);if(!P)return '';const e=P.idx[k];if(!e)return '';
+  const u=URL.createObjectURL(new Blob([new Uint8Array(P.buf,P.off+e[0],e[1])],{type:'audio/mpeg'}));TPK.u.set(key,u);return u}
+let tpRun='';
+function tpAll(){if(!window._tlx)return;const c=tlCode();if(tpRun===c)return;tpRun=c;tpMan(c).then(async m=>{if(!m){tpRun='';return}for(let b=0;b<32;b++){if(tlCode()!==c){tpRun='';return}await tpLoad(c,b).catch(()=>{});await sleep(200)}})}
+setTimeout(tpAll,9000);
 async function gtSay(t,rate,tok){
   if(GT.fail>=3){sayBrowser(t,rate);return}
+  if(!/\s/.test(t)){const u=await Promise.race([tpUrl(t),sleep(700).then(()=>'')]);if(u&&tok===sayTok){const a=new Audio(u);sayAudio=a;a.playbackRate=rate||+S.vrate||1;a.volume=vol();a.play().catch(()=>{if(tok===sayTok)sayBrowser(t,rate)});return}if(tok!==sayTok)return}
   const parts=gtChunks(t);
   for(let i=0;i<parts.length;i++){
     if(tok!==sayTok)return;const a=gtAudio(parts[i]);if(i+1<parts.length)gtAudio(parts[i+1]);
@@ -8151,7 +8168,7 @@ function TLCJK(){return TL()==='ja'||TL()==='zh'}
 function lvLabel(l){const sc=TLS[TL()].sc;return sc&&sc[l]?l+' · '+sc[l]:l}
 const GRAM_EN=GRAM.slice();const COURSES={en:GRAM_EN};
 function tlApplyGram(){const c=COURSES[TL()]||GRAM_EN;GRAM.length=0;c.forEach(t=>GRAM.push(t))}
-function tlSwitch(code,quiet){if(!TLS[code])return;const from=TL();if(code===from&&!quiet)return;
+function tlSwitch(code,quiet){setTimeout(tpAll,4000);if(!TLS[code])return;const from=TL();if(code===from&&!quiet)return;
   S.L=S.L||{};const snap={};TL_KEYS.forEach(k=>{if(S[k]!==undefined)snap[k]=JSON.parse(JSON.stringify(S[k]))});S.L[from]=snap;
   const nx=S.L[code]||{};TL_KEYS.forEach(k=>{if(nx[k]!==undefined)S[k]=JSON.parse(JSON.stringify(nx[k]));else if(k==='level')S.level=code==='en'?(S.level||'B1'):'A1';else if(['vocab','exq'].includes(k))S[k]={};else if(['phrases','favs','wrhist'].includes(k))S[k]=[];else delete S[k]});
   try{['rd','wr','hist','course','ex'].forEach(k=>{if(S[k]===undefined)S[k]=DEF&&DEF[k]?JSON.parse(JSON.stringify(DEF[k])):S[k]})}catch(e){}
