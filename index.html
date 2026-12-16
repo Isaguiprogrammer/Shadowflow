@@ -1429,7 +1429,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.4</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.5</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1550,7 +1550,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.4</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.5</span></div>
  </div>
 </section>
 
@@ -9767,7 +9767,9 @@ if(typeof COURSE!=='undefined'&&COURSE.A1){
   for(const k in V){const u=+k-1;if(!COURSE.A1[u]||!COURSE.A1[u].length)COURSE.A1[u]=V[k];}
 }
 })();
-/* v44.4: vocabulario de A2 M3-M6 (unidades 13-36). Formato: [palabra, traducción, ejemplo, pronunciación]. */
+/* v44.5: las unidades nuevas (12 en adelante) no piden traducción de ejemplos a la IA (sin cuota). */
+if(typeof cExesFill==='function'){const _ef=cExesFill;cExesFill=function(lv,u){if(u>=12){const U=cUnits(lv)[u];if(U&&U.items&&U.items.length&&U.items.every(x=>x.src==='c'&&!x.exes))return}return _ef(lv,u)}}
+/* v44.5: vocabulario de A2 M3-M6 (unidades 13-36). Formato: [palabra, traducción, ejemplo, pronunciación]. */
 (function(){
 const V={
 13:[["jeans","vaqueros","My jeans are new.","dʒiːnz"],["dress","vestido","She wears a red dress.","drɛs"],["coat","abrigo","Put on your coat.","koʊt"],["sweater","suéter","This sweater is warm.","ˈswɛtər"],["socks","calcetines","I need clean socks.","sɒks"],["size","talla","What size are you?","saɪz"],["medium","mediana","I want a medium.","ˈmiːdiəm"],["large","grande (talla)","Do you have it in large?","lɑːrdʒ"],["try on","probar (ropa)","Can I try it on?","traɪ ɒn"],["fit","quedar (talla)","It fits me well.","fɪt"]],
@@ -9799,7 +9801,7 @@ if(typeof COURSE!=='undefined'&&COURSE.A2){
   for(const k in V){const u=+k-1;if(!COURSE.A2[u]||!COURSE.A2[u].length)COURSE.A2[u]=V[k];}
 }
 })();
-/* v44.4: vocabulario de B1 M3-M6 (unidades 13-36). Formato: [palabra, traducción, ejemplo, pronunciación]. */
+/* v44.5: vocabulario de B1 M3-M6 (unidades 13-36). Formato: [palabra, traducción, ejemplo, pronunciación]. */
 (function(){
 const V={
 13:[["journey","viaje (trayecto)","The journey took six hours.","ˈdʒɜːrni"],["abroad","en el extranjero","She studied abroad.","əˈbrɔːd"],["ancient","antiguo","We visited an ancient temple.","ˈeɪnʃənt"],["landmark","punto de referencia","It is a famous landmark.","ˈlændmɑːrk"],["souvenir","recuerdo (de viaje)","I bought a souvenir.","suːvəˈnɪr"],["itinerary","itinerario","Check the itinerary first.","aɪˈtɪnəreri"],["accommodation","alojamiento","The accommodation was cheap.","əˌkɒməˈdeɪʃən"],["explore","explorar","We explored the old town.","ɪkˈsplɔːr"],["recommend","recomendar","I recommend this hotel.","ˌrɛkəˈmɛnd"],["homesick","con nostalgia de casa","I felt homesick at first.","ˈhoʊmsɪk"]],
@@ -9831,7 +9833,7 @@ if(typeof COURSE!=='undefined'&&COURSE.B1){
   for(const k in V){const u=+k-1;if(!COURSE.B1[u]||!COURSE.B1[u].length)COURSE.B1[u]=V[k];}
 }
 })();
-/* v44.4: vocabulario de B2 M3-M6 (unidades 13-36). Formato: [palabra, traducción, ejemplo, pronunciación]. */
+/* v44.5: vocabulario de B2 M3-M6 (unidades 13-36). Formato: [palabra, traducción, ejemplo, pronunciación]. */
 (function(){
 const V={
 13:[["poverty","pobreza","Poverty affects millions of people.","ˈpɒvərti"],["inequality","desigualdad","Inequality is growing.","ˌɪnɪˈkwɒlɪti"],["sustainable","sostenible","We need sustainable cities.","səˈsteɪnəbəl"],["conflict","conflicto","The conflict lasted years.","ˈkɒnflɪkt"],["security","seguridad","Food security matters.","sɪˈkjʊərɪti"],["globalisation","globalización","Globalisation changed trade.","ˌɡləʊbəlaɪˈzeɪʃən"],["emerge","surgir","A new leader emerged.","ɪˈmɜːrdʒ"],["crisis","crisis","The crisis hit hard.","ˈkraɪsɪs"],["resource","recurso","Water is a precious resource.","rɪˈsɔːrs"],["obstacle","obstáculo","Money is the main obstacle.","ˈɒbstəkəl"]],
@@ -9863,7 +9865,7 @@ if(typeof COURSE!=='undefined'&&COURSE.B2){
   for(const k in V){const u=+k-1;if(!COURSE.B2[u]||!COURSE.B2[u].length)COURSE.B2[u]=V[k];}
 }
 })();
-/* v44.4: vocabulario de C1 M3-M6 (unidades 13-36). Formato: [palabra, traducción, ejemplo, pronunciación]. */
+/* v44.5: vocabulario de C1 M3-M6 (unidades 13-36). Formato: [palabra, traducción, ejemplo, pronunciación]. */
 (function(){
 const V={
 13:[["hypothesise","formular una hipótesis","We hypothesise a causal link.","haɪˈpɒθəsaɪz"],["paradigm","paradigma","This marks a new paradigm.","ˈpærədaɪm"],["empirical","empírico","The study provides empirical evidence.","ɪmˈpɪrɪkəl"],["ambiguous","ambiguo","The clause is ambiguous.","æmˈbɪɡjuəs"],["coherent","coherente","Her argument is coherent.","koʊˈhɪərənt"],["rigorous","riguroso","The method is rigorous.","ˈrɪɡərəs"],["substantiate","fundamentar","Can you substantiate that claim?","səbˈstænʃieɪt"],["inference","inferencia","The inference is valid.","ˈɪnfərəns"],["premise","premisa","The premise is false.","ˈprɛmɪs"],["nuance","matiz","There is a subtle nuance here.","ˈnjuːɑːns"]],
@@ -9895,7 +9897,7 @@ if(typeof COURSE!=='undefined'&&COURSE.C1){
   for(const k in V){const u=+k-1;if(!COURSE.C1[u]||!COURSE.C1[u].length)COURSE.C1[u]=V[k];}
 }
 })();
-/* v44.4: vocabulario de C2 M3-M6 (unidades 13-36). Formato: [palabra, traducción, ejemplo, pronunciación]. */
+/* v44.5: vocabulario de C2 M3-M6 (unidades 13-36). Formato: [palabra, traducción, ejemplo, pronunciación]. */
 (function(){
 const V={
 13:[["lucid","lúcido","Her prose is lucid and elegant.","ˈluːsɪd"],["verbose","prolijo","The report is verbose.","vɜːrˈboʊs"],["terse","conciso (seco)","His reply was terse.","tɜːrs"],["eloquent","elocuente","She gave an eloquent speech.","ˈɛləkwənt"],["lyrical","lírico","The lyrical style moved me.","ˈlɪrɪkəl"],["understated","sobrio","It has an understated charm.","ˌʌndərˈsteɪtɪd"],["pedestrian","vulgar (mediocre)","The plot is pedestrian.","pəˈdɛstriən"],["ornate","recargado","The ornate prose tires readers.","ɔːrˈneɪt"],["crisp","preciso (estilo)","Crisp dialogue drives the story.","krɪsp"],["vivid","vívido","A vivid image appears.","ˈvɪvɪd"]],

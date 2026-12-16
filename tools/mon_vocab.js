@@ -31,3 +31,5 @@ if(typeof COURSE!=='undefined'&&COURSE.A1){
   for(const k in V){const u=+k-1;if(!COURSE.A1[u]||!COURSE.A1[u].length)COURSE.A1[u]=V[k];}
 }
 })();
+/* v44.4: las unidades nuevas (12 en adelante) no piden traducción de ejemplos a la IA (sin cuota). */
+if(typeof cExesFill==='function'){const _ef=cExesFill;cExesFill=function(lv,u){if(u>=12){const U=cUnits(lv)[u];if(U&&U.items&&U.items.length&&U.items.every(x=>x.src==='c'&&!x.exes))return}return _ef(lv,u)}}
