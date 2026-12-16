@@ -8750,7 +8750,7 @@ const TL_SIT={A1:[['✈️','En el aeropuerto'],['🏨','Registrarse en un hotel
  C2:[['🖋️','Estilo literario'],['⚖️','Lenguaje jurídico'],['🔬','Escritura científica'],['🎨','Crítica de arte y cultura'],['🗣️','Variedades regionales y registros'],['🧠','Retórica avanzada']]};
 function tlSitStubs(c){const out=[];Object.keys(TL_SIT).forEach(lv=>{if(!tlLvOk(lv,c))return;TL_SIT[lv].forEach((x,i)=>out.push({id:c+'_s'+lv+i,lv,ic:x[0],t:'Situación real: '+x[1],f:'Diálogo modelo · frases clave · gramática en uso',why:'Una situación de la vida real paso a paso: el diálogo, las frases que necesitas y la gramática que aparece.',c:[],e:[],k:[],r:[],q:[],gen:1}))});return out}
 tlApplyGram=function(){const c=TL(),cache=(S.gcls&&S.gcls[c])||{},gx=(S.gx&&S.gx[c])||{};
-  const fill=t=>{if(t.gen&&cache[t.id])Object.assign(t,cache[t.id],{gen:2});const x=gx[t.id];if(x&&x.q&&x.q.length){t.q0=t.q0||t.q.slice();t.q=t.q0.concat(x.q)}return t};
+  const fill=t=>{const cc=cache[t.id];if(cc&&(t.gen||(c!=='en'&&cc.c&&cc.c.length))){Object.assign(t,cc,{gen:t.gen?2:0});t.q0=(cc.q||t.q||[]).slice()}const x=gx[t.id];if(x&&x.q&&x.q.length){t.q0=t.q0||t.q.slice();t.q=t.q0.concat(x.q)}return t};
   let base=c==='en'?GRAM_EN.slice():(COURSES[c]||[]).concat(tlOutline(c).filter(t=>tlLvOk(t.lv,c)));
   base=base.concat(tlSitStubs(c)).map(fill);const ord=LEVELS.concat(['Habla']);
   base=base.map((t,i)=>[t,i]).sort((a,b)=>(ord.indexOf(a[0].lv)-ord.indexOf(b[0].lv))||(a[1]-b[1])).map(x=>x[0]);GRAM.length=0;base.forEach(t=>GRAM.push(t))};
@@ -8781,7 +8781,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='42b';
+const LIBCV='42c';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const [a,b]=await Promise.all([libStatic(c),libCloud(c)]);const n=libMerge(c,a)+libMerge(c,b);
   if(n){save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}}return n}
