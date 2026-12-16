@@ -1,7 +1,7 @@
 /* ===================== v44: niveles por meses (M1–M6), clase en blanco y examen final de cada mes ===================== */
 /* Cada nivel = 6 meses. Cada mes = 4 clases de gramática + 6 listas de vocabulario + examen final (100 pts, aprueba con 75).
    Las situaciones reales quedan como extra dentro de su mes. Nada se borra: las clases siguen en GRAM con su id y su progreso. */
-const MON_PASS=75;
+const MON_PASS=75;const EXRX={};
 const MON={en:{
  A1:[['be','pron','alph','num'],['fam','have','there','art'],['dem','qw','pres','dodoes'],['routine','imp','can','prepplace'],['adjs','gen','prep','time'],['pastbe','letsug','th','stress']],
  A2:[['past','pastq','irr','ed'],['comp','adv','too','count'],['weather','freq','seq','conj'],['fut','plans','verbing','weak'],['ppexp','mod1','mustnt','indef'],['refl','prepm','house','contr']],
@@ -144,7 +144,7 @@ function lxMexStart(lv,m){const cs=monCls(lv,m);if(!cs.length)return toast('Este
   const A=mexItems(lv,m,cs.slice(0,2)),B=mexItems(lv,m,cs.slice(2)),ALL=mexItems(lv,m,cs),P=mexItems(lv,m,prev),used=new Set();
   const take=(pool,f,n)=>{const r=[];for(const x of shuffle(pool.filter(f)))if(r.length<n&&!used.has(x.tid+':'+x.i)){used.add(x.tid+':'+x.i);r.push(x)}return r};
   const gram=pool=>{let r=take(pool,x=>x.q[0]==='mc'||x.q[0]==='gap',10);if(r.length<10)r=r.concat(take(ALL.concat(P),x=>x.q[0]==='mc'||x.q[0]==='gap',10-r.length));return r};
-  const bank=(EXR[lv]||EXR.B1),isL=m%2===1,txts=(isL?bank.lis:bank.read)||[],tx=txts[Math.floor(m/2)%Math.max(1,txts.length)]||txts[0]||{t:'',txt:'',q:[]};
+  const bank=((EXRX[TL()]||{})[lv])||(EXR[lv]||EXR.B1),isL=m%2===1,txts=(isL?bank.lis:bank.read)||[],tx=txts[Math.floor(m/2)%Math.max(1,txts.length)]||txts[0]||{t:'',txt:'',q:[]};
   const blocks=[];
   blocks.push({k:isL?'ls':'rd',t:isL?'Comprensión auditiva':'Comprensión de lectura',ins:isL?'Escucha el audio (puedes repetirlo) y elige la respuesta correcta.':'Lee el texto y elige la respuesta correcta.',tx,items:tx.q.slice(0,3).map(q=>({ty:'rq',q}))});
   blocks.push({k:'g1',t:'Gramática · '+cs.slice(0,2).map(t=>t.t).join(' y '),ins:'Elige la opción correcta o escribe la palabra que falta.',items:gram(A).map(x=>({ty:x.q[0],q:x.q,tid:x.tid,i:x.i}))});
