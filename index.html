@@ -864,7 +864,8 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
 .wb-ex .lx-say{background:rgba(255,255,255,.1);border:none;color:#fff}
 .wb-en{font-size:1.15rem;font-weight:700;color:#fff}.wb-es{color:#a7f3d0;font-size:.92rem;margin-top:2px}
 .wb-note{margin-top:14px;border-left:3px solid #fde68a;padding:8px 12px;color:#fef3c7;background:rgba(253,230,138,.07);border-radius:0 10px 10px 0;animation:chalk .5s var(--ease)}.wb-note.big{font-size:1.08rem;margin-bottom:10px}
-.wb-agenda{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:8px}.wb-agenda div{border:1.5px dashed rgba(255,255,255,.25);border-radius:14px;padding:12px;text-align:center}.wb-agenda b{display:block;font-family:'Caveat',cursive;font-size:2.1rem;color:#fde68a;line-height:1}.wb-agenda span{font-size:.76rem;color:#d1e7dd}
+.wb-voc{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:6px}.wb-vc{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;border:1px dashed rgba(255,255,255,.22);animation:chalk .5s var(--ease) both}.wb-vc .lx-say{background:rgba(255,255,255,.1);border:none;color:#fff;flex:none}.wb-pr{color:#fde68a;font-size:.88rem;font-style:italic;margin-top:2px;opacity:.9}
+.wb-agenda{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:10px;margin-top:8px}.wb-agenda div{border:1.5px dashed rgba(255,255,255,.25);border-radius:14px;padding:12px;text-align:center}.wb-agenda b{display:block;font-family:'Caveat',cursive;font-size:2.1rem;color:#fde68a;line-height:1}.wb-agenda span{font-size:.76rem;color:#d1e7dd}
 .wb-err{padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.18)}.wb-bad{color:#fca5a5;text-decoration:line-through;text-decoration-thickness:2px;font-size:1.08rem}.wb-good{color:#86efac;font-weight:800;font-size:1.12rem;margin:4px 0}.wb-err small{color:#d1e7dd}
 .wb-sum{display:flex;flex-direction:column;gap:12px}.wb-sum>div{display:flex;gap:12px}.wb-sum>div>span{font-family:'Caveat',cursive;font-size:1.8rem;color:#fde68a;line-height:1;width:22px}
 .wb-score{margin:14px 0 4px;font-weight:800;color:#fde68a}
@@ -1272,7 +1273,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v42.1</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v42.2</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1393,7 +1394,7 @@ html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v42.1</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v42.2</span></div>
  </div>
 </section>
 
@@ -5708,20 +5709,37 @@ q:[['lis','Turn it on.','Suena aprox.:',['/ter-ni-ron/','/turn it on/ separado',
 
 /* ===================== 41b. CURSO COMPLETO A1→C2 (clases nuevas) ===================== */
 GRAM.push(
-{id:'be',lv:'A1',ic:'🙋',t:'Verbo to be: am, is, are',f:'I am · he is · they are',why:'El verbo más usado del inglés: ser y estar en una sola palabra.',
-c:[['Afirmativo','I am · he/she/it is · you/we/they are',[['I am a student.','Soy estudiante.'],['They are at home.','Están en casa.']],'Contracciones: I\'m, she\'s, we\'re. Son las que más escucharás.'],
-['Negativo','am/is/are + not',[['She isn\'t tired.','Ella no está cansada.'],['We aren\'t ready.','No estamos listos.']],'isn\'t = is not · aren\'t = are not · pero I\'m not (no existe “amn\'t”).'],
-['Preguntas','Am/Is/Are + sujeto + …?',[['Are you from Peru?','¿Eres de Perú?'],['Is it expensive?','¿Es caro?']],'Respuesta corta: Yes, I am. / No, it isn\'t.']],
-e:[['I have 20 years.','I am 20 years old.','La edad va con be, no con have.'],['She is agree.','She agrees.','Agree es verbo; no lleva be.'],['Is very cold.','It is very cold.','En inglés siempre hay sujeto: it.']],
-k:['Ser y estar son lo mismo en inglés: I am happy (estoy) · I am Peruvian (soy).'],
-q:[['mc','My parents ___ teachers.',['is','are','am'],1,'Parents = they → are.'],
-['mc','I ___ hungry right now.',['am','is','are'],0,'I → am.'],
-['mc','___ your sister a doctor?',['Are','Am','Is'],2,'Your sister = she → Is.'],
-['gap','It ___ (not / be) cold today.',['isn\'t','is not'],'It → isn\'t.'],
-['gap','We ___ (be) in the same class.',['are','\'re'],'We → are.'],
-['fix','He are my best friend.','are','is','He → is.'],
-['ord','Where are you from','¿De dónde eres?'],
-['tr','Tengo 25 años.','OLD','I ___.',['am 25 years old','\'m 25 years old','am 25'],'La edad: be + número (+ years old).']]},
+{id:'be',lv:'A1',ic:'🙋',t:'Verbo to be: am, is, are',f:'I am · he is · they are',why:'Tu primera clase desde cero: decir quién eres y cómo estás. En inglés «ser» y «estar» son un solo verbo: be. Antes de cada regla verás las palabras nuevas con su pronunciación.',
+c:[['Yo soy · tú eres','I + am · you + are',[['I am happy.','Estoy feliz.','ái am jápi'],['You are tired.','Estás cansado.','iú ar táierd'],['You are happy.','Estás feliz.','iú ar jápi']],'«am» solo va con I. «are» va con you. «I» siempre se escribe en mayúscula. «You» sirve para tú, usted y ustedes.',
+  [['I','ái','yo'],['you','iú','tú / usted / ustedes'],['am','am','soy / estoy (solo con I)'],['are','ar','eres / estás / son / están'],['happy','jápi','feliz'],['tired','táierd','cansado']]],
+['Él y ella: is','he · she + is',[['He is a student.','Él es estudiante.','ji is e stiúdent'],['She is a teacher.','Ella es profesora.','shi is e tícher'],['She is happy.','Ella está feliz.','shi is jápi']],'Con profesiones el inglés pone «a» delante: a student, a teacher. En español no lo decimos, en inglés es obligatorio.',
+  [['he','ji','él'],['she','shi','ella'],['is','is','es / está'],['a','e (suave)','un / una'],['student','stiúdent','estudiante'],['teacher','tícher','profesor / profesora']]],
+['Nosotros, ellos y «it»','we · they + are · it + is',[['We are friends.','Somos amigos.','uí ar frends'],['They are here.','Están aquí.','déi ar jíer'],['It is cold.','Hace frío.','it is kóuld']],'«it» es para cosas, animales y el clima. El inglés nunca deja la frase sin sujeto: «Is cold» está mal, «It is cold» está bien.',
+  [['we','uí','nosotros'],['they','déi','ellos / ellas'],['it','it','eso (cosas, animales, clima)'],['friends','frends','amigos'],['here','jíer','aquí'],['cold','kóuld','frío']]],
+['Negativo: + not','am / is / are + not',[['I\'m not tired.','No estoy cansado.','áim not táierd'],['She isn\'t a teacher.','Ella no es profesora.','shi ísent e tícher'],['They aren\'t here.','No están aquí.','déi árent jíer']],'La forma corta es la que más vas a oír: I am → I\'m · is not → isn\'t · are not → aren\'t. Con I se dice I\'m not.',
+  [['not','not','no'],['I\'m','áim','yo soy / yo estoy (I am)'],['isn\'t','ísent','no es / no está (is not)'],['aren\'t','árent','no son / no están (are not)']]],
+['Preguntas: el verbo va primero','Are + you + …? · Is + he / she + …?',[['Are you tired? — Yes, I am.','¿Estás cansado? — Sí.','ar iú táierd? — ies, ái am'],['Is she a teacher? — No, she isn\'t.','¿Ella es profesora? — No.','is shi e tícher? — nóu, shi ísent'],['Are they friends? — Yes, they are.','¿Son amigos? — Sí.','ar déi frends? — ies, déi ar']],'Para preguntar, cambia el orden: You are → Are you…? Se responde corto, repitiendo el verbo: Yes, I am / No, I\'m not. Responder solo «Yes» suena seco.',
+  [['yes','ies','sí'],['no','nóu','no'],['Are you…?','ar iú','¿Eres…? / ¿Estás…?'],['Is she…?','is shi','¿Ella es…? / ¿Ella está…?']]]],
+e:[['I happy.','I am happy.','En español basta con «Estoy feliz»; en inglés el verbo be no puede faltar.'],['He are a student.','He is a student.','He y she van con is.'],['Is cold.','It is cold.','El inglés siempre necesita sujeto: it.'],['She is teacher.','She is a teacher.','Con profesiones va «a»: a teacher.'],['I not tired.','I\'m not tired.','«not» va después de am, is o are.']],
+k:['be = ser y estar: I am happy (estoy feliz) · I am a student (soy estudiante).','Truco: I → am · he, she, it → is · you, we, they → are.'],
+r:[['🏫 En clase','I am a student. She is a teacher.','Soy estudiante. Ella es profesora.'],['🤝 Con amigos','We are friends. We are happy.','Somos amigos. Estamos felices.'],['❄️ Hace frío','It is cold. I\'m tired.','Hace frío. Estoy cansado.'],['🙋 Preguntar','Are you a student? — Yes, I am.','¿Eres estudiante? — Sí.'],['🔎 Buscar a alguien','Is he here? — No, he isn\'t.','¿Él está aquí? — No.'],['😴 Al final del día','They aren\'t happy. They are tired.','No están felices. Están cansados.']],
+q:[['mc','I ___ happy.',['am','are'],0,'Con I siempre va am.'],
+['mc','She ___ a teacher.',['am','is','are'],1,'She → is.'],
+['mc','We ___ friends.',['am','is','are'],2,'We → are.'],
+['mc','He ___ here. (no está)',['isn\'t','aren\'t','not'],0,'He → is → negativo: isn\'t.'],
+['mc','___ you tired?',['Am','Is','Are'],2,'You → are. En la pregunta va primero: Are you…?'],
+['mc','It ___ cold.',['am','is','are'],1,'It → is.'],
+['mc','They ___ here.',['is','are','am'],1,'They → are.'],
+['mc','Is she a student? — No, she ___.',['isn\'t','aren\'t','am not'],0,'She → is → isn\'t.'],
+['gap','You ___ happy. (estás)',['are'],'You → are.'],
+['gap','He ___ a student. (es)',['is','\'s'],'He → is.'],
+['gap','I ___ not tired.',['am'],'I → am.'],
+['fix','He are a teacher.','are','is','He → is.'],
+['fix','I is tired.','is','am','I → am.'],
+['fix','They is friends.','is','are','They → are.'],
+['ord','She is a teacher','Ella es profesora.'],
+['ord','We are not here','No estamos aquí.'],
+['ord','Are you a student','¿Eres estudiante?']]},
 {id:'there',lv:'A1',ic:'🏠',t:'There is / There are',f:'there is + singular · there are + plural',why:'Para decir “hay”: lo que existe en un lugar.',
 c:[['Hay uno / hay varios','there is + singular · there are + plural',[['There is a bank near here.','Hay un banco cerca.'],['There are two cats in the garden.','Hay dos gatos en el jardín.']],'Contracción frecuente: there\'s.'],
 ['Negativo y pregunta','there isn\'t / aren\'t · Is there…? / Are there…?',[['There isn\'t any milk.','No hay leche.'],['Are there any questions?','¿Hay preguntas?']],'Con negativos y preguntas usamos any: any milk, any questions.']],
@@ -7428,22 +7446,23 @@ function lxHubHtml(){
 const KSH=[['▲','#e5484d'],['◆','#3e7bfa'],['●','#e8a600'],['■','#30a46c']];
 let KT=null;
 function lxSlides(t){const mcs=t.q.map((q,i)=>[q,i]).filter(x=>x[0][0]==='mc'&&x[0][2].length<=4),sl=[{k:'intro'}];let qi=0;
-  t.c.forEach((c,i)=>{sl.push({k:'rule',c,i});if(mcs[qi]&&(i<t.c.length-1||qi<2))sl.push({k:'quiz',q:mcs[qi][0],qi:mcs[qi++][1]})});
+  t.c.forEach((c,i)=>{if(c[4]&&c[4].length)sl.push({k:'voc',c,i});sl.push({k:'rule',c,i});if(mcs[qi]&&(i<t.c.length-1||qi<2))sl.push({k:'quiz',q:mcs[qi][0],qi:mcs[qi++][1]})});
   sl.push({k:'real'});sl.push({k:'err'});if(t.k&&t.k.length)sl.push({k:'tip'});if(mcs[qi])sl.push({k:'quiz',q:mcs[qi][0],qi:mcs[qi][1]});sl.push({k:'sum'});return sl}
 function lxLearnHtml(){
   const t=lxT(LX.id);LX.sl=LX.sl||lxSlides(t);LX.rv=LX.rv||0;LX.pts=LX.pts||0;const sl=LX.sl,n=sl.length,i=Math.min(LX.ci,n-1),s=sl[i],nr=t.c.length;
   let h='<div class="lx-wrap wb-wrap"><div class="lx-top"><button onclick="lxClose()" title="Salir de la clase">✕</button><div class="grow"><b>'+t.ic+' '+esc(t.t)+'</b> <span class="msg">'+t.lv+' · Clase '+lxCls(t)+'</span></div>'+(LX.pts?'<span class="wb-pts">⚡ '+LX.pts+'</span>':'')+'</div>'+lxSteps('learn')+'<div class="lx-bar big"><i style="width:'+Math.round(i/(n-1)*100)+'%"></i></div>';
   let body='',more=false;
   if(s.k==='intro'){const nq=sl.filter(x=>x.k==='quiz').length;
-    body='<div class="wb-kick">Clase '+lxCls(t)+' · Nivel '+t.lv+'</div><h3 class="wb-h">'+esc(t.t)+'</h3><p class="wb-p">'+esc(t.why)+'</p>'+wbSeq(t.f)+'<div class="wb-agenda"><div><b>'+nr+'</b><span>reglas en la pizarra</span></div><div><b>'+nq+'</b><span>retos rápidos</span></div><div><b>'+lxReal(t).length+'</b><span>casos reales</span></div><div><b>'+t.q.length+'</b><span>ejercicios</span></div><div><b>~'+Math.max(5,Math.round((nr*1.5+nq*.5+t.q.length*.4)))+'</b><span>minutos</span></div></div>'}
+    body='<div class="wb-kick">Clase '+lxCls(t)+' · Nivel '+t.lv+'</div><h3 class="wb-h">'+esc(t.t)+'</h3><p class="wb-p">'+esc(t.why)+'</p>'+wbSeq(t.f)+'<div class="wb-agenda">'+(lxVoc(t).length?'<div><b>'+lxVoc(t).length+'</b><span>palabras nuevas</span></div>':'')+'<div><b>'+nr+'</b><span>reglas en la pizarra</span></div><div><b>'+nq+'</b><span>retos rápidos</span></div><div><b>'+lxReal(t).length+'</b><span>casos reales</span></div><div><b>'+t.q.length+'</b><span>ejercicios</span></div><div><b>~'+Math.max(5,Math.round((nr*1.5+nq*.5+t.q.length*.4)))+'</b><span>minutos</span></div></div>'}
   else if(s.k==='rule'){const [ti,fo,ex,no]=s.c,steps=1+ex.length+(no?1:0),rv=Math.min(LX.rv,steps-1);more=rv<steps-1;
-    body='<div class="wb-kick">Regla '+(s.i+1)+' de '+nr+'</div><h3 class="wb-h">'+esc(ti)+'</h3>'+wbSeq(fo)+'<div class="wb-exs">'+ex.map((e,k)=>k+1<=rv?'<div class="wb-ex"><button class="lx-say" data-say="'+esc(e[0].replace(/\s*→.*$/,''))+'" title="Escuchar">🔊</button><div><div class="wb-en">'+lxHi(e[0])+'</div><div class="wb-es">'+esc(e[1])+'</div></div></div>':'<div class="wb-ex ghost"><span>Ejemplo '+(k+1)+'</span></div>').join('')+'</div>'+(no&&rv>=steps-1?'<div class="wb-note">💡 '+esc(no)+'</div>':'');
+    body='<div class="wb-kick">Regla '+(s.i+1)+' de '+nr+'</div><h3 class="wb-h">'+esc(ti)+'</h3>'+wbSeq(fo)+'<div class="wb-exs">'+ex.map((e,k)=>k+1<=rv?'<div class="wb-ex"><button class="lx-say" data-say="'+esc(e[0].replace(/\s*→.*$/,''))+'" title="Escuchar">🔊</button><div><div class="wb-en">'+lxHi(e[0])+'</div>'+(e[2]?'<div class="wb-pr">🗣 '+esc(e[2])+'</div>':'')+'<div class="wb-es">'+esc(e[1])+'</div></div></div>':'<div class="wb-ex ghost"><span>Ejemplo '+(k+1)+'</span></div>').join('')+'</div>'+(no&&rv>=steps-1?'<div class="wb-note">💡 '+esc(no)+'</div>':'');
     if(rv>0&&rv<=ex.length&&LX._said!==i+':'+rv){LX._said=i+':'+rv;setTimeout(()=>{try{say(ex[rv-1][0].replace(/\s*→.*$/,''))}catch(e){}},250)}}
+  else if(s.k==='voc')body='<div class="wb-kick">Palabras nuevas · antes de la regla '+(s.i+1)+'</div><h3 class="wb-h">Vocabulario base</h3><p class="wb-p">Toca 🔊, escucha y repite en voz alta. La regla que sigue solo usa estas palabras y las que ya viste.</p><div class="wb-voc">'+s.c[4].map((w,k)=>'<div class="wb-vc" style="animation-delay:'+(k*.06)+'s"><button class="lx-say" data-say="'+esc(w[0].replace(/…/g,''))+'" title="Escuchar">🔊</button><div><div class="wb-en">'+esc(w[0])+'</div><div class="wb-pr">🗣 '+esc(w[1])+'</div><div class="wb-es">'+esc(w[2])+'</div></div></div>').join('')+'</div>';
   else if(s.k==='quiz')body=lxQuizHtml(s);
   else if(s.k==='real'){const R=lxReal(t);body='<div class="wb-kick">Casos reales</div><h3 class="wb-h">Así se usa en la vida real</h3><div class="wb-real">'+R.map((x,k)=>'<div class="wb-rc" style="animation-delay:'+(k*.08)+'s"><span class="ctx">'+esc(x.c)+'</span><button class="lx-say" data-say="'+esc(x.en)+'">🔊</button><div><div class="wb-en">'+esc(x.en)+'</div><div class="wb-es">'+esc(x.es)+'</div></div></div>').join('')+'</div>'}
   else if(s.k==='err')body='<div class="wb-kick">Errores típicos del hispanohablante</div><h3 class="wb-h">Lo que NO se dice</h3>'+t.e.map(e=>'<div class="wb-err"><div class="wb-bad">✗ '+esc(e[0])+'</div><div class="wb-good">✓ '+esc(e[1])+' <button class="lx-say sm" data-say="'+esc(e[1])+'">🔊</button></div><small>'+esc(e[2])+'</small></div>').join('');
   else if(s.k==='tip')body='<div class="wb-kick">Para recordarlo</div><h3 class="wb-h">Truco de la clase</h3>'+t.k.map(k=>'<div class="wb-note big">🧠 '+esc(k)+'</div>').join('');
-  else body='<div class="wb-kick">Resumen de la clase</div><h3 class="wb-h">Lo que aprendiste hoy</h3><div class="wb-sum">'+t.c.map((c,k)=>'<div><span>'+(k+1)+'</span><div><b>'+esc(c[0])+'</b><div class="wb-formula sm">'+lxChips(c[1])+'</div></div></div>').join('')+'</div>'+(LX.pts?'<div class="wb-score">⚡ '+LX.pts+' puntos en los retos rápidos</div>':'')+'<p class="wb-p">Ahora a practicar: '+t.q.length+' ejercicios. Lo que falles se repetirá al final.</p>'+(lxNb(t,1)?'<button class="wb-next" onclick="lxOpen(\''+lxNb(t,1).id+'\')"><div class="grow"><small>Después: clase '+(lxCls(t)+1)+'</small><b>'+esc(lxNb(t,1).t)+'</b></div>→</button>':'');
+  else body='<div class="wb-kick">Resumen de la clase</div><h3 class="wb-h">Lo que aprendiste hoy</h3><div class="wb-sum">'+t.c.map((c,k)=>'<div><span>'+(k+1)+'</span><div><b>'+esc(c[0])+'</b><div class="wb-formula sm">'+lxChips(c[1])+'</div></div></div>').join('')+'</div>'+(lxVoc(t).length?'<div class="wb-seqh">Palabras de hoy</div><div class="wb-formula sm">'+lxChips(lxVoc(t).join(' · '))+'</div>':'')+(LX.pts?'<div class="wb-score">⚡ '+LX.pts+' puntos en los retos rápidos</div>':'')+'<p class="wb-p">Ahora a practicar: '+t.q.length+' ejercicios. Lo que falles se repetirá al final.</p>'+(lxNb(t,1)?'<button class="wb-next" onclick="lxOpen(\''+lxNb(t,1).id+'\')"><div class="grow"><small>Después: clase '+(lxCls(t)+1)+'</small><b>'+esc(lxNb(t,1).t)+'</b></div>→</button>':'');
   h+='<div class="wb'+(s.k==='quiz'?' quiz':'')+'" data-k="'+s.k+'"><div class="wb-in" key="'+i+'-'+LX.rv+'">'+body+'</div></div>';
   if(s.k!=='quiz'||(LX.kq&&LX.kq.done))h+='<div class="row lx-nav"><button onclick="lxWb(-1)"'+(i?'':' disabled')+'>◀ Atrás</button><span class="grow"></span>'+(s.k==='sum'?'<button class="og-cta hm-go" onclick="lxStart(\'prac\')">✍️ Practicar ahora</button>':'<button class="og-cta hm-go" onclick="lxWb(1)">'+(s.k==='intro'?'Empezar la clase':more?'Siguiente ejemplo':'Continuar')+' ▶</button>')+'</div>';
   if(s.k==='intro'&&!NO_EXAM)h+='<div class="row" style="justify-content:center;margin-top:6px"><button class="lx-link" onclick="lxStart(\'test\')">¿Ya lo sabes? Ir directo a la prueba</button></div>';
@@ -7453,13 +7472,15 @@ function lxWb(d){const t=lxT(LX.id),s=LX.sl[LX.ci];clearInterval(KT);
   if(d<0&&s.k==='rule'&&LX.rv>0){LX.rv--;return lxRender()}
   LX.ci=Math.max(0,Math.min(LX.sl.length-1,LX.ci+d));LX.kq=null;const ns=LX.sl[LX.ci];LX.rv=d<0&&ns.k==='rule'?1+ns.c[2].length+(ns.c[3]?1:0)-1:0;
   try{sfx('tap')}catch(e){}lxRender();window.scrollTo({top:0,behavior:'smooth'});if(ns.k==='quiz')lxKStart()}
-function lxQuizHtml(s){const q=s.q,K=LX.kq||{},T=20;
+function lxVoc(t){return (t.c||[]).flatMap(c=>(c[4]||[]).map(w=>w[0]))}
+function lxKT(){const t=LX&&lxT(LX.id);return t&&t.lv==='A1'?30:20}
+function lxQuizHtml(s){const q=s.q,K=LX.kq||{},T=lxKT();
   let h='<div class="kq-top"><span class="kq-tag">⚡ Reto rápido</span><span class="kq-time" id="kq-time">'+(K.done?'':T)+'</span></div><h3 class="kq-q">'+lxBlank(q[1])+'</h3><div class="kq-bar"><i id="kq-bar" style="width:'+(K.done?0:100)+'%"></i></div><div class="kq-opts">'
    +q[2].map((o,k)=>{let c='kq-o';if(K.done){c+=k===q[3]?' ok':k===K.pick?' bad':' dim'}return '<button class="'+c+'" style="--kc:'+KSH[k][1]+'" '+(K.done?'disabled':'')+' onclick="lxKPick('+k+')"><span class="kq-sh">'+KSH[k][0]+'</span><b>'+esc(o)+'</b></button>'}).join('')+'</div>';
   if(K.done)h+='<div class="kq-fb '+(K.ok?'ok':'bad')+'"><b>'+(K.ok?'¡Correcto! +'+K.gain+' puntos':K.pick<0?'¡Se acabó el tiempo!':'Casi…')+'</b><small>'+esc(q[4]||'')+'</small></div>';
   return h}
-function lxKStart(){LX.kq={t0:Date.now(),done:false};clearInterval(KT);KT=setInterval(()=>{if(!LX||!LX.kq||LX.kq.done)return clearInterval(KT);const left=Math.max(0,20-(Date.now()-LX.kq.t0)/1000),b=$('kq-bar'),tx=$('kq-time');if(b)b.style.width=(left/20*100)+'%';if(tx)tx.textContent=Math.ceil(left);if(left<=0){clearInterval(KT);if(tx)tx.textContent=''}},100)}
-function lxKPick(k){const s=LX.sl[LX.ci],K=LX.kq||(LX.kq={t0:Date.now()});if(K.done)return;clearInterval(KT);const left=Math.max(0,20-(Date.now()-K.t0)/1000);K.done=true;K.pick=k;K.ok=k===s.q[3];K.gain=K.ok?500+Math.round(left/20*500):0;LX.pts=(LX.pts||0)+K.gain;
+function lxKStart(){LX.kq={t0:Date.now(),done:false};clearInterval(KT);KT=setInterval(()=>{if(!LX||!LX.kq||LX.kq.done)return clearInterval(KT);const TT=lxKT(),left=Math.max(0,TT-(Date.now()-LX.kq.t0)/1000),b=$('kq-bar'),tx=$('kq-time');if(b)b.style.width=(left/TT*100)+'%';if(tx)tx.textContent=Math.ceil(left);if(left<=0){clearInterval(KT);if(tx)tx.textContent=''}},100)}
+function lxKPick(k){const s=LX.sl[LX.ci],K=LX.kq||(LX.kq={t0:Date.now()});if(K.done)return;clearInterval(KT);const TT=lxKT(),left=Math.max(0,TT-(Date.now()-K.t0)/1000);K.done=true;K.pick=k;K.ok=k===s.q[3];K.gain=K.ok?500+Math.round(left/TT*500):0;LX.pts=(LX.pts||0)+K.gain;
   if(!K.ok&&k>=0)try{lxAddRev(LX.id,s.qi)}catch(e){}try{sfx(K.ok?'ok':'bad')}catch(e){}lxRender()}
 document.addEventListener('keydown',e=>{if(!LX||LX.kind!=='lesson'||LX.step!=='learn'||$('v-learn').classList.contains('hide'))return;if(/INPUT|TEXTAREA|SELECT/.test((e.target||{}).tagName||''))return;const s=LX.sl&&LX.sl[LX.ci];if(!s)return;
   if(s.k==='quiz'&&LX.kq&&!LX.kq.done&&/^[1-4]$/.test(e.key)){const k=+e.key-1;if(k<s.q[2].length)lxKPick(k);return}
