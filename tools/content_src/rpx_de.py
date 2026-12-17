@@ -12,7 +12,7 @@ EXAMS={
  Q('i',2,'Wer muss ein Handtuch mitbringen?','Anna','Tom','Der Verein','Toms Schwester','"Bring dein Handtuch mit".'),
  Q('d',3,'Warum muss Anna um vier zu Hause sein?','Ihre Oma hat Geburtstag','Sie hat Schule','Sie ist krank','Sie arbeitet','Nachricht 2.'),
  Q('i',3,'Wann kommen sie vom Bad zurück?','Um eins','Um zehn','Um vier','Um neun','"um eins zurückkommen".'),
- Q('r',3,'Wer ist "sie" in "weil sie Geburtstag hat"-Zusammenhang: Wer hat Geburtstag?','Annas Oma','Annas Mutter','Tom','Toms Schwester','Bezug.'),
+ Q('r',3,'Wer hat am Sonntag Geburtstag?','Annas Oma','Annas Mutter','Tom','Toms Schwester','Bezug.'),
  Q('m',0,'Worum geht es insgesamt?','Um ein Schwimmbad und gemeinsame Pläne','Um eine Klassenfahrt','Um einen Kurs','Um ein neues Haus','Gesamt.')]),
 'A2':T("Die neuen Nachbarn","Alltag",
 ["Als die Familie Fernández letzten Monat in die Hausnummer 14 einzog, kannte sie in der Lindenstraße niemand. Sie kamen an einem regnerischen Samstag, und der Umzugswagen war zu groß für die enge Straße, deshalb musste der Fahrer an der Ecke parken. Frau Collins, die gegenüber wohnt, schaute vom Fenster aus zu und beschloss, die Familie am ersten Tag nicht zu stören.",
@@ -71,7 +71,7 @@ EXAMS={
  Q('v',2,'„Vermittelt" bedeutet hier:','Durch Verhandeln zustande gebracht','Zerbrochen','Verkauft','Verschoben','Wortschatz.'),
  Q('d',3,'Wer profitiert am meisten von großen Datenmengen?','Wer die Mittel zur Analyse hat','Normale Bürger','Nur Journalisten','Niemand','Absatz 3.'),
  Q('i',3,'Was ist eine „Illusion von Kontrolle"?','Ein falsches Gefühl, Macht zu überwachen','Eine echte Kontrolle','Ein Rechtsbegriff','Ein Programm','Absatz 3.'),
- Q('r',3,'Worauf bezieht sich „das Offengelegte"-Ähnliches „dies" im vierten Absatz: „All dies ist kein Plädoyer…"?','Auf die zuvor genannten Probleme der Transparenz','Auf Lobbys','Auf Parlamente','Auf Daten','Bezug.'),
+ Q('r',3,'Worauf bezieht sich „dies" in „All dies ist kein Plädoyer für Geheimhaltung"?','Auf die zuvor genannten Probleme der Transparenz','Auf Lobbys','Auf Parlamente','Auf Daten','Bezug.'),
  Q('i',4,'Welchen Schluss zieht der Autor?','Der Wert der Transparenz hängt von ihrer Gestaltung ab','Transparenz ist abzuschaffen','Geheimhaltung ist besser','Daten sind zu verstecken','Absatz 4.'),
  Q('m',0,'Wie lässt sich der Text zusammenfassen?','Kritik am naiven Glauben an Transparenz','Verteidigung der Geheimhaltung','Geschichte der Regierung','Technische Anleitung','Gesamt.')]),
 }
