@@ -1178,7 +1178,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.94: onda y sombra */
+/* intro v44.95: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1450,7 +1450,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.94</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.95</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1571,7 +1571,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.94</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.95</span></div>
  </div>
 </section>
 
@@ -3684,7 +3684,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v44.94: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v44.95: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -7399,7 +7399,10 @@ q:[["mc","How do you ___ your name?",["write","spell","say"],1,"Deletrear = spel
 ["ord","How do you spell your surname","¿Cómo se escribe tu apellido?"],
 ["fix","How do you write your name letter by letter?","write","spell","Deletrear = spell."]]},
 {id:"num",lv:"A1",ic:"💲",t:"Números, precios y cantidades",f:"thirteen vs thirty · $4.99 · a hundred and five",why:"Comprar, pagar, dar teléfonos y entender precios.",
-c:[["Números clave","13 thirteen · 30 thirty · 100 a hundred · 1,000 a thousand",[["fifteen (15) – fifty (50)","quince – cincuenta"],["one hundred and twenty (120)","ciento veinte"],["two thousand twenty-six (2026)","dos mil veintiséis"]],"-teen: acento al final (fifTEEN). -ty: acento al inicio (FIFty).",null,{p:[['b',"Tengo treinta años.","I am thirty."],['c',"I have ___ dollars. (quince)",["fifteen","fifty","fifty-five"],0],['m',"one hundred",["cien","mil","cincuenta"],0]],lead:"Con -teen el acento cae al final (fifTEEN); con -ty cae al inicio (FIFty)."}],
+c:[["0 a 20: se aprenden","0 zero · 1 one · 2 two · 3 three · 4 four · 5 five · 6 six · 7 seven · 8 eight · 9 nine · 10 ten · 11 eleven · 12 twelve · 13 thirteen · 14 fourteen · 15 fifteen · 16 sixteen · 17 seventeen · 18 eighteen · 19 nineteen · 20 twenty",[["I have three cats.","Tengo tres gatos."],["It's eleven o'clock.","Son las once."],["She is nineteen.","Ella tiene diecinueve."]],"Del 13 al 19 terminan en -teen. 11 y 12 son especiales.",null,{p:[['m',"twelve",["doce","dos","veinte"],0],['c',"I am ___ years old. (18)",["eighteen","eighty","eight"],0],['b',"Tengo siete hermanos.","I have seven brothers."]],lead:"Del 0 al 12 son palabras propias; del 13 al 19 agregas -teen."}],
+["Decenas: 21 al 99","Regla: decena + guion + unidad → 21 twenty-one · 32 thirty-two · 45 forty-five · 99 ninety-nine. Decenas: 20 twenty · 30 thirty · 40 forty · 50 fifty · 60 sixty · 70 seventy · 80 eighty · 90 ninety",[["twenty-one (21)","veintiuno"],["forty-five (45)","cuarenta y cinco"],["ninety-nine (99)","noventa y nueve"]],"Aprendes las decenas y las unidades; todo lo demás es decena + guion + unidad. Ojo: forty se escribe sin u.",null,{p:[['m',"sixty-four",["64","46","74"],0],['c',"I'm ___. (35)",["thirty-five","thirteen-five","fifty-three"],0],['b',"Tengo cuarenta y dos años.","I am forty-two."]],lead:"Una sola regla cubre 21–99: decena, guion, unidad."}],
+["Cien, mil y millón","100 a/one hundred · 101 one hundred (and) one · 250 two hundred (and) fifty · 1,000 a/one thousand · 10,000 ten thousand · 100,000 one hundred thousand · 1,000,000 a/one million",[["three hundred and sixty-five days","trescientos sesenta y cinco días"],["ten thousand people","diez mil personas"],["two million dollars","dos millones de dólares"]],"Hundred, thousand y million NO llevan -s cuando hay un número antes (two hundred), pero sí en hundreds of people (cientos de). Se lee: hundreds → luego decena + unidad.",null,{p:[['m',"one million",["un millón","mil","cien mil"],0],['c',"There are ___ days in a year. (365)",["three hundred and sixty-five","three hundred sixty-fifteen","thirty-six five"],0],['b',"Hay veinte mil personas.","There are twenty thousand people."]],lead:"Se lee de izquierda a derecha por bloques: millones, miles, cientos, y al final decena + unidad."}],
+["Números clave","13 thirteen · 30 thirty · 100 a hundred · 1,000 a thousand",[["fifteen (15) – fifty (50)","quince – cincuenta"],["one hundred and twenty (120)","ciento veinte"],["two thousand twenty-six (2026)","dos mil veintiséis"]],"-teen: acento al final (fifTEEN). -ty: acento al inicio (FIFty).",null,{p:[['b',"Tengo treinta años.","I am thirty."],['c',"I have ___ dollars. (quince)",["fifteen","fifty","fifty-five"],0],['m',"one hundred",["cien","mil","cincuenta"],0]],lead:"Con -teen el acento cae al final (fifTEEN); con -ty cae al inicio (FIFty)."}],
 ["Precios y teléfonos","$4.99 = four ninety-nine · 0 = “oh” en teléfonos",[["It's twelve fifty.","Son doce cincuenta."],["My number is nine-eight-seven, oh-four…","Mi número es 987, 04…"],["That's thirty soles, please.","Son treinta soles, por favor."]],"",null,{p:[['b',"Son cuatro con noventa y nueve.","It is four ninety-nine."],['c',"It costs ___ dollars. (dos)",["two","to","too"],0],['m',"oh-four (en teléfonos)",["cero cuatro","cuatro cero","cuarenta"],0]]}]],
 e:[["One hundred twenty","One hundred and twenty","En británico va and."],["Twenty dollar","Twenty dollars","Plural."]],
 k:["Si dudas entre 15 y 50, pregunta: Is that one-five or five-zero?"],
@@ -7409,6 +7412,9 @@ q:[["mc","15 is ___.",["fifty","fifteen","fiveteen"],1,"15 = fifteen."],
 ["mc","How ___ is this bag?",["many","much","cost"],1,"Precio → how much."],
 ["lis","It costs forty dollars.","¿Cuánto cuesta?",["$40","$14","$4"],0,"Forty = 40."],
 ["gap","1,000 = a ___.",["thousand"],"Thousand."],
+["mc","74 is ___.",["seventy-four","seventeen-four","forty-seven"],0,"Decena + guion + unidad."],
+["mc","1,000,000 is ___.",["one million","one thousand","ten thousand"],0,"Million."],
+["gap","45 = forty-___.",["five"],"Forty-five."],
 ["gap","Two ___ (dollar), please.",["dollars"],"Plural."],
 ["ord","How much are these tickets","¿Cuánto cuestan estas entradas?"],
 ["tr","Son veinte dólares.","DOLLARS","It's ___.",["twenty dollars"],"Twenty dollars."]]},
@@ -9683,7 +9689,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='44aq';
+const LIBCV='44ar';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
