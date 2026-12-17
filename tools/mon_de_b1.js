@@ -1,0 +1,1 @@
+MON.de=MON.de||{};MON.de.B1=[['de_g20','de_g21','de_nebens','de_indfr'],['de_g22','de_g23','de_plusq','de_lassen'],['de_g24','de_g25','de_partizip','de_nomen'],['de_g26','de_g27','de_vprep','de_dawo'],['de_g28','de_g29','de_tekamo','de_telefon'],['de_g30','de_g31','de_beschwerde','de_hoeflich']];
