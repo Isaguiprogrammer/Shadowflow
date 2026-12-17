@@ -1174,7 +1174,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.38: onda y sombra */
+/* intro v44.39: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1446,7 +1446,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.38</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.39</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1567,7 +1567,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.38</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.39</span></div>
  </div>
 </section>
 
@@ -2046,8 +2046,20 @@ function renderFiles(){
    '<div style="margin-top:14px">'+vhBar('files')+'</div>'+(L.length?L.map(([x,i])=>vhRow(x,i)).join(''):'<p class="msg" style="margin-top:12px">'+((S.vhist||[]).some(x=>x.type==='file')?'Esta carpeta está vacía.':'Aún no has subido archivos.')+'</p>');
   const d=$('fdrop');d.ondragover=e=>{e.preventDefault();d.classList.add('over')};d.ondragleave=()=>d.classList.remove('over');d.ondrop=e=>{e.preventDefault();d.classList.remove('over');const f=e.dataTransfer.files[0];if(f)openLocal(f)};
 }
+
+/* registro diario de videos practicados */
+function vlogDay(ts){const d=new Date(ts);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function vlogMark(){if(!cur||!cur.id)return;S.vlog=S.vlog||[];const day=vlogDay(Date.now());
+  if(S.vlog.some(x=>x.day===day&&x.id===cur.id))return;
+  let title=cur.title||'';if(!title){const h=(S.vhist||[]).find(x=>x.id===cur.id);title=h?h.title:'Video'}
+  S.vlog.push({day,id:cur.id,title:String(title).slice(0,120),type:cur.type||'',ts:Date.now()});if(S.vlog.length>2000)S.vlog=S.vlog.slice(-2000);save();
+  try{toast('✅ Video registrado en tu historial de hoy')}catch(e){}}
+function vlogHtml(){const L=(S.vlog||[]);if(!L.length)return '<div class="sheet" style="margin-bottom:12px"><div class="sh">📅 Lo que has practicado</div><p class="msg">Aquí verás, día por día, los videos que practicaste completos. Se registra solo al llegar al final de un video.</p></div>';
+  const by={};L.forEach(x=>{(by[x.day]=by[x.day]||[]).push(x)});const days=Object.keys(by).sort().reverse(),today=vlogDay(Date.now()),yest=vlogDay(Date.now()-864e5);
+  const fmt=d=>d===today?'Hoy':d===yest?'Ayer':new Date(d+'T12:00:00').toLocaleDateString('es',{weekday:'long',day:'numeric',month:'long'});
+  return '<div class="sheet" style="margin-bottom:12px"><div class="sh">📅 Lo que has practicado · '+L.length+' video'+(L.length>1?'s':'')+' completos</div>'+days.slice(0,60).map((d,i)=>'<details'+(i<2?' open':'')+' style="margin:6px 0"><summary><b>'+esc(fmt(d))+'</b> · '+by[d].length+' video'+(by[d].length>1?'s':'')+'</summary>'+by[d].map(x=>'<div class="msg" style="padding:3px 0 3px 14px">✅ '+esc(x.title)+'</div>').join('')+'</details>').join('')+'</div>'}
 function renderVHist(){const L=vhVisible('all');
-  $('vhist').innerHTML='<div class="lhead"><div class="grow"><h2>🕘 Historial</h2><p class="msg">Todo lo que abriste se guarda solo, con el punto donde te quedaste. Organízalo en carpetas o bórralo cuando quieras.</p></div></div>'+vhBar('all')+(L.length?L.map(([x,i])=>vhRow(x,i)).join(''):'<p class="msg">'+((S.vhist||[]).length?'Esta carpeta está vacía.':'Todavía no has abierto nada. Busca en 🔎 YouTube o sube un archivo en 📁.')+'</p>');}
+  $('vhist').innerHTML=vlogHtml()+'<div class="lhead"><div class="grow"><h2>🕘 Historial</h2><p class="msg">Todo lo que abriste se guarda solo, con el punto donde te quedaste. Organízalo en carpetas o bórralo cuando quieras.</p></div></div>'+vhBar('all')+(L.length?L.map(([x,i])=>vhRow(x,i)).join(''):'<p class="msg">'+((S.vhist||[]).length?'Esta carpeta está vacía.':'Todavía no has abierto nada. Busca en 🔎 YouTube o sube un archivo en 📁.')+'</p>');}
 async function vhOpen(i){const x=(S.vhist||[])[i];if(!x)return;
   if(x.type==='yt')return openYT({id:x.id,title:x.title,thumb:x.thumb,ch:x.ch});
   const b=await vhFile(x);
@@ -2088,7 +2100,7 @@ function openYT(v,at=0){
       playerVars:{rel:0,modestbranding:1,playsinline:1,iv_load_policy:3,hl:'en',start:Math.floor(at),origin:location.protocol.startsWith('http')?location.origin:undefined},
       events:{
         onReady:fillMeta,
-        onStateChange:()=>{fillMeta();try{dur=ytp.getDuration()}catch(e){}},
+        onStateChange:(ev)=>{fillMeta();try{dur=ytp.getDuration()}catch(e){}try{if(ev&&ev.data===0)vlogMark()}catch(e){}},
         onError:e=>{if(e.data===101||e.data===150){handleBlocked();return}const m={2:'ID inválido.',5:'Error del reproductor.',100:'Video no encontrado o privado.',101:'El dueño no permite reproducirlo fuera de YouTube.',150:'El dueño no permite reproducirlo fuera de YouTube.'};
           $('verr').innerHTML=(m[e.data]||'Error '+e.data)+' <a style="color:var(--a)" target="_blank" href="https://www.youtube.com/watch?v='+esc(cur.id)+'">Abrir en YouTube</a>'}
       }});
@@ -2457,6 +2469,7 @@ setInterval(()=>{
   if(i!==act){
     if(act>=0&&subs[act]&&subs[act].words){const o=$('l'+act);o&&o.classList.remove('act');subs[act]._c=null;subs[act].words.forEach(w=>w.classList.remove('said','now'))}
     act=i;prefetch(Math.max(i,0));trKick();
+    if(i>=0&&i===subs.length-1&&subs.length>=3)vlogMark();
     if(i>=0){const n=$('l'+i);if(n){n.classList.add('act');const b=$('subs');b.scrollTo({top:n.offsetTop-b.clientHeight/2+n.clientHeight/2,behavior:'smooth'})}}
   }
   if(i>=0){
@@ -2737,6 +2750,7 @@ function practiceTick(t){
   if(t>=ce(P.k)-0.1){pauseP();const was=P.phase;P.phase='ex';if(was==='play')renderEx()}
 }
 function renderEx(){
+  try{if(chunks.length>=2&&P.k>=chunks.length-1)vlogMark()}catch(e){}
   const c=chunks[P.k],words=c.t.split(/\s+/);let h=head();
   if(mode==='speak'){
     h+='<div class="tgt" id="tgt">'+words.map(esc).join(' ')+'</div><div class="row"><button class="on" id="micbtn" onclick="micToggle()">🎤 Hablar</button><button id="recbtn" onclick="recToggle()">⏺ Grabar mi voz</button></div><div id="heard" class="msg"></div><div class="row"><button onclick="selfGrade(100)">✔ Lo dije bien</button><button onclick="selfGrade(40)">↻ Me costó</button></div>';
@@ -4921,13 +4935,19 @@ function sfxIntro(){
   const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
   const ac=sfx.ac||(sfx.ac=new AC());
   const go=()=>{if(ac.state!=='running')return;const t=ac.currentTime+.05,m=ac.createGain();m.gain.value=1;m.connect(ac.destination);window._introG=m;
-    const n=ac.createBuffer(1,ac.sampleRate*1.6|0,ac.sampleRate),d=n.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
-    const ns=ac.createBufferSource();ns.buffer=n;const bp=ac.createBiquadFilter();bp.type='bandpass';bp.Q.value=2.2;bp.frequency.setValueAtTime(220,t);bp.frequency.exponentialRampToValueAtTime(2600,t+1.1);
-    const ng=ac.createGain();ng.gain.setValueAtTime(0,t);ng.gain.linearRampToValueAtTime(.16,t+.6);ng.gain.linearRampToValueAtTime(0,t+1.25);ns.connect(bp);bp.connect(ng);ng.connect(m);ns.start(t);ns.stop(t+1.4);
-    const note=(f,st,v,ty,dur)=>{const o=ac.createOscillator(),g=ac.createGain(),lp=ac.createBiquadFilter();o.type=ty;o.frequency.value=f;lp.type='lowpass';lp.frequency.value=ty==='triangle'?1400:6000;g.gain.setValueAtTime(0,st);g.gain.linearRampToValueAtTime(v,st+.015);g.gain.exponentialRampToValueAtTime(.0001,st+dur);o.connect(lp);lp.connect(g);g.connect(m);o.start(st);o.stop(st+dur+.05)};
-    [523.25,659.25,783.99,1046.5].forEach((f,i)=>note(f,t+1.2+i*.12,.1,'sine',.9));
-    [523.25,659.25,783.99,1046.5].forEach((f,i)=>note(f,t+1.2+.38+i*.12,.045,'triangle',1.1));
-    note(130.8,t+1.2,.12,'sine',1.6)};
+    const L=ac.sampleRate*3.2|0,ib=ac.createBuffer(2,L,ac.sampleRate);for(let c=0;c<2;c++){const d=ib.getChannelData(c);for(let i=0;i<L;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/L,2.6)}
+    const cv=ac.createConvolver();cv.buffer=ib;const wet=ac.createGain();wet.gain.value=.9;m.connect(cv);cv.connect(wet);wet.connect(ac.destination);
+    const out=ac.createGain();out.gain.value=.8;out.connect(m);
+    const nb=ac.createBuffer(1,ac.sampleRate*2|0,ac.sampleRate),nd=nb.getChannelData(0);for(let i=0;i<nd.length;i++)nd[i]=Math.random()*2-1;
+    const ns=ac.createBufferSource();ns.buffer=nb;const bp=ac.createBiquadFilter();bp.type='bandpass';bp.Q.value=1.6;bp.frequency.setValueAtTime(180,t);bp.frequency.exponentialRampToValueAtTime(3000,t+1.4);
+    const ng=ac.createGain();ng.gain.setValueAtTime(0,t);ng.gain.linearRampToValueAtTime(.14,t+.8);ng.gain.linearRampToValueAtTime(0,t+1.7);ns.connect(bp);bp.connect(ng);ng.connect(out);ns.start(t);ns.stop(t+1.9);
+    const tone=(f,st,v,ty,att,hold,rel,pan)=>{const o=ac.createOscillator(),g=ac.createGain(),lp=ac.createBiquadFilter(),p=ac.createStereoPanner?ac.createStereoPanner():null;o.type=ty;o.frequency.value=f;lp.type='lowpass';lp.frequency.value=ty==='sine'?5000:1800;
+      g.gain.setValueAtTime(0,st);g.gain.linearRampToValueAtTime(v,st+att);g.gain.setValueAtTime(v,st+att+hold);g.gain.exponentialRampToValueAtTime(.0001,st+att+hold+rel);
+      o.connect(lp);lp.connect(g);if(p){p.pan.value=pan||0;g.connect(p);p.connect(out)}else g.connect(out);o.start(st);o.stop(st+att+hold+rel+.1)};
+    [[130.81,-.3],[196,.3],[329.63,-.5],[493.88,.5],[587.33,0]].forEach((n,i)=>{tone(n[0],t+.5,.055,'sine',1.2,2.2,2.2,n[1]);tone(n[0]*1.004,t+.5,.03,'triangle',1.4,2.0,2.2,-n[1])});
+    [523.25,659.25,783.99,987.77,1174.66].forEach((f,i)=>tone(f,t+1.3+i*.14,.075,'sine',.02,.05,1.6,(i-2)*.3));
+    [523.25,659.25,783.99,987.77,1174.66].forEach((f,i)=>tone(f,t+1.3+.42+i*.14,.035,'triangle',.02,.05,1.8,(2-i)*.3));
+    tone(65.41,t+1.2,.1,'sine',.05,.6,3,0)};
   if(ac.state==='running')go();else ac.resume().then(go).catch(()=>{});
 }
 document.addEventListener('click',e=>{try{const t=e.target.closest&&e.target.closest('button,[role=button],.tab,.btn,.chip,summary,label.sw');if(!t||t.disabled||t.closest('#v-settings,#splash'))return;sfx('click')}catch(x){}},true);
@@ -8845,7 +8865,7 @@ function introSVG(){const head=pandaSVG({bg:false,uid:'ix'}).replace(/^<svg[^>]*
   if(seen===day&&!/[?&]intro=1/.test(location.search))return;
   try{localStorage.setItem('sf_intro_day',day)}catch(e){}
   const el=document.createElement('div');el.id='splash';el.className='sp3 go';const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  el.innerHTML='<canvas class="si-cv"></canvas><div class="si-wd">'+'ShadowFlow'.split('').map((c,i)=>'<span class="l'+(i>5?' f':'')+'" style="--i:'+i+'">'+c+'<i aria-hidden="true">'+c+'</i></span>').join('')+'</div><div class="si-tg">ESCUCHA · REPITE · FLUYE</div><button class="sp-skip">Saltar</button>';
+  el.innerHTML='<canvas class="si-cv"></canvas><div class="si-wd">'+'ShadowFlow'.split('').map((c,i)=>'<span class="l'+(i>5?' f':'')+'" style="--i:'+i+'">'+c+'<i aria-hidden="true">'+c+'</i></span>').join('')+'</div><div class="si-tg">ESCUCHA · REPITE · FLUYE</div>';
   document.body.appendChild(el);
   const cv=el.querySelector('canvas'),cx=cv.getContext('2d');let W=0,H=0,run=!rm,t0=performance.now();
   const rs=()=>{const d=Math.min(devicePixelRatio||1,2);W=el.clientWidth;H=el.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0)};rs();addEventListener('resize',rs);
@@ -8857,7 +8877,7 @@ function introSVG(){const head=pandaSVG({bg:false,uid:'ix'}).replace(/^<svg[^>]*
     const p=sm(0,1.1,t),p2=sm(.35,1.45,t),f=1-.75*sm(2.6,3.6,t);
     wave(t,.42,'#52525b',2.5,.75*f,p2);wave(t,.42,'#52525b',9,.08*f,p2);wave(t,0,'#22d3ee',2.5,.6*f,p);wave(t,0,'#8b5cf6',4,f,p);wave(t,0,'#c4b5fd',1.5,f,p)};
   fr();try{sfxIntro()}catch(e){}
-  const done=()=>{if(el._d)return;el._d=1;run=false;try{const g=window._introG;if(g){g.gain.setTargetAtTime(0,g.context.currentTime,.12)}}catch(e){}removeEventListener('resize',rs);el.classList.add('out');setTimeout(()=>el.remove(),700)};el.onclick=done;setTimeout(done,rm?600:4800)}catch(e){}})();
+  const done=()=>{if(el._d)return;el._d=1;run=false;try{const g=window._introG;if(g){g.gain.setTargetAtTime(0,g.context.currentTime,.12)}}catch(e){}removeEventListener('resize',rs);el.classList.add('out');setTimeout(()=>el.remove(),700)};setTimeout(done,rm?600:5800)}catch(e){}})();
 
 /* ---------- velocidad: texto progresivo, preguntas al instante y Whisper sin bloquear ---------- */
 async function alAutoRun(){if(alAutoBusy||!S.ex||!S.ex.name||S.ex.ai)return;alAutoBusy=true;
