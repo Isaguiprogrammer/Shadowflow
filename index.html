@@ -1176,7 +1176,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.77: onda y sombra */
+/* intro v44.78: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1448,7 +1448,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.77</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.78</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1569,7 +1569,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.77</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.78</span></div>
  </div>
 </section>
 
@@ -9579,7 +9579,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='44z';
+const LIBCV='44aa';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
