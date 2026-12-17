@@ -1178,7 +1178,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.98: onda y sombra */
+/* intro v44.99: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1315,6 +1315,7 @@ body.lwbody{overflow:hidden}
 .lw-t{font-weight:700;font-size:15px;color:#111}.lw-t small{color:#6b7280;font-weight:500;margin-left:6px}
 .lw-steps{display:flex;gap:6px;margin-left:auto}.lw-steps span{font-size:12.5px;padding:5px 11px;border-radius:99px;border:1px solid #e5e7eb;color:#6b7280;white-space:nowrap}.lw-steps span.on{background:#111;color:#fff;border-color:#111}
 .lw-x{position:absolute;top:50%;right:22px;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:1.5px solid #d1d5db;background:#fff;color:#111;font-size:19px;display:grid;place-items:center;cursor:pointer}
+.lw-x,.lx-top>button{padding:0;line-height:1;display:grid;place-items:center}.lw-x svg,.lx-top>button svg{display:block;margin:auto}
 .lw-x:hover{background:#f3f4f6}
 .lw-bar{height:4px;background:#f1f2f5}.lw-bar i{display:block;height:100%;background:#111;transition:width .3s}
 .lw-body{padding:34px 64px 30px;flex:1;width:100%;max-width:1400px;margin:0 auto}
@@ -1450,7 +1451,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.98</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.99</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1571,7 +1572,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.98</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.99</span></div>
  </div>
 </section>
 
@@ -3684,7 +3685,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v44.98: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v44.99: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -8297,7 +8298,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)lxSave()});
 function lxNb(t,d){const ts=GRAM.filter(x=>x.lv===t.lv);return ts[ts.indexOf(t)+d]||null}
 function lxHubHtml(){
   const t=lxT(LX.id),p=lxP(t.id),sv=lxSvGet(t.id),ts=GRAM.filter(x=>x.lv===t.lv),n=lxCls(t),prv=lxNb(t,-1),nxt=lxNb(t,1),stars=p.stars||0,nr=lxReal(t).length;
-  let h='<div class="lx-wrap hub"><div class="lx-top"><button onclick="lxClose()" title="Volver">✕</button><div class="grow"><b>'+(t.lv==='Habla'?'Habla nativa':'Nivel '+t.lv)+'</b> <span class="msg">· Clase '+n+' de '+ts.length+'</span></div></div>';
+  let h='<div class="lx-wrap hub"><div class="lx-top"><button onclick="lxClose()" title="Volver"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="grow"><b>'+(t.lv==='Habla'?'Habla nativa':'Nivel '+t.lv)+'</b> <span class="msg">· Clase '+n+' de '+ts.length+'</span></div></div>';
   h+='<div class="hub-seq">'+ts.map((x,i)=>'<i class="'+(x===t?'me':(lxP(x.id).stars||0)>=2?'ok':lxP(x.id).seen?'go':'')+'" title="Clase '+(i+1)+': '+esc(x.t)+'"></i>').join('')+'</div>';
   h+='<div class="hub-head"><div class="wb-kick">Clase '+n+' · '+t.lv+'</div><h2>'+t.ic+' '+esc(t.t)+'</h2><p class="msg">'+esc(t.why||'')+'</p><div class="hub-stats"><span><i class="lx-stars">'+[1,2,3].map(k=>'<em class="'+(k<=stars?'on':'')+'">★</em>').join('')+'</i></span><span>Práctica <b>'+(p.prac?p.prac+'%':'—')+'</b></span>'+(NO_EXAM?'':'<span>Prueba <b>'+(p.test?p.test+'%':'—')+'</b></span>')+'</div></div>';
   if(sv)h+='<button class="hub-resume" onclick="lxResume(\''+t.id+'\')"><span class="hm-ti" style="--c:#38bdf8">'+ic('play',22)+'</span><div class="grow"><b>Continuar donde te quedaste</b><small>'+esc(lxSvDesc(sv))+' · guardado '+new Date(sv.t).toLocaleString('es',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+'</small></div><span class="og-cta hub-go">Continuar</span></button>';
@@ -8318,7 +8319,7 @@ function lxSlides(t){const mcs=t.q.map((q,i)=>[q,i]).filter(x=>x[0][0]==='mc'&&x
   sl.push({k:'real'});sl.push({k:'err'});if(t.k&&t.k.length)sl.push({k:'tip'});if(mcs[qi])sl.push({k:'quiz',q:mcs[qi][0],qi:mcs[qi][1]});sl.push({k:'sum'});return sl}
 function lxLearnHtml(){
   const t=lxT(LX.id);LX.sl=LX.sl||lxSlides(t);LX.rv=LX.rv||0;LX.pts=LX.pts||0;const sl=LX.sl,n=sl.length,i=Math.min(LX.ci,n-1),s=sl[i],nr=t.c.length;
-  let h='<div class="lx-wrap wb-wrap"><div class="lx-top"><button onclick="lxClose()" title="Salir de la clase">✕</button><div class="grow"><b>'+t.ic+' '+esc(t.t)+'</b> <span class="msg">'+t.lv+' · Clase '+lxCls(t)+'</span></div>'+(LX.pts?'<span class="wb-pts">⚡ '+LX.pts+'</span>':'')+'</div>'+lxSteps('learn')+'<div class="lx-bar big"><i style="width:'+Math.round(i/(n-1)*100)+'%"></i></div>';
+  let h='<div class="lx-wrap wb-wrap"><div class="lx-top"><button onclick="lxClose()" title="Salir de la clase"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="grow"><b>'+t.ic+' '+esc(t.t)+'</b> <span class="msg">'+t.lv+' · Clase '+lxCls(t)+'</span></div>'+(LX.pts?'<span class="wb-pts">⚡ '+LX.pts+'</span>':'')+'</div>'+lxSteps('learn')+'<div class="lx-bar big"><i style="width:'+Math.round(i/(n-1)*100)+'%"></i></div>';
   let body='',more=false;
   if(s.k==='intro'){const nq=sl.filter(x=>x.k==='quiz').length;
     body='<div class="wb-kick">Clase '+lxCls(t)+' · Nivel '+t.lv+'</div><h3 class="wb-h">'+esc(t.t)+'</h3><p class="wb-p">'+esc(t.why)+'</p>'+wbSeq(t.f)+'<div class="wb-agenda">'+(lxVoc(t).length?'<div><b>'+lxVoc(t).length+'</b><span>palabras nuevas</span></div>':'')+'<div><b>'+nr+'</b><span>reglas en la pizarra</span></div><div><b>'+nq+'</b><span>retos rápidos</span></div><div><b>'+lxReal(t).length+'</b><span>casos reales</span></div><div><b>'+t.q.length+'</b><span>ejercicios</span></div><div><b>~'+Math.max(5,Math.round((nr*1.5+nq*.5+t.q.length*.4)))+'</b><span>minutos</span></div></div>'}
@@ -8413,7 +8414,7 @@ function lxCur(){return LX&&LX.q&&LX.q[LX.k]}
 function lxQHtml(){
   const it=lxCur();if(!it)return '';const q=it.q,ty=q[0],t=lxT(it.tid),tot=LX.q.length,pct=Math.round(LX.k/tot*100);
   const exam=LX.kind==='exam',title=exam?'🎯 Examen '+LX.lv:LX.kind==='rev'?'🔁 Repaso':t.ic+' '+esc(t.t);
-  let h='<div class="lx-wrap"><div class="lx-top"><button onclick="lxQuit()" title="Salir">✕</button><div class="grow"><b>'+title+'</b>'+(exam?' <span class="msg">'+lxPart(ty)+'</span>':'')+'</div>'+(exam?'<span class="lx-timer" id="lx-timer"></span>':'')+'<span class="msg">'+(LX.k+1)+'/'+tot+'</span></div>';
+  let h='<div class="lx-wrap"><div class="lx-top"><button onclick="lxQuit()" title="Salir"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="grow"><b>'+title+'</b>'+(exam?' <span class="msg">'+lxPart(ty)+'</span>':'')+'</div>'+(exam?'<span class="lx-timer" id="lx-timer"></span>':'')+'<span class="msg">'+(LX.k+1)+'/'+tot+'</span></div>';
   if(LX.kind==='lesson')h+=lxSteps(LX.step);
   h+='<div class="lx-bar big"><i style="width:'+pct+'%"></i></div><div class="lx-q">';
   const lab={mc:'Elige la opción correcta',lis:'Escucha y elige',gap:'Escribe la palabra que falta',ord:'Ordena la oración',fix:'Toca la palabra incorrecta',tr:'Completa con la palabra clave (sin cambiarla)'}[ty];
@@ -8889,7 +8890,7 @@ function lxExamStart(lv){if(lxExLocked(lv))return pwShow('exam');const g=lxS();g
 function exTimer(){clearInterval(lxTimer);lxTimer=setInterval(()=>{if(!LX||LX.kind!=='ex2'||LX.res2)return clearInterval(lxTimer);const left=EX_MIN*60-Math.floor((Date.now()-LX.t0)/1000),e=$('ex-time');if(e){e.textContent=fmt(Math.max(0,left));e.classList.toggle('hot',left<120)}if(left<=0){clearInterval(lxTimer);exGrade()}},1000)}
 function exDone(k){const v=LX.a[k];return v!=null&&v!==''}
 function exHtml(){const L=LX,x=L.it[L.k],n=L.it.length,ans=L.a[L.k],left=EX_MIN*60-Math.floor((Date.now()-L.t0)/1000),done=Object.keys(L.a).filter(k=>exDone(k)).length;
-  let h='<div class="lx-wrap ex2"><div class="lx-top"><button onclick="exQuit()" title="Salir y guardar">✕</button><div class="grow"><b>🎯 Examen '+L.lv+'</b> <span class="msg">· '+done+'/'+n+' respondidas</span></div><span class="ex-time" id="ex-time">'+fmt(Math.max(0,left))+'</span><button class="og-cta ex-sub" onclick="exAsk()">Entregar</button></div>';
+  let h='<div class="lx-wrap ex2"><div class="lx-top"><button onclick="exQuit()" title="Salir y guardar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="grow"><b>🎯 Examen '+L.lv+'</b> <span class="msg">· '+done+'/'+n+' respondidas</span></div><span class="ex-time" id="ex-time">'+fmt(Math.max(0,left))+'</span><button class="og-cta ex-sub" onclick="exAsk()">Entregar</button></div>';
   h+='<div class="ex-parts">'+EX_PN.map((pn,p)=>{const ks=L.it.map((y,i)=>y.p===p?i:-1).filter(i=>i>=0);if(!ks.length)return '';return '<div class="ex-pt'+(x.p===p?' on':'')+'"><small>Parte '+(p+1)+'</small><div class="ex-nums">'+ks.map(i=>'<button class="'+(i===L.k?'cur ':'')+(exDone(i)?'ok ':'')+(L.fl[i]?'fl':'')+'" onclick="exGo('+i+')">'+(i+1)+'</button>').join('')+'</div></div>'}).join('')+'</div>';
   h+='<div class="ex-card"><div class="lx-kick">Parte '+(x.p+1)+' · '+EX_PN[x.p][0]+'</div><p class="msg" style="margin:2px 0 12px">'+EX_PN[x.p][1]+'</p>';
   if(x.ty==='rq')h+='<details class="ex-text" open><summary>📄 '+esc(L.rd.t)+'</summary><div>'+esc(L.rd.txt).replace(/\n/g,'<br>')+'</div></details>';
@@ -9692,7 +9693,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='44au';
+const LIBCV='44av';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -9888,7 +9889,7 @@ function lxNextT(id){const o=monOf(id);if(!o){const i=GRAM.findIndex(x=>x.id===i
 
 /* ---------- la clase: fondo blanco, pantalla completa, todo visible ---------- */
 function lxVocT(t){const out=[];(t.v||[]).forEach(w=>out.push(w));(t.c||[]).forEach(c=>(c[4]||[]).forEach(w=>{if(!out.some(x=>x[0]===w[0]))out.push(w)}));return out}
-lxSlides=function(t){const sl=[{k:'intro'}];if((t.vt&&t.vt.rows)||lxVocT(t).length)sl.push({k:'voc'});(t.c||[]).forEach((c,i)=>{sl.push({k:'r',c,i});if(lwPP(t,i).length)sl.push({k:'p',c,i})});sl.push({k:'end'});return sl};
+lxSlides=function(t){const sl=[{k:'intro'}];if(t.vt&&t.vt.rows)sl.push({k:'voc'});(t.c||[]).forEach((c,i)=>{sl.push({k:'r',c,i});if(lwPP(t,i).length)sl.push({k:'p',c,i})});sl.push({k:'end'});return sl};
 /* práctica corta después de cada regla: ¿cómo dirías…?, completa, ¿qué significa? */
 const LWPP={};
 function lwToks(s){return String(s).replace(/[.!?]+$/,'').split(/\s+/).filter(Boolean)}
@@ -9919,15 +9920,15 @@ function lwHi(s,map){let h=esc(s);(map||[]).forEach(r=>{const v=r[1],cl=r[2]||''
 function lwSay(s){return '<button class="lw-say" data-say="'+esc(String(s).replace(/\s*→.*$/,'').replace(/…/g,''))+'" title="Escuchar">🔊</button>'}
 lxLearnHtml=function(){const t=lxT(LX.id);LX.sl=lxSlides(t);const sl=LX.sl,n=sl.length,i=Math.min(LX.ci||0,n-1),s=sl[i],nr=(t.c||[]).length,o=monOf(t.id),V=lxVocT(t);
   const lab=(o?o.lv+' · M'+(o.m+1)+' · Clase '+(o.k+1):t.lv+' · Clase '+lxCls(t));
-  let h='<div class="lw"><div class="lw-top"><div class="lw-t">'+t.ic+' '+esc(t.t)+' <small>'+lab+'</small></div><div class="lw-steps"><span class="on">1 Entiende</span><span>2 Practica</span></div><button class="lw-x" onclick="lxClose()" title="Salir de la clase">✕</button></div><div class="lw-bar"><i style="width:'+Math.round((i+1)/n*100)+'%"></i></div><div class="lw-body">';
+  let h='<div class="lw"><div class="lw-top"><div class="lw-t">'+t.ic+' '+esc(t.t)+' <small>'+lab+'</small></div><div class="lw-steps"><span class="on">1 Entiende</span><span>2 Practica</span></div><button class="lw-x" onclick="lxClose()" title="Salir de la clase"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="lw-bar"><i style="width:'+Math.round((i+1)/n*100)+'%"></i></div><div class="lw-body">';
   const step=k=>'Paso '+k+' de '+(n-2);
-  if(s.k==='intro'){const nq=(t.q||[]).length,nv=V.length+((t.vt&&t.vt.rows)||[]).length;
+  if(s.k==='intro'){const nq=(t.q||[]).length,nv=((t.vt&&t.vt.rows)||[]).length;
     h+='<div class="lw-kick">'+lab+(t.lv==='A1'?' · Desde cero':'')+'</div><h1>'+esc(t.t)+'</h1><p class="lw-lead">'+esc(t.why||'')+'</p><div class="lw-stats">'+(nv?'<div><b>'+nv+'</b>palabras clave</div>':'')+'<div><b>'+nr+'</b>reglas</div><div><b>'+nq+'</b>ejercicios</div><div><b>~'+Math.max(6,Math.round(nr*2.5+nq*0.5))+'</b>minutos</div></div>'
      }
   else if(s.k==='voc'){const T=t.vt;
     h+='<div class="lw-kick">'+step(1)+' · Lo que necesitas antes de empezar</div><h1>'+esc((T&&T.h)||'Palabras clave')+'</h1><div class="lw-cols">';
     if(T&&T.rows)h+='<div><table class="lw-tab"><tr><th>'+esc(TLS[TL()].n)+'</th><th>Se dice</th><th>Español</th></tr>'+T.rows.map(r=>'<tr><td class="en">'+lwSay(r[0])+esc(r[0])+'</td><td class="pr">'+esc(r[1]||'')+'</td><td>'+esc(r[2]||'')+(r[3]?' <small>('+esc(r[3])+')</small>':'')+'</td></tr>').join('')+'</table></div>';
-    if(V.length)h+='<div>'+(T&&T.rows?'<h2 style="margin-top:0">Palabras de la clase</h2>':'')+'<p class="lw-mut">Son las palabras que vas a ver en los ejemplos y en la práctica. Toca 🔊 para escucharlas.</p><div class="lw-chips">'+V.map(w=>'<span class="lw-chip">'+lwSay(w[0])+'<b>'+esc(w[0])+'</b>'+(w[1]?'<i>'+esc(w[1])+'</i>':'')+esc(w[2]||'')+'</span>').join('')+'</div>'+(t.vn?'<div class="lw-box"><b>Ojo:</b> '+esc(t.vn)+'</div>':'')+'</div>';
+    if(false&&V.length)h+='<div>'+(T&&T.rows?'<h2 style="margin-top:0">Palabras de la clase</h2>':'')+'<p class="lw-mut">Son las palabras que vas a ver en los ejemplos y en la práctica. Toca 🔊 para escucharlas.</p><div class="lw-chips">'+V.map(w=>'<span class="lw-chip">'+lwSay(w[0])+'<b>'+esc(w[0])+'</b>'+(w[1]?'<i>'+esc(w[1])+'</i>':'')+esc(w[2]||'')+'</span>').join('')+'</div>'+(t.vn?'<div class="lw-box"><b>Ojo:</b> '+esc(t.vn)+'</div>':'')+'</div>';
     h+='</div>'}
   else if(s.k==='r'){const [ti,fo,ex,no,,x]=s.c,X=x||{},map=X.map;
     h+='<div class="lw-kick">'+step(i)+' · Regla '+(s.i+1)+' de '+nr+'</div><h1>'+esc(ti)+'</h1>'+(X.lead?'<p class="lw-lead">'+esc(X.lead)+'</p>':'')+'<div class="lw-cols">';
@@ -9999,7 +10000,7 @@ function mexQ(it,b,k){const v=LX.a[b+':'+k],q=it.q,done=!!LX.res,ok=done&&mexOk(
   if(done&&!ok)h+='<div class="mx-fix">✓ '+esc(mexRight(it))+'</div>';
   return h+'</div>'}
 function mexHtml(){const L=LX,B=L.blocks,lv=L.lv,m=L.m;
-  let h='<div class="lw"><div class="lw-top"><div class="lw-t">🎯 Examen final '+lv+' · M'+(m+1)+' <small>'+monCls(lv,m).map(t=>t.t).join(' · ')+'</small></div><div class="lw-steps">'+(L.res?'<span class="on">Resultado</span>':'<span class="on">Bloque '+(L.b+1)+' de '+B.length+'</span>')+'</div><button class="lw-x" onclick="lxQuit()" title="Salir">✕</button></div><div class="lw-bar"><i style="width:'+(L.res?100:Math.round(L.b/B.length*100))+'%"></i></div><div class="lw-body">';
+  let h='<div class="lw"><div class="lw-top"><div class="lw-t">🎯 Examen final '+lv+' · M'+(m+1)+' <small>'+monCls(lv,m).map(t=>t.t).join(' · ')+'</small></div><div class="lw-steps">'+(L.res?'<span class="on">Resultado</span>':'<span class="on">Bloque '+(L.b+1)+' de '+B.length+'</span>')+'</div><button class="lw-x" onclick="lxQuit()" title="Salir"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="lw-bar"><i style="width:'+(L.res?100:Math.round(L.b/B.length*100))+'%"></i></div><div class="lw-body">';
   if(L.res){const r=L.res,pass=r.tot>=MON_PASS;
     h+='<div class="lw-cols"><div><div class="lw-kick">Resultado</div><div class="mx-score">'+r.tot+'<span>/100</span></div><span class="mx-pass'+(pass?'':' no')+'">'+(pass?'✓ Aprobado · M'+(m+1)+' superado':'✗ No aprobado · necesitas '+MON_PASS)+'</span><div class="mx-meter"><i style="width:'+r.tot+'%"></i><u style="left:'+MON_PASS+'%"></u></div><div class="mx-lbl"><span>0</span><span>aprueba con '+MON_PASS+'</span><span>100</span></div>'
      +'<p class="lw-lead" style="font-size:16px;margin-top:16px">'+(pass?'Se guardó en tu avance. Ya puedes seguir con '+(m<5?'M'+(m+2):'el siguiente nivel')+'. Lo que fallaste queda en tu repaso.':'Se guardó tu nota. Puedes seguir avanzando igual, pero te conviene repasar los bloques más bajos y volver a intentarlo.')+'</p></div>'
