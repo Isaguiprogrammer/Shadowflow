@@ -1028,6 +1028,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
 .al-tabs button{white-space:nowrap}
 .rd-pathmode>.al-head,.rd-pathmode>.rd-src,.rd-pathmode>#rd-ai,.rd-pathmode>#rd-words,.rd-pathmode>#rd-pick,.rd-pathmode>#r-own,.rd-pathmode>#r-msg{display:none!important}
 .wr-list>.wrhead,.wr-list>#w-hist,.wr-list>#w-guide,.wr-list>.sheets,.wr-list>#w-pbar,.wr-task>.wrhead,.wr-task>#w-hist,.wr-task>#w-path{display:none!important}
+.plstrip{display:grid!important;grid-template-columns:repeat(7,1fr);gap:6px}.plstrip button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px}.plstrip small{opacity:.7}.plstrip i{font-style:normal;min-height:14px;font-size:.8rem}
 .al-src{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .al-sb{display:flex;align-items:center;gap:12px;text-align:left;padding:14px;border-radius:16px;background:var(--p);border:1px solid var(--b);cursor:pointer;transition:border-color .15s,transform .12s;box-shadow:none}
 .al-sb:hover{border-color:rgba(139,92,246,.55);transform:translateY(-1px)}.al-sb.ai{background:linear-gradient(135deg,rgba(139,92,246,.16),rgba(34,211,238,.08)),var(--p)}.al-sb.on{border-color:#8b5cf6}
@@ -1176,7 +1177,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.79: onda y sombra */
+/* intro v44.80: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1448,7 +1449,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.79</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.80</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1569,7 +1570,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.79</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.80</span></div>
  </div>
 </section>
 
@@ -1723,7 +1724,7 @@ body.lwbody{overflow:hidden}
 
 <section id="v-learn" class="hide"><div id="lnav"></div><div id="learn"></div></section>
 
-<section id="v-progress" class="hide"><div id="acct"></div><div id="pf"></div><div id="pg"></div></section>
+<section id="v-progress" class="hide"><div id="plan"></div><div id="acct"></div><div id="pf"></div><div id="pg"></div></section>
 
 <section id="v-files" class="hide"><div class="vbar"></div><div id="files" class="hide"></div><div id="exl-files" class="hide"></div><button id="exs-files" class="hide"></button></section>
 <section id="v-vhist" class="hide"><div class="vbar"></div><div id="vhist"></div></section>
@@ -1998,7 +1999,8 @@ function show(v){if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}r
   if(v==='files')renderFiles();
   if(v==='vhist')renderVHist();
   if(v==='favs')renderFavs();
-  S.wr.level=S.rd.level=S.level;syncLevels();
+  {const _wp=S.wr.path?S.wr.level:null,_rp=S.rd.story&&S.rd.story.path?S.rd.level:null;S.wr.level=S.rd.level=S.level;syncLevels();if(_wp){S.wr.level=_wp;try{$('w-level').value=_wp}catch(e){}}if(_rp)S.rd.level=_rp}
+  window._sec=sec;
   if(sec==='reading'){renderReading();exSub(v==='listening'?'listen':'read');if(v==='reading')rdView(S.rdview||'main')}
   if(v==='progress'){renderProfile();renderProgress()}
   if(v==='home')renderHome();
@@ -2793,7 +2795,7 @@ function cmp(tw,hw){
 function bumpStats(pct,review){
   const s=S.stats,today=new Date().toDateString();
   const gain=review?2:Math.round(pct/10);s.xp+=gain;if(!review)s.done++;
-  const dk=dayKey();(S.daily[dk]=S.daily[dk]||{sec:0,xp:0,n:0}).xp+=gain;S.daily[dk].n++;
+  const dk=dayKey();(S.daily[dk]=S.daily[dk]||{sec:0,xp:0,n:0}).xp+=gain;S.daily[dk].n++;{const b=S.daily[dk].by=S.daily[dk].by||{},sk=window._sec||'x';b[sk]=(b[sk]||0)+1}
   if(s.day!==today){const y=new Date(Date.now()-864e5).toDateString();s.streak=s.day===y?s.streak+1:1;s.day=today}
   save();updHdr();fxReward(pct,review,gain);
 }
@@ -3597,6 +3599,79 @@ function wpAfter(A){
   const a=$('w-analysis');if(a)a.insertAdjacentHTML('afterbegin',b);
   if(pass&&typeof confetti==='function'&&(x||A.total>=16))confetti(x?150:70)}
 
+
+/* ===================== PLAN DIARIO, RECORDATORIOS Y ESTADÍSTICAS SEMANALES ===================== */
+const PL_VIEWS={reading:['📖','Reading (Ruta de lectura)',"show('reading');rdView('path')"],writing:['✍️','Writing (Ruta de escritura)',"show('writing');wrView('path')"],learn:['🎓','Clase de gramática',"show('learn')"],vocab:['🗂','Repaso de vocabulario',"show('vocab');setVtab('review')"],study:['🎧','Video con subtítulos y shadowing',"show('search')"],search:['🎧','Video con subtítulos y shadowing',"show('search')"]};
+const PL_WEEK={1:['learn','vocab'],2:['reading','vocab'],3:['writing','vocab'],4:['study','reading'],5:['learn','writing'],6:['study','vocab'],0:['reading','writing']};
+const PL_SKN={reading:'Reading',writing:'Writing',learn:'Clases',vocab:'Vocabulario',study:'Videos / audio',search:'Videos / audio'};
+function plS(){S.plan=S.plan||{t:[],rem:{on:false,time:'20:00'},nt:{},ad:{}};S.plan.t=S.plan.t||[];S.plan.rem=S.plan.rem||{on:false,time:'20:00'};S.plan.nt=S.plan.nt||{};S.plan.ad=S.plan.ad||{};return S.plan}
+function plAuto(k){const d=new Date(k+'T12:00:00'),L=PL_WEEK[d.getDay()]||['reading','vocab'],a=[];
+  let due=0;try{due=dueItems().length}catch(e){}
+  const done=v=>{const b=(S.daily[k]||{}).by||{};return (b[v]||0)>0||(plS().ad[k+v])};
+  const week=plBy(7);
+  L.forEach(v=>a.push({id:v,ic:PL_VIEWS[v][0],t:PL_VIEWS[v][1],go:PL_VIEWS[v][2],done:done(v)}));
+  if(due>0&&k===dayKey()&&!L.includes('vocab'))a.unshift({id:'vocab',ic:'🗂',t:'Repasa '+due+' tarjeta'+(due>1?'s':'')+' pendientes',go:PL_VIEWS.vocab[2],done:done('vocab')});
+  if(k===dayKey()){const neg=['reading','writing','learn'].filter(v=>!(week[v]>0)&&!L.includes(v))[0];if(neg)a.push({id:neg,ic:'⚠️',t:'Llevas 7 días sin '+PL_SKN[neg]+': dale 10 minutos',go:PL_VIEWS[neg][2],done:done(neg)})}
+  return a}
+function plBy(n){const o={};for(let i=0;i<n;i++){const k=dayKey(Date.now()-i*864e5),b=(S.daily[k]||{}).by||{};Object.keys(b).forEach(x=>o[x]=(o[x]||0)+b[x])}return o}
+function plTasks(k){const P=plS(),wd=new Date(k+'T12:00:00').getDay();return P.t.filter(x=>x.d===k||(x.rep&&x.d<=k&&new Date(x.d+'T12:00:00').getDay()===wd))}
+function plIsDone(x,k){return x.rep?!!(x.dn&&x.dn[k]):!!x.done}
+function plToggle(id,k){const x=plS().t.find(t=>t.id===id);if(!x)return;if(x.rep){x.dn=x.dn||{};x.dn[k]=!x.dn[k]}else x.done=!x.done;save();try{sfx('ok')}catch(e){}renderPlan();try{if(!$('v-home').classList.contains('hide'))renderHome()}catch(e){}}
+function plDel(id){const P=plS();P.t=P.t.filter(t=>t.id!==id);save();renderPlan()}
+function plAdd(){const tx=$('pl-txt').value.trim(),d=$('pl-day').value||dayKey(),t=$('pl-time').value||'',rep=$('pl-rep').checked;if(!tx){toast('Escribe la tarea');return}
+  plS().t.push({id:'p'+Date.now(),d,t,txt:tx,rep:rep?1:0});S.plSel=d;save();toast('📅 Tarea agregada');renderPlan();plNotifTick(true)}
+function plAutoDone(k,v){const P=plS();P.ad[k+v]=!P.ad[k+v];save();renderPlan()}
+function plWeekStats(){const cur=[],prev=[];for(let i=0;i<7;i++){cur.push(dayKey(Date.now()-i*864e5));prev.push(dayKey(Date.now()-(i+7)*864e5))}
+  const sum=ks=>{let sec=0,xp=0,n=0,act=0,goalD=0,best=0;ks.forEach(k=>{const d=S.daily[k]||{};sec+=d.sec||0;xp+=d.xp||0;n+=d.n||0;if((d.sec||0)>=60||(d.xp||0)>0)act++;if((d.sec||0)>=(S.goal||10)*60)goalD++;best=Math.max(best,Math.round((d.sec||0)/60))});return{min:Math.round(sec/60),xp,n,act,goalD,best}};
+  return{c:sum(cur),p:sum(prev),by:plBy(7)}}
+function plAdvice(W){const A=[],c=W.c,p=W.p,by=W.by;
+  if(c.act===0)return ['Esta semana aún no has practicado. Empieza hoy con algo corto de 10 minutos: lo importante es volver a la rutina.'];
+  if(c.act>=6)A.push('🔥 Semana sólida: practicaste '+c.act+' de 7 días. Mantén el ritmo.');else if(c.act>=4)A.push('Buena constancia ('+c.act+' de 7 días). Intenta sumar un día más la próxima semana.');else A.push('Solo practicaste '+c.act+' días. Programa tareas con hora en tu plan para no olvidarlas.');
+  if(p.xp>0){const d=Math.round((c.xp-p.xp)/p.xp*100);if(d>=10)A.push('⬆️ Subiste un '+d+'% en XP respecto a la semana pasada.');else if(d<=-10)A.push('⬇️ Bajaste un '+Math.abs(d)+'% en XP respecto a la semana pasada; con 10 min extra al día lo recuperas.')}
+  const sk=['reading','writing','learn','vocab'].filter(v=>!(by[v]>0));if(sk.length)A.push('Te falta practicar: '+sk.map(v=>PL_SKN[v]).join(', ')+'. Ya están en tus recomendaciones de la semana.');
+  if(c.goalD<3)A.push('Cumpliste la meta diaria solo '+c.goalD+' días. Si te cuesta, baja la meta a 5–10 min y súbela cuando se vuelva hábito.');
+  return A}
+function plSelDay(k){S.plSel=k;save();renderPlan()}
+function plHomeCard(){const k=dayKey(),au=plAuto(k),us=plTasks(k),all=au.length+us.length,dn=au.filter(x=>x.done).length+us.filter(x=>plIsDone(x,k)).length;
+  const nxt=au.find(x=>!x.done)||us.find(x=>!plIsDone(x,k));
+  return '<button class="hm-card" style="display:block;width:100%;text-align:left;margin-top:10px" onclick="show(\'progress\')"><div class="hm-sec in">📅 Tu plan de hoy</div><div class="row" style="margin:0"><b class="grow">'+dn+' de '+all+' hechas'+(dn===all&&all?' 🎉':'')+'</b><span class="msg">Ver plan y estadísticas ›</span></div>'+(nxt?'<div class="msg" style="margin-top:4px">Siguiente: '+(nxt.ic?nxt.ic+' ':'')+esc(nxt.t||nxt.txt)+'</div>':'')+'</button>'}
+function renderPlan(){
+  const el=$('plan');if(!el)return;const P=plS(),tk=dayKey(),sel=S.plSel||tk;
+  const wd=['dom','lun','mar','mié','jue','vie','sáb'];let strip='';
+  for(let i=-2;i<=4;i++){const t=Date.now()+i*864e5,k=dayKey(t),d=new Date(t),n=plTasks(k).length,a=((S.daily[k]||{}).sec>=60||(S.daily[k]||{}).xp>0);
+    strip+='<button class="'+(k===sel?'on':'')+'" onclick="plSelDay(\''+k+'\')"><small>'+wd[d.getDay()]+'</small><b>'+d.getDate()+'</b><i>'+(a?'🔥':n?'•':'')+'</i></button>'}
+  const au=plAuto(sel),us=plTasks(sel).sort((a,b)=>(a.t||'99').localeCompare(b.t||'99'));
+  let h='<div class="sheet" style="margin-bottom:12px"><div class="al-head"><div class="grow"><h2>📅 Mi plan</h2><p class="msg">Qué hacer cada día para avanzar, tus tareas con hora y avisos para no olvidarlas.</p></div></div><div class="row seg plstrip">'+strip+'</div>';
+  h+='<div class="sh" style="margin-top:10px">'+new Date(sel+'T12:00:00').toLocaleDateString('es',{weekday:'long',day:'numeric',month:'long'})+(sel===tk?' · hoy':'')+'</div><div class="msg" style="margin-bottom:4px">Recomendado para este día</div>';
+  h+=au.map(x=>'<div class="row" style="margin:4px 0"><button class="'+(x.done?'on':'')+'" onclick="plAutoDone(\''+sel+'\',\''+x.id+'\')" title="Marcar como hecho">'+(x.done?'✔':'○')+'</button><span class="grow">'+x.ic+' '+esc(x.t)+'</span>'+(sel===tk?'<button onclick="'+x.go+'">Ir ›</button>':'')+'</div>').join('');
+  h+='<div class="msg" style="margin:10px 0 4px">Mis tareas</div>'+(us.length?us.map(x=>'<div class="row" style="margin:4px 0"><button class="'+(plIsDone(x,sel)?'on':'')+'" onclick="plToggle(\''+x.id+'\',\''+sel+'\')">'+(plIsDone(x,sel)?'✔':'○')+'</button><span class="grow">'+(x.t?'<b>'+x.t+'</b> · ':'')+esc(x.txt)+(x.rep?' <small class="msg">(cada semana)</small>':'')+'</span><button onclick="plDel(\''+x.id+'\')" title="Borrar">🗑</button></div>').join(''):'<p class="msg">Nada programado. Agrega una abajo.</p>');
+  h+='<div class="row" style="margin-top:10px;flex-wrap:wrap"><input id="pl-txt" class="al-in grow" style="min-width:160px" placeholder="Ej: Escribir la tarea 3 de Writing" maxlength="80"><input id="pl-day" type="date" value="'+sel+'"><input id="pl-time" type="time"><label class="msg" style="display:flex;gap:6px;align-items:center"><input id="pl-rep" type="checkbox"> cada semana</label><button class="on" onclick="plAdd()">＋ Agregar</button></div></div>';
+  // recordatorios
+  const nSup=('Notification' in window),perm=nSup?Notification.permission:'no';
+  h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🔔 Recordatorios</div><div class="row"><label class="msg" style="display:flex;align-items:center;gap:8px"><span class="sw"><input type="checkbox" id="pl-rem" '+(P.rem.on?'checked':'')+' onchange="plRem()"><i></i></span> Aviso diario a las</label><input id="pl-rt" type="time" value="'+P.rem.time+'" onchange="plRem()"></div>'
+   +'<p class="msg" style="margin-top:6px">'+(nSup?(perm==='granted'?'✔ Avisos del navegador activados (funcionan mientras la app esté abierta o instalada).':perm==='denied'?'Bloqueaste los avisos en el navegador; actívalos en los ajustes del sitio.':'<button onclick="plPerm()">Activar avisos del navegador</button>'):'Tu navegador no admite avisos.')+'</p>'
+   +'<p class="msg">Para que te avisen aunque la app esté cerrada, añade el recordatorio a tu calendario del teléfono: <button onclick="plIcs()">📲 Descargar recordatorio diario (.ics)</button></p></div>';
+  // semana
+  const W=plWeekStats(),dif=(a,b)=>b>0?(a>=b?'▲ ':'▼ ')+Math.abs(Math.round((a-b)/b*100))+'% vs semana pasada':'';
+  const tile=(v,k,sub)=>'<div class="sheet"><div class="v">'+v+'</div><div class="k">'+k+'</div>'+(sub?'<div class="msg">'+sub+'</div>':'')+'</div>';
+  h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">📊 Estadísticas de la semana (últimos 7 días)</div><div class="pgt">'+tile(W.c.act+'/7','días practicados',W.p.act?'antes: '+W.p.act+'/7':'')+tile(W.c.min+' min','de video/audio',dif(W.c.min,W.p.min))+tile('⚡ '+W.c.xp,'XP ganado',dif(W.c.xp,W.p.xp))+tile(W.c.n,'actividades',dif(W.c.n,W.p.n))+tile(W.c.goalD,'días con meta cumplida')+tile(W.c.best+' min','mejor día')+'</div>';
+  const keys=['reading','writing','learn','vocab','study','search'],mx=Math.max(1,...keys.map(k=>W.by[k]||0));
+  h+='<div class="sh" style="margin-top:8px">Actividades por habilidad</div>'+['reading','writing','learn','vocab','study'].map(k=>{const v=(W.by[k]||0)+(k==='study'?(W.by.search||0):0);return '<div class="hrow"><span>'+PL_SKN[k]+'</span><div class="tr2"><i style="width:'+Math.round(v/Math.max(mx,W.by.search?mx+W.by.search:mx)*100)+'%"></i></div><b>'+v+'</b></div>'}).join('');
+  h+='<div class="sh" style="margin-top:10px">Qué hacer para avanzar</div>'+plAdvice(W).map(x=>'<p class="msg" style="margin:4px 0">'+x+'</p>').join('')+'</div>';
+  el.innerHTML=h;
+}
+function plRem(){const P=plS();P.rem.on=$('pl-rem').checked;P.rem.time=$('pl-rt').value||'20:00';save();if(P.rem.on)plPerm(true);toast(P.rem.on?'🔔 Aviso diario a las '+P.rem.time:'Aviso desactivado')}
+async function plPerm(silent){try{if(!('Notification' in window))return;if(Notification.permission==='default')await Notification.requestPermission();if(!silent)renderPlan()}catch(e){}}
+function plIcs(){const P=plS(),[hh,mm]=(P.rem.time||'20:00').split(':'),pad=n=>String(n).padStart(2,'0'),d=new Date(),dt=d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate());
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//ShadowFlow//ES','BEGIN:VEVENT','UID:shadowflow-daily@shadowflow','DTSTAMP:'+dt+'T000000Z','DTSTART:'+dt+'T'+hh+mm+'00','DURATION:PT15M','RRULE:FREQ=DAILY','SUMMARY:ShadowFlow: tu práctica de hoy','DESCRIPTION:Abre ShadowFlow y haz tu plan del día (10 minutos bastan).','BEGIN:VALARM','TRIGGER:PT0M','ACTION:DISPLAY','DESCRIPTION:ShadowFlow: tu práctica de hoy','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='shadowflow-recordatorio.ics';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);toast('Abre el archivo para añadirlo a tu calendario')}
+function plNotify(title,body){try{if('Notification' in window&&Notification.permission==='granted'){if(navigator.serviceWorker&&navigator.serviceWorker.ready)navigator.serviceWorker.ready.then(r=>r.showNotification(title,{body,icon:'icon-192.png',tag:'sf-'+title})).catch(()=>new Notification(title,{body}));else new Notification(title,{body})}else toast('🔔 '+title+' — '+body)}catch(e){}}
+function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');
+  if(P.rem.on&&hm>=P.rem.time&&P.nt['d'+k]!==1){P.nt['d'+k]=1;const au=plAuto(k).filter(x=>!x.done),us=plTasks(k).filter(x=>!plIsDone(x,k));const n=au.length+us.length;if(n)plNotify('ShadowFlow · tu práctica de hoy','Te quedan '+n+' cosas: '+(us[0]?us[0].txt:au[0].t));else plNotify('ShadowFlow','¡Hoy ya cumpliste tu plan! 🎉');save()}
+  plTasks(k).forEach(x=>{if(x.t&&!plIsDone(x,k)&&hm>=x.t&&P.nt[x.id+k]!==1){P.nt[x.id+k]=1;plNotify('📅 '+x.t,x.txt);save()}});
+  const ks=Object.keys(P.nt);if(ks.length>200){ks.slice(0,100).forEach(q=>delete P.nt[q])}}catch(e){}}
+setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
+
 /* ===================== 16. NIVEL GLOBAL (B1/B2/C1) ===================== */
 function syncLevels(){['w-level','r-level','l-level','p-level','h-level'].forEach(id=>{const e=$(id);if(e){e.value=S.level;if(e.classList.contains('lvsel'))lvColor(e)}})}
 function setLevel(l){
@@ -4309,6 +4384,7 @@ function renderHome(){
   h+='<div class="hm-hero"><button class="hm-ring" onclick="this.parentNode.classList.toggle(\'gopen\')" title="Cambiar meta diaria"><svg width="108" height="108"><circle class="rbg" cx="54" cy="54" r="44"/><circle class="rfg" cx="54" cy="54" r="44" stroke="url(#rg2)" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+C.toFixed(1)+'" data-off="'+(C*(1-pct)).toFixed(1)+'"/><defs><linearGradient id="rg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs></svg><span class="hm-rt"><b>'+min+'</b><small>/ '+goal+' min</small></span></button>';
   h+='<div class="hm-next"><span class="hm-k">'+P.k+'</span><h3>'+esc(P.t)+'</h3><p>'+esc(P.s)+'</p><button class="og-cta hm-go" onclick="'+P.on+'">'+ic(P.ic,18)+' '+P.b+'</button></div>';
   h+='<div class="hm-goal"><span class="msg">Meta diaria</span>'+[5,10,15,20,30].map(g=>'<button class="'+(g===goal?'on':'')+'" onclick="S.goal='+g+';save();renderHome()">'+g+' min</button>').join('')+'</div></div>';
+  try{h+=plHomeCard()}catch(e){}
   // práctica
   let cl='A1',cp={u:0};try{cl=cLv();cp=cProg(cl)}catch(e){}
   const T=[['head','#38bdf8','Videos','Música, series, charlas',"show('search')",''],['mic','#22d3ee','Listening IA','Audio + preguntas '+lv,"show('listening')",''],['book','#34d399','Reading','Lectura estilo examen',"show('reading');rdView('main')",''],['pen','#f472b6','Writing','Corrección con rúbrica',"show('writing')",''],['cap','#a78bfa','Aprender','Gramática y curso '+cl+' · U'+Math.min(12,cp.u+1),"show('learn')",''],['cards','#fbbf24','Repasar','Tarjetas pendientes',"show('vocab');setVtab('review')",due],['game','#fb923c','Juegos','Con tus palabras',"show('vocab');setVtab('games')",tod]];
@@ -5186,6 +5262,7 @@ setInterval(()=>{
   if(++_tick%20===0)save();
 },1000);
 function renderProgress(){
+  try{renderPlan()}catch(e){}
   const el=$('pg'),days=[];
   for(let i=13;i>=0;i--){const t=Date.now()-i*864e5,k=dayKey(t),d=S.daily[k]||{sec:0,xp:0};days.push({k,d:new Date(t),min:Math.round((d.sec||0)/60),xp:d.xp||0})}
   const today=days[days.length-1],week=days.slice(-7).reduce((a,x)=>a+x.min,0),mx=Math.max(1,...days.map(x=>x.min));
@@ -9579,7 +9656,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='44ab';
+const LIBCV='44ac';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
