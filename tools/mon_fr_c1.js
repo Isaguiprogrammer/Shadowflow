@@ -1,0 +1,1 @@
+MON.fr=MON.fr||{};MON.fr.C1=[['fr_g42','fr_gerond2','fr_cause2','fr_conseq'],['fr_g43','fr_oppos','fr_but2','fr_condf'],['fr_g44','fr_rel3','fr_inf2','fr_modal2'],['fr_g45','fr_litt','fr_neg3','fr_inver2'],['fr_g46','fr_ellip','fr_ponct','fr_quant2'],['fr_g47','fr_rhet','fr_resume','fr_prov']];
