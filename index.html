@@ -1175,7 +1175,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.75: onda y sombra */
+/* intro v44.76: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1447,7 +1447,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.75</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.76</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1568,7 +1568,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.75</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.76</span></div>
  </div>
 </section>
 
@@ -4931,10 +4931,22 @@ function sfx(k){
   try{
     const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
     const ac=sfx.ac||(sfx.ac=new AC());if(ac.state==='suspended')ac.resume();
-    if(k==='click'){const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.setValueAtTime(900,t);o.frequency.exponentialRampToValueAtTime(520,t+.05);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.07,t+.004);g.gain.exponentialRampToValueAtTime(.0001,t+.07);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.08);return}
+    if(k==='click'||k==='clickp'){sfxClick(ac,k==='clickp');return}
     const t=ac.currentTime,notes=k==='win'?[523,659,784,1047]:k==='ok'?[660,880]:k==='tap'?[520]:[260,200];
     notes.forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),st=t+i*.085;o.type=k==='bad'?'triangle':'sine';o.frequency.value=f;g.gain.setValueAtTime(0,st);g.gain.linearRampToValueAtTime(k==='tap'?.05:.11,st+.012);g.gain.exponentialRampToValueAtTime(.0001,st+.25);g.gain.value*=vol();o.connect(g);g.connect(ac.destination);o.start(st);o.stop(st+.28)});
   }catch(e){}
+}
+
+let _scLast=-1,_scN=0;
+function sfxClick(ac,primary){
+  const t=ac.currentTime,PEN=[523.25,587.33,659.25,783.99,880,1046.5];
+  let v;do{v=Math.random()*4|0}while(v===_scLast);_scLast=v;
+  const tone=(f,type,dur,vol,f2,dt)=>{const st=t+(dt||0),o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.setValueAtTime(f,st);if(f2)o.frequency.exponentialRampToValueAtTime(f2,st+dur*.8);g.gain.setValueAtTime(0,st);g.gain.linearRampToValueAtTime(vol,st+.004);g.gain.exponentialRampToValueAtTime(.0001,st+dur);o.connect(g);g.connect(ac.destination);o.start(st);o.stop(st+dur+.02)};
+  if(primary){const n=PEN[(_scN++)%PEN.length];tone(n,'sine',.16,.07);tone(n*2,'sine',.12,.03,0,.03);return}
+  if(v===0)tone(900,'sine',.07,.07,520);                       /* pop */
+  else if(v===1){const n=PEN[(_scN++)%PEN.length];tone(n,'triangle',.13,.07);tone(n*2,'sine',.08,.025)}   /* marimba */
+  else if(v===2){tone(1400,'square',.025,.025);tone(700,'sine',.06,.05,500,.01)}       /* tick suave */
+  else{const n=PEN[(Math.random()*4|0)+1];tone(n,'sine',.09,.06);tone(n*1.5,'sine',.09,.04,0,.045)}    /* burbuja doble */
 }
 function sfxIntro(){
   if(S.sfx===false||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
@@ -4956,7 +4968,7 @@ function sfxIntro(){
     tone(65.41,t+1.2,.1,'sine',.05,.6,3,0)};
   if(ac.state==='running')go();else ac.resume().then(go).catch(()=>{});
 }
-document.addEventListener('click',e=>{try{const t=e.target.closest&&e.target.closest('button,[role=button],.tab,.btn,.chip,summary,label.sw');if(!t||t.disabled||t.closest('#v-settings,#splash'))return;sfx('click')}catch(x){}},true);
+document.addEventListener('click',e=>{try{const t=e.target.closest&&e.target.closest('button,[role=button],.tab,.btn,.chip,summary,label.sw');if(!t||t.disabled||t.closest('#v-settings,#splash'))return;sfx(t.matches('.on,.og-cta,.hm-go,.primary')?'clickp':'click')}catch(x){}},true);
 function confetti(n){
   if(S.sfx===false||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   let c=$('fxc');if(!c){c=document.createElement('canvas');c.id='fxc';document.body.appendChild(c)}
@@ -9502,7 +9514,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='44x';
+const LIBCV='44y';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
