@@ -1,0 +1,1 @@
+MON.de=MON.de||{};MON.de.B2=[['de_g32','de_g33','de_futur2','de_infzu'],['de_g34','de_g35','de_damit','de_falls'],['de_g36','de_g37','de_indem','de_sein_zu'],['de_g38','de_g39','de_etwas','de_praepgen'],['de_g40','de_g41','de_folge','de_vermut'],['de_referat','de_diagramm','de_leserbrief','de_diskussion']];
