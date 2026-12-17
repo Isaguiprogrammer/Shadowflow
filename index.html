@@ -1174,7 +1174,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.45: onda y sombra */
+/* intro v44.46: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1446,7 +1446,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.45</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.46</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1567,7 +1567,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.45</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.46</span></div>
  </div>
 </section>
 
@@ -5157,17 +5157,19 @@ idbReady.then(()=>{
 /* ===================== 23. READING: TEXTOS GUARDADOS ===================== */
 
 /* ===== Ruta de lectura: 10 textos por nivel, 10 preguntas cada uno ===== */
-let RP=null;
-async function rpLoad(){if(RP)return RP;try{const r=await fetch('content/rp_en.json?'+LIBCV,{cache:'no-cache'});if(r.ok)RP=await r.json()}catch(e){}return RP}
-function rpProg(lv){S.rp=S.rp||{};return S.rp[lv]=S.rp[lv]||{}}
+let RP={};
+const RP_LV={en:['A1','A2','B1','B2','C1','C2'],pt:['A1','A2','B1','B2','C1'],fr:['A1','A2','B1','B2','C1'],de:['A1','A2','B1','B2','C1'],ja:['A1','A2','B1','B2'],zh:['A1','A2','B1','B2']};
+function rpLvs(){return RP_LV[TL()]||['A1','A2','B1','B2']}
+function rpKey(lv){return TL()==='en'?lv:TL()+'_'+lv}
+async function rpLoad(){const k=TL();if(RP[k])return RP[k];try{const r=await fetch('content/rp_'+k+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)RP[k]=await r.json();else if(r.status===404)RP[k]={}}catch(e){}return RP[k]||null}
+function rpProg(lv){S.rp=S.rp||{};const k=rpKey(lv);return S.rp[k]=S.rp[k]||{}}
 function rpSave(lv,i,ok,n){const p=rpProg(lv),k='t'+i,pc=Math.round(ok/n*100),o=p[k]||{best:0,tries:0};p[k]={best:Math.max(o.best||0,pc),last:pc,tries:(o.tries||0)+1,d:Date.now()};save()}
 function rpStat(lv){const p=rpProg(lv);let done=0,sum=0,cnt=0;for(let i=0;i<10;i++){const x=p['t'+i];if(x){cnt++;sum+=x.best;if(x.best>=70)done++}}return{done,avg:cnt?Math.round(sum/cnt):0,cnt}}
 async function rpRender(){
   const el=$('rd-path');if(!el)return;
-  if(TL()!=='en'){el.innerHTML='<div class="sheet"><div class="sh">🎯 Ruta de lectura</div><p class="msg">Por ahora la ruta de lectura está disponible solo para inglés. Cambia el idioma de estudio a inglés para usarla.</p></div>';return}
-  el.innerHTML='<p class="msg">Cargando…</p>';const D=await rpLoad();
+    el.innerHTML='<p class="msg">Cargando…</p>';const D=await rpLoad();
   if(!D){el.innerHTML='<p class="msg">No se pudo cargar la ruta. Revisa tu conexión e inténtalo de nuevo.</p>';return}
-  const LV=['A1','A2','B1','B2','C1','C2'];let lv=S.rpLv||(LV.includes(S.level)?S.level:'A1');if(!LV.includes(lv))lv='A1';if(!(D[lv]||[]).length&&!S.rpLv)lv=LV.find(l=>(D[l]||[]).length)||'A1';
+  const LV=rpLvs();let lv=S.rpLv||(LV.includes(S.level)?S.level:'A1');if(!LV.includes(lv))lv='A1';if(!(D[lv]||[]).length&&!S.rpLv)lv=LV.find(l=>(D[l]||[]).length)||'A1';
   const chips=LV.map(l=>{const st=rpStat(l),has=(D[l]||[]).length;return '<button class="'+(l===lv?'on':'')+'" onclick="S.rpLv=\''+l+'\';save();rpRender()">'+l+(has?' <small>'+st.done+'/10</small>':' <small>·</small>')+'</button>'}).join('');
   const arr=D[lv]||[],st=rpStat(lv),p=rpProg(lv);
   let h='<div class="al-head"><div class="grow"><h2>🎯 Ruta de lectura</h2><p class="msg">10 textos por nivel con 10 preguntas cada uno. El vocabulario es del nivel (como mucho un nivel más y dos menos). Aprueba un texto con 70% o más.</p></div></div><div class="row seg">'+chips+'</div>';
@@ -9481,7 +9483,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='43t';
+const LIBCV='43u';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
