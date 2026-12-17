@@ -1,0 +1,1 @@
+MON.de=MON.de||{};MON.de.A2=[['de_g8','de_g9','de_perf','de_perfs'],['de_g10','de_g11','de_perfun','de_mod'],['de_g12','de_g13','de_deshalb','de_pron3'],['de_g14','de_g15','de_zu','de_wohin'],['de_g16','de_g17','de_man','de_kennen'],['de_g18','de_g19','de_wohnung','de_email']];
