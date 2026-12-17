@@ -1174,7 +1174,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.37: onda y sombra */
+/* intro v44.38: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1446,7 +1446,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.37</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.38</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1567,7 +1567,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.37</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.38</span></div>
  </div>
 </section>
 
@@ -4911,10 +4911,26 @@ function sfx(k){
   try{
     const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
     const ac=sfx.ac||(sfx.ac=new AC());if(ac.state==='suspended')ac.resume();
+    if(k==='click'){const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.setValueAtTime(900,t);o.frequency.exponentialRampToValueAtTime(520,t+.05);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.07,t+.004);g.gain.exponentialRampToValueAtTime(.0001,t+.07);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.08);return}
     const t=ac.currentTime,notes=k==='win'?[523,659,784,1047]:k==='ok'?[660,880]:k==='tap'?[520]:[260,200];
     notes.forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),st=t+i*.085;o.type=k==='bad'?'triangle':'sine';o.frequency.value=f;g.gain.setValueAtTime(0,st);g.gain.linearRampToValueAtTime(k==='tap'?.05:.11,st+.012);g.gain.exponentialRampToValueAtTime(.0001,st+.25);g.gain.value*=vol();o.connect(g);g.connect(ac.destination);o.start(st);o.stop(st+.28)});
   }catch(e){}
 }
+function sfxIntro(){
+  if(S.sfx===false||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  const ac=sfx.ac||(sfx.ac=new AC());
+  const go=()=>{if(ac.state!=='running')return;const t=ac.currentTime+.05,m=ac.createGain();m.gain.value=1;m.connect(ac.destination);window._introG=m;
+    const n=ac.createBuffer(1,ac.sampleRate*1.6|0,ac.sampleRate),d=n.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
+    const ns=ac.createBufferSource();ns.buffer=n;const bp=ac.createBiquadFilter();bp.type='bandpass';bp.Q.value=2.2;bp.frequency.setValueAtTime(220,t);bp.frequency.exponentialRampToValueAtTime(2600,t+1.1);
+    const ng=ac.createGain();ng.gain.setValueAtTime(0,t);ng.gain.linearRampToValueAtTime(.16,t+.6);ng.gain.linearRampToValueAtTime(0,t+1.25);ns.connect(bp);bp.connect(ng);ng.connect(m);ns.start(t);ns.stop(t+1.4);
+    const note=(f,st,v,ty,dur)=>{const o=ac.createOscillator(),g=ac.createGain(),lp=ac.createBiquadFilter();o.type=ty;o.frequency.value=f;lp.type='lowpass';lp.frequency.value=ty==='triangle'?1400:6000;g.gain.setValueAtTime(0,st);g.gain.linearRampToValueAtTime(v,st+.015);g.gain.exponentialRampToValueAtTime(.0001,st+dur);o.connect(lp);lp.connect(g);g.connect(m);o.start(st);o.stop(st+dur+.05)};
+    [523.25,659.25,783.99,1046.5].forEach((f,i)=>note(f,t+1.2+i*.12,.1,'sine',.9));
+    [523.25,659.25,783.99,1046.5].forEach((f,i)=>note(f,t+1.2+.38+i*.12,.045,'triangle',1.1));
+    note(130.8,t+1.2,.12,'sine',1.6)};
+  if(ac.state==='running')go();else ac.resume().then(go).catch(()=>{});
+}
+document.addEventListener('click',e=>{try{const t=e.target.closest&&e.target.closest('button,[role=button],.tab,.btn,.chip,summary,label.sw');if(!t||t.disabled||t.closest('#v-settings,#splash'))return;sfx('click')}catch(x){}},true);
 function confetti(n){
   if(S.sfx===false||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   let c=$('fxc');if(!c){c=document.createElement('canvas');c.id='fxc';document.body.appendChild(c)}
@@ -8840,8 +8856,8 @@ function introSVG(){const head=pandaSVG({bg:false,uid:'ix'}).replace(/^<svg[^>]*
   const fr=()=>{if(!run)return;requestAnimationFrame(fr);const t=(performance.now()-t0)/1000;cx.clearRect(0,0,W,H);
     const p=sm(0,1.1,t),p2=sm(.35,1.45,t),f=1-.75*sm(2.6,3.6,t);
     wave(t,.42,'#52525b',2.5,.75*f,p2);wave(t,.42,'#52525b',9,.08*f,p2);wave(t,0,'#22d3ee',2.5,.6*f,p);wave(t,0,'#8b5cf6',4,f,p);wave(t,0,'#c4b5fd',1.5,f,p)};
-  fr();
-  const done=()=>{if(el._d)return;el._d=1;run=false;removeEventListener('resize',rs);el.classList.add('out');setTimeout(()=>el.remove(),700)};el.onclick=done;setTimeout(done,rm?600:4800)}catch(e){}})();
+  fr();try{sfxIntro()}catch(e){}
+  const done=()=>{if(el._d)return;el._d=1;run=false;try{const g=window._introG;if(g){g.gain.setTargetAtTime(0,g.context.currentTime,.12)}}catch(e){}removeEventListener('resize',rs);el.classList.add('out');setTimeout(()=>el.remove(),700)};el.onclick=done;setTimeout(done,rm?600:4800)}catch(e){}})();
 
 /* ---------- velocidad: texto progresivo, preguntas al instante y Whisper sin bloquear ---------- */
 async function alAutoRun(){if(alAutoBusy||!S.ex||!S.ex.name||S.ex.ai)return;alAutoBusy=true;
