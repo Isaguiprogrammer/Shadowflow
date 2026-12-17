@@ -1,0 +1,1 @@
+MON.de=MON.de||{};MON.de.A1=[['de_sein','de_g0','de_art','de_g1'],['de_pres','de_g2','de_plural','de_imp'],['de_neg','de_g3','de_zeitp','de_tag'],['de_num','de_g4','de_moch','de_einkauf'],['de_fam','de_g5','de_beruf','de_gern'],['de_g6','de_g7','de_stadt','de_farben']];
