@@ -1,0 +1,1 @@
+MON.ja=MON.ja||{};MON.ja.B1=[['ja_g20','ja_g21','ja_g22','ja_teiru2'],['ja_g23','ja_g24','ja_g25','ja_hazu'],['ja_g26','ja_g27','ja_g28','ja_sugiru'],['ja_g29','ja_g30','ja_g31','ja_yasui'],['ja_tame','ja_oku','ja_mitai','ja_ryokou2'],['ja_hajimeru','ja_souda','ja_kanji3','ja_hodo']];
