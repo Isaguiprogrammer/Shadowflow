@@ -1178,7 +1178,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.96: onda y sombra */
+/* intro v44.97: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1450,7 +1450,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.96</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.97</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1571,7 +1571,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.96</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.97</span></div>
  </div>
 </section>
 
@@ -3532,7 +3532,7 @@ function renderQs(){
   }
   if(st.path){const P=st.path;
     if(P.exam&&g){const okn=st.questions.filter((q,i)=>S.rd.answers[i]===q.answer).length,pass=okn>=8;h+='<div class="sheet" style="margin-top:10px;border:1px solid '+(pass?'var(--g)':'var(--r)')+'"><b>'+(pass?'🎓 ¡Aprobado! Tu nivel de lectura '+esc(P.lv)+' está certificado.':'Necesitas 8/10 para aprobar el examen. Repasa los textos del nivel y vuelve a intentarlo.')+'</b></div>'}
-    h+='<div class="row" style="margin-top:10px"><button onclick="rdView(\'path\')">🎯 Volver a la ruta</button>'+(P.exam?'':(P.i<9?'<button class="on" onclick="rpOpen(\''+P.lv+'\','+(P.i+1)+')">Siguiente texto ▶</button>':'<button class="on" onclick="rpxOpen(\''+P.lv+'\')">🎓 Ir al examen final</button>'))+'</div>'}
+    h+='<div class="row" style="margin-top:10px"><button onclick="rdView(\'path\')">🎯 Volver a la ruta</button>'+'</div>'}
   $('r-qs').innerHTML=h;
 }
 $('r-qs').addEventListener('click',e=>{
@@ -3606,7 +3606,7 @@ function wpAfter(A){
   const P=S.wr.path;if(!P)return;const x=!!P.exam,need=wpPass(x);
   wpSave(P.lv,x?'x':'t'+P.i,A.total);const pass=A.total>=need;
   const nxt=!x?(P.i<9?'<button class="on" onclick="wpOpen(\''+P.lv+'\','+(P.i+1)+')">Siguiente tarea ▶</button>':'<button class="on" onclick="wpOpen(\''+P.lv+'\',-1)">🎓 Ir al examen final</button>'):'';
-  const b='<div class="sheet" style="margin-top:10px;border:1px solid '+(pass?'var(--g)':'var(--r)')+'"><b>'+(pass?(x?'🎓 ¡Aprobado! Tu nivel de escritura '+esc(P.lv)+' está certificado.':'✔ Tarea aprobada ('+A.total+'/20)'):'Necesitas '+need+'/20 para aprobar (tienes '+A.total+'). Revisa los errores, reescribe y vuelve a revisar.')+'</b><div class="row" style="margin-top:8px"><button onclick="wrView(\'path\')">🎯 Volver a la ruta</button>'+(pass?nxt:'')+'</div></div>';
+  const b='<div class="sheet" style="margin-top:10px;border:1px solid '+(pass?'var(--g)':'var(--r)')+'"><b>'+(pass?(x?'🎓 ¡Aprobado! Tu nivel de escritura '+esc(P.lv)+' está certificado.':'✔ Tarea aprobada ('+A.total+'/20)'):'Necesitas '+need+'/20 para aprobar (tienes '+A.total+'). Revisa los errores, reescribe y vuelve a revisar.')+'</b><div class="row" style="margin-top:8px"><button onclick="wrView(\'path\')">🎯 Volver a la ruta</button>'+'</div></div>';
   const a=$('w-analysis');if(a)a.insertAdjacentHTML('afterbegin',b);
   if(pass&&typeof confetti==='function'&&(x||A.total>=16))confetti(x?150:70)}
 
@@ -3684,7 +3684,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v44.96: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v44.97: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -9692,7 +9692,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='44as';
+const LIBCV='44at';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
