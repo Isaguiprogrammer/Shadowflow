@@ -1177,7 +1177,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.89: onda y sombra */
+/* intro v44.90: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1449,7 +1449,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.89</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.90</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1483,7 +1483,7 @@ body.lwbody{overflow:hidden}
   <p id="smsg" class="msg"></p>
   <div id="results" class="grid"></div>
   <details style="margin-top:14px"><summary>📁 Abrir video/audio de mi dispositivo</summary>
-    <input type="file" id="file" accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,video/*,audio/*" onchange="openLocal(this.files[0])">
+    <input type="file" id="file" multiple accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,video/*,audio/*" onchange="openLocalMany(this.files);this.value=''">
     <p class="msg">Luego carga sus subtítulos en "Fuente de subtítulos". La transcripción se guarda; el archivo hay que elegirlo otra vez.</p>
   </details>
 </section>
@@ -1570,7 +1570,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.89</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.90</span></div>
  </div>
 </section>
 
@@ -1785,7 +1785,7 @@ body.lwbody{overflow:hidden}
 </section>
 </main>
 <input type="file" id="file2" class="hide" accept=".mp3,.mp4,.m4a,.webm,.mov,.wav,audio/*,video/*" onchange="openLocal(this.files[0],true)">
-<input type="file" id="file3" class="hide" accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,audio/*,video/*" onchange="openLocal(this.files[0])">
+<input type="file" id="file3" class="hide" multiple accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,audio/*,video/*" onchange="openLocalMany(this.files);this.value=''">
 <div id="pop" class="hide" onclick="if(event.target===this)closePop()"><div class="popc" id="popc"></div></div>
 <div id="gembar" class="hide"></div>
 <div id="onb" class="hide"></div>
@@ -2049,9 +2049,9 @@ function vhExamCur(){if(!cur||cur.type!=='file'||!curFile){toast('El examen func
 function renderFiles(){
   const L=vhVisible('files');
   $('files').innerHTML='<div class="hero"><h2>📁 Tus audios y videos</h2><p class="msg">Sube un audio o video: la IA lo transcribe sola. Luego elige <b>▶ Practicar</b> (subtítulos línea por línea) o <b>🎯 Preguntas</b> (preguntas tipo Cambridge con el mismo audio). Todo queda guardado en este dispositivo.</p></div>'+
-   '<label class="drop" id="fdrop"><input type="file" accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,.ogg,audio/*,video/*" class="hide" onchange="openLocal(this.files[0])"><span style="font-size:2.4rem">⬆️</span><b>Toca para elegir un archivo</b><span class="msg">o arrástralo aquí · hasta 45 min</span></label>'+
+   '<label class="drop" id="fdrop"><input type="file" multiple accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,.ogg,audio/*,video/*" class="hide" onchange="openLocalMany(this.files);this.value=\'\'"><span style="font-size:2.4rem">⬆️</span><b>Toca para elegir uno o varios archivos</b><span class="msg">o arrástralo aquí · hasta 45 min</span></label>'+
    '<div style="margin-top:14px">'+vhBar('files')+'</div>'+(L.length?L.map(([x,i])=>vhRow(x,i)).join(''):'<p class="msg" style="margin-top:12px">'+((S.vhist||[]).some(x=>x.type==='file')?'Esta carpeta está vacía.':'Aún no has subido archivos.')+'</p>');
-  const d=$('fdrop');d.ondragover=e=>{e.preventDefault();d.classList.add('over')};d.ondragleave=()=>d.classList.remove('over');d.ondrop=e=>{e.preventDefault();d.classList.remove('over');const f=e.dataTransfer.files[0];if(f)openLocal(f)};
+  const d=$('fdrop');d.ondragover=e=>{e.preventDefault();d.classList.add('over')};d.ondragleave=()=>d.classList.remove('over');d.ondrop=e=>{e.preventDefault();d.classList.remove('over');openLocalMany(e.dataTransfer.files)};
 }
 
 /* registro diario de videos practicados */
@@ -2155,6 +2155,16 @@ function openLocal(f,keep){
   const v=$('locvid');v.classList.remove('hide');v.src=URL.createObjectURL(f);
   v.onloadedmetadata=()=>{dur=v.duration;relayoutPlain();const r=S.resume[cur.id];if(r&&r.t>8&&r.t<v.duration-15){v.currentTime=Math.max(0,r.t-2);resumeBar(r.t-2)}else $('resbar').classList.add('hide')};
   if(!hasSource()){if(hasG()&&!trBusy)setTimeout(()=>aiTranscribeStudy(),150)}
+}
+function openLocalMany(fl){
+  const a=[...(fl||[])].filter(f=>/^(audio|video)\//.test(f.type)||/\.(mp3|mp4|webm|mov|m4a|wav|ogg)$/i.test(f.name));
+  if(!a.length){if(fl&&fl.length)toast('Elige archivos de audio o video');return}
+  if(a.length===1){openLocal(a[0]);return}
+  let n=0,big=0;
+  a.forEach(f=>{const id='file:'+f.name;addVHist({type:'file',id,title:f.name,size:f.size});n++;
+    if(f.size<=150e6&&IDB.ok){idbPut('blob','lf:'+id,f).catch(()=>{})}else big++});
+  save();toast('📁 '+n+' archivos agregados a tu lista'+(big?' ('+big+' pesan más de 150 MB: tendrás que volver a elegirlos para practicar)':'. Toca ▶ Practicar en el que quieras'));
+  show('files');
 }
 function hasSource(){return !!(S.trans[cur.id]||S.cache[cur.id])}
 function startStudy(){
@@ -3671,6 +3681,22 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
   plTasks(k).forEach(x=>{if(x.t&&!plIsDone(x,k)&&hm>=x.t&&P.nt[x.id+k]!==1){P.nt[x.id+k]=1;plNotify('📅 '+x.t,x.txt);save()}});
   const ks=Object.keys(P.nt);if(ks.length>200){ks.slice(0,100).forEach(q=>delete P.nt[q])}}catch(e){}}
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
+
+
+/* ===================== v44.90: recordar la pestaña, seguir sonando en segundo plano ===================== */
+(function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs'];
+  const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
+setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
+  const cur0=document.querySelector('section[id^="v-"]:not(.hide)');if(cur0&&cur0.id!=='v-home')return;show(j.v)}catch(e){}},900);
+(function(){let was=null;
+  function med(){const l=$('locvid');if(l&&!l.classList.contains('hide')&&l.src)return {p:()=>!l.paused,play:()=>l.play(),pause:()=>l.pause()};
+    try{if(typeof ytp!=='undefined'&&ytp&&ytp.getPlayerState)return {p:()=>ytp.getPlayerState()===1,play:()=>ytp.playVideo(),pause:()=>ytp.pauseVideo()}}catch(e){}return null}
+  document.addEventListener('visibilitychange',()=>{try{const m=med();if(!m)return;
+    if(document.hidden){was=m.p()?Date.now():null;if(was)[300,1200,3000].forEach(t=>setTimeout(()=>{if(document.hidden&&was&&!m.p())try{m.play()}catch(e){}},t))}
+    else{was=null}}catch(e){}});
+  try{if('mediaSession' in navigator){const m=()=>med();navigator.mediaSession.setActionHandler('play',()=>{const x=m();x&&x.play()});navigator.mediaSession.setActionHandler('pause',()=>{const x=m();x&&x.pause()});
+    setInterval(()=>{try{const x=m();if(x&&x.p()&&cur&&cur.title){navigator.mediaSession.metadata=new MediaMetadata({title:cleanTitle?cleanTitle(cur.title):cur.title,artist:'ShadowFlow'});navigator.mediaSession.playbackState='playing'}}catch(e){}},4000)}}catch(e){}
+})();
 
 /* ===================== 16. NIVEL GLOBAL (B1/B2/C1) ===================== */
 function syncLevels(){['w-level','r-level','l-level','p-level','h-level'].forEach(id=>{const e=$(id);if(e){e.value=S.level;if(e.classList.contains('lvsel'))lvColor(e)}})}
@@ -8690,6 +8716,11 @@ async function acReset(){
   const em=($('ac-em').value||'').trim();if(!em){ACC.msg='⚠ Escribe tu correo arriba y vuelve a tocar “Olvidé mi contraseña”.';renderAcct();return}
   try{const f=await fbInit();await f.auth.sendPasswordResetEmail(f.A,em);ACC.msg='📧 Te enviamos un correo para cambiar la contraseña.';renderAcct()}catch(e){acErr(e)}
 }
+async function acSwitch(){
+  if(!ACC.fb)return;try{await syncPush()}catch(e){}
+  try{await ACC.fb.auth.signOut(ACC.fb.A)}catch(e){}
+  S._syncU='';persistNow();ACC.msg='Elige la otra cuenta…';renderAcct();acGoogle();
+}
 async function acOut(){
   if(!ACC.fb)return;try{await syncPush()}catch(e){}
   await ACC.fb.auth.signOut(ACC.fb.A);S._syncU='';persistNow();ACC.msg='Sesión cerrada. Tus datos siguen guardados en este dispositivo.';renderAcct();
@@ -8732,6 +8763,11 @@ async function syncNow(auto){
     const dirty=(S._mt||0)>(S._syncT||0)||S._syncU!==uid;
     if(cl.t<=(S._syncT||0)&&S._syncU===uid){if(dirty)await syncPush(cl.n);else if(!auto)toast('☁ Todo está al día');return}
     const loc=syncPayload(),before=JSON.stringify(loc);
+    if(S._syncU&&S._syncU!==uid&&hasData(loc)&&hasData(cl.data)){
+      if(confirm('Este dispositivo tenía el progreso de OTRA cuenta.\n\nAceptar = usar solo el progreso de esta cuenta (el de la otra queda guardado en su cuenta).\nCancelar = combinar los dos.')){
+        const keep={};['gkey','apikey','aikey','owner','worker','theme'].forEach(k=>{if(S[k]!==undefined)keep[k]=S[k]});
+        Object.keys(S).forEach(k=>{if(!SYNC_SKIP.has(k))delete S[k]});Object.assign(S,JSON.parse(JSON.stringify(DEF)),cl.data,keep);IDB.last={};
+        await syncPush(cl.n);toast('☁ Cuenta cargada');setTimeout(()=>location.reload(),700);return}}
     const merged=!hasData(loc)?cl.data:(!dirty?Object.assign({},loc,cl.data):mergeData(loc,cl.data,(S._mt||0)>cl.t));
     Object.assign(S,merged);IDB.last={};
     await syncPush(cl.n);
@@ -8740,10 +8776,11 @@ async function syncNow(auto){
   }catch(e){ACC.msg='⚠ No se pudo sincronizar: '+(e.code==='permission-denied'?'revisa las reglas de Firestore.':(e.message||e));console.warn(e)}
   finally{ACC.busy=false;renderAcct()}
 }
-function acSched(){if(!ACC.user)return;clearTimeout(ACC.t);ACC.t=setTimeout(()=>syncPush().catch(()=>{}),20000)}
+function acSched(){if(!ACC.user||ACC.t)return;ACC.t=setTimeout(()=>{ACC.t=0;syncPush().catch(()=>{})},15000)}
+window.addEventListener('pagehide',()=>{try{if(ACC.user&&(S._mt||0)>(S._syncT||0))syncPush().catch(()=>{})}catch(e){}});
 document.addEventListener('visibilitychange',()=>{
   if(!ACC.user)return;
-  if(document.hidden){if((S._mt||0)>(S._syncT||0)){clearTimeout(ACC.t);syncPush().catch(()=>{})}}
+  if(document.hidden){if((S._mt||0)>(S._syncT||0)){clearTimeout(ACC.t);ACC.t=0;syncPush().catch(()=>{})}}
   else if(Date.now()-ACC.chk>60000){ACC.chk=Date.now();syncNow(true)}
 });
 function renderAcct(){
@@ -8761,7 +8798,7 @@ function renderAcct(){
     const u=ACC.user,t=S._syncT?new Date(S._syncT).toLocaleString():'—';
     h+='<div class="row"><span class="grow">'+(u.photoURL?'<img src="'+esc(u.photoURL)+'" alt="" style="width:26px;height:26px;border-radius:50%;vertical-align:middle;margin-right:6px">':'👤 ')+'<b>'+esc(u.displayName||u.email||'Tu cuenta')+'</b>'+(u.displayName&&u.email?' <span class="msg">'+esc(u.email)+'</span>':'')+'</span></div>'+
       '<p class="msg">'+(ACC.busy?'⏳ Sincronizando…':'✔ Última sincronización: '+esc(t)+'. Se guarda solo mientras usas la app.')+'</p>'+
-      '<div class="row"><button class="on" onclick="syncNow(false)"'+(ACC.busy?' disabled':'')+'>☁ Sincronizar ahora</button><button onclick="acOut()">Cerrar sesión</button></div>';
+      '<div class="row"><button class="on" onclick="syncNow(false)"'+(ACC.busy?' disabled':'')+'>☁ Sincronizar ahora</button><button onclick="acSwitch()">🔁 Cambiar de cuenta</button><button onclick="acOut()">Cerrar sesión</button></div>';
   }
   el.innerHTML=h+m+'</div>';
 }
@@ -9656,7 +9693,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='44al';
+const LIBCV='44am';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
