@@ -1,0 +1,1 @@
+MON.de=MON.de||{};MON.de.C1=[['de_g42','de_g43','de_alsob','de_zustand'],['de_g44','de_g45','de_relprep','de_genverb'],['de_g46','de_g47','de_konzess','de_kausal'],['de_wissen','de_erorter','de_zusammen','de_vortrag'],['de_wortbild','de_synonym','de_sprichwort','de_register'],['de_motiv','de_recht','de_ironie','de_abstract']];
