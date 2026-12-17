@@ -1174,7 +1174,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.39: onda y sombra */
+/* intro v44.40: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1446,7 +1446,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.39</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.40</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1567,21 +1567,21 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.39</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.40</span></div>
  </div>
 </section>
 
 <section id="v-reading" class="hide">
   <div class="row seg hide"><button id="ex-tabR" class="on" onclick="exSub('read')">📖 Reading</button><button id="ex-tabL" onclick="exSub('listen')">🎧 Listening</button></div>
   <div id="ex-read">
-  <div class="row seg"><button id="rv-main" class="on" onclick="rdView('main')">📄 Lector</button><button id="rv-books" class="hide" onclick="rdView('books')">📚 Libros</button><button id="rv-saved" onclick="rdView('saved')">💾 Textos guardados (<span id="rd-n">0</span>)</button></div>
+  <div class="row seg"><button id="rv-main" class="on" onclick="rdView('main')">📄 Lector</button><button id="rv-books" class="hide" onclick="rdView('books')">📚 Libros</button><button id="rv-path" onclick="rdView('path')">🎯 Ruta de lectura</button><button id="rv-saved" onclick="rdView('saved')">💾 Textos guardados (<span id="rd-n">0</span>)</button></div>
   <div id="rd-books" class="hide">
     <div class="row"><input id="bk-q" class="grow" placeholder="Título o autor, en inglés o en español (Sherlock, Alicia, Austen, Drácula...)"><button class="on" onclick="bkSearch()">🔎 Buscar</button></div>
     <p id="bk-msg" class="msg">Libros gratis y legales de Project Gutenberg, Open Library e Internet Archive. Al abrir uno se carga por fragmentos en el lector, con palabras clicables y audio.</p>
     <div id="bk-res"></div>
     <div id="bk-home"></div>
   </div>
-  <div id="rd-saved" class="hide"></div>
+  <div id="rd-saved" class="hide"></div><div id="rd-path" class="hide"></div>
   <div id="rd-main">
   <select id="r-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
   <div class="al-head" style="margin-top:2px"><div class="grow"><h2>📖 Reading</h2><p class="msg">Lecturas a tu nivel con audio, palabras que puedes tocar y preguntas tipo examen.</p></div></div>
@@ -3510,6 +3510,7 @@ function renderQs(){
       '<p class="msg" style="margin-top:6px">'+(weak?'Tip · '+TIP[weak]:'Excelente lectura: dominaste todos los tipos de pregunta.')+'</p>'+
       '<div class="row"><button onclick="rdRetry()">↻ Reintentar</button><button onclick="rdSol()">'+(S.rd.sol?'🙈 Ocultar explicaciones':'👁 Ver explicaciones')+'</button><button class="on" onclick="rdGen()">✨ Nueva historia</button></div></div>';
   }
+  if(st.path){const P=st.path;h+='<div class="row" style="margin-top:10px"><button onclick="rdView(\'path\')">🎯 Volver a la ruta</button>'+(P.i<9?'<button class="on" onclick="rpOpen(\''+P.lv+'\','+(P.i+1)+')">Siguiente texto ▶</button>':'')+'</div>'}
   $('r-qs').innerHTML=h;
 }
 $('r-qs').addEventListener('click',e=>{
@@ -3522,6 +3523,7 @@ function rdGrade(){
   S.rd.graded=true;
   const ok=st.questions.filter((q,i)=>S.rd.answers[i]===q.answer).length;
   S.hist.rd.push({d:Date.now(),level:st.level,ok,n});S.hist.rd=S.hist.rd.slice(-30);
+  if(st.path)rpSave(st.path.lv,st.path.i,ok,n);
   save();bumpStats(Math.round(ok/n*100));renderQs();rdAutoSave();
 }
 function rdRetry(){S.rd.answers=[];S.rd.graded=false;S.rd.sol=false;save();renderQs();$('r-qs').scrollIntoView({behavior:'smooth'})}
@@ -5153,9 +5155,41 @@ idbReady.then(()=>{
 });
 
 /* ===================== 23. READING: TEXTOS GUARDADOS ===================== */
+
+/* ===== Ruta de lectura: 10 textos por nivel, 10 preguntas cada uno ===== */
+let RP=null;
+async function rpLoad(){if(RP)return RP;try{const r=await fetch('content/rp_en.json?'+LIBCV,{cache:'no-cache'});if(r.ok)RP=await r.json()}catch(e){}return RP}
+function rpProg(lv){S.rp=S.rp||{};return S.rp[lv]=S.rp[lv]||{}}
+function rpSave(lv,i,ok,n){const p=rpProg(lv),k='t'+i,pc=Math.round(ok/n*100),o=p[k]||{best:0,tries:0};p[k]={best:Math.max(o.best||0,pc),last:pc,tries:(o.tries||0)+1,d:Date.now()};save()}
+function rpStat(lv){const p=rpProg(lv);let done=0,sum=0,cnt=0;for(let i=0;i<10;i++){const x=p['t'+i];if(x){cnt++;sum+=x.best;if(x.best>=70)done++}}return{done,avg:cnt?Math.round(sum/cnt):0,cnt}}
+async function rpRender(){
+  const el=$('rd-path');if(!el)return;
+  if(TL()!=='en'){el.innerHTML='<div class="sheet"><div class="sh">🎯 Ruta de lectura</div><p class="msg">Por ahora la ruta de lectura está disponible solo para inglés. Cambia el idioma de estudio a inglés para usarla.</p></div>';return}
+  el.innerHTML='<p class="msg">Cargando…</p>';const D=await rpLoad();
+  if(!D){el.innerHTML='<p class="msg">No se pudo cargar la ruta. Revisa tu conexión e inténtalo de nuevo.</p>';return}
+  const LV=['A1','A2','B1','B2','C1','C2'];let lv=S.rpLv||(LV.includes(S.level)?S.level:'A1');if(!LV.includes(lv))lv='A1';if(!(D[lv]||[]).length&&!S.rpLv)lv=LV.find(l=>(D[l]||[]).length)||'A1';
+  const chips=LV.map(l=>{const st=rpStat(l),has=(D[l]||[]).length;return '<button class="'+(l===lv?'on':'')+'" onclick="S.rpLv=\''+l+'\';save();rpRender()">'+l+(has?' <small>'+st.done+'/10</small>':' <small>·</small>')+'</button>'}).join('');
+  const arr=D[lv]||[],st=rpStat(lv),p=rpProg(lv);
+  let h='<div class="al-head"><div class="grow"><h2>🎯 Ruta de lectura</h2><p class="msg">10 textos por nivel con 10 preguntas cada uno. El vocabulario es del nivel (como mucho un nivel más y dos menos). Aprueba un texto con 70% o más.</p></div></div><div class="row seg">'+chips+'</div>';
+  if(!arr.length){el.innerHTML=h+'<div class="sheet"><p class="msg">Los textos del nivel '+lv+' se están preparando. Pronto estarán aquí.</p></div>';return}
+  h+='<div class="sheet"><div class="row"><b class="grow">Nivel '+lv+' · '+st.done+' de '+arr.length+' textos aprobados</b><span class="msg">Promedio '+st.avg+'%</span></div><div style="height:8px;border-radius:6px;background:var(--p2);margin-top:8px;overflow:hidden"><div style="height:100%;width:'+Math.round(st.done/arr.length*100)+'%;background:var(--a)"></div></div>'+(st.done===arr.length?'<p class="msg" style="margin-top:8px">🏆 ¡Nivel '+lv+' completado! Puedes pasar al siguiente.</p>':'')+'</div>';
+  let nextDone=false;
+  arr.forEach((t,i)=>{const x=p['t'+i],ok=x&&x.best>=70,rec=!ok&&!nextDone;if(rec)nextDone=true;
+    const wc=t.paragraphs.join(' ').split(/\s+/).length;
+    h+='<button class="sheet rp-card" style="display:block;width:100%;text-align:left;margin-top:8px" onclick="rpOpen(\''+lv+'\','+i+')"><div class="row"><b class="grow">'+(i+1)+'. '+esc(t.title)+'</b>'+(ok?'<span class="badge" style="background:#4ade80;color:#000">✔ '+x.best+'%</span>':x?'<span class="badge">Mejor '+x.best+'%</span>':rec?'<span class="badge" style="background:var(--a);color:#000">Siguiente</span>':'')+'</div><span class="msg">'+esc(t.topic||'')+' · '+wc+' palabras · '+t.qs.length+' preguntas'+(x?' · '+x.tries+' intento'+(x.tries>1?'s':''):'')+'</span></button>'});
+  el.innerHTML=h;
+}
+async function rpOpen(lv,i){
+  const D=await rpLoad();const t=D&&D[lv]&&D[lv][i];if(!t){toast('No se pudo abrir el texto');return}
+  try{ttsStop()}catch(e){}
+  const qs=normQs(t.qs.map(q=>Object.assign({why:['','','','']},q)),t.qs.length);
+  S.rd.level=lv;S.rd.story={title:t.title,level:lv,paragraphs:t.paragraphs.slice(),questions:qs,path:{lv:lv,i:i}};
+  S.rd.answers=[];S.rd.graded=false;S.rd.sol=false;save();rdView('main');renderReading();window.scrollTo&&window.scrollTo(0,0);
+}
 function rdView(v){
   if(v==='books')v='main';S.rdview=v;if(v==='books')setTimeout(renderBkHome,0);
-  ['main','books','saved'].forEach(x=>{$('rd-'+x).classList.toggle('hide',x!==v);$('rv-'+x).classList.toggle('on',x===v)});
+  ['main','books','saved','path'].forEach(x=>{$('rd-'+x).classList.toggle('hide',x!==v);$('rv-'+x).classList.toggle('on',x===v)});
+  if(v==='path')rpRender();
   $('rd-n').textContent=S.rdsaved.length;
   if(v==='saved')renderRdSaved();
   if(v!=='main')ttsPause();
@@ -9447,7 +9481,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='43n';
+const LIBCV='43o';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
