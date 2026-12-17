@@ -1178,7 +1178,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.97: onda y sombra */
+/* intro v44.98: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1450,7 +1450,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.97</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.98</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1476,10 +1476,10 @@ body.lwbody{overflow:hidden}
   <div class="hero"><h2>Encuentra algo que te guste escuchar</h2><p class="msg">Música, podcasts, charlas o series: con subtítulos, pronunciación y traducción en cada línea.</p></div>
   <div class="row">
     <div class="grow sbox"><input id="q" style="width:100%" autocomplete="off" placeholder="Busca (cualquier orden de palabras) o pega un enlace"><div id="sug" class="sug hide"></div></div>
-    <select id="s-dur" title="Duración de los videos" onchange="S.sdur=this.value;save();if($('q').value.trim())doSearch()"><option value="all">⏱ Hasta 60 min</option><option value="short">Cortos · menos de 4 min</option><option value="medium">Medios · 4 a 20 min</option><option value="long">Podcasts · 20 a 60 min</option><option value="xlong">Largos · 1 a 3 horas</option></select>
+    <select id="s-dur" style="display:none" title="Duración de los videos" onchange="S.sdur=this.value;save();if($('q').value.trim())doSearch()"><option value="all">⏱ Hasta 60 min</option><option value="short">Cortos · menos de 4 min</option><option value="medium">Medios · 4 a 20 min</option><option value="long">Podcasts · 20 a 60 min</option><option value="xlong">Largos · 1 a 3 horas</option></select>
     <button class="on" onclick="doSearch()">Buscar</button>
   </div>
-  <p class="fine">ⓘ Solo se muestran videos de <b>hasta 60 minutos</b> que su autor permite ver fuera de YouTube. La mayoría de podcasts duran entre 20 y 60 min (elige "Podcasts"). Para charlas o entrevistas de 1 a 3 horas elige "Largos". Algunos videos de música oficial pueden seguir bloqueados: si pasa, la app busca otra subida sola.</p>
+  <p class="fine">🎬 ¡Videos de hasta 3 horas con subtítulos!</p>
   <div id="s-chips" class="qchips"></div>
   <p id="smsg" class="msg"></p>
   <div id="results" class="grid"></div>
@@ -1571,7 +1571,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.97</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.98</span></div>
  </div>
 </section>
 
@@ -2866,11 +2866,11 @@ function rankFlex(list,q){return list.filter(x=>qMatch(x,q)).concat(list.filter(
 function quotaOk(max){const t=new Date().toDateString();if(S.qd.day!==t){S.qd={day:t,n:0}}return S.qd.n<max}
 const MAXDUR=3600,MAXDUR_X=10800;
 function isoDur(t){const m=/P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(t||'');return m?(+m[1]||0)*86400+(+m[2]||0)*3600+(+m[3]||0)*60+(+m[4]||0):0}
-function durOk(d){if(d==null)return true;const f=S.sdur||'all';if(f==='xlong')return !!d&&d>MAXDUR&&d<=MAXDUR_X;if(!d||d>MAXDUR)return false;return f==='short'?d<240:f==='medium'?d>=240&&d<=1200:f==='long'?d>1200:true}
+function durOk(d){if(d==null)return true;return !!d&&d<=MAXDUR_X}
 const durTxt=d=>!d?'':d>=3600?Math.floor(d/3600)+':'+String(Math.floor(d%3600/60)).padStart(2,'0')+':'+String(d%60).padStart(2,'0'):Math.floor(d/60)+':'+String(d%60).padStart(2,'0');
 async function viaApi(q,n){
   const t=new Date().toDateString();if(S.qd.day!==t)S.qd={day:t,n:0};S.qd.n++;save();
-  const f=S.sdur||'all',vd=f==='short'?'&videoDuration=short':f==='medium'?'&videoDuration=medium':f==='long'?'&videoDuration=long':'';
+  const f='all',vd=f==='short'?'&videoDuration=short':f==='medium'?'&videoDuration=medium':f==='long'?'&videoDuration=long':'';
   const r=await tfetch(ytU('https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&videoEmbeddable=true&videoSyndicated=true&maxResults='+Math.min(50,Math.max(n,f==='long'?40:n+10))+vd+'&q='+encodeURIComponent(q)),10000);
   const j=await r.json();if(j.error)throw new Error(j.error.message);
   let list=j.items.filter(it=>it.id&&it.id.videoId&&it.snippet.liveBroadcastContent!=='live'&&it.snippet.liveBroadcastContent!=='upcoming').map(it=>({id:it.id.videoId,title:decode(it.snippet.title),thumb:it.snippet.thumbnails.medium.url,ch:it.snippet.channelTitle}));
@@ -3684,7 +3684,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v44.97: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v44.98: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -9692,7 +9692,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='44at';
+const LIBCV='44au';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
