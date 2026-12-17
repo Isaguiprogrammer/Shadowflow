@@ -11,3 +11,10 @@ for lang in ['en','de','fr','pt','zh','ja']:
     if out:
         json.dump(out,open(os.path.join(os.path.dirname(__file__),'..','..','content','rp_%s.json'%lang),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
         print(lang,{k:len(v) for k,v in out.items()})
+
+for lang in ['en','de','fr','pt','zh','ja']:
+    try: m=importlib.import_module('rpx_%s'%lang)
+    except ModuleNotFoundError: continue
+    for lv,t in m.EXAMS.items(): t['id']='%s_%s_X'%(lang,lv)
+    json.dump(m.EXAMS,open(os.path.join(os.path.dirname(__file__),'..','..','content','rpx_%s.json'%lang),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+    print('exam',lang,list(m.EXAMS))

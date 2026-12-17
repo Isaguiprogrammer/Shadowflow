@@ -1026,6 +1026,7 @@ b.g{color:#4ade80}b.y{color:#fbbf24}b.r{color:#fb7185}
 /* Audios locales */
 .al-head{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin:6px 0 14px}.al-head h2{margin:0;font-size:1.5rem;letter-spacing:-.03em}.al-head .msg{margin:4px 0 0}
 .al-tabs button{white-space:nowrap}
+.rd-pathmode>.al-head,.rd-pathmode>.rd-src,.rd-pathmode>#rd-ai,.rd-pathmode>#rd-words,.rd-pathmode>#rd-pick,.rd-pathmode>#r-own,.rd-pathmode>#r-msg{display:none!important}
 .al-src{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .al-sb{display:flex;align-items:center;gap:12px;text-align:left;padding:14px;border-radius:16px;background:var(--p);border:1px solid var(--b);cursor:pointer;transition:border-color .15s,transform .12s;box-shadow:none}
 .al-sb:hover{border-color:rgba(139,92,246,.55);transform:translateY(-1px)}.al-sb.ai{background:linear-gradient(135deg,rgba(139,92,246,.16),rgba(34,211,238,.08)),var(--p)}.al-sb.on{border-color:#8b5cf6}
@@ -1174,7 +1175,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v44.70: onda y sombra */
+/* intro v44.71: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1446,7 +1447,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.70</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v44.71</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1567,14 +1568,14 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.70</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v44.71</span></div>
  </div>
 </section>
 
 <section id="v-reading" class="hide">
   <div class="row seg hide"><button id="ex-tabR" class="on" onclick="exSub('read')">📖 Reading</button><button id="ex-tabL" onclick="exSub('listen')">🎧 Listening</button></div>
   <div id="ex-read">
-  <div class="row seg"><button id="rv-main" class="on" onclick="rdView('main')">📄 Lector</button><button id="rv-books" class="hide" onclick="rdView('books')">📚 Libros</button><button id="rv-path" onclick="rdView('path')">🎯 Ruta de lectura</button><button id="rv-saved" onclick="rdView('saved')">💾 Textos guardados (<span id="rd-n">0</span>)</button></div>
+  <div class="row seg"><button id="rv-main" class="on" onclick="rdLector()">📄 Lector</button><button id="rv-books" class="hide" onclick="rdView('books')">📚 Libros</button><button id="rv-path" onclick="rdView('path')">🎯 Ruta de lectura</button><button id="rv-saved" onclick="rdView('saved')">💾 Textos guardados (<span id="rd-n">0</span>)</button></div>
   <div id="rd-books" class="hide">
     <div class="row"><input id="bk-q" class="grow" placeholder="Título o autor, en inglés o en español (Sherlock, Alicia, Austen, Drácula...)"><button class="on" onclick="bkSearch()">🔎 Buscar</button></div>
     <p id="bk-msg" class="msg">Libros gratis y legales de Project Gutenberg, Open Library e Internet Archive. Al abrir uno se carga por fragmentos en el lector, con palabras clicables y audio.</p>
@@ -3477,6 +3478,7 @@ function renderReading(){
   try{const st=S.rd.story;if(st&&st.paragraphs)libQueue(uniqWords(st.paragraphs.join(' ')).slice(0,300))}catch(e){}
   $('r-level').value=S.rd.level;$('r-topic').value=S.rd.topic;$('r-saved').checked=S.rd.useSaved;renderRdWords();$('r-n').value=String(rdN());
   const st=S.rd.story;
+  $('rd-main').classList.toggle('rd-pathmode',!!(S.rdPm&&st&&st.path));
   if(!st){$('r-text').classList.add('hide');$('r-ttsbar').classList.add('hide');$('r-qs').innerHTML='';return}
   $('r-text').classList.remove('hide');$('r-ttsbar').classList.remove('hide');
   const hasBk=!!(st.book&&BOOK&&BOOK.id===st.book.id);$('bk-prev').classList.toggle('hide',!hasBk||st.book.part<=0);$('bk-next').classList.toggle('hide',!hasBk||st.book.part>=BOOK.parts.length-1);{const sb=$('bk-star');if(sb){sb.classList.toggle('hide',!hasBk);const e=hasBk&&S.books.find(b=>b.key===BOOK.id);sb.textContent=e&&e.saved?'★ Libro guardado':'☆ Guardar libro'}}if(st.book&&!BOOK&&!bkRestoring)bkRestore(st.book);{const cs=$('bk-ch');if(cs){const on=hasBk&&BOOK.chapters&&BOOK.chapters.length>1;cs.classList.toggle('hide',!on);if(on){cs.innerHTML=BOOK.chapters.map((c,i)=>'<option value="'+i+'">📑 '+(i+1)+'. '+esc(c.label.slice(0,60))+'</option>').join('');cs.value=String(BOOK.parts[st.book.part]?BOOK.parts[st.book.part].ch:0)}}}
@@ -3508,9 +3510,11 @@ function renderQs(){
     const weak=Object.keys(by).find(t=>by[t][0]<by[t][1]);
     h+='<div class="sheet"><div class="sh">Resultado</div><div class="row"><span class="big">'+ok+'<small>/'+n+'</small></span><span class="badge" style="font-size:1rem">'+lab+'</span><span class="msg">'+pct+'% · '+Object.keys(by).map(t=>(QT[t]||QT.detail)[0]+' '+by[t][0]+'/'+by[t][1]).join(' · ')+'</span></div>'+
       '<p class="msg" style="margin-top:6px">'+(weak?'Tip · '+TIP[weak]:'Excelente lectura: dominaste todos los tipos de pregunta.')+'</p>'+
-      '<div class="row"><button onclick="rdRetry()">↻ Reintentar</button><button onclick="rdSol()">'+(S.rd.sol?'🙈 Ocultar explicaciones':'👁 Ver explicaciones')+'</button><button class="on" onclick="rdGen()">✨ Nueva historia</button></div></div>';
+      '<div class="row"><button onclick="rdRetry()">↻ Reintentar</button><button onclick="rdSol()">'+(S.rd.sol?'🙈 Ocultar explicaciones':'👁 Ver explicaciones')+'</button>'+(st.path?'':'<button class="on" onclick="rdGen()">✨ Nueva historia</button>')+'</div></div>';
   }
-  if(st.path){const P=st.path;h+='<div class="row" style="margin-top:10px"><button onclick="rdView(\'path\')">🎯 Volver a la ruta</button>'+(P.i<9?'<button class="on" onclick="rpOpen(\''+P.lv+'\','+(P.i+1)+')">Siguiente texto ▶</button>':'')+'</div>'}
+  if(st.path){const P=st.path;
+    if(P.exam&&g){const okn=st.questions.filter((q,i)=>S.rd.answers[i]===q.answer).length,pass=okn>=8;h+='<div class="sheet" style="margin-top:10px;border:1px solid '+(pass?'var(--g)':'var(--r)')+'"><b>'+(pass?'🎓 ¡Aprobado! Tu nivel de lectura '+esc(P.lv)+' está certificado.':'Necesitas 8/10 para aprobar el examen. Repasa los textos del nivel y vuelve a intentarlo.')+'</b></div>'}
+    h+='<div class="row" style="margin-top:10px"><button onclick="rdView(\'path\')">🎯 Volver a la ruta</button>'+(P.exam?'':(P.i<9?'<button class="on" onclick="rpOpen(\''+P.lv+'\','+(P.i+1)+')">Siguiente texto ▶</button>':'<button class="on" onclick="rpxOpen(\''+P.lv+'\')">🎓 Ir al examen final</button>'))+'</div>'}
   $('r-qs').innerHTML=h;
 }
 $('r-qs').addEventListener('click',e=>{
@@ -3523,7 +3527,7 @@ function rdGrade(){
   S.rd.graded=true;
   const ok=st.questions.filter((q,i)=>S.rd.answers[i]===q.answer).length;
   S.hist.rd.push({d:Date.now(),level:st.level,ok,n});S.hist.rd=S.hist.rd.slice(-30);
-  if(st.path)rpSave(st.path.lv,st.path.i,ok,n);
+  if(st.path){if(st.path.exam)rpxSave(st.path.lv,ok,n);else rpSave(st.path.lv,st.path.i,ok,n)}
   save();bumpStats(Math.round(ok/n*100));renderQs();rdAutoSave();
 }
 function rdRetry(){S.rd.answers=[];S.rd.graded=false;S.rd.sol=false;save();renderQs();$('r-qs').scrollIntoView({behavior:'smooth'})}
@@ -5172,13 +5176,15 @@ async function rpRender(){
   const LV=rpLvs();let lv=S.rpLv||(LV.includes(S.level)?S.level:'A1');if(!LV.includes(lv))lv='A1';if(!(D[lv]||[]).length&&!S.rpLv)lv=LV.find(l=>(D[l]||[]).length)||'A1';
   const chips=LV.map(l=>{const st=rpStat(l),has=(D[l]||[]).length;return '<button class="'+(l===lv?'on':'')+'" onclick="S.rpLv=\''+l+'\';save();rpRender()">'+l+(has?' <small>'+st.done+'/10</small>':' <small>·</small>')+'</button>'}).join('');
   const arr=D[lv]||[],st=rpStat(lv),p=rpProg(lv);
-  let h='<div class="al-head"><div class="grow"><h2>🎯 Ruta de lectura</h2><p class="msg">10 textos por nivel con 10 preguntas cada uno. El vocabulario es del nivel (como mucho un nivel más y dos menos). Aprueba un texto con 70% o más.</p></div></div><div class="row seg">'+chips+'</div>';
+  let h='<div class="al-head"><div class="grow"><h2>🎯 Ruta de lectura</h2><p class="msg">10 textos por nivel con 10 preguntas cada uno. El vocabulario es del nivel (como mucho un nivel más y dos menos). Aprueba un texto con 70% o más. Al final de cada nivel hay un examen final (8/10 para aprobar).</p>'+(rpCert()?'<p class="msg"><b>🎓 Tu nivel de lectura certificado: '+rpCert()+'</b></p>':'')+'</div></div><div class="row seg">'+chips+'</div>';
   if(!arr.length){el.innerHTML=h+'<div class="sheet"><p class="msg">Los textos del nivel '+lv+' se están preparando. Pronto estarán aquí.</p></div>';return}
   h+='<div class="sheet"><div class="row"><b class="grow">Nivel '+lv+' · '+st.done+' de '+arr.length+' textos aprobados</b><span class="msg">Promedio '+st.avg+'%</span></div><div style="height:8px;border-radius:6px;background:var(--p2);margin-top:8px;overflow:hidden"><div style="height:100%;width:'+Math.round(st.done/arr.length*100)+'%;background:var(--a)"></div></div>'+(st.done===arr.length?'<p class="msg" style="margin-top:8px">🏆 ¡Nivel '+lv+' completado! Puedes pasar al siguiente.</p>':'')+'</div>';
   let nextDone=false;
   arr.forEach((t,i)=>{const x=p['t'+i],ok=x&&x.best>=70,rec=!ok&&!nextDone;if(rec)nextDone=true;
     const wc=t.paragraphs.join(' ').split(/\s+/).length;
     h+='<button class="sheet rp-card" style="display:block;width:100%;text-align:left;margin-top:8px" onclick="rpOpen(\''+lv+'\','+i+')"><div class="row"><b class="grow">'+(i+1)+'. '+esc(t.title)+'</b>'+(ok?'<span class="badge" style="background:#4ade80;color:#000">✔ '+x.best+'%</span>':x?'<span class="badge">Mejor '+x.best+'%</span>':rec?'<span class="badge" style="background:var(--a);color:#000">Siguiente</span>':'')+'</div><span class="msg">'+esc(t.topic||'')+' · '+wc+' palabras · '+t.qs.length+' preguntas'+(x?' · '+x.tries+' intento'+(x.tries>1?'s':''):'')+'</span></button>'});
+  const X=await rpxLoad(),xp=rpxP(lv),hasX=X&&X[lv];
+  h+='<button class="sheet rp-card" style="display:block;width:100%;text-align:left;margin-top:14px;border:1px solid var(--a)" onclick="rpxOpen(\''+lv+'\')"><div class="row"><b class="grow">🎓 Examen final del nivel '+lv+'</b>'+(xp&&xp.passed?'<span class="badge" style="background:#4ade80;color:#000">✔ Aprobado · '+xp.best+'%</span>':xp?'<span class="badge">Mejor '+xp.best+'%</span>':'')+'</div><span class="msg">'+(hasX?'Texto largo y difícil · 10 preguntas · aprueba con 8/10 (80%) para certificar tu nivel de lectura '+lv+(xp?' · '+xp.tries+' intento'+(xp.tries>1?'s':''):''):'Se está preparando')+'</span></button>';
   el.innerHTML=h;
 }
 async function rpOpen(lv,i){
@@ -5186,8 +5192,21 @@ async function rpOpen(lv,i){
   try{ttsStop()}catch(e){}
   const qs=normQs(t.qs.map(q=>Object.assign({why:['','','','']},q)),t.qs.length);
   S.rd.level=lv;S.rd.story={title:t.title,level:lv,paragraphs:t.paragraphs.slice(),questions:qs,path:{lv:lv,i:i}};
-  S.rd.answers=[];S.rd.graded=false;S.rd.sol=false;save();rdView('main');renderReading();window.scrollTo&&window.scrollTo(0,0);
+  S.rd.answers=[];S.rd.graded=false;S.rd.sol=false;S.rdPm=1;save();rdView('main');renderReading();window.scrollTo&&window.scrollTo(0,0);
 }
+let RPX={};
+async function rpxLoad(){const k=TL();if(RPX[k])return RPX[k];try{const r=await fetch('content/rpx_'+k+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)RPX[k]=await r.json();else if(r.status===404)RPX[k]={}}catch(e){}return RPX[k]||null}
+function rpxP(lv){S.rpx=S.rpx||{};return S.rpx[rpKey(lv)]||null}
+function rpxSave(lv,ok,n){S.rpx=S.rpx||{};const k=rpKey(lv),o=S.rpx[k]||{best:0,tries:0},pc=Math.round(ok/n*100);S.rpx[k]={best:Math.max(o.best||0,pc),last:pc,tries:(o.tries||0)+1,passed:!!o.passed||ok>=8,d:Date.now()};save()}
+function rpCert(){let c=null;rpLvs().forEach(l=>{const x=rpxP(l);if(x&&x.passed)c=l});return c}
+async function rpxOpen(lv){
+  const D=await rpxLoad();const t=D&&D[lv];if(!t){toast('El examen de '+lv+' se está preparando');return}
+  try{ttsStop()}catch(e){}
+  const qs=normQs(t.qs.map(q=>Object.assign({why:['','','','']},q)),t.qs.length);
+  S.rd.level=lv;S.rd.story={title:'🎓 Examen final '+lv+': '+t.title,level:lv,paragraphs:t.paragraphs.slice(),questions:qs,path:{lv:lv,exam:1}};
+  S.rd.answers=[];S.rd.graded=false;S.rd.sol=false;S.rdPm=1;save();rdView('main');renderReading();window.scrollTo&&window.scrollTo(0,0);
+}
+function rdLector(){const st=S.rd.story;if(st&&st.path){S.rd.story=null;S.rd.answers=[];S.rd.graded=false;S.rd.sol=false}S.rdPm=0;save();rdView('main');renderReading()}
 function rdView(v){
   if(v==='books')v='main';S.rdview=v;if(v==='books')setTimeout(renderBkHome,0);
   ['main','books','saved','path'].forEach(x=>{$('rd-'+x).classList.toggle('hide',x!==v);$('rv-'+x).classList.toggle('on',x===v)});
@@ -9483,7 +9502,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='44s';
+const LIBCV='44t';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
