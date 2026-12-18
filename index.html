@@ -1178,7 +1178,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v45.32: onda y sombra */
+/* intro v45.33: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1467,7 +1467,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.32</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.33</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1589,7 +1589,8 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v45.32</span></div>
+  <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
+  <div class="st-foot"><span class="msg">ShadowFlow v45.33</span></div>
  </div>
 </section>
 
@@ -1743,7 +1744,7 @@ body.lwbody{overflow:hidden}
 
 <section id="v-learn" class="hide"><div class="hubback" style="margin:0 0 10px"><button onclick="show('hub')">← Aprender</button></div><div id="lnav"></div><div id="learn"></div></section>
 
-<section id="v-progress" class="hide"><div id="plan"></div><div id="acct"></div><div id="pf"></div><div id="pg"></div></section>
+<section id="v-progress" class="hide"><div id="pnav" class="seg" style="margin-bottom:14px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px"></div><div id="ptab-res"><div id="pf"></div><div id="acct"></div><div id="pcur"></div></div><div id="ptab-plan" class="hide"><div id="plan"></div></div><div id="ptab-st" class="hide"><div id="pwk"></div><div id="pg"></div></div><div id="ptab-gm" class="hide"><div id="pgm"></div></div></section>
 <section id="v-pt" class="hide"><div class="hubback" style="margin:0 0 10px"><button onclick="show('hub')">← Aprender</button></div><div id="ptv"></div></section>
 <section id="v-hub" class="hide"><div id="hubc"></div></section>
 
@@ -2024,7 +2025,7 @@ function show(v){if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}r
   {const _wp=S.wr.path?S.wr.level:null,_rp=S.rd.story&&S.rd.story.path?S.rd.level:null;S.wr.level=S.rd.level=S.level;syncLevels();if(_wp){S.wr.level=_wp;try{$('w-level').value=_wp}catch(e){}}if(_rp)S.rd.level=_rp}
   window._sec=sec;
   if(sec==='reading'){renderReading();exSub(v==='listening'?'listen':'read');if(v==='reading')rdView(S.rdview||'main')}
-  if(v==='progress'){renderProfile();renderProgress()}
+  if(v==='progress'){renderProfile();renderProgress();pTab(window._ptab||'res')}
   if(v==='home')renderHome();
   if(v==='hub')renderHub();
   if(v==='test')renderTestTab();else if(typeof PT!=='undefined'&&PT.au){try{PT.au.pause()}catch(e){}}
@@ -3058,7 +3059,7 @@ async function testGemini(){
 function copyWorker(){try{navigator.clipboard.writeText(WORKER_CODE);toast('Código copiado')}catch(e){toast('Selecciónalo y cópialo manualmente')}}
 function stFsSeg(){const e=$('s-fsseg');if(!e)return;const v=String(S.fs||1);e.innerHTML=[['0.9','A−'],['1','A'],['1.1','A+'],['1.2','A++']].map(x=>'<button class="'+(x[0]===v?'on':'')+'" onclick="$(\'s-fs\').value=\''+x[0]+'\';S.fs='+x[0]+';applyFs();saveSettings();stFsSeg()">'+x[1]+'</button>').join('')}
 function stStep(d){const e=$('s-chunk');e.value=Math.max(3,Math.min(9,(+e.value||5)+d));saveSettings()}
-function stAcc(){const e=$('s-acc');if(!e)return;const u=typeof ACC!=='undefined'&&ACC.user;e.className='st-accl'+(u?'':' no');e.innerHTML=u?'<span>☁</span><div class="grow"><b>Sincronizado con tu cuenta</b><br><small>'+esc(u.email||'')+' · todo se guarda solo en la nube</small></div><button class="st-btn" onclick="show(\'progress\')">Ver cuenta</button>':'<span>⚠</span><div class="grow"><b>Tus datos solo están en este dispositivo</b><br><small>Crea una cuenta gratis para no perderlos y usarlos en celular y PC.</small></div><button class="st-btn" onclick="show(\'progress\')">Crear cuenta</button>'}
+function stAcc(){const e=$('s-acc');if(!e)return;const u=typeof ACC!=='undefined'&&ACC.user;e.className='st-accl'+(u?'':' no');e.innerHTML=u?'<span>☁</span><div class="grow"><b>Sincronizado con tu cuenta</b><br><small>'+esc(u.email||'')+' · todo se guarda solo en la nube</small></div><button class="st-btn" onclick="window._ptab=\'res\';show(\'progress\');setTimeout(()=>{try{$(\'acct\').scrollIntoView({block:\'start\'})}catch(e){}},300)">Ver cuenta</button>':'<span>⚠</span><div class="grow"><b>Tus datos solo están en este dispositivo</b><br><small>Crea una cuenta gratis para no perderlos y usarlos en celular y PC.</small></div><button class="st-btn" onclick="window._ptab=\'res\';show(\'progress\');setTimeout(()=>{try{$(\'acct\').scrollIntoView({block:\'start\'})}catch(e){}},300)">Crear cuenta</button>'}
 document.addEventListener('change',e=>{const t=e.target;if(t&&t.closest&&t.closest('#v-settings')&&t.type!=='file')saveSettings()});
 function saveSettings(){
   S.apikey=$('s-api').value.trim();S.worker=$('s-worker').value.trim();S.gkey=$('s-gkey').value.trim();S.ttsEng=$('s-eng').value;S.ttsChosen=true;S.voice=$('s-voice').value;S.vrate=+$('s-vrate').value||1;S.ttsModel=$('s-tmodel').value.trim()||'gemini-3.8-flash-tts';S.gvoiceF=$('s-gvf').value;S.gvoiceM=$('s-gvm').value;S.gmodel=$('s-gmodel').value.trim()||'gemini-3.5-flash-lite';
@@ -3673,14 +3674,14 @@ function plAdvice(W){const A=[],c=W.c,p=W.p,by=W.by;
 function plSelDay(k){S.plSel=k;save();renderPlan()}
 function plHomeCard(){const k=dayKey(),au=plAuto(k),us=plTasks(k),all=au.length+us.length,dn=au.filter(x=>x.done).length+us.filter(x=>plIsDone(x,k)).length;
   const nxt=au.find(x=>!x.done)||us.find(x=>!plIsDone(x,k));
-  return '<button class="hm-card" style="display:block;width:100%;text-align:left;margin-top:10px" onclick="show(\'progress\')"><div class="hm-sec in">📅 Tu plan de hoy</div><div class="row" style="margin:0"><b class="grow">'+dn+' de '+all+' hechas'+(dn===all&&all?' 🎉':'')+'</b><span class="msg">Ver plan y estadísticas ›</span></div>'+(nxt?'<div class="msg" style="margin-top:4px">Siguiente: '+(nxt.ic?nxt.ic+' ':'')+esc(nxt.t||nxt.txt)+'</div>':'')+'</button>'}
+  return '<button class="hm-card" style="display:block;width:100%;text-align:left;margin-top:10px" onclick="window._ptab=\'plan\';show(\'progress\')"><div class="hm-sec in">📅 Tu plan de hoy</div><div class="row" style="margin:0"><b class="grow">'+dn+' de '+all+' hechas'+(dn===all&&all?' 🎉':'')+'</b><span class="msg">Ver mi plan ›</span></div>'+(nxt?'<div class="msg" style="margin-top:4px">Siguiente: '+(nxt.ic?nxt.ic+' ':'')+esc(nxt.t||nxt.txt)+'</div>':'')+'</button>'}
 function renderPlan(){
   const el=$('plan');if(!el)return;const P=plS(),tk=dayKey(),sel=S.plSel||tk;
   const wd=['dom','lun','mar','mié','jue','vie','sáb'];let strip='';
   for(let i=-2;i<=4;i++){const t=Date.now()+i*864e5,k=dayKey(t),d=new Date(t),n=plTasks(k).length,a=((S.daily[k]||{}).sec>=60||(S.daily[k]||{}).xp>0);
     strip+='<button class="'+(k===sel?'on':'')+'" onclick="plSelDay(\''+k+'\')"><small>'+wd[d.getDay()]+'</small><b>'+d.getDate()+'</b><i>'+(a?'🔥':n?'•':'')+'</i></button>'}
   const au=plAuto(sel),us=plTasks(sel).sort((a,b)=>(a.t||'99').localeCompare(b.t||'99'));
-  let h='<div class="sheet" style="margin-bottom:12px"><div class="al-head"><div class="grow"><h2>📅 Mi plan</h2><p class="msg">Qué hacer cada día para avanzar, tus tareas con hora y avisos para no olvidarlas.</p></div></div><div class="row seg plstrip">'+strip+'</div>';
+  let h='<div class="sheet" style="margin-bottom:12px"><div class="al-head"><div class="grow"><h2>📅 Mi plan</h2><p class="msg">Qué hacer cada día, tus tareas con hora y avisos.</p></div></div><div class="row seg plstrip">'+strip+'</div>';
   h+='<div class="sh" style="margin-top:10px">'+new Date(sel+'T12:00:00').toLocaleDateString('es',{weekday:'long',day:'numeric',month:'long'})+(sel===tk?' · hoy':'')+'</div><div class="msg" style="margin-bottom:4px">Recomendado para este día</div>';
   h+=au.map(x=>'<div class="row" style="margin:4px 0"><button class="'+(x.done?'on':'')+'" onclick="plAutoDone(\''+sel+'\',\''+x.id+'\')" title="Marcar como hecho">'+(x.done?'✔':'○')+'</button><span class="grow">'+x.ic+' '+esc(x.t)+'</span>'+(sel===tk?'<button onclick="'+x.go+'">Ir ›</button>':'')+'</div>').join('');
   h+='<div class="msg" style="margin:10px 0 4px">Mis tareas</div>'+(us.length?us.map(x=>'<div class="row" style="margin:4px 0"><button class="'+(plIsDone(x,sel)?'on':'')+'" onclick="plToggle(\''+x.id+'\',\''+sel+'\')">'+(plIsDone(x,sel)?'✔':'○')+'</button><span class="grow">'+(x.t?'<b>'+x.t+'</b> · ':'')+esc(x.txt)+(x.rep?' <small class="msg">(cada semana)</small>':'')+'</span><button onclick="plDel(\''+x.id+'\')" title="Borrar">🗑</button></div>').join(''):'<p class="msg">Nada programado. Agrega una abajo.</p>');
@@ -3690,6 +3691,7 @@ function renderPlan(){
   h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🔔 Recordatorios</div><div class="row"><label class="msg" style="display:flex;align-items:center;gap:8px"><span class="sw"><input type="checkbox" id="pl-rem" '+(P.rem.on?'checked':'')+' onchange="plRem()"><i></i></span> Aviso diario a las</label><input id="pl-rt" type="time" value="'+P.rem.time+'" onchange="plRem()"></div>'
    +'<p class="msg" style="margin-top:6px">'+(nSup?(perm==='granted'?'✔ Avisos del navegador activados (funcionan mientras la app esté abierta o instalada).':perm==='denied'?'Bloqueaste los avisos en el navegador; actívalos en los ajustes del sitio.':'<button onclick="plPerm()">Activar avisos del navegador</button>'):'Tu navegador no admite avisos.')+'</p>'
    +'<p class="msg">Para que te avisen aunque la app esté cerrada, añade el recordatorio a tu calendario del teléfono: <button onclick="plIcs()">📲 Descargar recordatorio diario (.ics)</button></p></div>';
+  el.innerHTML=h;h='';
   // semana
   const W=plWeekStats(),dif=(a,b)=>b>0?(a>=b?'▲ ':'▼ ')+Math.abs(Math.round((a-b)/b*100))+'% vs semana pasada':'';
   const tile=(v,k,sub)=>'<div class="sheet"><div class="v">'+v+'</div><div class="k">'+k+'</div>'+(sub?'<div class="msg">'+sub+'</div>':'')+'</div>';
@@ -3697,7 +3699,7 @@ function renderPlan(){
   const keys=['reading','writing','learn','vocab','study','search'],mx=Math.max(1,...keys.map(k=>W.by[k]||0));
   h+='<div class="sh" style="margin-top:8px">Actividades por habilidad</div>'+['reading','writing','learn','vocab','study'].map(k=>{const v=(W.by[k]||0)+(k==='study'?(W.by.search||0):0);return '<div class="hrow"><span>'+PL_SKN[k]+'</span><div class="tr2"><i style="width:'+Math.round(v/Math.max(mx,W.by.search?mx+W.by.search:mx)*100)+'%"></i></div><b>'+v+'</b></div>'}).join('');
   h+='<div class="sh" style="margin-top:10px">Qué hacer para avanzar</div>'+plAdvice(W).map(x=>'<p class="msg" style="margin:4px 0">'+x+'</p>').join('')+'</div>';
-  el.innerHTML=h;
+  const wk=$('pwk');if(wk)wk.innerHTML=h;
 }
 function plRem(){const P=plS();P.rem.on=$('pl-rem').checked;P.rem.time=$('pl-rt').value||'20:00';save();if(P.rem.on)plPerm(true);toast(P.rem.on?'🔔 Aviso diario a las '+P.rem.time:'Aviso desactivado')}
 async function plPerm(silent){try{if(!('Notification' in window))return;if(Notification.permission==='default')await Notification.requestPermission();if(!silent)renderPlan()}catch(e){}}
@@ -3712,7 +3714,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v45.32: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v45.33: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs','hub','test'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -4480,15 +4482,12 @@ function renderHome(){
   try{h+=plHomeCard()}catch(e){}
   // práctica
   let cl='A1',cp={u:0};try{cl=cLv();cp=cProg(cl)}catch(e){}
-  const T=[['head','#38bdf8','Videos','Música, series, charlas',"show('search')",''],['mic','#22d3ee','Listening IA','Audio + preguntas '+lv,"show('listening')",''],['book','#34d399','Reading','Lectura estilo examen',"show('reading');rdView('main')",''],['pen','#f472b6','Writing','Corrección con rúbrica',"show('writing')",''],['cap','#a78bfa','Aprender','Gramática y curso '+cl+' · U'+Math.min(12,cp.u+1),"show('learn')",''],['cards','#fbbf24','Repasar','Tarjetas pendientes',"show('vocab');setVtab('review')",due],['game','#fb923c','Juegos','Con tus palabras',"show('vocab');setVtab('games')",tod]];
+  const T=[['head','#38bdf8','Videos','Música, series, charlas',"show('search')",''],['mic','#22d3ee','Listening IA','Audio + preguntas '+lv,"show('listening')",''],['book','#34d399','Reading','Lectura estilo examen',"show('reading');rdView('main')",''],['pen','#f472b6','Writing','Corrección con rúbrica',"show('writing')",''],(TL()==='en'?['cap','#a78bfa','Test de nivel',(S.placement&&S.placement.sk&&Object.keys(S.placement.sk).length?'Ver tu resultado':'Descubre tu nivel'),"show('test')",'']:['cap','#a78bfa','Curso','Gramática '+cl+' · U'+Math.min(12,cp.u+1),"show('learn')",'']),['cards','#fbbf24','Repasar','Tarjetas pendientes',"show('vocab');setVtab('review')",due],['game','#fb923c','Juegos','Con tus palabras',"show('vocab');setVtab('games')",tod]];
   h+='<div class="hm-sec">Practica</div><div class="hm-grid">'+T.map(t=>'<button class="hm-tile" style="--c:'+t[1]+'" onclick="'+t[4]+'"><span class="hm-ti">'+ic(t[0],22)+'</span><b>'+t[2]+'</b><small>'+esc(t[3])+'</small>'+(t[5]?'<span class="qcnt">'+t[5]+'</span>':'')+'</button>').join('')+'</div>';
   // continuar + semana
   const rs=lv0&&S.resume[lv0.id];
-  h+='<div class="hm-two"><div class="hm-card"><div class="hm-sec in">Continuar</div>'+(lv0?'<div class="cont" onclick="openYT(S.lastVid)"><img src="'+esc(lv0.thumb||'')+'" alt=""><div class="grow"><b>'+esc(lv0.title||'Video')+'</b><div class="msg">'+esc(lv0.ch||'')+(rs?' · te quedaste en '+fmt(rs.t)+(rs.d?' de '+fmt(rs.d):''):'')+'</div>'+(rs&&rs.d?'<div class="rbar" style="position:static;margin-top:6px"><i style="width:'+Math.round(rs.t/rs.d*100)+'%"></i></div>':'')+'</div><span class="pl">▶</span></div>':'<p class="msg">Aún no has visto ningún video. Busca uno que te guste para empezar.</p>')+'</div>';
+  h+='<div class="hm-two">'+(lv0?'<div class="hm-card"><div class="hm-sec in">Continuar</div>'+'<div class="cont" onclick="openYT(S.lastVid)"><img src="'+esc(lv0.thumb||'')+'" alt=""><div class="grow"><b>'+esc(lv0.title||'Video')+'</b><div class="msg">'+esc(lv0.ch||'')+(rs?' · te quedaste en '+fmt(rs.t)+(rs.d?' de '+fmt(rs.d):''):'')+'</div>'+(rs&&rs.d?'<div class="rbar" style="position:static;margin-top:6px"><i style="width:'+Math.round(rs.t/rs.d*100)+'%"></i></div>':'')+'</div><span class="pl">▶</span></div></div>':'');
   h+='<div class="hm-card"><div class="hm-sec in">Esta semana</div><div class="week">'+days.map(x=>'<div class="wkd'+(x.on?' on':'')+(x.today?' today':'')+'"><i>'+(x.on?'🔥':'')+'</i>'+wd[x.d.getDay()]+'</div>').join('')+'</div></div></div>';
-  // nivel MCER
-  h+='<div class="hm-card"><div class="hm-sec in">Tu nivel MCER <span class="msg">· toca un nivel para cambiarlo en toda la app</span></div><div class="path">'+LEVELS.map((l,i)=>(i?'<span class="link'+(i<=li?' done':'')+'"></span>':'')+'<button class="node'+(i<li?' done':i===li?' cur':'')+'" onclick="setLevel(\''+l+'\');renderHome();toast(\'Nivel '+l+' · '+LVINFO[l][0]+'\')">'+l+'</button>').join('')+'</div>';
-  h+='<div class="lvdesc"><b>'+lv+' · '+LVINFO[lv][0]+'</b> — '+LVINFO[lv][1]+'<div class="qchips" style="margin-top:10px">'+tlLVQ(lv).map(q=>'<button class="qchip" data-q="'+esc(q)+'">🔎 '+esc(q)+'</button>').join('')+'</div></div></div>';
   h+='</div>';
   el.innerHTML=h;
   requestAnimationFrame(()=>requestAnimationFrame(()=>{const c=el.querySelector('.rfg');if(c)c.style.strokeDashoffset=c.dataset.off}));
@@ -5148,16 +5147,25 @@ function renderProfile(){
   renderAcct();const el=$('pf');if(!el)return;
   const tsec=Object.values(S.daily||{}).reduce((a,d)=>a+(d.sec||0),0),plays=Object.values(S.gstats).reduce((a,x)=>a+x.n,0);
   const acc=(()=>{const o=Object.values(S.gstats).reduce((a,x)=>[a[0]+(x.ok||0),a[1]+(x.tot||0)],[0,0]);return o[1]?Math.round(o[0]/o[1]*100):null})();
-  let h='<div class="phead"><button class="pav" onclick="S.pav=AVS[(AVS.indexOf(S.pav)+1)%AVS.length];save();renderProfile()" title="Cambiar avatar">'+esc(S.pav||'🦊')+'</button><div class="grow"><input id="pf-name" class="pname" placeholder="Tu nombre" value="'+esc(S.pname||'')+'" oninput="S.pname=this.value;save()"><div class="msg">Nivel de la app: '+lvSelect('pf-lv',S.level,false,'onchange="setLevel(this.value);renderProfile()"')+' <span class="kbd">· se usa en juegos, curso, Reading, Listening y Writing</span></div></div></div>';
+  const voc=Object.values(S.vocab),learned=voc.filter(v=>(v.box||0)>=3).length,td=S.daily[dayKey()]||{};
+  let h='<div class="phead"><button class="pav" onclick="S.pav=AVS[(AVS.indexOf(S.pav)+1)%AVS.length];save();renderProfile()" title="Cambiar avatar">'+esc(S.pav||'🦊')+'</button><div class="grow"><input id="pf-name" class="pname" placeholder="Tu nombre" value="'+esc(S.pname||'')+'" oninput="S.pname=this.value;save()"><div class="msg">Nivel: '+lvSelect('pf-lv',S.level,false,'onchange="setLevel(this.value);renderProfile()"')+'</div></div></div>';
   const tile=(v,k)=>'<div class="sheet"><div class="v">'+v+'</div><div class="k">'+k+'</div></div>';
-  h+='<div class="pgt">'+tile('⚡ '+S.stats.xp,'XP total')+tile('🔥 '+S.stats.streak,'días de racha')+tile(Math.round(tsec/60)+' min','practicados en total')+tile(Object.keys(S.vocab).length,'palabras guardadas')+tile(plays,'partidas jugadas')+tile(acc==null?'—':acc+'%','precisión en juegos')+'</div>';
-  h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🎮 Estadísticas por juego</div><div class="pgames">'+GAMES.map(g=>{const st=S.gstats[g.id];return'<div class="pgm'+(st?'':' off')+'"><span class="gi2">'+g.ic+'</span><b>'+g.n+'</b><div class="kbd">'+(st?st.n+' partida'+(st.n>1?'s':'')+' · mejor '+st.best+(g.id==='rush'?' pts':'%')+' · media '+Math.round(st.sum/st.n)+'%<br>última: '+new Date(st.last).toLocaleDateString():'Sin jugar todavía')+'</div>'+(st?'<div class="bar2"><i style="width:'+Math.round(st.sum/st.n)+'%"></i></div>':'')+'</div>'}).join('')+'</div></div>';
-  h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🎓 Curso por nivel</div>'+LEVELS.map(l=>{const d=(S.course.done||{})[l]||{},n=Object.keys(d).length,stars=Object.values(d).reduce((a,x)=>a+x,0);return'<div class="hrow" style="grid-template-columns:60px 1fr 120px"><span>'+lvTag(l)+'</span><div class="tr2"><i style="width:'+Math.round(n/SYL[l].length*100)+'%"></i></div><b>'+n+'/'+SYL[l].length+' · '+stars+'★</b></div>'}).join('')+'</div>';
+  h+='<div class="pgt">'+tile('🔥 '+S.stats.streak,'días de racha')+tile('⚡ '+S.stats.xp,'XP total')+tile(Math.round((td.sec||0)/60)+' min','hoy')+tile(Math.round(tsec/60)+' min','en total')+tile(voc.length,'palabras guardadas')+tile(learned,'palabras dominadas')+'</div>';
+  el.innerHTML=h;
+  // test + curso
+  let c='';
+  if(TL()==='en'){const r=(S.placement&&S.placement.sk)||{},ks=Object.keys(r);c+='<div class="sheet" style="margin-bottom:12px"><div class="row"><div class="grow"><div class="sh">🎯 Test de nivel</div><div class="msg">'+(ks.length?ks.map(k=>(PT_SK[k]||k)+': <b>'+r[k].lv+'</b>').join(' · '):'Aún no lo hiciste.')+'</div></div><button class="on" onclick="show(\'test\')">'+(ks.length?'Ver':'Hacer test')+'</button></div></div>'}
+  c+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🎓 Curso por nivel</div>'+LEVELS.map(l=>{const d=(S.course.done||{})[l]||{},n=Object.keys(d).length,stars=Object.values(d).reduce((a,x)=>a+x,0);return'<div class="hrow" style="grid-template-columns:60px 1fr 120px"><span>'+lvTag(l)+'</span><div class="tr2"><i style="width:'+Math.round(n/SYL[l].length*100)+'%"></i></div><b>'+n+'/'+SYL[l].length+' · '+stars+'★</b></div>'}).join('')+'</div>';
+  const pc=$('pcur');if(pc)pc.innerHTML=c;
+  // juegos
+  const played=GAMES.filter(g=>S.gstats[g.id]),un=GAMES.filter(g=>!S.gstats[g.id]);
+  h='<div class="pgt">'+tile(plays,'partidas jugadas')+tile(acc==null?'—':acc+'%','precisión')+tile(played.length+'/'+GAMES.length,'juegos probados')+'</div>';
+  h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🎮 Tus juegos</div>'+(played.length?'<div class="pgames">'+played.map(g=>{const st=S.gstats[g.id];return'<div class="pgm"><span class="gi2">'+g.ic+'</span><b>'+g.n+'</b><div class="kbd">'+st.n+' partida'+(st.n>1?'s':'')+' · mejor '+st.best+(g.id==='rush'?' pts':'%')+' · media '+Math.round(st.sum/st.n)+'%<br>última: '+new Date(st.last).toLocaleDateString()+'</div><div class="bar2"><i style="width:'+Math.round(st.sum/st.n)+'%"></i></div></div>'}).join('')+'</div>':'<p class="msg">Aún no has jugado.</p>')+(un.length?'<p class="msg" style="margin-top:8px">Sin probar: '+un.map(g=>g.ic+' '+esc(g.n)).join(' · ')+'</p>':'')+'<div class="row" style="margin-top:8px"><button class="on" onclick="show(\'vocab\');setVtab(\'games\')">🎮 Ir a jugar</button></div></div>';
   const GN=Object.fromEntries(GAMES.map(g=>[g.id,g]));
   h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🕘 Historial de partidas</div>'+(S.ghist.length?S.ghist.slice(0,25).map(r=>{const g=GN[r.id]||{ic:'🎮',n:r.id},er=(r.log||[]).filter(x=>!x.ok);return'<details class="vi"><summary>'+g.ic+' <b>'+esc(g.n)+'</b> <span class="badge">'+(r.id==='rush'?r.ok+' pts':r.pct+'%')+'</span> <span class="kbd">'+new Date(r.ts).toLocaleString()+' · '+r.ok+'/'+r.tot+(er.length?' · '+er.length+' errores':'')+'</span></summary>'+((r.log||[]).length?(r.log.map(x=>'<div class="rrow '+(x.ok?'ok':'no')+'"><span>'+(x.ok?'✔':'✘')+'</span><div class="grow"><b>'+esc(x.w)+'</b> <small>'+esc(x.es)+'</small>'+(x.ok?'':'<div class="kbd">Tu respuesta: <s>'+esc(x.y||'—')+'</s> · Correcta: <b>'+esc(x.c||x.w)+'</b></div>')+'</div></div>').join('')):'<p class="msg">Sin detalle.</p>')+'</details>'}).join(''):'<p class="msg">Aún no juegas. Ve a 📚 Vocabulario → 🎮 Juegos.</p>')+'</div>';
-  h+='<div class="sh" style="margin:6px 0 10px">📈 Tu progreso</div>';
-  el.innerHTML=h;
+  const gm=$('pgm');if(gm)gm.innerHTML=h;
 }
+function pTab(t){window._ptab=t;const T=[['res','👤','Resumen'],['plan','📅','Plan'],['st','📊','Estadísticas'],['gm','🎮','Juegos']];const n=$('pnav');if(n)n.innerHTML=T.map(x=>'<button class="'+(x[0]===t?'on':'')+'" style="padding:8px 2px;font-size:.82rem;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px" onclick="pTab(\''+x[0]+'\')"><span>'+x[1]+'</span><span>'+x[2]+'</span></button>').join('');T.forEach(x=>{const e=$('ptab-'+x[0]);if(e)e.classList.toggle('hide',x[0]!==t)})}
 
 /* ===================== 35. CELEBRACIONES (confeti, XP, sonidos) ===================== */
 function sfx(k){
@@ -5366,8 +5374,8 @@ function renderProgress(){
   const pctOf=x=>Math.round(x.ok/(x.n||5)*100),avg=a=>a.length?Math.round(a.reduce((s,x)=>s+x,0)/a.length):null;
   const tile=(v,k)=>'<div class="sheet"><div class="v">'+v+'</div><div class="k">'+k+'</div></div>';
   const wd=['D','L','M','X','J','V','S'];
-  let h='<div class="pgt">'+tile('🔥 '+S.stats.streak,'días de racha')+tile(today.min+' min','practicado hoy')+tile(week+' min','últimos 7 días')+tile('⭐ '+S.stats.xp,'XP total')+tile(voc.length,'palabras guardadas')+tile(learned,'palabras dominadas (repaso ≥3)')+tile(S.phrases.length,'frases guardadas')+'</div>';
-  h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">Minutos de práctica · últimos 14 días</div><div class="bars">'+days.map(x=>{const hh=Math.round(x.min/mx*100);return'<div class="bc" title="'+x.d.toLocaleDateString()+': '+x.min+' min · '+x.xp+' XP">'+((x.min===mx&&x.min>0)||x===today?'<span class="bv" style="bottom:calc('+hh+'% + 2px)">'+x.min+'</span>':'')+'<div class="b" style="height:'+hh+'%"></div></div>'}).join('')+'</div><div class="bx">'+days.map(x=>'<span>'+wd[x.d.getDay()]+'</span>').join('')+'</div><p class="msg">Se cuenta el tiempo con audio o video en reproducción (Listening, Examen y lectura en voz alta).</p></div>';
+  let h='';
+  h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">⏱ Minutos de práctica · últimos 14 días <span class="msg">('+week+' min en 7 días)</span></div><div class="bars">'+days.map(x=>{const hh=Math.round(x.min/mx*100);return'<div class="bc" title="'+x.d.toLocaleDateString()+': '+x.min+' min · '+x.xp+' XP">'+((x.min===mx&&x.min>0)||x===today?'<span class="bv" style="bottom:calc('+hh+'% + 2px)">'+x.min+'</span>':'')+'<div class="b" style="height:'+hh+'%"></div></div>'}).join('')+'</div><div class="bx">'+days.map(x=>'<span>'+wd[x.d.getDay()]+'</span>').join('')+'</div><p class="msg">Se cuenta el tiempo con audio o video en reproducción (Listening, Examen y lectura en voz alta).</p></div>';
   h+='<div class="sheets"><div class="sheet"><div class="sh">Vocabulario por nivel</div>'+LEVELS.map(l=>'<div class="hrow"><span>'+lvTag(l)+'</span><div class="tr2"><i style="width:'+Math.round(byLv[l]/lvMax*100)+'%"></i></div><b>'+byLv[l]+'</b></div>').join('')+(nolv?'<p class="msg">'+nolv+' sin nivel (clasifícalas en 📚 Palabras).</p>':'')+'</div>';
   const sc=(title,arr,fmtv,unit)=>'<div class="hrow" style="grid-template-columns:110px 1fr 70px"><span>'+title+'</span><div class="msg">'+(arr.length?arr.map(fmtv).join(' · '):'sin datos aún')+'</div><b>'+(arr.length?avg(arr.map(x=>unit(x)))+(title==='Writing'?'/20':'%'):'—')+'</b></div>';
   h+='<div class="sheet"><div class="sh">Últimas notas (promedio a la derecha)</div>'+sc('Writing',wr,x=>x.total,x=>x.total)+sc('Reading',rd,x=>pctOf(x)+'%',pctOf)+sc('Listening',ls,x=>pctOf(x)+'%',pctOf)+(S.wrhist.length?'<p class="msg">Tus errores más repetidos en Writing están en ✍ Writing → 📜 Historial.</p>':'')+'</div></div>';
@@ -9706,7 +9714,7 @@ async function stSaveAll(btn){if(btn){btn.disabled=true;btn.textContent='Guardan
   try{await persistNow(true)}catch(e){}let cloud=false;try{if(typeof ACC!=='undefined'&&ACC.user&&typeof syncPush==='function'){await syncPush();cloud=true}}catch(e){}
   if(btn){btn.disabled=false;btn.textContent='✓ Guardado';setTimeout(()=>{btn.textContent='💾 Guardar cambios'},1800)}
   toast(cloud?'✓ Cambios guardados en este dispositivo y en tu cuenta':'✓ Cambios guardados en este dispositivo');try{sfx('ok')}catch(e){}}
-(function(){const w=document.querySelector('#v-settings .setwrap');if(!w||$('st-savebar'))return;const d=document.createElement('div');d.id='st-savebar';d.innerHTML='<span class="msg grow">Todo se guarda solo, pero puedes confirmarlo aquí.</span><button class="og-cta" onclick="stSaveAll(this)">💾 Guardar cambios</button>';w.appendChild(d)})();
+(function(){return;const w=document.querySelector('#v-settings .setwrap');if(!w||$('st-savebar'))return;const d=document.createElement('div');d.id='st-savebar';d.innerHTML='<span class="msg grow">Todo se guarda solo, pero puedes confirmarlo aquí.</span><button class="og-cta" onclick="stSaveAll(this)">💾 Guardar cambios</button>';w.appendChild(d)})();
 
 /* ---------- español como idioma de estudio ---------- */
 {const _sw=tlSwitch;tlSwitch=function(code,quiet){_sw(code,quiet);if(code==='es'&&NAT()==='es')setTimeout(()=>toast('ℹ️ Para estudiar español, elige en Ajustes → “Idioma de las traducciones” tu idioma nativo (por ejemplo, English o Português).'),900)}}
@@ -9757,7 +9765,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='46g';
+const LIBCV='46h';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -9843,7 +9851,7 @@ const TUT={home:[['#q','Busca lo que quieras','Escribe una canción, serie o tem
  writing:[['#w-types','Tipo de texto','Ensayo, email, reseña o historia.'],['#w-words','Tus palabras','Elige palabras de tu vocabulario para practicarlas al escribir.'],['#w-guide','La tarea','Crea una consigna tipo examen con guía párrafo por párrafo.'],['#w-text','Escribe aquí','Pulsa Revisar al terminar: verás tus errores marcados y tu nota.']],
  learn:[['.lx-area','Gramática y vocabulario','Dos caminos: clases de gramática o unidades de vocabulario. Puedes alternarlos.'],['.lx-tabs','Tus pestañas','Hoy: tu clase del día. Niveles: todas las clases y el examen de cada nivel. Repaso y Progreso.'],['#learn','Tu clase de hoy','Cada clase tiene pizarra, práctica, prueba y casos reales. Si sales, se guarda donde te quedaste.']],
  vocab:[['#vhead','Tus palabras','Cuántas palabras y frases llevas y cuántas toca repasar hoy.'],['#vtabs','Repasa y juega','Palabras, frases, repaso espaciado, juegos y tutor.']],
- settings:[['#s-theme','Tema','Cambia entre oscuro y claro.'],['#s-tl','Idioma que estudias','Cambia de idioma sin perder nada.'],['#st-savebar','Guardar','Todo se guarda solo; aquí puedes confirmarlo.']]};
+ settings:[['#s-theme','Tema','Cambia entre oscuro y claro.'],['#s-tl','Idioma que estudias','Cambia de idioma sin perder nada.']]};
 let TUTS=null;
 function tutVis(e){if(!e)return false;const r=e.getBoundingClientRect();return r.width>8&&r.height>8&&getComputedStyle(e).visibility!=='hidden'}
 function tutStart(v,force){const st=(TUT[v]||[]).filter(s=>tutVis(document.querySelector(s[0])));S.tut=S.tut||{};if(!st.length||(!force&&S.tut[v]))return;if(document.body.classList.contains('obopen')||$('splash'))return;S.tut[v]=1;save();TUTS={v,st,i:0};tutDraw()}
@@ -9856,7 +9864,7 @@ function tutEnd(){TUTS=null;tutDraw()}
 function tutReset(){S.tut={};save();toast('🎓 Los tutoriales volverán a aparecer al entrar en cada pestaña');const cur=document.querySelector('main section:not(.hide)');if(cur)setTimeout(()=>tutStart(cur.id.replace('v-',''),true),400)}
 {const _sh=show;show=function(v,...a){const r=_sh(v,...a);if(TUTS)tutEnd();const k=v==='files'?'listening':v;setTimeout(()=>{const cur=document.querySelector('main section:not(.hide)');if(cur&&(cur.id==='v-'+k||k==='listening'))tutStart(k)},900);return r}}
 addEventListener('resize',()=>{if(TUTS)tutDraw()});
-(function(){const sb=$('st-savebar');if(sb&&!$('st-tutbtn')){const b=document.createElement('button');b.id='st-tutbtn';b.textContent='🎓 Ver tutoriales otra vez';b.onclick=tutReset;sb.insertBefore(b,sb.querySelector('.og-cta'))}})();
+(function(){return;const sb=$('st-savebar');if(sb&&!$('st-tutbtn')){const b=document.createElement('button');b.id='st-tutbtn';b.textContent='🎓 Ver tutoriales otra vez';b.onclick=tutReset;sb.insertBefore(b,sb.querySelector('.og-cta'))}})();
 
 vwApply();tlApplyGram();setTimeout(()=>{libLoad(TL()).catch(()=>{})},300);
 {const _sw2=tlSwitch;tlSwitch=function(code,quiet){_sw2(code,quiet);setTimeout(()=>{libLoad(code).catch(()=>{});libRender()},300)}}
