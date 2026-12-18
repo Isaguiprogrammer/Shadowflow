@@ -15,7 +15,7 @@ for lang in ['en','de','fr','pt','zh','ja']:
             except ModuleNotFoundError: pass
         if os.path.exists(os.path.join(os.path.dirname(__file__),'real_%s.json'%lang)):
             m.TEXTS=m.TEXTS+json.load(open(os.path.join(os.path.dirname(__file__),'real_%s.json'%lang),encoding='utf8')).get(lv,[])
-        if lang in('en','fr'):
+        if lang in('en','fr','pt'):
             import lp_autoq as A
             for i,t in enumerate(m.TEXTS):
                 sd=lang+lv+str(i)
