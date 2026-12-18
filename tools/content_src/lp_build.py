@@ -13,6 +13,8 @@ for lang in ['en','de','fr','pt','zh','ja']:
                     if l2==lv:
                         m.TEXTS[i2]['segs'][pos:pos]=[[a,b] for a,b in add]
             except ModuleNotFoundError: pass
+        if lang=='en' and os.path.exists(os.path.join(os.path.dirname(__file__),'real_en.json')):
+            m.TEXTS=m.TEXTS+json.load(open(os.path.join(os.path.dirname(__file__),'real_en.json'),encoding='utf8')).get(lv,[])
         for i,t in enumerate(m.TEXTS): t['id']='%s_%s_%d'%(lang,lv,i)
         out[lv]=m.TEXTS
     if out:
