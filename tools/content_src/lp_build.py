@@ -5,6 +5,14 @@ for lang in ['en','de','fr','pt','zh','ja']:
     for lv in ['A1','A2','B1','B2','C1','C2']:
         try: m=importlib.import_module('lp_%s_%s'%(lang,lv.lower()))
         except ModuleNotFoundError: continue
+        if lang=='en':
+            m.TEXTS=m.TEXTS[:5]
+            try:
+                import lp_en_ext
+                for (l2,i2),(pos,add) in lp_en_ext.EXT.items():
+                    if l2==lv:
+                        m.TEXTS[i2]['segs'][pos:pos]=[[a,b] for a,b in add]
+            except ModuleNotFoundError: pass
         for i,t in enumerate(m.TEXTS): t['id']='%s_%s_%d'%(lang,lv,i)
         out[lv]=m.TEXTS
     if out:
