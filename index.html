@@ -1178,7 +1178,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v45.30: onda y sombra */
+/* intro v45.31: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1467,7 +1467,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.30</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.31</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1475,6 +1475,7 @@ body.lwbody{overflow:hidden}
     <button class="tab" data-v="writing"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19.5 8.5a2.1 2.1 0 0 0-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg></span><span class="nvl">Writing</span></button>
     <button class="tab" data-v="learn"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5 12 4.5l10 5-10 5z"/><path d="M6 11.6V16c3.5 2.6 8.5 2.6 12 0v-4.4"/><path d="M22 9.5v5"/></svg></span><span class="nvl">Aprender</span></button>
     <button class="tab" data-v="vocab"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="13" height="14" rx="2.5"/><path d="M8 3.5h10.5A2.5 2.5 0 0 1 21 6v11"/></svg></span><span class="nvl"><span class="dl">Vocabulario</span><span class="ml">Vocab</span></span></button>
+    <button class="tab" data-v="test"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17.5" rx="2.5"/><path d="M9 3.5V6h6V3.5"/><path d="m9 13 2 2 4-4.5"/></svg></span><span class="nvl"><span class="dl">Test</span><span class="ml">Test</span></span></button>
   </nav>
   <div class="nav-aux">
     <button id="tlbtn" onclick="tlPicker()" title="Idioma que estudias">🇬🇧</button><select id="h-level" class="lvsel hlv" onchange="setLevel(this.value);if(!$('v-home').classList.contains('hide'))renderHome()" title="Tu nivel (se aplica a toda la app)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
@@ -1590,7 +1591,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v45.30</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v45.31</span></div>
  </div>
 </section>
 
@@ -1745,6 +1746,7 @@ body.lwbody{overflow:hidden}
 <section id="v-learn" class="hide"><div id="lnav"></div><div id="learn"></div></section>
 
 <section id="v-progress" class="hide"><div id="plan"></div><div id="acct"></div><div id="pf"></div><div id="pg"></div></section>
+<section id="v-pt" class="hide"><div id="ptv"></div></section>
 
 <section id="v-files" class="hide"><div class="vbar"></div><div id="files" class="hide"></div><div id="exl-files" class="hide"></div><button id="exs-files" class="hide"></button></section>
 <section id="v-vhist" class="hide"><div class="vbar"></div><div id="vhist"></div></section>
@@ -2013,8 +2015,8 @@ function cefrOf(w){w=String(w||'').toLowerCase().replace(/[’‘]/g,"'").trim()
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(b.dataset.v));
 function show(v){if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
   if(v==='study'&&!cur)v='search';
-  const sec=v==='listening'?'reading':v,grp={search:'study',files:'study',vhist:'study',listening:'study'}[v]||v;
-  ['home','search','study','reading','writing','learn','progress','favs','vocab','settings','files','vhist'].forEach(x=>$('v-'+x).classList.toggle('hide',x!==sec));
+  const sec=v==='listening'?'reading':v==='test'?'pt':v,grp={search:'study',files:'study',vhist:'study',listening:'study'}[v]||v;
+  ['home','search','study','reading','writing','learn','progress','favs','vocab','settings','files','vhist','pt'].forEach(x=>$('v-'+x).classList.toggle('hide',x!==sec));
   document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v===grp));
   if(grp==='study')renderVbar(v);
   if(v==='files')renderFiles();
@@ -2025,6 +2027,7 @@ function show(v){if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}r
   if(sec==='reading'){renderReading();exSub(v==='listening'?'listen':'read');if(v==='reading')rdView(S.rdview||'main')}
   if(v==='progress'){renderProfile();renderProgress()}
   if(v==='home')renderHome();
+  if(v==='test')renderTestTab();else if(typeof PT!=='undefined'&&PT.au){try{PT.au.pause()}catch(e){}}
   if(v==='learn')renderLearn();
   if(v!=='learn'&&v!=='vocab')gStopAudio();
   if(v==='search'){renderSChips();$('s-dur').value=S.sdur||'all'}
@@ -3709,7 +3712,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v45.30: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v45.31: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -5142,11 +5145,10 @@ function obSkip(){if(S.onb&&S.onb.self&&!S.onb.placed&&OBK!=='hi')try{setLevel(S
 /* ===================== 40. PERFIL ===================== */
 const AVS=['🦊','🐼','🦁','🐯','🐸','🐙','🦄','🐧','🦉','🐨','🚀','🎧'];
 function renderProfile(){
-  renderAcct();const el=$('pf');if(!el)return;if(typeof PT!=='undefined'&&PT.on){ptRender();return}
+  renderAcct();const el=$('pf');if(!el)return;
   const tsec=Object.values(S.daily||{}).reduce((a,d)=>a+(d.sec||0),0),plays=Object.values(S.gstats).reduce((a,x)=>a+x.n,0);
   const acc=(()=>{const o=Object.values(S.gstats).reduce((a,x)=>[a[0]+(x.ok||0),a[1]+(x.tot||0)],[0,0]);return o[1]?Math.round(o[0]/o[1]*100):null})();
   let h='<div class="phead"><button class="pav" onclick="S.pav=AVS[(AVS.indexOf(S.pav)+1)%AVS.length];save();renderProfile()" title="Cambiar avatar">'+esc(S.pav||'🦊')+'</button><div class="grow"><input id="pf-name" class="pname" placeholder="Tu nombre" value="'+esc(S.pname||'')+'" oninput="S.pname=this.value;save()"><div class="msg">Nivel de la app: '+lvSelect('pf-lv',S.level,false,'onchange="setLevel(this.value);renderProfile()"')+' <span class="kbd">· se usa en juegos, curso, Reading, Listening y Writing</span></div></div></div>';
-  if(TL()==='en')h+=ptCard();
   const tile=(v,k)=>'<div class="sheet"><div class="v">'+v+'</div><div class="k">'+k+'</div></div>';
   h+='<div class="pgt">'+tile('⚡ '+S.stats.xp,'XP total')+tile('🔥 '+S.stats.streak,'días de racha')+tile(Math.round(tsec/60)+' min','practicados en total')+tile(Object.keys(S.vocab).length,'palabras guardadas')+tile(plays,'partidas jugadas')+tile(acc==null?'—':acc+'%','precisión en juegos')+'</div>';
   h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🎮 Estadísticas por juego</div><div class="pgames">'+GAMES.map(g=>{const st=S.gstats[g.id];return'<div class="pgm'+(st?'':' off')+'"><span class="gi2">'+g.ic+'</span><b>'+g.n+'</b><div class="kbd">'+(st?st.n+' partida'+(st.n>1?'s':'')+' · mejor '+st.best+(g.id==='rush'?' pts':'%')+' · media '+Math.round(st.sum/st.n)+'%<br>última: '+new Date(st.last).toLocaleDateString():'Sin jugar todavía')+'</div>'+(st?'<div class="bar2"><i style="width:'+Math.round(st.sum/st.n)+'%"></i></div>':'')+'</div>'}).join('')+'</div></div>';
@@ -9755,7 +9757,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='46e';
+const LIBCV='46f';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -12685,12 +12687,14 @@ function ptCard(){
   const r=ptRes(),done=Object.keys(r).length;
   return '<div class="sheet" style="margin-bottom:12px;border:1px solid var(--a)"><div class="sh">🎯 Test de nivel de inglés</div><p class="msg">Mide tu nivel real (A1 → C2) en 4 partes al estilo Cambridge: Reading, Use of English, Listening y Writing. Cada parte vale 25 puntos (total 100). Sin pistas: ves qué estuvo bien o mal solo al final, en «Estadísticas del test». Si no superas un nivel, esa parte se detiene ahí.</p>'+(done?'<div class="row" style="gap:6px;flex-wrap:wrap">'+Object.keys(PT_SK).map(k=>'<span class="badge">'+PT_SK[k].split(' ')[0]+' '+(r[k]?r[k].lv:'—')+'</span>').join('')+'</div>':'')+'<div class="row" style="margin-top:8px"><button class="on" onclick="ptOpen()">'+(done?'🔁 Abrir test':'▶ Empezar test')+'</button>'+(done?'<button onclick="ptOpen(\'res\')">📊 Estadísticas del test</button>':'')+'</div></div>'}
 async function ptOpen(v){if(TL()!=='en'){toast('Este test es solo para inglés. Cambia el idioma de estudio a inglés.');return}const D=await ptLoad();if(!D){toast('No se pudo cargar el test');return}PT.on=true;PT.view=v||'menu';try{lsStop()}catch(e){}ptRender();window.scrollTo&&window.scrollTo(0,0)}
-function ptExit(){PT.on=false;try{if(PT.au){PT.au.pause();PT.au=null}}catch(e){}renderProfile();window.scrollTo&&window.scrollTo(0,0)}
-function ptRender(){const el=$('pf');if(!el)return;try{$('plan').innerHTML='';$('pg').innerHTML='';$('acct').innerHTML=''}catch(e){}
+function ptExit(){try{if(PT.au){PT.au.pause();PT.au=null}}catch(e){}PT.view='menu';show('home')}
+function ptRender(){const el=$('ptv');if(!el)return;
   if(PT.view==='menu')el.innerHTML=ptMenu();else if(PT.view==='prev')el.innerHTML=ptPrev();else if(PT.view==='run')el.innerHTML=ptRun();else if(PT.view==='res')el.innerHTML=ptResults();
   if(PT.view==='run'&&PT.skill==='writing')ptWLive()}
-function ptMenu(){const r=ptRes();let h='<div class="al-head"><div class="grow"><h2>🎯 Test de nivel</h2><p class="msg">Elige una parte. Cada nivel es corto; si no lo superas, esa parte termina y se calcula tu nivel. No hay respuestas hasta el final. Hazlo sin ayuda: el resultado solo sirve si es real.</p></div><button onclick="ptExit()">← Perfil</button></div>';
-  Object.keys(PT_SK).forEach(k=>{h+='<div class="sheet" style="margin-top:10px"><div class="row"><b class="grow">'+PT_SK[k]+'</b>'+(r[k]?'<span class="badge" style="background:var(--a);color:#000">Nivel '+r[k].lv+'</span>':'')+'</div><p class="msg">'+({reading:'Dos textos por nivel, 6 preguntas cada uno (opción múltiple y True / False / Not mentioned). Apruebas con 8/12.',use:'12 preguntas por nivel: elegir la opción, completar con una palabra, formar palabras y reescribir con una palabra clave. Apruebas con 8/12.',listening:'Dos audios por nivel y 12 preguntas. Máximo 2 reproducciones por audio. Apruebas con 8/12.',writing:'Una tarea (A1–A2) o dos (B1–C2), calificadas con rúbrica: Content, Organisation, Vocabulary y Grammar. Apruebas con 7/10 (o 14/20).'})[k]+'</p><div class="row"><button class="on" onclick="ptStart(\''+k+'\')">'+(r[k]?'↺ Repetir':'▶ Empezar')+'</button></div>'+(isOwner()?'<div class="msg" style="margin-top:6px">👁 Vista previa (solo dueño, no guarda): '+PT_LV.map((l,j)=>'<button class="mini" onclick="ptStart(\''+k+'\','+j+')">'+l+'</button>').join(' ')+'</div>':'')+'</div>'});
+async function renderTestTab(){const el=$('ptv');if(!el)return;if(TL()!=='en'){el.innerHTML='<div class="sheet"><div class="sh">🎯 Test de nivel</div><p class="msg">Por ahora el test de nivel es solo para inglés.</p><div class="row"><button class="on" onclick="tlSwitch(\'en\');renderTestTab()">Cambiar a inglés</button></div></div>';return}
+  el.innerHTML='<p class="msg">Cargando…</p>';const D=await ptLoad();if(!D){el.innerHTML='<div class="sheet"><p class="msg">No se pudo cargar el test. Revisa tu conexión.</p></div>';return}PT.on=true;if(!PT.view||(PT.view==='prev'))PT.view='menu';ptRender()}
+function ptMenu(){const r=ptRes();let h='<div class="al-head"><div class="grow"><h2>🎯 Test de nivel</h2><p class="msg">Elige una parte. Cada nivel es corto; si no lo superas, esa parte termina y se calcula tu nivel. No hay respuestas hasta el final. Hazlo sin ayuda: el resultado solo sirve si es real.</p></div><button onclick="ptExit()">← Inicio</button></div>';
+  Object.keys(PT_SK).forEach(k=>{h+='<div class="sheet" style="margin-top:10px"><div class="row"><b class="grow">'+PT_SK[k]+'</b>'+(r[k]?'<span class="badge" style="background:var(--a);color:#000">Nivel '+r[k].lv+'</span>':'')+'</div><p class="msg">'+({reading:'Dos textos por nivel, 6 preguntas cada uno (opción múltiple y True / False / Not mentioned). Apruebas con 8/12.',use:'12 preguntas por nivel: elegir la opción, completar con una palabra, formar palabras y reescribir con una palabra clave. Apruebas con 8/12.',listening:'Dos audios por nivel y 12 preguntas. Máximo 2 reproducciones por audio. Apruebas con 8/12.',writing:'Una tarea (A1–A2) o dos (B1–C2), calificadas con rúbrica: Content, Organisation, Vocabulary y Grammar. Apruebas con 7/10 (o 14/20).'})[k]+'</p><div class="row"><button class="on" onclick="ptStart(\''+k+'\')">'+(r[k]?'↺ Repetir':'▶ Empezar')+'</button></div>'+''+'</div>'});
   if(Object.keys(r).length)h+='<div class="row" style="margin-top:12px"><button class="on" onclick="PT.view=\'res\';ptRender()">📊 Estadísticas del test</button></div>';return h}
 function ptStart(sk,at){PT.skill=sk;PT.li=at||0;PT.blocks={};PT.preview=at!=null;PT.view='run';ptBlock()}
 function ptJump(j){if(!isOwner())return;PT.preview=true;PT.li=j;ptBlock()}
@@ -12702,11 +12706,10 @@ async function ptBlock(){const lv=PT_LV[PT.li],D=PT.D,sk=PT.skill;PT.ans=[];PT.p
   ptRender();window.scrollTo&&window.scrollTo(0,0)}
 function ptInp(i,w){const q=PT.items[i];return '<input type="text" class="ls-in" style="width:'+w+'" autocomplete="off" autocapitalize="off" spellcheck="false" value="'+esc(PT.ans[i]||'')+'" oninput="PT.ans['+i+']=this.value" placeholder="…">'}
 function ptRun(){const lv=PT_LV[PT.li],sk=PT.skill;let h='<div class="al-head"><div class="grow"><h2>'+PT_SK[sk]+'</h2><span class="msg">Nivel '+lv+' · bloque '+(PT.li+1)+' de '+PT_LV.length+' · sin correcciones hasta el final'+(PT.preview?' · 👁 vista previa (no se guarda)':'')+'</span></div><button onclick="if(confirm(\'¿Salir del test? Se pierde este avance.\'))PT.view=\'menu\',ptRender()">Salir</button></div>';
-  if(isOwner())h+='<div class="msg">👁 Ir a nivel: '+PT_LV.map((l,j)=>'<button class="mini" '+(j===PT.li?'disabled':'')+' onclick="ptJump('+j+')">'+l+'</button>').join(' ')+'</div>';
   h+='<div style="height:6px;border-radius:6px;background:var(--p2);margin:6px 0 10px;overflow:hidden"><div style="height:100%;width:'+Math.round(PT.li/PT_LV.length*100)+'%;background:var(--a)"></div></div>';
   if(sk==='writing')return h+ptWHtml();
-  if(sk==='listening'){const ixs=[...new Set(PT.items.map(x=>x.au))],AL=PT.D.L2[lv]||[];h+='<div class="sheet"><b>Audios</b><p class="msg">Escucha con atención. Cada audio se puede reproducir solo 2 veces. Sin transcripción hasta el final.</p>'+ixs.map(a=>{const n=(PT.plays||{})[a]||0,au=AL.find(z=>'T'+lv+z.n===a)||{};return '<div class="row"><button class="'+(n<2?'on':'')+'" '+(n>=2?'disabled':'')+' onclick="ptPlay(\''+a+'\')">▶ Audio '+(au.n==='b'?2:1)+' ('+n+'/2)</button><span class="msg">'+esc(au.acc||'')+(au.dur?' · ≈'+au.dur+' s':'')+'</span></div>'}).join('')+'</div>'}
-  let lastP=null,lastS=null,lastA=null;h+=PT.items.map((it,i)=>{let x='';if(it.sec&&it.sec!==lastS){x+='<div class="sh" style="margin-top:18px">'+esc(it.sec)+'</div>';lastS=it.sec}if(it.au&&it.au!==lastA){x+='<div class="sh" style="margin-top:18px">Preguntas del audio '+(it.au.slice(-1)==='b'?2:1)+'</div>';lastA=it.au}if(it.pid&&it.pid!==lastP){x+='<div class="sheet" style="margin-top:12px"><b>Lee el texto</b><p style="line-height:1.55">'+esc(PT.D.P[it.pid])+'</p></div>';lastP=it.pid}
+  if(sk==='listening')h+='<div class="sheet"><b>Cómo funciona</b><p class="msg">Cada audio se puede reproducir 2 veces. Con ⏹ lo detienes (la reproducción ya cuenta). Tendrás las transcripciones al final.</p></div>';
+  let lastP=null,lastS=null,lastA=null;h+=PT.items.map((it,i)=>{let x='';if(it.sec&&it.sec!==lastS){x+='<div class="sh" style="margin-top:18px">'+esc(it.sec)+'</div>';lastS=it.sec}if(it.au&&it.au!==lastA){const AL=PT.D.L2[lv]||[],au=AL.find(z=>'T'+lv+z.n===it.au)||{},n=(PT.plays||{})[it.au]||0;x+='<div class="sheet" style="margin-top:18px"><b>🎧 Audio '+(au.n==='b'?2:1)+'</b> <span class="msg">'+esc(au.acc||'')+(au.dur?' · ≈'+au.dur+' s':'')+'</span><div class="row" style="margin-top:6px"><button class="'+(n<2?'on':'')+'" '+(n>=2?'disabled':'')+' onclick="ptPlay(\''+it.au+'\')">▶ Reproducir ('+n+'/2)</button><button onclick="ptStop()">⏹ Detener</button></div><p class="msg" style="margin:6px 0 0">Preguntas de este audio:</p></div>';lastA=it.au}if(it.pid&&it.pid!==lastP){x+='<div class="sheet" style="margin-top:12px"><b>Lee el texto</b><p style="line-height:1.55">'+esc(PT.D.P[it.pid])+'</p></div>';lastP=it.pid}
     x+='<div class="ls-q" style="margin-top:14px"><div class="qt">'+(i+1)+'. '+(it.ty==='kt'?esc(it.q)+'<br><b>'+esc(it.gap.replace('____','_____'))+'</b><br><span class="msg">Usa la palabra <b>'+esc(it.key)+'</b>. Escribe lo que falta (2–5 palabras).</span>':esc(it.q).replace('_____','<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>').replace('____','<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>')+(it.ty==='wf'?'<br><span class="msg">Forma una palabra con <b>'+esc(it.key)+'</b></span>':it.ty==='cl'?'<br><span class="msg">Escribe una palabra.</span>':''))+'</div>';
     if(it.ty==='mc'){const ord=ptShuf(it.o.length,it.id);x+=ord.map(j=>{const sel=PT.ans[i]===j;return '<label class="'+(sel?'sel':'')+'"><input type="radio" name="ptq'+i+'" '+(sel?'checked ':'')+'onchange="PT.ans['+i+']='+j+';ptSel('+i+')">'+esc(it.o[j])+'</label>'}).join('')}
     else x+='<div style="margin-top:6px">'+ptInp(i,it.ty==='kt'||it.ty==='tl'?'16em':'10em')+'</div>';
@@ -12714,6 +12717,7 @@ function ptRun(){const lv=PT_LV[PT.li],sk=PT.skill;let h='<div class="al-head"><
   return h+'<div class="row" style="margin-top:14px"><button class="on" onclick="ptSubmit()">'+(PT.li<PT_LV.length-1?'Enviar y seguir →':'Enviar y terminar')+'</button></div><p class="msg">Al enviar no verás si acertaste; si superas el nivel pasas al siguiente.</p>'}
 function ptSel(i){document.querySelectorAll('input[name="ptq'+i+'"]').forEach(r=>r.closest('label').classList.toggle('sel',r.checked))}
 function ptPlay(a){PT.plays=PT.plays||{};if((PT.plays[a]||0)>=2)return;PT.plays[a]=(PT.plays[a]||0)+1;try{if(PT.au)PT.au.pause()}catch(e){}const lv=PT_LV[PT.li];PT.au=new Audio('content/audio/test/en/'+a.slice(1)+'.m4a?'+LIBCV);PT.au.play().catch(()=>toast('No se pudo reproducir'));const sv={};document.querySelectorAll('input.ls-in').forEach((e,j)=>{});const ans=PT.ans.slice();ptRenderKeep(ans)}
+function ptStop(){try{if(PT.au){PT.au.pause();PT.au.currentTime=0}}catch(e){}}
 function ptRenderKeep(ans){const y=window.scrollY;PT.ans=ans;ptRender();window.scrollTo&&window.scrollTo(0,y)}
 /* ---- Writing ---- */
 function ptCount(rq,tx){const t=tx.toLowerCase();if(rq.ty==='wc')return(tx.trim().match(/[\p{L}'’-]+/gu)||[]).length;if(rq.ty==='re')return(t.match(new RegExp(rq.re,'gi'))||[]).length;if(rq.ty==='words')return rq.w.filter(w=>t.includes(w)).length;if(rq.ty==='par')return tx.split(/\n\s*\n|\n/).filter(p=>p.trim().split(/\s+/).length>=8).length;if(rq.ty==='uniq'){const w=t.match(/[\p{L}'’-]+/gu)||[];return w.length?new Set(w).size/w.length:0}return 0}
@@ -12759,7 +12763,7 @@ function ptResults(){const r=ptRes(),ks=Object.keys(PT_SK).filter(k=>r[k]);
     lvs.forEach(l=>{const b=x.blocks[l];if(1){h+='<details class="vi"><summary><b>'+l+'</b> · '+b.ok+'/'+b.n+(k==='writing'?' puntos':(b.items.filter(i=>!i.ok).length?' · '+b.items.filter(i=>!i.ok).length+' errores':' · sin errores'))+'</summary>'+ptItemsHtml(b,k)+(k==='listening'?ptTrHtml(l):'')+'</details>'}else if(k==='writing'){h+='<details class="vi"><summary><b>'+l+'</b> · requisitos '+b.ok+'/'+b.n+'</summary>'+b.reqs.map(q=>'<div class="rrow '+(q.ok?'ok':'no')+'"><span>'+(q.ok?'✔':'✘')+'</span><div>'+esc(q.l)+(q.ok?'':'<div class="msg">💡 '+esc(q.tip)+'</div>')+'</div></div>').join('')+(b.text?'<div class="msg" style="margin-top:6px">Tu texto:<br>'+esc(b.text).replace(/\n/g,'<br>')+'</div>':'')+'</details>'}
       else{const bad=b.items.filter(i=>!i.ok);h+='<details class="vi"><summary><b>'+l+'</b> · '+b.ok+'/'+b.n+(bad.length?' · '+bad.length+' errores':' · sin errores')+'</summary>'+b.items.map(i=>'<div class="rrow '+(i.ok?'ok':'no')+'"><span>'+(i.ok?'✔':'✘')+'</span><div>'+esc(i.q)+'<div class="msg">'+(i.ok?'Tu respuesta: <b>'+esc(i.user)+'</b>':'Tu respuesta: <b>'+esc(i.user||'(vacía)')+'</b> · Correcta: <b>'+esc(i.right)+'</b>')+'</div>'+(!i.ok&&i.e?'<div class="msg">💡 '+esc(i.e)+'</div>':'')+'</div></div>').join('')+'</details>'}});
     h+=ptAdvice(k,x)+'</div>'});
-  h+=ptMatrix(r)+ptFinal(r);h+='<div class="row" style="margin-top:12px"><button onclick="PT.view=\'menu\';ptRender()">Hacer o repetir una parte</button><button onclick="ptExit()">← Perfil</button></div>';return h}
+  h+=ptMatrix(r)+ptFinal(r);h+='<div class="row" style="margin-top:12px"><button onclick="PT.view=\'menu\';ptRender()">Hacer o repetir una parte</button><button onclick="ptExit()">← Inicio</button></div>';return h}
 function ptAdvice(k,x){const nx=x.stopped||ptNext(x.lv==='Pre-A1'?'':x.lv);const fail=[];PT_LV.forEach(l=>{const b=x.blocks[l];if(!b)return;if(k==='writing')(b.tasks||[]).forEach(t=>t.reqs.filter(q=>!q.ok).forEach(q=>fail.push(q.l)));else b.items.filter(i=>!i.ok).forEach(i=>fail.push(i.t))});
   const cnt={};fail.forEach(t=>{if(t)cnt[t]=(cnt[t]||0)+1});const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,5);
   let h='<div style="margin-top:10px;padding:10px;border-radius:10px;background:var(--p2)"><b>🧭 Qué hacer ahora</b>';
