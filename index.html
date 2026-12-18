@@ -1178,7 +1178,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v45.1: onda y sombra */
+/* intro v45.2: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1316,6 +1316,7 @@ body.lwbody{overflow:hidden}
 .lw-steps{display:flex;gap:6px;margin-left:auto}.lw-steps span{font-size:12.5px;padding:5px 11px;border-radius:99px;border:1px solid #e5e7eb;color:#6b7280;white-space:nowrap}.lw-steps span.on{background:#111;color:#fff;border-color:#111}
 .lw-x{position:absolute;top:50%;right:22px;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:1.5px solid #d1d5db;background:#fff;color:#111;font-size:19px;display:grid;place-items:center;cursor:pointer}
 .lw-x,.lx-top>button{padding:0;line-height:1;display:grid;place-items:center}.lw-x svg,.lx-top>button svg{display:block;margin:auto}
+.wres-b{font-size:.72rem;padding:3px 9px;margin-left:8px;border-radius:999px;background:transparent;border:1px solid var(--b);color:var(--m);font-weight:600;cursor:pointer;vertical-align:middle}.wres-b.on{color:var(--a);border-color:var(--a)}.wres{font-size:.84rem;color:var(--m);font-style:italic;margin:4px 0 2px;border-left:2px solid var(--b);padding-left:8px}
 .lw-x:hover{background:#f3f4f6}
 .lw-bar{height:4px;background:#f1f2f5}.lw-bar i{display:block;height:100%;background:#111;transition:width .3s}
 .lw-body{padding:34px 64px 30px;flex:1;width:100%;max-width:1400px;margin:0 auto}
@@ -1451,7 +1452,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.1</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.2</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1572,7 +1573,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v45.1</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v45.2</span></div>
  </div>
 </section>
 
@@ -1612,7 +1613,7 @@ body.lwbody{overflow:hidden}
   <div id="r-ttsbar" class="row hide" style="margin-top:6px">
     <button onclick="ttsBackPara()" title="Volver al inicio del párrafo anterior">⏮ Retroceder párrafo</button>
     <button onclick="ttsBackWords()" title="Volver unas 3 palabras">↺ ~3 palabras antes</button>
-    <select id="r-rate" onchange="ttsRate(this.value)" title="Velocidad de la voz"><option value="0.6">🐢 0.6x</option><option value="0.75">0.75x</option><option value="0.9">0.9x</option><option value="1" selected>1x</option><option value="1.15">1.15x</option><option value="1.3">1.3x</option></select>
+    <button id="r-slow" onclick="ttsSlow()" title="Más despacio, pero con voz natural (sin alargar las palabras)">🐢 Despacio</button><select id="r-rate" onchange="ttsRate(this.value)" title="Velocidad de la voz"><option value="0.6">0.6x</option><option value="0.75">0.75x</option><option value="0.8">0.8x</option><option value="0.9" selected>Normal</option><option value="1">1x</option><option value="1.15">1.15x</option><option value="1.3">1.3x</option></select>
     <span id="r-ttsst" class="msg"></span>
     <span class="grow"></span>
     <button id="bk-prev" class="hide" onclick="bkGo(-1)">⬅ Fragmento anterior</button><button id="bk-next" class="hide" onclick="bkGo(1)">Siguiente fragmento ➡</button><select id="bk-ch" class="hide" title="Ir a un capítulo" onchange="if(BOOK&&BOOK.chapters)bkShow(BOOK.chapters[+this.value].first)"></select><button id="bk-star" class="hide" onclick="bkStarCur()">☆ Guardar libro</button>
@@ -1857,6 +1858,7 @@ const isWord=t=>/^[A-Za-z][A-Za-z'’-]*$/.test(String(t).trim());
 const dictAudio=k=>{const d=S.dict[k];if(!d||!d.audio)return '';return d.audio.startsWith('//')?'https:'+d.audio:d.audio};
 function stopSay(){sayTok++;try{if(sayAudio){sayAudio.pause();sayAudio.onended=null}}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
 const vol=()=>S.vol==null?1:Math.max(0,Math.min(1,+S.vol));
+const sayR=r=>(r||+S.vrate||1)*0.85; /* voz clara y natural, sin correr: 15 % más pausada que la grabación */
 const AWARM=new Map();
 function warmAudio(a){if(!a||AWARM.has(a))return;try{const x=new Audio();x.preload='auto';x.src=a;AWARM.set(a,x);if(AWARM.size>60)AWARM.delete(AWARM.keys().next().value)}catch(e){}}
 const gemKey=(t,style)=>'v2|'+(S.ttsModel||'')+'|'+(S.gvoiceF||'Kore')+'|'+(style||'')+'|'+t;
@@ -1906,7 +1908,7 @@ let pkAllDone=false;
 async function pkAll(){if(pkAllDone)return;pkAllDone=true;for(const l of ['frases'].concat('abcdefghijklmnopqrstuvwxyz'.split(''))){try{await pkLoad(l)}catch(e){}await sleep(300)}}
 async function sayChain(t,rate,tok){
   const ws=uniqWords(t).length?String(t).toLowerCase().match(/[a-z][a-z'’-]*/g):[];
-  for(const w of ws){if(tok!==sayTok)return;const u=await pkUrl(clean(w));if(!u)continue;await new Promise(res=>{const a=new Audio(u);sayAudio=a;a.playbackRate=rate||+S.vrate||1;a.volume=vol();a.onended=res;a.onerror=res;a.play().catch(res);setTimeout(res,2500)});await sleep(40)}
+  for(const w of ws){if(tok!==sayTok)return;const u=await pkUrl(clean(w));if(!u)continue;await new Promise(res=>{const a=new Audio(u);sayAudio=a;a.playbackRate=sayR(rate);a.volume=vol();a.onended=res;a.onerror=res;a.play().catch(res);setTimeout(res,2500)});await sleep(40)}
 }
 /* Nunca se espera: si la grabación ya está guardada suena al instante; si no, suena la voz del dispositivo YA y la grabación humana / voz IA se guarda para la próxima vez. */
 async function audioFor(t){
@@ -1952,11 +1954,11 @@ function tpAll(){if(!window._tlx)return;const c=tlCode();if(tpRun===c)return;tpR
 setTimeout(tpAll,9000);
 async function gtSay(t,rate,tok){
   if(GT.fail>=3){sayBrowser(t,rate);return}
-  if(!/\s/.test(t)){const u=await Promise.race([tpUrl(t),sleep(700).then(()=>'')]);if(u&&tok===sayTok){const a=new Audio(u);sayAudio=a;a.playbackRate=rate||+S.vrate||1;a.volume=vol();a.play().catch(()=>{if(tok===sayTok)sayBrowser(t,rate)});return}if(tok!==sayTok)return}
+  if(!/\s/.test(t)){const u=await Promise.race([tpUrl(t),sleep(700).then(()=>'')]);if(u&&tok===sayTok){const a=new Audio(u);sayAudio=a;a.playbackRate=sayR(rate);a.volume=vol();a.play().catch(()=>{if(tok===sayTok)sayBrowser(t,rate)});return}if(tok!==sayTok)return}
   const parts=gtChunks(t);
   for(let i=0;i<parts.length;i++){
     if(tok!==sayTok)return;const a=gtAudio(parts[i]);if(i+1<parts.length)gtAudio(parts[i+1]);
-    try{a.currentTime=0}catch(e){}a.playbackRate=rate||+S.vrate||1;a.volume=vol();sayAudio=a;
+    try{a.currentTime=0}catch(e){}a.playbackRate=sayR(rate);a.volume=vol();sayAudio=a;
     const ok=await Promise.race([a.play().then(()=>true).catch(()=>false),sleep(a.readyState>=3?800:2500).then(()=>false)]);
     if(!ok){try{a.pause()}catch(e){}GT.mem.delete(gtLang()+'|'+parts[i].toLowerCase());GT.fail++;if(tok===sayTok)sayBrowser(parts.slice(i).join(' '),rate);return}
     GT.fail=0;await new Promise(res=>{a.onended=res;a.onerror=res;a.onpause=()=>{if(tok!==sayTok)res()};setTimeout(res,30000)});
@@ -1964,7 +1966,7 @@ async function gtSay(t,rate,tok){
 }
 async function say(t,rate){
   t=String(t||'').trim();if(!t)return;
-  stopSay();const tok=sayTok,r=rate||+S.vrate||1;if(window._tlx){gtSay(t,rate,tok);return}
+  stopSay();const tok=sayTok,r=sayR(rate);if(window._tlx){gtSay(t,rate,tok);return}
   try{
     const url=await audioFor(t);
     if(tok!==sayTok)return;
@@ -1974,7 +1976,7 @@ async function say(t,rate){
     if(!ok&&tok===sayTok){try{sayAudio.pause()}catch(e){}sayBrowser(t,rate)}
   }catch(e){if(tok===sayTok)sayBrowser(t,rate)}
 }
-function sayBrowser(t,rate){try{try{if(sayAudio)sayAudio.pause()}catch(e){}const u=new SpeechSynthesisUtterance(t);u.lang=tlTTS();u.volume=vol();u.rate=.9*(rate||+S.vrate||1);const v=pickVoice();if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function sayBrowser(t,rate){try{try{if(sayAudio)sayAudio.pause()}catch(e){}const u=new SpeechSynthesisUtterance(t);u.lang=tlTTS();u.volume=vol();u.rate=.85*(rate||+S.vrate||1);const v=pickVoice();if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
 function pickVoice(){try{const vs=speechSynthesis.getVoices()||[],en=vs.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(tlCode())),good=/natural|neural|online|premium|enhanced|google/i;return (S.voice&&vs.find(v=>v.name===S.voice))||en.find(v=>/^en[-_]US/i.test(v.lang)&&good.test(v.name))||en.find(v=>good.test(v.name))||en.find(v=>/^en[-_]US/i.test(v.lang))||en[0]||null}catch(e){return null}}
 
 /* ===================== 2b. NIVELES CEFR INTEGRADOS (instantáneo, sin IA) ===================== */
@@ -3225,10 +3227,11 @@ function renderWrGuide(){
   const w=S.wr;try{libQueue(uniqWords((w.sampleP||[]).join(' ')).slice(0,250))}catch(e){}
   wrAiBadge();
   if(!w.task){$('w-guide').innerHTML=wrEmptyGuide();$('w-sbtn').classList.add('hide');return}
-  let h='<div class="sheet" style="margin-bottom:10px"><div class="sh">Task · '+esc(w.level)+' '+esc(w.type)+'</div><p>'+esc(w.task)+'</p>';
+  const ES=!!w.es&&NAT()!==tlCode(),tE=x=>ES&&S.trmap[trK(x)]||'';
+  let h='<div class="sheet" style="margin-bottom:10px"><div class="sh">Task · '+esc(w.level)+' '+esc(w.type)+(NAT()!==tlCode()?' <button class="wres-b'+(ES?' on':'')+'" onclick="wrEs()" title="Ver la tarea traducida a tu idioma">🌐 '+(ES?'Ocultar traducción':'Ver en español')+'</button>':'')+'</div><p>'+esc(w.task)+'</p>'+(tE(w.task)?'<p class="wres">'+esc(tE(w.task))+'</p>':(ES?'<p class="wres">Traduciendo…</p>':''));
   const [lo,hi]=WR_RANGE[w.level]||WR_RANGE.B2;
   h+='<div class="msg">📏 Extensión '+esc(w.level)+': <b>'+lo+'–'+hi+' palabras</b> · recomendado <b>'+wrRec(w.level)+'</b> · boceto de ~'+wrTarget(w.level)+' · '+(w.points.length||wrParas(w.level))+' párrafos</div>';
-  h+='<div class="sh" style="margin-top:10px">Guía · un párrafo por punto</div><div class="wpts">'+w.points.map((p,i)=>'<div class="wpt"><span>'+(i+1)+'</span><div>'+esc(p.replace(/^\s*(?:\d+[.)-]\s*)+/,''))+'</div></div>').join('')+'</div>';
+  h+='<div class="sh" style="margin-top:10px">Guía · un párrafo por punto</div><div class="wpts">'+w.points.map((p,i)=>'<div class="wpt"><span>'+(i+1)+'</span><div>'+esc(p.replace(/^\s*(?:\d+[.)-]\s*)+/,''))+(tE(p)?'<div class="wres">'+esc(tE(p))+'</div>':'')+'</div></div>').join('')+'</div>';
   if(w.useful.length)h+='<div class="sh" style="margin-top:10px">Frases útiles</div><div class="row">'+w.useful.map(x=>'<span class="badge" style="background:#10303f;color:var(--a)">'+esc(x)+'</span>').join('')+'</div>';
   if(w.note)h+='<div class="wrnote">'+esc(w.note)+'</div>';
   if(w.sample){const P=(w.sampleP&&w.sampleP.length)?w.sampleP:w.sample.split(/\n\s*\n/);
@@ -3237,6 +3240,10 @@ function renderWrGuide(){
   $('w-guide').innerHTML=h+'</div>';
   $('w-sbtn').textContent=w.showSample?'👁 Ocultar boceto':'👁 Mostrar boceto';$('w-sbtn').classList.toggle('hide',!w.sample);
 }
+async function wrEs(){const w=S.wr;w.es=!w.es;save();renderWrGuide();if(!w.es)return;
+  const L=[w.task].concat((w.points||[]).map(p=>p.replace(/^\s*(?:\d+[.)-]\s*)+/,'')));
+  let bad=0;for(const x of L){if(!x||S.trmap[trK(x)])continue;try{await gtc(x)}catch(e){bad++}if(!S.wr.es)return}
+  renderWrGuide();if(bad)toast('No se pudo traducir ahora. Revisa tu conexión e inténtalo otra vez.')}
 function cwHtml(t){return String(t).split(/([A-Za-z][A-Za-z'’-]*)/).map((x,i)=>i%2?'<span class="cw'+(S.vocab[clean(x)]?' sv':'')+'">'+esc(x)+'</span>':esc(x)).join('')}
 document.addEventListener('click',e=>{const w=e.target.closest&&e.target.closest('.cw');if(!w)return;const k=clean(w.textContent);if(!k)return;const p=w.closest('p');let ctx=p?p.textContent:'';const m=ctx.match(new RegExp('[^.!?]*\\b'+reEsc(w.textContent)+'\\b[^.!?]*[.!?]?'));if(m)ctx=m[0].trim();openWord(k,ctx,0,'write')});
 function wrParas(lv){return {A1:3,A2:4}[lv]||5}
@@ -3685,7 +3692,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v45.1: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v45.2: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -4227,7 +4234,7 @@ document.addEventListener('keydown',e=>{
 });
 
 /* ===================== 21. LECTURA EN VOZ ALTA (Examen → Reading) ===================== */
-const TTS={idx:0,word:0,playing:false,tok:0,base:0,starts:[],t0:0,hasB:false,rate:1};
+const TTS={idx:0,word:0,playing:false,tok:0,base:0,starts:[],t0:0,hasB:false,rate:.9};
 const ttsOK=()=>'speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined';
 function ttsWords(i){const st=S.rd.story;return st?String(st.paragraphs[i]||'').split(/\s+/).filter(Boolean):[]}
 function ttsUpdBtn(){
@@ -4244,7 +4251,7 @@ function ttsCur(){
 }
 const ttsGem=()=>S.ttsEng==='gemini'&&!!hasG()&&!TTS.noGem;
 const ttsCan=()=>ttsGem()||ttsOK();
-const RD_STYLE='Read this paragraph aloud naturally, like a native English narrator recording an audiobook, with natural rhythm and intonation:';
+const RD_STYLE='Read this paragraph aloud naturally, like a native English narrator recording an audiobook, at a calm and unhurried but natural pace (never drawn out, never slow-motion), with clear word separation and natural intonation:';
 function ttsSpeak(idx,word){
   if(ttsGem())return ttsSpeakGem(idx,word);
   const st=S.rd.story;if(!st||!ttsOK())return;
@@ -4282,7 +4289,9 @@ function ttsBackWords(){
   if(w<0){if(idx>0){idx--;w=Math.max(0,ttsWords(idx).length+w)}else w=0}
   ttsSpeak(idx,w);
 }
-function ttsRate(v){TTS.rate=parseFloat(v)||1;if(TTS.au&&TTS.gemOn){TTS.au.playbackRate=TTS.rate;return}if(TTS.playing)ttsSpeak(TTS.idx,ttsCur())}
+function ttsSlow(){const on=TTS.rate>0.8;ttsRate(on?0.8:0.9);const r=$('r-rate');if(r)r.value=on?'0.8':'0.9'}
+function ttsSlowUi(){const b=$('r-slow');if(b)b.classList.toggle('on',TTS.rate<=0.8)}
+function ttsRate(v){TTS.rate=parseFloat(v)||1;try{ttsSlowUi()}catch(e){}if(TTS.au&&TTS.gemOn){TTS.au.playbackRate=TTS.rate;return}if(TTS.playing)ttsSpeak(TTS.idx,ttsCur())}
 async function ttsSpeakGem(idx,word){
   const st=S.rd.story;if(!st)return;
   TTS.tok++;const tok=TTS.tok;try{speechSynthesis.cancel()}catch(e){}try{if(TTS.au)TTS.au.pause()}catch(e){}
@@ -5222,7 +5231,7 @@ async function gemSay(t,rate){
   t=String(t||'').trim().slice(0,400);if(!t)return;
   stopSay();const tok=sayTok;
   const url=await gemAudioUrl(t);if(tok!==sayTok)return;
-  sayAudio=new Audio(url);sayAudio.preservesPitch=true;sayAudio.playbackRate=rate||+S.vrate||1;await sayAudio.play();
+  sayAudio=new Audio(url);sayAudio.preservesPitch=true;sayAudio.playbackRate=sayR(rate);await sayAudio.play();
 }
 function fillVoice(){
   $('s-eng').value=S.ttsChosen?(S.ttsEng||'browser'):'gemini';$('s-vrate').value=String(S.vrate||1);$('s-tmodel').value=S.ttsModel||'gemini-3.8-flash-tts';
@@ -9694,7 +9703,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='45b';
+const LIBCV='45c';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
