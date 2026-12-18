@@ -1,6 +1,6 @@
 import json,subprocess,os
 from placement_en import R,P,M,C,W,K
-import placement_read as RD,placement_listen2 as L2m,placement_write2 as WR
+import placement_read as RD,placement_read2,placement_listen2 as L2m,placement_write2 as WR
 # ---- Use of English: 12 por nivel ----
 extra={'A1':[M('She ___ a student.',['is','are','am','be'],'she + is.','Verbo to be'),M('We ___ breakfast at eight.',['have','has','having','haves'],'we + have.','Presente simple'),M('This is ___ umbrella.',['an','a','the one','some'],'Antes de sonido vocal: an.','Artículos'),C('The cat is ____ the chair.',['on','under','near'],'Preposición de lugar: on (encima).','Preposiciones'),M('___ is your name?',['What','Who','Where','When'],'What is your name?','Preguntas'),M("I ___ coffee. I prefer tea.",["don't like","doesn't like",'not like','no like'],'Negativo con I: don\'t.','Presente simple')],
  'A2':[M('He ___ TV when I called.',['was watching','watched','is watching','watches'],'Acción en progreso en el pasado: pasado continuo.','Pasado continuo'),M('You ___ wear a seat belt. It is the law.',['must','can','might','would'],'Obligación: must.','Modales'),C('I have been waiting ____ two hours.',['for'],'for + duración.','Present perfect'),M("There isn't ___ milk in the fridge.",['any','some','many','a'],'En negativas con incontables: any.','Cuantificadores'),W('He is a very ____ person.','HELP',['helpful'],'help → helpful (adjetivo).')]}
