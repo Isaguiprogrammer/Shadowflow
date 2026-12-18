@@ -1178,7 +1178,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v45.2: onda y sombra */
+/* intro v45.3: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1317,6 +1317,20 @@ body.lwbody{overflow:hidden}
 .lw-x{position:absolute;top:50%;right:22px;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:1.5px solid #d1d5db;background:#fff;color:#111;font-size:19px;display:grid;place-items:center;cursor:pointer}
 .lw-x,.lx-top>button{padding:0;line-height:1;display:grid;place-items:center}.lw-x svg,.lx-top>button svg{display:block;margin:auto}
 .wres-b{font-size:.72rem;padding:3px 9px;margin-left:8px;border-radius:999px;background:transparent;border:1px solid var(--b);color:var(--m);font-weight:600;cursor:pointer;vertical-align:middle}.wres-b.on{color:var(--a);border-color:var(--a)}.wres{font-size:.84rem;color:var(--m);font-style:italic;margin:4px 0 2px;border-left:2px solid var(--b);padding-left:8px}
+#v-search:not(.lsp) #ls-path{display:none}
+#v-search.lsp>*:not(.lsseg):not(#ls-path):not(.vbar){display:none!important}
+.ls-lv{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.ls-lv button{padding:6px 14px;border-radius:999px}.ls-lv button.on{background:var(--a);color:#000;border-color:var(--a)}
+.ls-card{display:block;width:100%;text-align:left;margin-top:8px}
+.ls-kind{font-size:.7rem;padding:2px 8px;border-radius:999px;border:1px solid var(--b);color:var(--m);margin-left:6px}
+.ls-pl{background:var(--p2);border:1px solid var(--b);border-radius:16px;padding:14px;margin:10px 0}
+.ls-pl .ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ls-pl .big{width:54px;height:54px;border-radius:50%;font-size:1.25rem;display:grid;place-items:center;padding:0}
+.ls-pl input[type=range]{width:100%;margin:10px 0 2px}
+.ls-sp{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}.ls-sp button{padding:5px 11px;border-radius:999px;font-size:.82rem}.ls-sp button.on{background:var(--a);color:#000;border-color:var(--a)}
+.ls-tr{margin-top:10px}.ls-tr .ln{padding:8px 10px;border-radius:10px;cursor:pointer;line-height:1.5}.ls-tr .ln.now{background:#10303f}.ls-tr .ln b{color:var(--a);margin-right:6px}
+.ls-q{margin-top:14px}.ls-q .qt{font-weight:700;margin-bottom:6px}.ls-q label{display:block;padding:9px 12px;border:1px solid var(--b);border-radius:12px;margin-top:6px;cursor:pointer}
+.ls-q label.sel{border-color:var(--a)}.ls-q label.ok{border-color:#4ade80;background:#0f2a1a}.ls-q label.no{border-color:#f87171;background:#2a1212}
+.ls-q input{margin-right:8px}.ls-q .why{font-size:.84rem;color:var(--m);margin-top:6px}
 .lw-x:hover{background:#f3f4f6}
 .lw-bar{height:4px;background:#f1f2f5}.lw-bar i{display:block;height:100%;background:#111;transition:width .3s}
 .lw-body{padding:34px 64px 30px;flex:1;width:100%;max-width:1400px;margin:0 auto}
@@ -1452,7 +1466,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.2</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.3</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1475,6 +1489,8 @@ body.lwbody{overflow:hidden}
 
 <section id="v-search" class="hide">
   <div class="vbar"></div>
+  <div class="row seg lsseg"><button id="ls-tab-s" class="on" onclick="lsView('search')">🔎 Buscar videos</button><button id="ls-tab-p" onclick="lsView('path')">🎯 Ruta de Listening</button></div>
+  <div id="ls-path"></div>
   <div class="hero"><h2>Encuentra algo que te guste escuchar</h2><p class="msg">Música, podcasts, charlas o series: con subtítulos, pronunciación y traducción en cada línea.</p></div>
   <div class="row">
     <div class="grow sbox"><input id="q" style="width:100%" autocomplete="off" placeholder="Busca (cualquier orden de palabras) o pega un enlace"><div id="sug" class="sug hide"></div></div>
@@ -1573,7 +1589,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v45.2</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v45.3</span></div>
  </div>
 </section>
 
@@ -1613,7 +1629,7 @@ body.lwbody{overflow:hidden}
   <div id="r-ttsbar" class="row hide" style="margin-top:6px">
     <button onclick="ttsBackPara()" title="Volver al inicio del párrafo anterior">⏮ Retroceder párrafo</button>
     <button onclick="ttsBackWords()" title="Volver unas 3 palabras">↺ ~3 palabras antes</button>
-    <button id="r-slow" onclick="ttsSlow()" title="Más despacio, pero con voz natural (sin alargar las palabras)">🐢 Despacio</button><select id="r-rate" onchange="ttsRate(this.value)" title="Velocidad de la voz"><option value="0.6">0.6x</option><option value="0.75">0.75x</option><option value="0.8">0.8x</option><option value="0.9" selected>Normal</option><option value="1">1x</option><option value="1.15">1.15x</option><option value="1.3">1.3x</option></select>
+    <button id="r-slow" onclick="ttsSlow()" title="Más despacio (0.75x), con voz natural">🐢 Despacio</button><button onclick="ttsStep(-1)" title="Bajar velocidad" aria-label="Bajar velocidad">−</button><select id="r-rate" onchange="ttsRate(this.value)" title="Velocidad del audio"><option value="0.5">0.5x</option><option value="0.6">0.6x</option><option value="0.75">0.75x</option><option value="0.9">0.9x</option><option value="1" selected>1x · Normal</option><option value="1.1">1.1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select><button onclick="ttsStep(1)" title="Subir velocidad" aria-label="Subir velocidad">+</button>
     <span id="r-ttsst" class="msg"></span>
     <span class="grow"></span>
     <button id="bk-prev" class="hide" onclick="bkGo(-1)">⬅ Fragmento anterior</button><button id="bk-next" class="hide" onclick="bkGo(1)">Siguiente fragmento ➡</button><select id="bk-ch" class="hide" title="Ir a un capítulo" onchange="if(BOOK&&BOOK.chapters)bkShow(BOOK.chapters[+this.value].first)"></select><button id="bk-star" class="hide" onclick="bkStarCur()">☆ Guardar libro</button>
@@ -3692,7 +3708,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v45.2: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v45.3: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -4234,7 +4250,7 @@ document.addEventListener('keydown',e=>{
 });
 
 /* ===================== 21. LECTURA EN VOZ ALTA (Examen → Reading) ===================== */
-const TTS={idx:0,word:0,playing:false,tok:0,base:0,starts:[],t0:0,hasB:false,rate:.9};
+const TTS={idx:0,word:0,playing:false,tok:0,base:0,starts:[],t0:0,hasB:false,rate:.9,pr:1};
 const ttsOK=()=>'speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined';
 function ttsWords(i){const st=S.rd.story;return st?String(st.paragraphs[i]||'').split(/\s+/).filter(Boolean):[]}
 function ttsUpdBtn(){
@@ -4245,12 +4261,13 @@ function ttsUpdBtn(){
 }
 function ttsCur(){
   const ws=ttsWords(TTS.idx);if(!ws.length)return 0;
+  if(TTS.fau&&TTS.fileOn&&TTS.fm){const M=TTS.fm,a=M.t[TTS.idx]||0,b=(M.t[TTS.idx+1]!=null?M.t[TTS.idx+1]-.5:M.d),f=(TTS.fau.currentTime-a)/Math.max(.5,b-a);return Math.max(0,Math.min(ws.length-1,Math.floor(f*ws.length)))}
   if(TTS.au&&TTS.gemOn){const d=TTS.au.duration;if(isFinite(d)&&d>0)return Math.max(0,Math.min(ws.length-1,Math.floor(TTS.au.currentTime/d*ws.length)));return TTS.word||0}
   if(!TTS.playing||TTS.hasB)return Math.max(0,Math.min(ws.length-1,TTS.word));
   return Math.max(0,Math.min(ws.length-1,TTS.base+Math.floor((Date.now()-TTS.t0)/1000*TTS.rate*2.4)));
 }
 const ttsGem=()=>S.ttsEng==='gemini'&&!!hasG()&&!TTS.noGem;
-const ttsCan=()=>ttsGem()||ttsOK();
+const ttsCan=()=>ttsGem()||ttsOK()||!!rdaHas(S.rd.story);
 const RD_STYLE='Read this paragraph aloud naturally, like a native English narrator recording an audiobook, at a calm and unhurried but natural pace (never drawn out, never slow-motion), with clear word separation and natural intonation:';
 function ttsSpeak(idx,word){
   if(ttsGem())return ttsSpeakGem(idx,word);
@@ -4278,10 +4295,10 @@ function ttsToggle(){
 }
 function ttsPause(){
   if(!TTS.playing)return;
-  const w=ttsCur();TTS.tok++;try{speechSynthesis.cancel()}catch(e){}try{if(TTS.au)TTS.au.pause()}catch(e){}
+  const w=ttsCur();TTS.tok++;try{speechSynthesis.cancel()}catch(e){}try{if(TTS.au)TTS.au.pause()}catch(e){}try{if(TTS.fau)TTS.fau.pause()}catch(e){}TTS.fileOn=false;
   TTS.playing=false;TTS.word=w;ttsUpdBtn();
 }
-function ttsStop(){TTS.tok++;try{if(ttsOK())speechSynthesis.cancel()}catch(e){}try{if(TTS.au)TTS.au.pause()}catch(e){}TTS.gemOn=false;TTS.playing=false;TTS.idx=0;TTS.word=0;ttsUpdBtn()}
+function ttsStop(){TTS.tok++;try{if(ttsOK())speechSynthesis.cancel()}catch(e){}try{if(TTS.au)TTS.au.pause()}catch(e){}try{if(TTS.fau)TTS.fau.pause()}catch(e){}TTS.fileOn=false;TTS.gemOn=false;TTS.playing=false;TTS.idx=0;TTS.word=0;ttsUpdBtn()}
 function ttsBackPara(){if(!S.rd.story)return;if(!ttsCan()){toast('Tu navegador no tiene lectura en voz alta');return}ttsSpeak(Math.max(0,TTS.idx-1),0)}
 function ttsBackWords(){
   if(!S.rd.story)return;if(!ttsCan()){toast('Tu navegador no tiene lectura en voz alta');return}
@@ -4289,9 +4306,42 @@ function ttsBackWords(){
   if(w<0){if(idx>0){idx--;w=Math.max(0,ttsWords(idx).length+w)}else w=0}
   ttsSpeak(idx,w);
 }
-function ttsSlow(){const on=TTS.rate>0.8;ttsRate(on?0.8:0.9);const r=$('r-rate');if(r)r.value=on?'0.8':'0.9'}
-function ttsSlowUi(){const b=$('r-slow');if(b)b.classList.toggle('on',TTS.rate<=0.8)}
-function ttsRate(v){TTS.rate=parseFloat(v)||1;try{ttsSlowUi()}catch(e){}if(TTS.au&&TTS.gemOn){TTS.au.playbackRate=TTS.rate;return}if(TTS.playing)ttsSpeak(TTS.idx,ttsCur())}
+const TTS_PR=[0.5,0.6,0.75,0.9,1,1.1,1.25,1.5];
+function ttsSlow(){ttsRate(TTS.pr>0.75?0.75:1)}
+function ttsStep(d){let i=TTS_PR.findIndex(x=>Math.abs(x-TTS.pr)<.01);if(i<0)i=4;ttsRate(TTS_PR[Math.max(0,Math.min(TTS_PR.length-1,i+d))])}
+function ttsSlowUi(){const b=$('r-slow');if(b)b.classList.toggle('on',TTS.pr<=0.75);const r=$('r-rate');if(r)r.value=String(TTS.pr)}
+function ttsRate(v){TTS.pr=Math.max(.3,Math.min(2,parseFloat(v)||1));TTS.rate=Math.max(.3,Math.min(2,.9*TTS.pr));try{ttsSlowUi()}catch(e){}
+  if(TTS.fau&&TTS.fileOn){TTS.fau.playbackRate=TTS.pr;return}
+  if(TTS.au&&TTS.gemOn){TTS.au.playbackRate=TTS.pr;return}
+  if(TTS.playing)ttsSpeak(TTS.idx,ttsCur())}
+/* ---- audio ya grabado de cada lectura de la ruta (sin IA, voz natural a velocidad normal) ---- */
+const RDA={};
+const rdaKey=st=>{const P=st&&st.path;return P?TL()+'/'+(P.exam?P.lv+'_X':P.lv+'_'+P.i):''};
+const rdaHas=st=>{const k=rdaKey(st);return !!(k&&RDA[k])};
+async function rdaLoad(st){const k=rdaKey(st);if(!k)return null;if(k in RDA)return RDA[k];
+  try{const r=await fetch('content/audio/rd/'+k+'.json?'+LIBCV);if(!r.ok){RDA[k]=null;return null}const j=await r.json();j.src='content/audio/rd/'+k+'.m4a?'+LIBCV;RDA[k]=j;try{ttsUpdBtn()}catch(e){}return j}catch(e){return null}}
+function ttsFile(M,idx,word){
+  const st=S.rd.story;if(!st)return;
+  TTS.tok++;const tok=TTS.tok;try{speechSynthesis.cancel()}catch(e){}try{if(TTS.au)TTS.au.pause()}catch(e){}
+  idx=Math.max(0,idx);
+  if(idx>=st.paragraphs.length){TTS.playing=false;TTS.fileOn=false;TTS.idx=0;TTS.word=0;try{if(TTS.fau)TTS.fau.pause()}catch(e){}ttsUpdBtn();return}
+  const ws=ttsWords(idx);word=Math.max(0,Math.min(word||0,Math.max(0,ws.length-1)));
+  const a=M.t[idx]||0,b=(M.t[idx+1]!=null?M.t[idx+1]-.5:M.d);
+  if(!TTS.fau){TTS.fau=new Audio();TTS.fau.preservesPitch=true;TTS.fau.preload='auto'}
+  const au=TTS.fau;if(!au.src||au.dataset.k!==M.src){au.src=M.src;au.dataset.k=M.src}
+  Object.assign(TTS,{idx,word,playing:true,fileOn:true,gemOn:false,fm:M});
+  au.playbackRate=TTS.pr||1;au.volume=vol();
+  const go=()=>{if(tok!==TTS.tok)return;try{au.currentTime=a+(word/Math.max(1,ws.length))*Math.max(0,b-a)}catch(e){}au.play().then(()=>ttsUpdBtn()).catch(()=>{if(tok===TTS.tok){TTS.playing=false;TTS.fileOn=false;ttsUpdBtn();toast('No se pudo reproducir el audio')}})};
+  au.ontimeupdate=()=>{if(tok!==TTS.tok)return;let k=0;for(let i=0;i<M.t.length;i++){if(M.t[i]<=au.currentTime+.05)k=i;else break}if(k!==TTS.idx){TTS.idx=k;TTS.word=0;ttsUpdBtn()}};
+  au.onended=()=>{if(tok!==TTS.tok)return;TTS.playing=false;TTS.fileOn=false;TTS.idx=0;TTS.word=0;ttsUpdBtn()};
+  au.onerror=()=>{if(tok!==TTS.tok)return;TTS.playing=false;TTS.fileOn=false;RDA[rdaKey(st)]=null;ttsUpdBtn();toast('Audio no disponible; uso la voz del dispositivo');ttsSpeak(idx,word)};
+  ttsUpdBtn();if(au.readyState>=1)go();else{au.onloadedmetadata=go;try{au.load()}catch(e){}}
+}
+{const _ts=ttsSpeak;ttsSpeak=function(idx,word){const st=S.rd.story,k=rdaKey(st);
+  if(k&&RDA[k])return ttsFile(RDA[k],idx,word);
+  if(k&&!(k in RDA)){TTS.playing=true;ttsUpdBtn();rdaLoad(st).then(()=>{if(TTS.playing)ttsSpeak(idx,word)});return}
+  return _ts.apply(this,arguments)}}
+{const _rr=renderReading;renderReading=function(){try{rdaLoad(S.rd.story)}catch(e){}return _rr.apply(this,arguments)}}
 async function ttsSpeakGem(idx,word){
   const st=S.rd.story;if(!st)return;
   TTS.tok++;const tok=TTS.tok;try{speechSynthesis.cancel()}catch(e){}try{if(TTS.au)TTS.au.pause()}catch(e){}
@@ -4304,7 +4354,7 @@ async function ttsSpeakGem(idx,word){
     const url=await gemAudioUrl(st.paragraphs[idx],RD_STYLE);
     if(tok!==TTS.tok)return;
     if(!TTS.au){TTS.au=new Audio();TTS.au.preservesPitch=true}
-    const au=TTS.au;au.src=url;au.playbackRate=TTS.rate;
+    const au=TTS.au;au.src=url;au.playbackRate=TTS.pr||1;
     au.onended=()=>{if(tok===TTS.tok)ttsSpeakGem(idx+1,0)};
     await new Promise((r,rj)=>{if(au.readyState>=1)return r();au.onloadedmetadata=()=>r();au.onerror=()=>rj(new Error('no se pudo cargar el audio'));setTimeout(()=>rj(new Error('tiempo agotado')),15000)});
     if(tok!==TTS.tok)return;
@@ -9703,7 +9753,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='45c';
+const LIBCV='45d';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -12504,6 +12554,95 @@ MON.ja=MON.ja||{};MON.ja.B1=[['ja_g20','ja_g21','ja_g22','ja_teiru2'],['ja_g23',
 MON.ja=MON.ja||{};MON.ja.B2=[['ja_g32','ja_g33','ja_g34','ja_g35'],['ja_g36','ja_g37','ja_g38','ja_tokoro'],['ja_g39','ja_g40','ja_g41','ja_kotoni'],['ja_nitsuite','ja_nitotte','ja_sae','ja_tabi'],['ja_nakereba','ja_kekka','ja_gyaku','ja_ronbun'],['ja_shigoto2','ja_kanji4','ja_chuui','ja_keigo2']];
 
 /*MONJS-END*/
+
+/* ===================== RUTA DE LISTENING ===================== */
+const LSD={};
+async function lsLoad(){const k=TL();if(LSD[k])return LSD[k];try{const r=await fetch('content/lp_'+k+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)LSD[k]=await r.json();else if(r.status===404)LSD[k]={}}catch(e){}return LSD[k]||null}
+const lsKey=lv=>TL()+'|'+lv;
+function lsProg(lv){S.lsp=S.lsp||{};return S.lsp[lsKey(lv)]||(S.lsp[lsKey(lv)]={})}
+function lsView(v){const el=$('v-search');el.classList.toggle('lsp',v==='path');$('ls-tab-s').classList.toggle('on',v!=='path');$('ls-tab-p').classList.toggle('on',v==='path');S.lsview=v;if(v==='path')lsHome();else{lsStop()}}
+function lsStop(){try{if(LS.au){LS.au.pause();LS.au.removeAttribute('src');LS.au.load()}}catch(e){}try{speechSynthesis.cancel()}catch(e){}LS.fb=null;LS.cur=null}
+const LS={au:null,cur:null,lv:'A1',speed:1};
+const LS_SP=[0.5,0.6,0.75,0.9,1,1.1,1.25,1.5];
+async function lsHome(lv){
+  lsStop();const el=$('ls-path'),D=await lsLoad();
+  if(!D||!Object.keys(D).length){el.innerHTML='<div class="sheet"><p class="msg">La ruta de Listening de este idioma se está preparando. Mientras tanto puedes practicar con videos en "Buscar videos".</p></div>';return}
+  const lvs=Object.keys(D);LS.lv=lv||(lvs.includes(LS.lv)?LS.lv:lvs[0]);lv=LS.lv;
+  const arr=D[lv]||[],pg=lsProg(lv),done=arr.filter((_,i)=>pg['t'+i]&&pg['t'+i].best>=70).length;
+  let h='<div class="al-head"><div class="grow"><h2>🎯 Ruta de Listening</h2><p class="msg">Escucha el audio, responde 5 preguntas y aprueba con 4 aciertos. Puedes bajar o subir la velocidad. La transcripción queda oculta hasta que termines.</p></div></div>';
+  h+='<div class="ls-lv">'+lvs.map(l=>'<button class="'+(l===lv?'on':'')+'" onclick="lsHome(\''+l+'\')">'+l+'</button>').join('')+'</div>';
+  h+='<div class="sheet"><div class="row"><b class="grow">Nivel '+lv+' · '+done+' de '+arr.length+' audios aprobados</b></div><div style="height:8px;border-radius:6px;background:var(--p2);margin-top:8px;overflow:hidden"><div style="height:100%;width:'+Math.round(done/Math.max(1,arr.length)*100)+'%;background:var(--a)"></div></div></div>';
+  let rec=false;
+  arr.forEach((t,i)=>{const x=pg['t'+i],ok=x&&x.best>=70,r=!ok&&!rec;if(r)rec=true;
+    h+='<button class="sheet ls-card" onclick="lsOpen(\''+lv+'\','+i+')"><div class="row"><b class="grow">'+(i+1)+'. '+esc(t.title)+'<span class="ls-kind">'+esc({dialogue:'Diálogo',monologue:'Monólogo',announcement:'Anuncio',interview:'Entrevista'}[t.kind]||t.kind)+'</span></b>'+(ok?'<span class="badge" style="background:#4ade80;color:#000">✔ '+x.best+'%</span>':x?'<span class="badge">Mejor '+x.best+'%</span>':r?'<span class="badge" style="background:var(--a);color:#000">Siguiente</span>':'')+'</div><span class="msg">'+esc(t.topic||'')+(x?' · '+x.tries+' intento'+(x.tries>1?'s':''):'')+'</span></button>'});
+  el.innerHTML=h;
+}
+function lsHash(str){let h=0;for(let i=0;i<str.length;i++)h=(h*31+str.charCodeAt(i))|0;return Math.abs(h)}
+function lsOrder(t,qi){const o=[0,1,2,3],r=lsHash(t.id+'|'+qi);for(let i=3;i>0;i--){const j=(r>>(i*3))%(i+1);[o[i],o[j]]=[o[j],o[i]]}return o}
+async function lsOpen(lv,i){
+  const D=await lsLoad(),t=D&&D[lv]&&D[lv][i];if(!t){toast('No se pudo abrir el audio');return}
+  lsStop();LS.lv=lv;
+  const base='content/audio/ls/'+TL()+'/'+lv+'_'+i;let M=null;
+  try{const r=await fetch(base+'.json?'+LIBCV);if(r.ok){M=await r.json();M.src=base+'.m4a?'+LIBCV}}catch(e){}
+  LS.cur={lv,i,t,M,ans:[],done:false,tr:false,ord:t.qs.map((_,qi)=>lsOrder(t,qi))};
+  lsPlayer(true);window.scrollTo&&window.scrollTo(0,0);
+}
+function lsPlayer(init){
+  const C=LS.cur;if(!C)return;const t=C.t,M=C.M,el=$('ls-path');
+  let h='<div class="al-head"><div class="grow"><h2>🎧 '+esc(t.title)+'</h2><span class="msg">Nivel '+C.lv+' · '+esc(t.topic||'')+'</span></div><button onclick="lsHome(\''+C.lv+'\')">← Ruta</button></div>';
+  if(M){h+='<div class="ls-pl"><div class="ctl"><button class="big on" id="ls-pp" onclick="lsToggle()" aria-label="Reproducir">▶</button><button onclick="lsSeek(-5)" title="Atrás 5 s">⏪ 5s</button><button onclick="lsSeek(5)" title="Adelante 5 s">5s ⏩</button><span class="grow"></span><span id="ls-tm" class="msg">0:00</span></div><input type="range" id="ls-rg" min="0" max="1000" value="0" oninput="lsRg(this.value)"><div class="ls-sp"><button onclick="lsStep(-1)" aria-label="Bajar velocidad">−</button>'+[0.5,0.75,1,1.25].map(v=>'<button data-v="'+v+'" onclick="lsRate('+v+')">'+v+'x</button>').join('')+'<button onclick="lsStep(1)" aria-label="Subir velocidad">+</button><span id="ls-sv" class="msg"></span></div></div>'}
+  else if('speechSynthesis' in window)h+='<div class="ls-pl"><div class="ctl"><button class="big on" id="ls-pp" onclick="lsFbToggle()" aria-label="Reproducir">'+(LS.fb&&LS.fb.playing?'⏸':'▶')+'</button><button onclick="lsFbRestart()">↺ Desde el inicio</button><span class="grow"></span><span class="msg">Voz del dispositivo</span></div><div class="ls-sp"><button onclick="lsStep(-1)" aria-label="Bajar velocidad">−</button>'+[0.5,0.75,1,1.25].map(v=>'<button data-v="'+v+'" onclick="lsRate('+v+')">'+v+'x</button>').join('')+'<button onclick="lsStep(1)" aria-label="Subir velocidad">+</button><span id="ls-sv" class="msg"></span></div></div><p class="msg">Este audio todavía no tiene grabación guardada: lo lee la voz de tu dispositivo.</p>';
+  else h+='<div class="sheet"><p class="msg">El audio de este texto se está preparando. Mientras tanto puedes leer la transcripción.</p></div>';
+  h+='<div class="row"><button onclick="lsTr()">'+(C.tr?'🙈 Ocultar transcripción':'📄 Ver transcripción')+'</button></div>';
+  if(C.tr)h+='<div class="ls-tr sheet">'+t.segs.map((g,k)=>'<div class="ln" data-k="'+k+'" onclick="lsLine('+k+')">'+(t.kind==='dialogue'||t.kind==='interview'?'<b>'+({F:'A',W:'B',M:'B',N:''}[g[0]]||'')+'</b>':'')+esc(g[1])+'</div>').join('')+'</div>';
+  h+='<div class="sheet ls-q"><b>Preguntas</b>'+t.qs.map((q,qi)=>{const ord=C.ord[qi];return '<div class="ls-q" style="margin-top:14px"><div class="qt">'+(qi+1)+'. '+esc(q.q)+'</div>'+ord.map(oi=>{const sel=C.ans[qi]===oi,ok=C.done&&oi===q.answer,no=C.done&&sel&&oi!==q.answer;return '<label class="'+(ok?'ok':no?'no':sel?'sel':'')+'"><input type="radio" name="lsq'+qi+'" '+(sel?'checked ':'')+(C.done?'disabled ':'')+'onchange="lsAns('+qi+','+oi+')">'+esc(q.options[oi])+'</label>'}).join('')+(C.done&&q.explain?'<div class="why">💡 '+esc(q.explain)+'</div>':'')+'</div>'}).join('')+'</div>';
+  if(!C.done)h+='<div class="row" style="margin-top:12px"><button class="on" onclick="lsCheck()">Comprobar respuestas</button></div>';
+  else{const n=t.qs.filter((q,qi)=>C.ans[qi]===q.answer).length,pc=Math.round(n/t.qs.length*100);
+    h+='<div class="sheet" style="margin-top:12px;border:1px solid '+(pc>=70?'var(--g)':'var(--r)')+'"><b>'+(pc>=70?'✔ Audio aprobado':'Aún no aprobado')+' con '+n+'/'+t.qs.length+'</b><p class="msg">'+(pc>=70?'Revisa las explicaciones y la transcripción. Tu avance ya quedó guardado.':'Necesitas 4 de 5. Vuelve a escuchar (puedes bajar la velocidad) y reintenta.')+'</p><div class="row"><button onclick="lsHome(\''+C.lv+'\')">🎯 Volver a la ruta</button>'+(pc<70?'<button class="on" onclick="lsRetry()">↺ Reintentar</button>':'')+'</div></div>'}
+  const keepT=LS.au?LS.au.currentTime:0,was=LS.au&&!LS.au.paused;
+  el.innerHTML=h;lsBind(init,keepT,was);
+}
+function lsBind(init,keepT,was){
+  const C=LS.cur;if(C&&!C.M){lsRateUi();return}
+  if(!C||!C.M)return;
+  if(!LS.au){LS.au=new Audio();LS.au.preservesPitch=true;LS.au.preload='auto'}
+  const au=LS.au;
+  if(init||au.dataset.k!==C.M.src){au.src=C.M.src;au.dataset.k=C.M.src;au.playbackRate=LS.speed}
+  au.ontimeupdate=()=>{const d=au.duration||C.M.d||1,rg=$('ls-rg'),tm=$('ls-tm');if(rg&&!LS.drag)rg.value=Math.round(au.currentTime/d*1000);if(tm)tm.textContent=lsFmt(au.currentTime)+' / '+lsFmt(d);
+    if(C.tr){let k=0;for(let i=0;i<C.M.t.length;i++){if(C.M.t[i]<=au.currentTime+.05)k=i;else break}document.querySelectorAll('.ls-tr .ln').forEach(e=>e.classList.toggle('now',+e.dataset.k===k&&!au.paused))}};
+  au.onplay=au.onpause=au.onended=()=>{const b=$('ls-pp');if(b)b.textContent=au.paused?'▶':'⏸'};
+  au.onerror=()=>toast('No se pudo cargar el audio');
+  if(!init){try{au.currentTime=keepT}catch(e){}if(was)au.play().catch(()=>{})}
+  lsRateUi();const b=$('ls-pp');if(b)b.textContent=au.paused?'▶':'⏸';
+}
+const lsFmt=x=>{x=Math.max(0,Math.floor(x||0));return Math.floor(x/60)+':'+String(x%60).padStart(2,'0')};
+function lsToggle(){const au=LS.au;if(!au)return;if(au.paused){au.playbackRate=LS.speed;au.play().catch(()=>toast('No se pudo reproducir'))}else au.pause()}
+function lsSeek(d){const au=LS.au;if(!au)return;au.currentTime=Math.max(0,Math.min((au.duration||1e9)-.1,au.currentTime+d))}
+function lsRg(v){const au=LS.au;if(au&&au.duration){LS.drag=1;au.currentTime=v/1000*au.duration;clearTimeout(LS._d);LS._d=setTimeout(()=>LS.drag=0,300)}}
+function lsRate(v){LS.speed=v;if(LS.au)LS.au.playbackRate=v;lsRateUi();if(LS.fb&&LS.fb.playing)lsFbGo(LS.fb.k)}
+function lsStep(d){let i=LS_SP.findIndex(x=>Math.abs(x-LS.speed)<.01);if(i<0)i=4;lsRate(LS_SP[Math.max(0,Math.min(LS_SP.length-1,i+d))])}
+function lsRateUi(){document.querySelectorAll('.ls-sp button[data-v]').forEach(b=>b.classList.toggle('on',Math.abs(+b.dataset.v-LS.speed)<.01));const e=$('ls-sv');if(e)e.textContent=LS.speed===1?'1x · Normal':LS.speed+'x'}
+function lsLine(k){const C=LS.cur;if(!C||!C.M||!LS.au)return;LS.au.currentTime=C.M.t[k]||0;LS.au.playbackRate=LS.speed;LS.au.play().catch(()=>{})}
+function lsTr(){const C=LS.cur;if(!C)return;C.tr=!C.tr;lsPlayer(false)}
+function lsAns(qi,oi){const C=LS.cur;if(!C||C.done)return;C.ans[qi]=oi;const lb=document.querySelectorAll('input[name="lsq'+qi+'"]');lb.forEach(i=>i.closest('label').classList.remove('sel'));const r=[...lb].find(i=>i.checked);if(r)r.closest('label').classList.add('sel')}
+function lsCheck(){const C=LS.cur;if(!C)return;const miss=C.t.qs.findIndex((_,qi)=>C.ans[qi]==null);if(miss>=0){toast('Responde la pregunta '+(miss+1)+' antes de comprobar');return}
+  C.done=true;C.tr=true;const n=C.t.qs.filter((q,qi)=>C.ans[qi]===q.answer).length,pc=Math.round(n/C.t.qs.length*100),pg=lsProg(C.lv),o=pg['t'+C.i]||{best:0,tries:0};
+  pg['t'+C.i]={best:Math.max(o.best||0,pc),last:pc,tries:(o.tries||0)+1,d:Date.now()};save();
+  try{if(pc>=70&&typeof confetti==='function')confetti(60)}catch(e){}
+  lsPlayer(false);window.scrollTo&&window.scrollTo(0,0)}
+function lsRetry(){const C=LS.cur;if(!C)return;C.ans=[];C.done=false;C.tr=false;lsPlayer(false);window.scrollTo&&window.scrollTo(0,0)}
+
+/* respaldo: si un audio aún no tiene grabación, lo lee la voz del dispositivo, hablante por hablante */
+function lsFbGo(k){const C=LS.cur;if(!C||!('speechSynthesis' in window))return;try{speechSynthesis.cancel()}catch(e){}
+  const tok=((LS.fb&&LS.fb.tok)||0)+1;LS.fb={tok,k,playing:true};const b=$('ls-pp');if(b)b.textContent='⏸';
+  if(k>=C.t.segs.length){LS.fb={tok,k:0,playing:false};if(b)b.textContent='▶';return}
+  const g=C.t.segs[k],u=new SpeechSynthesisUtterance(g[1]);u.lang=tlTTS();u.rate=Math.max(.3,Math.min(2,.9*LS.speed));u.pitch={F:1.1,W:1.25,M:.8,N:1}[g[0]]||1;u.volume=vol();
+  try{const v=pickVoice();if(v)u.voice=v}catch(e){}
+  u.onend=()=>{if(LS.fb&&LS.fb.tok===tok)lsFbGo(k+1)};u.onerror=e=>{if(LS.fb&&LS.fb.tok===tok&&e.error!=='interrupted'&&e.error!=='canceled'){LS.fb.playing=false;toast('No se pudo reproducir la voz del dispositivo')}};
+  speechSynthesis.speak(u)}
+function lsFbToggle(){if(LS.fb&&LS.fb.playing){const k=LS.fb.k;try{speechSynthesis.cancel()}catch(e){}LS.fb={tok:LS.fb.tok+1,k,playing:false};const b=$('ls-pp');if(b)b.textContent='▶'}else lsFbGo(LS.fb?LS.fb.k:0)}
+function lsFbRestart(){lsFbGo(0)}
+{const _sh=show;show=function(v){const r=_sh.apply(this,arguments);try{if(v!=='search'&&v!=='listening')lsStop();else if(S.lsview==='path')lsView('path')}catch(e){}return r}}
 </script>
 </body>
 </html>

@@ -1,0 +1,31 @@
+from lp_h import Q,L
+TEXTS=[
+L("Ein Zimmer reservieren","Reisen","dialogue",[
+("F","Hotel Seeblick, guten Tag."),
+("M","Guten Tag. Ich möchte ein Zimmer für zwei Nächte reservieren, ab Freitag."),
+("F","Ein Einzelzimmer oder ein Doppelzimmer?"),
+("M","Ein Doppelzimmer, bitte. Was kostet es?"),
+("F","Neunzig Euro pro Nacht, das Frühstück ist inklusive."),
+("M","Sehr gut. Gibt es einen Parkplatz?"),
+("F","Ja, aber er kostet zehn Euro pro Tag."),
+("M","In Ordnung. Mein Name ist Martin Becker."),
+("F","Danke, Herr Becker. Bis Freitag!")],
+[Q('d',0,'Wie lange bleibt Herr Becker?','Zwei Nächte','Eine Nacht','Eine Woche','Fünf Nächte','„Für zwei Nächte.“'),
+ Q('d',0,'Welches Zimmer nimmt er?','Ein Doppelzimmer','Ein Einzelzimmer','Eine Suite','Ein Bett im Schlafsaal','„Ein Doppelzimmer, bitte.“'),
+ Q('d',0,'Wie viel kostet das Zimmer pro Nacht?','Neunzig Euro','Zehn Euro','Hundertzehn Euro','Vierzig Euro','„Neunzig Euro pro Nacht.“'),
+ Q('d',0,'Was ist inklusive?','Das Frühstück','Das Abendessen','Der Parkplatz','Das Taxi','„Das Frühstück ist inklusive.“'),
+ Q('d',0,'Was kostet der Parkplatz?','Zehn Euro pro Tag','Er ist kostenlos','Zwanzig Euro pro Tag','Zehn Euro pro Woche','„Zehn Euro pro Tag.“')]),
+L("Pläne fürs Wochenende","Freizeit","dialogue",[
+("M","Was machst du am Wochenende, Julia?"),
+("F","Am Samstagvormittag gehe ich auf den Markt. Dann esse ich bei meinen Eltern. Und du?"),
+("M","Ich spiele mit Freunden Fußball und abends gehe ich mit meiner Schwester ins Kino."),
+("F","Welchen Film seht ihr?"),
+("M","Eine deutsche Komödie. Am Sonntag bleibe ich zu Hause, denn es soll regnen."),
+("F","Ich mache einen Spaziergang auf dem Land, wenn das Wetter gut ist."),
+("M","Dann wünsche ich dir ein schönes Wochenende!")],
+[Q('d',0,'Was macht Julia am Samstagvormittag?','Sie geht auf den Markt','Sie spielt Fußball','Sie geht ins Kino','Sie schläft','„Ich gehe auf den Markt.“'),
+ Q('d',0,'Mit wem spielt der Mann Fußball?','Mit Freunden','Mit seiner Schwester','Mit Julia','Mit den Eltern','„Mit Freunden Fußball.“'),
+ Q('d',0,'Welchen Film sehen sie?','Eine deutsche Komödie','Einen Horrorfilm','Einen Zeichentrickfilm','Einen Liebesfilm','„Eine deutsche Komödie.“'),
+ Q('d',0,'Warum bleibt der Mann am Sonntag zu Hause?','Es soll regnen','Er ist krank','Er arbeitet','Er reist','„Es soll regnen.“'),
+ Q('d',0,'Was macht Julia bei gutem Wetter?','Einen Spaziergang auf dem Land','Einkaufen','Sport','Nichts','„Einen Spaziergang auf dem Land.“')]),
+]

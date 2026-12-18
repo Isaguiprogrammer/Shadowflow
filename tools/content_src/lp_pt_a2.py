@@ -1,0 +1,31 @@
+from lp_h import Q,L
+TEXTS=[
+L("Reservando um hotel","Viagens","dialogue",[
+("F","Hotel Mar Azul, bom dia."),
+("M","Bom dia. Eu queria reservar um quarto para duas noites, a partir de sexta-feira."),
+("F","Quarto de casal ou de solteiro?"),
+("M","De casal, por favor. Quanto custa?"),
+("F","São cento e vinte reais por noite, com café da manhã incluído."),
+("M","Ótimo. Tem estacionamento?"),
+("F","Tem, mas é pago: vinte reais por dia."),
+("M","Tudo bem. Meu nome é Pedro Santos."),
+("F","Obrigada, senhor Pedro. Até sexta!")],
+[Q('d',0,'Quantas noites o homem vai ficar?','Duas','Uma','Cinco','Uma semana','« Para duas noites. »'),
+ Q('d',0,'Que tipo de quarto ele quer?','De casal','De solteiro','Uma suíte familiar','Um dormitório','« De casal, por favor. »'),
+ Q('d',0,'Quanto custa por noite?','Cento e vinte reais','Vinte reais','Duzentos reais','Cinquenta reais','« Cento e vinte reais por noite. »'),
+ Q('d',0,'O que está incluído?','Café da manhã','Jantar','Estacionamento','Táxi','« Café da manhã incluído. »'),
+ Q('d',0,'Como é o estacionamento?','Pago, vinte reais por dia','Grátis','Fechado','Longe','« É pago: vinte reais por dia. »')]),
+L("Planos para o fim de semana","Tempo livre","dialogue",[
+("M","O que você vai fazer no fim de semana, Laura?"),
+("F","No sábado de manhã, eu vou à feira. Depois almoço com meus pais. E você?"),
+("M","Eu vou jogar futebol com uns amigos e à noite vou ao cinema com minha irmã."),
+("F","Que filme vocês vão ver?"),
+("M","Uma comédia brasileira. No domingo, vou ficar em casa porque vai chover."),
+("F","Eu vou fazer uma caminhada no campo, se o tempo estiver bom."),
+("M","Bom fim de semana, então!")],
+[Q('d',0,'O que Laura faz no sábado de manhã?','Vai à feira','Joga futebol','Vai ao cinema','Dorme','« Eu vou à feira. »'),
+ Q('d',0,'Com quem o homem joga futebol?','Com amigos','Com a irmã','Com Laura','Com os pais','« Jogar futebol com uns amigos. »'),
+ Q('d',0,'Que filme vão ver?','Uma comédia brasileira','Um filme de terror','Um desenho','Um romance','« Uma comédia brasileira. »'),
+ Q('d',0,'Por que ele fica em casa no domingo?','Vai chover','Está doente','Vai trabalhar','Vai viajar','« Vai chover. »'),
+ Q('d',0,'O que Laura vai fazer no domingo se o tempo estiver bom?','Uma caminhada no campo','Compras','Esporte','Nada','« Uma caminhada no campo. »')]),
+]
