@@ -1178,7 +1178,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v45.20: onda y sombra */
+/* intro v45.21: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1462,11 +1462,12 @@ body.lwbody{overflow:hidden}
 .lw-line{background:#243249}
 
 /*MONCSS-END*/
+.ls-in{background:var(--bg2,#1b1d24);color:inherit;border:1px solid var(--bd,#3a3d48);border-radius:8px;padding:8px 10px;font:inherit;max-width:100%;box-sizing:border-box}.ls-in.ok{border-color:var(--g)}.ls-in.no{border-color:var(--r)}.ls-cl .ln{margin:8px 0;line-height:2.1}.ls-cl .nb{display:inline-block;font-size:.7em;opacity:.7;margin:0 3px 0 6px}button.mini{font-size:.78em;padding:3px 8px;margin-left:6px}
 </style>
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.20</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.21</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1589,7 +1590,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v45.20</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v45.21</span></div>
  </div>
 </section>
 
@@ -3708,7 +3709,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v45.20: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v45.21: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -9753,7 +9754,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='45u';
+const LIBCV='45v';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -12584,7 +12585,7 @@ async function lsOpen(lv,i){
   lsStop();LS.lv=lv;
   const base='content/audio/ls/'+TL()+'/'+lv+'_'+i;let M=null;
   try{const r=await fetch(base+'.json?'+LIBCV);if(r.ok){M=await r.json();M.src=base+'.m4a?'+LIBCV}}catch(e){}
-  LS.cur={lv,i,t,M,ans:[],done:false,tr:!!t.real,ord:t.qs.map((_,qi)=>lsOrder(t,qi))};
+  LS.cur={lv,i,t,M,ans:[],done:false,tr:!!t.real&&!t.qs.length,ord:t.qs.map((_,qi)=>lsOrder(t,qi))};
   lsPlayer(true);window.scrollTo&&window.scrollTo(0,0);
 }
 function lsPlayer(init){
@@ -12596,10 +12597,10 @@ function lsPlayer(init){
   h+='<div class="row"><button onclick="lsTr()">'+(C.tr?'🙈 Ocultar transcripción':'📄 Ver transcripción')+'</button></div>';
   if(C.tr)h+='<div class="ls-tr sheet'+(t.real?' rl':'')+'">'+t.segs.map((g,k)=>'<div class="ln" data-k="'+k+'" onclick="lsLine('+k+')">'+(t.real&&M&&M.t?'<small class="msg">'+lsFmt(M.t[k]||0)+'</small> ':'')+(t.kind==='dialogue'||t.kind==='interview'?'<b>'+({F:'A',W:'B',M:'B',N:''}[g[0]]||'')+'</b>':'')+esc(g[1])+'</div>').join('')+'</div>';
   if(!t.qs.length){const pg0=lsProg(C.lv),x0=pg0['t'+C.i];h+='<div class="row" style="margin-top:12px"><button class="'+(x0&&x0.best>=70?'':'on')+'" onclick="lsHeard()">'+(x0&&x0.best>=70?'✔ Escuchado':'✔ Marcar como escuchado')+'</button><button onclick="lsHome(\''+C.lv+'\')">🎯 Volver a la ruta</button></div>'}
-  else h+='<div class="sheet ls-q"><b>Preguntas</b>'+t.qs.map((q,qi)=>{const ord=C.ord[qi];return '<div class="ls-q" style="margin-top:14px"><div class="qt">'+(qi+1)+'. '+esc(q.q)+'</div>'+ord.map(oi=>{const sel=C.ans[qi]===oi,ok=C.done&&oi===q.answer,no=C.done&&sel&&oi!==q.answer;return '<label class="'+(ok?'ok':no?'no':sel?'sel':'')+'"><input type="radio" name="lsq'+qi+'" '+(sel?'checked ':'')+(C.done?'disabled ':'')+'onchange="lsAns('+qi+','+oi+')">'+esc(q.options[oi])+'</label>'}).join('')+(C.done&&q.explain?'<div class="why">💡 '+esc(q.explain)+'</div>':'')+'</div>'}).join('')+'</div>';
+  else h+=lsQHtml(C);
   if(!t.qs.length){}
   else if(!C.done)h+='<div class="row" style="margin-top:12px"><button class="on" onclick="lsCheck()">Comprobar respuestas</button></div>';
-  else{const n=t.qs.filter((q,qi)=>C.ans[qi]===q.answer).length,pc=Math.round(n/t.qs.length*100);
+  else{const n=t.qs.filter((q,qi)=>lsOk(C,qi)).length,pc=Math.round(n/t.qs.length*100);
     h+='<div class="sheet" style="margin-top:12px;border:1px solid '+(pc>=70?'var(--g)':'var(--r)')+'"><b>'+(pc>=70?'✔ Audio aprobado':'Aún no aprobado')+' con '+n+'/'+t.qs.length+'</b><p class="msg">'+(pc>=70?'Revisa las explicaciones y la transcripción. Tu avance ya quedó guardado.':'Necesitas 4 de 5. Vuelve a escuchar (puedes bajar la velocidad) y reintenta.')+'</p><div class="row"><button onclick="lsHome(\''+C.lv+'\')">🎯 Volver a la ruta</button>'+(pc<70?'<button class="on" onclick="lsRetry()">↺ Reintentar</button>':'')+'</div></div>'}
   const keepT=LS.au?LS.au.currentTime:0,was=LS.au&&!LS.au.paused;
   el.innerHTML=h;lsBind(init,keepT,was);
@@ -12610,7 +12611,7 @@ function lsBind(init,keepT,was){
   if(!LS.au){LS.au=new Audio();LS.au.preservesPitch=true;LS.au.preload='auto'}
   const au=LS.au;
   if(init||au.dataset.k!==C.M.src){au.src=C.M.src;au.dataset.k=C.M.src;au.playbackRate=LS.speed}
-  au.ontimeupdate=()=>{const d=au.duration||C.M.d||1,rg=$('ls-rg'),tm=$('ls-tm');if(rg&&!LS.drag)rg.value=Math.round(au.currentTime/d*1000);if(tm)tm.textContent=lsFmt(au.currentTime)+' / '+lsFmt(d);
+  au.ontimeupdate=()=>{if(LS.stopAt!=null&&au.currentTime>=LS.stopAt){au.pause();LS.stopAt=null}const d=au.duration||C.M.d||1,rg=$('ls-rg'),tm=$('ls-tm');if(rg&&!LS.drag)rg.value=Math.round(au.currentTime/d*1000);if(tm)tm.textContent=lsFmt(au.currentTime)+' / '+lsFmt(d);
     if(C.tr){let k=0;for(let i=0;i<C.M.t.length;i++){if(C.M.t[i]<=au.currentTime+.05)k=i;else break}document.querySelectorAll('.ls-tr .ln').forEach(e=>{const on=+e.dataset.k===k&&!au.paused;if(on&&!e.classList.contains('now')){const bx=e.parentNode;if(bx&&bx.scrollHeight>bx.clientHeight)bx.scrollTop=e.offsetTop-bx.clientHeight/3}e.classList.toggle('now',on)})}};
   au.onplay=au.onpause=au.onended=()=>{const b=$('ls-pp');if(b)b.textContent=au.paused?'▶':'⏸'};
   au.onerror=()=>{if(au.getAttribute('src')&&au.error)toast('No se pudo cargar el audio')};
@@ -12624,16 +12625,39 @@ function lsRg(v){const au=LS.au;if(au&&au.duration){LS.drag=1;au.currentTime=v/1
 function lsRate(v){LS.speed=v;if(LS.au)LS.au.playbackRate=v;lsRateUi();if(LS.fb&&LS.fb.playing)lsFbGo(LS.fb.k)}
 function lsStep(d){let i=LS_SP.findIndex(x=>Math.abs(x-LS.speed)<.01);if(i<0)i=4;lsRate(LS_SP[Math.max(0,Math.min(LS_SP.length-1,i+d))])}
 function lsRateUi(){document.querySelectorAll('.ls-sp button[data-v]').forEach(b=>b.classList.toggle('on',Math.abs(+b.dataset.v-LS.speed)<.01));const e=$('ls-sv');if(e)e.textContent=LS.speed===1?'1x · Normal':LS.speed+'x'}
-function lsLine(k){const C=LS.cur;if(!C||!C.M||!LS.au)return;LS.au.currentTime=C.M.t[k]||0;LS.au.playbackRate=LS.speed;LS.au.play().catch(()=>{})}
+function lsLine(k){const C=LS.cur;if(!C||!C.M||!LS.au)return;LS.stopAt=null;LS.au.currentTime=C.M.t[k]||0;LS.au.playbackRate=LS.speed;LS.au.play().catch(()=>{})}
 function lsTr(){const C=LS.cur;if(!C)return;C.tr=!C.tr;lsPlayer(false)}
 function lsAns(qi,oi){const C=LS.cur;if(!C||C.done)return;C.ans[qi]=oi;const lb=document.querySelectorAll('input[name="lsq'+qi+'"]');lb.forEach(i=>i.closest('label').classList.remove('sel'));const r=[...lb].find(i=>i.checked);if(r)r.closest('label').classList.add('sel')}
-function lsCheck(){const C=LS.cur;if(!C)return;const miss=C.t.qs.findIndex((_,qi)=>C.ans[qi]==null);if(miss>=0){toast('Responde la pregunta '+(miss+1)+' antes de comprobar');return}
-  C.done=true;C.tr=true;const n=C.t.qs.filter((q,qi)=>C.ans[qi]===q.answer).length,pc=Math.round(n/C.t.qs.length*100),pg=lsProg(C.lv),o=pg['t'+C.i]||{best:0,tries:0};
+function lsCheck(){const C=LS.cur;if(!C)return;const miss=C.t.qs.findIndex((_,qi)=>C.ans[qi]==null||C.ans[qi]==='');if(miss>=0){toast('Responde la pregunta '+(miss+1)+' antes de comprobar');return}
+  C.done=true;C.tr=true;const n=C.t.qs.filter((q,qi)=>lsOk(C,qi)).length,pc=Math.round(n/C.t.qs.length*100),pg=lsProg(C.lv),o=pg['t'+C.i]||{best:0,tries:0};
   pg['t'+C.i]={best:Math.max(o.best||0,pc),last:pc,tries:(o.tries||0)+1,d:Date.now()};save();
   try{if(pc>=70&&typeof confetti==='function')confetti(60)}catch(e){}
   lsPlayer(false);window.scrollTo&&window.scrollTo(0,0)}
+
+/* preguntas de escritura: palabra, 2-3 palabras, frase completa y texto con huecos */
+function lsNorm(x){return String(x||'').normalize('NFKC').toLowerCase().replace(/[’‘`]/g,"'").replace(/[^\p{L}\p{N}' ]+/gu,' ').replace(/\s+/g,' ').trim()}
+function lsLev(a,b){const m=a.length,n=b.length;if(!m)return n;if(!n)return m;let p=[...Array(n+1).keys()];for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
+function lsTokEq(a,b){if(a===b)return true;const L=Math.max(a.length,b.length),t=L>=9?2:L>=5?1:0;return t>0&&lsLev(a,b)<=t}
+function lsTyped(q,v){const u=lsNorm(v);if(!u)return false;const cj=/[\u3040-\u30ff\u3400-\u9fff]/.test(q.a[0]);
+  return q.a.some(ans=>{const g=lsNorm(ans);if(cj){const A=g.replace(/ /g,''),B=u.replace(/ /g,'');return A.length?1-lsLev(A,B)/Math.max(A.length,B.length)>=(q.mode==='line'?.8:.99):false}
+    const G=g.split(' '),U=u.split(' ');if(q.mode!=='line')return G.length===U.length&&G.every((w,i)=>lsTokEq(w,U[i]));
+    const d=[...Array(G.length+1)].map(()=>Array(U.length+1).fill(0));for(let i=1;i<=G.length;i++)for(let j=1;j<=U.length;j++)d[i][j]=lsTokEq(G[i-1],U[j-1])?d[i-1][j-1]+1:Math.max(d[i-1][j],d[i][j-1]);
+    return d[G.length][U.length]/Math.max(G.length,U.length)>=.8&&U.length<=G.length+2})}
+function lsOk(C,qi){const q=C.t.qs[qi],v=C.ans[qi];return q.kind==='type'?lsTyped(q,v):v===q.answer}
+function lsTy(qi,v){const C=LS.cur;if(!C||C.done)return;C.ans[qi]=v}
+function lsHear(k){const C=LS.cur;if(!C||!C.M||!LS.au)return;LS.au.currentTime=C.M.t[k]||0;LS.au.playbackRate=LS.speed;const nx=C.M.t[k+1];LS.stopAt=nx!=null?nx+.05:null;LS.au.play().catch(()=>{})}
+function lsQHtml(C){const t=C.t;let h='<div class="sheet ls-q"><b>Preguntas</b>';
+  const hear=q=>(q.k!=null&&C.M&&C.M.t)?' <button class="mini" onclick="lsHear('+q.k+')">▶ Escuchar esta parte</button>':'';
+  const inp=(q,qi,w)=>{const ok=C.done&&lsTyped(q,C.ans[qi]);return '<input type="text" class="ls-in'+(C.done?(ok?' ok':' no'):'')+'" style="width:'+w+'" autocomplete="off" autocapitalize="off" spellcheck="false" value="'+esc(C.ans[qi]||'')+'" '+(C.done?'disabled ':'')+'oninput="lsTy('+qi+',this.value)" placeholder="…">'};
+  if(t.cl){h+='<p class="msg" style="margin-top:8px">Escucha el audio y completa los '+t.qs.length+' huecos con lo que oyes (puedes usar «▶ Escuchar esta parte»).</p><div class="ls-cl">';
+    t.cl.forEach((ln,k)=>{h+='<div class="ln">'+esc(ln).replace(/\{(\d+)\}/g,(m,n)=>{n=+n;const q=t.qs[n];if(!q)return '___';return '<span class="nb">'+(n+1)+'</span>'+inp(q,n,Math.max(7,Math.min(22,(q.a[0].length+3)*.62))+'em')+(C.done&&!lsTyped(q,C.ans[n])?'<span class="why">→ '+esc(q.a[0])+'</span>':'')})+(t.qs.some(q=>q.k===k)&&C.M&&C.M.t?' <button class="mini" onclick="lsHear('+k+')">▶</button>':'')+'</div>'});h+='</div>'}
+  else h+=t.qs.map((q,qi)=>{let x='<div class="ls-q" style="margin-top:14px"><div class="qt">'+(qi+1)+'. '+esc(q.q).replace('_____','<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>')+hear(q)+'</div>';
+    if(q.kind==='type'){x+='<div style="margin-top:6px">'+inp(q,qi,q.mode==='line'?'100%':q.mode==='phrase'?'14em':'9em')+'</div>'+(C.done?'<div class="why">'+(lsTyped(q,C.ans[qi])?'✔ ':'✖ ')+'Respuesta: <b>'+esc(q.a[0])+'</b>'+(q.explain?'<br>💡 '+esc(q.explain):'')+'</div>':'')}
+    else{x+=C.ord[qi].map(oi=>{const sel=C.ans[qi]===oi,ok=C.done&&oi===q.answer,no=C.done&&sel&&oi!==q.answer;return '<label class="'+(ok?'ok':no?'no':sel?'sel':'')+'"><input type="radio" name="lsq'+qi+'" '+(sel?'checked ':'')+(C.done?'disabled ':'')+'onchange="lsAns('+qi+','+oi+')">'+esc(q.options[oi])+'</label>'}).join('')+(C.done&&q.explain?'<div class="why">💡 '+esc(q.explain)+'</div>':'')}
+    return x+'</div>'}).join('');
+  return h+'</div>'}
 function lsHeard(){const C=LS.cur;if(!C)return;const pg=lsProg(C.lv),o=pg['t'+C.i]||{tries:0};pg['t'+C.i]={best:100,last:100,tries:(o.tries||0)+1,d:Date.now()};save();toast('✔ Guardado');lsPlayer(false)}
-function lsRetry(){const C=LS.cur;if(!C)return;C.ans=[];C.done=false;C.tr=false;lsPlayer(false);window.scrollTo&&window.scrollTo(0,0)}
+function lsRetry(){const C=LS.cur;if(!C)return;C.ans=[];C.done=false;C.tr=!!(C.t.real&&!C.t.qs.length);lsPlayer(false);window.scrollTo&&window.scrollTo(0,0)}
 
 /* respaldo: si un audio aún no tiene grabación, lo lee la voz del dispositivo, hablante por hablante */
 function lsFbGo(k){const C=LS.cur;if(!C||!('speechSynthesis' in window))return;try{speechSynthesis.cancel()}catch(e){}
