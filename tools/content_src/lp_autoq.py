@@ -1,6 +1,8 @@
 # Automatic question generator for listening items that carry a transcript (segs).
 import re,hashlib
 EN_STOP=set("""a about above after again all also am an and any are aren't as at be because been before being below between both but by can can't cannot could couldn't did didn't do does doesn't doing don't down during each few for from further had hadn't has hasn't have haven't having he her here hers herself him himself his how i if in into is isn't it its itself just let's me more most mustn't my myself no nor not of off on once only or other ought our ours ourselves out over own same shan't she should shouldn't so some such than that the their theirs them themselves then there these they this those through to too under until up very was wasn't we were weren't what when where which while who whom why will with won't would wouldn't you your yours yourself yourselves really actually something thing things people because maybe going gonna kind quite think know like really right yeah okay well""".split())
+FR_STOP=set("le la les un une des du de d l au aux et ou mais donc or ni car que qui quoi dont où ce cet cette ces se sa son ses leur leurs mon ma mes ton ta tes notre nos votre vos il elle ils elles on nous vous je tu me te lui y en ne pas plus très trop aussi comme si bien tout tous toute toutes être avoir est sont était étaient sera ont avait avaient été fait faire peut peuvent pour par sur sous dans avec sans chez entre vers après avant depuis pendant contre selon alors ainsi encore déjà même autre autres quand cela ceci celui celle ceux elles dit disent veut très ici là puis cette cet quelque quelques plusieurs chaque notamment".split())
+STOPS={'en':EN_STOP,'fr':FR_STOP}
 WORD=re.compile(r"[^\W\d_]+(?:['’\-][^\W\d_]+)*",re.U)
 def h(*a):return int(hashlib.md5('|'.join(map(str,a)).encode()).hexdigest()[:8],16)
 def sentences(segs):
@@ -28,6 +30,9 @@ def elig(kd,s,ws,stop):
 def make(item,lv,lang='en',stop=EN_STOP,plan=None,seed=''):
     segs=item['segs'];S=sentences(segs)
     if len(S)<3:return []
+    if stop is not EN_STOP:
+        S2=[x for x in S if not any(w[0].isupper() for w in x[2][1:])]
+        if len(S2)>=6:S=S2
     allw=[w for _,_,ws in S for w in ws if content(w,stop)]
     qs=[];used=set();m=len(plan)
     for qi,kd in enumerate(plan):

@@ -13,18 +13,18 @@ for lang in ['en','de','fr','pt','zh','ja']:
                     if l2==lv:
                         m.TEXTS[i2]['segs'][pos:pos]=[[a,b] for a,b in add]
             except ModuleNotFoundError: pass
-        if lang=='en' and os.path.exists(os.path.join(os.path.dirname(__file__),'real_en.json')):
-            m.TEXTS=m.TEXTS+json.load(open(os.path.join(os.path.dirname(__file__),'real_en.json'),encoding='utf8')).get(lv,[])
-        if lang=='en':
+        if os.path.exists(os.path.join(os.path.dirname(__file__),'real_%s.json'%lang)):
+            m.TEXTS=m.TEXTS+json.load(open(os.path.join(os.path.dirname(__file__),'real_%s.json'%lang),encoding='utf8')).get(lv,[])
+        if lang in('en','fr'):
             import lp_autoq as A
             for i,t in enumerate(m.TEXTS):
                 sd=lang+lv+str(i)
                 if t.get('real') and not t['qs']:
                     if lv in('B2','C1','C2') and i%3==2:
-                        r=A.cloze(t,lv,seed=sd)
+                        r=A.cloze(t,lv,seed=sd,stop=A.STOPS[lang])
                         if r:t['qs'],t['cl']=r;continue
-                    t['qs']=A.make(t,lv,plan=A.PLANS[lv],seed=sd)
-                elif not t.get('real') and lv in('B1','B2','C1','C2'):
+                    t['qs']=A.make(t,lv,plan=A.PLANS[lv],seed=sd,stop=A.STOPS[lang])
+                elif lang=='en' and not t.get('real') and lv in('B1','B2','C1','C2'):
                     rp={'B1':['gap1'],'B2':['gap1','gap2'],'C1':['gap2','gap3'],'C2':['gap3','line']}[lv]
                     nq=A.make(t,lv,plan=rp,seed=sd+'x')
                     if len(nq)==len(rp):t['qs']=t['qs'][:5-len(rp)]+nq
