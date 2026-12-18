@@ -94,6 +94,7 @@ REL=r"\b(?:whose|which|whom|where)\b"
 HEDGE=r"\b(?:arguably|it could be argued|tend(?:s)? to|seems? to|appears? to|may well|to some extent|it is likely|to a certain extent)\b"
 COMP=r"\b\w+er than\b|\bmore \w+ than\b|\bless \w+ than\b"
 W_={}
+LST={'A1':[],'A2':[],'B1':[],'B2':[2],'C1':[2],'C2':[2]}
 W_['A1']=dict(title='About you',prompt='Write about yourself and your family. (Escribe sobre ti y tu familia.)',min=25,reqs=[
  dict(id='wc',ty='wc',n=25,l='Al menos 25 palabras',tip='Escribe frases cortas: "My name is Ana. I am 20. I live in Lima."'),
  dict(id='be',ty='re',re=r"\b(?:i am|i'm|my name is)\b",n=1,l='Usa "I am" o "My name is"',tip='Ej.: My name is Carlos. I am 25.'),
@@ -131,7 +132,60 @@ W_['C1']=dict(title='Essay: technology and meaning',prompt='"Technology makes ou
  dict(id='hd',ty='re',re=HEDGE,n=1,l='Un matiz (hedging)',tip='arguably, it could be argued that, tends to, seems to…'),
  dict(id='pr',ty='par',n=4,l='4 párrafos',tip='Intro, punto a favor, punto en contra, conclusión.'),
  dict(id='uq',ty='uniq',n=0.5,l='Vocabulario variado (no repetir lo mismo)',tip='Evita repetir las mismas palabras; usa sinónimos.')])
-LST={'A1':[2],'A2':[2],'B1':[2],'B2':[1,3],'C1':[1,3]}
-out=dict(R=R,P=P,W=W_,L=LST)
+
+# ---- ampliaciones v2: más escritura de palabras desde B1, textos con huecos, C2 ----
+def G(q,a,e,pid,t='Texto con huecos (open cloze)'):return dict(ty='cl',q=q,a=a,e=e,t=t,pid=pid)
+P['g_b1']="Last summer I decided to learn (1) ______ cook. My mother has always been a great cook, (2) ______ I asked her to teach me. At first I made lots of mistakes; I burnt the rice and (3) ______ too much salt in the soup. However, I didn't give up, and now I can prepare dinner for the (4) ______ family. I have cooked dinner every weekend (5) ______ July."
+R['B1']+=[G('Hueco 1',['to'],'learn + to + verbo.','g_b1'),G('Hueco 2',['so'],'Resultado: so.','g_b1'),G('Hueco 3',['put','added'],'put/add salt.','g_b1'),G('Hueco 4',['whole','entire'],'the whole family.','g_b1'),G('Hueco 5',['since'],'since + punto en el tiempo.','g_b1'),
+ W('The hotel staff were extremely ____.','HELP',['helpful'],'help → helpful.')]
+P['g_b2']="Many people believe that learning a language is easier for children, (1) ______ this is not always true. Adults often have (2) ______ advantage of better study habits. (3) ______ spite of this, most adults give up before reaching fluency, mainly (4) ______ they expect results too quickly. Experts suggest that regular short sessions are far more effective (5) ______ occasional long ones."
+R['B2']+=[G('Hueco 1',['but','yet'],'Contraste: but.','g_b2'),G('Hueco 2',['an','the'],'an advantage.','g_b2'),G('Hueco 3',['in'],'in spite of.','g_b2'),G('Hueco 4',['because'],'mainly because.','g_b2'),G('Hueco 5',['than'],'more effective than.','g_b2'),
+ W('There has been a ____ increase in prices.','DRAMA',['dramatic'],'drama → dramatic.'),
+ K("'Don't touch the wire!' she said to him.",'She warned him ____ the wire.','NOT',['not to touch'],'warn someone not to do.'),
+ C('I am looking forward ____ you next week.',['to seeing','to meeting'],'look forward to + -ing.','Preposiciones + -ing')]
+P['g_c1']="Rarely (1) ______ a technological breakthrough bring only benefits. Take social media: (2) ______ it has connected billions, it has also been blamed for a rise in anxiety. Critics argue that platforms are designed to hold users' attention, (3) ______ the cost of their wellbeing. Whether regulation can solve this remains to be (4) ______, given that tech companies have considerable influence (5) ______ lawmakers."
+R['C1']+=[G('Hueco 1',['does'],'Rarely + inversión: does a breakthrough bring.','g_c1'),G('Hueco 2',['while','although','whilst','though'],'Contraste: while / although.','g_c1'),G('Hueco 3',['at'],'at the cost of.','g_c1'),G('Hueco 4',['seen'],'remains to be seen.','g_c1'),G('Hueco 5',['over'],'influence over.','g_c1'),
+ C('She spoke ____ if she had been there herself.',['as'],'as if.','Conectores'),
+ W('The two sides reached a ____ agreement.','SATISFY',['satisfactory'],'satisfy → satisfactory.'),
+ W('He spoke with great ____.','ELOQUENT',['eloquence'],'eloquent → eloquence.'),
+ K("I'm sure she didn't notice the mistake.",'She ____ noticed the mistake.',"CAN'T",["can't have","cannot have"],'Deducción en pasado: can\'t have + participio.'),
+ K('It is possible that he forgot the meeting.','He ____ forgotten the meeting.','MIGHT',['might have'],'Posibilidad en pasado: might have + participio.')]
+P['g_c2']="Scarcely (1) ______ the results been published when critics began to question the methodology. Not that the authors were (2) ______ to blame: the data were, by (3) ______ accounts, impeccable. Nonetheless, the episode serves as a reminder that no study, (4) ______ rigorous, is immune to scrutiny; indeed, it is precisely this scrutiny (5) ______ makes science self-correcting."
+P['c2']="The notion that language shapes thought, long dismissed as fanciful, has recently regained respectability. Early proponents overstated their case, claiming that speakers of languages lacking a future tense could not plan ahead, a claim that crumbled under scrutiny. Yet subtler effects have survived. Speakers of languages that mark grammatical gender, for instance, tend to attribute stereotypically feminine or masculine traits to objects accordingly, albeit only slightly and only when prompted. The consensus is therefore not that language imprisons thought, but that it nudges attention toward certain distinctions at the expense of others, much as a well-worn path invites travellers to follow it without forbidding them to wander."
+R['C2']=[
+ M('Hardly had we sat down ___ the lights went out.',['when','than','that','as'],'Hardly … when.','Inversión'),
+ M('Were she to resign, the company ___ in serious difficulty.',['would be','will be','would have been','is'],'Condicional invertido: Were she to…, would + verbo.','Condicionales invertidos'),
+ M('The treaty was ___ by both sides, despite lingering mistrust.',['ratified','rectified','rationed','ratio'],'ratify = ratificar.','Vocabulario'),
+ C('The more she thought about it, ____ convinced she became.',['the more'],'The more …, the more …','Estructuras comparativas'),
+ C('It is no use ____ over spilt milk.',['crying'],'It is no use + -ing.','Verbos + -ing'),
+ C('____ for her generosity, the charity would have closed.',['but'],'But for = si no fuera por.','Condicionales invertidos'),
+ C('Little ____ she know that the letter had already been sent.',['did'],'Little did + sujeto + verbo.','Inversión'),
+ W('His ____ remarks offended the entire committee.','DISPARAGE',['disparaging'],'disparage → disparaging.'),
+ W('The ____ of the evidence was never in question.','AUTHENTIC',['authenticity'],'authentic → authenticity.'),
+ W('She was ____ about the delay despite everything.','PHILOSOPHY',['philosophical'],'philosophy → philosophical.'),
+ K("Despite all our efforts, we couldn't fix the problem.","However ____, we couldn't fix the problem.",'HARD',['hard we tried'],'However + adjetivo/adverbio + sujeto + verbo.'),
+ K('I only realised the danger later.','Only later ____ the danger.','REALISE',['did i realise'],'Only later + inversión.'),
+ K("It's unlikely that the project will finish on time.",'The project is ____ finish on time.','LIKELY',['not likely to'],'be (not) likely to.'),
+ G('Hueco 1',['had'],'Scarcely + had + sujeto + participio.','g_c2'),G('Hueco 2',['entirely','wholly','solely','fully','completely'],'entirely/wholly to blame.','g_c2'),G('Hueco 3',['all'],'by all accounts.','g_c2'),G('Hueco 4',['however'],'however + adjetivo.','g_c2'),G('Hueco 5',['that'],'Oración escindida: it is … that.','g_c2'),
+ M("What is the main point of the passage?",['Language subtly steers attention rather than determining thought.','Language completely controls how we think.','Language has no effect on thought.','Grammar is irrelevant to culture.'],'Concluye que la lengua "nudges attention" sin impedir otras distinciones.','Comprensión lectora','c2'),
+ M('"crumbled under scrutiny" suggests the claim…',['collapsed when examined closely','was widely accepted','was never tested','was partly confirmed'],'Colapsó al ser examinada.','Comprensión lectora','c2'),
+ M('The grammatical gender example illustrates…',['a modest but measurable effect','a complete failure of the theory','a strong proof of determinism','an effect that only appears in children'],'"albeit only slightly and only when prompted".','Comprensión lectora','c2'),
+ M('The "well-worn path" simile suggests that language…',['makes some ways of thinking easier without forbidding others','forces everyone to follow one route','is a map of every thought','is a temporary habit'],'Invita a seguir un camino sin prohibir desviarse.','Comprensión lectora','c2'),
+]
+for it in R['C2']:
+    if it['ty']=='mc' and it.get('pid')=='c2':pass
+W_['C2']=dict(title='Essay: should universities be free?',prompt='"Higher education should be free for everyone." To what extent do you agree? (Escribe un ensayo argumentado.)',min=250,reqs=[
+ dict(id='wc',ty='wc',n=250,l='Al menos 250 palabras',tip='Desarrolla ambos lados con ejemplos antes de concluir.'),
+ dict(id='inv',ty='re',re=INV,n=2,l='2 inversiones',tip='Not only does…, Rarely do…, Hardly had… when…, Under no circumstances should…'),
+ dict(id='cl',ty='re',re=r"\bwhat (?:\w+ ){1,7}(?:is|was)\b|\bit (?:is|was) [^.?!]{1,45}\b(?:that|who|which)\b",n=1,l='Una oración escindida (cleft)',tip='What matters most is…; It is education that opens doors.'),
+ dict(id='mx',ty='re',re=THIRD+r"|\bhad it not been for\b|\bwere it not for\b|\bwere\b[^.?!]{0,25}\bto\b[^.?!]{0,60}\bwould\b|\bif\b[^.?!]{0,70}\bhad\b[^.?!]{0,70}\bwould (?!have)\w+",n=1,l='Un condicional complejo (tercero, mixto o invertido)',tip='Had it not been for grants, many students would have dropped out. / If he had studied, he would be a doctor now.'),
+ dict(id='pv',ty='re',re=PASS,n=3,l='3 oraciones pasivas',tip='It is widely believed that…; Fees have been raised; Costs are borne by…'),
+ dict(id='rl',ty='re',re=REL,n=3,l='3 relativas (whose, which, where, whom)',tip='…a system in which…; students whose families…; graduates, many of whom…'),
+ dict(id='lk',ty='words',w=['nonetheless','notwithstanding','whereas','albeit','that said','in contrast','consequently','moreover','furthermore','nevertheless','thus','on balance','by contrast','conversely','hence','insofar as'],n=5,l='5 conectores avanzados distintos',tip='conversely, notwithstanding, hence, insofar as, on balance…'),
+ dict(id='hd',ty='re',re=HEDGE,n=2,l='2 matices (hedging)',tip='arguably, it could be argued that, tends to, may well…'),
+ dict(id='pr',ty='par',n=4,l='4 párrafos',tip='Intro, a favor, en contra, conclusión.'),
+ dict(id='uq',ty='uniq',n=0.52,l='Vocabulario variado',tip='Evita repetir palabras; usa sinónimos y estructuras distintas.')])
+import placement_listen as PL
+out=dict(R=R,P=P,W=W_,L=LST,L2=PL.L2)
 json.dump(out,open('../../content/placement_en.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 print({k:len(v) for k,v in R.items()})

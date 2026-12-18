@@ -1,0 +1,75 @@
+# Exclusive listening audios for the placement test (TTS), A1-C2, increasing length and difficulty.
+def Q(q,o,e,t='Listening'):return dict(ty='mc',q=q,o=o,e=e,t=t)
+def T(q,a,e,mode=None,t='Listening (escribir)'):return dict(ty='tl',q=q,a=a,e=e,t=t,**({'mode':mode} if mode else {}))
+L2={}
+L2['A1']=dict(title='At the café',kind='dialogue',segs=[
+ ['F','Hello. Can I help you?'],['M','Yes, a coffee and a sandwich, please.'],['F','Large or small coffee?'],['M','Small, please. How much is it?'],
+ ['F',"That's six pounds fifty."],['M','Here you are. Ten pounds.'],['F',"Thank you. Your change is three pounds fifty. The sandwich is cheese and tomato. Is that OK?"],
+ ['M','Yes, thank you. Where can I sit?'],['F','You can sit by the window.']],
+ qs=[Q('What does the man order?',['A coffee and a sandwich.','Tea and a cake.','A coffee and a cake.','Tea and a sandwich.'],'"a coffee and a sandwich, please".'),
+ Q('What size is his coffee?',['Small.','Large.','Medium.','Very large.'],'"Small, please."'),
+ Q('How much is his order?',['£6.50','£3.50','£10','£5.60'],'"That\'s six pounds fifty."'),
+ Q('How much change does he get?',['£3.50','£6.50','£10','£2.50'],'"Your change is three pounds fifty."'),
+ Q('Where can he sit?',['By the window.','Outside.','At the door.','Near the counter.'],'"You can sit by the window."')])
+L2['A2']=dict(title='A voicemail about Saturday',kind='monologue',segs=[
+ ['N',"Hi Sam, it's Laura. I'm calling about Saturday. I know we wanted to go to the beach, but the weather forecast says rain all day. So I have another idea."],
+ ['N',"There's a new art museum in the city centre, and it's free on Saturdays. We could meet at the station at ten o'clock, visit the museum, and then have lunch at the Italian restaurant next to it."],
+ ['N',"I've already checked: they have a lunch offer for eleven pounds. After lunch, if the rain stops, we can walk in the park."],
+ ['N',"Oh, and don't bring your car, because parking is very expensive there. Take the train, it's only twenty minutes. Call me back tonight before nine, because I'm going to bed early. Bye!"]],
+ qs=[Q('Why does Laura change the plan?',['The forecast says it will rain.','The beach is closed.','Sam is busy.','She has no car.'],'"the weather forecast says rain all day".'),
+ Q('Where will they meet?',['At the station.','At the museum.','At the restaurant.','At the park.'],'"meet at the station at ten o\'clock".'),
+ Q('How much is the lunch offer?',['£11','£10','£20','£12'],'"a lunch offer for eleven pounds".'),
+ Q("Why shouldn't Sam bring his car?",['Parking is expensive.','The roads are closed.','It is far away.','It will rain.'],'"parking is very expensive there".'),
+ Q('When should Sam call back?',['Tonight, before nine.','Tomorrow morning.','On Saturday.','After lunch.'],'"Call me back tonight before nine".')])
+L2['B1']=dict(title='My first year as a baker',kind='monologue',segs=[
+ ['N',"Today I want to tell you about my first year running a small bakery. I never trained as a baker. I worked in an office for eight years, and I used to bake bread on Sundays just for fun."],
+ ['N',"Then my neighbours started asking me to bake for their birthdays, and one of them said I should sell it. At first I laughed, but I couldn't stop thinking about it. So I saved money for two years, and last spring I rented a tiny shop near the market."],
+ ['N',"The first months were difficult. I was waking up at four every morning, and I made a lot of mistakes. Once I forgot to add sugar to forty cakes."],
+ ['N',"Another problem was money: the oven broke in June and repairing it cost more than I had expected. I almost gave up. But a local café started buying my bread every day, and that changed everything."],
+ ['N',"Now I employ one assistant, and we make about two hundred loaves a week. If I had to give advice, I'd say: start small, ask customers what they want, and don't be afraid of mistakes. They are how you learn. Next year I hope to open a second shop, although my accountant isn't convinced yet."]],
+ qs=[Q('What did the speaker do before opening the bakery?',['She worked in an office.','She was a cook.','She studied baking.','She taught children.'],'"I worked in an office for eight years".'),
+ Q('What changed everything for the business?',['A café began buying her bread daily.','A friend lent her money.','The oven was repaired.','She hired an assistant.'],'"a local café started buying my bread every day, and that changed everything".'),
+ Q('How does the speaker feel about mistakes?',['They are a useful way to learn.','They should be avoided at all costs.','They made her give up.','They are the accountant\'s fault.'],'"They are how you learn".'),
+ T('She saved money for _____ years.',['two'],'"I saved money for two years".'),
+ T('The oven broke in _____.',['june'],'"the oven broke in June".')])
+L2['B2']=dict(title='Why we procrastinate',kind='monologue',segs=[
+ ['N',"Most of us believe procrastination is a time-management problem. Psychologists increasingly disagree. According to recent research, it is better understood as a problem of managing emotions."],
+ ['N',"When we face a task that makes us anxious, bored or uncertain, putting it off gives us immediate relief, and that relief is rewarding. The brain learns the pattern: avoid the task, feel better. The cost arrives later, but the brain is poor at weighing future costs against present comfort."],
+ ['N',"Interestingly, people who procrastinate are not lazy. Many of them work extremely hard, just on the wrong things. They answer emails, tidy their desks, even clean the kitchen, anything to avoid the one task that feels threatening. Researchers call this productive procrastination, and it is particularly deceptive because it feels like work."],
+ ['N',"So what actually helps? Strict schedules rarely do, because they create more pressure. A more effective approach is to shrink the first step until it feels almost ridiculous: open the document, write one sentence. Starting lowers the anxiety, and momentum does the rest."],
+ ['N',"Another useful technique is self-compassion. In one experiment, students who forgave themselves for delaying their revision before the first exam procrastinated significantly less before the second one. Being harsh with ourselves, it seems, simply adds to the discomfort we were trying to escape."],
+ ['N',"Of course, there are limits to this advice. For some people, avoidance is linked to deeper difficulties, such as perfectionism or depression, and in those cases a few clever techniques will not be enough. If delaying tasks is damaging your health or your work, speaking to a professional is a sensible step rather than a sign of weakness."],
+ ['N',"That doesn't mean deadlines are unimportant, of course. But the next time you catch yourself reorganising your bookshelf the night before a presentation, ask yourself not why am I so lazy, but what am I trying to avoid feeling."]],
+ qs=[Q('According to the speaker, procrastination is mainly a problem of…',['managing emotions','managing time','laziness','lack of deadlines'],'"better understood as a problem of managing emotions".'),
+ Q('Why is "productive procrastination" deceptive?',['It feels like genuine work.','It makes people lazy.','It saves a lot of time.','It is easy to notice.'],'"it is particularly deceptive because it feels like work".'),
+ T('Starting lowers the _____, and momentum does the rest.',['anxiety'],'"Starting lowers the anxiety, and momentum does the rest."'),
+ T('Students who _____ for delaying their revision procrastinated less.',['forgave themselves'],'"students who forgave themselves for delaying their revision".','phrase'),
+ T('The brain is poor at _____ future costs against present comfort.',['weighing'],'"poor at weighing future costs against present comfort".'),
+ Q('When does the speaker say professional help is a sensible step?',['When avoidance damages health or work.','Whenever a deadline is missed.','Only before exams.','Never; techniques are enough.'],'"If delaying tasks is damaging your health or your work, speaking to a professional is a sensible step".')])
+L2['C1']=dict(title='The economics of attention',kind='monologue',segs=[
+ ['N',"I'd like to start with an apparent paradox. We live in an age of unprecedented access to information, yet many of us feel less informed than our grandparents did. Part of the explanation, I'd argue, is economic."],
+ ['N',"Attention, unlike information, is scarce, and anything scarce becomes valuable. Platforms understand this far better than their users do. Their business model doesn't depend on informing you; it depends on holding you, and the two aims rarely coincide. A headline that provokes outrage is not necessarily accurate, but it is reliably effective."],
+ ['N',"Now, defenders of these platforms point out, with some justification, that no one is forced to scroll. And that is true in the narrow sense. But consider how the environment is designed: notifications arrive at moments calculated to interrupt, feeds have no natural endpoint, and the most compelling content is tuned to our individual weaknesses. To call the resulting behaviour a free choice is, at best, generous."],
+ ['N',"What are the consequences? Studies suggest that fragmented attention reduces our capacity for sustained reading, and with it our tolerance for complexity. Complex issues, such as climate policy or pension reform, rarely fit into a post of two hundred characters, so they tend to be either oversimplified or ignored altogether."],
+ ['N',"There is also a generational dimension worth mentioning. Younger users, who have never known a world without feeds, often describe their own habits with a candour that older commentators find startling: they know they are being manipulated, and many scroll anyway. That ironic self-awareness should not be mistaken for immunity. Awareness of a bias, as psychologists have repeatedly shown, rarely cancels its effect."],
+ ['N',"I am not, however, advocating a retreat into a romanticised past. Printed newspapers had their own distortions. What I am suggesting is that we treat attention as a resource worth protecting, much as we protect clean water: through individual habits, certainly, but also through collective rules."],
+ ['N',"Switching off notifications is a start. Rethinking the incentives that make them so persistent is the harder, and more important, task."]],
+ qs=[Q("What is the speaker's attitude to those who defend the platforms?",['Partly accepts their point but is not convinced.','Fully agrees with them.','Thinks they are dishonest.','Finds their argument irrelevant.'],'Reconoce "some justification" pero concluye que hablar de libre elección es, "at best, generous".'),
+ Q('What does the speaker describe as the harder, more important task?',['Changing the incentives behind notifications.','Switching off notifications.','Returning to printed newspapers.','Reading longer articles.'],'"Rethinking the incentives that make them so persistent is the harder, and more important, task."'),
+ T("Their business model depends on _____ you.",['holding'],'"it depends on holding you".'),
+ T('Feeds have _____.',['no natural endpoint'],'"feeds have no natural endpoint".','phrase'),
+ T('Printed newspapers had their own _____.',['distortions'],'"Printed newspapers had their own distortions".')])
+L2['C2']=dict(title='What is lost in translation',kind='monologue',segs=[
+ ['N',"There is a persistent myth that every word in one language has an exact counterpart in another, and that translation is therefore merely a matter of substitution. Anyone who has seriously attempted it knows otherwise."],
+ ['N',"Consider the Portuguese word saudade. It is routinely glossed as nostalgia or longing, yet neither captures the peculiar blend of absence and affection it conveys; to translate it, one must choose what to lose. And that, I would contend, is the essence of the translator's predicament: every decision is a trade-off."],
+ ['N',"Fidelity to the letter risks a text that is accurate but lifeless; fidelity to the spirit risks the translator's own voice overshadowing the author's. The great translators, it seems to me, are those who accept this tension rather than pretending to resolve it."],
+ ['N',"Take the case of humour. A pun depends on the accidental sounds of one language; transplanted, it dies. The conscientious translator may therefore abandon the original joke altogether and invent another, in a different place, achieving the same effect by entirely different means."],
+ ['N',"Purists object that this is no longer translation but adaptation. I'm inclined to ask what, in that case, they would rather have: a faithful sentence that nobody laughs at, or a free one that does what the author intended?"],
+ ['N',"Of course, the stakes are rarely this light-hearted. In diplomacy, a single ambiguous word has, on more than one occasion, left two governments convinced they had agreed to quite different things. A famous example involves a clause in a postwar communiqué whose key verb could be read either as consider or as accept. Historians still disagree about whether the ambiguity was a drafting accident or a deliberate stratagem."],
+ ['N',"It is tempting to suppose that machine translation has rendered all this obsolete. For routine documents, it has indeed become remarkably serviceable. But serviceable is not the same as faithful, and the very fluency of the output can conceal its errors: a sentence that reads smoothly invites a trust that it has not earned. The human translator, by contrast, knows what she has sacrificed, and can say why."],
+ ['N',"Which brings me to my final point. Because meaning is never fully contained in words, translation is not the transfer of a fixed object but a form of interpretation, and interpretation, however disciplined, is irreducibly personal. That, rather than any lack of skill, is why no two translations of a great work are ever identical, and why we shall always need new ones."]],
+ qs=[Q('What does the speaker imply about translators who claim to resolve the tension?',['They are deceiving themselves.','They are the best translators.','They avoid difficult texts.','They prefer literal translation.'],'La frase "accept this tension rather than pretending to resolve it" implica que quien dice resolverla se engaña.'),
+ Q('Why might a translator invent a new joke?',['To achieve the same effect, since puns do not survive transfer.','To show off their own style.','Because the author asked for it.','To make the text shorter.'],'Los juegos de palabras dependen de los sonidos de una lengua; "transplanted, it dies".'),
+ T('Fidelity to the letter risks a text that is accurate but _____.',['lifeless'],'"accurate but lifeless".'),
+ T('That, rather than any lack of skill, is why _____, and why we shall always need new ones.',['no two translations of a great work are ever identical'],'"why no two translations of a great work are ever identical".','line'),
+ T("The key verb could be read either as 'consider' or as _____.",['accept'],'"either as consider or as accept".')])

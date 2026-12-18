@@ -1178,7 +1178,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v45.27: onda y sombra */
+/* intro v45.28: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1467,7 +1467,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.27</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.28</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1590,7 +1590,7 @@ body.lwbody{overflow:hidden}
     </details>
   </div>
 
-  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v45.27</span></div>
+  <div class="st-foot"><button class="st-btn" onclick="showOnboarding()">👋 Ver la presentación otra vez</button><span class="msg">ShadowFlow v45.28</span></div>
  </div>
 </section>
 
@@ -3709,7 +3709,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v45.27: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v45.28: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -9755,7 +9755,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='46b';
+const LIBCV='46c';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -12673,12 +12673,12 @@ function lsFbRestart(){lsFbGo(0)}
 {const _sh=show;show=function(v){const r=_sh.apply(this,arguments);try{if(v!=='search'&&v!=='listening')lsStop();else if(S.lsview==='path')lsView('path')}catch(e){}return r}}
 
 /* ===================== TEST DE NIVEL (solo inglés) ===================== */
-const PT_LV=['A1','A2','B1','B2','C1'],PT_SK={reading:'📖 Reading y uso del inglés',writing:'✍️ Writing',listening:'🎧 Listening'};
+const PT_LV=['A1','A2','B1','B2','C1','C2'],PT_SK={reading:'📖 Reading y uso del inglés',writing:'✍️ Writing',listening:'🎧 Listening'};
 let PT={on:false,D:null,view:'menu'};
 async function ptLoad(){if(PT.D)return PT.D;try{const r=await fetch('content/placement_en.json?'+LIBCV,{cache:'no-cache'});if(r.ok)PT.D=await r.json()}catch(e){}return PT.D}
 function ptHash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
 function ptShuf(n,seed){const o=[...Array(n).keys()];let r=ptHash(seed);for(let i=n-1;i>0;i--){r=Math.imul(r,1103515245)+12345>>>0;const j=r%(i+1);[o[i],o[j]]=[o[j],o[i]]}return o}
-function ptPass(n){return Math.ceil(n*.7)}
+function ptPass(n){return Math.floor(n/2)+1}
 function ptRes(){return S.placement&&S.placement.sk||{}}
 function ptCard(){
   const r=ptRes(),done=Object.keys(r).length;
@@ -12686,19 +12686,21 @@ function ptCard(){
 async function ptOpen(v){if(TL()!=='en'){toast('Este test es solo para inglés. Cambia el idioma de estudio a inglés.');return}const D=await ptLoad();if(!D){toast('No se pudo cargar el test');return}PT.on=true;PT.view=v||'menu';try{lsStop()}catch(e){}ptRender();window.scrollTo&&window.scrollTo(0,0)}
 function ptExit(){PT.on=false;try{if(PT.au){PT.au.pause();PT.au=null}}catch(e){}renderProfile();window.scrollTo&&window.scrollTo(0,0)}
 function ptRender(){const el=$('pf');if(!el)return;try{$('plan').innerHTML='';$('pg').innerHTML='';$('acct').innerHTML=''}catch(e){}
-  if(PT.view==='menu')el.innerHTML=ptMenu();else if(PT.view==='run')el.innerHTML=ptRun();else if(PT.view==='res')el.innerHTML=ptResults();
+  if(PT.view==='menu')el.innerHTML=ptMenu();else if(PT.view==='prev')el.innerHTML=ptPrev();else if(PT.view==='run')el.innerHTML=ptRun();else if(PT.view==='res')el.innerHTML=ptResults();
   if(PT.view==='run'&&PT.skill==='writing')ptWLive()}
 function ptMenu(){const r=ptRes();let h='<div class="al-head"><div class="grow"><h2>🎯 Test de nivel</h2><p class="msg">Elige una parte. Cada nivel es corto; si no lo superas, esa parte termina y se calcula tu nivel. No hay respuestas hasta el final. Hazlo sin ayuda: el resultado solo sirve si es real.</p></div><button onclick="ptExit()">← Perfil</button></div>';
-  Object.keys(PT_SK).forEach(k=>{h+='<div class="sheet" style="margin-top:10px"><div class="row"><b class="grow">'+PT_SK[k]+'</b>'+(r[k]?'<span class="badge" style="background:var(--a);color:#000">Nivel '+r[k].lv+'</span>':'')+'</div><p class="msg">'+({reading:'Gramática, vocabulario y lectura: elegir, completar y reescribir.',writing:'Redacciones cortas con requisitos concretos (estructuras, conectores, palabras).',listening:'Audios con preguntas. Máximo 2 reproducciones por audio.'})[k]+'</p><div class="row"><button class="on" onclick="ptStart(\''+k+'\')">'+(r[k]?'↺ Repetir':'▶ Empezar')+'</button></div></div>'});
+  Object.keys(PT_SK).forEach(k=>{h+='<div class="sheet" style="margin-top:10px"><div class="row"><b class="grow">'+PT_SK[k]+'</b>'+(r[k]?'<span class="badge" style="background:var(--a);color:#000">Nivel '+r[k].lv+'</span>':'')+'</div><p class="msg">'+({reading:'Gramática, vocabulario y lectura: elegir, completar y reescribir.',writing:'Redacciones cortas con requisitos concretos (estructuras, conectores, palabras).',listening:'Audios con preguntas. Máximo 2 reproducciones por audio.'})[k]+'</p><div class="row"><button class="on" onclick="ptStart(\''+k+'\')">'+(r[k]?'↺ Repetir':'▶ Empezar')+'</button></div>'+(isOwner()?'<div class="msg" style="margin-top:6px">👁 Vista previa (solo dueño, no guarda): '+PT_LV.map((l,j)=>'<button class="mini" onclick="ptStart(\''+k+'\','+j+')">'+l+'</button>').join(' ')+'</div>':'')+'</div>'});
   if(Object.keys(r).length)h+='<div class="row" style="margin-top:12px"><button class="on" onclick="PT.view=\'res\';ptRender()">📊 Estadísticas del test</button></div>';return h}
-function ptStart(sk){PT.skill=sk;PT.li=0;PT.blocks={};PT.view='run';ptBlock()}
+function ptStart(sk,at){PT.skill=sk;PT.li=at||0;PT.blocks={};PT.preview=at!=null;PT.view='run';ptBlock()}
+function ptJump(j){if(!isOwner())return;PT.preview=true;PT.li=j;ptBlock()}
 async function ptBlock(){const lv=PT_LV[PT.li],D=PT.D,sk=PT.skill;PT.ans=[];PT.plays=0;
   if(sk==='reading'){PT.items=D.R[lv].map((it,i)=>({...it,id:'R'+lv+i}));}
-  else if(sk==='listening'){const L=await lsLoad(),arr=[];(D.L[lv]||[]).forEach(ix=>{const t=L[lv]&&L[lv][ix];if(!t)return;t.qs.forEach((q,qi)=>{const o=q.kind==='type'?{ty:'tl',a:q.a,mode:q.mode,q:q.q,e:q.explain,t:'Listening'}:{ty:'mc',q:q.q,o:[q.options[q.answer||0]].concat(q.options.filter((_,j)=>j!==(q.answer||0))),e:q.explain,t:'Listening'};o.id='L'+lv+ix+'_'+qi;o.aud=ix;o.au=lv+'_'+ix;o.title=t.title;arr.push(o)})});PT.items=arr}
+  else if(sk==='listening'){const L=await lsLoad(),arr=[];(D.L[lv]||[]).forEach(ix=>{const t=L[lv]&&L[lv][ix];if(!t)return;t.qs.forEach((q,qi)=>{const o=q.kind==='type'?{ty:'tl',a:q.a,mode:q.mode,q:q.q,e:q.explain,t:'Listening'}:{ty:'mc',q:q.q,o:[q.options[q.answer||0]].concat(q.options.filter((_,j)=>j!==(q.answer||0))),e:q.explain,t:'Listening'};o.id='L'+lv+ix+'_'+qi;o.aud=ix;o.au=lv+'_'+ix;o.title=t.title;arr.push(o)})});(D.L2&&D.L2[lv]?[D.L2[lv]]:[]).forEach(t=>{t.qs.forEach((q,qi)=>{const o=Object.assign({},q);o.id='T'+lv+'_'+qi;o.au='T'+lv;o.title=t.title+' (audio del test)';arr.push(o)})});PT.items=arr}
   else PT.items=[{ty:'w',id:'W'+lv,task:D.W[lv]}];
   ptRender();window.scrollTo&&window.scrollTo(0,0)}
 function ptInp(i,w){const q=PT.items[i];return '<input type="text" class="ls-in" style="width:'+w+'" autocomplete="off" autocapitalize="off" spellcheck="false" value="'+esc(PT.ans[i]||'')+'" oninput="PT.ans['+i+']=this.value" placeholder="…">'}
-function ptRun(){const lv=PT_LV[PT.li],sk=PT.skill;let h='<div class="al-head"><div class="grow"><h2>'+PT_SK[sk]+'</h2><span class="msg">Nivel '+lv+' · bloque '+(PT.li+1)+' de '+PT_LV.length+' · sin correcciones hasta el final</span></div><button onclick="if(confirm(\'¿Salir del test? Se pierde este avance.\'))PT.view=\'menu\',ptRender()">Salir</button></div>';
+function ptRun(){const lv=PT_LV[PT.li],sk=PT.skill;let h='<div class="al-head"><div class="grow"><h2>'+PT_SK[sk]+'</h2><span class="msg">Nivel '+lv+' · bloque '+(PT.li+1)+' de '+PT_LV.length+' · sin correcciones hasta el final'+(PT.preview?' · 👁 vista previa (no se guarda)':'')+'</span></div><button onclick="if(confirm(\'¿Salir del test? Se pierde este avance.\'))PT.view=\'menu\',ptRender()">Salir</button></div>';
+  if(isOwner())h+='<div class="msg">👁 Ir a nivel: '+PT_LV.map((l,j)=>'<button class="mini" '+(j===PT.li?'disabled':'')+' onclick="ptJump('+j+')">'+l+'</button>').join(' ')+'</div>';
   h+='<div style="height:6px;border-radius:6px;background:var(--p2);margin:6px 0 10px;overflow:hidden"><div style="height:100%;width:'+Math.round(PT.li/PT_LV.length*100)+'%;background:var(--a)"></div></div>';
   if(sk==='writing')return h+ptWHtml();
   if(sk==='listening'){const ixs=[...new Set(PT.items.map(x=>x.au))];h+='<div class="sheet"><b>Audio'+(ixs.length>1?'s':'')+'</b><p class="msg">Escucha con atención. Solo puedes reproducir cada audio 2 veces. Sin transcripción.</p>'+ixs.map(a=>{const n=(PT.plays||{})[a]||0;return '<div class="row"><button class="'+(n<2?'on':'')+'" '+(n>=2?'disabled':'')+' onclick="ptPlay(\''+a+'\')">▶ Reproducir ('+n+'/2)</button><span class="msg">'+esc((PT.items.find(x=>x.au===a)||{}).title||'')+'</span></div>'}).join('')+'</div>'}
@@ -12709,7 +12711,7 @@ function ptRun(){const lv=PT_LV[PT.li],sk=PT.skill;let h='<div class="al-head"><
     return x+'</div>'}).join('');
   return h+'<div class="row" style="margin-top:14px"><button class="on" onclick="ptSubmit()">'+(PT.li<PT_LV.length-1?'Enviar y seguir →':'Enviar y terminar')+'</button></div><p class="msg">Al enviar no verás si acertaste; si superas el nivel pasas al siguiente.</p>'}
 function ptSel(i){document.querySelectorAll('input[name="ptq'+i+'"]').forEach(r=>r.closest('label').classList.toggle('sel',r.checked))}
-function ptPlay(a){PT.plays=PT.plays||{};if((PT.plays[a]||0)>=2)return;PT.plays[a]=(PT.plays[a]||0)+1;try{if(PT.au)PT.au.pause()}catch(e){}const lv=PT_LV[PT.li];PT.au=new Audio('content/audio/ls/en/'+lv+'_'+a+'.m4a?'+LIBCV);PT.au.play().catch(()=>toast('No se pudo reproducir'));const sv={};document.querySelectorAll('input.ls-in').forEach((e,j)=>{});const ans=PT.ans.slice();ptRenderKeep(ans)}
+function ptPlay(a){PT.plays=PT.plays||{};if((PT.plays[a]||0)>=2)return;PT.plays[a]=(PT.plays[a]||0)+1;try{if(PT.au)PT.au.pause()}catch(e){}const lv=PT_LV[PT.li];PT.au=new Audio((a[0]==='T'?'content/audio/test/en/'+a.slice(1):'content/audio/ls/en/'+a)+'.m4a?'+LIBCV);PT.au.play().catch(()=>toast('No se pudo reproducir'));const sv={};document.querySelectorAll('input.ls-in').forEach((e,j)=>{});const ans=PT.ans.slice();ptRenderKeep(ans)}
 function ptRenderKeep(ans){const y=window.scrollY;PT.ans=ans;ptRender();window.scrollTo&&window.scrollTo(0,y)}
 /* ---- Writing ---- */
 function ptCount(rq,tx){const t=tx.toLowerCase();if(rq.ty==='wc')return(tx.trim().match(/[\p{L}'’-]+/gu)||[]).length;if(rq.ty==='re')return(t.match(new RegExp(rq.re,'gi'))||[]).length;if(rq.ty==='words')return rq.w.filter(w=>t.includes(w)).length;if(rq.ty==='par')return tx.split(/\n\s*\n|\n/).filter(p=>p.trim().split(/\s+/).length>=8).length;if(rq.ty==='uniq'){const w=t.match(/[\p{L}'’-]+/gu)||[];return w.length?new Set(w).size/w.length:0}return 0}
@@ -12719,11 +12721,11 @@ function ptWLive(){const el=$('pt-wl');if(!el)return;const w=PT.items[0].task,tx
 /* ---- enviar bloque ---- */
 function ptOk(it,i){const v=PT.ans[i];if(it.ty==='mc')return typeof v==='number'&&v===0;if(it.ty==='w')return false;const q={a:it.a,mode:(it.mode||((it.a[0].trim().split(/\s+/).length>1)?'phrase':'word'))};return typeof v==='string'&&lsTyped(q,v)}
 function ptSubmit(){const lv=PT_LV[PT.li],sk=PT.skill;let rec;
-  if(sk==='writing'){const w=PT.items[0].task,tx=PT.ans[0]||'';const rs=w.reqs.map(rq=>({l:rq.l,tip:rq.tip,ok:ptWOk(rq,tx),n:ptCount(rq,tx),need:rq.n,ty:rq.ty}));const okn=rs.filter(x=>x.ok).length,need=Math.ceil(rs.length*.8),wcOk=rs[0].ok;rec={n:rs.length,ok:okn,pass:wcOk&&okn>=need,reqs:rs,text:tx.slice(0,3000),items:[]}}
+  if(sk==='writing'){const w=PT.items[0].task,tx=PT.ans[0]||'';const rs=w.reqs.map(rq=>({l:rq.l,tip:rq.tip,ok:ptWOk(rq,tx),n:ptCount(rq,tx),need:rq.n,ty:rq.ty}));const okn=rs.filter(x=>x.ok).length,wcOk=rs[0].ok;rec={n:rs.length,ok:okn,pass:wcOk&&okn>=ptPass(rs.length),reqs:rs,text:tx.slice(0,3000),items:[]}}
   else{if(PT.items.some((_,i)=>PT.ans[i]==null||PT.ans[i]==='')&&!confirm('Hay preguntas sin responder. ¿Enviar de todos modos? (cuentan como incorrectas)'))return;
     const its=PT.items.map((it,i)=>{const ok=ptOk(it,i);const v=PT.ans[i];const user=it.ty==='mc'?(typeof v==='number'?it.o[v]:''):(v||'');return{q:it.ty==='kt'?it.q+' → '+it.gap:it.q,user,right:it.ty==='mc'?it.o[0]:it.a.join(' / '),ok,e:it.e||'',t:it.t||''}});
     const okn=its.filter(x=>x.ok).length;rec={n:its.length,ok:okn,pass:okn>=ptPass(its.length),items:its}}
-  PT.blocks[lv]=rec;try{if(PT.au){PT.au.pause();PT.au=null}}catch(e){}
+  PT.blocks[lv]=rec;if(PT.preview){try{if(PT.au){PT.au.pause();PT.au=null}}catch(e){}PT.view='prev';PT.rec=rec;PT.recLv=lv;ptRender();window.scrollTo&&window.scrollTo(0,0);return}try{if(PT.au){PT.au.pause();PT.au=null}}catch(e){}
   if(rec.pass&&PT.li<PT_LV.length-1){PT.li++;ptBlock();return}
   let top=null;PT_LV.forEach(l=>{if(PT.blocks[l]&&PT.blocks[l].pass)top=l});
   S.placement=S.placement||{sk:{},hist:[]};S.placement.sk[sk]={lv:top||'Pre-A1',blocks:PT.blocks,ts:Date.now(),stopped:rec.pass?null:lv};
@@ -12731,6 +12733,12 @@ function ptSubmit(){const lv=PT_LV[PT.li],sk=PT.skill;let rec;
   try{if(top&&typeof confetti==='function')confetti(40)}catch(e){}
   PT.view='res';PT.focus=sk;ptRender();window.scrollTo&&window.scrollTo(0,0)}
 /* ---- estadísticas ---- */
+function ptItemsHtml(b,k){if(k==='writing')return b.reqs.map(q=>'<div class="rrow '+(q.ok?'ok':'no')+'"><span>'+(q.ok?'✔':'✘')+'</span><div>'+esc(q.l)+' <span class="kbd">('+(q.ty==='uniq'?Math.round(q.n*100)+'%':q.n+'/'+q.need)+')</span>'+(q.ok?'':'<div class="msg">💡 '+esc(q.tip)+'</div>')+'</div></div>').join('')+(b.text?'<div class="msg" style="margin-top:6px">Tu texto:<br>'+esc(b.text).replace(/\n/g,'<br>')+'</div>':'');
+  return b.items.map(i=>'<div class="rrow '+(i.ok?'ok':'no')+'"><span>'+(i.ok?'✔':'✘')+'</span><div>'+esc(i.q)+'<div class="msg">'+(i.ok?'Tu respuesta: <b>'+esc(i.user)+'</b>':'Tu respuesta: <b>'+esc(i.user||'(vacía)')+'</b> · Correcta: <b>'+esc(i.right)+'</b>')+'</div>'+(!i.ok&&i.e?'<div class="msg">💡 '+esc(i.e)+'</div>':'')+'</div></div>').join('')}
+function ptTrHtml(lv){const t=PT.D&&PT.D.L2&&PT.D.L2[lv];if(!t)return '';return '<details class="vi"><summary>📄 Transcripción del audio del test ('+esc(t.title)+')</summary><div class="msg" style="line-height:1.6">'+t.segs.map(s=>esc(s[1])).join('<br><br>')+'</div></details>'}
+function ptPrev(){const b=PT.rec,lv=PT.recLv,k=PT.skill;let h='<div class="al-head"><div class="grow"><h2>👁 Vista previa · '+PT_SK[k]+' · '+lv+'</h2><p class="msg">Resultado de este bloque (no se guarda en tu historial): '+b.ok+'/'+b.n+(b.pass?' ✔ superado':' ✘ no superado')+'</p></div><button onclick="PT.view=\'menu\';ptRender()">← Test</button></div>';
+  h+='<div class="sheet">'+ptItemsHtml(b,k)+'</div>'+(k==='listening'?'<div class="sheet" style="margin-top:8px">'+ptTrHtml(lv)+'</div>':'');
+  const nx=PT.li+1;h+='<div class="row" style="margin-top:12px">'+(nx<PT_LV.length?'<button class="on" onclick="ptJump('+nx+')">Ver nivel '+PT_LV[nx]+' →</button>':'')+'<button onclick="PT.view=\'menu\';ptRender()">Volver al test</button></div>';return h}
 const PT_REC={reading:'Reading',writing:'Writing',listening:'Listening'};
 function ptNext(l){const i=PT_LV.indexOf(l);return PT_LV[i+1]||'C2'}
 function ptResults(){const r=ptRes(),ks=Object.keys(PT_SK).filter(k=>r[k]);
@@ -12741,15 +12749,15 @@ function ptResults(){const r=ptRes(),ks=Object.keys(PT_SK).filter(k=>r[k]);
   ks.forEach(k=>{const x=r[k],lvs=PT_LV.filter(l=>x.blocks[l]);
     h+='<div class="sheet" style="margin-top:12px"><div class="row"><b class="grow">'+PT_SK[k]+'</b><span class="badge" style="background:var(--a);color:#000">Nivel '+x.lv+'</span></div>';
     h+=lvs.map(l=>{const b=x.blocks[l],pc=Math.round(b.ok/b.n*100);return '<div class="hrow" style="grid-template-columns:44px 1fr 90px;margin-top:6px"><span>'+l+'</span><div class="tr2"><i style="width:'+pc+'%;background:'+(b.pass?'var(--g)':'var(--r)')+'"></i></div><b>'+b.ok+'/'+b.n+(b.pass?' ✔':' ✘')+'</b></div>'}).join('');
-    h+='<p class="msg" style="margin-top:8px">'+(x.stopped?'Te detuviste en <b>'+x.stopped+'</b>: ahí empezó a ser difícil. ':'Superaste todos los niveles del test (C1). ')+'</p>';
-    lvs.forEach(l=>{const b=x.blocks[l];if(k==='writing'){h+='<details class="vi"><summary><b>'+l+'</b> · requisitos '+b.ok+'/'+b.n+'</summary>'+b.reqs.map(q=>'<div class="rrow '+(q.ok?'ok':'no')+'"><span>'+(q.ok?'✔':'✘')+'</span><div>'+esc(q.l)+(q.ok?'':'<div class="msg">💡 '+esc(q.tip)+'</div>')+'</div></div>').join('')+(b.text?'<div class="msg" style="margin-top:6px">Tu texto:<br>'+esc(b.text).replace(/\n/g,'<br>')+'</div>':'')+'</details>'}
+    h+='<p class="msg" style="margin-top:8px">'+(x.stopped?'Te detuviste en <b>'+x.stopped+'</b>: ahí empezó a ser difícil. ':'Superaste todos los niveles del test (C2). ')+'</p>';
+    lvs.forEach(l=>{const b=x.blocks[l];if(1){h+='<details class="vi"><summary><b>'+l+'</b> · '+b.ok+'/'+b.n+(k==='writing'?' requisitos':(b.items.filter(i=>!i.ok).length?' · '+b.items.filter(i=>!i.ok).length+' errores':' · sin errores'))+'</summary>'+ptItemsHtml(b,k)+(k==='listening'?ptTrHtml(l):'')+'</details>'}else if(k==='writing'){h+='<details class="vi"><summary><b>'+l+'</b> · requisitos '+b.ok+'/'+b.n+'</summary>'+b.reqs.map(q=>'<div class="rrow '+(q.ok?'ok':'no')+'"><span>'+(q.ok?'✔':'✘')+'</span><div>'+esc(q.l)+(q.ok?'':'<div class="msg">💡 '+esc(q.tip)+'</div>')+'</div></div>').join('')+(b.text?'<div class="msg" style="margin-top:6px">Tu texto:<br>'+esc(b.text).replace(/\n/g,'<br>')+'</div>':'')+'</details>'}
       else{const bad=b.items.filter(i=>!i.ok);h+='<details class="vi"><summary><b>'+l+'</b> · '+b.ok+'/'+b.n+(bad.length?' · '+bad.length+' errores':' · sin errores')+'</summary>'+b.items.map(i=>'<div class="rrow '+(i.ok?'ok':'no')+'"><span>'+(i.ok?'✔':'✘')+'</span><div>'+esc(i.q)+'<div class="msg">'+(i.ok?'Tu respuesta: <b>'+esc(i.user)+'</b>':'Tu respuesta: <b>'+esc(i.user||'(vacía)')+'</b> · Correcta: <b>'+esc(i.right)+'</b>')+'</div>'+(!i.ok&&i.e?'<div class="msg">💡 '+esc(i.e)+'</div>':'')+'</div></div>').join('')+'</details>'}});
     h+=ptAdvice(k,x)+'</div>'});
   h+='<div class="row" style="margin-top:12px"><button onclick="PT.view=\'menu\';ptRender()">Hacer o repetir una parte</button><button onclick="ptExit()">← Perfil</button></div>';return h}
 function ptAdvice(k,x){const nx=x.stopped||ptNext(x.lv==='Pre-A1'?'':x.lv);const fail=[];PT_LV.forEach(l=>{const b=x.blocks[l];if(!b)return;if(k==='writing')b.reqs.filter(q=>!q.ok).forEach(q=>fail.push(q.l));else b.items.filter(i=>!i.ok).forEach(i=>fail.push(i.t))});
   const cnt={};fail.forEach(t=>{if(t)cnt[t]=(cnt[t]||0)+1});const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,5);
   let h='<div style="margin-top:10px;padding:10px;border-radius:10px;background:var(--p2)"><b>🧭 Qué hacer ahora</b>';
-  if(x.lv==='C1'&&!x.stopped)h+='<p class="msg">Superaste el test completo. Sigue con textos y audios reales C1–C2 y con producción propia (escribir y hablar).</p>';
+  if(x.lv==='C2'&&!x.stopped)h+='<p class="msg">Superaste el test completo. Sigue con textos y audios reales C1–C2 y con producción propia (escribir y hablar).</p>';
   else h+='<p class="msg">Tu siguiente meta es <b>'+(x.stopped||'A1')+'</b>.'+(top.length?' Lo que más te falló:':'')+'</p>'+(top.length?'<ul class="msg" style="margin:4px 0 6px 18px">'+top.map(t=>'<li>'+esc(t[0])+' ('+t[1]+')</li>').join('')+'</ul>':'');
   const lvTarget=x.stopped||(x.lv==='Pre-A1'?'A1':x.lv);
   const btn=(l,f)=>'<button onclick="ptGo(\''+f+'\')">'+l+'</button>';
