@@ -1179,7 +1179,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v45.35: onda y sombra */
+/* intro v45.36: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1468,7 +1468,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.35</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.36</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1590,7 +1590,7 @@ body.lwbody{overflow:hidden}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow v45.35</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow v45.36</span></div>
  </div>
 </section>
 
@@ -3722,7 +3722,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v45.35: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v45.36: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs','hub','test'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -5017,7 +5017,7 @@ function renderOb(){
      +'<div class="og-foot col"><button class="og-cta" onclick="obGo(1)">Empezar</button><button class="og-sec" onclick="obTo(\'acct\')">Ya tengo una cuenta</button></div>';
   }else if(OBK==='acct'){
     h=obGuide('¡Qué bueno verte otra vez!','Entra y tu progreso, palabras y rachas vuelven a este dispositivo.')
-     +'<div class="og-body"><button class="og-google" onclick="obGoogle()"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Continuar con Google</button>'
+     +'<div class="og-body"><div id="gis-ob" style="display:flex;justify-content:center"></div><button class="og-google gfb" onclick="obGoogle()"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Continuar con Google</button>'
      +'<div class="og-or"><span>o con tu correo</span></div><input id="ob-em" class="og-in" type="email" placeholder="Correo" autocomplete="email"><input id="ob-pw" class="og-in" type="password" placeholder="Contraseña" autocomplete="current-password">'
      +(OBM?'<p class="og-msg">'+OBM+'</p>':'')+'<button class="og-link" onclick="obTo(\'hi\');obGo(1)">No tengo cuenta: empezar desde cero</button></div>'
      +obCta('Entrar',true,'obEmail()');
@@ -5076,6 +5076,7 @@ function renderOb(){
   if(OBK==='done')try{confetti(110)}catch(e){}
   if(OBK==='res')requestAnimationFrame(()=>requestAnimationFrame(()=>{const a=el.querySelector('.og-garc');if(a)a.style.strokeDashoffset=a.dataset.off}));
 }
+(function(){const _r=renderOb;renderOb=function(){_r.apply(this,arguments);if($('gis-ob'))setTimeout(()=>gisBtn('gis-ob',320),0)}})();
 function obWhy(k){const w=S.onb.why,i=w.indexOf(k);i<0?w.push(k):w.splice(i,1);save();try{sfx('tap')}catch(e){}renderOb()}
 function obNoTest(){S.onb.test=0;setLevel(S.onb.self||'A1');save();OBK='goal';renderOb()}
 function obFinish(lesson){const k=$('ob-key');if(k&&k.value.trim()){S.gkey=k.value.trim();save()}
@@ -8809,6 +8810,19 @@ function gSignIn(onOk,onMsg){
       else onMsg('⚠ '+(AC_ERR[c]||e.message||'Error'))})};
   // si Firebase ya está cargado, abrimos la ventana en el mismo toque (si no, el navegador la bloquea)
   if(ACC.fb)return go(ACC.fb);return fbInit().then(go).catch(e=>onMsg('⚠ No se pudo cargar el inicio de sesión. Revisa tu conexión.'))}
+// Google Identity Services: lista de cuentas dentro de la app (también en la app instalada). Luego entramos a Firebase con ese token.
+const GIS={p:null,ok:false,cid:null};
+async function gisCid(){try{let c=localStorage.getItem('sf_gcid');if(c)return c;
+  const r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:createAuthUri?key='+FB_CFG.apiKey,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({providerId:'google.com',continueUri:'https://'+FB_CFG.authDomain+'/__/auth/handler'})});
+  const j=await r.json(),m=/[?&]client_id=([^&]+)/.exec(j.authUri||'');if(m){c=decodeURIComponent(m[1]);try{localStorage.setItem('sf_gcid',c)}catch(e){}return c}}catch(e){console.warn('gisCid',e)}return null}
+function gisLoad(){if(GIS.p)return GIS.p;GIS.p=new Promise(async res=>{const cid=await gisCid();if(!cid)return res(false);GIS.cid=cid;
+  const go=()=>{try{google.accounts.id.initialize({client_id:cid,callback:gisCb,use_fedcm_for_prompt:true,use_fedcm_for_button:true,itp_support:true,context:'signin',ux_mode:'popup',cancel_on_tap_outside:true});GIS.ok=true;res(true)}catch(e){console.warn(e);res(false)}};
+  if(window.google&&google.accounts&&google.accounts.id)return go();
+  const sc=document.createElement('script');sc.src='https://accounts.google.com/gsi/client';sc.async=true;sc.onload=go;sc.onerror=()=>res(false);document.head.appendChild(sc)});return GIS.p}
+async function gisCb(r){try{ACC.msg='⏳ Entrando…';renderAcct();const f=await fbInit();await f.auth.signInWithCredential(f.A,f.auth.GoogleAuthProvider.credential(r.credential));ACC.msg='';renderAcct();toast('✅ Sesión iniciada. Sincronizando tu progreso…');try{if(!$('onb').classList.contains('hide'))obEnd('home')}catch(e){}}
+  catch(e){ACC.msg='⚠ '+(AC_ERR[e&&e.code]||(e&&e.message)||'No se pudo entrar');renderAcct()}}
+function gisBtn(id,w){const el=$(id);if(!el)return;if(!GIS.ok){gisLoad().then(ok=>{if(ok)gisBtn(id,w)});return}
+  try{el.innerHTML='';google.accounts.id.renderButton(el,{type:'standard',theme:'filled_black',size:'large',shape:'pill',text:'continue_with',logo_alignment:'center',width:Math.min(w||340,el.clientWidth||340),locale:'es'});el.parentNode.querySelectorAll('.gfb').forEach(x=>x.classList.add('hide'))}catch(e){console.warn(e)}}
 function acGoogle(){ACC.msg='⏳ Abriendo Google…';renderAcct();gSignIn(()=>{ACC.msg='';renderAcct()},m=>{ACC.msg=m;renderAcct()})}
 async function acLinkPw(){const u=ACC.user,pw=($('ac-npw')||{}).value||'';if(!u||!ACC.fb)return;if(pw.length<6){ACC.msg='⚠ La contraseña debe tener al menos 6 caracteres.';renderAcct();return}
   try{const f=ACC.fb,cred=f.auth.EmailAuthProvider.credential(u.email,pw);await f.auth.linkWithCredential(u,cred);await u.reload();ACC.user=f.A.currentUser;ACC.msg='✅ Listo. En el celular u otro dispositivo entra con '+u.email+' y esa contraseña: es la misma cuenta.'}
@@ -8893,28 +8907,27 @@ document.addEventListener('visibilitychange',()=>{
   if(document.hidden){if((S._mt||0)>(S._syncT||0)){clearTimeout(ACC.t);ACC.t=0;syncPush().catch(()=>{})}}
   else if(Date.now()-ACC.chk>60000){ACC.chk=Date.now();syncNow(true)}
 });
+const GSVG='<svg width="20" height="20" viewBox="0 0 48 48" style="vertical-align:middle"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
 function renderAcct(){
   const el=$('acct');if(!el)return;
-  const m=ACC.msg?'<p class="msg" style="margin:8px 0 0">'+esc(ACC.msg)+'</p>':'';
-  let h='<div class="sheet" style="margin-bottom:12px"><div class="sh">☁ Cuenta</div>';
-  if(!FB_CFG){
-    h+='<p class="msg">Las cuentas todavía no están activadas en esta app. Mientras tanto, tu progreso se guarda en este dispositivo y <b>las actualizaciones de la app no lo borran</b>. Para pasarlo a otro dispositivo usa ⚙ → Exportar copia.</p>'+(isOwner()?'<p class="msg">Dueño: falta pegar la configuración de Firebase en <code>FB_CFG</code>.</p>':'');
-  }else if(!ACC.user){
-    h+='<p class="msg" style="margin-top:0">Entra para guardar tu progreso en la nube y usarlo en el celular y en la PC.</p>'+
-      '<div class="row"><button class="on" onclick="acGoogle()">🟦 Continuar con Google</button></div>'+
-      '<div class="row"><input id="ac-em" type="email" class="grow" placeholder="Correo" autocomplete="email"><input id="ac-pw" type="password" class="grow" placeholder="Contraseña (mín. 6)" autocomplete="current-password"></div>'+
-      '<div class="row"><button onclick="acEmail(false)">Entrar</button><button onclick="acEmail(true)">Crear cuenta</button><button onclick="acReset()">Olvidé mi contraseña</button></div>'+
-      '<p class="msg">¿Ya usas Google en otro dispositivo y aquí no funciona? En ese otro dispositivo ve a Perfil → Cuenta → «Crear contraseña» y luego entra aquí con tu correo y esa contraseña: verás el mismo progreso.</p>';
+  const m=ACC.msg?'<p class="msg" style="margin:10px 0 0;text-align:center">'+esc(ACC.msg)+'</p>':'';
+  let h='<div class="sheet acbox" style="margin-bottom:12px">';
+  if(!FB_CFG){h+='<p class="msg">Las cuentas no están activadas.</p>'}
+  else if(!ACC.user){
+    h+='<div style="text-align:center;padding:6px 4px"><div style="font-size:1.25rem;font-weight:800;margin-bottom:6px">Crea tu cuenta o inicia sesión</div><p class="msg" style="margin:0 0 16px">Tu progreso se guarda en tu cuenta de Google y lo ves igual en el celular y en la PC.</p>'+
+      '<div id="gis-acct" style="display:flex;justify-content:center;min-height:44px"></div>'+
+      '<button class="gfb" onclick="acGoogle()" style="width:100%;max-width:340px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border-radius:999px;background:#111;border:1px solid #555;color:#fff;font-weight:700;font-size:1rem">'+GSVG+' Continuar con Google</button>'+
+      '<p class="msg" style="font-size:.75rem;margin:14px 0 0">Solo usamos tu nombre y correo para guardar tu progreso. <a href="#" style="color:var(--mu)" onclick="event.preventDefault();acGoogle()">¿No abre? Probar otra forma</a></p></div>';
   }else{
     const u=ACC.user,t=S._syncT?new Date(S._syncT).toLocaleString():'—';
-    h+='<div class="row"><span class="grow">'+(u.photoURL?'<img src="'+esc(u.photoURL)+'" alt="" style="width:26px;height:26px;border-radius:50%;vertical-align:middle;margin-right:6px">':'👤 ')+'<b>'+esc(u.displayName||u.email||'Tu cuenta')+'</b>'+(u.displayName&&u.email?' <span class="msg">'+esc(u.email)+'</span>':'')+'</span></div>'+
-      '<p class="msg">'+(ACC.busy?'⏳ Sincronizando…':'✔ Última sincronización: '+esc(t)+'. Se guarda solo mientras usas la app.')+'</p>'+
-      '<div class="row"><button class="on" onclick="syncNow(false)"'+(ACC.busy?' disabled':'')+'>☁ Sincronizar ahora</button><button onclick="acSwitch()">🔁 Cambiar de cuenta</button><button onclick="acOut()">Cerrar sesión</button></div>'+
-      (u.email&&!(u.providerData||[]).some(p=>p.providerId==='password')?'<details class="vi" style="margin-top:8px"><summary>🔑 Crear contraseña (para entrar en el celular si Google no abre)</summary><p class="msg">Con esto puedes entrar en cualquier dispositivo con <b>'+esc(u.email)+'</b> y esta contraseña. Es la misma cuenta y el mismo progreso.</p><div class="row"><input id="ac-npw" type="password" class="grow" placeholder="Nueva contraseña (mín. 6)" autocomplete="new-password"><button class="on" onclick="acLinkPw()">Crear contraseña</button></div></details>':(u.email?'<p class="msg">🔑 También puedes entrar con '+esc(u.email)+' y tu contraseña.</p>':''));
+    h+='<div class="row" style="align-items:center;margin:0">'+(u.photoURL?'<img src="'+esc(u.photoURL)+'" alt="" referrerpolicy="no-referrer" style="width:44px;height:44px;border-radius:50%">':'<span style="font-size:2rem">👤</span>')+'<div class="grow" style="min-width:0"><b class="ell" style="display:block">'+esc(u.displayName||u.email||'Tu cuenta')+'</b><span class="msg ell" style="display:block">'+esc(u.email||'')+'</span></div><span title="Conectada" style="color:var(--g);font-weight:700">● Conectada</span></div>'+
+      '<p class="msg" style="margin:10px 0">'+(ACC.busy?'⏳ Sincronizando…':'☁ Tu progreso se guarda solo en esta cuenta. Última sincronización: '+esc(t))+'</p>'+
+      '<div class="row" style="margin:0"><button class="on" onclick="syncNow(false)"'+(ACC.busy?' disabled':'')+'>☁ Sincronizar ahora</button><button onclick="acOut()">Cerrar sesión</button></div>';
   }
   el.innerHTML=h+m+'</div>';
+  if(FB_CFG&&!ACC.user)setTimeout(()=>gisBtn('gis-acct',340),0);
 }
-idbReady.then(()=>{if(FB_CFG)setTimeout(()=>fbInit().catch(e=>console.warn('Firebase',e)),200)});
+idbReady.then(()=>{if(FB_CFG){setTimeout(()=>fbInit().catch(e=>console.warn('Firebase',e)),200);setTimeout(()=>gisLoad(),600)}});
 
 
 /* ===================== v32: marca, entrada, prueba de 5, límites y examen ===================== */
@@ -9795,7 +9808,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='46j';
+const LIBCV='46k';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
