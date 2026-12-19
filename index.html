@@ -154,10 +154,11 @@ select.lvsel{font:700 .75rem system-ui,sans-serif;padding:3px 6px;border-radius:
 .syn{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
 .syn button{padding:3px 9px;border-radius:14px;font-size:.85rem;background:#10303f;border-color:#164e63}
 .syn button small{color:var(--m);margin-left:4px}
-.vidw{position:relative;width:min(100%,calc(44vh*16/9));margin:12px auto 6px;transition:width .25s}
+.vidw{position:relative;width:min(100%,calc(37vh*16/9));margin:12px auto 6px;transition:width .25s}
 .vtrow{padding-right:120px;min-height:30px}
 body.cine .vbadge,body.cine .vtrow,body.cine #studymain .mini,body.cine header,body.cine .vbar{display:none!important}
 body.cine .vidw{width:min(100%,calc(78vh*16/9));margin-top:6px}
+#cinex{display:none;position:fixed;top:10px;right:10px;z-index:61;background:#000c;border:1px solid var(--b);color:#fff;padding:8px 14px;border-radius:20px}body.cine #cinex{display:block}
 #cinehint{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#000c;border:1px solid var(--b);color:#fff;padding:7px 14px;border-radius:20px;font-size:.8rem;z-index:60;pointer-events:none;transition:opacity .4s}
 .vidw .vid{width:100%;margin:0}
 .vbadge{position:absolute;top:-34px;right:0;z-index:5;display:flex;gap:4px;align-items:center;background:#000;border:1px solid var(--b);border-radius:8px;padding:2px 4px;box-shadow:0 2px 8px #0008}
@@ -1178,7 +1179,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v45.33: onda y sombra */
+/* intro v45.34: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1467,7 +1468,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.33</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.34</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1478,7 +1479,6 @@ body.lwbody{overflow:hidden}
   <div class="nav-aux">
     <button id="tlbtn" onclick="tlPicker()" title="Idioma que estudias">🇬🇧</button><select id="h-level" class="lvsel hlv" onchange="setLevel(this.value);if(!$('v-home').classList.contains('hide'))renderHome()" title="Tu nivel (se aplica a toda la app)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
     <span id="hdr" class="hstat"></span>
-    <button class="tab icon" data-v="favs" title="Favoritos">⭐</button>
     <button class="tab icon" data-v="progress" title="Perfil y estadísticas">👤</button>
     <button class="tab icon" data-v="settings" title="Ajustes">⚙️</button>
   </div>
@@ -1507,7 +1507,7 @@ body.lwbody{overflow:hidden}
   </details>
 </section>
 
-<section id="v-favs" class="hide"><div class="lhead"><div class="grow"><h2>⭐ Guardados</h2><p class="msg">Organiza tus videos en carpetas: música, podcasts, tu nivel... Toca ☆/⭐ en un video para elegir su carpeta.</p></div><button class="on" onclick="fdNew()">＋ Nueva carpeta</button></div><div id="fdbar" class="fdbar"></div><div id="favgrid" class="grid"></div></section>
+<section id="v-favs" class="hide"><div class="vbar"></div><div class="lhead"><div class="grow"><h2>⭐ Videos guardados</h2><p class="msg">Organízalos en carpetas. Toca ☆ en un video para guardarlo.</p></div><button class="on" onclick="fdNew()">＋ Nueva carpeta</button></div><div id="fdbar" class="fdbar"></div><div id="favgrid" class="grid"></div></section>
 
 <section id="v-vocab" class="hide"><div class="hubback" style="margin:0 0 10px"><button onclick="show('hub')">← Aprender</button></div>
   <div id="vhead" class="vhead"></div>
@@ -1590,14 +1590,14 @@ body.lwbody{overflow:hidden}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow v45.33</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow v45.34</span></div>
  </div>
 </section>
 
 <section id="v-reading" class="hide">
   <div class="row seg hide"><button id="ex-tabR" class="on" onclick="exSub('read')">📖 Reading</button><button id="ex-tabL" onclick="exSub('listen')">🎧 Listening</button></div>
   <div id="ex-read">
-  <div class="row seg"><button id="rv-main" class="on" onclick="rdLector()">📄 Lector</button><button id="rv-books" class="hide" onclick="rdView('books')">📚 Libros</button><button id="rv-path" onclick="rdView('path')">🎯 Ruta de lectura</button><button id="rv-saved" onclick="rdView('saved')">💾 Textos guardados (<span id="rd-n">0</span>)</button></div>
+  <div class="row seg"><button id="rv-main" class="on" onclick="rdLector()">📄 Lector</button><button id="rv-books" class="hide" onclick="rdView('books')">📚 Libros</button><button id="rv-path" onclick="rdView('path')">🎯 Ruta de lectura</button><button id="rv-saved" onclick="rdView('saved')">⭐ Guardados (<span id="rd-n">0</span>)</button></div>
   <div id="rd-books" class="hide">
     <div class="row"><input id="bk-q" class="grow" placeholder="Título o autor, en inglés o en español (Sherlock, Alicia, Austen, Drácula...)"><button class="on" onclick="bkSearch()">🔎 Buscar</button></div>
     <p id="bk-msg" class="msg">Libros gratis y legales de Project Gutenberg, Open Library e Internet Archive. Al abrir uno se carga por fragmentos en el lector, con palabras clicables y audio.</p>
@@ -1707,13 +1707,12 @@ body.lwbody{overflow:hidden}
 </section>
 
 <section id="v-writing" class="hide">
-  <div class="row seg" id="wr-seg"><button id="wv-free" class="on" onclick="wrView('free')">✍️ Libre</button><button id="wv-path" onclick="wrView('path')">🎯 Ruta de escritura</button></div>
+  <div class="row seg" id="wr-seg"><button id="wv-free" class="on" onclick="wrView('free')">✍️ Libre</button><button id="wv-path" onclick="wrView('path')">🎯 Ruta de escritura</button><button id="w-hbtn" onclick="wrHistToggle()">⭐ Guardados (<span id="w-hn">0</span>)</button></div>
   <div id="w-path" class="hide"></div>
   <div class="sheet wrhead">
     <div class="wrtop">
       <div><div class="wrttl">✍️ Writing</div><div class="msg" style="margin:2px 0 0">Elige el tipo de texto, crea una tarea, escribe y pulsa Revisar.</div></div>
       <span id="w-ai" class="wrai"></span>
-      <button id="w-hbtn" onclick="wrHistToggle()">📜 Historial (<span id="w-hn">0</span>)</button>
     </div>
     <div class="wrgrid">
       <div class="wrf"><span class="wrl">1 · Tipo de texto</span><div id="w-types" class="wrseg"></div>
@@ -1735,7 +1734,7 @@ body.lwbody{overflow:hidden}
       <div class="sh" id="w-tlabel">Tu texto</div>
       <textarea id="w-text" placeholder="Write your text here... (deja una línea en blanco entre párrafos)" autocapitalize="sentences"></textarea>
       <div id="w-view" class="annot hide"></div>
-      <div class="row" style="margin-top:8px"><span id="w-count" class="msg"></span><span class="grow"></span><button id="w-edit" class="hide" onclick="wrEdit()">✏ Editar</button><button class="on" onclick="wrCheck()">✔ Revisar</button></div>
+      <div class="row" style="margin-top:8px"><span id="w-count" class="msg"></span><span class="grow"></span><button id="w-edit" class="hide" onclick="wrEdit()">✏ Editar</button><button onclick="wrSaveDraft()" title="Guardar este texto sin revisarlo">⭐ Guardar</button><button class="on" onclick="wrCheck()">✔ Revisar</button></div>
       <div id="w-legend" class="msg hide"><span class="hr">rojo</span> errores · <span class="hy">amarillo</span> repetidas/básicas · <span class="hb">azul</span> buenos conectores</div>
     </div>
     <div class="sheet"><div class="sh">Corrección</div><div id="w-analysis"><p class="msg">Escribe tu texto y pulsa Revisar.</p></div></div>
@@ -1770,7 +1769,8 @@ body.lwbody{overflow:hidden}
         <button id="apbtn" onclick="toggleAP()" title="El video se pausa al terminar cada línea para que la repitas">⏸ Pausa por línea</button>
         <select id="speed" onchange="setSpeed(this.value)" title="Velocidad"><option value="0.5">🐢 0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
         <button id="prebtn" class="hide" onclick="preStart(true)" title="Marca cada palabra justo cuando se dice">🎯 Sincronía precisa</button>
-        <button id="favbtn" onclick="toggleFav()" title="Video favorito">☆</button>
+        <button id="favbtn" onclick="toggleFav()" title="Guardar video">☆</button>
+        <button id="cinebtn" onclick="cineToggle()" title="Ampliar el video">⛶ Ampliar</button>
       </div>
       <div id="stage"><div id="subs" class="subs"></div><div id="practice" class="hide"></div></div>
     </div>
@@ -2015,7 +2015,7 @@ function cefrOf(w){w=String(w||'').toLowerCase().replace(/[’‘]/g,"'").trim()
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(b.dataset.v));
 function show(v){if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
   if(v==='study'&&!cur)v='search';
-  const sec=v==='listening'?'reading':v==='test'?'pt':v,grp={search:'study',files:'study',vhist:'study',listening:'study',learn:'hub',vocab:'hub',test:'hub'}[v]||v;
+  const sec=v==='listening'?'reading':v==='test'?'pt':v,grp={search:'study',files:'study',vhist:'study',listening:'study',favs:'study',learn:'hub',vocab:'hub',test:'hub'}[v]||v;
   ['home','search','study','reading','writing','learn','progress','favs','vocab','settings','files','vhist','pt','hub'].forEach(x=>$('v-'+x).classList.toggle('hide',x!==sec));
   document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v===grp));
   if(grp==='study')renderVbar(v);
@@ -2042,7 +2042,7 @@ function show(v){if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}r
 function updHdr(){const s=S.stats;$('hdr').innerHTML='<span title="Racha">🔥 '+s.streak+'</span><span title="XP">⚡ '+s.xp+'</span>'}
 
 /* ===================== 3b. LISTENING: barra, archivos e historial ===================== */
-function renderVbar(v){const items=[...(cur?[['study','▶ Volver al video']]:[]),['search','🔎 YouTube'],['listening','🎧 Audios locales'],['vhist','🕘 Historial']];
+function renderVbar(v){const items=[...(cur?[['study','▶ Volver al video']]:[]),['search','🔎 YouTube'],['favs','⭐ Guardados'],['listening','🎧 Audios locales'],['vhist','🕘 Historial']];
   const h='<div class="row seg vseg">'+items.map(([k,t])=>'<button class="'+(k===v?'on':'')+'"'+(k==='study'&&!cur?' disabled style="opacity:.45" title="Abre primero un video o audio"':'')+' onclick="show(\''+k+'\')">'+t+(k==='study'&&cur?' <small class="ell" style="max-width:140px;display:inline-block;vertical-align:bottom;opacity:.75">· '+esc(cur.title)+'</small>':'')+'</button>').join('')+(v==='study'&&cur&&cur.type==='file'?'<span class="grow"></span><button class="on" onclick="vhExamCur()">🎯 Preguntas con este audio</button>':'')+'</div>';
   document.querySelectorAll('.vbar').forEach(e=>e.innerHTML=h)}
 function addVHist(e){e.ts=Date.now();S.vhist=[e].concat((S.vhist||[]).filter(x=>x.id!==e.id)).slice(0,80);save()}
@@ -2051,7 +2051,7 @@ let VHSEL=new Set(),VHFD='all';
 function vhRow(x,i){const r=S.resume[x.id],tr=S.cache[x.id]||S.trans[x.id],n=Array.isArray(tr)?tr.length:0,sv=x.type==='file'&&S.exsaved[x.title],lv=S.vlv[x.id];
   return '<div class="bk vrow'+(VHSEL.has(i)?' sel':'')+'"><input type="checkbox" class="vchk" '+(VHSEL.has(i)?'checked':'')+' onclick="vhSel('+i+',this.checked)" title="Seleccionar">'+(x.type==='yt'?'<img src="'+esc(x.thumb)+'" alt="" style="width:96px;height:54px;object-fit:cover;border-radius:8px">':'<span class="bkic">'+(/\.(mp4|webm|mov)$/i.test(x.title)?'🎬':'🎵')+'</span>')+
   '<div class="grow" style="min-width:0"><b class="ell" style="display:block">'+(lv&&lv.lv?lvTag(lv.lv)+' ':'')+esc(x.title)+'</b><div class="msg">'+(x.fd?'<span class="vfdtag">'+esc(fdName(x.fd))+'</span> ':'')+(x.type==='yt'?'YouTube'+(x.ch?' · '+esc(x.ch):''):'Archivo'+(x.size?' · '+fsz(x.size):''))+' · '+new Date(x.ts).toLocaleDateString()+(r&&r.t>8?' · ⏯ '+fmt(r.t):'')+(n?' · 📝 '+n+' líneas':x.type==='file'?' · sin transcripción':'')+(sv?' · 🎯 examen'+(sv.checked?' corregido':' en curso'):'')+'</div></div>'+
-  '<button class="on" onclick="vhOpen('+i+')" title="Escuchar con subtítulos">▶ Practicar</button>'+(x.type==='file'?'<button onclick="vhExam('+i+')" title="Preguntas tipo examen con este audio">🎯 Preguntas</button>':'')+'<button title="Mover a carpeta" onclick="vhFolderPick('+i+',this)">📂</button><button title="Borrar" onclick="vhDel('+i+')">🗑</button></div>'}
+  (x.type==='file'&&LFHAS&&!LFHAS.has('lf:'+x.id)?'<span class="msg" style="flex-basis:100%">☁ Transcripción y preguntas guardadas en tu cuenta. Falta el archivo en este dispositivo.</span><button class="on" onclick="vhRelink('+i+')" title="Elige el archivo para usarlo aquí">⬆ Cargar</button>':'<button class="on" onclick="vhOpen('+i+')" title="Escuchar con subtítulos">▶ Practicar</button>')+(x.type==='file'?'<button onclick="vhExam('+i+')" title="Preguntas tipo examen con este audio">🎯 Preguntas</button>'+(LFHAS&&LFHAS.has('lf:'+x.id)?'<button onclick="vhDown('+i+')" title="Descargar el archivo">⬇</button>':''):'')+'<button title="Mover a carpeta" onclick="vhFolderPick('+i+',this)">📂</button><button title="Borrar" onclick="vhDel('+i+')">🗑</button></div>'}
 function vhSel(i,on){on?VHSEL.add(i):VHSEL.delete(i);vhRefresh()}
 function vhRefresh(){if(!$('v-files').classList.contains('hide'))renderFiles();else if(!$('v-vhist').classList.contains('hide'))renderVHist()}
 function vhBar(kind){
@@ -2068,12 +2068,25 @@ function vhDelSel(){if(!VHSEL.size)return;if(confirm('¿Borrar '+VHSEL.size+' el
 function vhClean(kind){const lim=Date.now()-30*864e5,idx=vhVisible(kind).filter(([x])=>x.ts<lim).map(([x,i])=>i);if(!idx.length){toast('No hay elementos de hace más de 30 días');return}if(confirm('¿Borrar '+idx.length+' elemento(s) de hace más de 30 días?'))vhRemove(new Set(idx))}
 function vhMoveSel(v){if(!v)return;let id=v==='-'?'':v;if(v==='+'){const f=fdNew();if(!f)return;id=f.id}VHSEL.forEach(i=>{if(S.vhist[i])S.vhist[i].fd=id});const n=VHSEL.size;VHSEL.clear();save();vhRefresh();toast('📂 '+n+' movido(s)')}
 function vhFolderPick(i,btn){VHSEL.clear();VHSEL.add(i);vhRefresh();setTimeout(()=>{const s=document.querySelector('.selbar select');if(s){s.focus();try{s.showPicker&&s.showPicker()}catch(e){}}},50)}
+let LFHAS=null;
+async function lfScan(){try{await idbReady;if(!IDB.ok)return;const k=await idbReq('blob','readonly',st=>st.getAllKeys());const n=new Set((k||[]).filter(x=>typeof x==='string'&&x.startsWith('lf:')));const ch=!LFHAS||LFHAS.size!==n.size||[...n].some(x=>!LFHAS.has(x));LFHAS=n;if(ch)vhRefresh()}catch(e){}}
+function vhRelink(i,then){const x=(S.vhist||[])[i];if(!x)return;const inp=document.createElement('input');inp.type='file';inp.accept='.mp3,.mp4,.webm,.mov,.m4a,.wav,.ogg,audio/*,video/*';
+  inp.onchange=()=>{const f=inp.files&&inp.files[0];if(!f)return;
+    if(f.name!==x.title&&!confirm('Elegiste «'+f.name+'», pero el guardado es «'+x.title+'».\n\n¿Es el mismo audio? Se usará con su transcripción y sus preguntas guardadas.'))return;
+    const F2=f.name===x.title?f:new File([f],x.title,{type:f.type,lastModified:f.lastModified});x.size=f.size;save();
+    if(f.size<=150e6&&IDB.ok){idbPut('blob','lf:'+x.id,F2).then(()=>{LFHAS&&LFHAS.add('lf:'+x.id);vhRefresh()}).catch(()=>{})}
+    toast('✅ Archivo cargado: '+x.title);
+    if(then==='exam'){show('listening');exLoad(F2)}else if(then==='open')openLocal(F2);else vhRefresh()};
+  inp.click()}
+async function vhDown(i){const x=(S.vhist||[])[i];if(!x)return;const f=await vhFile(x);if(!f){vhRelink(i);return}const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=x.title;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500)}
+function lfMatch(f){try{if(!f||(S.vhist||[]).some(x=>x.type==='file'&&x.title===f.name))return f;const m=(S.vhist||[]).find(x=>x.type==='file'&&x.size===f.size&&x.title!==f.name);
+  if(m&&confirm('Este archivo pesa lo mismo que «'+m.title+'», que ya tienes guardado.\n\n¿Es el mismo audio? Aceptar = usar su transcripción y sus preguntas.'))return new File([f],m.title,{type:f.type,lastModified:f.lastModified})}catch(e){}return f}
 async function vhFile(x){let b=null;try{await idbReady;if(IDB.ok)b=await idbGet('blob','lf:'+x.id)}catch(e){}return b?(b instanceof File?b:new File([b],x.title,{type:b.type||''})):null}
-async function vhExam(i){const x=(S.vhist||[])[i];if(!x)return;const f=await vhFile(x);if(!f){toast('Vuelve a elegir «'+x.title+'» en 📁 Cargar audio');show('listening');return}show('listening');exLoad(f)}
+async function vhExam(i){const x=(S.vhist||[])[i];if(!x)return;const f=await vhFile(x);if(!f){toast('Elige el archivo «'+x.title+'» para cargarlo en este dispositivo');vhRelink(i,'exam');return}show('listening');exLoad(f)}
 function vhExamCur(){if(!cur||cur.type!=='file'||!curFile){toast('El examen funciona con audios o videos que subes');return}pauseP();show('listening');exLoad(curFile)}
 function renderFiles(){
-  const L=vhVisible('files');
-  $('files').innerHTML='<div class="hero"><h2>📁 Tus audios y videos</h2><p class="msg">Sube un audio o video: la IA lo transcribe sola. Luego elige <b>▶ Practicar</b> (subtítulos línea por línea) o <b>🎯 Preguntas</b> (preguntas tipo Cambridge con el mismo audio). Todo queda guardado en este dispositivo.</p></div>'+
+  const L=vhVisible('files');if(!LFHAS)lfScan();
+  $('files').innerHTML='<div class="hero"><h2>📁 Tus audios y videos</h2><p class="msg">Sube un audio o video: la IA lo transcribe sola. Luego elige <b>▶ Practicar</b> (subtítulos línea por línea) o <b>🎯 Preguntas</b> (preguntas tipo Cambridge con el mismo audio). Las transcripciones y preguntas se guardan en tu cuenta; si cambias de dispositivo, toca ⬆ Cargar y elige el mismo archivo.</p></div>'+
    '<label class="drop" id="fdrop"><input type="file" multiple accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,.ogg,audio/*,video/*" class="hide" onchange="openLocalMany(this.files);this.value=\'\'"><span style="font-size:2.4rem">⬆️</span><b>Toca para elegir uno o varios archivos</b><span class="msg">o arrástralo aquí · hasta 45 min</span></label>'+
    '<div style="margin-top:14px">'+vhBar('files')+'</div>'+(L.length?L.map(([x,i])=>vhRow(x,i)).join(''):'<p class="msg" style="margin-top:12px">'+((S.vhist||[]).some(x=>x.type==='file')?'Esta carpeta está vacía.':'Aún no has subido archivos.')+'</p>');
   const d=$('fdrop');d.ondragover=e=>{e.preventDefault();d.classList.add('over')};d.ondragleave=()=>d.classList.remove('over');d.ondrop=e=>{e.preventDefault();d.classList.remove('over');openLocalMany(e.dataTransfer.files)};
@@ -2090,13 +2103,13 @@ function vlogHtml(){const L=(S.vlog||[]);if(!L.length)return '<div class="sheet"
   const by={};L.forEach(x=>{(by[x.day]=by[x.day]||[]).push(x)});const days=Object.keys(by).sort().reverse(),today=vlogDay(Date.now()),yest=vlogDay(Date.now()-864e5);
   const fmt=d=>d===today?'Hoy':d===yest?'Ayer':new Date(d+'T12:00:00').toLocaleDateString('es',{weekday:'long',day:'numeric',month:'long'});
   return '<div class="sheet" style="margin-bottom:12px"><div class="sh">📅 Lo que has practicado · '+L.length+' video'+(L.length>1?'s':'')+' completos</div>'+days.slice(0,60).map((d,i)=>'<details'+(i<2?' open':'')+' style="margin:6px 0"><summary><b>'+esc(fmt(d))+'</b> · '+by[d].length+' video'+(by[d].length>1?'s':'')+'</summary>'+by[d].map(x=>'<div class="msg" style="padding:3px 0 3px 14px">✅ '+esc(x.title)+'</div>').join('')+'</details>').join('')+'</div>'}
-function renderVHist(){const L=vhVisible('all');
+function renderVHist(){const L=vhVisible('all');if(!LFHAS)lfScan();
   $('vhist').innerHTML=vlogHtml()+'<div class="lhead"><div class="grow"><h2>🕘 Historial</h2><p class="msg">Todo lo que abriste se guarda solo, con el punto donde te quedaste. Organízalo en carpetas o bórralo cuando quieras.</p></div></div>'+vhBar('all')+(L.length?L.map(([x,i])=>vhRow(x,i)).join(''):'<p class="msg">'+((S.vhist||[]).length?'Esta carpeta está vacía.':'Todavía no has abierto nada. Busca en 🔎 YouTube o sube un archivo en 📁.')+'</p>');}
 async function vhOpen(i){const x=(S.vhist||[])[i];if(!x)return;
   if(x.type==='yt')return openYT({id:x.id,title:x.title,thumb:x.thumb,ch:x.ch});
   const b=await vhFile(x);
   if(b)openLocal(b);
-  else{toast('Vuelve a elegir «'+x.title+'» (no estaba guardado en este dispositivo)');$('file3').click()}}
+  else{toast('Elige el archivo «'+x.title+'» para cargarlo en este dispositivo');vhRelink(i,'open')}}
 function vhDel(i){vhRemove(new Set([i]))}
 
 /* ===================== 4. REPRODUCTOR ===================== */
@@ -2168,7 +2181,7 @@ async function handleBlocked(){
 }
 const blockedMsg=()=>'⛔ Ninguna versión permite reproducirse aquí. <button onclick="document.getElementById(\'file2\').click()">📁 Cargar audio/video local</button> (la letra se conserva).';
 function openLocal(f,keep){
-  if(!f)return;if(!keep&&!vidGate('file:'+f.name+':'+f.size))return;
+  if(!f)return;if(!keep)f=lfMatch(f);if(!keep&&!vidGate('file:'+f.name+':'+f.size))return;
   curFile=f;
   const old=cur&&cur.id,had=keep&&cur&&cur.type==='yt'&&subs.length;
   cur={type:'file',id:'file:'+f.name,title:f.name};
@@ -2512,7 +2525,7 @@ setInterval(()=>{
     if(act>=0&&subs[act]&&subs[act].words){const o=$('l'+act);o&&o.classList.remove('act');subs[act]._c=null;subs[act].words.forEach(w=>w.classList.remove('said','now'))}
     act=i;prefetch(Math.max(i,0));trKick();
     if(i>=0&&i===subs.length-1&&subs.length>=3)vlogMark();
-    if(i>=0){const n=$('l'+i);if(n){n.classList.add('act');const b=$('subs');b.scrollTo({top:n.offsetTop-b.clientHeight/2+n.clientHeight/2,behavior:'smooth'})}}
+    if(i>=0){const n=$('l'+i);if(n){n.classList.add('act');const b=$('subs');b.scrollTo({top:Math.max(0,n.offsetTop-b.clientHeight*.18),behavior:'smooth'})}}
   }
   if(i>=0){
     const x=subs[i],sc=(cur&&S.tscale[cur.id])||1,rel=(t-x.s)/sc,wt=x.wt||[];let c=-1;
@@ -3214,14 +3227,9 @@ function renderWrWords(){
 function cineToggle(on){
   const b=document.body,v=on==null?!b.classList.contains('cine'):on;b.classList.toggle('cine',v);
   let h=$('cinehint');if(!h){h=document.createElement('div');h.id='cinehint';document.body.appendChild(h)}
-  h.textContent=v?'Modo cine · toca fuera del video para volver':'Controles visibles';h.style.opacity=1;clearTimeout(h._t);h._t=setTimeout(()=>h.style.opacity=0,1800);
+  h.textContent=v?'Video ampliado · toca ✕ o Esc para volver':'Tamaño normal';try{$('cinebtn').classList.toggle('on',v)}catch(e){}h.style.opacity=1;clearTimeout(h._t);h._t=setTimeout(()=>h.style.opacity=0,1800);
 }
-document.addEventListener('click',e=>{
-  const sm=$('studymain');if(!sm||!sm.offsetParent)return;
-  const t=e.target;
-  if(t===sm||t.classList.contains('vidw')||t.id==='studywrap'||t.id==='v-study'||t.closest('.vtrow')&&!t.closest('select,button,input'))cineToggle();
-  else if(document.body.classList.contains('cine')&&sm.contains(t)&&!t.closest('.vid,button,select,input,textarea,span,a,b,i,[data-i]'))cineToggle(false);
-});
+(function(){const x=document.createElement('button');x.id='cinex';x.textContent='✕ Salir de ampliar';x.onclick=()=>cineToggle(false);document.body.appendChild(x)})();
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('cine'))cineToggle(false)});
 function wrToggleSample(){S.wr.showSample=!S.wr.showSample;save();renderWrGuide()}
 async function wrGuide(){
@@ -3714,7 +3722,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v45.33: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v45.34: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs','hub','test'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -3949,7 +3957,7 @@ function exRestore(sv){
   if(sv.qs&&sv.qs.length)S.exn=Math.min(10,sv.qs.length);
 }
 function exLoad(f){
-  if(!f)return;
+  if(!f)return;f=lfMatch(f);
   try{addVHist({type:'file',id:'file:'+f.name,title:f.name,size:f.size});if(f.size<=150e6&&IDB.ok)idbPut('blob','lf:file:'+f.name,f).catch(()=>{})}catch(e){}
   ltStop();aiMounted='';
   const name=f.name;
@@ -4062,7 +4070,7 @@ function exMarkLine(i,scroll){
   if(i!==exAct){
     const o=el.querySelector('.tl.act');if(o){o.classList.remove('act');o.querySelectorAll('.rw.said').forEach(w=>w.classList.remove('said'))}
     exAct=i;const n=el.querySelector('.tl[data-i="'+i+'"]');
-    if(n){n.classList.add('act');if(scroll!==false)el.scrollTo({top:n.offsetTop-el.clientHeight/2+n.clientHeight/2,behavior:'smooth'})}
+    if(n){n.classList.add('act');if(scroll!==false)el.scrollTo({top:Math.max(0,n.offsetTop-el.clientHeight*.18),behavior:'smooth'})}
   }
 }
 setInterval(()=>{
@@ -5383,22 +5391,23 @@ function renderProgress(){
 }
 
 /* ===================== 32. WRITING · HISTORIAL ===================== */
+function wrSaveDraft(){const t=($('w-text').value||'').trim();if(!t){toast('Escribe algo primero');return}const x=S.wrhist.find(w=>!w.analysis&&w.text===t);if(x){toast('Este texto ya está en ⭐ Guardados');return}S.wrhist.unshift({id:'w'+Date.now(),d:Date.now(),level:S.level,type:S.wr.type,task:S.wr.task||'',words:(S.wr.words||[]).slice(),text:t,analysis:null});S.wrhist=S.wrhist.slice(0,60);save();const hn=$('w-hn');if(hn)hn.textContent=S.wrhist.length;if(!$('w-hist').classList.contains('hide'))renderWrHist();toast('⭐ Texto guardado (sin revisar)')}
 function wrHistToggle(){const e=$('w-hist');e.classList.toggle('hide');$('w-hbtn').classList.toggle('on',!e.classList.contains('hide'));if(!e.classList.contains('hide'))renderWrHist()}
 function renderWrHist(){
   const el=$('w-hist');$('w-hn').textContent=S.wrhist.length;
-  if(!S.wrhist.length){el.innerHTML='<p class="msg">Aún no hay textos corregidos. Cada vez que pulses ✔ Check se guardará aquí.</p>';return}
+  if(!S.wrhist.length){el.innerHTML='<p class="msg">Aún no tienes textos guardados. Se guardan solos al pulsar ✔ Revisar, o con ⭐ Guardar.</p>';return}
   const types={},fixes={};
   S.wrhist.forEach(w=>((w.analysis&&w.analysis.errors)||[]).forEach(e=>{const t=String(e.type||'otro').toLowerCase();types[t]=(types[t]||0)+1;const k=String(e.text||'').toLowerCase().trim();if(k)(fixes[k]=fixes[k]||{n:0,fix:e.fix,why:e.why}).n++}));
   const topT=Object.entries(types).sort((a,b)=>b[1]-a[1]).slice(0,5),rep=Object.entries(fixes).filter(x=>x[1].n>1).sort((a,b)=>b[1].n-a[1].n).slice(0,6);
   let h='<div class="sh">Errores más frecuentes</div><div class="row">'+(topT.map(([t,n])=>'<span class="badge" style="background:#2a0b0b;color:var(--r)">'+esc(t)+' ×'+n+'</span>').join('')||'<span class="msg">Sin errores registrados.</span>')+'</div>';
   if(rep.length)h+='<div class="msg" style="margin-top:4px">Errores que repites:</div>'+rep.map(([k,v])=>'<div class="ef"><span class="bad">'+esc(k)+'</span> → <span class="good">'+esc(v.fix||'')+'</span> <span class="msg">×'+v.n+' · '+esc(v.why||'')+'</span></div>').join('');
-  h+='<div class="sh" style="margin-top:10px">Textos corregidos</div>'+S.wrhist.map(w=>'<div class="doc"><div class="grow"><b>'+esc(w.type)+' · '+esc(w.level)+'</b> <span class="badge">'+(w.analysis?w.analysis.total:'?')+'/20</span><div class="msg">'+esc(new Date(w.d).toLocaleString())+' · '+(String(w.text).match(/\S+/g)||[]).length+' palabras · '+esc(String(w.text).slice(0,70))+'…</div></div><button class="on" data-a="open" data-id="'+w.id+'">▶ Abrir</button><button data-a="del" data-id="'+w.id+'">🗑</button></div>').join('');
+  h+='<div class="sh" style="margin-top:10px">Tus textos</div>'+S.wrhist.map(w=>'<div class="doc"><div class="grow"><b>'+esc(w.type)+' · '+esc(w.level)+'</b> <span class="badge">'+(w.analysis?w.analysis.total+'/20':'sin revisar')+'</span><div class="msg">'+esc(new Date(w.d).toLocaleString())+' · '+(String(w.text).match(/\S+/g)||[]).length+' palabras · '+esc(String(w.text).slice(0,70))+'…</div></div><button class="on" data-a="open" data-id="'+w.id+'">▶ Abrir</button><button data-a="del" data-id="'+w.id+'">🗑</button></div>').join('');
   el.innerHTML=h;
 }
 $('w-hist').addEventListener('click',e=>{
   const b=e.target.closest('button[data-a]');if(!b)return;const w=S.wrhist.find(x=>x.id===b.dataset.id);if(!w)return;
   if(b.dataset.a==='del'){if(!confirm('¿Borrar este texto del historial?'))return;S.wrhist=S.wrhist.filter(x=>x.id!==w.id);save();renderWrHist();return}
-  S.wr.text=w.text;S.wr.checked=w.text;S.wr.analysis=w.analysis;S.wr.view=true;S.wr.type=w.type;S.wr.task=w.task||S.wr.task;S.wr.words=w.words||[];
+  S.wr.text=w.text;S.wr.checked=w.analysis?w.text:'';S.wr.analysis=w.analysis||null;S.wr.view=!!w.analysis;S.wr.type=w.type;S.wr.task=w.task||S.wr.task;S.wr.words=w.words||[];
   if(['A1','A2','B1','B2','C1','C2'].includes(w.level))setLevel(w.level);save();renderWr();$('w-hist').classList.add('hide');$('w-hbtn').classList.remove('on');window.scrollTo&&window.scrollTo(0,0);
 });
 
@@ -8766,8 +8775,17 @@ const FB_CFG={
 };
 const FBB='https://www.gstatic.com/firebasejs/10.12.2/';
 const ACC={fb:null,user:null,busy:false,t:null,chk:0,msg:''};
-const SYNC_SKIP=new Set(['cache','dict','wmeta','trmap','docs','exq','chat','gkey','apikey','aikey','owner','wcap','_mt','_syncT','_syncU']);
-function syncPayload(){const o={};Object.keys(S).forEach(k=>{if(!SYNC_SKIP.has(k))o[k]=S[k]});return o}
+const SYNC_SKIP=new Set(['cache','dict','wmeta','trmap','docs','chat','gkey','apikey','aikey','owner','wcap','_mt','_syncT','_syncU']);
+function syncPayload(){const o={};Object.keys(S).forEach(k=>{if(!SYNC_SKIP.has(k))o[k]=S[k]});
+  // transcripciones de lo que abriste (videos y audios): viajan con la cuenta, hasta ~2,5 MB
+  try{const C=S.cache||{},ids=[];const add=i=>{if(i&&Array.isArray(C[i])&&!ids.includes(i))ids.push(i)};(S.vhist||[]).forEach(x=>add(x.id));(S.favs||[]).forEach(x=>add(x.id));if(S.lastVid)add(S.lastVid.id);
+    const tc={};let n=0;for(const i of ids){const js=JSON.stringify(C[i]);if(n+js.length>2.5e6)break;tc[i]=C[i];n+=js.length}o.cache=tc}catch(e){}
+  return o}
+function syncUnion(m,loc){try{
+  m.cache=Object.assign({},S.cache||{},m.cache||{});
+  ['exq','exsaved','trans','src','off','resume','vlv'].forEach(k=>{if(loc[k]&&typeof loc[k]==='object'&&!Array.isArray(loc[k]))m[k]=Object.assign({},loc[k],m[k]||{})});
+  ['vhist','favs','wrhist','rdsaved'].forEach(k=>{if(Array.isArray(loc[k])&&Array.isArray(m[k])){const ids=new Set(m[k].map(x=>x&&x.id));m[k]=m[k].concat(loc[k].filter(x=>x&&!ids.has(x.id)))}});
+}catch(e){}return m}
 const AC_ERR={'auth/invalid-email':'El correo no es válido.','auth/user-not-found':'No existe una cuenta con ese correo.','auth/wrong-password':'Contraseña incorrecta.','auth/invalid-credential':'Correo o contraseña incorrectos.','auth/email-already-in-use':'Ya existe una cuenta con ese correo: usa “Entrar”.','auth/weak-password':'La contraseña debe tener al menos 6 caracteres.','auth/popup-closed-by-user':'Cerraste la ventana de Google.','auth/unauthorized-domain':'Este dominio no está autorizado en Firebase (Authentication → Settings → Authorized domains).','auth/network-request-failed':'Sin conexión. Inténtalo otra vez.','auth/operation-not-allowed':'Ese método de acceso no está activado en Firebase.','auth/too-many-requests':'Demasiados intentos. Espera unos minutos.','auth/missing-password':'Escribe tu contraseña.'};
 function acErr(e){ACC.msg='⚠ '+(AC_ERR[e&&e.code]||((e&&e.message)||'Error'));renderAcct()}
 async function fbInit(){
@@ -8850,7 +8868,7 @@ async function syncNow(auto){
         const keep={};['gkey','apikey','aikey','owner','worker','theme'].forEach(k=>{if(S[k]!==undefined)keep[k]=S[k]});
         Object.keys(S).forEach(k=>{if(!SYNC_SKIP.has(k))delete S[k]});Object.assign(S,JSON.parse(JSON.stringify(DEF)),cl.data,keep);IDB.last={};
         await syncPush(cl.n);toast('☁ Cuenta cargada');setTimeout(()=>location.reload(),700);return}}
-    const merged=!hasData(loc)?cl.data:(!dirty?Object.assign({},loc,cl.data):mergeData(loc,cl.data,(S._mt||0)>cl.t));
+    const merged=syncUnion(!hasData(loc)?Object.assign({},cl.data):(!dirty?Object.assign({},loc,cl.data):mergeData(loc,cl.data,(S._mt||0)>cl.t)),loc);
     Object.assign(S,merged);IDB.last={};
     await syncPush(cl.n);
     if(JSON.stringify(syncPayload())!==before){toast('☁ Progreso de tu cuenta cargado');setTimeout(()=>location.reload(),700)}
@@ -9765,7 +9783,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='46h';
+const LIBCV='46i';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
