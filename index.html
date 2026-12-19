@@ -1179,7 +1179,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v45.36: onda y sombra */
+/* intro v45.37: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1468,7 +1468,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.36</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.37</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1590,7 +1590,7 @@ body.lwbody{overflow:hidden}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow v45.36</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow v45.37</span></div>
  </div>
 </section>
 
@@ -1819,9 +1819,16 @@ var NO_EXAM=true;
 const KEY='shadowflow_v5';
 const DEF={apikey:'',worker:'',aikey:'',aimodel:'claude-haiku-5-5',chunkMin:5,level:'B2',docs:[],learn:{sel:[]},chat:{learn:[],vocab:[]},ex:{name:'',qs:[],ans:[],checked:false,sol:false,trans:false},exq:{},exsaved:{},ghist:[],vhist:[],books:[],libn:0,nat:'es',vol:1,fs:1,wcap:{},gstats:{},pname:'',pav:'🦊',onboarded:false,folders:[],favFolder:'all',resume:{},course:{lv:'',units:{},prog:{},done:{},saved:[],learned:{},view:'map'},sdur:'all',newWords:[],gbest:{},gdeck:'mine',exLoop:false,ttsChosen:false,goal:10,sfx:true,lastVid:null,goalDay:'',wrhist:[],daily:{},tscale:{},ttsEng:'browser',voice:'',vrate:1,ttsModel:'gemini-3.8-flash-lite-tts',gvoiceF:'Kore',gvoiceM:'Puck',rdsaved:[],rdview:'main',lfmt:'dialogue',ltopic:'',wmeta:{},vlv:{},vfil:'all',rvsize:5,rvlv:'all',clozeKey:false,exn:5,extype:'mcq',extab:'read',gkey:'',gmodel:'gemini-3.5-flash-lite',wr:{level:'B2',type:'Essay',words:[],task:'',points:[],useful:[],sample:'',showSample:true,text:'',checked:'',view:false,analysis:null},rd:{level:'B2',topic:'',useSaved:true,story:null,answers:[],graded:false},hist:{wr:[],rd:[]},blocked:{},qd:{day:'',n:0},favs:[],trans:{},cache:{},src:{},off:{},trmap:{},dict:{},vocab:{},phrases:[],stats:{xp:0,done:0,day:'',streak:0}};
 let S=JSON.parse(JSON.stringify(DEF));
+// Rellena lo que falte en los datos (datos viejos, de la nube o de otro idioma) sin tocar lo que ya existe
+function sNormFill(t,d){Object.keys(d).forEach(k=>{const dv=d[k],tv=t[k];
+  if(Array.isArray(dv)){if(!Array.isArray(tv))t[k]=JSON.parse(JSON.stringify(dv))}
+  else if(dv&&typeof dv==='object'){if(!tv||typeof tv!=='object'||Array.isArray(tv))t[k]=JSON.parse(JSON.stringify(dv));else sNormFill(tv,dv)}
+  else if(tv==null&&dv!=null)t[k]=dv});return t}
+function sNorm(){try{sNormFill(S,DEF);['xp','done','streak'].forEach(k=>{if(typeof S.stats[k]!=='number'||isNaN(S.stats[k]))S.stats[k]=+S.stats[k]||0});if(S.rd.story&&!Array.isArray(S.rd.story.questions))S.rd.story.questions=[];if(S.rd.story&&!Array.isArray(S.rd.story.paragraphs))S.rd.story=null}catch(e){console.warn('sNorm',e)}}
 const IS_LOCAL=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
 const DEFAULT_WORKER='https://bold-rice-8d93.xlassd.workers.dev';
 try{const o=JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('shadowflow_v2')||'{}');Object.assign(S,o);if(o.level===undefined&&o.wr&&o.wr.level)S.level=o.wr.level;if(o.worker===undefined&&!IS_LOCAL)S.worker=DEFAULT_WORKER}catch(e){}
+sNorm();
 if(S.gmodel==='gemini-2.5-flash')S.gmodel='gemini-3.5-flash-lite';
 if(!S.ttsChosen){S.ttsEng='gemini';if(!S.ttsModel||S.ttsModel==='gemini-3.8-flash-lite-tts')S.ttsModel='gemini-3.8-flash-tts'}
 let _st;
@@ -1856,7 +1863,7 @@ const idbReady=(async()=>{
       if(Array.isArray(v))S[k]=(Array.isArray(mem)&&mem.length)?mem:v;
       else if(typeof v==='object'){const o=Object.assign({},v);if(mem&&typeof mem==='object')Object.keys(mem).forEach(sk=>{const m=mem[sk];if(!(Array.isArray(m)&&!m.length))o[sk]=m});S[k]=o}
     }
-    IDB.loaded=true;await persistNow(true);
+    sNorm();IDB.loaded=true;await persistNow(true);
   }catch(e){IDB.failed=true;IDB.ok=false}
 })();
 
@@ -1870,6 +1877,10 @@ const clean=w=>window._tlx?String(w).toLowerCase().replace(/[’‘]/g,"'").repl
 const nw=w=>w.toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9']/g,'');
 function tfetch(url,ms=9000,opt={}){const c=new AbortController();const t=setTimeout(()=>c.abort(),ms);return fetch(url,{...opt,signal:c.signal}).finally(()=>clearTimeout(t))}
 async function okText(url,ms){const r=await tfetch(url,ms);if(!r.ok)throw new Error('http '+r.status);return r.text()}
+window.SFERR=[];function sfErr(msg,src){try{const m=String(msg||'').slice(0,200);if(/ResizeObserver|Script error|NetworkError|Failed to fetch|Load failed|AbortError|The play\(\) request|NotAllowedError|interrupted by|youtube|gsi|firebase/i.test(m+(src||'')))return;SFERR.push({t:Date.now(),m,src:String(src||'').slice(0,160),v:document.title});SFERR=SFERR.slice(-20);try{localStorage.setItem('sf_errlog',JSON.stringify(SFERR))}catch(e){}
+  if(Date.now()-(window._errT||0)>4000){window._errT=Date.now();toast('⚠ Algo falló. Vuelve a intentarlo; si se repite, recarga la app.')}}catch(e){}}
+window.addEventListener('error',e=>sfErr(e.message,(e.filename||'')+':'+(e.lineno||'')));
+window.addEventListener('unhandledrejection',e=>{const r=e.reason;sfErr(r&&r.message||r,r&&r.stack&&r.stack.split('\n')[1])});
 let _tt;function toast(m){const e=$('toast');e.textContent=m;e.classList.remove('hide');clearTimeout(_tt);_tt=setTimeout(()=>e.classList.add('hide'),2200)}
 function shuffle(a){a=a.slice();for(let n=0;n<5;n++){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}if(a.length<2||a.some((x,i)=>x!==i))break}return a}
 let sayTok=0;
@@ -2013,7 +2024,7 @@ function cefrOf(w){w=String(w||'').toLowerCase().replace(/[’‘]/g,"'").trim()
 
 /* ===================== 3. NAVEGACIÓN ===================== */
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(b.dataset.v));
-function show(v){if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
+function show(v){sNorm();if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
   if(v==='study'&&!cur)v='search';
   const sec=v==='listening'?'reading':v==='test'?'pt':v,grp={search:'study',files:'study',vhist:'study',listening:'study',favs:'study',learn:'hub',vocab:'hub',test:'hub'}[v]||v;
   ['home','search','study','reading','writing','learn','progress','favs','vocab','settings','files','vhist','pt','hub'].forEach(x=>$('v-'+x).classList.toggle('hide',x!==sec));
@@ -3093,7 +3104,7 @@ function importData(f){
       const j=JSON.parse(r.result),d=j&&j.app==='ShadowFlow'&&j.data?j.data:j;
       if(!d||typeof d!=='object'||Array.isArray(d)||!('vocab' in d||'favs' in d||'cache' in d))throw new Error('bad');
       if(!confirm('¿Importar este respaldo? Reemplazará los datos actuales de ShadowFlow ('+Object.keys(d.vocab||{}).length+' palabras, '+(d.phrases||[]).length+' frases).'))return;
-      ['gkey','apikey','aikey','owner','wcap'].forEach(k=>{try{delete d[k]}catch(e){}});Object.assign(S,d);(async()=>{await idbReady;IDB.last={};await persistNow(true);toast('Respaldo importado');setTimeout(()=>location.reload(),400)})();
+      ['gkey','apikey','aikey','owner','wcap'].forEach(k=>{try{delete d[k]}catch(e){}});Object.assign(S,d);sNorm();(async()=>{await idbReady;IDB.last={};await persistNow(true);toast('Respaldo importado');setTimeout(()=>location.reload(),400)})();
     }catch(e){toast('Archivo inválido: no es un respaldo de ShadowFlow')}
   };
   r.readAsText(f);
@@ -3722,7 +3733,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v45.36: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v45.37: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs','hub','test'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -8890,10 +8901,10 @@ async function syncNow(auto){
     if(S._syncU&&S._syncU!==uid&&hasData(loc)&&hasData(cl.data)){
       if(confirm('Este dispositivo tenía el progreso de OTRA cuenta.\n\nAceptar = usar solo el progreso de esta cuenta (el de la otra queda guardado en su cuenta).\nCancelar = combinar los dos.')){
         const keep={};['gkey','apikey','aikey','owner','worker','theme'].forEach(k=>{if(S[k]!==undefined)keep[k]=S[k]});
-        Object.keys(S).forEach(k=>{if(!SYNC_SKIP.has(k))delete S[k]});Object.assign(S,JSON.parse(JSON.stringify(DEF)),cl.data,keep);IDB.last={};
+        Object.keys(S).forEach(k=>{if(!SYNC_SKIP.has(k))delete S[k]});Object.assign(S,JSON.parse(JSON.stringify(DEF)),cl.data,keep);sNorm();IDB.last={};
         await syncPush(cl.n);toast('☁ Cuenta cargada');setTimeout(()=>location.reload(),700);return}}
     const merged=syncUnion(!hasData(loc)?Object.assign({},cl.data):(!dirty?Object.assign({},loc,cl.data):mergeData(loc,cl.data,(S._mt||0)>cl.t)),dirty?loc:{},cl.data);
-    Object.assign(S,merged);IDB.last={};
+    Object.assign(S,merged);sNorm();IDB.last={};
     await syncPush(cl.n);
     if(JSON.stringify(syncPayload())!==before){toast('☁ Progreso de tu cuenta cargado');setTimeout(()=>location.reload(),700)}
     else if(!auto)toast('☁ Sincronizado');
@@ -9185,7 +9196,7 @@ function tlApplyGram(){const c=COURSES[TL()]||GRAM_EN;GRAM.length=0;c.forEach(t=
 function tlSwitch(code,quiet){setTimeout(tpAll,4000);if(!TLS[code])return;const from=TL();if(code===from&&!quiet)return;
   S.L=S.L||{};const snap={};TL_KEYS.forEach(k=>{if(S[k]!==undefined)snap[k]=JSON.parse(JSON.stringify(S[k]))});S.L[from]=snap;
   const nx=S.L[code]||{};TL_KEYS.forEach(k=>{if(nx[k]!==undefined)S[k]=JSON.parse(JSON.stringify(nx[k]));else if(k==='level')S.level=code==='en'?(S.level||'B1'):'A1';else if(['vocab','exq'].includes(k))S[k]={};else if(['phrases','favs','wrhist'].includes(k))S[k]=[];else delete S[k]});
-  try{['rd','wr','hist','course','ex'].forEach(k=>{if(S[k]===undefined)S[k]=DEF&&DEF[k]?JSON.parse(JSON.stringify(DEF[k])):S[k]})}catch(e){}
+  try{['rd','wr','hist','course','ex'].forEach(k=>{if(S[k]===undefined)S[k]=DEF&&DEF[k]?JSON.parse(JSON.stringify(DEF[k])):S[k]})}catch(e){}sNorm();
   S.tl=code;tlApplyGram();LX=null;save();tlLibs();tlHdr();try{setLevel(S.level)}catch(e){}
   if(!quiet){toast('✓ Ahora estudias '+TLS[code].n.toLowerCase()+'. Tu progreso de cada idioma se guarda por separado.');try{const v=document.querySelector('main section:not(.hide)');show(v?v.id.replace('v-',''):'home')}catch(e){show('home')}}}
 function tlHdr(){const b=$('tlbtn');if(b){b.textContent=TLS[TL()].f;b.title='Estás aprendiendo '+TLS[TL()].n+' · toca para cambiar'}}
@@ -9808,7 +9819,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='46k';
+const LIBCV='46l';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
