@@ -1179,7 +1179,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v45.38: onda y sombra */
+/* intro v45.39: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1468,7 +1468,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.38</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.39</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1590,7 +1590,7 @@ body.lwbody{overflow:hidden}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow v45.38</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow v45.39</span></div>
  </div>
 </section>
 
@@ -1765,7 +1765,7 @@ body.lwbody{overflow:hidden}
           <option value="dict">✍ Dictado</option><option value="order">🔀 Ordenar</option><option value="cloze">🧩 Huecos (_____)</option>
         </select>
         <button onclick="step(-1)" title="Línea anterior">⏮</button><button onclick="step(1)" title="Línea siguiente">⏭</button>
-        <button id="loopbtn" onclick="toggleLoop()" title="Repite la línea actual sin parar">🔂 Bucle</button>
+        <button id="loopbtn" onclick="toggleLoop()" title="Repite la línea actual sin parar">🔂 Bucle</button><button id="vidloopbtn" onclick="vidLoopToggle()" title="Cuando termine el video, vuelve a empezar">🔁 Video en bucle</button>
         <button id="apbtn" onclick="toggleAP()" title="El video se pausa al terminar cada línea para que la repitas">⏸ Pausa por línea</button>
         <select id="speed" onchange="setSpeed(this.value)" title="Velocidad"><option value="0.5">🐢 0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
         <button id="prebtn" class="hide" onclick="preStart(true)" title="Marca cada palabra justo cuando se dice">🎯 Sincronía precisa</button>
@@ -2151,12 +2151,12 @@ function openYT(v,at=0){
   $('locvid').pause();$('locvid').classList.add('hide');$('ytbox').classList.remove('hide');
   $('verr').textContent='';
   loadAPI(()=>{
-    if(ytp&&ytp.loadVideoById){ytp.loadVideoById({videoId:v.id,startSeconds:at});return}
+    if(ytp&&ytp.loadVideoById){ytp.loadVideoById({videoId:v.id,startSeconds:at});setTimeout(()=>{try{ytp.playVideo()}catch(e){}},400);$('vidloopbtn').classList.toggle('on',!!S.vidLoop);return}
     ytp=new YT.Player('ytp',{videoId:v.id,width:'100%',height:'100%',
-      playerVars:{rel:0,modestbranding:1,playsinline:1,iv_load_policy:3,hl:'en',start:Math.floor(at),origin:location.protocol.startsWith('http')?location.origin:undefined},
+      playerVars:{rel:0,modestbranding:1,playsinline:1,autoplay:1,iv_load_policy:3,hl:'en',start:Math.floor(at),origin:location.protocol.startsWith('http')?location.origin:undefined},
       events:{
         onReady:fillMeta,
-        onStateChange:(ev)=>{fillMeta();try{dur=ytp.getDuration()}catch(e){}try{if(ev&&ev.data===0)vlogMark()}catch(e){}},
+        onStateChange:(ev)=>{fillMeta();try{dur=ytp.getDuration()}catch(e){}try{if(ev&&ev.data===0)vlogMark()}catch(e){}if(ev&&ev.data===5){try{ytp.playVideo()}catch(e){}}if(ev&&ev.data===0&&S.vidLoop){try{ytp.seekTo(0,true);ytp.playVideo()}catch(e){}}},
         onError:e=>{if(e.data===101||e.data===150){handleBlocked();return}const m={2:'ID inválido.',5:'Error del reproductor.',100:'Video no encontrado o privado.',101:'El dueño no permite reproducirlo fuera de YouTube.',150:'El dueño no permite reproducirlo fuera de YouTube.'};
           $('verr').innerHTML=(m[e.data]||'Error '+e.data)+' <a style="color:var(--a)" target="_blank" href="https://www.youtube.com/watch?v='+esc(cur.id)+'">Abrir en YouTube</a>'}
       }});
@@ -2201,7 +2201,7 @@ function openLocal(f,keep){
   startStudy();
   if(ytp&&ytp.pauseVideo)try{ytp.pauseVideo()}catch(e){}
   $('ytbox').classList.add('hide');
-  const v=$('locvid');v.classList.remove('hide');v.src=URL.createObjectURL(f);
+  const v=$('locvid');v.classList.remove('hide');v.src=URL.createObjectURL(f);v.play().catch(()=>{});$('vidloopbtn').classList.toggle('on',!!S.vidLoop);v.onended=()=>{if(S.vidLoop){v.currentTime=0;v.play().catch(()=>{})}};
   v.onloadedmetadata=()=>{dur=v.duration;relayoutPlain();const r=S.resume[cur.id];if(r&&r.t>8&&r.t<v.duration-15){v.currentTime=Math.max(0,r.t-2);resumeBar(r.t-2)}else $('resbar').classList.add('hide')};
   if(!hasSource()){if(hasG()&&!trBusy)setTimeout(()=>aiTranscribeStudy(),150)}
 }
@@ -2554,6 +2554,7 @@ function toastUndo(msg,fn){const e=$('toast');toast(msg+' · toca para deshacer'
   const h=()=>{e.onclick=null;fn();toast('Deshecho')};e.onclick=h;setTimeout(()=>{if(e.onclick===h){e.onclick=null;e.style.pointerEvents='';e.style.cursor=''}},4600)}
 function step(d){if(!subs.length||subs[0].s==null)return;const n=Math.max(0,Math.min(subs.length-1,(act<0?0:act)+d));seek(subs[n].s)}
 function replay(){if(act>=0&&subs[act].s!=null)seek(subs[act].s)}
+function vidLoopToggle(){S.vidLoop=!S.vidLoop;save();$('vidloopbtn').classList.toggle('on',!!S.vidLoop);toast(S.vidLoop?'🔁 El video se repetirá al terminar':'Video en bucle desactivado')}
 function toggleLoop(){loop=!loop;$('loopbtn').classList.toggle('on',loop);toast(loop?'🔂 Bucle activado: la línea actual se repite sin parar':'Bucle desactivado')}
 function toggleAP(){autoPause=!autoPause;apLine=-1;$('apbtn').classList.toggle('on',autoPause);toast(autoPause?'⏸ El video se pausará al final de cada línea para que la repitas. Pulsa play para seguir.':'Pausa por línea desactivada')}
 function toggleSyncBar(){}
@@ -3733,7 +3734,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v45.38: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v45.39: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs','hub','test'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -9821,7 +9822,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='46m';
+const LIBCV='46n';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
