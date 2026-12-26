@@ -1,0 +1,500 @@
+# 🗣️|Aprender un idioma|Learning a language
+G Explicar por qué y cómo aprendes, con razones y ejemplos, y pedir consejos.
+S You are Emma, a language teacher on holiday. You are chatting with the student on a train.
+P Emma speaks four languages, learned Spanish from TV series, was too shy to speak for two years, thinks mistakes are useful.
+V n|fluency|fluidez|hablar sin parar|Fluency takes time.
+V n|progress|progreso|avance|I've made a lot of progress.
+V v|pick up|aprender sin estudiar|de oído|I picked up some words from songs.
+V v|improve|mejorar|subir de nivel|I want to improve my accent.
+V a|confident|seguro de sí mismo|al hablar|I feel more confident now.
+V a|frustrating|frustrante|cuando no avanzas|It's frustrating to forget words.
+V x|The hardest part is …|Lo más difícil es …|dificultades|The hardest part is listening.
+V x|It depends on …|Depende de …|matizar|It depends on the teacher.
+1 How long have you been learning English?; Why did you decide to learn it?
+2 What do you find most difficult?; Tell me about a time you used English in real life.
+3 What is the best way to learn, in your opinion? Why?; Is living abroad necessary to speak well?
+4 How is learning now different from when you were at school?; Some people say grammar is a waste of time. What do you think?
+5 Una amiga quiere hablar inglés en 6 meses. Decide qué plan le darías y defiéndelo.||A friend wants to speak English in six months. The student must design a plan and defend it.
+A How did you learn Spanish?|¿Cómo aprendiste español?
+A What did you do when you were too shy?|¿Qué hacías cuando te daba vergüenza?
+A What would you recommend to someone like me?|¿Qué recomendarías a alguien como yo?
+D A|How long have you been learning English?
+D B|For about three years. I started because I wanted to understand films without subtitles, and now I need it for work too.
+D A|What's the hardest part for you?
+D B|Speaking, definitely. I know the words, but I get nervous. How did you become confident in Spanish?
+M Why do you enjoy learning English?||I like English because it is useful.||I enjoy learning English because it allows me to communicate with people from different countries. I also think it can help me find better job opportunities in the future.||I enjoy it for two main reasons. First of all, it lets me talk to people from other countries; for example, last month I helped a tourist in the metro and felt really proud. Secondly, it opens doors at work. It can be frustrating when I forget words, but the more I practise, the more confident I feel.
+# 🧳|Un viaje que salió mal|A trip that went wrong
+G Contar una experiencia completa: qué pasó, cómo lo resolviste y qué aprendiste.
+S You are Jake, a travel blogger collecting true stories about travel disasters.
+P Jake once flew to the wrong Sydney (in Canada), lost his passport in Rome, and now checks everything twice.
+V n|luggage|equipaje|maletas (incontable)|My luggage never arrived.
+V n|delay|retraso|sale tarde|There was a three-hour delay.
+V v|get lost|perderse|no saber dónde estás|We got lost in the old town.
+V v|sort out|resolver|un problema|We sorted it out in the end.
+V a|exhausted|agotado|muy cansado|We were exhausted.
+V a|unexpected|inesperado|no lo esperabas|It was an unexpected problem.
+V x|To make matters worse|Para colmo|añadir otro problema|To make matters worse, it started to rain.
+V x|Looking back, …|Mirando atrás, …|reflexionar|Looking back, it was quite funny.
+1 Do you travel a lot?; Where were you going on that trip?
+2 What went wrong first?; How did you feel at that moment?
+3 What did you do to solve it? Why did you choose that?; Who helped you, and how?
+4 What would you do differently now?; Is it better to plan every detail or to improvise? Why?
+5 Tu vuelo se canceló y tienes una boda mañana a 600 km. Decide qué haces y justifícalo.||The student's flight is cancelled and there is a wedding tomorrow 600 km away. He or she must decide what to do and justify it.
+A What happened when you got to the wrong Sydney?|¿Qué pasó cuando llegaste al Sydney equivocado?
+A How did you get a new passport?|¿Cómo conseguiste otro pasaporte?
+A Has it changed the way you travel?|¿Cambió tu forma de viajar?
+D A|Have you ever had a disaster on a trip?
+D B|Yes! We were driving to Ayacucho when the car broke down in the middle of nowhere. To make matters worse, there was no signal.
+D A|What did you do?
+D B|We waited for two hours until a truck stopped. Looking back, it was quite an adventure. What about you?
+M Tell me about a trip that went wrong.||I missed my bus and I was sad.||I missed my bus to Huancayo because of the traffic. I had to buy another ticket and I arrived the next day, so I missed my cousin's party.||Last year I was travelling to Huancayo for my cousin's birthday, but I missed the bus because the traffic was terrible. To make matters worse, all the other buses were full. In the end, I shared a taxi with two strangers, and we talked for seven hours. I arrived late and exhausted, but one of them is now a good friend. Looking back, I'm glad it happened!
+# 💼|Mi primera entrevista|My first job interview
+G Hablar de tu experiencia, fortalezas y motivos en una entrevista.
+S You are Ms Carter, the manager of a small hotel. You are interviewing the student for a part-time job at reception.
+P Ms Carter: 20 hours a week, 900 a month, weekends included, a team of six, training in the first week; she values punctuality.
+V n|strength|fortaleza|lo que haces bien|My main strength is patience.
+V n|experience|experiencia|trabajos anteriores|I have some experience in sales.
+V v|deal with|tratar con, manejar|personas o problemas|I'm good at dealing with customers.
+V v|apply for|postular a|un trabajo|I applied for this job online.
+V a|reliable|confiable|cumple siempre|I'm a very reliable person.
+V a|flexible|flexible|horarios, cambios|I'm flexible with my hours.
+V x|I'd describe myself as …|Me describiría como …|hablar de ti|I'd describe myself as hard-working.
+V x|I'm keen to …|Tengo muchas ganas de …|motivación|I'm keen to learn new things.
+1 Could you tell me a little about yourself?; How did you hear about this job?
+2 Have you worked with customers before? Tell me about it.; What are you studying or doing at the moment?
+3 What is your main strength? Can you give me an example?; Why do you want to work here?
+4 Tell me about a problem you had at work or in class and how you dealt with it.; What would be difficult for you in this job?
+5 Un cliente grita porque su habitación no está lista. Di exactamente qué harías y por qué.||An angry guest is shouting because the room is not ready. The student says exactly what he or she would do and why.
+A What would my responsibilities be?|¿Cuáles serían mis responsabilidades?
+A Is there any training?|¿Hay capacitación?
+A What do you like about working here?|¿Qué le gusta de trabajar aquí?
+D A|Why do you think you'd be good at this job?
+D B|I'd describe myself as patient and organised. In my last job I dealt with customers every day, even with difficult ones.
+D A|That's useful. Do you have any questions for me?
+D B|Yes, I do. How many people are there in the team, and would I have to work every weekend?
+M What is your main strength?||I'm responsible.||I'm responsible. For example, in my last job I opened the shop every morning, and I was never late.||I'd say my main strength is that people can rely on me. In my last job, my boss gave me the keys to the shop after only a month because I was always on time. I also stay calm under pressure: once the system stopped working on a Saturday, and I wrote every sale by hand. I think that would be useful in a hotel.
+# 🎓|La vida universitaria|University life
+G Explicar cómo es estudiar una carrera y opinar sobre lo que funciona y lo que no.
+S You are Ravi, a student from India who is thinking of studying in the student's country.
+P Ravi studies engineering, lives with his parents, has exams every six weeks, wants more freedom.
+V n|degree|carrera, título|estudios universitarios|I'm doing a degree in law.
+V n|deadline|fecha límite|entrega|The deadline is on Monday.
+V v|hand in|entregar|trabajos|I handed in my essay late.
+V v|fall behind|atrasarse|en los estudios|I fell behind last term.
+V a|demanding|exigente|pide mucho esfuerzo|It's a demanding course.
+V a|worthwhile|que vale la pena|buen resultado|It was hard but worthwhile.
+V x|What I find useful is …|Lo que me resulta útil es …|dar opinión|What I find useful is studying in groups.
+V x|on the other hand|por otro lado|contrastar|On the other hand, it's expensive.
+1 What do you study, or what would you like to study?; Why did you choose it?
+2 What is a typical week like?; How do you prepare for exams?
+3 What do you think makes a good teacher? Give an example.; Should students work while they study? Why?
+4 Compare studying online with studying in a classroom.; What would you change about universities in your country?
+5 Ravi duda entre estudiar en su país o en el tuyo. Recomiéndale una opción con ventajas y desventajas.||Ravi can't decide between studying in his country or in the student's country. The student recommends one, with advantages and disadvantages.
+A What's it like living with your parents?|¿Cómo es vivir con tus padres?
+A How do you cope with so many exams?|¿Cómo haces con tantos exámenes?
+A Why would you like to study abroad?|¿Por qué te gustaría estudiar fuera?
+D A|What's it like studying in Lima?
+D B|It's quite demanding. I have classes in the morning, and I work in the afternoon, so I usually study at night.
+D A|That sounds tiring! How do you manage?
+D B|I make a plan every Sunday. If I don't, I fall behind. Do students work in India too?
+M Should students work while they study?||Yes, because they need money.||I think it's a good idea because students can earn money and get experience. However, they may have less time to study.||I think it depends on the number of hours. On the one hand, working teaches you to be responsible and gives you experience; I learned a lot in my uncle's shop. On the other hand, a friend of mine worked every night and failed two subjects. In my opinion, ten or fifteen hours a week is fine, but not more.
+# 🌆|Ciudad o campo|City or countryside
+G Comparar dos formas de vida y defender tu preferencia.
+S You are Oscar. You live on a farm and you are thinking of moving to a big city.
+P Oscar has cows, no cinema within 60 km, knows everybody in his village, earns little, sleeps very well.
+V n|pace of life|ritmo de vida|rápido o lento|The pace of life is slower here.
+V n|pollution|contaminación|aire, ruido|There's a lot of pollution.
+V v|get used to|acostumbrarse a|con -ing o nombre|I got used to the noise.
+V v|miss|extrañar|sentir falta|I'd miss my family.
+V a|peaceful|apacible|tranquilo|The village is peaceful.
+V a|convenient|práctico|todo cerca|It's convenient to live near a station.
+V x|whereas|mientras que|comparar|The city is noisy, whereas the village is quiet.
+V x|There's more to do|Hay más cosas que hacer|actividades|There's more to do in a city.
+1 Where did you grow up, in a city or a town?; What do you like about the place where you live?
+2 Have you ever spent time in the countryside? Tell me about it.; What would you miss if you left your city?
+3 Which is better for raising children? Give me two reasons.; Why do so many young people move to cities?
+4 Compare the cost and the quality of life in both places.; Can people be lonely in a big city? Why?
+5 Oscar debe decidir este mes si vende su granja. Aconséjalo y defiende tu consejo.||Oscar must decide this month whether to sell his farm. The student advises him and defends the advice.
+A What do you do in the evenings there?|¿Qué haces allá en las noches?
+A Why do you want to leave?|¿Por qué quieres irte?
+A What are you most worried about?|¿Qué es lo que más te preocupa?
+D A|Do you like living in Lima?
+D B|Most of the time. There's a lot to do, and my friends are here. But the traffic is terrible, and I spend three hours a day on buses.
+D A|Three hours! In my village I walk everywhere.
+D B|That sounds peaceful. Don't you ever get bored, though?
+M Would you rather live in the city or in the countryside?||In the city because there are many things.||I'd rather live in the city because there are more jobs and more things to do, whereas in the countryside life is quieter but a bit boring.||I'd rather live in the city, at least for now. There are more opportunities to study and work, and everything is near: if you're ill, there's a hospital ten minutes away. I admit that the countryside is healthier; when I visit my grandparents, I sleep much better. Maybe I'll move there when I'm older, but at my age I'd feel isolated.
+# 📦|Quejas y compras en línea|Online shopping and complaints
+G Reclamar por un producto y opinar sobre comprar por internet.
+S You are Martin, from the customer service of an online shop. The student's order has a problem.
+P Martin can offer a refund in ten days, an exchange in three days or a 20% discount; he needs the order number and a photo.
+V n|refund|reembolso|te devuelven el dinero|I'd like a refund.
+V n|receipt|boleta, recibo|prueba de compra|I still have the receipt.
+V v|return|devolver|un producto|I want to return these shoes.
+V v|complain|quejarse|con about|I'm calling to complain about my order.
+V a|damaged|dañado|producto roto|The box was damaged.
+V a|disappointed|decepcionado|esperabas más|I'm very disappointed.
+V x|I'm not happy with …|No estoy conforme con …|queja educada|I'm not happy with the service.
+V x|What can you do about it?|¿Qué puede hacer al respecto?|pedir solución|It arrived broken. What can you do about it?
+1 Good morning, how can I help you?; What did you order, and when?
+2 What exactly is wrong with it?; How did the box look when it arrived?
+3 Why is this a problem for you?; Would you prefer a refund or an exchange? Why?
+4 I can only offer a discount today. Is that acceptable? Explain why or why not.; Do you usually shop online or in shops? Why?
+5 La tienda rechaza tu reclamo. Presenta tu caso con pruebas y pide una solución justa.||The shop refuses the complaint. The student presents the case with evidence and asks for a fair solution.
+A How long does a refund take?|¿Cuánto demora un reembolso?
+A Could I speak to your manager?|¿Podría hablar con su jefe?
+A Does this happen often?|¿Esto pasa a menudo?
+D A|Customer service, Martin speaking.
+D B|Good morning. I'm calling about a jacket I ordered two weeks ago. It arrived yesterday, but it's the wrong size and there's a hole in it.
+D A|I'm sorry to hear that. Would you like an exchange?
+D B|I'd rather have a refund, because I needed it for last weekend. How long would that take?
+M Do you prefer shopping online or in shops?||Online because it's easy.||I prefer shopping online because it's cheaper and I don't waste time. But for clothes I go to the shop, because I need to try them on.||It depends on what I'm buying. For books or electronics, I prefer shopping online because I can compare prices and read reviews. However, I never buy clothes online any more. Last year I ordered some trainers, and they were two sizes too small. It took me a month to get my money back! So, for clothes, I'd rather go to a shop.
+# 🤝|Qué hace a un buen amigo|What makes a good friend
+G Opinar sobre la amistad con ejemplos y hablar de conflictos.
+S You are Nora. You had an argument with your best friend yesterday and you need to talk.
+P Nora's friend forgot her birthday and then posted photos of a party; they've been friends for ten years; Nora hasn't answered her messages.
+V n|trust|confianza|creer en alguien|Trust is essential.
+V n|argument|discusión|pelea con palabras|We had an argument.
+V v|make up|reconciliarse|después de pelear|We made up the next day.
+V v|let down|fallar, decepcionar|no cumplir|He let me down.
+V a|loyal|leal|siempre contigo|She's a loyal friend.
+V a|selfish|egoísta|solo piensa en sí|Don't be selfish.
+V x|If I were you, I'd …|Yo en tu lugar, …|dar consejo|If I were you, I'd call her.
+V x|I see your point|Entiendo tu punto|empatía|I see your point, but talk to her.
+1 Who do you talk to when you have a problem?; How long have you known your closest friend?
+2 What do you usually do together?; Have you ever had a serious argument with a friend? What happened?
+3 What are the two most important qualities in a friend? Why?; Can you be real friends with someone you've only met online?
+4 Is it better to say the truth or to protect a friend's feelings? Give an example.; How do friendships change when you get older?
+5 Aconseja a Nora: ¿debe perdonar a su amiga? Considera los dos lados y decide.||The student advises Nora: should she forgive her friend? He or she must consider both sides and decide.
+A How do you feel about it now?|¿Cómo te sientes ahora con eso?
+A Has she ever done this before?|¿Ha hecho esto antes?
+A What did she say to you?|¿Qué te dijo?
+D A|My best friend forgot my birthday. I'm really hurt.
+D B|I'm sorry to hear that. Have you told her how you feel?
+D A|No, I haven't answered her messages.
+D B|If I were you, I'd call her. Something similar happened to me, and it was just a misunderstanding.
+M What are the most important qualities in a friend?||A friend must be good and honest.||For me, the most important qualities are honesty and loyalty. A good friend tells you the truth and stays with you in difficult moments.||I'd say honesty and loyalty. Honesty matters because a real friend tells you things you don't want to hear; for instance, a friend once told me I was being unfair to my sister, and he was right. Loyalty is important too, because anyone can be with you at a party, but only a few people visit you in hospital.
+# 😌|Estrés y descanso|Stress and rest
+G Explicar qué te estresa, cómo lo manejas y dar consejos con razones.
+S You are Peter. You work from home, you never switch off and you can't sleep.
+P Peter answers emails at midnight, has no hobbies now, used to play the drums, drinks coffee at 9 p.m.
+V n|pressure|presión|exigencia|I work under a lot of pressure.
+V n|workload|carga de trabajo|cantidad de tareas|My workload is too heavy.
+V v|cope with|lidiar con|situaciones difíciles|I can't cope with so much noise.
+V v|switch off|desconectar|dejar de pensar en algo|I switch off by cooking.
+V a|overwhelmed|abrumado|demasiado|I feel overwhelmed.
+V a|calm|calmado|tranquilo|Music keeps me calm.
+V x|What helps me is …|Lo que me ayuda es …|compartir una solución|What helps me is walking.
+V x|as long as|siempre que|condición|It works as long as you do it every day.
+1 Are you a calm person or do you get stressed easily?; What stresses you most?
+2 When was the last time you felt really stressed? What happened?; What do you do to relax?
+3 Why do people today feel more stress than before? Give two reasons.; Is a little stress good for you?
+4 Compare two ways of relaxing, for example sport and watching series.; Whose job is it to reduce stress: the company's or the person's?
+5 Peter debe cambiar 3 cosas esta semana. Elige cuáles y convéncelo.||Peter must change three things this week. The student chooses which ones and convinces him.
+A When did you last take a day off?|¿Cuándo fue tu último día libre?
+A Why did you stop playing the drums?|¿Por qué dejaste la batería?
+A What time do you finish work?|¿A qué hora terminas de trabajar?
+D A|I can't sleep. I keep thinking about work.
+D B|I know that feeling. What helps me is writing a list before dinner, and then I don't look at my phone.
+D A|Does it really work?
+D B|Yes, as long as I do it every night. What time do you usually stop working?
+M How do you deal with stress?||I listen to music.||When I'm stressed, I go for a walk or listen to music. It helps me forget my problems for a while.||It depends on the situation. If I have too much work, I make a list and start with the most difficult thing, because that reduces the pressure. If I'm just tired, I go for a walk without my phone. Last month, before my exams, I walked every evening for twenty minutes, and I slept much better. It sounds simple, but it works for me.
+# 🥦|Comer bien|Eating well
+G Opinar sobre la comida sana, sus precios y las costumbres.
+S You are Bruno, a chef who is preparing a new menu for a school.
+P Bruno wants less sugar, but the children throw the vegetables away; his budget is small; he was overweight as a child.
+V n|diet|alimentación, dieta|lo que comes siempre|I have a balanced diet.
+V n|portion|porción|cantidad|The portions are huge.
+V v|avoid|evitar|con -ing|I avoid eating late.
+V v|cut down on|reducir|consumo|I'm cutting down on sugar.
+V a|balanced|equilibrado|de todo un poco|A balanced meal has vegetables.
+V a|processed|procesado|de fábrica|I try not to eat processed food.
+V x|There's nothing wrong with …|No tiene nada de malo …|quitar culpa|There's nothing wrong with a cake now and then.
+V x|not only … but also|no solo … sino también|añadir|It's not only healthy but also cheap.
+1 What did you eat yesterday?; Who cooks in your house?
+2 How have your eating habits changed in the last few years?; What did you use to eat at school?
+3 Why do people eat so much fast food? Give two reasons.; Is healthy food really more expensive?
+4 Compare your grandparents' food with yours.; Should schools stop selling sweets? What would students say?
+5 Diseña con Bruno un almuerzo escolar sano, barato y que los niños sí coman. Justifica cada elección.||The student designs a healthy, cheap school lunch that children will really eat, and justifies each choice.
+A What do the children like?|¿Qué les gusta a los niños?
+A How much can you spend on each lunch?|¿Cuánto puedes gastar por almuerzo?
+A Have you asked the parents?|¿Les has preguntado a los padres?
+D A|The children never eat their vegetables. What can I do?
+D B|Maybe you could hide them in the sauce. My mum used to do that, and I never noticed!
+D A|That's clever. Did you like vegetables as a child?
+D B|Not at all! I only started eating them when I learned to cook. What do they usually leave on the plate?
+M Is healthy food more expensive?||Yes, it is.||Not always. Fruit and vegetables from the market are cheap, but healthy products in supermarkets can be expensive.||I don't think so, or at least not always. If you buy vegetables and beans at the market, a healthy lunch can be cheaper than a hamburger. The real problem is time: cooking takes an hour, whereas fast food takes five minutes. For example, when I have exams, I end up eating badly even though I have food at home.
+# 💰|Dinero y ahorro|Money and saving
+G Hablar de cómo gastas y ahorras, y justificar decisiones.
+S You are Clara. You have just won 3,000 pounds in a competition and don't know what to do with it.
+P Clara has a small debt with her brother, an old car, and has never travelled outside her country.
+V n|budget|presupuesto|plan de gastos|I make a budget every month.
+V n|debt|deuda|dinero que debes|I paid my debt.
+V v|spend on|gastar en|dinero|I spend a lot on transport.
+V v|waste|malgastar|usar mal|I wasted my money on games.
+V a|careful|cuidadoso|con el dinero|I'm careful with money.
+V a|generous|generoso|le gusta dar|My aunt is very generous.
+V x|I can't afford to …|No puedo permitirme …|falta de dinero|I can't afford to travel this year.
+V x|in case|por si acaso|prevenir|I save some money in case I get ill.
+1 Are you a saver or a spender?; What do you spend most of your money on?
+2 What was the best thing you ever bought? Why?; Have you ever regretted buying something?
+3 Is it better to spend money on things or on experiences? Why?; At what age should children learn about money?
+4 Can money make people happy? Give reasons and an example.; Would you lend a lot of money to a friend? What could happen?
+5 Clara tiene £3.000 y 3 opciones: pagar su deuda, viajar o cambiar de auto. Decide y defiende.||Clara has 3,000 pounds and three options: pay her debt, travel or change her car. The student decides and defends the choice.
+A How much do you owe your brother?|¿Cuánto le debes a tu hermano?
+A Where would you go if you travelled?|¿A dónde irías si viajaras?
+A Does your car still work?|¿Tu auto todavía funciona?
+D A|I've won 3,000 pounds! What should I do with it?
+D B|Congratulations! First, do you have any debts?
+D A|I owe my brother 500.
+D B|Then I'd pay him first and use the rest for a trip. I spent my first salary on a phone, and I regretted it a month later.
+M Is it better to spend money on things or on experiences?||On experiences, because they are better.||I think experiences are better because you remember them for years. Things get old, and then you want new ones.||In my opinion, experiences are worth more in the long run. A phone feels old after a year, but I still talk about the trip I made with my cousins in 2023. That said, some things are necessary: I couldn't study without my laptop. So I'd first buy what I need, and then spend the rest on experiences.
+# 📱|Las redes y nosotros|Social media and us
+G Explicar cómo afectan las redes a las personas, con ventajas y desventajas.
+S You are Dana, a mother of two teenagers who want to open social media accounts.
+P Dana's children are 12 and 15; the older one was bullied online last year; Dana uses Facebook only; her husband says yes.
+V n|account|cuenta|perfil en una red|I closed my account.
+V n|privacy|privacidad|datos personales|I worry about my privacy.
+V v|post|publicar|subir contenido|I rarely post anything.
+V v|compare oneself|compararse|con otros|I compare myself with other people.
+V a|fake|falso|no real|A lot of photos are fake.
+V a|harmful|dañino|hace daño|Too much of it is harmful.
+V x|One advantage is that …|Una ventaja es que …|estructurar|One advantage is that you can learn for free.
+V x|The downside is …|Lo malo es …|desventaja|The downside is that you lose time.
+1 Which social network do you use most?; How old were you when you opened your first account?
+2 How has social media changed the way you talk to friends?; Have you ever had a bad experience online?
+3 What is one real advantage and one real danger for teenagers?; Do people show their real lives online? Give an example.
+4 Compare how your parents and you use the phone.; Should there be a minimum age for social media? What would teenagers say?
+5 Dana debe decidir si su hijo de 12 puede tener cuenta. Decide, pon 2 reglas y justifícalas.||Dana must decide if her 12-year-old can have an account. The student decides, gives two rules and justifies them.
+A What happened to your older son?|¿Qué le pasó a tu hijo mayor?
+A Why does your husband agree?|¿Por qué está de acuerdo tu esposo?
+A What are you most afraid of?|¿De qué tienes más miedo?
+D A|My son wants an Instagram account. He's twelve.
+D B|That's quite young. What does he want to use it for?
+D A|All his friends have one, and he feels left out.
+D B|I understand him. I was thirteen when I got mine, and I learned a lot, but I also compared myself with others all the time.
+M Is social media good or bad for teenagers?||It's bad because they waste time.||It has advantages and disadvantages. They can keep in touch with friends, but they can also waste time or have problems with bullying.||I think it can be both. One advantage is that teenagers can find people with the same interests; my sister learned to draw thanks to videos. The downside is that they compare themselves with perfect pictures, and that's harmful. So I wouldn't ban it, but I'd set limits, for example no phones after ten at night.
+# ♻️|Cuidar el planeta desde casa|Helping the planet at home
+G Explicar qué haces por el ambiente y proponer acciones realistas.
+S You are Finn, the leader of a neighbourhood group that wants to reduce rubbish.
+P Finn has 15 volunteers, no money, a small garden behind the church; last year's recycling plan failed because nobody knew the timetable.
+V n|rubbish / waste|basura, residuos|lo que se bota|We produce too much rubbish.
+V n|plastic bag|bolsa de plástico|del supermercado|I never take plastic bags.
+V v|recycle|reciclar|volver a usar|We recycle glass and paper.
+V v|reduce|reducir|usar menos|We should reduce plastic.
+V a|reusable|reutilizable|se usa muchas veces|I carry a reusable bottle.
+V a|effective|efectivo|que funciona|It's a simple but effective idea.
+V x|make a difference|marcar la diferencia|tener impacto|Small actions make a difference.
+V x|so that|para que|propósito|Put signs up so that everyone knows.
+1 Do you recycle at home?; What do you throw away most?
+2 What do you do to save water or electricity?; What environmental problem do you see in your area?
+3 Why don't more people recycle? Give two reasons.; Can one person really make a difference?
+4 Compare two solutions: banning plastic bags or making people pay for them.; Who should do more, families or companies? Why?
+5 Finn tiene 15 voluntarios y nada de dinero. Propón un plan para tu barrio y defiéndelo de sus dudas.||Finn has 15 volunteers and no money. The student proposes a plan for the neighbourhood and defends it against his doubts.
+A Why did your last plan fail?|¿Por qué falló tu último plan?
+A What do the volunteers do?|¿Qué hacen los voluntarios?
+A How do people react?|¿Cómo reacciona la gente?
+D A|We want to reduce rubbish in our street. Any ideas?
+D B|You could start with a day when people exchange clothes and toys. We did that at my school, and it was a success.
+D A|I like it! But would people come?
+D B|If there's food, they will! How did you advertise the last event?
+M Can one person make a difference?||Yes, if they recycle.||Yes, I think so. If one person starts to recycle, the family and the neighbours may copy them.||I believe so, although it's easy to feel that you can't. When I started taking my own bottle to work, two colleagues laughed at me, but six months later half of the office was doing it. Of course, companies produce far more waste than we do, so governments must act as well. But change often begins with one person who isn't embarrassed to be different.
+# 🎭|Tradiciones que cambian|Changing traditions
+G Explicar una costumbre, su origen y si debe mantenerse.
+S You are Hana, a journalist writing about traditions that are disappearing.
+P Hana's grandmother made paper dolls; Hana never learned; she regrets it; young people in her town prefer Halloween.
+V n|custom|costumbre|lo que hace un grupo|It's an old custom.
+V n|generation|generación|personas de la misma edad|My generation is different.
+V v|pass on|transmitir|a los hijos|My grandmother passed on the recipe.
+V v|die out|desaparecer|poco a poco|Some languages are dying out.
+V a|meaningful|significativo|con sentido|It's a meaningful day for us.
+V a|old-fashioned|anticuado|de otra época|My cousin says it's old-fashioned.
+V x|It goes back to …|Se remonta a …|origen|It goes back to the Incas.
+V x|I'd hate to lose it|Me dolería perderla|valor emocional|It's our tradition, and I'd hate to lose it.
+1 What tradition do you enjoy most?; Who do you celebrate it with?
+2 How did your family celebrate it when you were a child?; Where does it come from?
+3 Why do some traditions disappear? Give two reasons.; Is there a tradition you don't agree with? Why?
+4 Compare a local tradition with a foreign one like Halloween.; Should schools teach traditional dances or crafts?
+5 Tu ciudad solo puede pagar una fiesta: la tradicional o un festival moderno. Decide y defiende.||The city can pay for only one event: the traditional festival or a modern music festival. The student decides and defends the choice.
+A Why didn't you learn to make the dolls?|¿Por qué no aprendiste a hacer las muñecas?
+A What do young people in your town think?|¿Qué piensan los jóvenes de tu pueblo?
+A Is anyone trying to save the tradition?|¿Alguien intenta salvar la tradición?
+D A|Are there any traditions in your family?
+D B|Yes, every November we make sweet bread with my grandmother. It goes back to her own grandmother.
+D A|That's lovely. Do the younger ones help?
+D B|They used to, but now they prefer their phones. I'd hate to lose it, so I'm learning the recipe. Did your family have something similar?
+M Why do some traditions disappear?||Because young people don't like them.||I think it's because young people are more interested in modern things and they move to other cities. Nobody teaches them the old customs.||There are several reasons. First, many young people move to the city to study, so they lose contact with their village. Secondly, some traditions take a lot of time; my aunt spends three days preparing the food for our festival! However, I've noticed that when children take part, instead of just watching, they usually continue as adults.
+# 🔑|Vivir solo|Living on your own
+G Comparar vivir con la familia y ser independiente, y tomar una decisión.
+S You are Becky, 24. You have found a cheap flat, but your parents don't want you to leave.
+P Becky earns 1,100, the flat costs 450, her mother cooks for her, she shares a room with her sister.
+V n|independence|independencia|hacer tu vida|I value my independence.
+V n|chores|tareas del hogar|limpiar, lavar|I hate doing chores.
+V v|move out|irse de casa|dejar a los padres|I moved out at 22.
+V v|look after yourself|cuidarte solo|sin ayuda|You learn to look after yourself.
+V a|lonely|solo (triste)|sentir soledad|I felt lonely at first.
+V a|responsible|responsable|cumple|Living alone made me responsible.
+V x|I'd rather … than …|Preferiría … que …|preferencia|I'd rather share a flat than live alone.
+V x|sooner or later|tarde o temprano|inevitable|Sooner or later, you have to leave.
+1 Who do you live with?; Which chores do you do at home?
+2 Have you ever lived alone or been away from home? What was it like?; What do you argue about at home?
+3 What is the right age to leave home? Why?; What do people learn when they live alone?
+4 Compare living alone with sharing a flat with friends.; In some countries people leave home at 18. Would that work in yours?
+5 Becky debe responder hoy sobre el departamento. Dile qué hacer, con cuentas y razones.||Becky must answer today about the flat. The student tells her what to do, using numbers and reasons.
+A What are your parents worried about?|¿Qué les preocupa a tus padres?
+A Would you share the flat with someone?|¿Compartirías el departamento?
+A Can you cook?|¿Sabes cocinar?
+D A|My parents don't want me to move out.
+D B|Mine were the same! What are they worried about?
+D A|They think I can't look after myself.
+D B|Why don't you invite them to dinner and cook for them? When I did that, my mother finally relaxed.
+M What is the right age to leave home?||Twenty-five years old.||I think it depends on money. In my country rents are high, so many people stay with their parents until they are 28 or 30.||I don't think there's a right age; it's more a question of being ready. You need a stable job and some basic skills, like cooking and paying bills. In my country, it's normal to live with your parents until you're thirty, partly because rents are high and partly because families are very close. I'd like to leave at 25, but only if I can save enough first.
+# 🏀|Deporte y trabajo en equipo|Sport and teamwork
+G Contar una experiencia en equipo y explicar qué enseña el deporte.
+S You are Coach Diaz. Your team has lost six games in a row and the players argue all the time.
+P Coach Diaz: the best player is selfish, the youngest is afraid of making mistakes, the final is in two weeks.
+V n|teammate|compañero de equipo|juegan juntos|My teammates helped me.
+V n|defeat|derrota|perder|The defeat was painful.
+V v|train|entrenar|practicar|We train twice a week.
+V v|give up|rendirse|dejar de intentar|We never gave up.
+V a|competitive|competitivo|quiere ganar|I'm very competitive.
+V a|supportive|que apoya|anima a otros|My coach was supportive.
+V x|play a part in|contribuir a|tener un papel|Everyone played a part in the win.
+V x|It taught me to …|Me enseñó a …|lección|It taught me to listen.
+1 Do you play or watch any sport?; Were you good at sport at school?
+2 Tell me about a team you were part of.; Have you ever lost something important?
+3 What can sport teach us that school can't? Give an example.; Is winning important?
+4 Compare team sports and individual sports.; Do footballers earn too much money? What do others think?
+5 Prepara el discurso y 2 decisiones para que el equipo llegue unido a la final.||The student gives the speech and two decisions that will help the team to reach the final united.
+A Have you talked to the best player?|¿Has hablado con el mejor jugador?
+A Why do they argue?|¿Por qué discuten?
+A Did you use to play yourself?|¿Usted también jugaba?
+D A|My team is fighting all the time. What would you do?
+D B|We had the same problem in my volleyball team. We went for a pizza together, without talking about sport.
+D A|Did it help?
+D B|Yes! It taught me that you play better with people you know. Who are the players that argue most?
+M What can sport teach us?||It teaches us to win.||It teaches us to work in a team and to lose. When you lose a game, you learn to try again.||I think the most valuable lesson is how to lose. At school, a bad mark feels like the end of the world, but in sport you lose on Saturday and you train again on Monday. When I played basketball, we lost the first five games, and that brought us closer together. It also teaches you to depend on other people, which isn't easy for me.
+# 🚪|Problemas con un vecino|Trouble with a neighbour
+G Explicar un conflicto con calma, escuchar y negociar un acuerdo.
+S You are Mr Novak, the upstairs neighbour. You play the trumpet at night. At first you don't see the problem.
+P Mr Novak works all day, has a concert in a month, lives alone, once complained about the student's dog.
+V n|noise|ruido|sonido molesto|The noise wakes me up.
+V n|agreement|acuerdo|solución entre dos|We reached an agreement.
+V v|bother|molestar|incomodar|The music bothers me.
+V v|respect|respetar|tener en cuenta|Please respect the timetable.
+V a|reasonable|razonable|justo|That's a reasonable idea.
+V a|rude|maleducado|sin respeto|I don't want to be rude.
+V x|Would you mind + -ing?|¿Le importaría …?|pedir con tacto|Would you mind playing earlier?
+V x|Let's find a solution|Busquemos una solución|negociar|Let's find a solution for both of us.
+1 Hello! Is something wrong?; How long have you lived downstairs?
+2 What exactly bothers you?; When does it happen?
+3 Why is it such a problem for you?; Have you talked to other neighbours?
+4 I have a concert in a month. What do you suggest that works for me too?; Your dog barks in the morning. Isn't that the same? Explain.
+5 Cierren un acuerdo: horarios, qué cede cada uno y qué pasa si alguien no cumple.||You both close an agreement. The student proposes times, what each person gives up and what happens if someone breaks it.
+A Could you practise somewhere else?|¿Podría practicar en otro lugar?
+A What time do you get home?|¿A qué hora llega a casa?
+A Would you agree to stop at nine?|¿Aceptaría parar a las nueve?
+D A|Yes? What's the matter?
+D B|Good evening, Mr Novak. I'm sorry to bother you, but I can hear your trumpet at eleven at night.
+D A|I work all day! When can I practise?
+D B|I understand. Would you mind finishing at nine? I have to get up at five.
+M What do you do when a neighbour is noisy?||I tell him to stop.||First I talk to him politely and explain the problem. If he doesn't change, I speak to the owner of the building.||I try to talk to them in person first, because messages can sound rude. Last year a neighbour had parties every Thursday. I knocked on his door on Friday, not during the party, and explained that I start work at six. He had no idea we could hear everything! We agreed that he would warn me, and since then we've got on quite well.
+# 🦸|Una persona que admiro|Someone I admire
+G Describir a alguien que admiras y justificar por qué, con hechos.
+S You are Lily. You are making a podcast about ordinary heroes and the student is your guest.
+P Lily admires her aunt, who opened a school with no money; Lily thinks famous people get too much attention.
+V n|role model|modelo a seguir|persona ejemplo|My mother is my role model.
+V n|courage|valentía|enfrentar el miedo|It takes courage to start again.
+V v|achieve|lograr|metas|She achieved her dream.
+V v|overcome|superar|dificultades|He overcame many problems.
+V a|inspiring|inspirador|te motiva|Her story is inspiring.
+V a|humble|humilde|no presume|He's successful but humble.
+V x|What I admire most is …|Lo que más admiro es …|enfatizar|What I admire most is her patience.
+V x|in spite of|a pesar de|contraste|In spite of her age, she studies.
+1 Who do you admire?; How do you know this person?
+2 What has he or she done?; What was his or her life like before?
+3 What do you admire most? Give me an example of it.; How has this person influenced you?
+4 Are famous people good role models? Why or why not?; Is it better to admire someone you know or someone famous?
+5 El podcast dará un premio a una sola persona común. Presenta a tu candidato y defiéndelo.||The podcast will give a prize to one ordinary person. The student presents a candidate and defends the choice.
+A How did your aunt open the school?|¿Cómo abrió la escuela tu tía?
+A Why did you start this podcast?|¿Por qué empezaste este podcast?
+A Who was your best guest?|¿Quién fue tu mejor invitado?
+D A|Who's your hero?
+D B|My uncle. He lost his job at fifty, and he went back to school with people who were twenty.
+D A|Wow. That takes courage.
+D B|It does. What I admire most is that he never complained. Is your hero someone famous?
+M Who do you admire?||My mother, because she works a lot.||I admire my mother because she brought up three children alone. She worked two jobs, but she always had time for us.||I admire my mother more than anyone famous. When I was eight, my father left, and she brought up three of us on her own. She sold food in the morning and cleaned offices at night, and in spite of that she checked our homework every day. What I admire most is that she finished secondary school at forty-five. Thanks to her, I don't give up easily.
+# 🙌|Ser voluntario|Volunteering
+G Hablar de ayudar a otros, motivos y dificultades.
+S You are Samuel, the coordinator of a volunteer centre. The student is thinking about joining.
+P Samuel has three projects: teaching children to read, visiting old people, cleaning beaches; he needs four hours a week.
+V n|volunteer|voluntario|ayuda sin cobrar|I'm a volunteer at a shelter.
+V n|community|comunidad|gente de un lugar|We help the community.
+V v|support|apoyar|ayudar|I support this project.
+V v|raise money|recaudar dinero|para una causa|We raised money for a school.
+V a|rewarding|gratificante|te hace sentir bien|It's a rewarding experience.
+V a|unpaid|no pagado|sin sueldo|It's unpaid work.
+V x|give something back|devolver algo a la sociedad|motivo|I want to give something back.
+V x|even though|aunque|contraste|I enjoy it, even though it's tiring.
+1 Have you ever helped someone you didn't know?; What do you know about volunteering?
+2 What are you good at that could help others?; Tell me about a time you helped someone.
+3 Why do people volunteer if they aren't paid?; What could be difficult for you?
+4 Compare giving money and giving time.; Should schools make students volunteer? What are the arguments against it?
+5 Elige uno de los 3 proyectos de Samuel, explica por qué eres la persona indicada y qué cambiarías.||The student chooses one of the three projects, explains why he or she is the right person and says what to improve.
+A How many volunteers are there?|¿Cuántos voluntarios hay?
+A What do you do on the first day?|¿Qué se hace el primer día?
+A Which project needs more people?|¿Qué proyecto necesita más gente?
+D A|Why are you interested in volunteering?
+D B|My grandfather lived alone, and a volunteer visited him every week. It made him so happy. I'd like to give something back.
+D A|That's a beautiful reason. How much time do you have?
+D B|About four hours on Saturdays. What would I have to do exactly?
+M Should schools make students volunteer?||Yes, because it is good.||I think it's a good idea because students learn to help others. But if it's obligatory, some of them won't do it with interest.||I have mixed feelings about that. It could open their eyes: at my school we visited a home for old people, and it changed the way I see my grandparents. However, if you force people, it isn't really volunteering. Maybe schools could offer several projects and let students choose, so that they feel it's their own decision.
+# 💡|Tecnología que me cambió la vida|Technology that changed my life
+G Explicar el impacto de un invento con antes y después.
+S You are Iris, the director of a small museum of technology. You choose objects for a new exhibition.
+P Iris still uses a paper map, thinks the washing machine is the greatest invention, has room for only five objects.
+V n|device|dispositivo|aparato|I use three devices every day.
+V n|invention|invento|cosa nueva creada|What a useful invention!
+V v|rely on|depender de|necesitar|I rely on my phone too much.
+V v|replace|reemplazar|poner en lugar de|Phones have replaced cameras.
+V a|user-friendly|fácil de usar|tecnología|The app is user-friendly.
+V a|outdated|desactualizado|ya es viejo|This computer is outdated.
+V x|I can't imagine life without …|No imagino la vida sin …|importancia|I can't imagine life without maps.
+V x|in the past / nowadays|antes / hoy en día|comparar épocas|In the past we wrote letters; nowadays we text.
+1 What was the first device you ever had?; What do you use most every day?
+2 How did you do things before you had it?; What has changed in your family because of technology?
+3 Which invention has helped people most? Why?; What is one bad effect of technology in your life?
+4 Compare learning with a teacher and learning with an app.; Will phones disappear one day? What could replace them?
+5 Solo queda 1 lugar en el museo. Elige un objeto y convence a Iris de que es el más importante.||There is only one place left in the museum. The student chooses an object and convinces Iris that it is the most important.
+A Why do you still use paper maps?|¿Por qué sigue usando mapas de papel?
+A What objects have you already chosen?|¿Qué objetos ya eligió?
+A Who visits the museum?|¿Quién visita el museo?
+D A|What piece of technology has changed your life?
+D B|Google Maps, without a doubt. I used to get lost all the time, even in my own district!
+D A|I still use a paper map.
+D B|Really? How do you know where the traffic is? For me, that's the most useful part.
+M What invention has changed your life most?||The mobile phone.||The mobile phone has changed my life because I can talk to my family, study and pay with it. Before, I had to go to the bank.||I'd say online video calls. My brother moved to Spain six years ago, and at first we only spoke once a month because it was expensive. Nowadays we have lunch "together" every Sunday, with the phone on the table. I know people complain about technology, but in my case it has kept my family united.
+# 🔀|Decisiones difíciles|Difficult decisions
+G Explicar una decisión, tus opciones y sus consecuencias, y ayudar a decidir.
+S You are Adam. You have been offered a job in another country and must answer tomorrow.
+P Adam: the job pays double, his girlfriend can't move for a year, his father is ill, he's bored in his current job.
+V n|choice|elección|opción|It was a hard choice.
+V n|consequence|consecuencia|resultado|Think about the consequences.
+V v|make up your mind|decidirse|tomar una decisión|I can't make up my mind.
+V v|regret|arrepentirse|con -ing|I regret leaving my job.
+V a|risky|arriesgado|puede salir mal|It's a risky decision.
+V a|worth it|que vale la pena|compensa|In the end, it was worth it.
+V x|If I had to choose, …|Si tuviera que elegir, …|decidir|If I had to choose, I'd stay.
+V x|weigh the pros and cons|sopesar pros y contras|analizar|Let's weigh the pros and cons.
+1 Are you good at making decisions?; What was the last big decision you made?
+2 What options did you have?; Who did you ask for advice?
+3 Why did you choose that? Was it a good decision?; Have you ever regretted a decision?
+4 Is it better to decide with your head or with your heart? Give an example.; What would have happened if you had chosen the other option?
+5 Adam debe responder mañana. Analiza pros y contras con él y toma una posición clara.||Adam must answer tomorrow. The student goes through the pros and cons with him and takes a clear position.
+A How long would you be away?|¿Cuánto tiempo estarías fuera?
+A What does your girlfriend think?|¿Qué opina tu novia?
+A Could you ask them for more time?|¿Podrías pedirles más tiempo?
+D A|I have to decide tomorrow, and I can't make up my mind.
+D B|Let's weigh the pros and cons. What's the best thing about the new job?
+D A|The money, and it's more interesting.
+D B|And what would you miss most? I turned down a job once, and I still wonder about it.
+M Have you ever made a difficult decision?||Yes, I changed my career.||Yes. Two years ago I changed my career from law to design. It was difficult because my parents didn't agree, but I'm happier now.||Yes, two years ago I left law school after three semesters. On the one hand, I had already spent a lot of time and money; on the other hand, I woke up every day without any energy. I talked to my sister, who told me to imagine myself in ten years. That helped me decide. My parents were upset at first, but now I study design, and I don't regret it at all.

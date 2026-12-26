@@ -1,0 +1,500 @@
+# 📆|El fin de semana pasado|Last weekend
+G Contar lo que hiciste usando el pasado y preguntar por el fin de semana del otro.
+S You are Emma, a colleague. It is Monday morning and you are having coffee together.
+P Emma went camping, it rained all night, the tent broke, and she slept in the car; she still had fun.
+V n|party|fiesta|reunión para celebrar|I went to a party on Saturday.
+V n|trip|viaje corto|ir y volver|We took a trip to the beach.
+V v|stay up late|quedarse despierto hasta tarde|dormir tarde|I stayed up late on Friday.
+V v|spend time|pasar tiempo|con personas o actividades|I spent time with my family.
+V a|relaxing|relajante|que descansa|It was a relaxing Sunday.
+V a|awful|horrible|muy malo|The weather was awful.
+V x|How was your weekend?|¿Qué tal tu fin de semana?|saludo de lunes|Hi! How was your weekend?
+V x|Nothing special|Nada especial|sin novedades|Nothing special, I just rested.
+1 How was your weekend?; Where did you go?
+2 Who were you with?; What did you do on Saturday night?
+3 What was the best moment? Why?; Was there anything you didn't like?
+4 Was it better than the weekend before? Why?; What did you want to do but couldn't?
+5 Cuenta tu fin de semana como una historia: primero, después y al final.||The student tells the whole weekend as a story with first, then and in the end.
+A Where did you sleep?|¿Dónde dormiste?
+A What happened to the tent?|¿Qué pasó con la carpa?
+A Did you have a good time?|¿La pasaste bien?
+D A|How was your weekend?
+D B|It was great! I went to my cousin's party and we danced until two. What did you do?
+D A|I went camping, but it rained all night.
+D B|Oh no! What did you do then?
+M What did you do last weekend?||I went to the beach.||I went to the beach with my friends on Saturday. We swam and had lunch there because the weather was good.||On Saturday I went to the beach with two friends. First we swam, and then we had fish for lunch. After that it got cold, so we came home early. On Sunday I just relaxed because I was really tired.
+# 🏝️|Un viaje que recuerdo|A trip I remember
+G Contar un viaje: a dónde fuiste, con quién y qué pasó.
+S You are Jake. You are planning your next holiday and want to hear about the student's best trip.
+P Jake went to Scotland last year, saw a castle, ate terrible fish, lost his hat in the wind.
+V n|journey|trayecto|el camino de ida|The journey took six hours.
+V n|sightseeing|turismo, visitar lugares|ver una ciudad|We went sightseeing in Cusco.
+V v|take photos|tomar fotos|recuerdos|I took a lot of photos.
+V v|stay at|alojarse en|hotel, casa|We stayed at a small hotel.
+V a|beautiful|hermoso|paisajes|The view was beautiful.
+V a|crowded|lleno de gente|lugares|The beach was crowded.
+V x|I had a great time|La pasé genial|resumir un viaje|I had a great time in Ica.
+V x|It took … hours|Demoró … horas|duración|It took ten hours by bus.
+1 Where did you go on your best trip?; When was it?
+2 How did you travel?; Where did you stay?
+3 What did you like most? Why?; What did you eat there?
+4 What was different from your city?; Did anything go wrong? What happened?
+5 Convence a Jake de viajar a ese lugar: 3 razones y un consejo.||The student convinces Jake to visit that place with three reasons and one piece of advice.
+A What was the weather like?|¿Cómo estuvo el clima?
+A What did you see in Scotland?|¿Qué viste en Escocia?
+A Did you find your hat?|¿Encontraste tu sombrero?
+D A|What was your best trip?
+D B|I went to Cusco with my family two years ago. We stayed at a small hotel near the main square.
+D A|Nice! How did you get there?
+D B|By bus. It took twenty hours! Have you ever travelled by bus for so long?
+M Tell me about a trip you remember.||I went to Ica. It was good.||I went to Ica with my brother last summer. We saw the desert and it was very hot, but we had a great time.||Last summer I went to Ica with my brother. The journey took five hours by bus. On the first day we visited the desert, and it was amazing because I'd never seen so much sand. We were tired at night, but we had a great time.
+# 🍳|Cocinar una receta|Cooking a recipe
+G Explicar cómo se prepara un plato paso a paso.
+S You are Marco. You can't cook, and you want to make a dish from the student's country tonight.
+P Marco has rice, eggs, onions and chicken; he burned his last dinner; he has only one pan.
+V n|ingredient|ingrediente|lo que lleva|You need four ingredients.
+V n|pan|sartén, olla|para cocinar|Put the oil in the pan.
+V v|cut|cortar|con cuchillo|Cut the onion first.
+V v|add|agregar|poner más|Then add the salt.
+V a|ready|listo|terminado|Dinner is ready.
+V a|raw|crudo|sin cocinar|The chicken is raw.
+V x|First … then … finally|Primero … luego … por último|ordenar pasos|First cut the meat, then cook it.
+V x|for ten minutes|por diez minutos|duración|Cook it for ten minutes.
+1 What dish can you teach me?; Is it easy or difficult?
+2 What ingredients do I need?; What do I do first?
+3 How long does it take?; How do I know when it is ready?
+4 I haven't got one ingredient. What can I use?; Why is this dish important in your country?
+5 Explica la receta completa de principio a fin, con al menos 4 pasos.||The student explains the complete recipe from beginning to end in at least four steps.
+A Can you cook anything?|¿Sabes cocinar algo?
+A What did you burn last time?|¿Qué quemaste la última vez?
+A Do you have garlic?|¿Tienes ajo?
+D A|I want to cook tonight. What's easy to make?
+D B|You can make fried rice. First, cut the onion and the chicken into small pieces.
+D A|OK. And then?
+D B|Then cook the chicken for ten minutes and add the rice. How many people are you cooking for?
+M How do you make your favourite dish?||You cook rice and chicken.||First you cook the chicken with onion. Then you add the rice and some vegetables, and it is ready in twenty minutes.||It's quite easy. First, cut the chicken and an onion into small pieces and cook them for ten minutes. Then add the rice, two eggs and a little soy sauce. Mix everything well. Finally, add some green onion on top. It takes about twenty minutes, and it is better than in a restaurant!
+# 🍽️|Un problema en el restaurante|A problem at the restaurant
+G Pedir en un restaurante y resolver un problema con educación.
+S You are Oliver, a waiter on a very busy night. The student's food is wrong.
+P Oliver: the kitchen is slow, the fish is finished, he can offer a free dessert, he is sorry.
+V n|dish|plato|comida preparada|This dish is spicy.
+V n|dessert|postre|al final|I'd like a dessert.
+V v|bring|traer|hacia aquí|Can you bring some water?
+V v|change|cambiar|poner otro|Can you change it, please?
+V a|wrong|equivocado|no correcto|This is the wrong soup.
+V a|salty|salado|mucha sal|The meat is too salty.
+V x|I'm afraid …|Me temo que …|dar un problema con educación|I'm afraid this is cold.
+V x|Could I have …?|¿Me puede dar …?|pedir con cortesía|Could I have the bill?
+1 Good evening. Have you got a reservation?; What would you like to eat?
+2 I'm sorry, we have no fish. What would you like instead?; Is everything all right with your food?
+3 What exactly is wrong with it?; Would you like a new one or something different? Why?
+4 The kitchen needs twenty minutes. Is that OK? Why?; What do you usually do when the food is bad?
+5 Explica el problema completo y di qué solución quieres.||The student explains the whole problem and says clearly what solution he or she wants.
+A What do you recommend?|¿Qué recomienda?
+A How long will it take?|¿Cuánto va a demorar?
+A Is there meat in this soup?|¿Esta sopa lleva carne?
+D A|Is everything OK with your meal?
+D B|I'm afraid the soup is cold, and I didn't order rice. I asked for potatoes.
+D A|I'm so sorry. I'll change it right now.
+D B|Thank you. How long will it take? We have to leave at nine.
+M What's the problem with your food?||It's cold.||The chicken is cold, and I asked for salad, not chips. Could you change it, please?||I'm afraid there are two problems. The chicken is cold in the middle, and I asked for salad, but this is chips. Could you bring me a new one, please? I don't mind waiting ten minutes, but I'm in a bit of a hurry.
+# 🗺️|Pedir y dar direcciones|Asking for directions
+G Llegar a un lugar en una ciudad que no conoces y ayudar a otro a llegar.
+S You are Grace, a local person in the street. The student is lost. Later you get lost in the student's city.
+P Grace is walking her dog; the museum is 10 minutes away, past the church, second street on the left; the bus is number 12.
+V n|corner|esquina|donde se cruzan calles|The bank is on the corner.
+V n|traffic lights|semáforo|rojo, verde|Stop at the traffic lights.
+V v|turn left / right|doblar a la izquierda / derecha|direcciones|Turn left at the church.
+V v|cross|cruzar|la calle|Cross the street here.
+V a|lost|perdido|sin saber dónde estás|I'm lost.
+V a|far|lejos|mucha distancia|Is it far from here?
+V x|How do I get to …?|¿Cómo llego a …?|pedir direcciones|How do I get to the museum?
+V x|You can't miss it|No te puedes perder|es fácil de ver|It's a big building. You can't miss it.
+1 Hello, are you lost?; Where do you want to go?
+2 Do you want to walk or take a bus?; Do you know the big church?
+3 Why do you want to go there?; Can you repeat the directions to check?
+4 Now I'm in your city! How do I get from your house to a good place to eat?; Is it better to walk or take a taxi there? Why?
+5 Explícale a Grace cómo llegar de tu casa a un lugar turístico, con 4 indicaciones.||The student explains how to get from home to a tourist place with at least four directions.
+A Is there a bus?|¿Hay un bus?
+A How long does it take on foot?|¿Cuánto se demora a pie?
+A Is it open now?|¿Está abierto ahora?
+D A|Excuse me, how do I get to the museum?
+D B|Go straight, then turn left at the traffic lights. It's across from the park.
+D A|Is it far?
+D B|No, it's about ten minutes on foot. You can't miss it! Are you here on holiday?
+M How do I get to your house from the station?||Go straight and turn right.||Go straight for two streets and turn right at the bank. My house is next to a small shop.||Leave the station and go straight for about five minutes. When you see a big supermarket, cross the street and turn right. Then take the second street on the left. My house is the blue one next to the bakery. If you get lost, call me!
+# 🎟️|Hacer planes con amigos|Making plans
+G Invitar, aceptar, rechazar con educación y acordar los detalles.
+S You are Liam. You want to go out on Friday, but you and the student like different things.
+P Liam wants karaoke, hates horror films, finishes work at 7, has a car.
+V n|invitation|invitación|pedir que vaya|Thanks for the invitation.
+V n|concert|concierto|música en vivo|There's a concert on Friday.
+V v|join|unirse|ir con otros|Do you want to join us?
+V v|pick up|recoger|en auto|I can pick you up at eight.
+V a|available|disponible|con tiempo libre|I'm available after six.
+V a|fun|divertido|agradable|It sounds fun!
+V x|Would you like to …?|¿Te gustaría …?|invitar con cortesía|Would you like to have dinner?
+V x|I'd love to, but …|Me encantaría, pero …|rechazar con educación|I'd love to, but I have to work.
+1 Are you doing anything on Friday?; What do you like doing with friends?
+2 Would you like to come to karaoke with me?; What time can you meet?
+3 Why do you prefer that?; Who else can we invite?
+4 I don't like your idea very much. Can you suggest something different and say why?; How much money do you want to spend?
+5 Cierren el plan: lugar, hora, transporte y qué harán si llueve.||You both close the plan. The student must say the place, the time, the transport and what to do if it rains.
+A What kind of films do you like?|¿Qué tipo de películas te gustan?
+A Can you drive?|¿Puedes manejar?
+A What time do you finish work?|¿A qué hora sales del trabajo?
+D A|Would you like to come to a concert on Friday?
+D B|I'd love to, but I have a class until eight. What time does it start?
+D A|At nine. I can pick you up.
+D B|That's perfect! How much are the tickets?
+M Would you like to go to karaoke?||No, thanks.||Thanks, but I don't like singing. How about the cinema? There's a new comedy.||Thanks for the invitation! Karaoke sounds fun, but I'm really bad at singing and I'm a bit shy. How about having dinner first and then going to the cinema? There's a new comedy, and we can meet there at eight.
+# 🛒|Comparar y comprar|Shopping and comparing
+G Comparar productos y explicar cuál es mejor para ti.
+S You are Priya, a shop assistant in an electronics shop.
+P Priya: phone A is 200, light, bad camera; phone B is 350, heavy, great camera; phone C is second-hand, 120, with a small scratch.
+V n|battery|batería|energía del aparato|The battery lasts two days.
+V n|discount|descuento|precio más bajo|Is there a discount?
+V v|compare|comparar|ver diferencias|Let's compare the prices.
+V v|choose|elegir|tomar una opción|I can't choose.
+V a|cheaper than|más barato que|comparar precio|This one is cheaper than that one.
+V a|the best|el mejor|superlativo|This is the best camera.
+V x|It's worth it|Vale la pena|precio justo|It's expensive, but it's worth it.
+V x|I'm just looking|Solo estoy mirando|en una tienda|No, thanks. I'm just looking.
+1 Hello, are you looking for something?; What do you use your phone for?
+2 How much do you want to spend?; What is more important, the camera or the battery?
+3 Which phone do you like more, A or B? Why?; What was wrong with your old phone?
+4 Compare the new phone and the second-hand one for me.; Do you prefer shopping online or in shops? Why?
+5 Decide cuál compras y explica por qué es mejor que los otros dos.||The student chooses one phone and explains why it is better than the other two.
+A Does it have a guarantee?|¿Tiene garantía?
+A Which one is lighter?|¿Cuál es más liviano?
+A Can you give me a discount?|¿Me puede dar un descuento?
+D A|Do you need any help?
+D B|Yes, please. I need a phone with a good battery. Which one is better?
+D A|This one is better, but it's more expensive.
+D B|Hmm. Is the camera good too? I take a lot of photos.
+M Which phone do you prefer?||The first one.||I prefer the first one because it is cheaper and lighter than the second one.||I prefer the first one because it is cheaper and lighter. The second phone has a better camera, but I don't take many photos. I need a good battery because I travel for two hours every day. So the first one is the best for me.
+# 🥗|Hábitos saludables|Healthy habits
+G Hablar de lo que haces para estar sano y dar consejos simples.
+S You are Hannah, a friend who feels tired all the time and wants to change her habits.
+P Hannah sleeps five hours, drinks four coffees a day, eats fast food at lunch, never does exercise.
+V n|exercise|ejercicio|actividad física|I do exercise twice a week.
+V n|junk food|comida chatarra|poco sana|I eat less junk food now.
+V v|give up|dejar|abandonar un hábito|I gave up sugar.
+V v|sleep well|dormir bien|descanso|I sleep well after a walk.
+V a|healthy|sano, saludable|bueno para el cuerpo|Fruit is healthy.
+V a|lazy|flojo|sin ganas|I feel lazy on Sundays.
+V x|You should …|Deberías …|dar consejo|You should drink more water.
+V x|twice a week|dos veces por semana|frecuencia|I run twice a week.
+1 Do you do any exercise?; What time do you usually go to sleep?
+2 What do you eat on a normal day?; How often do you eat fast food?
+3 What is your best healthy habit? Why is it good?; What is your worst habit?
+4 Is it easy or difficult to be healthy in your city? Why?; What did you change in the last year?
+5 Dale a Hannah un plan de 3 cambios para esta semana y explica cada uno.||The student gives Hannah a plan with three changes for this week and explains each one.
+A How many hours do you sleep?|¿Cuántas horas duermes?
+A Why do you drink so much coffee?|¿Por qué tomas tanto café?
+A Do you like walking?|¿Te gusta caminar?
+D A|I'm always tired. What should I do?
+D B|You should sleep more. How many hours do you sleep?
+D A|Five or six. I watch series at night.
+D B|That's not enough! You should turn off the TV at eleven and drink less coffee.
+M What do you do to stay healthy?||I run.||I run twice a week and I try to eat fruit every day. I also drink a lot of water.||I try to run twice a week in the park near my house, and I take fruit to work because I don't want to buy sweets. I used to drink soda every day, but I gave it up last year. Now I sleep better and I have more energy.
+# 🧸|Cuando era niño|When I was a child
+G Contar cómo era tu vida antes con used to y el pasado.
+S You are Grandpa Joe, a cheerful old man who likes comparing childhoods.
+P Joe grew up on a farm, had no TV, walked 5 km to school, had a horse called Star, was afraid of the dark.
+V n|toy|juguete|para jugar|My favourite toy was a car.
+V n|childhood|infancia|cuando eras niño|I had a happy childhood.
+V v|used to|solía|hábito del pasado|I used to play in the street.
+V v|grow up|crecer|pasar la infancia|I grew up in Trujillo.
+V a|naughty|travieso|niños|I was a naughty child.
+V a|scared|asustado|miedo|I was scared of dogs.
+V x|When I was …|Cuando tenía … / era …|ubicar en el tiempo|When I was six, I broke my arm.
+V x|I remember when …|Recuerdo cuando …|empezar un recuerdo|I remember when we moved house.
+1 Where did you grow up?; What was your favourite toy?
+2 What games did you use to play?; What were you like as a child?
+3 What did you use to be afraid of? Why?; Tell me about a teacher you remember.
+4 How is your life different now?; Did children have more fun before phones? Why?
+5 Cuenta un recuerdo de tu infancia con principio, problema y final.||The student tells one childhood memory with a beginning, a problem and an ending.
+A Did you like school?|¿Te gustaba la escuela?
+A What did you do in the evenings?|¿Qué hacías en las noches?
+A What was your horse like?|¿Cómo era tu caballo?
+D A|What did you use to do after school?
+D B|I used to play football in the street with my neighbours until it got dark. What about you?
+D A|I helped my father on the farm. We had no TV!
+D B|Really? What did you do for fun?
+M What were you like as a child?||I was naughty.||I was a bit naughty. I used to climb trees, and my mother was always worried.||I was quite naughty when I was a child. I used to climb trees and play in the street all day, so my clothes were always dirty. When I was seven, I fell and broke my arm. My mother was very worried, but I just wanted to play again!
+# 💼|Mi trabajo o mis estudios|My job or studies
+G Explicar qué haces, cómo es tu día y qué te gusta de eso.
+S You are Rachel. You met the student at a friend's dinner and you are curious about his or her work or studies.
+P Rachel is a vet, works on Saturdays, once treated a snake, loves animals but hates paperwork.
+V n|boss|jefe|manda en el trabajo|My boss is friendly.
+V n|company|empresa|donde trabajas|I work for a small company.
+V v|earn|ganar (dinero)|sueldo|I earn enough money.
+V v|be in charge of|estar a cargo de|responsabilidad|I'm in charge of the shop.
+V a|stressful|estresante|mucha presión|My job is stressful.
+V a|useful|útil|que sirve|This course is useful.
+V x|I work as a …|Trabajo de …|tu ocupación|I work as a waiter.
+V x|What I like most is …|Lo que más me gusta es …|preferencia|What I like most is the people.
+1 What do you do?; When did you start?
+2 What do you do on a normal day?; Who do you work or study with?
+3 What do you like most about it? Why?; What is the most difficult part?
+4 Is it better than your last job or school? How?; What would you like to do in five years?
+5 Explica tu trabajo o carrera a alguien que no sabe nada de eso.||The student explains his or her job or course to someone who knows nothing about it.
+A What's the strangest animal you treated?|¿Cuál fue el animal más raro que atendiste?
+A Do you work at weekends?|¿Trabajas los fines de semana?
+A Why did you become a vet?|¿Por qué te hiciste veterinaria?
+D A|So, what do you do?
+D B|I'm studying accounting, and I work in my uncle's shop at weekends. And you?
+D A|I'm a vet. I love it, but I work a lot.
+D B|That's interesting! What kind of animals do you see?
+M What do you like about your job or studies?||It's good.||I like my studies because they are useful and I have good classmates.||I'm studying accounting, and what I like most is that it is useful in any company. My classmates are friendly, so we study together before exams. The most difficult part is the maths, but my teacher explains it well.
+# 🎬|Películas y series|Films and series
+G Recomendar una película: de qué trata y por qué te gustó.
+S You are Noah. You have a free evening and don't know what to watch.
+P Noah likes comedies, fell asleep in the last film he saw, hates sad endings, has two hours.
+V n|character|personaje|persona de la historia|The main character is a boy.
+V n|ending|final|cómo termina|The ending is sad.
+V v|be about|tratar de|tema de la historia|It's about a family.
+V v|recommend|recomendar|sugerir algo bueno|I recommend this series.
+V a|exciting|emocionante|mucha acción|The film is exciting.
+V a|scary|que da miedo|terror|It's too scary for me.
+V x|It made me laugh|Me hizo reír|efecto de la película|The dog made me laugh.
+V x|I couldn't stop watching|No podía dejar de verla|te enganchó|It was so good that I couldn't stop watching.
+1 What was the last film or series you watched?; What kind of films do you like?
+2 What is it about?; Who is the main character?
+3 Why did you like it?; Which part was the best? Don't tell me the ending!
+4 Is it better than another film you know? Why?; Do you prefer the cinema or watching at home?
+5 Convence a Noah de ver tu película: de qué trata, por qué verla y para quién es.||The student convinces Noah to watch the film: what it is about, why to watch it and who it is for.
+A Is it sad?|¿Es triste?
+A How long is it?|¿Cuánto dura?
+A What was the last film you liked?|¿Cuál fue la última película que te gustó?
+D A|I don't know what to watch tonight. Any ideas?
+D B|You should watch Coco. It's about a boy who loves music, but his family hates it.
+D A|Is it sad?
+D B|A little, but it's also very funny. What kind of films do you like?
+M Tell me about a film you like.||I like Coco. It's good.||I like Coco. It's about a boy who wants to be a musician. The songs are beautiful, and it made me cry.||One of my favourite films is Coco. It's about a Mexican boy who wants to be a musician, but his family doesn't let him. I like it because it is funny and sad at the same time. It made me think about my grandfather. I recommend it for all the family.
+# 🎵|Música y conciertos|Music and concerts
+G Hablar de la música que te gusta y contar un concierto o una fiesta.
+S You are Bella. You sing in a small band and you need ideas for your next concert.
+P Bella's band has three people, plays pop in English, had 20 people at the last concert, and she forgot the words once.
+V n|band|banda, grupo|músicos|My favourite band is Queen.
+V n|lyrics|letra (de una canción)|las palabras|I like the lyrics.
+V v|listen to|escuchar|con to|I listen to music on the bus.
+V v|sing along|cantar a la vez|con la canción|Everyone was singing along.
+V a|loud|fuerte (volumen)|sonido|The music was too loud.
+V a|catchy|pegajoso|canción que se queda|It's a catchy song.
+V x|It reminds me of …|Me recuerda a …|recuerdos|This song reminds me of my school.
+V x|live music|música en vivo|en persona|I love live music.
+1 What music do you listen to?; Who is your favourite singer?
+2 When do you listen to music?; Have you ever been to a concert?
+3 Why do you like that music? How does it make you feel?; What song reminds you of something important?
+4 Do you prefer songs in English or in Spanish? Why?; Is live music better than recorded music? Why?
+5 Ayuda a Bella: propone 3 canciones o ideas para el concierto y explica por qué.||The student helps Bella with three songs or ideas for the concert and explains why.
+A What instrument do you play?|¿Qué instrumento tocas?
+A Were you nervous at the concert?|¿Estabas nerviosa en el concierto?
+A When is your next concert?|¿Cuándo es tu próximo concierto?
+D A|What kind of music do you like?
+D B|I listen to a lot of salsa because my family dances at every party. Do you like it?
+D A|Yes, but I can't dance! Have you ever been to a concert?
+D B|Yes, I saw Grupo 5 last year. Everyone was singing along!
+M Why do you like that singer?||She sings well.||I like her because she has a great voice and the lyrics are beautiful. I listen to her when I'm sad.||I like Adele because she has an amazing voice and her songs tell stories. I listen to her when I study or when I feel sad. I learned a lot of English with her songs, because she sings slowly and I can understand the words.
+# 🏨|En el hotel|At the hotel
+G Registrarte en un hotel, pedir información y resolver un problema.
+S You are Mrs Bell, the hotel receptionist.
+P Mrs Bell: breakfast 7 to 10, wifi password "sunny22", the lift is broken, room 14 is quiet, room 30 has a sea view but it is noisy.
+V n|reservation|reserva|habitación guardada|I have a reservation.
+V n|towel|toalla|para secarse|I need a clean towel.
+V v|check in|registrarse|al llegar|I'd like to check in.
+V v|work|funcionar|aparatos|The shower doesn't work.
+V a|noisy|ruidoso|con ruido|The room is noisy.
+V a|included|incluido|en el precio|Is breakfast included?
+V x|for two nights|por dos noches|duración|A room for two nights.
+V x|There's a problem with …|Hay un problema con …|quejarse|There's a problem with the light.
+1 Welcome! Have you got a reservation?; How many nights are you staying?
+2 Would you like a quiet room or a room with a view?; What time would you like breakfast?
+3 Why are you visiting our city?; What would you like to do here?
+4 Hello again. You look unhappy. What's the problem with your room?; Would you like to change rooms or wait? Why?
+5 Explica dos problemas de la habitación y pide una solución para cada uno.||The student explains two problems with the room and asks for a solution to each one.
+A Is breakfast included?|¿El desayuno está incluido?
+A What's the wifi password?|¿Cuál es la clave del wifi?
+A Is there a lift?|¿Hay ascensor?
+D A|Good evening. How can I help you?
+D B|Hello. I have a reservation for two nights. My name is Carlos Ruiz.
+D A|Welcome, Mr Ruiz. Here's your key. Room 30.
+D B|Thank you. What time is breakfast? And is there a lift?
+M What's the problem with your room?||The shower doesn't work.||The shower doesn't work, and the room is noisy because it's next to the street.||There are two problems with my room. The shower doesn't work: there's only cold water. And I couldn't sleep last night because the room is next to the street and it's very noisy. Could I change to a quiet room, please?
+# 👩‍⚕️|En el médico|At the doctor's
+G Explicar síntomas, responder preguntas del médico y entender consejos.
+S You are Dr Lewis, a calm and friendly doctor. This is a role play for language practice: keep advice general and simple.
+P Dr Lewis asks about sleep and food, recommends rest and water, wants to see the student again on Friday.
+V n|fever|fiebre|temperatura alta|I had a fever last night.
+V n|medicine|medicina|para curarse|Take this medicine after lunch.
+V v|cough|toser|garganta|I cough at night.
+V v|feel dizzy|sentirse mareado|la cabeza gira|I felt dizzy this morning.
+V a|sore|adolorido|dolor suave|I have a sore throat.
+V a|serious|grave|importante|Is it serious?
+V x|for three days|desde hace tres días|duración|I've been ill for three days.
+V x|How often should I …?|¿Cada cuánto debo …?|instrucciones|How often should I take it?
+1 Good morning. What seems to be the problem?; When did it start?
+2 Do you have a fever or a cough?; Did you eat anything unusual?
+3 How did you sleep last night? Tell me more.; What did you do yesterday when you felt bad?
+4 Do you feel better or worse than yesterday? How?; What are your days like at the moment?
+5 Resume tu caso: qué sientes, desde cuándo, qué hiciste y qué te preocupa.||The student sums up the case: symptoms, since when, what he or she did and what the worry is.
+A Is it serious, doctor?|¿Es grave, doctor?
+A Can I go to work tomorrow?|¿Puedo ir a trabajar mañana?
+A When should I come back?|¿Cuándo debo volver?
+D A|What seems to be the problem?
+D B|I have a sore throat, and I started to cough two days ago.
+D A|Do you have a fever?
+D B|I had one last night, but not now. Is it serious?
+M How do you feel?||I feel bad.||I feel terrible. I have a sore throat and I couldn't sleep because I was coughing.||I don't feel well at all. It started two days ago with a sore throat, and last night I had a fever. I couldn't sleep because I was coughing all night. I drank some tea, but it didn't help much. I'm a bit worried because I have an exam on Friday.
+# 🎎|Fiestas de mi país|Celebrations in my country
+G Explicar una fiesta tradicional a un extranjero.
+S You are Yuki, a Japanese student who knows nothing about the student's country.
+P Yuki loves festivals; in Japan they see fireworks in summer, wear a yukata, eat takoyaki.
+V n|tradition|tradición|costumbre antigua|It's an old tradition.
+V n|fireworks|fuegos artificiales|en el cielo|We watch the fireworks.
+V v|celebrate|celebrar|hacer fiesta|We celebrate it in July.
+V v|prepare|preparar|dejar listo|My aunt prepares the food.
+V a|traditional|tradicional|de la cultura|We wear traditional clothes.
+V a|typical|típico|de un lugar|It's a typical dish.
+V x|It takes place in …|Se realiza en …|cuándo o dónde|It takes place in February.
+V x|People usually …|La gente suele …|costumbres|People usually dance in the street.
+1 What is the most important celebration in your country?; When is it?
+2 What do people do on that day?; What do they eat?
+3 What did you do last year?; Why is it important for people?
+4 Is it the same now as when you were a child? How is it different?; Which part would I like most? Why?
+5 Explica a Yuki la fiesta completa para que decida si viajar a verla.||The student explains the whole celebration so that Yuki can decide whether to travel to see it.
+A Do you have a similar party in Japan?|¿Tienen una fiesta parecida en Japón?
+A What do people wear?|¿Qué ropa usa la gente?
+A What is your favourite festival?|¿Cuál es tu festival favorito?
+D A|What's the most important celebration in Peru?
+D B|I think it's Independence Day, in July. There are parades, and families eat together.
+D A|What do you eat?
+D B|A lot of things! My mother usually makes pollada. What do you eat at festivals in Japan?
+M How do you celebrate Christmas?||We have dinner.||We have a big dinner with the family on 24 December, and we open the presents at midnight.||In my country Christmas is on the night of the 24th. The whole family has dinner together, and we eat turkey and drink hot chocolate, although it is summer! At midnight there are fireworks, and then the children open their presents. Last year we were twenty people at my house.
+# 🤗|Mi mejor amigo|My best friend
+G Contar cómo se conocieron, cómo es tu amigo y qué hacen juntos.
+S You are Kim. You are making a short video about friendship and you interview the student.
+P Kim's best friend is Ana; they met at a bus stop in the rain; they argue about food; Ana lives in Spain now.
+V n|friendship|amistad|relación de amigos|Our friendship is important.
+V n|secret|secreto|solo lo saben pocos|She knows my secrets.
+V v|meet|conocer (por primera vez)|pasado: met|We met at school.
+V v|get on well|llevarse bien|buena relación|We get on well.
+V a|honest|honesto|dice la verdad|He is very honest.
+V a|similar|parecido|casi igual|We are similar.
+V x|We have a lot in common|Tenemos mucho en común|parecidos|We have a lot in common: music, food, films.
+V x|He's always there for me|Siempre está cuando lo necesito|apoyo|My friend is always there for me.
+1 Who is your best friend?; How did you meet?
+2 What do you do together?; What is he or she like?
+3 Why is this person your best friend? Give me an example.; Have you ever had an argument?
+4 How are you different from each other?; Is it better to have many friends or a few good ones? Why?
+5 Cuenta una historia que demuestre por qué es tu mejor amigo.||The student tells a story that shows why this person is his or her best friend.
+A How did you meet Ana?|¿Cómo conociste a Ana?
+A What do you argue about?|¿Por qué discuten?
+A Do you miss her?|¿La extrañas?
+D A|How did you meet your best friend?
+D B|We met on the first day of school. He didn't have a pencil, and I gave him mine.
+D A|That's a nice story! Are you very similar?
+D B|Not really. He's loud and I'm quiet, but we get on well. How did you meet yours?
+M Why is he your best friend?||He is nice.||He is my best friend because he is honest and he always helps me when I have a problem.||Diego is my best friend because he is always there for me. For example, last year I was in hospital for three days, and he came every afternoon with my homework and some magazines. We are quite different, but we have the same sense of humour.
+# 📲|Redes sociales en mi día|Social media in my day
+G Decir qué apps usas, para qué y qué te gusta o molesta de ellas.
+S You are Max, a friend who deleted all his social media last week.
+P Max feels calmer, misses funny videos, now reads at night, but he missed a birthday party because of it.
+V n|post|publicación|en una red|I saw your post.
+V n|app|aplicación|en el celular|I use this app for music.
+V v|share|compartir|enviar o publicar|I share photos with my family.
+V v|scroll|deslizar la pantalla|mirar sin parar|I scroll for an hour every night.
+V a|addicted|adicto|no puedes parar|I'm addicted to short videos.
+V a|private|privado|solo para ti|My account is private.
+V x|I spend too much time on …|Paso demasiado tiempo en …|exceso|I spend too much time on TikTok.
+V x|keep in touch|mantenerse en contacto|relaciones|We keep in touch by WhatsApp.
+1 Which apps do you use every day?; How much time do you spend on them?
+2 What do you usually post or watch?; Who do you talk to online?
+3 What do you like about social media? Why?; What don't you like?
+4 Could you live without it for a week? Why?; Were people happier before social media? What do you think?
+5 Aconseja a Max: ¿debe volver a las redes? Da 2 razones y una regla.||The student advises Max: should he go back to social media? Two reasons and one rule.
+A How do you feel now?|¿Cómo te sientes ahora?
+A Why did you delete your account?|¿Por qué borraste tu cuenta?
+A What do you do at night now?|¿Qué haces ahora en las noches?
+D A|I deleted my social media last week!
+D B|Really? Why did you do that?
+D A|I was spending four hours a day on it.
+D B|Wow. I spend about two hours, mostly at night. Do you feel better now?
+M What do you use social media for?||For videos.||I use it to watch funny videos and to talk to my cousins, who live in another country.||I mostly use it to keep in touch with my cousins, who live in Chile, and to watch cooking videos. I like it because I learn new recipes. But I sometimes spend too much time on it at night, and then I'm tired in the morning. I want to change that.
+# 🏡|La casa de mis sueños|My dream home
+G Describir dónde te gustaría vivir y comparar opciones.
+S You are Lucy, an estate agent who helps people to find a home.
+P Lucy has a small flat in the centre (400), a big house far away (350), and a room near the beach (300).
+V n|rent|alquiler|pago mensual|The rent is too high.
+V n|garden|jardín|plantas y árboles|I'd like a garden.
+V v|move|mudarse|cambiar de casa|I want to move next year.
+V v|afford|poder pagar|dinero suficiente|I can't afford this flat.
+V a|modern|moderno|nuevo estilo|The kitchen is modern.
+V a|bright|luminoso|con mucha luz|The room is very bright.
+V x|I'd like to live …|Me gustaría vivir …|deseo|I'd like to live near the sea.
+V x|the most important thing is …|lo más importante es …|prioridad|The most important thing is the light.
+1 Where do you live now?; What do you like about your home?
+2 Would you like a house or a flat?; How many rooms do you need?
+3 What is the most important thing for you? Why?; What is the problem with your home now?
+4 Compare the flat in the centre and the big house far away.; Would you like to live alone or with other people? Why?
+5 Describe la casa de tus sueños: lugar, habitaciones y por qué sería perfecta para ti.||The student describes a dream home: the place, the rooms and why it would be perfect.
+A How much is the rent?|¿Cuánto es el alquiler?
+A Is it near the bus?|¿Está cerca del bus?
+A Which one is quieter?|¿Cuál es más tranquila?
+D A|What kind of home are you looking for?
+D B|I'd like a small flat with a lot of light. I work at home, so I need a quiet place.
+D A|I have one in the centre, but it's a bit noisy.
+D B|Hmm. Is it cheaper than the others?
+M Where would you like to live?||Near the beach.||I'd like to live near the beach because I love the sea and it's quieter than the city.||I'd like to live in a small house near the beach. It should have a big window, because I love looking at the sea, and a garden for my dog. It's more expensive than my flat now, but the most important thing for me is a quiet life. I want to do it one day!
+# 😖|Un mal día|A bad day
+G Contar una serie de problemas y cómo los resolviste.
+S You are Ivy. You are both waiting for a very late bus and you start talking about bad days.
+P Ivy lost her phone, spilled coffee on her boss, and the lift stopped with her inside for an hour.
+V n|mistake|error|algo mal hecho|It was my mistake.
+V n|luck|suerte|buena o mala|I had bad luck.
+V v|miss the bus|perder el bus|llegar tarde al transporte|I missed the bus.
+V v|break|romper, malograr|pasado: broke|My phone broke.
+V a|angry|enojado|emoción|I was really angry.
+V a|embarrassed|avergonzado|sentir vergüenza|I was so embarrassed!
+V x|Guess what!|¡Adivina qué!|empezar una anécdota|Guess what! I lost my keys.
+V x|In the end|Al final|cerrar una historia|In the end, everything was OK.
+1 How was your day today?; Did anything bad happen this week?
+2 What happened first?; Where were you?
+3 How did you feel? What did you do?; Who helped you?
+4 Was that worse than my day? Why?; What did you learn from it?
+5 Cuenta tu peor día de principio a fin, con 3 cosas que salieron mal.||The student tells the story of his or her worst day with three things that went wrong.
+A What did your boss say?|¿Qué dijo tu jefe?
+A Did you find your phone?|¿Encontraste tu celular?
+A How did you get out of the lift?|¿Cómo saliste del ascensor?
+D A|What a day! I spilled coffee on my boss.
+D B|Oh no! What did he say?
+D A|Nothing. He just looked at me.
+D B|How embarrassing! I had a bad day too. I missed the bus, and then it started to rain.
+M Tell me about a bad day.||I lost my keys.||Last week I lost my keys and I couldn't get into my house. I waited two hours for my brother.||Last Tuesday was awful. First I got up late and missed the bus. Then I arrived at my class, but the exam was already finished! After that I went home and I couldn't find my keys, so I waited in the rain for two hours. In the end, my neighbour gave me some hot soup.
+# 🌟|Mis planes y sueños|Plans and dreams
+G Hablar del futuro con going to, want to y might, y preguntar por planes.
+S You are Theo, an old school friend. It is New Year and you talk about next year.
+P Theo is going to change jobs, wants to run a marathon, might move to Portugal, is afraid of flying.
+V n|goal|meta|lo que quieres lograr|My goal is to pass the exam.
+V n|dream|sueño|deseo grande|My dream is to travel.
+V v|save money|ahorrar dinero|guardar para después|I'm saving money for a trip.
+V v|hope to|esperar (desear)|futuro|I hope to find a new job.
+V a|possible|posible|puede pasar|It's possible in two years.
+V a|excited|emocionado|contento por el futuro|I'm excited about next year.
+V x|I might …|Puede que yo …|no es seguro|I might study at night.
+V x|one day|algún día|sin fecha|One day I'll have my own shop.
+1 What are you going to do next year?; What do you want to learn?
+2 When are you going to start?; What do you need for that?
+3 Why is that goal important for you?; What was your best moment this year?
+4 What could be difficult? What will you do about it?; Is it better to plan everything or not? Why?
+5 Presenta tu plan para el próximo año: 2 metas, cómo las lograrás y cuándo.||The student presents a plan for next year: two goals, how to reach them and when.
+A Why do you want to change jobs?|¿Por qué quieres cambiar de trabajo?
+A When are you going to move?|¿Cuándo te vas a mudar?
+A Do you run every day?|¿Corres todos los días?
+D A|What are you going to do next year?
+D B|I'm going to finish my English course, and I hope to find a better job. What about you?
+D A|I want to run a marathon!
+D B|Wow! How often do you train?
+M What are your plans for next year?||I'm going to study.||I'm going to finish my English course because I want to find a better job. I might travel in summer.||Next year I'm going to do two important things. First, I want to finish my English course, because I need it for my work. Second, I'm going to save money for a trip to Colombia. I might go in July if I have enough money. It won't be easy, but I'm very excited!

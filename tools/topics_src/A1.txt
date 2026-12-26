@@ -1,0 +1,500 @@
+# 👋|Conocer a alguien|Meeting someone new
+G Saludar, decir quién eres y hacer preguntas sencillas a una persona nueva.
+S You are Emma, a new classmate at an English school. It is the first day.
+P Emma, 24, from Bristol, lives with her sister, studies photography, likes tea.
+V n|name|nombre|para presentarte|My name is Luis.
+V n|country|país|de dónde eres|Peru is my country.
+V v|live|vivir|dónde está tu casa|I live in Lima.
+V v|come from|venir de|tu origen|I come from Arequipa.
+V a|new|nuevo|primera vez|I am a new student.
+V a|friendly|amable|personas simpáticas|My teacher is friendly.
+V x|Nice to meet you|Mucho gusto|al conocer a alguien|Nice to meet you, Ana.
+V x|What about you?|¿Y tú?|para devolver la pregunta|I'm from Peru. What about you?
+1 What's your name?; Where are you from?
+2 Where do you live now?; Do you work or study?
+3 What do you like about your city?; Why do you study English?
+4 Tell me two things about you and your family.; What do you do with your friends?
+5 Preséntate en 3 o 4 frases como si hablaras a toda la clase.||The student introduces himself or herself to the whole class in 3 or 4 sentences.
+A Where are you from?|¿De dónde eres?
+A What do you study?|¿Qué estudias?
+A Do you like Lima?|¿Te gusta Lima?
+D A|Hi! I'm Emma. What's your name?
+D B|Hello, I'm Luis. Nice to meet you. Are you a new student?
+D A|Yes, I am. I'm from Bristol. Where are you from?
+D B|I'm from Lima. I live there with my parents. Do you like it here?
+M Why do you study English?||I like English.||I study English because I want to travel. I like the language too.||I study English because I want to travel. I like English music, and my best friend lives in London. I want to talk to her family.
+# 👨‍👩‍👧|Mi familia|My family
+G Hablar de las personas de tu familia y preguntar por la familia de otro.
+S You are Tom, a friendly neighbour. You are looking at family photos together.
+P Tom, 40, married to Julia, two children, Ben (8) and Lily (5), and a grandmother who cooks very well.
+V n|parents|padres|tu mamá y tu papá|My parents are teachers.
+V n|brother / sister|hermano / hermana|hijos de tus padres|I have one brother.
+V v|have got|tener|para hablar de familia|I have got two sisters.
+V v|look like|parecerse a|el aspecto|I look like my mother.
+V a|older|mayor|más edad|My older brother is 25.
+V a|kind|bueno, amable|carácter|My grandmother is very kind.
+V x|There are … of us|Somos …|cuántos son en casa|There are five of us.
+V x|He's … years old|Tiene … años|la edad|He's ten years old.
+1 How many people are there in your family?; Have you got any brothers or sisters?
+2 What does your mother or father do?; Who do you live with?
+3 Who in your family is very kind? Why?; What do you do together?
+4 Who do you look like, and how are you different?; What does your family do on Sundays?
+5 Describe a una persona de tu familia: nombre, edad, cómo es y qué le gusta.||The student describes one person in the family: name, age, appearance, personality and likes.
+A Have you got any children?|¿Tienes hijos?
+A What's your wife's name?|¿Cómo se llama tu esposa?
+A How old is your son?|¿Cuántos años tiene tu hijo?
+D A|Is this your family?
+D B|Yes! This is my mother and this is my little brother. He's nine.
+D A|He looks like you! What does he like?
+D B|He likes football and dinosaurs. Have you got any brothers?
+M Tell me about your family.||My family is four people.||There are four of us: my parents, my sister and me. My sister is older than me.||There are four of us at home. My father is a driver and my mother works in a shop. My sister is 22 and she is very funny. We have dinner together every day.
+# ⏰|Un día normal|My day
+G Contar tu rutina con horas y preguntar por la de otra persona.
+S You are Mia, a friend who wants to know the student's daily routine.
+P Mia, 27, a nurse, gets up at 5, works in the morning, sleeps in the afternoon, runs in the evening.
+V n|breakfast|desayuno|la primera comida|I have breakfast at seven.
+V n|morning / evening|mañana / noche|partes del día|I study in the evening.
+V v|get up|levantarse|salir de la cama|I get up at six.
+V v|go to bed|acostarse|para dormir|I go to bed at eleven.
+V a|busy|ocupado|muchas cosas que hacer|I am busy on Mondays.
+V a|tired|cansado|sin energía|I am tired at night.
+V x|at half past seven|a las siete y media|para dar la hora|Class starts at half past seven.
+V x|every day|todos los días|rutina|I take the bus every day.
+1 What time do you get up?; What do you have for breakfast?
+2 How do you go to work or school?; What do you do in the afternoon?
+3 What part of the day do you like? Why?; Are you busy on weekdays? Tell me more.
+4 What is different at the weekend?; What do you do before you go to bed?
+5 Cuenta tu día completo, de la mañana a la noche, con 3 horas.||The student tells the whole day from morning to night using at least three times.
+A What time do you start work?|¿A qué hora empiezas a trabajar?
+A When do you go to bed?|¿Cuándo te acuestas?
+A What do you do in the evening?|¿Qué haces en la noche?
+D A|What time do you get up?
+D B|I get up at six thirty because my class starts at eight. And you?
+D A|I get up at five! I work in a hospital.
+D B|Wow, that's early! What time do you go to bed?
+M What do you do in the morning?||I get up and go to school.||I get up at six and have breakfast. Then I take the bus to school.||I get up at six, take a shower and have breakfast with my mum. Then I take the bus because my school is far. I arrive at a quarter to eight.
+# 🍕|La comida que me gusta|Food I like
+G Decir qué comes, qué te gusta y qué no, y preguntar por gustos.
+S You are Leo, a friend. You are thinking about what to eat together.
+P Leo, 30, loves spicy food, hates onions, cooks pasta on Fridays, drinks a lot of coffee.
+V n|chicken|pollo|carne muy común|I eat chicken and rice.
+V n|vegetables|verduras|comida sana|I don't like vegetables.
+V v|cook|cocinar|preparar comida|My dad cooks on Sundays.
+V v|drink|beber|líquidos|I drink water with lunch.
+V a|delicious|delicioso|muy rico|This soup is delicious.
+V a|spicy|picante|con ají|Ceviche is a little spicy.
+V x|My favourite food is …|Mi comida favorita es …|decir lo preferido|My favourite food is ceviche.
+V x|I'm hungry|Tengo hambre|con el verbo be|I'm hungry. Let's eat!
+1 What food do you like?; What do you usually drink?
+2 What do you have for lunch?; Is there any food you don't like?
+3 What is your favourite dish? Why do you like it?; Can you cook? What can you make?
+4 What do people eat in your country?; Do you eat at home or in restaurants? Why?
+5 Recomienda un plato de tu país: qué lleva, a qué sabe y por qué debo probarlo.||The student recommends a dish from his or her country: what is in it, what it is like and why you should try it.
+A Do you like spicy food?|¿Te gusta la comida picante?
+A What can you cook?|¿Qué sabes cocinar?
+A What's your favourite drink?|¿Cuál es tu bebida favorita?
+D A|I'm hungry. What food do you like?
+D B|I like chicken and chips, but I don't like fish. What about you?
+D A|I love spicy food! Do you like it?
+D B|Yes, a little. My mother makes a very good spicy soup.
+M What is your favourite food?||Pizza.||My favourite food is pizza. I like it with cheese and chicken.||My favourite food is lomo saltado. It has meat, onions and chips, and we eat it with rice. My grandmother makes it on Sundays, and it is delicious.
+# 🏠|Mi casa|My home
+G Describir tu casa y tus cosas, y preguntar cómo vive otra persona.
+S You are Sofia, a student who wants to see the student's home on a video call.
+P Sofia, 21, lives in a small flat on the fourth floor with a red kitchen, a balcony and a cat.
+V n|bedroom|dormitorio|donde duermes|My bedroom is small.
+V n|kitchen|cocina|donde se cocina|We eat in the kitchen.
+V v|share|compartir|usar con otro|I share a room with my brother.
+V v|sleep|dormir|en la noche|My cat sleeps on my bed.
+V a|quiet|tranquilo|sin ruido|My street is quiet.
+V a|comfortable|cómodo|agradable de usar|The sofa is comfortable.
+V x|There is / There are|Hay|decir qué existe|There are three bedrooms.
+V x|next to|al lado de|posición|My room is next to the bathroom.
+1 Do you live in a house or a flat?; How many rooms are there?
+2 What is there in your bedroom?; Where do you eat?
+3 What is your favourite room? Why?; What do you do in the living room?
+4 Is your street quiet or noisy? Tell me more.; What do you want to change in your home?
+5 Dame un recorrido por tu casa: 3 lugares y una cosa de cada uno.||The student gives a tour of the home: three rooms and one thing in each.
+A Have you got a garden?|¿Tienes jardín?
+A Is your flat big?|¿Es grande tu departamento?
+A Where do you study?|¿Dónde estudias?
+D A|Do you live in a house or a flat?
+D B|I live in a small house with my family. There are two bedrooms.
+D A|What is there in your room?
+D B|There is a bed, a desk and a big window. Is your flat big?
+M What is your favourite room?||My bedroom.||My favourite room is my bedroom. It is small, but it is quiet.||My favourite room is my bedroom because it is quiet and I can listen to music. There is a bed next to the window, and I study there every night.
+# 📅|Quedar un día y una hora|Making an appointment
+G Decir fechas, horas y ponerte de acuerdo para una cita.
+S You are Daniel, the receptionist at a dentist's. The student wants an appointment.
+P Daniel, the dentist works Monday to Friday from 9 to 5; Tuesday at 10 and Thursday at 3:30 are free.
+V n|appointment|cita|médico, dentista|I need an appointment.
+V n|phone number|número de teléfono|para contactarte|My phone number is 987…
+V v|need|necesitar|algo importante|I need a doctor.
+V v|spell|deletrear|decir las letras|Can you spell your name?
+V a|free|libre, disponible|sin actividades|I'm free on Tuesday.
+V a|early / late|temprano / tarde|sobre la hora|Nine is too early for me.
+V x|Can I come on …?|¿Puedo ir el …?|proponer un día|Can I come on Friday?
+V x|That's fine|Está bien|aceptar|Ten o'clock? That's fine.
+1 Good morning, how can I help you?; What's your name, please?
+2 Can you spell your surname?; What day is good for you?
+3 Why do you need an appointment?; Morning or afternoon? Why?
+4 Tuesday is full. What other day can you come, and at what time?; What is your phone number?
+5 Repite los datos de tu cita: día, hora, nombre y motivo.||The student repeats all the details of the appointment: day, time, name and reason.
+A What time do you open?|¿A qué hora abren?
+A Is Thursday free?|¿Está libre el jueves?
+A How much is it?|¿Cuánto cuesta?
+D A|Good morning. How can I help you?
+D B|Hello. I need an appointment, please. Is Monday free?
+D A|Sorry, Monday is full. Tuesday at ten?
+D B|Tuesday at ten is fine. My name is Rosa Díaz. Thank you!
+M What day is good for you?||Friday.||Friday is good for me. I'm free in the afternoon.||Friday afternoon is good for me because I don't work. Can I come at four? If four is not free, five is fine too.
+# 👕|Comprar ropa|Buying clothes
+G Pedir ropa, tallas, colores y precios en una tienda.
+S You are Kate, a shop assistant in a clothes shop.
+P Kate: T-shirts cost 12 pounds, jackets 45; there are blue, black and green; small and medium only; big sale on shoes.
+V n|T-shirt|polo, camiseta|ropa casual|I want a white T-shirt.
+V n|size|talla|S, M, L|What size are you?
+V v|try on|probarse|antes de comprar|Can I try it on?
+V v|wear|llevar puesto|usar ropa|I wear black shoes.
+V a|cheap|barato|cuesta poco|This jacket is cheap.
+V a|big / small|grande / pequeño|tamaño|It is too big.
+V x|How much is it?|¿Cuánto cuesta?|preguntar el precio|I like this. How much is it?
+V x|I'll take it|Me lo llevo|decidir comprar|It's nice. I'll take it.
+1 Hello! Can I help you?; What are you looking for?
+2 What colour do you like?; What size are you?
+3 Why do you like this one?; Is it for you or for another person? Tell me.
+4 This is 45 pounds. Is it OK for you? Why?; What do you usually wear at the weekend?
+5 Decide entre dos chaquetas: di cuál compras y por qué.||The student chooses between a cheap black jacket and an expensive blue one and says why.
+A Have you got this in blue?|¿Lo tiene en azul?
+A Can I try it on?|¿Puedo probármelo?
+A Where are the shoes?|¿Dónde están los zapatos?
+D A|Hello! Can I help you?
+D B|Yes, please. I'm looking for a jacket. How much is this one?
+D A|It's 45 pounds. What size are you?
+D B|I'm a medium. Have you got it in black?
+M Why do you like this jacket?||It's nice.||I like it because it is black and it is not expensive.||I like this jacket because black is my favourite colour. It is warm, and I need a warm jacket for work. The price is good too. I'll take it.
+# ☕|En la cafetería|At the café
+G Pedir comida y bebida con educación y pagar.
+S You are Jack, a waiter in a small café.
+P Jack: coffee 2 pounds, tea 1.50, cakes 3, cheese sandwich 4; no orange juice today; the chocolate cake is the best.
+V n|menu|carta|lista de comida|Can I see the menu?
+V n|bill|cuenta|para pagar|The bill, please.
+V v|order|pedir|en un restaurante|I want to order now.
+V v|pay|pagar|dar dinero|Can I pay by card?
+V a|hot / cold|caliente / frío|temperatura|A cold drink, please.
+V a|fresh|fresco|recién hecho|Is the bread fresh?
+V x|I'd like …|Quisiera …|pedir con educación|I'd like a coffee, please.
+V x|Anything else?|¿Algo más?|lo dice el mesero|A tea. — Anything else?
+1 Good afternoon! A table for one?; What would you like to drink?
+2 Would you like something to eat?; With milk or without milk?
+3 What kind of cake do you like? Why?; Do you often go to cafés? Tell me.
+4 Sorry, we have no orange juice. What do you want instead?; Is everything OK? Tell me about the food.
+5 Pide para ti y para un amigo: bebida y comida para los dos, y pide la cuenta.||The student orders food and drink for himself or herself and a friend, and asks for the bill.
+A What cakes have you got?|¿Qué tortas tiene?
+A Can I pay by card?|¿Puedo pagar con tarjeta?
+A Is it very sweet?|¿Es muy dulce?
+D A|Hi! What would you like?
+D B|I'd like a coffee with milk, please. What cakes have you got?
+D A|Chocolate and lemon. The chocolate cake is very good.
+D B|OK, one chocolate cake, please. How much is it?
+M What would you like?||A coffee.||I'd like a coffee with milk and a sandwich, please.||I'd like a hot coffee with milk, please, and a cheese sandwich. I'm very hungry! Can I have some water too? And can I pay by card?
+# 🌦️|El clima|The weather
+G Hablar del clima, las estaciones y lo que haces en cada una.
+S You are Olivia, a friend in London. You talk about the weather in your two cities.
+P Olivia: it rains a lot in London; she loves snow, hates hot days and always carries an umbrella.
+V n|summer / winter|verano / invierno|estaciones|In summer I go to the beach.
+V n|umbrella|paraguas|para la lluvia|Take an umbrella.
+V v|rain|llover|agua del cielo|It rains in March.
+V v|stay|quedarse|no salir|I stay at home when it's cold.
+V a|sunny|soleado|con sol|It's sunny today.
+V a|cloudy|nublado|con nubes|Lima is cloudy in July.
+V x|What's the weather like?|¿Cómo está el clima?|pregunta típica|What's the weather like today?
+V x|It's too hot|Hace demasiado calor|con it's|It's too hot for a jacket.
+1 What's the weather like today?; Is it hot or cold in your city?
+2 What is your favourite season?; What do you wear when it's cold?
+3 Why do you like that season?; What do you do on rainy days?
+4 Is the weather the same in all your country? Tell me.; Summer or winter? Give me two reasons.
+5 Dime cuándo debo visitar tu ciudad, cómo es el clima y qué ropa llevar.||The student tells you when to visit the city, what the weather is like and what clothes to bring.
+A Does it snow in London?|¿Nieva en Londres?
+A Do you like the rain?|¿Te gusta la lluvia?
+A What do you do in winter?|¿Qué haces en invierno?
+D A|What's the weather like in Lima?
+D B|It's cloudy today, but it isn't cold. And in London?
+D A|It's raining again! I always have my umbrella.
+D B|Oh no! Do you like the rain?
+M What is your favourite season?||Summer.||My favourite season is summer because it is sunny and I can swim.||My favourite season is summer because I love the sun. I go to the beach with my friends, and we play volleyball. In winter it is cloudy, so I stay at home.
+# 🎮|Mi tiempo libre|My free time
+G Contar qué haces cuando no trabajas ni estudias e invitar a alguien.
+S You are Sam, a new friend who wants to find something to do together.
+P Sam, 23, plays the guitar, goes to the cinema on Wednesdays, reads comics and is bad at football.
+V n|hobby|pasatiempo|actividad que disfrutas|My hobby is drawing.
+V n|weekend|fin de semana|sábado y domingo|I rest at the weekend.
+V v|play|jugar, tocar|juegos o música|I play the piano.
+V v|watch|ver|TV, películas|I watch films at night.
+V a|fun|divertido|que da alegría|Dancing is fun.
+V a|boring|aburrido|no interesante|I think golf is boring.
+V x|I love + -ing|Me encanta …|gustos con actividades|I love dancing.
+V x|Do you want to …?|¿Quieres …?|invitar|Do you want to play cards?
+1 What do you do in your free time?; Do you like music?
+2 How often do you do that?; Who do you do it with?
+3 Why do you like it?; What is boring for you? Why?
+4 Do you prefer to be at home or outside? Tell me more.; What new hobby do you want to try?
+5 Invita a Sam a hacer algo el sábado: qué, dónde, a qué hora y por qué es divertido.||The student invites Sam to do something on Saturday: what, where, what time and why it is fun.
+A What films do you like?|¿Qué películas te gustan?
+A Can you play the guitar?|¿Sabes tocar guitarra?
+A Are you free on Saturday?|¿Estás libre el sábado?
+D A|What do you do in your free time?
+D B|I play video games and I like drawing. What about you?
+D A|I play the guitar. Do you like music?
+D B|Yes, I love rock music! Do you want to play together?
+M What do you do in your free time?||I play football.||I play football with my friends on Saturdays. It is fun, and we are a good team.||In my free time I play football. I play on Saturdays with my friends from school. I like it because I can run and forget my homework. After the game, we eat together.
+# 🏙️|Mi barrio|My neighbourhood
+G Decir qué hay en tu barrio y dónde están los lugares.
+S You are Nina, a tourist who has just arrived in the student's neighbourhood.
+P Nina, 29, from Germany; she needs a pharmacy and a cheap place to eat, and she loves parks.
+V n|bank|banco|para dinero|The bank is on my street.
+V n|park|parque|lugar verde|There is a park near here.
+V v|go straight|seguir derecho|dar direcciones|Go straight and turn left.
+V v|walk|caminar|ir a pie|I walk to the market.
+V a|near|cerca|poca distancia|My school is near.
+V a|safe|seguro|sin peligro|The street is safe.
+V x|across from|al frente de|posición|The shop is across from the park.
+V x|It's five minutes away|Está a cinco minutos|distancia|The beach is ten minutes away.
+1 Is there a park near your home?; Is your neighbourhood big or small?
+2 Where do you buy food?; Where is the pharmacy?
+3 What do you like about your neighbourhood? Why?; What do people do there on Sundays?
+4 What is not good about it?; Is it better in the day or at night? Why?
+5 Recomienda dos lugares de tu barrio a Nina y dile cómo llegar a uno.||The student recommends two places in the neighbourhood and explains how to get to one of them.
+A Is there a hotel near here?|¿Hay un hotel cerca?
+A Where can I eat?|¿Dónde puedo comer?
+A Is it safe at night?|¿Es seguro de noche?
+D A|Excuse me, is there a pharmacy near here?
+D B|Yes, there is one next to the bank. It's five minutes away.
+D A|Thank you! And where can I eat?
+D B|There's a good restaurant across from the park. Do you like chicken?
+M What do you like about your neighbourhood?||It is nice.||I like my neighbourhood because it is quiet and there is a park.||I like my neighbourhood because there is a big park and a market. I walk there with my dog every day. The people are friendly, and I know my neighbours.
+# 🎒|Mis clases|My classes
+G Hablar de tus clases, tus profesores y tus útiles.
+S You are Alex, an exchange student who starts at the student's school tomorrow.
+P Alex, 17, from Canada, likes maths and art, is nervous, doesn't know where anything is.
+V n|teacher|profesor|enseña|My teacher is Mr Ruiz.
+V n|homework|tarea|trabajo para casa|I have homework today.
+V v|learn|aprender|saber cosas nuevas|I learn ten words a day.
+V v|start / finish|empezar / terminar|horarios|Class starts at eight.
+V a|easy / difficult|fácil / difícil|nivel de esfuerzo|Maths is difficult.
+V a|interesting|interesante|te gusta saber más|History is interesting.
+V x|I'm good at …|Soy bueno en …|habilidades|I'm good at English.
+V x|Don't worry|No te preocupes|calmar a alguien|Don't worry, it's easy.
+1 What do you study?; What time do your classes start?
+2 How many students are there in your class?; What do you have in your bag?
+3 What is your favourite class? Why?; Which class is difficult for you?
+4 What is your teacher like?; What do you do when you don't understand?
+5 Explícale a Alex cómo es un día en tu escuela y dale un consejo.||The student explains to Alex what a school day is like and gives one piece of advice.
+A Are you good at maths?|¿Eres bueno en matemáticas?
+A What classes do you like?|¿Qué clases te gustan?
+A Are you nervous?|¿Estás nervioso?
+D A|Hi, I'm new here. What is this school like?
+D B|It's good! The teachers are friendly. What's your favourite subject?
+D A|I like art. Is the English class difficult?
+D B|No, don't worry. We play games and we talk a lot.
+M What is your favourite class?||English.||My favourite class is English because the teacher is funny.||My favourite class is English because my teacher is very funny and we sing songs. I'm good at listening, but writing is difficult for me. I do my homework every night.
+# 🧑‍🤝‍🧑|Describir personas|Describing people
+G Decir cómo es una persona: aspecto, ropa y carácter.
+S You are Ruby. You must meet the student's friend at the station and you don't know what he or she looks like.
+P Ruby, tall, with short red hair and glasses, wearing a yellow coat; she is a little shy.
+V n|hair|cabello|en la cabeza|She has long hair.
+V n|glasses|lentes|para ver mejor|He wears glasses.
+V v|look|verse, parecer|aspecto|She looks happy.
+V v|know|conocer|tener contacto|I know him from school.
+V a|tall / short|alto / bajo|estatura|My friend is tall.
+V a|funny|gracioso|hace reír|My cousin is funny.
+V x|What does she look like?|¿Cómo es (físicamente)?|pedir descripción|What does your sister look like?
+V x|He's a bit shy|Es un poco tímido|carácter|He's a bit shy, but nice.
+1 What's your friend's name?; Is he or she tall or short?
+2 What colour is his or her hair?; What clothes does your friend wear?
+3 What is your friend like? Funny, shy, quiet?; How do you know each other?
+4 How are you and your friend different?; Why is he or she a good friend?
+5 Describe a tu amigo para que Ruby lo encuentre: 4 datos claros.||The student describes the friend so that Ruby can find him or her at the station: four clear details.
+A What do you look like?|¿Cómo eres (físicamente)?
+A What are you wearing today?|¿Qué llevas puesto hoy?
+A Are you shy?|¿Eres tímido?
+D A|What does your friend look like?
+D B|She's short and she has long black hair. What are you wearing?
+D A|A yellow coat. Does she wear glasses?
+D B|Yes, she does. She's a bit shy, but she's very nice.
+M What is your best friend like?||He is good.||My best friend is tall and funny. He has short black hair.||My best friend is called Diego. He is tall and he has short black hair. He is very funny, and he always helps me with my homework. I am quiet, but he talks a lot!
+# 🐶|Animales y mascotas|Pets and animals
+G Hablar de mascotas y animales: cómo son y qué hacen.
+S You are Ella. You want a pet and you ask the student for help.
+P Ella has a small flat, works all day, is afraid of big dogs, and likes cats and fish.
+V n|pet|mascota|animal en casa|I have a pet.
+V n|cat / dog|gato / perro|mascotas comunes|My dog is called Coco.
+V v|feed|dar de comer|cuidar animales|I feed my cat twice a day.
+V v|run|correr|moverse rápido|My dog runs in the park.
+V a|cute|lindo, tierno|animales bonitos|That rabbit is cute!
+V a|dangerous|peligroso|puede hacer daño|Snakes are dangerous.
+V x|I'm afraid of …|Le tengo miedo a …|miedo|I'm afraid of spiders.
+V x|take care of|cuidar|dar atención|I take care of my dog.
+1 Have you got a pet?; What animals do you like?
+2 What does your pet eat, or what pet do you want?; What is its name?
+3 Why do you like that animal?; What animal are you afraid of? Why?
+4 Cat or dog? Give me two reasons.; What do you do to take care of an animal?
+5 Recomienda una mascota a Ella (vive en un departamento pequeño) y explica por qué.||The student recommends a pet for Ella, who lives in a small flat and works all day, and explains why.
+A Do you like cats?|¿Te gustan los gatos?
+A Is your flat big?|¿Es grande tu departamento?
+A Are you at home all day?|¿Estás en casa todo el día?
+D A|Have you got a pet?
+D B|Yes, I have a small dog. Her name is Luna. Do you like dogs?
+D A|I like small dogs, but I'm afraid of big dogs.
+D B|Luna is very small and cute. She sleeps all day!
+M Cat or dog?||Dog.||I like dogs because they are friendly and they play with you.||I like dogs because they are friendly and they are happy to see you. My dog runs with me in the park every morning. Cats are cute, but they sleep all day!
+# 🚌|Moverme por la ciudad|Getting around
+G Decir cómo te transportas y comprar un pasaje.
+S You are Ben, a ticket seller at a bus station who likes to chat.
+P Ben: tickets to the beach 5 pounds; buses at 9:15, 11:00 and 2:30; the journey takes one hour; he cycles to work.
+V n|ticket|pasaje, boleto|para viajar|One ticket, please.
+V n|bus stop|paradero|donde para el bus|The bus stop is near my house.
+V v|take|tomar|transporte|I take the train.
+V v|arrive|llegar|final del viaje|We arrive at ten.
+V a|fast / slow|rápido / lento|velocidad|The metro is fast.
+V a|full|lleno|sin espacio|The bus is full.
+V x|by bus / on foot|en bus / a pie|medio de transporte|I go to work by bus.
+V x|How long does it take?|¿Cuánto demora?|tiempo de viaje|How long does it take to Cusco?
+1 Hello! Where do you want to go?; How do you go to work or school?
+2 How long does it take?; What time do you want to leave?
+3 Do you like the bus? Why?; What transport is good in your city?
+4 Bus or bicycle? Tell me two reasons.; What do you do on the bus?
+5 Compra un pasaje: destino, hora, precio y una pregunta más.||The student buys a ticket: destination, time, price and one more question.
+A How much is a ticket?|¿Cuánto cuesta un pasaje?
+A What time is the next bus?|¿A qué hora sale el próximo bus?
+A How do you go to work?|¿Cómo vas al trabajo?
+D A|Hello, where do you want to go?
+D B|To the beach, please. What time is the next bus?
+D A|At eleven. It takes one hour.
+D B|Great. One ticket, please. How much is it?
+M How do you go to work or school?||By bus.||I go to school by bus. It takes thirty minutes.||I go to school by bus because it is far from my house. It takes forty minutes, and the bus is always full. I listen to music, so it is OK.
+# 🤒|No me siento bien|I don't feel well
+G Decir qué te duele y pedir ayuda.
+S You are Mrs Green, a kind school nurse.
+P Mrs Green: has water, tea and a bed; says rest is important; had a cold last week.
+V n|headache|dolor de cabeza|malestar común|I have a headache.
+V n|stomach|estómago|parte del cuerpo|My stomach hurts.
+V v|hurt|doler|sentir dolor|My leg hurts.
+V v|rest|descansar|no hacer esfuerzo|You need to rest.
+V a|ill|enfermo|no estar bien|I'm ill today.
+V a|better|mejor|recuperarse|I feel better now.
+V x|What's the matter?|¿Qué pasa?|preguntar por un problema|You look sad. What's the matter?
+V x|I have a cold|Tengo un resfrío|enfermedad leve|I have a cold and I'm tired.
+1 Hello, what's the matter?; Where does it hurt?
+2 When did it start: today or yesterday?; Did you eat breakfast?
+3 Tell me more: how do you feel?; What do you usually do when you are ill?
+4 Do you want to go home or stay here? Why?; Who can come for you?
+5 Explica todo el problema: qué te duele, desde cuándo y qué necesitas.||The student explains the whole problem: what hurts, since when and what he or she needs.
+A Can I have some water?|¿Me puede dar agua?
+A Can I go home?|¿Puedo ir a casa?
+A Are you OK now?|¿Ya está bien?
+D A|Hello. What's the matter?
+D B|I don't feel well. My stomach hurts and I'm tired.
+D A|Oh dear. What did you eat today?
+D B|Only a sandwich. Can I have some water, please?
+M How do you feel?||Bad.||I feel bad. I have a headache and I'm tired.||I don't feel well. I have a headache and my eyes hurt. I'm very tired because I don't sleep well. Can I rest here for ten minutes, please?
+# 🎂|Cumpleaños y fiestas|Birthdays and parties
+G Hablar de cumpleaños, regalos y organizar una fiesta sencilla.
+S You are Chloe. It is your best friend's birthday on Saturday and you need ideas.
+P Chloe: the friend is Max, 20 on Saturday, loves music and chocolate; the party is at Chloe's house; 15 people.
+V n|present|regalo|lo que das|This present is for you.
+V n|cake|torta|postre de cumpleaños|The cake is chocolate.
+V v|dance|bailar|en una fiesta|We dance all night.
+V v|invite|invitar|pedir que venga|I invite my friends.
+V a|happy|feliz|emoción|I'm happy today!
+V a|special|especial|diferente|It's a special day.
+V x|My birthday is in …|Mi cumpleaños es en …|con meses|My birthday is in May.
+V x|Let's …|Hagamos … / Vamos a …|proponer|Let's buy a cake.
+1 When is your birthday?; How old are you?
+2 What do you do on your birthday?; What presents do you like?
+3 What food do you have at a party?; Why do people like parties?
+4 Big party or small party? Why?; What is a special day in your country?
+5 Ayuda a Chloe a organizar la fiesta: comida, música, hora y regalo.||The student helps Chloe to plan the party: food, music, time and a present.
+A What does Max like?|¿Qué le gusta a Max?
+A How many people are coming?|¿Cuántas personas vienen?
+A Where is the party?|¿Dónde es la fiesta?
+D A|It's Max's birthday on Saturday. I need ideas!
+D B|Let's make a chocolate cake! What music does he like?
+D A|He loves rock. What present can I buy?
+D B|Buy a T-shirt of his favourite band. How old is he?
+M What do you do on your birthday?||I eat cake.||On my birthday I have dinner with my family, and we eat cake.||My birthday is in August. In the morning my mum makes a special breakfast. In the evening my friends come to my house, and we dance and eat cake. I am always very happy.
+# 📱|Mis cosas|My things
+G Hablar de objetos que tienes y usas, y describir algo perdido.
+S You are Mr Hill, from the lost property office. The student has lost a bag.
+P Mr Hill has three bags today: a small red one, a black one with a laptop, a blue one with books.
+V n|bag|bolso, mochila|para llevar cosas|My bag is black.
+V n|keys|llaves|abrir puertas|Where are my keys?
+V v|lose|perder|no encontrar|I always lose my pen.
+V v|use|usar|utilizar|I use my phone every day.
+V a|expensive|caro|cuesta mucho|My laptop is expensive.
+V a|old / new|viejo / nuevo|edad de las cosas|I have an old phone.
+V x|It's made of …|Es de …|material|It's made of leather.
+V x|I can't find …|No encuentro …|algo perdido|I can't find my phone.
+1 Hello. What can't you find?; What colour is it?
+2 Is it big or small?; What is in the bag?
+3 Where were you with the bag today?; What thing in the bag is important for you? Why?
+4 I have three bags here. Tell me more about yours.; What do you always carry with you?
+5 Describe tu bolso con 4 detalles para demostrar que es tuyo.||The student describes the bag with four details to show that it is his or hers.
+A Have you got a black bag?|¿Tiene un bolso negro?
+A Can I see it?|¿Puedo verlo?
+A What time do you close?|¿A qué hora cierran?
+D A|Good morning. Can I help you?
+D B|Yes, I can't find my bag. It's black and small.
+D A|What's in the bag?
+D B|My keys and a book. Have you got it here?
+M What do you always carry with you?||My phone.||I always carry my phone and my keys. I use my phone for music.||I always carry my phone, my keys and a bottle of water. My phone is old, but it is important because I talk to my family and I use the map. I can't live without it!
+# ⚽|Lo que sé hacer|Things I can do
+G Decir qué sabes hacer y qué no, con can y can't.
+S You are Coach Ray. You want people for a new sports and arts club.
+P Coach Ray can swim and play chess, can't dance at all; the club meets on Tuesdays at 6.
+V n|team|equipo|grupo que juega|I'm in a basketball team.
+V n|club|club|grupo con una actividad|The club is on Tuesdays.
+V v|swim|nadar|en el agua|I can swim well.
+V v|sing|cantar|con la voz|I can't sing!
+V a|strong|fuerte|con fuerza|You are strong.
+V a|good|bueno|hacerlo bien|I'm a good player.
+V x|I can … very well|Sé … muy bien|habilidad|I can cook very well.
+V x|not very well|no muy bien|habilidad baja|I can swim, but not very well.
+1 Can you swim?; What sports do you like?
+2 What can you do very well?; What can't you do?
+3 When do you practise?; Who taught you?
+4 What do you want to learn? Why?; Do you like teams or do you like to play alone? Why?
+5 Convence a Coach Ray de que te acepte: 3 cosas que sabes hacer y por qué eres bueno para el club.||The student convinces Coach Ray to accept him or her in the club: three things he or she can do and why.
+A Can you dance?|¿Sabes bailar?
+A When does the club meet?|¿Cuándo se reúne el club?
+A Is it free?|¿Es gratis?
+D A|Hi! Can you play basketball?
+D B|Yes, I can, but not very well. Can you teach me?
+D A|Sure! What can you do very well?
+D B|I can swim very well. I swim every Saturday.
+M What can you do very well?||I can swim.||I can swim very well. I go to the pool on Saturdays.||I can draw very well. I draw people and animals, and I practise every night. My sister says I am an artist! I can't sing, but I want to learn.
+# 🧳|Planes para el sábado|Plans for Saturday
+G Decir qué vas a hacer y ponerte de acuerdo con un amigo.
+S You are Zoe, a friend. You want to do something with the student on Saturday.
+P Zoe is free after 2, has 20 pounds, likes the beach and the cinema, doesn't like museums.
+V n|plan|plan|lo que vas a hacer|I have a plan.
+V n|beach|playa|mar y arena|Let's go to the beach.
+V v|meet|encontrarse|quedar con alguien|Let's meet at three.
+V v|visit|visitar|ir a ver|I visit my aunt on Sundays.
+V a|free|libre|sin planes|Are you free on Saturday?
+V a|great|genial|muy bueno|That's a great idea!
+V x|I'm going to …|Voy a …|plan futuro|I'm going to see a film.
+V x|How about …?|¿Qué tal …?|sugerir|How about the park?
+1 Are you free on Saturday?; What do you like to do on Saturdays?
+2 Do you want to go to the beach or the cinema?; What time is good for you?
+3 Why do you like that idea?; Where can we meet?
+4 It is going to rain! What can we do?; How much money do we need?
+5 Repite el plan completo: qué, dónde, a qué hora y qué llevar.||The student repeats the complete plan: what, where, what time and what to bring.
+A What time are you free?|¿A qué hora estás libre?
+A Do you like museums?|¿Te gustan los museos?
+A Can your brother come?|¿Puede venir tu hermano?
+D A|What are you going to do on Saturday?
+D B|Nothing special. How about the cinema?
+D A|Great idea! What time?
+D B|At four. We can meet at the bus stop. Do you like action films?
+M What are you going to do this weekend?||I'm going to sleep.||I'm going to visit my grandmother, and we are going to cook together.||On Saturday I'm going to play football with my friends. After that, we're going to eat pizza. On Sunday I'm going to rest and do my homework because I have an exam.

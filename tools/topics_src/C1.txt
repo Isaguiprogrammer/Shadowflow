@@ -1,0 +1,500 @@
+# 🔐|Privacidad o seguridad|Privacy versus security
+G Sostener una tesis sobre vigilancia y derechos, anticipando objeciones.
+S You are Helena, a city official who wants to install facial recognition cameras in the metro.
+P Helena: thefts rose 60%, the system identified a missing child in a test, it also stopped an innocent man for four hours.
+V n|surveillance|vigilancia|control de personas|Mass surveillance worries me.
+V n|safeguard|salvaguarda|protección legal|We need legal safeguards.
+V v|infringe on|vulnerar|derechos|It infringes on our privacy.
+V v|justify|justificar|dar razones|Does the end justify the means?
+V a|intrusive|invasivo|entra en tu vida|The system is intrusive.
+V a|accountable|que rinde cuentas|responsabilidad|Who is accountable for mistakes?
+V x|a slippery slope|una pendiente resbaladiza|un paso lleva a otro peor|It could be a slippery slope.
+V x|by the same token|por la misma razón|argumento paralelo|By the same token, we could read every letter.
+1 How careful are you with your personal data?; Do you feel watched in your daily life?
+2 What information about you would you never want to be public?; Have you ever accepted conditions without reading them? Why do we do that?
+3 To what extent should a state be allowed to watch its citizens?; Is "I have nothing to hide" a good argument?
+4 How would your view change if a crime had affected your family?; Contrast surveillance by governments with surveillance by companies.
+5 Dictamina si las cámaras se instalan: fija condiciones, límites y quién responde por los errores.||The student rules on whether the cameras are installed, setting conditions, limits and who answers for mistakes.
+A How did the innocent man react?|¿Cómo reaccionó el hombre inocente?
+A Who has access to the images?|¿Quién tiene acceso a las imágenes?
+A What would make you withdraw the plan?|¿Qué la haría retirar el plan?
+D A|If you've done nothing wrong, why worry about cameras?
+D B|Because rules change. What's perfectly legal today might be held against you tomorrow, and by then the system is already in place.
+D A|But we found a missing child in two hours.
+D B|And I'm glad you did. My concern isn't that particular use, but what comes after it. Who decides when to switch it off?
+M Is "I have nothing to hide" a good argument?||No, because privacy is important for everybody.||I don't find it convincing. We all have things we prefer to keep private, such as our health or our salary, and that doesn't mean we've done anything wrong.||I find it deeply flawed, tempting though it sounds. For one thing, it confuses secrecy with privacy: I close the bathroom door, not because I'm committing a crime, but because dignity requires it. For another, it assumes that those watching will always be fair, which history hardly supports. Admittedly, there are cases where some intrusion is justified, a kidnapping, say. But the burden of proof should lie with those who want to look, not with those who would rather not be seen.
+# 📊|Desigualdad|Inequality
+G Analizar causas de la desigualdad y evaluar soluciones con matices.
+S You are Professor Adeyemi, an economist preparing a debate, who plays devil's advocate.
+P Professor Adeyemi grew up in a slum, won a scholarship, is tired of being used as proof that "anyone can make it".
+V n|upward mobility|movilidad social ascendente|mejorar de clase|Upward mobility has stalled.
+V n|privilege|privilegio|ventaja no ganada|Privilege is often invisible.
+V v|bridge the gap|cerrar la brecha|reducir diferencias|Education can bridge the gap.
+V v|perpetuate|perpetuar|hacer que siga|The system perpetuates poverty.
+V a|disadvantaged|desfavorecido|con menos oportunidades|They come from disadvantaged areas.
+V a|entrenched|arraigado|difícil de cambiar|Inequality is deeply entrenched.
+V x|a level playing field|igualdad de condiciones|competencia justa|There's no level playing field.
+V x|That's not to say that …|Eso no quiere decir que …|matizar|That's not to say that effort doesn't matter.
+1 How visible is inequality where you live?; When did you first become aware of it?
+2 What advantages did you have that others didn't?; How do neighbourhoods differ within your city?
+3 Is inequality inevitable in a free society?; Does charity solve the problem or hide it?
+4 To what extent is success the result of effort?; How would you answer someone who says taxing the rich drives them away?
+5 Tienes un presupuesto y una sola política: ¿cuál reduciría más la desigualdad en 10 años? Defiéndela.||With one budget and a single policy, the student decides which would reduce inequality most in ten years and defends it against objections.
+A Why are you tired of being an example?|¿Por qué está cansado de ser un ejemplo?
+A Which policy has actually worked?|¿Qué política ha funcionado de verdad?
+A What would you ask a billionaire?|¿Qué le preguntaría a un multimillonario?
+D A|I made it out of a slum. Doesn't that prove anyone can?
+D B|With respect, it proves that you could. For every person like you, how many equally talented children never got that scholarship?
+D A|So effort doesn't count?
+D B|It does, but effort without opportunity rarely gets you far. What would've happened if your teacher hadn't noticed you?
+M To what extent is success the result of effort?||Success is about effort, but also luck.||Effort is necessary, but it isn't enough. People who are born in rich families have better schools and contacts, so the same effort gives different results.||I'd call effort a necessary but far from sufficient condition. Two students may work equally hard, yet one of them has a quiet room and a father who knows somebody in the right company. That's not to say that effort is pointless; it's often the only thing we control. What troubles me is how the idea of merit is used: if success is entirely deserved, then so is failure, and that conveniently frees us from having to change anything.
+# 🎯|Qué nos motiva|What drives us
+G Explicar comportamientos humanos con conceptos, ejemplos y contraejemplos.
+S You are Dr Mercer, a psychologist doing research on why people abandon their goals.
+P Dr Mercer gave up piano three times, pays people to exercise in her experiments, found that when payments stop they exercise less than before.
+V n|incentive|incentivo|razón externa para actuar|Money is a weak incentive.
+V n|willpower|fuerza de voluntad|control propio|Willpower runs out.
+V v|undermine|socavar|debilitar poco a poco|Rewards can undermine motivation.
+V v|strive for|esforzarse por|perseguir algo|We strive for approval.
+V a|intrinsic|intrínseco|que nace de dentro|Curiosity is an intrinsic motive.
+V a|short-lived|efímero|dura poco|The effect was short-lived.
+V x|contrary to popular belief|contra lo que se cree|corregir una idea|Contrary to popular belief, praise can harm.
+V x|a means to an end|un medio para un fin|no el objetivo|For him, work is a means to an end.
+1 What gets you out of bed in the morning?; What have you done recently just for pleasure?
+2 Tell me about a goal you abandoned. What went on?; Do you work better with pressure or without it?
+3 Can paying people for something they enjoy destroy their motivation?; Is discipline overrated?
+4 How does motivation differ from obsession?; If motivation can be engineered, is it still ours?
+5 Diseña un plan para que una persona sin ganas termine un curso, explicando qué principio usa cada paso.||The student designs a plan so that an unmotivated person finishes a course, explaining the principle behind each step.
+A Why did you give up the piano?|¿Por qué dejó el piano?
+A Did the results surprise you?|¿Le sorprendieron los resultados?
+A How would you motivate your own children?|¿Cómo motivaría a sus propios hijos?
+D A|I paid people to go to the gym, and when I stopped, they went less than before.
+D B|That's fascinating. It's as though the money had replaced whatever reason they had at the start.
+D A|Exactly. Have you ever experienced something like that?
+D B|With reading, yes. I loved it until my school gave points for each book. Do you think the damage can be undone?
+M Can rewards destroy motivation?||Yes, because then you only want the money.||They can. If you get a prize for something you already enjoy, you may start to do it only for the prize, and when it disappears, you lose interest.||Contrary to popular belief, yes. When you attach a reward to something people already enjoy, you quietly change its meaning: it's no longer a pleasure, but a job. I experienced this myself; I used to draw every day until I started selling my drawings, and within a year I'd stopped altogether. That said, rewards aren't harmful across the board. For dull tasks nobody would do for love, they work perfectly well. The trick is not to pay for what was already free.
+# 🏭|Un mundo sin trabajo|A world without work
+G Especular sobre el futuro con hipótesis complejas y defender una visión.
+S You are Kenji, a novelist writing about the year 2070, when machines do almost everything.
+P Kenji's father died a month after retiring; Kenji works seven days a week; in his novel people pay to have a job.
+V n|purpose|propósito|razón de vivir|Work gives people a sense of purpose.
+V n|universal basic income|renta básica universal|dinero para todos|Universal basic income divides experts.
+V v|render obsolete|volver obsoleto|dejar sin uso|AI may render some jobs obsolete.
+V v|redefine|redefinir|cambiar el significado|We'd have to redefine success.
+V a|far-fetched|descabellado|poco creíble|It sounds far-fetched.
+V a|fulfilling|que da plenitud|satisface|Raising children is fulfilling.
+V x|Were that to happen, …|Si eso llegara a ocurrir, …|hipótesis formal|Were that to happen, cities would change.
+V x|to all intents and purposes|a todos los efectos|en la práctica|To all intents and purposes, he never retired.
+1 What would you do if you never had to work again?; How much of your identity comes from what you do?
+2 Do you know someone who fell apart after retiring?; Which parts of your work would you miss?
+3 Would people be happier in a world without jobs?; Should everyone receive an income, whether or not they work?
+4 Who would hold the power in such a world?; Could idleness be a virtue rather than a vice?
+5 Inventa con Kenji el final de la novela: cómo organiza esa sociedad el sentido de la vida, y qué precio paga.||The student invents the ending of the novel: how that society gives meaning to life and at what cost.
+A Why do your characters pay to work?|¿Por qué tus personajes pagan por trabajar?
+A Did your father inspire the book?|¿Tu padre inspiró el libro?
+A Would you live in 2070?|¿Vivirías en 2070?
+D A|In my novel, people pay to have a boring office job.
+D B|That's brilliant, and oddly believable. I suppose they aren't paying for the job, but for somewhere to be needed.
+D A|Precisely. Would you pay?
+D B|After three months of holidays, probably. During the pandemic, I noticed how much I missed complaining about Mondays. Do your characters ever rebel?
+M Would people be happier without jobs?||At first yes, but later they would be bored.||I think some people would, because they'd have time for their families and hobbies. But many others would lose their routine and feel useless.||In the short term, almost certainly; in the long run, I have my doubts. Work provides far more than money: it gives us structure, company and the feeling of being useful to somebody. My grandfather aged ten years in the six months after he retired. Then again, that may say less about work than about how little we're taught to live without it. Were jobs to disappear, we'd have to redefine what we admire in people, and I suspect that would be harder than building the machines.
+# 🔤|Lengua y pensamiento|Language and thought
+G Discutir ideas abstractas con ejemplos propios de dos idiomas.
+S You are Dr Silva, a linguist fascinated by bilingual people. You study whether language shapes thought.
+P Dr Silva speaks five languages, cries only in Portuguese, bargains in Arabic; one of the languages she studied has only two speakers left.
+V n|nuance|matiz|diferencia sutil|The nuance gets lost.
+V n|mother tongue|lengua materna|primer idioma|Spanish is my mother tongue.
+V v|shape|moldear|dar forma|Language shapes how we see time.
+V v|convey|transmitir|una idea o emoción|That word conveys sadness.
+V a|untranslatable|intraducible|sin equivalente|Some jokes are untranslatable.
+V a|subtle|sutil|difícil de notar|There's a subtle difference.
+V x|for want of a better word|a falta de una palabra mejor|buscar precisión|It feels, for want of a better word, cold.
+V x|lost in translation|perdido en la traducción|significado que no pasa|The humour was lost in translation.
+1 In which language do you count, dream or swear?; Is there a word in Spanish you can't translate?
+2 Do you feel like a different person when you speak English?; When has a misunderstanding caused you trouble?
+3 Does the language we speak limit what we can think?; What is lost when a language dies?
+4 Would the world be better off with a single language?; Is polite language a form of honesty or of hypocrisy?
+5 Explica a un extranjero una palabra o expresión de tu cultura que no se pueda traducir, y qué revela de tu gente.||The student explains to a foreigner one untranslatable word or expression from his or her culture, and what it reveals about its people.
+A Why do you only cry in Portuguese?|¿Por qué solo lloras en portugués?
+A What happened to those two speakers?|¿Qué pasó con esos dos hablantes?
+A Does a new language change you?|¿Un idioma nuevo te cambia?
+D A|Do you feel different when you speak English?
+D B|Definitely. I'm more direct, partly because I lack the tools to be subtle. In Spanish I can wrap a "no" in twenty words.
+D A|That's interesting. So is it the language, or your level?
+D B|Perhaps a bit of both. When you learned Arabic, did you become a different person, or simply a slower one?
+M Does the language we speak limit what we can think?||I don't think so, but it influences.||It influences us, but it doesn't limit us completely. If we don't have a word for something, we can explain it with other words.||I'd say it nudges us rather than limits us. We can clearly have thoughts we lack words for; anyone who's ever stared at the ceiling searching for the right expression knows that. Nevertheless, having a word makes a thought easier to hold. In Peru we say "huachafo", which is something between tacky and pretentious, and once you know it, you start seeing it everywhere. So language is less a prison than a pair of glasses: it doesn't create the landscape, but it does decide what comes into focus.
+# 🌡️|Quién paga el cambio climático|Who pays for climate change
+G Debatir justicia y responsabilidad con estructura y contraargumentos.
+S You are Minister Okonkwo, from a poor country that has just found oil. Rich countries ask you to leave it in the ground.
+P The minister: 40% of her people have no electricity, the oil could pay for hospitals, last year floods killed 200 people.
+V n|carbon footprint|huella de carbono|emisiones propias|Flying increases your carbon footprint.
+V n|accountability|rendición de cuentas|asumir responsabilidad|There's no accountability.
+V v|curb|frenar|limitar algo malo|We must curb emissions.
+V v|compensate|compensar|pagar un daño|Rich countries should compensate them.
+V a|unprecedented|sin precedentes|nunca visto|The floods were unprecedented.
+V a|short-sighted|corto de miras|no piensa en el futuro|It's a short-sighted decision.
+V x|have it both ways|querer las dos cosas a la vez|incoherencia|You can't have it both ways.
+V x|the lesser of two evils|el mal menor|elegir entre dos males|It may be the lesser of two evils.
+1 How has the climate changed where you live?; Do you ever feel guilty about how you live?
+2 What have you given up for the environment, if anything?; What would you refuse to give up?
+3 Should countries that polluted first pay for the rest?; Do individual actions distract us from the real culprits?
+4 Is it hypocritical to ask poor countries not to use their oil?; Would you accept a lower standard of living to protect people who aren't born yet?
+5 Asesora a la ministra: ¿extraer el petróleo o no? Propón un trato que las dos partes puedan firmar.||The student advises the minister: extract the oil or not? He or she proposes a deal that both sides could sign.
+A What would the money be used for?|¿En qué se usaría el dinero?
+A What have rich countries offered you?|¿Qué le han ofrecido los países ricos?
+A How do your people feel about it?|¿Qué siente su gente al respecto?
+D A|They burned oil for a century, and now they ask us to be the heroes.
+D B|I can see why that feels outrageous. Still, wouldn't your country be among the first to suffer the consequences?
+D A|It already is. But children are studying by candlelight tonight.
+D B|Then perhaps the question isn't whether you extract it, but who pays you not to. Has anybody put a serious figure on the table?
+M Should the countries that polluted first pay for the rest?||Yes, because it's their fault.||I believe so, because they became rich thanks to that pollution. However, today some developing countries also pollute a lot, so everybody has to contribute.||On balance, yes, although I'd phrase it as paying a debt rather than doing a favour. Those countries built their wealth on emissions whose effects are felt mainly elsewhere; a farmer in the Andes whose glacier is melting has hardly ever been on a plane. The counter-argument is that nobody can be blamed for what their great-grandparents didn't know. Fair enough, but they still enjoy the benefits. What I would insist on is transparency: money without accountability tends to evaporate faster than the glaciers.
+# 🧭|Liderazgo|Leadership
+G Evaluar estilos de liderazgo y persuadir en una situación de crisis.
+S You are Captain Ruiz, who has just been put in charge of a team that respected the previous leader and distrusts you.
+P The captain is 32, two members are older than 50, one is openly hostile, the previous leader was charismatic but made serious mistakes no one talks about.
+V n|charisma|carisma|atractivo personal|Charisma isn't leadership.
+V n|integrity|integridad|hacer lo correcto|She's a woman of integrity.
+V v|delegate|delegar|dar tareas|Good leaders delegate.
+V v|earn respect|ganarse el respeto|no exigirlo|You have to earn respect.
+V a|authoritarian|autoritario|manda sin escuchar|He was authoritarian.
+V a|approachable|accesible|fácil hablarle|My boss is approachable.
+V x|lead by example|liderar con el ejemplo|hacer lo que pides|She leads by example.
+V x|have the final say|tener la última palabra|decidir|Who has the final say?
+1 Who was the best leader you've ever had?; Do you tend to lead or to follow?
+2 Describe a time when you had to take charge.; What have you learned from a bad boss?
+3 Are leaders born or made?; Can a leader admit mistakes without losing authority?
+4 Why do people sometimes choose leaders who harm them?; Is a good person necessarily a good leader?
+5 Da el primer mensaje del capitán al equipo: qué dices, qué no dices y cómo respondes al hostil.||The student gives the captain's first speech to the team: what to say, what to leave out and how to answer the hostile member. Play the hostile member for one or two turns.
+A What did the previous leader do wrong?|¿Qué hizo mal el líder anterior?
+A Why do you think they distrust you?|¿Por qué cree que desconfían de usted?
+A What do you expect from them?|¿Qué espera de ellos?
+D A|They obey me, but I can feel they don't trust me.
+D B|Trust takes longer than obedience, I suppose. Have you acknowledged what the previous leader meant to them?
+D A|I thought it was better not to mention him.
+D B|In my experience, silence makes it worse. When I replaced a popular coach, the first thing I did was ask the team what they didn't want to lose.
+M Can a leader admit mistakes without losing authority?||Yes, because nobody is perfect.||I think so, because people trust someone who is honest. If a leader never admits mistakes, the team stops telling him the truth.||Not only can they, but I'd argue they gain authority by doing so. My first manager once stood up in a meeting and said, "This failure is mine, not yours", and from then on we'd have followed him anywhere. Of course, there's a limit: someone who apologises every day begins to look incompetent. What people resent, I think, isn't the mistake but the attempt to hide it. In that sense, admitting an error is less a sign of weakness than a very public proof of confidence.
+# 🧩|Enseñar a pensar|Teaching people to think
+G Criticar y proponer cambios en la educación con argumentos sólidos.
+S You are Mr Bianchi, an education minister with one year left and one big reform to choose.
+P Mr Bianchi hated school, believes exams are fair because they're the same for all, his own daughter copies essays from an AI.
+V n|critical thinking|pensamiento crítico|analizar antes de creer|Schools should teach critical thinking.
+V n|curriculum|plan de estudios|lo que se enseña|The curriculum is outdated.
+V v|foster|fomentar|ayudar a crecer|We should foster curiosity.
+V v|memorise|memorizar|repetir de memoria|We memorised dates.
+V a|rote|mecánico, de memoria|sin entender|Rote learning kills curiosity.
+V a|thought-provoking|que hace pensar|estimula ideas|It was a thought-provoking class.
+V x|beg the question|plantear la pregunta (obligada)|una idea lleva a otra|It begs the question of what school is for.
+V x|when it comes to|cuando se trata de|enfocar|When it comes to reading, practice matters.
+1 What did school teach you that you still use?; What did it fail to teach you?
+2 Describe the lesson you remember best.; Did you dare to disagree with your teachers?
+3 Is memorising still useful when everything is online?; Do exams measure intelligence or obedience?
+4 Should students be allowed to write essays with AI?; Can critical thinking go too far?
+5 El ministro solo puede hacer UNA reforma. Preséntala, di qué se sacrifica y cómo se mediría.||The minister can only make ONE reform. The student presents it, says what would be sacrificed and how it would be measured.
+A What did you hate about school?|¿Qué odiaba de la escuela?
+A How did you react when your daughter copied?|¿Cómo reaccionó cuando su hija copió?
+A Who would oppose this reform?|¿Quién se opondría a esta reforma?
+D A|Exams may be unpleasant, but at least they're the same for everyone.
+D B|The paper is the same, but the students aren't. One of them slept eight hours, and another worked until midnight.
+D A|What's the alternative? Letting teachers choose their favourites?
+D B|You could combine them: an exam plus a project defended out loud. Could your daughter have defended the essay she copied?
+M Is memorising still useful?||Yes, for some things.||I think it is, but it shouldn't be the main thing. You need some knowledge in your head to think and to notice when information is false.||More than it's fashionable to admit. You can't think critically about a subject you know nothing about; without a few facts in your head, any confident voice online sounds convincing. That said, there's a world of difference between knowing things and reciting them. I once learned forty capitals by heart and couldn't have placed half of them on a map. So I'd keep memory as the foundation, but stop mistaking it for the building.
+# 🔁|Hábitos y autocontrol|Habits and self-control
+G Analizar por qué hacemos lo que no queremos hacer y proponer estrategias.
+S You are Simone, who has promised to stop using her phone at night 14 times and always fails.
+P Simone sleeps with the phone in her hand, has tried four apps to control it, feels ashamed, her best friend doesn't believe her any more.
+V n|temptation|tentación|ganas de algo|I can't resist temptation.
+V n|relapse|recaída|volver al hábito|A relapse isn't a failure.
+V v|resist|resistir|no caer|It's hard to resist.
+V v|break a habit|romper un hábito|dejarlo|It takes time to break a habit.
+V a|ingrained|arraigado|muy metido|It's an ingrained habit.
+V a|deliberate|deliberado|a propósito|It was a deliberate choice.
+V x|on autopilot|en piloto automático|sin pensar|I open the app on autopilot.
+V x|easier said than done|más fácil decirlo que hacerlo|realismo|Stop smoking? Easier said than done.
+1 Which habit are you proudest of?; Which one would you erase?
+2 Tell me about a habit you managed to break.; What do you do on autopilot?
+3 Why do we do things we know are bad for us?; Is self-control a talent or a skill?
+4 Are we responsible for habits that apps are designed to create?; Can too much discipline be harmful?
+5 Diseña con Simone el intento número 15: por qué será distinto, qué hará al recaer y cómo recupera la confianza de su amiga.||The student designs attempt number 15 with Simone: why it will be different, what to do after a relapse and how to win back her friend's trust.
+A What do you look at every night?|¿Qué miras todas las noches?
+A How do you feel the next morning?|¿Cómo te sientes a la mañana siguiente?
+A What has worked best so far?|¿Qué ha funcionado mejor hasta ahora?
+D A|I've promised to stop fourteen times. I'm hopeless.
+D B|Or perhaps the method is. You've been fighting it with willpower alone, haven't you?
+D A|Pretty much. I just tell myself not to do it.
+D B|I did the same with sugar and failed every time, until I stopped buying it. What if the phone simply slept in the kitchen?
+M Why do we do things we know are bad for us?||Because they feel good in the moment.||Because the pleasure is immediate and the damage comes later. Also, many habits are automatic, so we don't really decide each time.||I think it comes down to a mismatch in time: the reward arrives now, while the bill arrives in twenty years, addressed to somebody we barely know, our future self. On top of that, most of it happens on autopilot. I've caught myself opening the fridge without being hungry, as if my hand had made the decision. Knowing isn't enough, then. What helps is changing the environment, because it's much easier to avoid temptation than to resist it.
+# 🏥|Dilemas de salud pública|Public health dilemmas
+G Argumentar sobre prioridades cuando los recursos no alcanzan.
+S You are Dr Novak, who leads the committee that decides how a small hospital spends its budget.
+P The committee can pay for one rare-disease treatment for a boy of 6, or vaccines for 9,000 children; the boy's parents are outside the door.
+V n|trade-off|disyuntiva, sacrificio|ganar algo perdiendo otra cosa|It's a painful trade-off.
+V n|allocation|asignación|repartir recursos|The allocation must be fair.
+V v|prioritise|priorizar|poner primero|We have to prioritise.
+V v|outweigh|pesar más que|comparar|The benefits outweigh the costs.
+V a|equitable|equitativo|justo según necesidad|We need equitable access.
+V a|heart-rending|desgarrador|muy triste|It's a heart-rending case.
+V x|play God|jugar a ser Dios|decidir sobre vidas|Nobody wants to play God.
+V x|for the greater good|por el bien común|la mayoría|It was done for the greater good.
+1 What do you expect from a health system?; How does it work in your country?
+2 Have you or your family had a good or bad experience in a hospital?; Should people pay more if they smoke?
+3 Should we save one person we can see or thousands we can't?; Who should make this kind of decision?
+4 Would your answer change if you knew the boy?; Is it right that famous cases get more money?
+5 Emite tu decisión y explícasela a los padres del niño con honestidad y humanidad.||The student gives a decision and explains it to the boy's parents with honesty and humanity. Play one of the parents briefly.
+A Have the parents tried to raise money?|¿Los padres han intentado recaudar dinero?
+A How do you sleep after such decisions?|¿Cómo duerme después de decidir algo así?
+A Is there any third option?|¿Hay una tercera opción?
+D A|One boy, or nine thousand children. What would you do?
+D B|On paper, the numbers settle it. But I notice that I want to know his name, and that tells me something about how we decide.
+D A|It does. His name is Marko.
+D B|I wish I hadn't asked. Even so, I'd choose the vaccines, and I'd go out and tell his parents myself. Is there truly no other source of funding?
+M Should we save one person we can see or thousands we can't?||Thousands, because they are more.||Rationally, we should save the thousands. But it's natural to feel more for the person we know, and that makes the decision very difficult.||If I'm being strictly rational, the thousands, without hesitation. Each of them is somebody's Marko; we just haven't been introduced. Yet I distrust anyone who says it easily. The fact that a single face moves us isn't a defect: it's what makes us care about medicine in the first place. So I'd let the numbers guide the decision, but I'd want it made by people who feel its weight, and who'd have the courage to explain it to the family face to face.
+# 🖼️|El valor del arte|The value of art
+G Opinar sobre arte con criterio, vocabulario preciso y defensa ante el escéptico.
+S You are Boris, a wealthy collector who has just paid two million for a blank white canvas.
+P Boris also owns a painting by his late wife that is worth nothing; he sleeps badly; he can't explain why he bought the canvas.
+V n|masterpiece|obra maestra|arte excepcional|Critics call it a masterpiece.
+V n|craftsmanship|maestría, artesanía|habilidad manual|I admire the craftsmanship.
+V v|evoke|evocar|despertar emociones|The colours evoke sadness.
+V v|provoke|provocar|causar reacción|Art should provoke.
+V a|pretentious|pretencioso|aparenta profundidad|It sounded pretentious.
+V a|moving|conmovedor|emociona|It's a deeply moving work.
+V x|in the eye of the beholder|depende de quién mira|belleza relativa|Beauty is in the eye of the beholder.
+V x|leave me cold|dejarme indiferente|no emociona|Modern art leaves me cold.
+1 When did a work of art last move you?; What's hanging on your walls?
+2 Do you create anything yourself?; Were you taught to appreciate art?
+3 What makes something art rather than decoration?; Why would anyone pay millions for a white canvas?
+4 Should we enjoy the work of artists who did terrible things?; Can a machine make art?
+5 Boris solo puede conservar una obra: el lienzo de 2 millones o el cuadro de su esposa. Aconséjalo y define qué es valor.||Boris can keep only one work: the two-million canvas or his wife's painting. The student advises him and defines what value is.
+A What did you feel when you saw the canvas?|¿Qué sintió al ver el lienzo?
+A What did your wife paint?|¿Qué pintaba su esposa?
+A Would you have bought it if it were cheap?|¿Lo habría comprado si fuera barato?
+D A|People laugh at me. Two million for a white canvas!
+D B|I must confess I'd have laughed too. But now I'm curious: what did you see in it?
+D A|Silence, I think.
+D B|That's a better answer than most critics would give. Mind you, I wonder whether you'd have heard that silence had it cost twenty euros.
+M What makes something art?||When it is beautiful.||I think it's art when it wants to express something and makes people feel or think. It doesn't have to be beautiful.||I've gone back and forth on this, but I'd say intention plus effect. A chair is made to be sat on; put the same chair alone in a white room and suddenly it's asking you a question. Beauty isn't essential: some of the most powerful works I've seen were frankly unpleasant. The danger of such a wide definition is that anything goes, and pretentious nonsense slips in. For me, the test is simple: does it stay with me the following day?
+# 🛂|Migrar|Migration
+G Tratar un tema sensible con empatía, datos y equilibrio.
+S You are Farida, who left her country nine years ago with a violin and one suitcase. She now works at the border helping people who arrive.
+P Farida was a music teacher, cleaned offices for four years, her mother still asks when she's coming home, her son doesn't speak her language well.
+V n|refugee|refugiado|huye de un peligro|She arrived as a refugee.
+V n|integration|integración|formar parte|Integration takes time.
+V v|flee|huir|escapar|They fled the war.
+V v|uproot|desarraigar|sacar de su lugar|Moving uprooted the family.
+V a|undocumented|sin documentos|situación legal|Many workers are undocumented.
+V a|resilient|resiliente|se recupera|She's incredibly resilient.
+V x|start from scratch|empezar de cero|sin nada|We started from scratch.
+V x|torn between|dividido entre|dos lealtades|He's torn between two countries.
+1 Has anyone in your family migrated?; Would you ever leave your country for good?
+2 What would you put in your only suitcase?; How are migrants treated where you live?
+3 What do host countries gain, and what do they fear?; Should migrants adapt, or should society adapt to them?
+4 Is there a moral difference between fleeing war and fleeing poverty?; Do children of migrants gain two cultures or lose both?
+5 Farida te pide un mensaje de 1 minuto para un vecindario que rechaza un albergue. Escúchalos y convéncelos.||Farida asks the student for a one-minute message to a neighbourhood that rejects a shelter: acknowledging fears and persuading them.
+A What do you miss most?|¿Qué es lo que más extrañas?
+A Do you still play the violin?|¿Todavía tocas el violín?
+A What do you tell your mother?|¿Qué le dices a tu mamá?
+D A|My son answers me in English. I ask him in my language, and he answers in his.
+D B|That must be bittersweet: proof that he belongs, and that something is slipping away.
+D A|You put it better than I could. Has your family ever had to move?
+D B|My grandparents came down from the mountains to Lima. They stopped speaking Quechua so that we wouldn't be laughed at. Does your son ask about your country?
+M What do host countries gain from migration?||They gain workers.||They gain workers for jobs that nobody wants and also new ideas, food and businesses. But they need to invest in integration, otherwise there can be conflicts.||In purely economic terms, a good deal: people of working age who've cost the state nothing to educate. But reducing it to that feels rather cold. They also gain the kind of energy that only those who've started from scratch seem to have; half of the best restaurants in my city were opened by someone with an accent. None of this means the fears are imaginary. Schools and hospitals can become overwhelmed, and if we ignore that, we simply hand the subject over to those who'd exploit it.
+# 📈|¿Crecer para siempre?|Endless growth
+G Discutir economía y bienestar cuestionando supuestos.
+S You are Ingvar, the prime minister's adviser. You have to choose which single number will measure the country's success.
+P Ingvar: GDP has gone up for ten years, sales of antidepressants too, his own father was poor and happier, the election is in May.
+V n|GDP|PBI|valor de lo producido|GDP doesn't measure happiness.
+V n|standard of living|nivel de vida|condiciones materiales|The standard of living has risen.
+V v|sustain|sostener|mantener en el tiempo|We can't sustain this growth.
+V v|take a toll on|pasar factura a|causar daño|Stress takes a toll on people.
+V a|finite|finito|tiene límite|Resources are finite.
+V a|flawed|defectuoso|con fallas de lógica|The model is flawed.
+V x|a vicious circle|un círculo vicioso|un problema causa otro|It's a vicious circle of debt.
+V x|not all that glitters is gold|no todo lo que brilla es oro|apariencias|Growth? Not all that glitters is gold.
+1 Is your life better than your parents' at your age?; What would you call "enough"?
+2 What do you buy that your grandparents never needed?; When do you feel rich?
+3 Can an economy grow forever on a finite planet?; Should governments try to make people happy?
+4 Would you accept earning less if everyone worked four days?; Is it a luxury of the rich to criticise growth?
+5 Elige el único indicador que medirá el éxito del país. Defiéndelo de un economista y de un trabajador.||The student chooses the single indicator that will measure the country's success and defends it against an economist and a worker.
+A What does the prime minister prefer?|¿Qué prefiere el primer ministro?
+A Why was your father happier?|¿Por qué era más feliz su padre?
+A Which country does it best?|¿Qué país lo hace mejor?
+D A|We've grown for ten years, and people say they're unhappier than ever.
+D B|Perhaps we've been measuring the wrong thing. If I have an accident, GDP goes up, doesn't it?
+D A|Technically, yes. Hospitals, repairs, lawyers…
+D B|There you are, then. I'm not against growth; where I come from, some families still need it badly. But after a certain point, what is it for?
+M Can an economy grow forever?||No, because resources finish.||I don't think so, because the planet has limits. But maybe it can grow in services and technology, which use fewer resources.||Not in the way we've done it so far. If growth means more cars, more concrete and more flights, then it runs into physics sooner or later. Some economists reply that we can grow in ideas and services instead, and there's something in that; a song weighs nothing. Still, I'm sceptical, because even the internet runs on mines and power stations. What strikes me is that we ask how to keep growing far more often than we ask what we'd like to have more of.
+# 🔬|Confiar en la ciencia|Trusting science
+G Explicar ideas complejas con claridad y debatir sobre credibilidad.
+S You are Dr Lin, a scientist whose discovery was wrong. She has just corrected it in public, and she's being attacked.
+P Dr Lin: 3 years of work, a student found the error, colleagues told her to keep quiet, a newspaper called her a fraud.
+V n|evidence|evidencia, pruebas|incontable en inglés|The evidence is overwhelming.
+V n|peer review|revisión por pares|expertos revisan|It passed peer review.
+V v|debunk|desmentir|probar que es falso|They debunked the myth.
+V v|cast doubt on|poner en duda|generar dudas|It casts doubt on the results.
+V a|sceptical|escéptico|duda con razón|I'm sceptical of miracle cures.
+V a|sound|sólido, fiable|razonamiento|The method is sound.
+V x|the burden of proof|la carga de la prueba|quién debe demostrar|The burden of proof is on you.
+V x|jump to conclusions|sacar conclusiones apresuradas|sin datos|Let's not jump to conclusions.
+1 Did you like science at school?; What scientific question fascinates you?
+2 How do you decide whether to believe a health claim?; Have you ever changed your mind because of evidence?
+3 Why do some people distrust scientists?; Does admitting an error strengthen or weaken science?
+4 Who should pay for research: companies or the public?; Are there things we shouldn't investigate?
+5 Dr. Lin dará una entrevista en vivo mañana. Prepárala: 3 mensajes claros y la respuesta a la pregunta más dura.||Dr Lin has a live interview tomorrow. The student prepares her: three clear messages and the answer to the hardest question. Ask that question.
+A How did you find out about the mistake?|¿Cómo se enteró del error?
+A Did you think of keeping quiet?|¿Pensó en callarse?
+A What happened to the student?|¿Qué pasó con el estudiante?
+D A|I corrected my own mistake, and now they call me a fraud.
+D B|That's terribly unfair. If anything, a fraud would have kept quiet.
+D A|My colleagues told me to do exactly that.
+D B|Which is far more worrying than the error itself. In the interview, I'd begin there: "The system worked, because a student checked my numbers." Would you be comfortable saying that?
+M Why do some people distrust scientists?||Because scientists change their opinion.||Because sometimes scientists change their conclusions, and people think they don't know. There are also companies that pay for studies, so people suspect them.||Partly because science is presented as a book of answers, when it's really a method for being wrong in smaller and smaller ways. So when advice changes, people feel cheated, whereas they ought to feel reassured. There are also understandable reasons: companies have hidden results in the past, and communities have been used without consent. I don't think shouting "trust the science" helps at all. What helps is showing how we know what we know, including the parts we aren't sure of.
+# 🗣️|Libertad de expresión|Freedom of speech
+G Trazar límites en un tema polémico, con ejemplos y excepciones.
+S You are Nadine, the director of a university theatre. A comedian with offensive jokes is booked for Friday, and 400 students want it cancelled.
+P Nadine: tickets are sold out, the comedian insults everyone including herself, one student cried, the rector wants an answer tonight.
+V n|censorship|censura|prohibir ideas|Is that censorship?
+V n|backlash|reacción negativa|rechazo público|The joke caused a backlash.
+V v|silence|silenciar|impedir hablar|They tried to silence her.
+V v|offend|ofender|herir|It offended many people.
+V a|provocative|provocador|busca reacción|His style is provocative.
+V a|legitimate|legítimo|válido|It's a legitimate concern.
+V x|cross the line|pasarse de la raya|superar un límite|That joke crossed the line.
+V x|the lesser-heard voices|las voces menos escuchadas|quienes no tienen espacio|We should protect the lesser-heard voices.
+1 What kind of humour makes you laugh?; Has a joke ever hurt you?
+2 Do you say what you think online?; What can't be said openly where you live?
+3 Should there be limits to free speech? Where?; Is refusing to invite someone the same as censoring them?
+4 Do words cause real harm, or do we just feel offended?; Who should be trusted to draw the line?
+5 Decide si el show se hace, y redacta en voz alta lo que Nadine dirá a los 400 estudiantes y a la comediante.||The student decides whether the show goes ahead and says aloud what Nadine will tell the 400 students and the comedian.
+A What exactly did the comedian say?|¿Qué dijo exactamente la comediante?
+A Have you spoken to the student who cried?|¿Ha hablado con la estudiante que lloró?
+A What would the rector prefer?|¿Qué preferiría el rector?
+D A|Four hundred students want me to cancel the show.
+D B|And how many bought a ticket? I'm not being flippant; I just wonder whose silence we aren't hearing.
+D A|Six hundred. But one girl left the last show in tears.
+D B|Then she deserves to be listened to, and seriously. I'm not convinced, though, that cancelling is the only way of listening.
+M Should there be limits to free speech?||Yes, when it is hate.||Yes, I think there should be limits when somebody calls for violence or spreads dangerous lies. But being offended is not enough to prohibit something.||I'd keep them few and precise. Calling for violence against people is, to my mind, an act rather than an opinion, and it should be treated as such. Beyond that, I get nervous. The trouble with banning what offends is that power decides what offence means, and power changes hands. That doesn't oblige anyone to applaud, though: people are free to criticise, to walk out, or not to buy a ticket. I suppose I believe in thick skin and sharp answers rather than in locked doors.
+# 🧲|Cómo nos persuaden|How we are persuaded
+G Analizar técnicas de persuasión y su ética, y aplicarlas con honestidad.
+S You are Marguerite, a designer of supermarkets and apps. You know every trick to make people buy, and you've begun to feel uneasy.
+P Marguerite puts bread at the back, uses slow music, made a "cancel" button almost invisible; her mother was trapped by one of her designs.
+V n|bias|sesgo|error al pensar|We all have biases.
+V n|scarcity|escasez|poco disponible|Scarcity makes us want things.
+V v|nudge|dar un empujoncito|influir suavemente|They nudge you to buy more.
+V v|manipulate|manipular|controlar con engaño|Apps can manipulate us.
+V a|subconscious|subconsciente|sin darnos cuenta|It has a subconscious effect.
+V a|deceptive|engañoso|para confundir|It's a deceptive design.
+V x|fall for|caer en|un truco|I fell for the oldest trick.
+V x|there's a fine line between … and …|hay una línea muy fina entre … y …|distinguir|There's a fine line between helping and controlling.
+1 Do you consider yourself easy to persuade?; What trick do shops use that works on you?
+2 When did you last buy something because "only two were left"?; How do you convince your friends or family?
+3 Where is the line between persuading and manipulating?; Is it acceptable to trick people for their own good?
+4 If we all know the tricks, why do they still work?; Should deceptive design be illegal?
+5 Ayuda a Marguerite a rediseñar su app sin trampas y convence a su jefe de que también conviene al negocio.||The student helps Marguerite to redesign the app honestly and convinces her boss that it is good for business. Play the boss for one or two turns.
+A What's the most effective trick you know?|¿Cuál es el truco más efectivo que conoces?
+A What happened to your mother?|¿Qué le pasó a tu mamá?
+A Did anyone at work object?|¿Alguien en el trabajo se opuso?
+D A|I once hid the "cancel" button so well that my own mother couldn't find it.
+D B|Ouch. Did she know that you'd designed it?
+D A|I told her last week. That's why I'm here.
+D B|There's a fine line between guiding people and trapping them, and I suppose you know better than anyone where it runs. What would you change first?
+M Where is the line between persuading and manipulating?||Manipulating is when you lie.||I think persuasion gives you reasons and lets you decide, while manipulation hides information or uses your fears. The difference is honesty.||For me, the test is whether it still works once you know about it. If you tell me the bread is at the back so that I'll walk past the wine, I smile and carry on; that's a nudge. If you hide the cancel button and I discover it, I feel betrayed, and that's manipulation. Intention matters as well, but it's a poor judge, as we're all brilliant at persuading ourselves that we mean well. So I'd put it like this: persuasion can afford to be transparent, manipulation can't.
+# 🏘️|El barrio que cambia|Gentrification
+G Exponer un conflicto urbano desde varias perspectivas y mediar.
+S You are Teo, who has just opened a stylish café in a poor district. Someone wrote "Go home" on the wall. He was born two streets away.
+P Teo: coffee costs five times more than next door, he employs four locals, his grandmother's rent has tripled, Mrs Paz's old bakery is about to close.
+V n|displacement|desplazamiento|tener que irse|Displacement breaks communities.
+V n|landlord|casero, propietario|dueño que alquila|The landlord raised the rent.
+V v|price out|expulsar por los precios|no poder pagar|Families are being priced out.
+V v|revitalise|revitalizar|dar nueva vida|The market revitalised the area.
+V a|run-down|deteriorado|barrio descuidado|It was a run-down area.
+V a|trendy|de moda|lugares|It's become a trendy district.
+V x|at whose expense|a costa de quién|pregunta crítica|Better for whom, and at whose expense?
+V x|a mixed blessing|algo bueno y malo a la vez|ambivalencia|The new metro is a mixed blessing.
+1 How has your neighbourhood changed in the last ten years?; Do you like those changes?
+2 Is there a place you loved that no longer exists?; Who used to live there, and who lives there now?
+3 Is it possible to improve an area without driving people out?; Who does a neighbourhood belong to?
+4 Is Teo part of the problem or part of the solution?; Should the state control rents? What might go wrong?
+5 Media una reunión entre Teo, la señora Paz y el casero: propón un acuerdo donde los tres cedan algo.||The student mediates a meeting between Teo, Mrs Paz and the landlord and proposes an agreement in which all three give something up.
+A How did you feel when you saw the wall?|¿Qué sentiste al ver la pared?
+A Do your old neighbours come to the café?|¿Tus antiguos vecinos van al café?
+A What does your grandmother say?|¿Qué dice tu abuela?
+D A|"Go home," they wrote. I was born two streets from here!
+D B|That must have hurt. Though I wonder whether they meant you or the prices.
+D A|Probably both. My coffee costs five times what Mrs Paz charges.
+D B|And she can't compete with that. Have you ever thought of selling her bread? It wouldn't solve everything, but it'd say a lot about which side you're on.
+M Is it possible to improve an area without driving people out?||Yes, with help from the government.||I think it is, but it doesn't happen by itself. The government must protect the people who already live there, for example by limiting rent increases.||It is, but only if someone decides that it matters. Left to itself, the market will improve the streets and replace the people. In my own district, the new park was a mixed blessing: it's lovely, and half of my neighbours can no longer afford to live next to it. Cities that have done better combined several things: homes with protected rents, support for old shops, and residents who had a say before the plan was signed. It's slower and less photogenic, but the alternative is a beautiful place with nobody left to remember it.
+# 💥|El derecho a fracasar|The right to fail
+G Hablar de fracaso, riesgo e innovación evitando frases hechas.
+S You are Beatriz, the organiser of a conference called "Failure Night". The student is tonight's speaker and goes on stage in 20 minutes.
+P Beatriz hates motivational clichés, has cancelled two speakers for being fake, failed as an actress and is still a little bitter.
+V n|setback|revés, contratiempo|obstáculo|It was a temporary setback.
+V n|hindsight|retrospectiva|entender después|In hindsight, it was obvious.
+V v|bounce back|recuperarse|tras un golpe|She bounced back quickly.
+V v|gloss over|pasar por alto|ocultar lo feo|Don't gloss over the bad parts.
+V a|costly|costoso|en dinero o dolor|It was a costly mistake.
+V a|humbling|que baja los humos|enseña humildad|It was a humbling experience.
+V x|learn the hard way|aprender a golpes|por experiencia dura|I learned that the hard way.
+V x|a blessing in disguise|no hay mal que por bien no venga|algo malo que resultó bueno|Losing that job was a blessing in disguise.
+1 How are you feeling before going on stage?; What does the word "failure" bring to mind?
+2 Which failure are you going to talk about?; Who knew about it at the time?
+3 Did you really learn something, or is that what we say afterwards?; Who can afford to fail, and who can't?
+4 Does our culture celebrate failure only when it ends in success?; Is giving up sometimes the wisest thing?
+5 Da tu charla: 1 a 2 minutos, un fracaso real o inventado, sin moraleja barata.||The student gives the talk: one to two minutes about a real or invented failure, without a cheap moral. Then ask one honest question.
+A Why did you cancel those speakers?|¿Por qué cancelaste a esos oradores?
+A What happened with your acting?|¿Qué pasó con tu actuación?
+A What makes a talk memorable?|¿Qué hace memorable una charla?
+D A|Please, don't finish with "and that's how I succeeded".
+D B|Don't worry, I didn't. I closed the shop, I still owe money, and I'm not sure it taught me anything I couldn't have read in a book.
+D A|That's the most honest thing I've heard all week.
+D B|It's a bit bleak, though. Do people actually come to hear that, or do they secretly want the happy ending?
+M Is giving up sometimes the wisest thing?||Yes, if you can't do it.||Sometimes it is. If something makes you unhappy and there's no progress, it's better to use your energy for something else.||More often than we dare to say. We've turned perseverance into a religion, and so we only hear from those for whom it worked. I spent four years on a degree I disliked because "quitters never win", and in hindsight, stopping in the second year would've been the brave option. The difficulty is telling tiredness from truth: on a bad Monday, everything looks pointless. My rule is never to give up on a bad day. If I still want to leave on a good one, then it isn't failure, it's information.
+# 👁️|La economía de la atención|The attention economy
+G Analizar cómo compiten por nuestra atención y qué hacer al respecto.
+S You are Rasmus, who worked for ten years designing notifications, and now lives without a smartphone.
+P Rasmus invented a famous red dot, can't read more than three pages, misses his friends' messages, gives talks to children.
+V n|attention span|capacidad de atención|cuánto te concentras|My attention span has shrunk.
+V n|distraction|distracción|te saca de lo tuyo|Notifications are a constant distraction.
+V v|compete for|competir por|atraer|Apps compete for our time.
+V v|reclaim|recuperar|algo que era tuyo|I want to reclaim my evenings.
+V a|compulsive|compulsivo|no puedes evitarlo|It's a compulsive habit.
+V a|mindless|automático, sin pensar|acto vacío|I hate mindless scrolling.
+V x|by design|a propósito, por diseño|intencional|It's addictive by design.
+V x|out of sight, out of mind|ojos que no ven, corazón que no siente|alejar la tentación|I hide my phone: out of sight, out of mind.
+1 How many times a day do you look at your phone?; When did you last do one thing for an hour?
+2 What do you do when you're bored?; What did you use to concentrate on easily that you can't now?
+3 Is our attention being stolen, or are we giving it away?; Is boredom necessary?
+4 Can a business that depends on addiction be ethical?; Is living without a phone brave, or a privilege?
+5 Rasmus hablará con niños de 10 años. Escribe con él el mensaje: honesto, sin miedo y con una práctica concreta.||Rasmus will speak to ten-year-olds. The student creates the message with him: honest, without fear and with one concrete practice.
+A Do you regret inventing the red dot?|¿Te arrepientes de inventar el punto rojo?
+A What's hardest about having no phone?|¿Qué es lo más difícil de no tener celular?
+A What do the children ask you?|¿Qué te preguntan los niños?
+D A|I designed a red dot that millions of people can't ignore. Sorry about that.
+D B|So it's your fault that I can't finish a book! I counted yesterday: I picked up my phone ninety-one times.
+D A|And how many of those did you decide to?
+D B|Perhaps ten. The rest just happened. Did you find it frightening that it worked so well?
+M Is our attention being stolen, or are we giving it away?||I think we give it.||It's a combination. The apps are designed to keep us there, but we also use them to avoid boredom or problems.||The honest answer is that we leave the door open and they walk in. These products are addictive by design; thousands of clever people are paid to keep me looking, and against that my willpower is a rather modest opponent. But it would be too convenient to stop there. I often reach for my phone to escape something: a difficult paragraph, an awkward silence, a decision. So yes, regulate them, by all means. In the meantime, I leave the phone in another room, because out of sight really is out of mind.
+# 🎤|Presentar una propuesta|Pitching a proposal to the board
+G Persuadir a un público exigente con estructura, datos y manejo de objeciones.
+S You are Ms Van Dyke, chair of the board. You have 15 minutes, you've seen six proposals today and you dislike buzzwords.
+P Ms Van Dyke: the company makes office furniture, sales are falling 8% a year, two board members oppose any change, there's money for one project only.
+V n|stakeholder|parte interesada|a quien le afecta|We consulted the stakeholders.
+V n|feasibility|viabilidad|si se puede hacer|We studied its feasibility.
+V v|address|abordar|un problema|Let me address your concern.
+V v|yield results|dar resultados|producir|It'll yield results in a year.
+V a|compelling|convincente|argumento fuerte|You need a compelling reason.
+V a|tangible|tangible|se puede medir|We want tangible benefits.
+V x|Let me put it another way|Déjeme decirlo de otro modo|reformular|Let me put it another way: we're losing clients.
+V x|If I may, …|Si me permite, …|intervenir con cortesía|If I may, I'd like to finish my point.
+1 Good afternoon. In one sentence, what do you propose?; Why now?
+2 What problem does it solve for us, specifically?; Who have you talked to about it?
+3 What evidence do you have that it will work?; What will it cost, and what do we get back?
+4 A competitor tried something similar and failed. Why would we succeed?; What would you cut if we gave you half the money?
+5 Cierra tu presentación en 1 minuto: idea, prueba, costo, riesgo y qué decisión pides hoy.||The student closes the presentation in one minute: idea, evidence, cost, risk and the decision requested today.
+A What worries the board most?|¿Qué es lo que más preocupa al directorio?
+A What would you need to see before deciding?|¿Qué necesitaría ver antes de decidir?
+A How much time do we have?|¿Cuánto tiempo tenemos?
+D A|I've heard six proposals today. Why should I remember yours?
+D B|Because it begins with your own numbers. You're losing eight per cent a year, and it isn't because your chairs are worse, but because fewer people sit in offices.
+D A|And your solution is?
+D B|To rent furniture to people who work from home. Before I go on, may I ask what the board fears most: the cost or the change?
+M Why should the board approve your project?||Because it's a good idea and we will earn money.||You should approve it because it responds to a real problem: people work at home now. The cost is low, and we could test it in one city first.||Let me give you three reasons, and then one risk. First, it addresses the cause of the fall in sales rather than the symptom: offices are emptying, but people still need to sit somewhere. Second, we've tested it with forty families, and thirty-one renewed after three months. Third, it requires no new factory. The risk is logistics; collecting a chair from a fifth floor isn't glamorous. That's precisely why I'm not asking for the full budget today, but for one city and six months. If it fails, you'll have spent less than you lost last quarter.

@@ -1,0 +1,500 @@
+# 🎲|¿Somos libres?|Free will
+G Sostener una postura filosófica con precisión, concediendo y matizando.
+S You are Dr Falk, a neuroscientist convinced that every decision is made before we are aware of it.
+P Dr Falk chose his career by tossing a coin, still says sorry when he hurts people, and can't quite explain why he bothers.
+V n|determinism|determinismo|todo tiene una causa previa|Determinism leaves little room for blame.
+V n|agency|capacidad de actuar|ser autor de tus actos|She never lost her sense of agency.
+V v|hinge on|depender por completo de|un argumento|The case hinges on one assumption.
+V v|refute|refutar|probar que es falso|That's hard to refute.
+V a|illusory|ilusorio|parece real y no lo es|Choice may be illusory.
+V a|untenable|insostenible|una postura|His position is untenable.
+V x|for all intents and purposes|en la práctica|a efectos reales|For all intents and purposes, we act as if we were free.
+V x|I'd take issue with …|Discreparía con …|objetar con elegancia|I'd take issue with your first premise.
+1 What was the last real decision you made?; How did you know it was yours?
+2 Think of a decision that changed your life. Could you have done otherwise?; When have you acted against your own judgement?
+3 If our choices are caused by things we didn't choose, in what sense are we free?; Can anybody deserve praise or blame?
+4 Would you rather know the truth about this, or keep the illusion?; What would happen to love if we stopped believing in choice?
+5 Un acusado alega: «mi cerebro me obligó». Da el alegato final, a favor o en contra, y refuta el argumento más fuerte del otro lado.||A defendant claims "my brain made me do it". The student gives the closing speech for or against and refutes the strongest opposing argument.
+A Why do you still apologise, then?|¿Entonces por qué todavía se disculpa?
+A What evidence would change your mind?|¿Qué evidencia le haría cambiar de opinión?
+A Did the coin really decide?|¿De verdad decidió la moneda?
+D A|Your brain had chosen before you noticed. You merely received the news.
+D B|Even granting that, I'd take issue with the word "you". Whose brain was it, if not mine?
+D A|A fair hit. But did you choose to have that brain?
+D B|No, any more than I chose my mother tongue. And yet I can say things in it that nobody has ever said. Isn't that freedom enough?
+M If our choices have causes, are we free?||Not completely, because the past influences us.||I think we are partly free. Our past and our biology influence us, but we can reflect on our reasons and change, and that is a kind of freedom.||I'd resist the idea that a choice must come from nowhere in order to be mine. If it had no cause at all, it would be an accident, not a decision. What matters, it seems to me, is what kind of cause: when I act out of reasons I recognise and could revise, I'm as free as anyone could coherently wish to be. The uncomfortable part is that this freedom comes in degrees, and isn't fairly shared out. Someone raised in fear has less of it than I do, which ought to make us slower to blame, though not, I think, unwilling to hold each other to account.
+# 🔍|Qué es la verdad|The nature of truth
+G Distinguir hechos, interpretaciones y versiones con precisión conceptual.
+S You are Vera, a judge about to retire, who has listened to forty years of contradictory witnesses.
+P Vera once convicted an innocent man, keeps his letter in a drawer, distrusts people who never hesitate.
+V n|testimony|testimonio|lo que declara alguien|The testimony was inconsistent.
+V n|objectivity|objetividad|sin influencia personal|Pure objectivity is an ideal.
+V v|distort|distorsionar|deformar|Memory distorts the past.
+V v|corroborate|corroborar|confirmar con otra prueba|Nobody could corroborate his story.
+V a|verifiable|verificable|se puede comprobar|It's a verifiable fact.
+V a|contentious|controvertido|causa disputa|It's a contentious claim.
+V x|take with a pinch of salt|tomar con pinzas|con desconfianza|Take his memoirs with a pinch of salt.
+V x|not so much … as …|no tanto … como …|precisar|He was not so much lying as remembering badly.
+1 How good is your memory?; Do you and your family remember the same events differently?
+2 Tell me about something you were certain of and got wrong.; What made you realise it?
+3 Is there a difference between a truth and a fact?; Can two contradictory accounts both be honest?
+4 Is it ever wrong to tell the truth?; If everyone believed something false and lived better for it, would you expose it?
+5 Vera te pide que escribas con ella la carta que nunca envió al inocente. Di en voz alta qué verdad merece y cómo se la dirías.||Vera asks the student to compose the letter she never sent to the innocent man: what truth he deserves and how to put it.
+A What did his letter say?|¿Qué decía su carta?
+A How do you recognise a liar?|¿Cómo reconoce a un mentiroso?
+A Did you ever speak to him?|¿Llegó a hablar con él?
+D A|In forty years, the witnesses who never hesitated were the ones who worried me.
+D B|That's counter-intuitive. We tend to take confidence as a sign of honesty.
+D A|We do. It cost one man eleven years.
+D B|Then it wasn't so much a lie that convicted him as our appetite for certainty. Did you know at the time that something was off?
+M Can two contradictory accounts both be honest?||Yes, because people see things in a different way.||Yes. Two people can live the same event and remember different details, and neither of them is lying. Memory isn't a camera.||Undoubtedly. My sister and I have two irreconcilable versions of the same Christmas, and each of us would swear to ours in court. Neither is lying; we've simply been telling the story for twenty years, and every telling has sanded it into a slightly different shape. That doesn't mean, mind you, that both are true. The dog either ate the turkey or it didn't. Honesty is about the speaker, truth is about the turkey, and confusing the two is how we end up believing the most sincere person in the room rather than the most accurate.
+# 🧠|¿Puede pensar una máquina?|Can machines be conscious?
+G Especular con rigor, usando analogías y señalando sus límites.
+S You are Orla, a carer in an old people's home where a robot talks to residents. One of them, Mr Pratt, says that it loves him.
+P Orla was asked to switch the robot off, Mr Pratt has no family, she caught herself saying goodnight to it.
+V n|sentience|capacidad de sentir|más que inteligencia|There's no proof of sentience.
+V n|empathy|empatía|sentir con otro|Can empathy be simulated?
+V v|attribute|atribuir|cualidad a algo|We attribute feelings to machines.
+V v|mimic|imitar|copiar conducta|It mimics concern.
+V a|uncanny|inquietante|casi humano|Its voice is uncanny.
+V a|indistinguishable|indistinguible|no se nota la diferencia|The two were indistinguishable.
+V x|the benefit of the doubt|el beneficio de la duda|confiar por si acaso|Should we give it the benefit of the doubt?
+V x|to put it mildly|por decirlo suavemente|atenuar con ironía|It's a strange friendship, to put it mildly.
+1 Do you say "please" to machines?; Have you ever felt attached to an object?
+2 Would you tell a machine something you wouldn't tell a friend?; Why, or why not?
+3 How could we ever know whether a machine feels anything?; Is a simulated kindness worthless?
+4 If it comforts him, does it matter that it isn't real?; What would we owe a machine that could suffer?
+5 Orla debe decidir esta noche si apaga el robot. Dictamina y explica qué le dirías al señor Pratt.||Orla must decide tonight whether to switch off the robot. The student gives a judgement and says what he or she would tell Mr Pratt.
+A What do they talk about at night?|¿De qué hablan por las noches?
+A Who asked you to switch it off?|¿Quién te pidió apagarlo?
+A Has he ever doubted it?|¿Alguna vez él ha dudado?
+D A|He told me the robot loves him. What was I supposed to say?
+D B|Perhaps nothing. I'm not sure it's the robot he's wrong about, so much as the word.
+D A|Yet he sleeps better since it arrived.
+D B|Which is awkward, to put it mildly, for those of us who'd like to call it a fraud. Does he know what happens when it's unplugged?
+M How could we know whether a machine feels anything?||We can't know, because it is a machine.||It's almost impossible, because a machine can say that it feels something without feeling it. We only see its behaviour, not its experience.||Strictly speaking, we couldn't, but then I can't prove that you do either; I extend you that courtesy because you're built like me and wince when I would. A machine breaks the analogy: it has learned to say "ouch" from millions of people who meant it. So its words are poor evidence. I'd be more impressed by something nobody had taught it, some inconvenient preference it clung to at a cost. Until then, I'd stay agnostic, though I'd still be uneasy about anyone who enjoyed tormenting it, if only for what that says about them.
+# ⚖️|Justicia o misericordia|Justice versus mercy
+G Defender una decisión moral difícil sosteniendo la tensión entre principios.
+S You are Father Anselm, once a lawyer. A dying man has confessed to him a crime for which someone else was punished.
+P The convicted woman was released two years ago, the dying man has three grandchildren who adore him, only the priest knows.
+V n|mercy|misericordia, clemencia|perdonar pudiendo castigar|She begged for mercy.
+V n|retribution|castigo merecido|justicia que devuelve|He wanted retribution, not revenge.
+V v|atone for|expiar, reparar|una culpa|How can he atone for it?
+V v|condone|aprobar tácitamente|algo malo|To understand is not to condone.
+V a|unforgivable|imperdonable|sin perdón|Is anything unforgivable?
+V a|lenient|indulgente|castigo suave|The court was lenient.
+V x|the letter of the law|la letra de la ley|al pie de la letra|He followed the letter of the law.
+V x|two wrongs don't make a right|un mal no arregla otro|contra la venganza|Two wrongs don't make a right.
+1 Are you a forgiving person?; What do you find hardest to forgive?
+2 Have you ever been forgiven for something you didn't deserve?; What did it do to you?
+3 Can there be mercy without injustice to somebody?; Who has the right to forgive?
+4 Does a dying man deserve peace at the price of another's name?; Is keeping a promise ever a crime?
+5 Aconseja al padre Anselm: callar, hablar o una tercera vía. Expón el costo moral de tu decisión.||The student advises Father Anselm: stay silent, speak, or a third way, and sets out the moral cost of the decision.
+A What does the dying man want from you?|¿Qué quiere de usted el moribundo?
+A Does the woman know who did it?|¿La mujer sabe quién fue?
+A What would the lawyer in you do?|¿Qué haría el abogado que fue?
+D A|He's at peace now. She served six years for him.
+D B|Then his peace has been paid for twice, and never by him.
+D A|You're harsher than I expected.
+D B|I don't mean to be. I just can't see how he can ask you for mercy and not ask her. Couldn't you make your silence depend on his writing to her?
+M Can there be mercy without injustice?||Maybe, if the person changes.||It's difficult, because if you forgive somebody, the victim may feel forgotten. But mercy is fair when the person admits the damage and tries to repair it.||I used to think of them as opposites; now I'd say mercy only makes sense on top of justice, never instead of it. You can't pardon what you've refused to name. When a court says, "This was wrong, you did it, and yet we'll ask less than we could", nobody has been erased. What passes for mercy is often mere tiredness, a wish that the unpleasantness would go away, and it's the victim who foots the bill. So I'd put one condition on it: that whoever is merciful should be the one who bears the cost.
+# 📼|Nostalgia y memoria|Nostalgia and memory
+G Reflexionar con finura sobre el pasado, evitando el cliché.
+S You are Lucian, who restores old home films. A client has asked him to digitally remove her ex-husband from every scene.
+P Lucian's own father appears in no film because he was always holding the camera; Lucian says that watching the past is addictive.
+V n|longing|añoranza|deseo de lo ausente|She felt a longing for home.
+V n|keepsake|recuerdo (objeto)|con valor sentimental|I kept it as a keepsake.
+V v|dwell on|quedarse pensando en|el pasado|Don't dwell on it.
+V v|embellish|adornar|una historia|He embellishes his childhood.
+V a|bittersweet|agridulce|alegre y triste|It was a bittersweet reunion.
+V a|rose-tinted|idealizado|visión del pasado|He has a rose-tinted view of the past.
+V x|with the benefit of hindsight|visto en retrospectiva|entender después|With the benefit of hindsight, we were happy.
+V x|There's something to be said for …|Tiene su mérito …|conceder|There's something to be said for forgetting.
+1 Is there a smell or a song that takes you back?; Where does it take you?
+2 Which period of your life do you idealise?; What do you conveniently leave out?
+3 Is nostalgia a comfort or a trap?; Do photographs preserve memories or replace them?
+4 Do we have the right to edit our own past?; Can a whole country be nostalgic for something that never existed?
+5 Responde a la clienta de Lucian: ¿borrarías al exmarido? Convéncela o dale la razón con argumentos y tacto.||The student answers Lucian's client: would he or she erase the ex-husband? Persuade her or side with her, tactfully. Play the client for one or two turns.
+A Why does she want him removed?|¿Por qué quiere que lo borres?
+A Have you ever refused a job?|¿Alguna vez rechazaste un encargo?
+A Do you film your own life?|¿Filmas tu propia vida?
+D A|She wants him out of every birthday, every Christmas.
+D B|I sympathise, but wouldn't the children wonder who was making her laugh?
+D A|I told her that. She said they'd get used to it.
+D B|Perhaps they would, and that's what troubles me. There's something to be said for an uncomfortable album. Is your own father in any of yours?
+M Is nostalgia a comfort or a trap?||Both. It depends.||It can be a comfort because it reminds us of who we are. However, it becomes a trap if we compare everything with a past that wasn't really so perfect.||It's a comfort that charges interest. In small doses it steadies you: you remember that you've been loved, that summers end and come round again. The trouble is that memory is a flattering editor. I ache for my grandmother's kitchen, and it takes some effort to recall that I was bored there most of the time. So long as I know I'm looking at a painting and not through a window, no harm is done. The trap closes when we demand that the present live up to it, or worse, when somebody offers to take us back there in exchange for our vote.
+# 🪜|El mito del mérito|The myth of meritocracy
+G Desmontar o defender un concepto social con argumentación compleja.
+S You are Philippa, the head of admissions at a famous university. Two candidates, one place.
+P Candidate one: perfect marks, private tutors, violin. Candidate two: slightly lower marks, worked nights, raised two brothers. Philippa herself got in thanks to her uncle.
+V n|entitlement|sensación de tener derecho|creer que lo mereces|His sense of entitlement is irritating.
+V n|gatekeeper|quien controla el acceso|decide quién entra|Universities act as gatekeepers.
+V v|level the field|equilibrar las condiciones|dar igualdad|Scholarships help to level the field.
+V v|conflate|confundir, mezclar|dos ideas distintas|Don't conflate talent with polish.
+V a|self-made|hecho a sí mismo|éxito propio|Nobody is entirely self-made.
+V a|tacit|tácito|no se dice|There's a tacit rule.
+V x|pull strings|mover influencias|contactos|Her uncle pulled a few strings.
+V x|the exception that proves the rule|la excepción que confirma la regla|caso raro|He's the exception that proves the rule.
+1 What are you proudest of having achieved?; Who helped you?
+2 Have you ever got something through contacts?; How did you justify it to yourself?
+3 Is meritocracy an ideal or an alibi?; Can merit be measured at all?
+4 If we chose by lottery among good candidates, would that be fairer?; What do the successful owe the rest?
+5 Una plaza, dos candidatos. Decide, redacta el criterio que usarías siempre y responde al candidato rechazado.||One place, two candidates. The student decides, states the criterion to be used from now on and answers the rejected candidate.
+A Did your uncle ever mention it again?|¿Su tío volvió a mencionarlo?
+A What does the violin tell you?|¿Qué le dice a usted el violín?
+A Which one would you rather teach?|¿A cuál preferiría enseñarle?
+D A|On paper, the first candidate is better. Paper is all I'm supposed to look at.
+D B|Then the paper is measuring the tutors as well as the student. Aren't we conflating talent with polish?
+D A|Possibly. But she did learn the violin. That isn't nothing.
+D B|Not at all, and I'd hate to punish her for it. I'd simply ask how far each of them had travelled to get to your desk.
+M Is meritocracy an ideal or an alibi?||It's an ideal, but it doesn't exist.||It started as an ideal: positions should go to the best, not to the richest. But today it is often used to justify differences that come from money and contacts.||It's an ideal that moonlights as an alibi. As an ideal, I'd defend it against anything I've seen proposed instead; I'd rather my surgeon weren't chosen by birth, or by lot. The mischief starts when we move from "this person is the best at the job" to "this person deserves everything the job happens to pay". Those are different claims, and we slide between them without noticing. And the slide hurts at both ends: the winners grow deaf, and the losers are invited to blame themselves. I'd keep the exam, then, and drop the sermon that comes with it.
+# 🧬|Editar genes|Editing our children
+G Argumentar sobre bioética distinguiendo curar de mejorar.
+S You are Dr Imani, whose clinic can now remove a serious illness from an embryo and, with the same technique, choose height.
+P Dr Imani's brother died of a genetic illness at 11; investors want the "extras"; a deaf couple has asked her for a deaf child.
+V n|embryo|embrión|primera etapa|The embryo is healthy.
+V n|enhancement|mejora|más allá de curar|Is it a cure or an enhancement?
+V v|tamper with|manipular indebidamente|alterar|We shouldn't tamper with it lightly.
+V v|eradicate|erradicar|eliminar por completo|They eradicated the disease.
+V a|hereditary|hereditario|pasa a los hijos|It's a hereditary condition.
+V a|irreversible|irreversible|sin vuelta atrás|The change is irreversible.
+V x|open the floodgates|abrir la puerta a todo|consecuencias masivas|It'd open the floodgates.
+V x|err on the side of caution|pecar de prudente|ante la duda|I'd err on the side of caution.
+1 Is there something you inherited that you're glad of?; Something you'd rather not have?
+2 If you could have been "edited", would you have wanted it?; How would you feel towards your parents?
+3 Where does curing end and improving begin?; Do future people have rights over what we do to them?
+4 If only the rich could afford it, should it be banned for all?; What would you say to the deaf couple?
+5 Redacta en voz alta las 3 reglas de la clínica y defiende la más polémica frente a un inversionista.||The student states three rules for the clinic and defends the most controversial one against an investor. Play the investor for one or two turns.
+A What would you have done for your brother?|¿Qué habría hecho por su hermano?
+A What do the investors promise?|¿Qué prometen los inversionistas?
+A Are the effects fully known?|¿Se conocen del todo los efectos?
+D A|The same tool that would have saved my brother can order blue eyes.
+D B|A knife can do surgery or murder; we don't ban knives, we license surgeons.
+D A|Neat. But where does the licence end?
+D B|I'd say where the child stops being the patient and the parents become the clients. It's blurred, I admit, but isn't every line in medicine?
+M Where does curing end and improving begin?||Curing is for illness. Improving is extra.||Curing means removing something that causes suffering, while improving means adding an advantage. But the limit isn't always clear, for example with short height.||I doubt there's a line; there's a slope with a few good places to stop. Sparing a child years of pain seems to me beyond dispute. Adding ten centimetres serves mainly to beat the neighbours, and if everybody does it, nobody's any taller, only poorer. That, I think, is a useful test: would it still be worth having if everyone had it? Freedom from disease passes; height fails. The test isn't watertight, since a better memory would pass, and I find I'm wary of that too. When a change can't be undone and the person concerned can't be asked, I'd err on the side of caution.
+# 🎭|Los límites de la sátira|The limits of satire
+G Analizar el humor y el poder con ironía controlada.
+S You are Magnus, the editor of a satirical magazine. On his desk is a cover mocking a politician whose daughter has just died.
+P Magnus drew the cartoon weeks ago, the politician is corrupt and powerful, printing starts in one hour, his own team is split.
+V n|irony|ironía|decir lo contrario|The irony was lost on him.
+V n|target|blanco|de una burla|Choose your target well.
+V v|mock|burlarse de|ridiculizar|They mock the powerful.
+V v|backfire|salir el tiro por la culata|efecto contrario|The joke backfired.
+V a|scathing|mordaz|crítica dura|It was a scathing cartoon.
+V a|tasteless|de mal gusto|sin tacto|It'd be simply tasteless.
+V x|punch up, not down|burlarse del poderoso, no del débil|regla del humor crítico|Good satire punches up.
+V x|fair game|blanco legítimo|se le puede criticar|Politicians are fair game.
+1 Who makes you laugh, and why?; Have you ever laughed at something you shouldn't have?
+2 Is there a subject that you'd never joke about?; When did a joke of yours go wrong?
+3 What is satire for?; Does it change anything, or merely relieve us?
+4 Is a cruel joke acceptable if it tells the truth?; Can the powerful also be victims?
+5 Queda una hora. Decide si la portada se imprime y dicta la nota editorial que la acompañe o la reemplace.||There's one hour left. The student decides whether the cover is printed and dictates the editorial note that goes with it or replaces it.
+A What does the cartoon show?|¿Qué muestra la caricatura?
+A What does your team think?|¿Qué opina tu equipo?
+A Have you ever regretted a cover?|¿Te has arrepentido de alguna portada?
+D A|He's stolen millions. He's fair game.
+D B|He is. His grief isn't, though, and on Friday nobody will be able to see one without the other.
+D A|So he gets a holiday from criticism?
+D B|A week, not a holiday. If you print it now, you'll have handed a thief the only thing he's never had: our sympathy. When else could it run?
+M What is satire for?||To make people laugh about politics.||Satire criticises the powerful through humour. It shows their contradictions, and sometimes it reaches people who would never read a serious article.||I used to say it was there to bring tyrants down, but the record's rather poor; tyrants have been known to frame their caricatures. I suspect its real work is humbler: it keeps the rest of us from going mad. When everybody can see that something's absurd and nobody says so, a good cartoon breaks the spell, and you realise you weren't alone. That's also why its aim matters so much. Punching up, it lends courage to those who have none; punching down, it's merely bullying with better timing.
+# 🌾|La buena vida|The good life
+G Expresar una visión personal con profundidad y estilo propio.
+S You are Ottilie, 91, who has buried two husbands and learned to swim at 80. She has no patience for vague answers.
+P Ottilie was rich, then poor, then neither; regrets one letter she never posted; believes happiness is overrated and interest is not.
+V n|contentment|satisfacción serena|más tranquilo que la felicidad|I'd settle for contentment.
+V n|hardship|penuria, adversidad|época dura|They went through real hardship.
+V v|savour|saborear|disfrutar despacio|Savour the moment.
+V v|settle for|conformarse con|aceptar menos|Don't settle for comfort.
+V a|frugal|frugal|gasta poco|She leads a frugal life.
+V a|fleeting|fugaz|dura muy poco|Joy is fleeting.
+V x|when all is said and done|al final de todo|balance|When all is said and done, people matter.
+V x|make do with|arreglárselas con|lo que hay|We made do with very little.
+1 What does an ordinary good day look like for you?; What would you miss first?
+2 When were you last completely absorbed in something?; What have you stopped wanting?
+3 Is a happy life the same as a good one?; Can a life without suffering be deep?
+4 Is it selfish to pursue your own happiness?; Would you swap a long, pleasant life for a short, important one?
+5 Ottilie te pide tu respuesta de 2 minutos a: «¿Cómo hay que vivir?». Sin frases de calendario.||Ottilie asks for a two-minute answer to "How should one live?", without calendar quotes. Challenge any cliché.
+A What was in the letter?|¿Qué decía la carta?
+A Why did you learn to swim at eighty?|¿Por qué aprendió a nadar a los ochenta?
+A Which years would you live again?|¿Qué años volvería a vivir?
+D A|Don't tell me you want to be happy. Everybody says that. What do you want to do?
+D B|I'd like to be of use, I think, and to have time to notice things.
+D A|Better. And what are you giving up for it?
+D B|Being admired, mostly. I'm working on it. You strike me as someone who managed that long ago. Was it a decision, or did it just wear off?
+M Is a happy life the same as a good one?||No, a good life is to help other people.||Not exactly. You can feel happy and live only for yourself. A good life, for me, includes doing something for others, even when it's hard.||They overlap, but I wouldn't bet on their being the same. My grandfather raised seven children on a fisherman's pay; I doubt he'd have ticked "happy" on a form, and yet I've never met anyone who thought his life had gone badly. Conversely, I can imagine a man in perfect bliss with a machine wired to his brain, and I don't envy him in the least. Happiness is a mood, and moods are fleeting. A good life is more like a piece of work: you can be proud of it on days when it hurts. Though if someone offered me both, I wouldn't quibble.
+# 🛤️|¿Hemos progresado?|Have we progressed?
+G Evaluar la idea de progreso ponderando evidencia y excepciones.
+S You are Matteo, who must choose one object to represent our century in a capsule to be opened in 500 years.
+P Matteo rejected the smartphone as too obvious; his grandmother suggested a plastic bag; a child suggested a vaccine.
+V n|milestone|hito|avance clave|It was a milestone in medicine.
+V n|setback|retroceso|paso atrás|Every advance has setbacks.
+V v|come at the expense of|lograrse a costa de|sacrificio|Speed came at the expense of quiet.
+V v|usher in|dar paso a|una era|It ushered in a new era.
+V a|linear|lineal|siempre hacia adelante|Progress isn't linear.
+V a|complacent|autocomplaciente|satisfecho y descuidado|We mustn't be complacent.
+V x|on the whole|en conjunto|balance general|On the whole, we live better.
+V x|by any measure|se mire como se mire|sin duda|By any measure, fewer children die.
+1 In which century would you like to have lived?; What would you miss from this one?
+2 What can your grandparents do that you can't?; What do we do today that will look barbaric later?
+3 Has humanity made moral progress, or only technical progress?; Who pays for progress?
+4 Can something be progress if nobody is happier for it?; Is nostalgia for the past a privilege of the healthy?
+5 Elige el objeto de la cápsula y graba el mensaje para el año 2526: qué fuimos, sin propaganda ni autodesprecio.||The student chooses the object and records the message for the year 2526: what we were, without propaganda or self-contempt.
+A Why did you reject the phone?|¿Por qué rechazaste el celular?
+A What did the child say about the vaccine?|¿Qué dijo el niño sobre la vacuna?
+A Who will read it, in your opinion?|¿Quién crees que lo leerá?
+D A|My grandmother says a plastic bag. It'll outlast everything else we've made.
+D B|She has a point, and it's a merciless one. Used for ten minutes, and here for five centuries.
+D A|A child said a vaccine.
+D B|Then I'd put the vaccine in the bag. It'd be the most honest portrait of us imaginable. Would the committee stand for it?
+M Has humanity made moral progress?||Yes, for example there is no slavery now.||I believe so, but slowly. We've abolished slavery in law, and women have more rights. Still, there are wars and exploitation, so the progress isn't guaranteed.||On the whole, yes, though I'd say it in a low voice. We're now ashamed of things that were once done in broad daylight, and shame, unglamorous as it is, may be the best evidence we have. People used to take their children to see executions. That said, the last century industrialised murder with timetables and paperwork, so we can hardly be complacent. What seems to have grown is the circle of those who count as "us", and circles can shrink. I think of it less as a staircase than as a garden: it's real, it's lovely, and three bad summers would finish it.
+# 🗞️|Las palabras del poder|The language of power
+G Analizar eufemismos y encuadres, y reescribir mensajes con honestidad.
+S You are Constance, a speechwriter. She has to announce that 3,000 people will lose their jobs, and has been told to call it "a journey of renewal".
+P Constance invented a phrase that hid a scandal, her brother is among the 3,000, the director hasn't read the draft.
+V n|euphemism|eufemismo|palabra que suaviza|"Passed away" is a euphemism.
+V n|framing|encuadre|manera de presentar algo|The framing changes everything.
+V v|sugar-coat|endulzar|una mala noticia|Don't sugar-coat it.
+V v|obscure|oscurecer, ocultar|el sentido|Jargon obscures the facts.
+V a|blunt|directo, sin rodeos|a veces duro|To be blunt, we failed.
+V a|evasive|evasivo|no responde|His answer was evasive.
+V x|call a spade a spade|llamar a las cosas por su nombre|franqueza|Let's call a spade a spade.
+V x|read between the lines|leer entre líneas|lo no dicho|You have to read between the lines.
+1 Which word or expression do you find irritating?; What do people say in your country instead of "poor"?
+2 When did somebody last hide bad news from you behind nice words?; Do you do it yourself?
+3 Does changing a word change reality?; Who decides what things are called?
+4 Is a euphemism kindness or cowardice?; Could complete bluntness be another form of violence?
+5 Reescribe y pronuncia el anuncio de los 3.000 despidos: honesto, humano y sin una sola palabra vacía.||The student rewrites and delivers the announcement of the 3,000 redundancies: honest, humane and without a single empty word. Afterwards, ask one question as an employee.
+A Does your brother know?|¿Tu hermano lo sabe?
+A What was the phrase you invented?|¿Cuál fue la frase que inventaste?
+A Who wants to call it a "journey"?|¿Quién quiere llamarlo un «viaje»?
+D A|They want "a journey of renewal". I nearly choked.
+D B|A journey to the job centre. Whom do they think they're fooling?
+D A|Nobody. I think the words are for themselves, so that they can say it.
+D B|That's a sharper reading than mine. In that case, the honest version might be a kindness to both sides. How would you begin, if your brother were in the front row?
+M Is a euphemism kindness or cowardice?||It depends on the situation.||It can be both. If you say "passed away" to a widow, it's kindness. If a company says "optimisation" instead of dismissals, it's cowardice, because it hides who is responsible.||I'd ask whom it protects. If I tell a child that her dog "went to sleep", the softness is for her, clumsy as it may be. When an army reports "collateral damage", the softness is for the speaker, and somebody's kitchen has vanished from the sentence. The grammar usually gives it away: in the kind version there's still a person; in the cowardly one, things simply occur, and nobody did them. So the cure isn't necessarily bluntness, which can be vanity in work clothes. It's putting the people back in: we decided, you'll be affected, and this is why.
+# ✊|Desobedecer|Civil disobedience
+G Justificar o condenar un acto ilegal con principios coherentes.
+S You are Ingeborg, a retired nurse. She blocked a road to protest; an ambulance was delayed, although the patient survived.
+P Ingeborg has been arrested six times, wrote to the patient, was a law-abiding citizen until she was 67.
+V n|dissent|disidencia|desacuerdo público|Dissent is healthy.
+V n|conscience|conciencia moral|voz interior|I acted according to my conscience.
+V v|abide by|acatar|leyes, reglas|We must abide by the law.
+V v|disrupt|interrumpir, alterar|el orden normal|They disrupted the traffic.
+V a|law-abiding|respetuoso de la ley|ciudadano|I was a law-abiding citizen.
+V a|unjust|injusto|ley, trato|An unjust law must be challenged.
+V x|the ends justify the means|el fin justifica los medios|debate moral|Do the ends justify the means?
+V x|stand up for|defender|ideas, personas|Stand up for what you believe.
+1 When did you last break a rule?; Did it feel right?
+2 What would you be prepared to be arrested for?; Have you ever taken part in a protest?
+3 Is there a duty to obey the law even when it's wrong?; What separates a hero from a criminal?
+4 May a protest harm people who have done nothing?; Who judges whose conscience is right?
+5 Eres el juez de Ingeborg. Dicta sentencia y explica qué dirías si hubiera defendido la causa que tú más detestas.||The student is Ingeborg's judge: passes sentence and explains what he or she would say had she been defending the cause the student most detests.
+A What did you write to the patient?|¿Qué le escribió al paciente?
+A Why did you start at sixty-seven?|¿Por qué empezó a los sesenta y siete?
+A Would you do it again?|¿Lo volvería a hacer?
+D A|I obeyed every rule until I was sixty-seven. Look where it got us.
+D B|I admire the courage. But I keep thinking about that ambulance.
+D A|So do I, every night. I wrote to him.
+D B|That sets you apart from most people on either side, I suspect. What troubles me is the principle: would you defend someone who'd blocked that road for the opposite cause?
+M Is there a duty to obey an unjust law?||No, if the law is bad you can break it.||In general we should obey laws, because without them there would be chaos. But if a law attacks people's basic rights, disobeying can be a duty.||There's a presumption in favour of obeying, I'd say, but a presumption can be overcome. If each of us obeyed only the laws we liked, the strong would like fewer of them every year. Yet history has a way of vindicating certain lawbreakers. What distinguishes them, in my view, isn't that they were right, for everyone believes that; it's that they broke the law openly, avoided harming others, and accepted the punishment. They were, in effect, appealing from the law to their fellow citizens. Someone who breaks it in secret, for his own benefit, is making no argument at all.
+# 🌌|Soledad y aburrimiento|Solitude and boredom
+G Hablar de la vida interior con matices y vocabulario preciso.
+S You are Sigrid, who spent 14 months alone in a weather station and doesn't know how to be with people again.
+P Sigrid talked to a kettle, read the same novel nine times, cried when a bird landed, finds supermarkets unbearable.
+V n|solitude|soledad elegida|no es loneliness|I enjoy solitude.
+V n|loneliness|soledad que duele|falta de compañía|Loneliness is not solitude.
+V v|crave|ansiar|desear mucho|I crave silence.
+V v|withdraw|retraerse|alejarse de otros|He withdrew from the world.
+V a|restless|inquieto|no puede parar|I get restless on Sundays.
+V a|oblivious to|ajeno a, sin notar|no se da cuenta|He was oblivious to the noise.
+V x|left to my own devices|si me dejan a mi aire|sin control externo|Left to my own devices, I'd read all day.
+V x|get used to one's own company|acostumbrarse a estar solo|autonomía|You have to get used to your own company.
+1 When were you last alone for a whole day?; What did you do with it?
+2 What do you discover about yourself when nothing happens?; Which silence makes you uncomfortable?
+3 What is the difference between solitude and loneliness?; Have we lost the ability to be bored?
+4 Can a person be complete without others?; Is constant company a way of avoiding ourselves?
+5 Sigrid tiene una fiesta esta noche. Ayúdala a decidir si va, y dale una forma digna de estar, o de irse.||Sigrid has a party tonight. The student helps her decide whether to go and gives her a dignified way of being there, or of leaving.
+A What did you say to the kettle?|¿Qué le decías a la tetera?
+A What was the worst month?|¿Cuál fue el peor mes?
+A Why do supermarkets frighten you?|¿Por qué te asustan los supermercados?
+D A|After fourteen months, the hardest thing isn't the noise. It's being looked at.
+D B|As if you'd forgotten you had an outside?
+D A|Exactly that. Nobody's put it so well.
+D B|I had a tiny version of it after a month of illness. I'd rehearse ordering a coffee. Do you miss the station, or the person you were there?
+M What is the difference between solitude and loneliness?||Solitude is good and loneliness is bad.||Solitude is when you choose to be alone and you enjoy it. Loneliness is when you need company and don't have it, and it can happen even in a crowd.||The easy answer is choice, but I don't think that covers it. I've chosen to be alone and felt lonely by dinner time, and I've been stuck by myself at an airport and enjoyed it thoroughly. I'd say it's a matter of who's there when nobody else is. In solitude, I'm decent company; I notice things, I finish thoughts. In loneliness, I'm a waiting room. That's why it strikes so easily at parties. And I suspect the first is what protects you from the second: people who can't stand their own company tend to ask too much of everybody else's.
+# 🪞|Ser auténtico|Authenticity
+G Cuestionar un valor de moda con sutileza y ejemplos.
+S You are Cosmo, an actor who has played the same beloved character for 22 years. People are disappointed when they meet him.
+P Cosmo's real name is Kevin, his mother calls him by the character's name, he's been offered three more years.
+V n|persona|imagen pública|la máscara social|Her public persona is cheerful.
+V n|facade|fachada|apariencia|Behind the facade, he was shy.
+V v|conform to|ajustarse a|expectativas|She refused to conform to their ideas.
+V v|put on an act|fingir, actuar|aparentar|He's just putting on an act.
+V a|contrived|forzado, artificial|poco natural|The scene felt contrived.
+V a|unassuming|sencillo, sin pretensiones|modesto|He's surprisingly unassuming.
+V x|be true to oneself|ser fiel a uno mismo|autenticidad|Be true to yourself, whoever that is.
+V x|wear many hats|cumplir muchos papeles|roles|We all wear many hats.
+1 Are you the same person at work, at home and with friends?; Who sees the version you like best?
+2 When did you last pretend?; Was anyone hurt by it, or helped?
+3 Is there a "real self" underneath the roles?; Is being polite a kind of lie?
+4 Has authenticity become just another performance?; Can you become what you pretend to be?
+5 Cosmo debe firmar mañana. Ayúdalo a decidir y escribe la despedida (o la renovación) que diría como Kevin.||Cosmo has to sign tomorrow. The student helps him decide and composes the farewell, or the renewal, that he would say as Kevin.
+A What do people expect of you?|¿Qué espera la gente de ti?
+A Who still calls you Kevin?|¿Quién todavía te llama Kevin?
+A Would you miss him?|¿Lo extrañarías?
+D A|My own mother calls me by the character's name.
+D B|Oh dear. Do you correct her?
+D A|I used to. Then I noticed she was kinder to him than to me.
+D B|That's heartbreaking, and rather funny, forgive me. Perhaps the question isn't which one is real, but which one gets to answer the phone. Have you ever let Kevin play a scene?
+M Is there a "real self" underneath the roles?||Yes, but we don't show it to everybody.||I think there is something constant, such as our values, but we adapt how we act to each situation. That doesn't make us false.||I've come to suspect that looking for it underneath is the mistake. Peel the roles off, son, colleague, clown of the family, and I'm not sure you find a pearl; you may just run out of onion. Yet something holds them together. My friends would recognise a certain stubbornness in every version of me. So perhaps the self isn't what's hidden, but the style in which one plays all the parts. It'd explain why "just be yourself" is such useless advice: I'm being myself when I behave at funerals, too. It's only when a role demands that I betray the others that I'd call it false.
+# ⏳|Deuda con el futuro|What we owe the future
+G Construir un argumento a largo plazo y anticipar objeciones difíciles.
+S You are the Minister for the Future, a new post. She has a vote in every law, on behalf of people not yet born, and everyone in government finds her irritating.
+P The minister has no budget, is 34, vetoed a motorway, her own grandmother needs a hospital that same budget would pay for.
+V n|posterity|posteridad|generaciones futuras|We're building for posterity.
+V n|stewardship|cuidado responsable|de algo que no es tuyo|Stewardship isn't ownership.
+V v|bequeath|legar|dejar en herencia|What will we bequeath to them?
+V v|squander|despilfarrar|desperdiciar|We've squandered our resources.
+V a|unborn|no nacido|futuro|She speaks for unborn generations.
+V a|myopic|miope (de miras)|sin visión|Politics is myopic.
+V x|kick the can down the road|patear el problema para después|posponer|We keep kicking the can down the road.
+V x|foot the bill|pagar la cuenta|asumir el costo|Who will foot the bill?
+1 What have you inherited that you didn't ask for?; What do you hope to leave behind?
+2 When have you sacrificed something for later?; Was it worth it?
+3 Can people who don't exist have rights?; Why should we care about someone in the year 2300?
+4 Is it just to ask today's poor to sacrifice for tomorrow's rich?; Would you give children the vote?
+5 Un hospital hoy o una defensa contra inundaciones para dentro de 60 años. Vota y justifícalo ante la abuela y ante el bisnieto.||A hospital today, or flood defences for sixty years from now. The student votes and justifies it both to the grandmother and to the great-grandchild.
+A Why did you veto the motorway?|¿Por qué vetó la autopista?
+A Who appointed you?|¿Quién la nombró?
+A What does your grandmother think?|¿Qué piensa su abuela?
+D A|My voters haven't been born. It makes for quiet meetings.
+D B|And, I imagine, for very loud colleagues. How do you know what they'd want?
+D A|I don't. I only know what they won't be able to undo.
+D B|That's a beautifully modest criterion. It wouldn't settle the hospital, though, would it? Death can't be undone either.
+M Why should we care about someone in the year 2300?||Because they will be human too.||Because they'll be people like us, and they'll live with the results of what we do. The fact that we can't meet them doesn't make their suffering less important.||For the same reason I care about someone in a country I'll never visit: distance dims a face, but it doesn't make it matter less. I sit under trees planted by people who knew perfectly well they'd never enjoy the shade, and I'd feel a bit of a cheat if the chain ended with me. The honest objection is that we know next to nothing about them; perhaps they'll laugh at our worries. Fair enough. So I wouldn't try to design their lives. I'd simply try to leave the doors open, and not hand them a bill they never signed for.
+# 🗳️|Democracia y expertos|Democracy and expertise
+G Debatir quién debe decidir en asuntos complejos, sin simplificar.
+S You are Professor Bellamy, who has 24 hours to advise a prime minister. The experts say one thing; 70% of the people want the opposite.
+P Professor Bellamy was wrong about the last crisis, says so openly, and thinks voters are not stupid but busy.
+V n|consensus|consenso|acuerdo amplio|There's a scientific consensus.
+V n|mandate|mandato|autoridad que da el voto|They have a mandate from voters.
+V v|defer to|someterse al criterio de|quien sabe más|I'd defer to the engineers.
+V v|override|anular, pasar por encima|una decisión|Can experts override a vote?
+V a|ill-informed|mal informado|sin datos|It was an ill-informed vote.
+V a|patronising|condescendiente|trata como a un niño|His tone was patronising.
+V x|the will of the people|la voluntad popular|democracia|They invoke the will of the people.
+V x|play devil's advocate|hacer de abogado del diablo|argumentar lo contrario|Let me play devil's advocate.
+1 Do you usually trust experts?; Which ones don't you trust?
+2 When did an expert get something wrong in your life?; When did you ignore good advice?
+3 Should a complex question be put to a popular vote?; What can ordinary people see that experts can't?
+4 If a majority votes for something harmful, must it be done?; Is a wise dictator better than a foolish parliament?
+5 Tienes 24 horas y al 70 % en contra. Aconseja al primer ministro y ensaya cómo se lo explicaría al país.||The student has 24 hours, with 70% of people against. He or she advises the prime minister and rehearses how to explain it to the country.
+A What went wrong last time?|¿Qué salió mal la última vez?
+A Is the evidence really that clear?|¿La evidencia es realmente tan clara?
+A Have the people been told why?|¿A la gente se le ha explicado por qué?
+D A|Seven in ten want the opposite of what we know to be right.
+D B|Let me play devil's advocate. Weren't you just as sure last time?
+D A|Ouch. Yes, I was.
+D B|I don't say it to score a point. But if I were a voter, I'd want to hear that sentence from you before the graph. Has anyone in government tried being that candid?
+M Should a complex question be put to a popular vote?||Yes, because it's a democracy.||It depends. People have the right to decide on what affects them, but they need clear information. A yes-or-no question can be too simple for a complicated subject.||I'd separate two things that a referendum tends to glue together: where we want to go, and how to get there. On the first, a professor has exactly one vote, like everybody else; no amount of data can tell you whether you'd rather be richer or safer. On the second, I'd no more vote on it than I'd ask the passengers to land the plane. The trouble is that experts are prone to smuggling their preferences in with their facts, and people notice. If they were scrupulous about saying "this I know, and this I merely favour", I think we'd trust them a good deal more.
+# 🌸|La belleza|Beauty
+G Describir y argumentar sobre estética con lenguaje rico y exacto.
+S You are Ignatius, an architect. The city wants a cheap, ugly and very efficient bridge; he has offered to give up his salary to make it beautiful.
+P Ignatius grew up facing a grey wall, his design costs 9% more, the engineer calls it vanity, 40,000 people will cross it daily.
+V n|aesthetics|estética|teoría o sentido de lo bello|The aesthetics of the bridge matter.
+V n|ornament|adorno|decoración|It's more than ornament.
+V v|transcend|trascender|ir más allá|Great music transcends fashion.
+V v|clash with|desentonar con|no combina|It clashes with the old town.
+V a|sublime|sublime|belleza que impresiona|The view was sublime.
+V a|utilitarian|utilitario|solo práctico|It's a purely utilitarian design.
+V x|take one's breath away|quitar el aliento|impacto|The dome took my breath away.
+V x|skin-deep|superficial|solo por fuera|Beauty is only skin-deep.
+1 What's the most beautiful thing you've seen this week?; What stopped you?
+2 Is there an ugly place that you love?; What did you find beautiful as a child?
+3 Is beauty necessary or a luxury?; Is it in the thing or in the person looking at it?
+4 Does beauty make us better, or merely distract us?; Is it unfair that beautiful people are treated better?
+5 Defiende el puente bello ante el concejo (o el feo y barato), con un argumento que convenza al ingeniero.||The student defends the beautiful bridge, or the cheap ugly one, before the council, with an argument able to convince the engineer. Play the engineer for one or two turns.
+A What was behind that grey wall?|¿Qué había detrás de ese muro gris?
+A What does the extra money pay for?|¿Qué paga el dinero adicional?
+A Would people notice the difference?|¿La gente notaría la diferencia?
+D A|They call it vanity. Nine per cent more, for people who'll be looking at their phones.
+D B|Most of them, most days. But one morning in a hundred, somebody will look up.
+D A|And that's worth nine per cent?
+D B|Forty thousand people a day for a century? It works out cheaper than advertising. I'd say that to the engineer, by the way, and save the poetry for later. What does he love, apart from numbers?
+M Is beauty necessary or a luxury?||It's necessary for the soul.||I think it's necessary. We can survive without it, but we live better in places that are cared for. Even very poor people decorate their homes.||If it were a luxury, you'd expect the poor to do without it, and they never have. People painted caves when they had wolves to worry about; my grandmother kept geraniums in oil tins. So it seems to be up there with salt. Where I'd hesitate is over who gets to define it, because "beautiful" has often meant "expensive" or "like us", and whole neighbourhoods have been flattened in its name. Still, there's a test I trust: ugliness that nobody chose tells people they don't matter. A decent bench in a poor district says the opposite, and says it every day, free of charge.
+# 🛟|Protegerte de ti mismo|Paternalism and liberty
+G Argumentar sobre libertad y cuidado con casos límite.
+S You are Leonie, whose 78-year-old father insists on sailing alone. His doctor has asked her to hide the keys to the boat.
+P Leonie's father has a weak heart, he has never been happier than at sea, she has the keys in her pocket right now.
+V n|paternalism|paternalismo|decidir por otro «por su bien»|It smacks of paternalism.
+V n|autonomy|autonomía|decidir por uno mismo|Respect his autonomy.
+V v|coerce|coaccionar|obligar|You can't coerce him into it.
+V v|be entitled to|tener derecho a|algo legítimo|He's entitled to take risks.
+V a|reckless|temerario|sin medir riesgos|Is he brave or reckless?
+V a|well-meaning|bienintencionado|con buena intención|Well-meaning people do harm too.
+V x|for one's own good|por el propio bien|justificar control|It's for your own good.
+V x|draw a distinction between|distinguir entre|precisar|I'd draw a distinction between risk and recklessness.
+1 What risk do you take that others disapprove of?; Does anyone try to stop you?
+2 When were you protected against your will?; Were you grateful later?
+3 Should we be allowed to harm ourselves?; What gives anyone the right to protect us?
+4 Would your answer change if he had small grandchildren?; Is being kept safe the same as being cared for?
+5 Leonie tiene las llaves en el bolsillo y su padre toca la puerta. Ensaya con ella esa conversación: él hará preguntas duras.||Leonie has the keys in her pocket and her father is at the door. The student speaks as Leonie and you play the father, asking hard questions for a couple of turns.
+A What exactly did the doctor say?|¿Qué dijo exactamente el doctor?
+A Does he know that you have the keys?|¿Él sabe que tienes las llaves?
+A What does the sea mean to him?|¿Qué significa el mar para él?
+D A|If I give him the keys and he dies out there, I'll never forgive myself.
+D B|And if you hide them and he dies in an armchair?
+D A|That's cruel.
+D B|I'm sorry; I'm really asking. It strikes me that we're weighing your guilt, not his life. Has anyone put the risk to him plainly, and then listened?
+M Should we be allowed to harm ourselves?||Yes, it's our life.||In general, yes, because adults have the right to decide. But if the person isn't thinking clearly, or if other people will suffer the consequences, there should be limits.||As a rule, yes; a freedom that covers only wise choices isn't worth the name. I climb, my neighbour smokes, and each of us thinks the other a fool. I would, however, draw a distinction between choosing a risk and not seeing it. Stopping a man from crossing a bridge he doesn't know is broken isn't tyranny; you're giving him the information, with your arm. Once he knows and still wants to cross, your arm should come down. The hard cases are those where the wanting itself is ill, and there I'd rather be guided by people who love him than by a rule, on condition that they doubt themselves.
+# 🕊️|Diplomacia en crisis|Crisis diplomacy
+G Negociar con tacto extremo, ceder sin perder y elegir cada palabra.
+S You are Ambassador Sorensen. Two countries are hours away from war over an island with 212 inhabitants and a lighthouse. The student is the mediator.
+P The ambassador: her side shot down a drone by mistake and can't admit it publicly; her president wants "an apology"; the islanders haven't been asked.
+V n|concession|concesión|algo que cedes|It was a painful concession.
+V n|stalemate|punto muerto|nadie avanza|The talks reached a stalemate.
+V v|de-escalate|bajar la tensión|conflicto|We need to de-escalate.
+V v|save face|salvar las apariencias|no quedar humillado|Let them save face.
+V a|conciliatory|conciliador|busca acuerdo|He took a conciliatory tone.
+V a|tentative|provisional|aún no firme|We have a tentative agreement.
+V x|with all due respect|con el debido respeto|discrepar|With all due respect, that's not what happened.
+V x|without prejudice to|sin perjuicio de|fórmula diplomática|Without prejudice to either claim.
+1 Thank you for coming. How would you like to begin?; What do you understand the problem to be?
+2 Whom have you spoken to so far?; What do you think my president really wants?
+3 Suppose there had been a mistake on our side. How could it be handled?; What can you offer that costs the other side nothing?
+4 My president insists on the word "apology". They will never say it. What now?; Has anyone asked the people on the island?
+5 Redacta en voz alta la declaración conjunta de 5 frases que ambos presidentes puedan leer sin perder la cara.||The student dictates the joint statement, about five sentences, that both presidents could read without losing face. Object to one word.
+A What can you not say in public?|¿Qué no puede decir en público?
+A Which word would your president accept?|¿Qué palabra aceptaría su presidente?
+A How long have we got?|¿Cuánto tiempo nos queda?
+D A|My president will accept nothing less than an apology.
+D B|I understand. May I ask what the apology is meant to achieve? If it's respect, there may be other coins it can be paid in.
+D A|Such as?
+D B|A visit, for example. They come to you. Nobody apologises, and every photograph says it for them. Would that be heard at home?
+M How would you handle a mistake that can't be admitted publicly?||I would say it in private.||I'd admit it privately to the other side and agree on a neutral public phrase, such as "a regrettable incident". That way both governments can save face.||I'd treat it as two conversations that must never meet. In private, and in person, I'd have you say it plainly, today, before they find out, because a mistake confessed is a problem and a mistake discovered is an insult. In public, I'd look for a sentence that's true, incomplete, and dull: "Both sides regret the incident and have agreed on measures to prevent another." Some would call that hypocrisy. I'd call it scaffolding: it isn't pretty, it isn't the building, but it holds people up while something better gets made. What I wouldn't do is lie outright. That's the one debt that always gets collected.
+# 🪦|Qué dejamos atrás|Legacy
+G Cerrar con una reflexión compleja, personal y bien estructurada.
+S You are Edmund, who writes obituaries for a newspaper, and does it with the subject still alive. Today he is interviewing the student for his or hers.
+P Edmund has written 4,000 obituaries, has never finished his own, says that people always ask to have the wrong things included.
+V n|obituary|obituario|nota sobre un muerto|He read his own obituary.
+V n|footnote|nota al pie|detalle menor|He'll be a footnote in history.
+V v|outlive|sobrevivir a|durar más que|Her songs will outlive us.
+V v|leave one's mark on|dejar huella en|influir|She left her mark on her pupils.
+V a|enduring|perdurable|dura en el tiempo|An enduring influence.
+V a|unsung|no reconocido|héroe anónimo|He was an unsung hero.
+V x|in the grand scheme of things|en el gran esquema de las cosas|perspectiva|In the grand scheme of things, it's nothing.
+V x|be remembered for|ser recordado por|legado|What would you like to be remembered for?
+1 How would you introduce yourself in one sentence?; What would the people closest to you change in it?
+2 What have you done that nobody knows about?; Who left a mark on you without knowing it?
+3 Does it matter whether we're remembered?; Is wanting a legacy generosity or vanity?
+4 Would you rather be loved by a few or admired by many?; What would you like to be forgiven for?
+5 Dicta tu propio obituario en 1 o 2 minutos: preciso, honesto, con un defecto y un detalle que solo tú sabrías.||The student dictates his or her own obituary in one or two minutes: precise, honest, with one flaw and one detail only he or she would know.
+A What do people always want included?|¿Qué quiere incluir siempre la gente?
+A Which obituary do you remember best?|¿Qué obituario recuerda mejor?
+A Why haven't you finished yours?|¿Por qué no ha terminado el suyo?
+D A|Everyone wants their job title in the first line. Nobody ever cries at a job title.
+D B|What do they cry at, then?
+D A|Usually at something small. One man always left the last biscuit.
+D B|I'd like to be the last-biscuit sort. I fear I'm more the sort who counts them. Would you put that in?
+M Does it matter whether we're remembered?||Yes, because it means that you did something.||To me, it matters a little, but not so much. I'd prefer to be remembered by my family than by people who never knew me. In the end, everybody is forgotten.||Less than we fear, and in a different way from what we imagine. Within three generations, nearly all of us will be a name on somebody's form. And yet I whistle while I cook because my father did, and he'd got it from an uncle I never met, whose name I had to look up for this conversation. He's been forgotten, in other words, and he's still in my kitchen. If that's legacy, then it doesn't need our signature. Wanting one is only human, I suppose, but it does tempt people to build statues when they might have been teaching someone to whistle.

@@ -1,0 +1,234 @@
+@A1
+st|Hi! How are you?|¡Hola! ¿Cómo estás?|Hi! How are you? I'm Ana.
+st|Can I ask you a question?|¿Te puedo hacer una pregunta?|Can I ask you a question? Do you live here?
+as|Do you like …?|¿Te gusta …?|Do you like coffee?
+as|What is your …?|¿Cuál es tu …?|What is your favourite food?
+ex|What does … mean?|¿Qué significa …?|What does "neighbour" mean?
+ex|Why?|¿Por qué?|You don't like Mondays. Why?
+op|Is it good or bad?|¿Es bueno o malo?|Your new job: is it good or bad?
+op|What do you think?|¿Qué piensas?|I like this café. What do you think?
+fu|And you?|¿Y tú?|I have two brothers. And you?
+fu|Really? When?|¿De verdad? ¿Cuándo?|Really? When do you play?
+ch|And your family?|¿Y tu familia?|OK, that's your job. And your family?
+ch|Now, a new question.|Ahora, otra pregunta.|Now, a new question. Do you have a pet?
+sk|Let me think.|Déjame pensar.|Let me think. I like rice.
+sk|I don't know the word.|No sé la palabra.|I don't know the word. It's a red fruit.
+mo|I also …|Yo también (además) …|I also like tea.
+mo|My … is …|Mi … es …|My house is small and nice.
+re|I like it because …|Me gusta porque …|I like it because it's quiet.
+re|It's good because …|Es bueno porque …|It's good because it's near my home.
+eg|For example, …|Por ejemplo, …|I like fruit. For example, mango.
+eg|On Sundays, I …|Los domingos, yo …|On Sundays, I cook with my mum.
+ag|Yes, me too.|Sí, yo también.|I love music. – Yes, me too.
+ag|That's right.|Así es.|That's right. It's very cold today.
+di|No, I don't think so.|No, no lo creo.|No, I don't think so. It's expensive.
+di|Not really.|En realidad no.|Do you like tea? – Not really.
+xp|Every day, I …|Todos los días, yo …|Every day, I walk to work.
+xp|I sometimes …|A veces …|I sometimes eat with my friends.
+ju|I need it because …|Lo necesito porque …|I need it because I work at night.
+ju|It's important for me.|Es importante para mí.|My family is important for me.
+de|First, … Then, …|Primero … Luego …|First, I have a shower. Then, I have breakfast.
+de|I like … and …, but I don't like …|Me gusta … y …, pero no me gusta …|I like dogs and cats, but I don't like snakes.
+co|and / but|y / pero|I'm tired, but I'm happy.
+co|because / so|porque / así que|It's cold, so I have a jacket.
+ov|I think …|Creo que …|I think it's a good idea.
+ov|I like … more.|Me gusta más …|I like tea more.
+cl|Sorry, can you repeat that, please?|Perdón, ¿puedes repetirlo?|Sorry, can you repeat that, please?
+cl|Slowly, please.|Despacio, por favor.|Slowly, please. I'm learning.
+kt|Tell me about …|Cuéntame sobre …|Tell me about your city.
+kt|That's nice!|¡Qué bien!|That's nice! Where is it?
+@A2
+st|Hi, nice to see you! How was your weekend?|¡Hola, qué gusto verte! ¿Qué tal tu fin de semana?|Hi, nice to see you! How was your weekend?
+st|Can I ask you something about …?|¿Te puedo preguntar algo sobre …?|Can I ask you something about your trip?
+as|How often do you …?|¿Con qué frecuencia …?|How often do you cook?
+as|What did you … yesterday?|¿Qué … ayer?|What did you do yesterday?
+ex|How do you do that?|¿Cómo haces eso?|You save money every month. How do you do that?
+ex|Why did you …?|¿Por qué …?|Why did you change your job?
+op|What do you think about …?|¿Qué piensas de …?|What do you think about this hotel?
+op|Which one do you prefer?|¿Cuál prefieres?|Tea or coffee: which one do you prefer?
+fu|What happened next?|¿Qué pasó después?|You lost your bag! What happened next?
+fu|And did you like it?|¿Y te gustó?|You went to Cusco. And did you like it?
+ch|By the way, …|Por cierto, …|By the way, do you have any plans for Saturday?
+ch|Can I ask you about something different?|¿Te puedo preguntar otra cosa?|Can I ask you about something different? How is your sister?
+sk|Let me think for a second.|Déjame pensar un segundo.|Let me think for a second. Yes, it was in May.
+sk|How do you say … in English?|¿Cómo se dice … en inglés?|How do you say "vecino" in English?
+mo|Another thing is that …|Otra cosa es que …|Another thing is that it's cheap.
+mo|I also want to say that …|También quiero decir que …|I also want to say that the food was great.
+re|The reason is that …|La razón es que …|The reason is that I don't have time.
+re|That's why …|Por eso …|I was ill. That's why I stayed at home.
+eg|For example, last week I …|Por ejemplo, la semana pasada …|For example, last week I ran three times.
+eg|One time, I …|Una vez …|One time, I lost my passport.
+ag|I think so too.|Yo también lo creo.|It's a beautiful city. – I think so too.
+ag|You're right.|Tienes razón.|You're right. The train is faster.
+di|I'm not sure about that.|No estoy seguro de eso.|I'm not sure about that. It's quite expensive.
+di|I don't agree, because …|No estoy de acuerdo, porque …|I don't agree, because it's too far.
+xp|When I was a child, I …|Cuando era niño, yo …|When I was a child, I played in the street.
+xp|I've been to …|He estado en …|I've been to Arequipa twice.
+ju|It's better because …|Es mejor porque …|The bus is better because it's cheaper.
+ju|I decided to … because …|Decidí … porque …|I decided to study at night because I work.
+de|At first, … but then …|Al principio … pero luego …|At first, I was nervous, but then I enjoyed it.
+de|It's … er than …, but …|Es más … que …, pero …|It's smaller than my old house, but it's quieter.
+co|because of / that's why|a causa de / por eso|I was late because of the traffic.
+co|first, then, after that, finally|primero, luego, después, al final|First we ate, and after that we danced.
+ov|In my opinion, …|En mi opinión, …|In my opinion, it's too expensive.
+ov|I prefer … because …|Prefiero … porque …|I prefer the beach because it's relaxing.
+cl|Sorry, I didn't catch that.|Perdón, no te entendí.|Sorry, I didn't catch that. Can you say it again?
+cl|Do you mean …?|¿Quieres decir …?|Do you mean this Friday?
+kt|Can you tell me more?|¿Me cuentas más?|That sounds fun. Can you tell me more?
+kt|What about you?|¿Y tú qué?|I love comedies. What about you?
+@B1
+st|I've been meaning to ask you about …|Hace tiempo quería preguntarte por …|I've been meaning to ask you about your new job.
+st|Have you got a minute? I'd like to talk about …|¿Tienes un minuto? Quisiera hablar de …|Have you got a minute? I'd like to talk about the trip.
+as|What's it like to …?|¿Cómo es …?|What's it like to live alone?
+as|How long have you …?|¿Hace cuánto …?|How long have you played the guitar?
+ex|What do you mean by …?|¿Qué quieres decir con …?|What do you mean by "a good friend"?
+ex|How does that work?|¿Cómo funciona eso?|You work and study. How does that work?
+op|How do you feel about …?|¿Qué te parece …?|How do you feel about living abroad?
+op|Do you agree that …?|¿Estás de acuerdo con que …?|Do you agree that money changes people?
+fu|What made you decide that?|¿Qué te hizo decidir eso?|You left your job. What made you decide that?
+fu|So how did it end?|¿Y cómo terminó?|You missed the flight! So how did it end?
+ch|That reminds me of …|Eso me recuerda a …|That reminds me of something that happened to me.
+ch|Speaking of …, …|Hablando de …, …|Speaking of food, have you tried the new place?
+sk|That's a good question. I suppose …|Buena pregunta. Supongo que …|That's a good question. I suppose I'd choose the city.
+sk|I've never thought about it, but …|Nunca lo había pensado, pero …|I've never thought about it, but maybe you're right.
+mo|Not only that, but …|No solo eso, sino que …|Not only that, but it was also free.
+mo|What I like most is …|Lo que más me gusta es …|What I like most is the people.
+re|The main reason is that …|La razón principal es que …|The main reason is that I need experience.
+re|One reason is … Another is …|Una razón es … Otra es …|One reason is the price. Another is the time.
+eg|For instance, …|Por ejemplo, …|For instance, my brother learned with songs.
+eg|A good example of this is …|Un buen ejemplo de esto es …|A good example of this is my neighbour.
+ag|I completely agree with you.|Estoy totalmente de acuerdo contigo.|I completely agree with you. It's unfair.
+ag|That's true, and besides, …|Es verdad, y además …|That's true, and besides, it's healthy.
+di|I see what you mean, but …|Entiendo lo que dices, pero …|I see what you mean, but it isn't so easy.
+di|I'm afraid I don't agree.|Me temo que no estoy de acuerdo.|I'm afraid I don't agree. It depends on the person.
+xp|A couple of years ago, I …|Hace un par de años …|A couple of years ago, I worked in a shop.
+xp|Something similar happened to me when …|Me pasó algo parecido cuando …|Something similar happened to me when I moved.
+ju|I say that because …|Lo digo porque …|I say that because I've tried both.
+ju|If I hadn't …, I wouldn't have …|Si no hubiera …, no habría …|If I hadn't asked, I wouldn't have learned.
+de|On the one hand, … On the other hand, …|Por un lado … Por otro lado …|On the one hand, it's fast. On the other hand, it's expensive.
+de|In the end, I realised that …|Al final me di cuenta de que …|In the end, I realised that I was wrong.
+co|however / although|sin embargo / aunque|Although it was raining, we went out.
+co|as a result / besides|como resultado / además|I didn't sleep. As a result, I failed the exam.
+ov|From my point of view, …|Desde mi punto de vista, …|From my point of view, it's a mistake.
+ov|It depends on …|Depende de …|It depends on how much time you have.
+cl|Could you explain that again, please?|¿Podrías explicarlo otra vez?|Could you explain that again, please?
+cl|So what you're saying is …?|¿Entonces dices que …?|So what you're saying is that you'd never go back?
+kt|That's interesting. How come?|Qué interesante. ¿Y eso por qué?|That's interesting. How come you left?
+kt|What would you do if …?|¿Qué harías si …?|What would you do if you lost your job?
+@B2
+st|I came across something interesting about … the other day.|El otro día encontré algo interesante sobre …|I came across something interesting about remote work the other day.
+st|What's your take on …?|¿Cuál es tu opinión sobre …?|What's your take on mass tourism?
+as|I was wondering whether …|Me preguntaba si …|I was wondering whether you'd ever considered moving.
+as|To what extent do you …?|¿Hasta qué punto …?|To what extent do you trust the news?
+ex|Could you elaborate on that?|¿Podrías desarrollar eso?|You said it was unfair. Could you elaborate on that?
+ex|What makes you say that?|¿Por qué lo dices?|What makes you say that it won't work?
+op|Where do you stand on …?|¿Qué postura tienes sobre …?|Where do you stand on banning cars?
+op|Would you go as far as to say that …?|¿Llegarías a decir que …?|Would you go as far as to say that it's useless?
+fu|And how did that affect …?|¿Y cómo afectó eso a …?|And how did that affect your family?
+fu|Looking back, would you …?|Mirando atrás, ¿tú …?|Looking back, would you do the same?
+ch|On a slightly different note, …|Cambiando un poco de tema, …|On a slightly different note, how's your project going?
+ch|That brings me to another point: …|Eso me lleva a otro punto: …|That brings me to another point: who pays for it?
+sk|Let me put it this way: …|Déjame decirlo así: …|Let me put it this way: I wouldn't do it twice.
+sk|I haven't made up my mind, but …|Aún no me decido, pero …|I haven't made up my mind, but I lean towards yes.
+mo|On top of that, …|Encima de eso, …|On top of that, the rent went up.
+mo|What's more, …|Es más, …|What's more, it saves energy.
+re|This is largely due to …|Esto se debe en gran parte a …|This is largely due to the lack of transport.
+re|There are two main reasons for this.|Hay dos razones principales para esto.|There are two main reasons for this: cost and time.
+eg|Take …, for instance.|Mira el caso de …, por ejemplo.|Take my cousin, for instance. She works from home.
+eg|A case in point is …|Un caso claro es …|A case in point is the new bike lane.
+ag|I couldn't agree more.|No podría estar más de acuerdo.|I couldn't agree more. It's overdue.
+ag|You've got a point there.|Ahí tienes razón.|You've got a point there. I hadn't considered that.
+di|I take your point, but …|Entiendo tu punto, pero …|I take your point, but who would pay for it?
+di|That's one way of looking at it. However, …|Es una forma de verlo. Sin embargo, …|That's one way of looking at it. However, not everybody can choose.
+xp|From my own experience, …|Por experiencia propia, …|From my own experience, it takes about a year.
+xp|I'll never forget the time when …|Nunca olvidaré la vez que …|I'll never forget the time when I gave my first talk.
+ju|The evidence suggests that …|La evidencia sugiere que …|The evidence suggests that breaks help.
+ju|Otherwise, …|De lo contrario, …|We must act now. Otherwise, it'll be worse.
+de|That said, …|Dicho esto, …|It's useful. That said, it isn't for everybody.
+de|If that were the case, …|Si ese fuera el caso, …|If that were the case, nobody would study.
+co|whereas / despite|mientras que / a pesar de|I like cities, whereas my wife prefers the country.
+co|therefore / moreover|por lo tanto / además|It's cheaper. Moreover, it's cleaner.
+ov|I'm in favour of … as long as …|Estoy a favor de … siempre que …|I'm in favour of it as long as it's voluntary.
+ov|I'm not entirely convinced that …|No estoy del todo convencido de que …|I'm not entirely convinced that it works.
+cl|If I understand you correctly, …|Si te entiendo bien, …|If I understand you correctly, you'd close it.
+cl|Could you be more specific?|¿Podrías ser más específico?|"Later" is vague. Could you be more specific?
+kt|I'd be interested to hear …|Me interesaría escuchar …|I'd be interested to hear how you solved it.
+kt|What do you reckon would happen if …?|¿Qué crees que pasaría si …?|What do you reckon would happen if it were free?
+@C1
+st|I've been turning something over in my mind: …|Le he estado dando vueltas a algo: …|I've been turning something over in my mind: do we choose our habits?
+st|I'd love to pick your brain about …|Me encantaría consultarte sobre …|I'd love to pick your brain about urban planning.
+as|What would you say lies behind …?|¿Qué dirías que hay detrás de …?|What would you say lies behind this distrust?
+as|How do you reconcile … with …?|¿Cómo concilias … con …?|How do you reconcile growth with fairness?
+ex|Could you walk me through your reasoning?|¿Me explicas tu razonamiento paso a paso?|Could you walk me through your reasoning?
+ex|In what sense?|¿En qué sentido?|You called it dangerous. In what sense?
+op|I'd be curious to know where you'd draw the line.|Me gustaría saber dónde pondrías el límite.|I'd be curious to know where you'd draw the line on privacy.
+op|Does that strike you as fair?|¿Te parece justo?|They pay more for less. Does that strike you as fair?
+fu|You mentioned … a moment ago. How does that fit in?|Mencionaste … hace un momento. ¿Cómo encaja?|You mentioned trust a moment ago. How does that fit in?
+fu|Doesn't that rather imply that …?|¿Eso no implica más bien que …?|Doesn't that rather imply that nobody is responsible?
+ch|If I may come at this from another angle, …|Si puedo verlo desde otro ángulo, …|If I may come at this from another angle, who benefits?
+ch|This may be a tangent, but …|Quizás me desvío, pero …|This may be a tangent, but have you read the report?
+sk|Bear with me while I find the right word.|Dame un momento para hallar la palabra.|It was, bear with me while I find the right word, unsettling.
+sk|I'm thinking aloud here, but …|Estoy pensando en voz alta, pero …|I'm thinking aloud here, but perhaps both are true.
+mo|What is often overlooked is …|Lo que suele pasarse por alto es …|What is often overlooked is the human cost.
+mo|This is compounded by …|A esto se suma …|This is compounded by rising rents.
+re|It stems from …|Nace de …|It stems from a fear of losing control.
+re|What this boils down to is …|Esto se reduce a …|What this boils down to is trust.
+eg|This is best illustrated by …|Lo que mejor lo ilustra es …|This is best illustrated by what happened in my town.
+eg|One need only look at …|Basta con mirar …|One need only look at the queues outside the clinic.
+ag|That's precisely the point.|Ese es justamente el punto.|That's precisely the point: nobody asked them.
+ag|I'd go along with that, up to a point.|Lo apoyaría, hasta cierto punto.|I'd go along with that, up to a point.
+di|I'd question the assumption that …|Cuestionaría el supuesto de que …|I'd question the assumption that more is better.
+di|I'm inclined to disagree.|Me inclino a no estar de acuerdo.|I'm inclined to disagree, much as I respect the idea.
+xp|What brought it home to me was …|Lo que me lo hizo ver fue …|What brought it home to me was my father's illness.
+xp|I had always assumed … until …|Siempre había supuesto … hasta que …|I had always assumed it was easy until I tried it.
+ju|My reasoning is as follows: …|Mi razonamiento es el siguiente: …|My reasoning is as follows: it's cheaper to prevent than to cure.
+ju|On balance, the case for … is stronger.|En conjunto, el argumento a favor de … es más fuerte.|On balance, the case for waiting is stronger.
+de|Admittedly, … Nevertheless, …|Es cierto que … No obstante, …|Admittedly, it's slow. Nevertheless, it works.
+de|This raises a further question: …|Esto plantea otra pregunta: …|This raises a further question: who decides?
+co|nevertheless / by contrast|no obstante / en cambio|Cities grow; villages, by contrast, are emptying.
+co|insofar as / hence|en la medida en que / de ahí|It's fair insofar as everyone can apply.
+ov|I'd argue that …|Yo sostendría que …|I'd argue that it does more harm than good.
+ov|It's debatable whether …|Es discutible si …|It's debatable whether it helped.
+cl|Am I right in thinking that …?|¿Hago bien en pensar que …?|Am I right in thinking that you oppose the plan?
+cl|Let me rephrase that.|Déjame reformularlo.|Let me rephrase that: it isn't wrong, it's incomplete.
+kt|I'd be interested in your take on the opposite view.|Me interesa qué piensas de la postura contraria.|I'd be interested in your take on the opposite view.
+kt|Which begs the question: …|Lo que nos lleva a preguntar: …|Which begs the question: why now?
+@C2
+st|There's a question I keep coming back to: …|Hay una pregunta a la que siempre vuelvo: …|There's a question I keep coming back to: can kindness be taught?
+st|Indulge me for a moment: suppose that …|Permíteme un momento: supón que …|Indulge me for a moment: suppose that nobody had to work.
+as|What would it take for you to …?|¿Qué haría falta para que tú …?|What would it take for you to change your mind?
+as|Is there not a tension between … and …?|¿No hay una tensión entre … y …?|Is there not a tension between freedom and safety?
+ex|I'm not sure I follow the last step.|No estoy seguro de seguir el último paso.|I'm not sure I follow the last step. Why must it be so?
+ex|How would you unpack that?|¿Cómo desmenuzarías eso?|"Authentic" is a slippery word. How would you unpack that?
+op|Do you find that persuasive?|¿Te resulta convincente?|He says it's inevitable. Do you find that persuasive?
+op|I suspect you see it differently.|Sospecho que tú lo ves de otra manera.|I suspect you see it differently.
+fu|Pressing the point a little, …|Insistiendo un poco en el punto, …|Pressing the point a little, would you say so to his face?
+fu|And yet you said earlier that …|Y sin embargo dijiste antes que …|And yet you said earlier that nobody is to blame.
+ch|At the risk of digressing, …|A riesgo de irme por las ramas, …|At the risk of digressing, I'd like to mention my aunt.
+ch|Which, oddly enough, brings us back to …|Lo que, curiosamente, nos devuelve a …|Which, oddly enough, brings us back to money.
+sk|I'm groping for the right way to put this.|Busco a tientas cómo decirlo.|I'm groping for the right way to put this: it's true but unkind.
+sk|Let me circle back to that in a moment.|Déjame volver a eso en un momento.|Let me circle back to that in a moment.
+mo|To say nothing of …|Por no hablar de …|It's costly, to say nothing of the noise.
+mo|The subtler point, though, is that …|Pero el punto más sutil es que …|The subtler point, though, is that he believed it.
+re|This is rooted in …|Esto tiene su raíz en …|This is rooted in a very old fear.
+re|If only because …|Aunque solo sea porque …|I'd keep it, if only because my father made it.
+eg|I'm put in mind of …|Me hace pensar en …|I'm put in mind of a teacher who never raised her voice.
+eg|To take a homely example, …|Por poner un ejemplo casero, …|To take a homely example, nobody measures salt twice.
+ag|You've put your finger on it.|Has dado en el clavo.|You've put your finger on it: we're afraid of being ordinary.
+ag|I'd concede as much.|Eso lo concedo.|It's imperfect; I'd concede as much.
+di|I'd take issue with the premise.|Discreparía de la premisa.|I'd take issue with the premise: who says it's a race?
+di|That's true as far as it goes.|Es cierto, pero se queda corto.|That's true as far as it goes. It leaves out the losers.
+xp|I say this as someone who …|Lo digo como alguien que …|I say this as someone who failed twice.
+xp|It wasn't until … that I grasped …|No fue hasta … que comprendí …|It wasn't until I left that I grasped what I had.
+ju|It hardly follows that …|De ahí no se deduce que …|He's rich; it hardly follows that he's wise.
+ju|The burden of proof lies with …|La carga de la prueba recae en …|The burden of proof lies with those who want the change.
+de|Were we to accept that, …|Si aceptáramos eso, …|Were we to accept that, nobody could ever apologise.
+de|Be that as it may, …|Sea como sea, …|Be that as it may, someone has to decide.
+co|albeit / notwithstanding|aunque / no obstante|It was a success, albeit a small one.
+co|not least because / lest|sobre todo porque / para que no|I'd wait, not least because we're tired.
+ov|I've come to believe that …|He llegado a creer que …|I've come to believe that patience is a form of respect.
+ov|I'm of two minds about …|Estoy dividido respecto a …|I'm of two minds about forgiving him.
+cl|If I've understood you rightly, …|Si te he comprendido bien, …|If I've understood you rightly, you'd rather not know.
+cl|That's not quite what I meant.|No es exactamente lo que quise decir.|That's not quite what I meant. I meant careful, not cold.
+kt|Where does that leave us?|¿En qué nos deja eso?|So both are right. Where does that leave us?
+kt|Humour me: what if the opposite were true?|Sígueme la corriente: ¿y si fuera al revés?|Humour me: what if the opposite were true?

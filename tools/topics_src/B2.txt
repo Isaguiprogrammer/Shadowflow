@@ -1,0 +1,500 @@
+# 🛍️|Gustos y consumo|Taste and consumer choices
+G Discutir cómo influyen los gustos y el entorno en lo que compramos, y defender tu postura.
+S You are Emma, a market researcher who believes that people never really choose freely.
+P Emma buys the same trainers as her friends, admits it, once queued five hours for a phone; she loves second-hand furniture.
+V n|brand|marca|empresa o producto|I'm loyal to one brand.
+V n|peer pressure|presión del grupo|influencia de otros|Peer pressure affects what we wear.
+V v|influence|influir en|sin preposición|Friends influence our choices.
+V v|stand out|destacar|ser diferente|Teenagers want to stand out.
+V a|impulsive|impulsivo|sin pensar|I'm an impulsive shopper.
+V a|affordable|asequible|precio razonable|It's stylish and affordable.
+V x|To a certain extent, …|Hasta cierto punto, …|matizar|To a certain extent, I agree.
+V x|whether we like it or not|nos guste o no|algo inevitable|Whether we like it or not, image matters.
+1 What was the last thing you bought that you didn't need?; How would you describe your taste?
+2 Have your tastes changed since you were fifteen? What caused it?; Tell me about something you bought because everyone had it.
+3 Do we choose what we like, or do we like what we are shown?; Why are people willing to pay more for a famous brand?
+4 Compare someone who follows trends with someone who ignores them. Who is freer?; Some say that second-hand shopping is just another trend. How would you respond?
+5 Defiende o rechaza: «Nadie elige libremente lo que compra». Da 2 argumentos y responde a un contraargumento.||The student defends or rejects the statement "Nobody freely chooses what they buy", with two arguments and an answer to one counter-argument.
+A What made you queue for five hours?|¿Qué te hizo hacer cola cinco horas?
+A Do you think advertising works on you?|¿Crees que la publicidad funciona contigo?
+A What have you found out in your research?|¿Qué has descubierto en tu investigación?
+D A|Would you say your friends influence what you buy?
+D B|To a certain extent, yes. I'd like to think I'm independent, but I bought these trainers a week after my best friend did.
+D A|So was it really your choice?
+D B|Good question! I did like them, but I probably wouldn't have noticed them otherwise. Has that ever happened to you?
+M Do we choose what we buy freely?||I think we don't because of advertising.||I don't think we do completely. Advertising and friends influence us all the time. However, we can still decide if we need something or not, so we have some freedom.||I'd say we have less freedom than we believe. To begin with, we only choose between things we've been shown, and algorithms decide what those are. On top of that, there's peer pressure: at school I wouldn't have dared to wear unknown brands. Having said that, we aren't puppets. Once you know how the trick works, you can wait a day before buying, and in my case that has saved me a lot of money.
+# 🏡|Trabajo remoto|Remote work
+G Argumentar a favor y en contra del trabajo desde casa y negociar condiciones.
+S You are Mr Hughes, the director of a company that wants everyone back in the office five days a week.
+P Mr Hughes believes ideas are born in corridors, pays an expensive office, lost two good employees last month, misses the noise of people.
+V n|productivity|productividad|resultado por hora|Productivity went up at home.
+V n|commute|viaje al trabajo|ida y vuelta diaria|My commute takes an hour.
+V v|collaborate|colaborar|trabajar con otros|It's easier to collaborate in person.
+V v|cut costs|reducir costos|empresas|They closed the office to cut costs.
+V a|isolated|aislado|sin contacto|Some people feel isolated.
+V a|counterproductive|contraproducente|efecto contrario|Too much control is counterproductive.
+V x|The trouble with that is …|El problema con eso es …|objetar|The trouble with that is the traffic.
+V x|What if we …?|¿Y si …?|proponer|What if we tried it for three months?
+1 Would you rather work from home or in an office?; What distracts you most when you work or study?
+2 Describe your ideal working day.; Have you ever studied or worked online for a long time? How did it go?
+3 Does working from home make people more productive? Support your view.; What do companies lose when nobody meets in person?
+4 Compare the effects on a 23-year-old living alone and a parent of two.; Is it fair that some jobs can be done at home and others can't?
+5 Convence al señor Hughes de aceptar un modelo mixto: propón condiciones y responde a sus objeciones.||The student must convince Mr Hughes to accept a hybrid model, propose conditions and answer his objections.
+A Why did those two employees leave?|¿Por qué se fueron esos dos empleados?
+A How do you measure productivity?|¿Cómo mide la productividad?
+A What would change your mind?|¿Qué le haría cambiar de opinión?
+D A|I want everybody back in the office. Teams need to see each other.
+D B|I see your point, but is it necessary every day? Most of us spend two hours in traffic just to answer emails.
+D A|Ideas come up in corridors, not in emails.
+D B|That's true for some tasks. What if we came in on Tuesdays and Thursdays and used those days for meetings?
+M Does working from home make people more productive?||Yes, because they don't travel.||I think it does in many cases, since people save time and have fewer interruptions. On the other hand, some people get distracted at home or feel lonely.||It largely depends on the task and the person. For work that requires concentration, such as writing or programming, home is ideal: during my online year, I finished in four hours what used to take me six. For creative work, though, something gets lost, because a two-minute chat can solve what ten emails can't. That's why I'd argue that the question isn't where we work, but what for.
+# ✈️|Estudiar en el extranjero|Studying abroad
+G Desarrollar una opinión con razones, ejemplos y ventajas y desventajas.
+S You are Ingrid, an adviser at a scholarship foundation with money for only one student.
+P Ingrid studied in Japan for a year, was homesick for three months, now speaks Japanese; the scholarship covers the course but not the food.
+V n|scholarship|beca|ayuda para estudiar|She won a scholarship.
+V n|homesickness|nostalgia del hogar|extrañar tu casa|Homesickness hits you after a month.
+V v|broaden your horizons|ampliar tus horizontes|abrir la mente|Travelling broadens your horizons.
+V v|settle in|adaptarse|a un lugar nuevo|It took me weeks to settle in.
+V a|challenging|desafiante|difícil pero bueno|It's a challenging experience.
+V a|invaluable|invaluable|muy valioso|The experience was invaluable.
+V x|From a financial point of view, …|Desde el punto de vista económico, …|enfocar un argumento|From a financial point of view, it's risky.
+V x|the benefits outweigh the drawbacks|los beneficios superan las desventajas|concluir|I believe the benefits outweigh the drawbacks.
+1 Have you ever thought about studying abroad?; Which country would you choose, and why?
+2 What would you find hardest about living in another country?; Do you know anyone who has done it? What happened?
+3 What do you think about studying abroad: is it really beneficial? Give at least two reasons and an example.; Do students come back more mature, or just with more photos?
+4 Compare one year abroad with four years at a good local university.; Do countries lose talent when their best students leave?
+5 Solo hay una beca. Explica por qué deberías recibirla tú, qué harás al volver y qué riesgo ves.||There is only one scholarship. The student explains why he or she should get it, what he or she will do afterwards and what risk he or she sees.
+A How did you deal with being homesick?|¿Cómo manejaste la nostalgia?
+A What does the scholarship not cover?|¿Qué no cubre la beca?
+A What do you look for in a candidate?|¿Qué busca en un candidato?
+D A|What do you think about studying abroad?
+D B|I'm all for it. Apart from the language, it forces you to solve your own problems. My cousin couldn't even cook an egg before she went to Germany.
+D A|And what about the cost?
+D B|That's the main drawback, of course. Did you have a scholarship when you went to Japan?
+M What do you think about studying abroad?||I think it's good.||I think it's beneficial because you learn the language faster and you become more independent. For example, my cousin went to Germany and came back speaking fluently. The main problem is the cost.||I'm strongly in favour of it, mainly for two reasons. First, you learn things no classroom can teach: how to open a bank account in another language, or how to make friends from zero. Second, it changes the way you see your own country. That said, it isn't for everyone; from a financial point of view, it can leave a family in debt. If there's a scholarship, though, I'd say the benefits clearly outweigh the drawbacks.
+# 🤖|La IA en el trabajo|AI at work
+G Evaluar cómo la inteligencia artificial cambia los empleos y proponer soluciones.
+S You are Tariq, the owner of a small design agency thinking of replacing two employees with AI.
+P Tariq pays five designers, clients want faster work, he feels guilty, he uses AI for emails, one designer has worked with him for 12 years.
+V n|workforce|fuerza laboral|todos los trabajadores|The workforce needs training.
+V n|automation|automatización|máquinas hacen el trabajo|Automation is changing factories.
+V v|adapt to|adaptarse a|cambios|We have to adapt to new tools.
+V v|take over|encargarse de, reemplazar|asumir una tarea|AI has taken over the boring tasks.
+V a|repetitive|repetitivo|siempre igual|Repetitive jobs will disappear.
+V a|skilled|calificado|con habilidades|Skilled workers are safer.
+V x|It's only a matter of time before …|Es cuestión de tiempo que …|predecir|It's only a matter of time before it happens.
+V x|rather than|en vez de|contrastar|Train people rather than fire them.
+1 Do you use AI in your studies or work?; What was the last thing you asked it?
+2 Which of your tasks could a machine do?; Has technology already changed a job in your family?
+3 Which jobs are safe from AI, and why?; Does AI make us lazier or more creative? Support your answer.
+4 Compare this change with the arrival of the internet.; Should companies that replace people pay a special tax?
+5 Tariq debe elegir: despedir a 2 personas, capacitar al equipo o no usar IA. Decide y defiende tu plan con un ejemplo.||Tariq must choose: dismiss two people, train the team or refuse to use AI. The student decides and defends a plan with an example.
+A What do your clients complain about?|¿De qué se quejan tus clientes?
+A Have you talked to your team about it?|¿Has hablado con tu equipo de esto?
+A What can't the AI do for you?|¿Qué no puede hacer la IA por ti?
+D A|I'm thinking of using AI instead of hiring designers.
+D B|I'd be careful with that. AI is fast, but it doesn't know your clients. Who would notice if something looked wrong?
+D A|That's a fair point. But my competitors are cheaper now.
+D B|Then why don't you train your designers to use it? My sister's company did that, and nobody lost their job.
+M Which jobs are safe from AI?||Doctors, because they are human.||I think jobs that need human contact are safer, for example nurses or teachers. AI can help them, but it can't replace them completely.||No job is completely safe, but some are harder to replace. Those that combine physical skill with unpredictable situations, like plumbing, will probably survive; every house is different. The same goes for jobs based on trust: when my grandmother was ill, what calmed her down was the nurse's hand, not the information. What I do think will vanish are repetitive tasks, rather than entire professions.
+# 🌟|Fama e influencers|Fame and influencers
+G Opinar sobre la influencia de los famosos y su responsabilidad.
+S You are Jordan, an influencer with two million followers. You feel exhausted and are considering quitting.
+P Jordan started at 16, earns more than a doctor, once promoted a diet tea he never tried, can't go out without being filmed.
+V n|follower|seguidor|en redes|He has two million followers.
+V n|audience|audiencia, público|quien te ve|Know your audience.
+V v|promote|promocionar|productos, ideas|She promotes healthy food.
+V v|take advantage of|aprovecharse de|usar a favor|Some brands take advantage of teenagers.
+V a|genuine|genuino|sincero|Her videos feel genuine.
+V a|misleading|engañoso|da una idea falsa|That advert is misleading.
+V x|It comes at a price|Tiene un costo|consecuencia negativa|Fame comes at a price.
+V x|set an example|dar el ejemplo|influir con actos|Famous people should set an example.
+1 Do you follow any influencers?; What do you like about them?
+2 Has an influencer ever convinced you to buy or do something?; Would you like to be famous? Why or why not?
+3 Is being an influencer a real job? Defend your view.; Are influencers responsible for what their followers do?
+4 Compare the celebrities of your parents' time with today's.; Should there be laws about advertising on social media? What could go wrong?
+5 Jordan quiere dejarlo todo, pero 5 personas dependen de su canal. Aconséjalo considerando ambos lados.||Jordan wants to quit, but five people depend on the channel for their income. The student advises Jordan, considering both sides.
+A What's the hardest part of your day?|¿Qué es lo más difícil de tu día?
+A Do you regret promoting that tea?|¿Te arrepientes de promocionar ese té?
+A How did it all start?|¿Cómo empezó todo?
+D A|Everyone thinks my life is perfect. It isn't.
+D B|I can imagine. Being watched all day must be exhausting. What bothers you most?
+D A|That I can't make a mistake. Millions of people will see it.
+D B|Then maybe you could show your mistakes on purpose. I trust people more when they aren't perfect.
+M Is being an influencer a real job?||Yes, because they earn money.||Yes, I think it is. They plan, film and edit videos, and they deal with brands. It may look easy, but it takes many hours.||I'd say it is, although it depends on what they do. A friend of mine runs a small cooking channel, and she spends thirty hours a week filming, editing and answering comments, which is more than some office jobs. What bothers me is when someone sells a product they've never used; that isn't work, it's cheating. So it's a real job, provided that they take the responsibility that comes with it.
+# 👗|Moda rápida|Fast fashion
+G Discutir el costo real de la ropa barata y quién debe actuar.
+S You are Valentina, who runs a cheap clothes shop in the centre. Someone has painted "Shame!" on your window.
+P Valentina employs nine women, sells T-shirts for 4 pounds, her suppliers are abroad, she grew up poor and wore other people's clothes.
+V n|supplier|proveedor|quien te vende|Our supplier is in Asia.
+V n|landfill|vertedero|donde va la basura|Most clothes end up in a landfill.
+V v|exploit|explotar|abusar de trabajadores|Some factories exploit their workers.
+V v|afford|permitirse|poder pagar|Not everyone can afford quality.
+V a|disposable|desechable|usar y botar|We treat clothes as disposable.
+V a|ethical|ético|correcto moralmente|I look for ethical brands.
+V x|at the expense of|a costa de|daño a otros|Cheap clothes at the expense of workers.
+V x|It's easy to say, but …|Es fácil decirlo, pero …|matizar|It's easy to say, but not everyone can do it.
+1 How often do you buy clothes?; Do you check where they are made?
+2 What do you do with clothes you no longer wear?; Tell me about something you've worn for years.
+3 Who is more to blame: the brands or the customers? Justify it.; Why do people buy things they'll only wear once?
+4 Compare buying one expensive jacket with five cheap ones.; Is criticising cheap clothes unfair to people with little money?
+5 Valentina te pide 3 cambios realistas para su tienda sin despedir a nadie. Propónlos y defiéndelos.||Valentina asks for three realistic changes for her shop without dismissing anyone. The student proposes and defends them.
+A Do you know who makes your clothes?|¿Sabe quién hace su ropa?
+A How did your customers react?|¿Cómo reaccionaron sus clientes?
+A Would you pay more for ethical clothes?|¿Pagaría más por ropa ética?
+D A|People blame me, but my customers can't pay 40 pounds for a shirt.
+D B|I understand that, and I don't think you're the villain. But don't you wonder how a T-shirt can cost only four pounds?
+D A|Of course I do. But if I raise prices, I close.
+D B|Perhaps you could start with one line of better clothes. Would your suppliers agree to that?
+M Who is to blame for fast fashion?||The companies, because they want money.||I think companies are the most responsible because they decide how to produce. But customers are also responsible if they buy too much.||Both sides share the blame, but not equally. Brands know exactly what happens in their factories, whereas most customers have no idea. It's also easy to say "buy less, buy better", but when I was a student, I simply couldn't afford it. For that reason, I'd put the pressure on companies and governments first. Once the rules are clear, choosing well becomes much easier for the rest of us.
+# 🗿|Turismo masivo|Mass tourism
+G Debatir los beneficios y daños del turismo y negociar límites.
+S You are Mayor Quispe, of a small town near a famous ruin. Half the town lives from tourism, the other half wants fewer visitors.
+P The mayor: 5,000 visitors a day, rents have doubled, the river is dirty, young people no longer leave because there is work.
+V n|income|ingresos|dinero que entra|Tourism is our main income.
+V n|heritage|patrimonio|cultura e historia|We must protect our heritage.
+V v|attract|atraer|visitantes|The ruins attract millions.
+V v|damage|dañar|causar deterioro|Crowds damage the site.
+V a|overcrowded|abarrotado|demasiada gente|The square is overcrowded.
+V a|sustainable|sostenible|dura en el tiempo|We need sustainable tourism.
+V x|a double-edged sword|un arma de doble filo|bueno y malo|Tourism is a double-edged sword.
+V x|strike a balance|encontrar un equilibrio|entre dos cosas|We need to strike a balance.
+1 What is the most touristic place in your country?; Have you been there? What was it like?
+2 How do tourists behave in your city?; Have you ever been in a place ruined by too many visitors?
+3 Does tourism help local people or only big companies? Give an example.; Should visitors pay a higher price than locals?
+4 Compare a cheap backpacker with a luxury tourist: who is better for a town?; Would limiting visitors be fair to people who saved for years to come?
+5 El alcalde propone bajar de 5.000 a 2.000 visitantes diarios. Apóyalo o recházalo con argumentos y una alternativa.||The mayor wants to go from 5,000 to 2,000 visitors a day. The student supports or rejects this with arguments and an alternative.
+A Who earns most from tourism here?|¿Quién gana más con el turismo aquí?
+A What do the shop owners say?|¿Qué dicen los dueños de tiendas?
+A Have you tried charging an entrance fee?|¿Han probado cobrar una entrada?
+D A|Half my town wants more tourists, and the other half wants none.
+D B|It's a double-edged sword, isn't it? In my city, tourism created jobs, but my aunt had to move because of the rent.
+D A|The same is happening here. What would you do?
+D B|I'd limit the number per hour rather than per day. How many people visit in the morning?
+M Does tourism benefit local people?||Yes, because it gives jobs.||It does, because it creates jobs in hotels, restaurants and transport. However, prices go up, and the best profits often go to foreign companies.||It can, but not automatically. In Cusco, for instance, thousands of families live from it, and that shouldn't be underestimated. On the other hand, when a chain owns the hotel, the bus and the restaurant, very little stays in the town, while the locals pay higher rents. In my view, what makes the difference is who owns the businesses. If local people have a real share, tourism can keep a place alive instead of emptying it.
+# 🎓|¿Vale la pena la universidad?|Is university worth it?
+G Defender una postura sobre los estudios con datos, ejemplos y contraargumentos.
+S You are Declan, 18. You got into a good university, but you want to be an electrician.
+P Declan's parents never studied, they cried with happiness when he was accepted; he fixes everything at home; the degree is five years.
+V n|qualification|título, calificación|estudio reconocido|You need a qualification.
+V n|trade|oficio|trabajo manual calificado|He learned a trade.
+V v|drop out|abandonar los estudios|dejar a medias|My friend dropped out.
+V v|pay off|dar frutos|el esfuerzo vale|Hard work pays off.
+V a|well-paid|bien pagado|buen sueldo|It's a well-paid job.
+V a|overrated|sobrevalorado|no es tan bueno|Some degrees are overrated.
+V x|There's no guarantee that …|No hay garantía de que …|matizar|There's no guarantee that you'll find work.
+V x|in the long run|a la larga|largo plazo|In the long run, it's worth it.
+1 Did you go, or do you want to go, to university?; Who influenced that decision?
+2 What have you learned outside school that is really useful?; Do you know anyone successful without a degree?
+3 Is a degree still necessary to get a good job? Defend your answer.; Do universities teach what companies need?
+4 Compare a graduate with no experience and a worker with five years of it.; Is there prejudice against manual jobs in your country? Why?
+5 Declan debe decidir el lunes. Dile qué harías, considera a sus padres y anticipa un problema.||Declan must decide on Monday. The student says what he or she would do, takes his parents into account and anticipates a problem.
+A Have you told your parents?|¿Se lo has dicho a tus padres?
+A Why do you like being an electrician?|¿Por qué te gusta ser electricista?
+A Could you do both?|¿Podrías hacer las dos cosas?
+D A|I got a place at university, but I don't want to go.
+D B|That's a big decision. What would you rather do?
+D A|I want to be an electrician. I'm good at it.
+D B|There's nothing wrong with that. My neighbour is one, and he earns more than my brother, who has a master's degree. Are you worried about your parents' reaction?
+M Is a degree necessary to get a good job?||No, because experience is more important.||Not always. In some areas, like medicine, you need it. But in others, companies prefer people with experience and practical skills.||I'd argue that it's becoming less essential, though it still opens doors. Clearly, nobody wants a surgeon without a degree. But in fields such as design or programming, what you can show matters more than a piece of paper: a friend of mine was hired because of an app he'd built at home. The risk is that, without a degree, you may find it harder to be promoted. So I'd say it depends on the field, not on prestige.
+# ⚖️|Vida y trabajo en equilibrio|Work-life balance
+G Analizar prioridades, comparar modelos y defender límites.
+S You are Monica, a lawyer who has just missed her daughter's school play for the third time.
+P Monica earns very well, works 60 hours a week, her daughter is 9, her partner stopped working, her boss replies at 2 a.m.
+V n|priority|prioridad|lo más importante|My family is my priority.
+V n|burnout|agotamiento laboral|cansancio extremo|He suffered from burnout.
+V v|set limits|poner límites|decir basta|You have to set limits.
+V v|juggle|compaginar|varias tareas a la vez|She juggles two jobs.
+V a|ambitious|ambicioso|quiere llegar lejos|I'm ambitious, but not at any price.
+V a|guilty|culpable|sentimiento|I feel guilty when I rest.
+V x|at the end of the day|al fin y al cabo|conclusión|At the end of the day, it's only a job.
+V x|have second thoughts|tener dudas|replantearse|I'm having second thoughts about my job.
+1 How many hours a day do you work or study?; What do you do as soon as you finish?
+2 Have you ever missed something important because of work or study?; How did your parents balance work and family?
+3 Is it possible to be very successful and have a full personal life?; Why do people brag about being busy?
+4 Compare a country with 35-hour weeks and one with 48.; Should it be illegal to send work messages at night? Who might object?
+5 A Monica le ofrecen ser socia: el doble de sueldo y más horas. Ayúdala a decidir y defiende tu posición.||Monica is offered a partnership: twice the money and even more hours. The student helps her decide and defends his or her position.
+A What did your daughter say?|¿Qué dijo tu hija?
+A What would happen if you said no to your boss?|¿Qué pasaría si le dijeras que no a tu jefe?
+A Do you still enjoy your work?|¿Todavía disfrutas tu trabajo?
+D A|I missed my daughter's play again.
+D B|That must hurt. What did she say to you?
+D A|She said, "It's fine, Mum." That was the worst part.
+D B|I remember my dad missing my matches. I didn't complain, but I noticed. Is there any way you could leave earlier once a week?
+M Can you be very successful and have a full personal life?||It's difficult, but possible.||I think it's possible if you organise your time and set limits. Some people work less but better. However, in some jobs it's almost impossible.||It depends on what we mean by success. If it means being at the top of a big company, then something usually has to be sacrificed, and it's often the family. My uncle was promoted three times and divorced twice! But if success means doing something well and being home for dinner, I know plenty of people who manage it. At the end of the day, nobody remembers how many emails you answered.
+# 📰|Noticias y desinformación|News and misinformation
+G Explicar cómo distinguir información confiable y debatir responsabilidades.
+S You are Gareth, whose father shares false health stories in the family chat every day.
+P Gareth's father is 68, a retired engineer, gets angry when corrected; one story made an aunt stop taking her medicine for a week.
+V n|source|fuente|origen de la información|Always check the source.
+V n|headline|titular|título de noticia|The headline was false.
+V v|spread|difundir, propagarse|noticias|Lies spread quickly.
+V v|check the facts|verificar los datos|comprobar|I always check the facts.
+V a|biased|parcial, sesgado|toma partido|That newspaper is biased.
+V a|trustworthy|confiable|puedes creerle|Is the site trustworthy?
+V x|take something at face value|creer algo sin cuestionarlo|ingenuidad|Don't take it at face value.
+V x|on closer inspection|al mirarlo mejor|descubrir algo|On closer inspection, the photo was old.
+1 Where do you get your news?; Do you read the full article or just the headline?
+2 Have you ever believed a false story? What was it?; What does your family share in the group chat?
+3 Why do false stories spread faster than true ones?; Who should stop them: the platforms, the state or us?
+4 Compare getting news from TV and from social media.; Is there a risk in letting companies decide what is true?
+5 Prepara lo que Gareth debe decirle a su padre sin ofenderlo, y ensáyalo: él hará de papá.||The student prepares what Gareth should say to his father without offending him. Then you play the father for one or two turns and react a little defensively.
+A How does your father react when you correct him?|¿Cómo reacciona tu papá cuando lo corriges?
+A Where does he find these stories?|¿Dónde encuentra esas historias?
+A What happened to your aunt?|¿Qué le pasó a tu tía?
+D A|My dad sends us fake news every morning.
+D B|Mine does too! I used to argue with him, but it only made things worse.
+D A|So what do you do now?
+D B|I ask him where he read it. Quite often he realises by himself that the source isn't trustworthy. Have you tried that?
+M Why do false stories spread so fast?||Because people share without reading.||Because they are surprising and emotional, so people share them without checking. Also, social networks show us what gets more reactions.||Mainly because they're designed to make us feel something. The truth is often complicated and a bit dull, whereas a lie can be as shocking as you like. Besides, we rarely question what confirms our ideas; I once shared a story about a politician I disliked, and on closer inspection the photo was ten years old. I was embarrassed, but it taught me to wait a minute before sharing. If we all did that, half of the problem would disappear.
+# 👵|Choque de generaciones|Generation gap
+G Comparar valores entre generaciones y defender una visión justa.
+S You are Walter, 72, who thinks that young people have it too easy.
+P Walter started work at 14, bought a house at 25 with one salary, doesn't understand therapy, secretly learns to play video games with his grandson.
+V n|upbringing|crianza|cómo te educaron|He had a strict upbringing.
+V n|values|valores|principios|We share the same values.
+V v|take for granted|dar por sentado|no valorar|We take the internet for granted.
+V v|look down on|menospreciar|creerse superior|Don't look down on young people.
+V a|spoilt|consentido|lo tiene todo|Some say we are spoilt.
+V a|open-minded|de mente abierta|acepta ideas|My grandmother is very open-minded.
+V x|Back then, …|En aquel entonces, …|hablar del pasado|Back then, nobody had a phone.
+V x|with all due respect|con todo respeto|discrepar con educación|With all due respect, I disagree.
+1 Do you get on well with older people?; What did your grandparents teach you?
+2 What was your parents' life like at your age?; What do you disagree about at home?
+3 Do young people today have an easier life? Defend your answer.; What can older people learn from the young?
+4 Compare finding a job and a house in 1980 and now.; Why does every generation criticise the next one?
+5 Walter dice que tu generación es floja. Respóndele con respeto, 2 argumentos y algo en lo que tenga razón.||Walter says that the student's generation is lazy. The student answers respectfully with two arguments and one thing Walter is right about.
+A What was your first job like?|¿Cómo fue su primer trabajo?
+A Was life really better back then?|¿De verdad la vida era mejor antes?
+A What does your grandson teach you?|¿Qué le enseña su nieto?
+D A|At your age, I already had a house and two children.
+D B|With all due respect, a house cost much less back then. Today, I'd need thirty years to pay for one.
+D A|Hmm. I hadn't thought of that.
+D B|But I do admire how hard you worked. Were you afraid of losing your job?
+M Do young people have an easier life today?||Yes, because they have technology.||In some ways, yes, because we have technology and more freedom. But it's more difficult to find a stable job or buy a house.||It's easier in some respects and harder in others. We can learn anything in seconds, and we're freer to be ourselves; my grandmother wasn't even allowed to finish school. On the other hand, my grandfather supported five children on one salary, which would be unthinkable today. I also think we live with constant comparison, which didn't exist back then. So rather than asking who suffered more, I'd ask what each side can learn.
+# 🚲|Una ciudad sin autos|Cities without cars
+G Debatir políticas de transporte y convencer a personas con intereses distintos.
+S You are Councillor Reyes. The city wants to close the centre to cars. You must present the plan tomorrow and you are nervous.
+P The councillor: shop owners fear losing 30% of customers; air is bad 200 days a year; buses are old; disabled people need access.
+V n|traffic jam|congestión, atasco|muchos autos|I was stuck in a traffic jam.
+V n|bike lane|ciclovía|para bicicletas|We need more bike lanes.
+V v|ban|prohibir|por ley|They want to ban cars.
+V v|encourage|fomentar, animar|persona + to|We should encourage people to walk.
+V a|pedestrian|peatonal|solo para caminar|It's a pedestrian street.
+V a|controversial|polémico|divide opiniones|It's a controversial plan.
+V x|provided that|siempre que|condición|I'd support it, provided that buses improve.
+V x|at first glance|a primera vista|primera impresión|At first glance, it seems impossible.
+1 How do you usually get around?; How long do you spend in traffic?
+2 What would you do if you couldn't use a car or bus tomorrow?; Describe the transport in your city.
+3 Would closing the centre to cars improve life there? Give two reasons and an example.; Who would lose out?
+4 Compare banning cars with making drivers pay to enter.; Is it fair to people who live far away and have no other option?
+5 Ensaya el discurso: defiende el plan ante comerciantes enojados y ofréceles algo a cambio.||The student rehearses the speech: defends the plan to angry shop owners and offers them something in return. Play a shop owner who objects once or twice.
+A What are the shop owners afraid of?|¿De qué tienen miedo los comerciantes?
+A Has any other city done it?|¿Alguna otra ciudad lo ha hecho?
+A How would disabled people get in?|¿Cómo entrarían las personas con discapacidad?
+D A|We want to close the centre to cars. People are furious.
+D B|I can understand them. If buses were better, I'd be in favour, but at the moment they're slow and always full.
+D A|So you're against it?
+D B|Not at all. I'd support it, provided that you improve transport first. When would it start?
+M Would closing the centre to cars improve the city?||Yes, because of the pollution.||I think so. The air would be cleaner, and it would be safer to walk. But the city must improve public transport first.||In principle, I'm in favour. To begin with, the air would be cleaner; in my district, you can literally see the pollution in the morning. Moreover, streets full of people tend to be good for business, as people walking stop and buy, whereas drivers don't. However, it would only work provided that buses were frequent and cheap. Otherwise, you'd simply be moving the traffic jam ten streets away.
+# 📺|Publicidad y niños|Advertising to children
+G Argumentar sobre límites éticos en la publicidad.
+S You are Felix, the marketing director of a cereal company. You have created a cartoon tiger that children love.
+P Felix: sales went up 40%, the cereal is 30% sugar, his own son asks for it, he believes that parents are responsible.
+V n|target audience|público objetivo|a quién va dirigido|Children are the target audience.
+V n|slogan|eslogan|frase publicitaria|It has a catchy slogan.
+V v|persuade|persuadir|convencer|Adverts persuade us without words.
+V v|regulate|regular|poner reglas|The state should regulate it.
+V a|vulnerable|vulnerable|fácil de dañar|Young children are vulnerable.
+V a|unethical|poco ético|moralmente malo|I find it unethical.
+V x|draw the line|poner el límite|hasta dónde|Where do we draw the line?
+V x|It's one thing to … and another to …|Una cosa es … y otra …|distinguir|It's one thing to inform and another to manipulate.
+1 Do you remember an advert from your childhood?; Did it make you want something?
+2 What adverts do children see today?; Have you seen a child ask for something because of an advert?
+3 Is it wrong to advertise to children? Give at least two arguments.; Are parents responsible for saying no?
+4 Compare advertising on TV with an influencer who plays with a toy.; Would banning these adverts hurt free children's programmes?
+5 Felix te ofrece un puesto para vender más cereal. Acepta con condiciones o recházalo, y justifícalo.||Felix offers the student a job to sell more cereal. The student accepts with conditions or refuses, and justifies it.
+A Would you give it to your own son?|¿Se lo daría a su propio hijo?
+A Why did you choose a tiger?|¿Por qué eligió un tigre?
+A Would less sugar reduce sales?|¿Menos azúcar reduciría las ventas?
+D A|Children love our tiger. What's wrong with that?
+D B|Nothing, if the cereal were healthy. But a five-year-old can't tell the difference between a story and an advert.
+D A|Their parents can.
+D B|True, but have you ever tried to say no to a tired child in a supermarket? Does your son eat it?
+M Is it wrong to advertise to children?||Yes, because they are children.||I think it is, because young children don't understand that someone wants to sell them something. Besides, many adverts are for unhealthy products.||I believe it is, at least below a certain age. Young children take everything literally: my niece was convinced that a cereal would make her fly! It's one thing to inform an adult, and another to manipulate someone who can't defend himself. I accept that parents have the last word, but they're competing with professionals who've studied how to win. For me, the line should be drawn at about twelve.
+# 🐘|Los animales y nosotros|Animals and us
+G Debatir el trato a los animales con distintos puntos de vista.
+S You are Dr Amara Osei, the director of a zoo that may be closed after protests.
+P Dr Osei: 300 animals, 12 born from species almost extinct, an elephant alone for ten years, many animals can't survive in the wild.
+V n|captivity|cautiverio|sin libertad|It was born in captivity.
+V n|species|especie|tipo de animal|It's an endangered species.
+V v|protect|proteger|cuidar de un peligro|Zoos can protect animals.
+V v|suffer|sufrir|dolor|Do these animals suffer?
+V a|endangered|en peligro de extinción|quedan pocos|Pandas were endangered.
+V a|cruel|cruel|hace daño|It's cruel to keep it alone.
+V x|I'm in two minds about …|Estoy indeciso sobre …|duda honesta|I'm in two minds about zoos.
+V x|There are two sides to …|Hay dos lados en …|equilibrar|There are two sides to this debate.
+1 Do you like zoos?; When did you last visit one?
+2 How do people treat animals in your country?; Has an animal ever been important in your life?
+3 Should zoos exist? Defend your answer with reasons.; Is it wrong to eat meat? How do you see it?
+4 Compare seeing an elephant in a zoo and in a documentary.; Some animals are only alive thanks to zoos. Does that change your opinion?
+5 Decide el futuro del zoológico: cerrarlo, transformarlo o mantenerlo. Presenta un plan para los animales.||The student decides the future of the zoo: close it, transform it or keep it, and presents a plan for the animals.
+A Why has the elephant been alone?|¿Por qué el elefante ha estado solo?
+A Could some animals be released?|¿Se podría liberar a algunos animales?
+A What do the protesters want?|¿Qué quieren los manifestantes?
+D A|They want to close my zoo. Do you agree with them?
+D B|I'm in two minds about it. I loved zoos as a child, but now I feel sad when I see an animal walking in circles.
+D A|I understand. But some of these species exist only here.
+D B|That's a strong argument. Couldn't you keep those and send the others to a larger park?
+M Should zoos exist?||No, because animals must be free.||I think traditional zoos should disappear because animals suffer in small spaces. However, centres that protect endangered species are necessary.||There are two sides to this. On the one hand, keeping a large animal in a small space for our entertainment seems cruel to me; I once saw a bear repeating the same movement for an hour, and I've never forgotten it. On the other hand, several species would have vanished without breeding programmes. So I wouldn't close them all: I'd turn them into centres where the animals' needs come first, even if visitors see less.
+# 🧠|Salud mental en clase y trabajo|Wellbeing at school and work
+G Hablar del bienestar emocional con respeto, y proponer medidas realistas.
+S You are Mrs Doyle, a head teacher. Many of her students seem exhausted and unmotivated.
+P Mrs Doyle: exams every two weeks, one counsellor for 900 students, parents want better marks, she herself hasn't had a holiday in two years.
+V n|wellbeing|bienestar|sentirse bien|Wellbeing affects results.
+V n|support|apoyo|ayuda|Students need more support.
+V v|open up|abrirse, contar lo que sientes|confianza|It's hard to open up.
+V v|cope|arreglárselas|con dificultades|Some students can't cope.
+V a|anxious|ansioso|preocupado|I feel anxious before exams.
+V a|supportive|comprensivo, que apoya|ambiente|We need a supportive environment.
+V x|There's still a stigma around …|Todavía hay estigma sobre …|tabú social|There's still a stigma around therapy.
+V x|raise awareness of|crear conciencia sobre|informar|The campaign raised awareness of the problem.
+1 What helps you to feel good on a normal day?; Is your school or workplace a pleasant place?
+2 How do people around you react when someone says they're not OK?; What changes when you sleep badly?
+3 Why do many students feel under pressure today? Give two reasons.; Should schools teach how to manage emotions?
+4 Compare the way your parents' generation and yours talk about feelings.; Is there a risk of calling every bad day a problem?
+5 Con poco dinero, propón a la directora 2 cambios para este año y explica cómo sabrán si funcionan.||With little money, the student proposes two changes for this year and explains how the school will know if they work.
+A What do the students say?|¿Qué dicen los estudiantes?
+A Why are there so many exams?|¿Por qué hay tantos exámenes?
+A Do the teachers feel the same?|¿Los profesores se sienten igual?
+D A|My students look exhausted. I don't know where to start.
+D B|Have you asked them directly? At my school, nobody did, and the real problem was simply that everything was due in the same week.
+D A|That may be true here as well.
+D B|Then a shared calendar could help a lot. How often do teachers meet?
+M Should schools teach students to manage emotions?||Yes, it is important.||Yes, because students feel a lot of pressure and don't always know how to talk about it. It would also help them to get on better with others.||I think they should, as long as it's done well. We spend years learning about rivers and equations, yet nobody teaches us what to do when we're furious or anxious. In my last year at school, a teacher gave us ten minutes every Monday to say how we were, and the atmosphere in class changed completely. What I wouldn't do is turn it into another subject with marks, because that would defeat the purpose.
+# 🌍|Identidad y globalización|Identity and globalisation
+G Discutir qué ganamos y perdemos cuando las culturas se mezclan.
+S You are Amelie, a French-Senegalese film-maker who has lived in five countries and never knows what to answer to "Where are you from?".
+P Amelie speaks three languages, cooks Senegalese food, dreams in French, feels at home only in airports.
+V n|roots|raíces|origen familiar|I'm proud of my roots.
+V n|melting pot|crisol de culturas|mezcla|London is a melting pot.
+V v|belong to|pertenecer a|sentirse parte|I don't feel I belong here.
+V v|blend|mezclar|combinar|She blends two cultures.
+V a|diverse|diverso|variado|It's a very diverse city.
+V a|homogeneous|homogéneo|todo igual|Shopping centres look homogeneous.
+V x|a sense of belonging|sentido de pertenencia|identidad|Food gives me a sense of belonging.
+V x|at the same time|al mismo tiempo|contraste|It's local and global at the same time.
+1 Where are you from, and what does that mean to you?; What languages do your family speak?
+2 What would you show a foreigner to explain your culture?; Which foreign things are part of your daily life?
+3 Is globalisation making all cities the same? Give examples.; Can you have two identities?
+4 Compare borrowing from another culture with taking advantage of it.; Does speaking English make us lose part of our identity?
+5 Amelie hará un documental de 3 escenas sobre tu cultura. Elige las escenas y explica qué estereotipo rompen.||Amelie will make a documentary with three scenes about the student's culture. The student chooses the scenes and explains what stereotype they break.
+A What do you answer when people ask where you're from?|¿Qué respondes cuando te preguntan de dónde eres?
+A In which language do you feel more yourself?|¿En qué idioma te sientes más tú?
+A Do you miss having one home?|¿Extrañas tener un solo hogar?
+D A|When people ask where I'm from, I never know what to say.
+D B|I feel something similar. My parents are from the Andes, but I grew up in Lima, so in both places I'm "the one from the other side".
+D A|Does that bother you?
+D B|It used to. Now I think it helps me to understand more people. Do you see it as an advantage?
+M Is globalisation making all cities the same?||Yes, there are the same shops.||In part, yes, because you find the same shops and films everywhere. But each place keeps its own food, music and way of living.||On the surface, I'd say so: you can drink the same coffee in Lima, Paris or Tokyo. Yet if you look closer, people adapt what arrives. In my city, a famous hamburger chain had to sell chicken with chilli sauce to survive! What worries me more is the loss of languages, since that can't be bought back. So globalisation changes cities, but it doesn't erase them unless people stop caring.
+# 🚀|Emprender|Starting a business
+G Presentar una idea, evaluar riesgos y responder a preguntas difíciles.
+S You are Ms Lindqvist, an investor. You like people more than ideas, and you ask direct questions.
+P Ms Lindqvist: lost everything with her first company, invested in a sock shop that now sells in nine countries, hates vague numbers.
+V n|investor|inversionista|pone dinero|We need an investor.
+V n|profit|ganancia|dinero que queda|We made a profit in two years.
+V v|launch|lanzar|producto, empresa|We launched in March.
+V v|run a business|dirigir un negocio|gestionar|She runs a small business.
+V a|innovative|innovador|ideas nuevas|It's an innovative service.
+V a|profitable|rentable|da ganancias|Is it profitable?
+V x|There's a gap in the market|Hay un vacío en el mercado|oportunidad|There's a gap in the market for this.
+V x|worst-case scenario|en el peor de los casos|riesgo|Worst-case scenario, we lose six months.
+1 Have you ever sold anything?; What business would you open in your neighbourhood?
+2 What problem would it solve?; Who would your customers be?
+3 Why would people choose you and not somebody else?; What makes a person a good entrepreneur?
+4 Compare starting alone and starting with a partner.; What would you do if a big company copied your idea?
+5 Presenta tu idea en 1 minuto: problema, solución, clientes, dinero y riesgo principal.||The student pitches the idea in about a minute: problem, solution, customers, money and main risk. Ask one difficult question afterwards.
+A What do you look for in a person?|¿Qué busca en una persona?
+A What went wrong with your first company?|¿Qué salió mal con su primera empresa?
+A How much do you usually invest?|¿Cuánto suele invertir?
+D A|So, what's your idea?
+D B|A laundry service for students that collects clothes by bicycle. There's a gap in the market, because most of them have no machine.
+D A|Why hasn't anyone done it before?
+D B|Someone did, but it was too expensive. We'd work only with three buildings at first. What would worry you as an investor?
+M What makes a good entrepreneur?||A person who works hard.||A good entrepreneur isn't afraid of failing and listens to customers. He or she also needs to be organised with money.||People usually mention courage, but I'd put listening first. My aunt opened a bakery and lost money for six months, until she asked her neighbours what they wanted: not cakes, but good bread at six in the morning. She changed everything, and now there's a queue every day. Of course, you need to be able to take risks, but blind courage is just another way of losing money.
+# 🏆|¿Competir o cooperar?|Competition or cooperation
+G Comparar dos formas de lograr metas y sostener una tesis.
+S You are Yusuf, a teacher who wants to remove marks and prizes from his class. Parents are divided.
+P Yusuf was always last at school, his students of 11 work in groups, the best student is bored, two shy students have started to participate.
+V n|reward|recompensa|premio|The reward isn't always money.
+V n|rivalry|rivalidad|competencia|There's a healthy rivalry.
+V v|motivate|motivar|dar ganas|Competition motivates some people.
+V v|get the best out of|sacar lo mejor de|personas|She gets the best out of her team.
+V a|fair|justo|igual para todos|It's not a fair race.
+V a|cooperative|cooperativo|trabaja con otros|It's a cooperative game.
+V x|bring out the worst in|sacar lo peor de|personas|Money can bring out the worst in people.
+V x|Not necessarily|No necesariamente|matizar|Does it work? Not necessarily.
+1 Are you a competitive person?; What was the last thing you won?
+2 How were good students rewarded at your school?; Tell me about a group project that went badly.
+3 Does competition help us to improve? Give arguments and an example.; Can a team work well without a leader?
+4 Compare a class with rankings and a class without marks.; Would science advance faster if countries cooperated instead of competing?
+5 Yusuf debe responder a los padres. Prepara la propuesta que contente al alumno aburrido y a los tímidos.||Yusuf must answer the parents. The student prepares a proposal that works for the bored best student and for the shy ones.
+A What do the parents say?|¿Qué dicen los padres?
+A How do you know they are learning?|¿Cómo sabes que están aprendiendo?
+A Why were you always last?|¿Por qué siempre eras el último?
+D A|I've stopped giving marks, and some parents are angry.
+D B|I'm not surprised. I liked getting good marks; they made me try harder.
+D A|And did you help your classmates?
+D B|Not really, now that you mention it. We hid our notes from each other! Do your students share theirs?
+M Does competition help us to improve?||Yes, because you want to win.||It can help because it motivates you, but too much competition creates stress and makes people selfish.||Up to a point, it does. When I ran against my cousin, I trained twice as hard as I would have done alone. However, it only works if you have a real chance: a child who always comes last doesn't get motivated, he gives up. In the long run, I think cooperation takes us further, since the things that matter, from vaccines to raising a family, aren't achieved by one person. The ideal is to compete with yourself and cooperate with others.
+# 👮|Castigo o segunda oportunidad|Punishment or a second chance
+G Debatir justicia y reinserción, considerando varias perspectivas.
+S You are Judge Harper. A 19-year-old stole a car to impress his friends and crashed it into a bakery. Nobody was hurt.
+P The judge: it's his first crime, the baker lost 8,000, the boy's mother is ill, prison would be one year, the baker is furious.
+V n|sentence|condena, sentencia|castigo legal|He received a short sentence.
+V n|victim|víctima|quien sufre el daño|The victim deserves an apology.
+V v|commit a crime|cometer un delito|acto ilegal|He committed a crime.
+V v|deserve|merecer|premio o castigo|Everyone deserves a second chance.
+V a|harsh|severo|castigo duro|It was a harsh decision.
+V a|guilty|culpable|responsable de un delito|He's guilty.
+V x|put yourself in someone's shoes|ponerte en el lugar de alguien|empatía|Put yourself in the baker's shoes.
+V x|the punishment should fit the crime|el castigo debe ser proporcional|justicia|The punishment should fit the crime.
+1 Did you ever get into trouble as a teenager?; How did your parents punish you?
+2 What kinds of crime worry people in your city?; Do you know anyone who changed after a big mistake?
+3 What is prison for: to punish, to protect or to change people?; Should young people be treated differently from adults?
+4 Compare a year in prison with a year of community service.; How would you feel if you were the baker?
+5 Decide la condena del joven, considerando al panadero, al chico y a la sociedad.||The student decides the young man's sentence, taking into account the baker, the boy and society.
+A What does the baker want?|¿Qué quiere el panadero?
+A Has the boy apologised?|¿El chico se ha disculpado?
+A What does the law say?|¿Qué dice la ley?
+D A|Should this boy go to prison?
+D B|I don't think so. He's nineteen, and it's his first crime. He'd probably come out worse.
+D A|And what do I tell the baker?
+D B|That's the difficult part. I'd make the boy work in the bakery until he's paid for the damage. Would the baker accept that?
+M What is prison for?||To punish bad people.||I think prison should protect society and also help people to change. If they only suffer there, they'll come out worse.||Most people would say "to punish", and I understand that, especially if you've been a victim. Nevertheless, if someone leaves prison after three years without a job, skills or friends, what can we expect? A neighbour of mine learned to be a carpenter inside, and today he employs two people. So, while I agree that dangerous criminals must be locked up, for the rest I'd measure success by how many don't come back.
+# 💬|Negociar un aumento|Negotiating a pay rise
+G Pedir algo difícil con argumentos, manejar un «no» y cerrar un acuerdo.
+S You are Mr Fraser, the student's boss. You value the student, but the budget is tight and you don't like surprises.
+P Mr Fraser: can offer 5% now, not 15%; could give training or free Fridays; two colleagues have asked for the same; the company lost a client.
+V n|pay rise|aumento de sueldo|más salario|I'd like to discuss a pay rise.
+V n|achievement|logro|resultado positivo|I listed my achievements.
+V v|negotiate|negociar|llegar a acuerdo|We negotiated the conditions.
+V v|bring up|sacar un tema|en una conversación|I brought up my salary.
+V a|valuable|valioso|importante|You're a valuable member.
+V a|firm|firme|no cambia de idea|Be firm but polite.
+V x|I'd like to make a case for …|Quisiera argumentar a favor de …|abrir la negociación|I'd like to make a case for a rise.
+V x|meet halfway|llegar a un punto medio|ceder ambos|Could we meet halfway?
+1 Come in. You wanted to talk to me?; How long have you been working here now?
+2 What have you achieved this year?; What new responsibilities do you have?
+3 Why do you think you deserve more than your colleagues?; What figure do you have in mind, and why that one?
+4 We've just lost a client, so I can't offer that. What do you say?; Would you prefer more money or more free time? Explain.
+5 Cierra la negociación: haz una contrapropuesta, cede en algo y fija una fecha.||The student closes the negotiation: makes a counter-offer, gives up something and agrees a date to review it.
+A What would you need to see from me?|¿Qué necesitaría ver de mi parte?
+A Is the budget going to change next year?|¿El presupuesto cambiará el próximo año?
+A Could we review it in six months?|¿Podríamos revisarlo en seis meses?
+D A|I'm afraid 15% is impossible at the moment.
+D B|I understand the situation. However, since March I've been doing two people's work, and sales in my area have gone up by 20%.
+D A|I know, and I appreciate it. I could offer 5%.
+D B|Could we meet halfway? Eight per cent now, and we look at it again in June. Would that be possible?
+M Why do you deserve a pay rise?||Because I work a lot.||I think I deserve it because I have more responsibilities than last year and my results are good. I've also trained two new colleagues.||I'd like to give you three concrete reasons. First, since Marta left, I've been managing her clients as well as mine, and we haven't lost a single one. Second, the system I set up saves the team about five hours a week. And third, I've trained two new colleagues in my own time. I know this has been a difficult year for the company, so I'm open to discussing how and when, but I do feel my salary should reflect what I'm doing now.
