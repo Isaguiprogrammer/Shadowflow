@@ -1225,7 +1225,7 @@ body:not(.natpick) .nat-pick{display:none!important}
 @keyframes bw{to{filter:grayscale(1) contrast(1.1)}}
 @media (prefers-reduced-motion: reduce){.intro2 *,#splash.sp2 *{animation-duration:.01s!important;animation-delay:0s!important}}
 
-/* intro v45.42: onda y sombra */
+/* intro v45.43: onda y sombra */
 #splash.sp3{display:block;background:#07060d}
 #splash.sp3.out{opacity:0;transition:opacity .6s}
 .si-cv{position:absolute;inset:0;width:100%;height:100%}
@@ -1514,7 +1514,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.42</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.43</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1636,7 +1636,7 @@ body.lwbody{overflow:hidden}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow v45.42</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow v45.43</span></div>
  </div>
 </section>
 
@@ -3098,13 +3098,24 @@ async function spPartGo(X){if(SP.x!==X)return;const lv=X.lv;if(X.ks&&!X.parts[X.
   try{X.ms.getTracks().forEach(t=>t.stop())}catch(e){}toast('La voz en tiempo real no está disponible: uso el modo simple');spSrPart(X)}
 async function spConnect(X,model){const G='generativelanguage.googleapis.com';let url;
   if(S.gkey)url='wss://'+G+'/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent?key='+encodeURIComponent(S.gkey);
-  else{if(!workerBase())throw new Error('sin servidor');const r=await tfetch(W('https://'+G+'/v1alpha/auth_tokens'),9000,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({uses:1})});const j=await r.json();if(!j.name)throw new Error((j.error&&j.error.message)||'sin token');url='wss://'+G+'/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContentConstrained?access_token='+encodeURIComponent(j.name)}
+  else{if(!workerBase())throw new Error('sin servidor');url='wss://'+G+'/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContentConstrained?access_token='+encodeURIComponent(await spToken())}
   const P=X.parts[X.pi];return new Promise((res,rej)=>{const ws=new WebSocket(url);let up=false;const to=setTimeout(()=>{if(!up){try{ws.close()}catch(e){}rej(new Error('tiempo agotado'))}},12000);
     ws.onopen=()=>ws.send(JSON.stringify({setup:{model:'models/'+model,generationConfig:{responseModalities:['AUDIO'],speechConfig:{voiceConfig:{prebuiltVoiceConfig:{voiceName:P.voice||'Kore'}}}},systemInstruction:{parts:[{text:P.sys+(P.hist||'')}]},inputAudioTranscription:{},outputAudioTranscription:{},realtimeInputConfig:{automaticActivityDetection:{disabled:true}}}}));
     ws.onclose=e=>{clearTimeout(to);if(!up){rej(new Error(e.code+' '+(e.reason||'')));return}if(X.ws===ws&&SP.x===X&&X.st!=='end'&&!X.sw)spDrop(X,e)};
     ws.onmessage=async m=>{let d=m.data;if(d instanceof Blob)d=await d.text();else if(d instanceof ArrayBuffer)d=new TextDecoder().decode(d);let j;try{j=JSON.parse(d)}catch(e){return}
-      if(j.setupComplete){up=true;clearTimeout(to);if(SP.x!==X){ws.close();return}X.ws=ws;X.mode='live';X.st='ai';X.td=false;X.wait=Date.now();ws.send(JSON.stringify({realtimeInput:{text:P.rec?'The connection was interrupted. Continue naturally from where you stopped.':P.kick}}));spUi(X);res(true);return}
+      if(j.setupComplete){up=true;clearTimeout(to);if(SP.x!==X){ws.close();return}X.ws=ws;X.mode='live';spCap(X);X.st='ai';X.td=false;X.wait=Date.now();ws.send(JSON.stringify({realtimeInput:{text:P.rec?'The connection was interrupted. Continue naturally from where you stopped.':P.kick}}));spUi(X);res(true);return}
       if(SP.x===X&&X.ws===ws)spMsg(X,j)}})}
+/* subtítulos en vivo de lo que dices: otra conexión que solo transcribe (si falla, el texto sale al terminar de hablar) */
+const SP_CAP=['gemini-transcribe-live-1','gemini-3.5-transcribe-live'];
+async function spToken(){const r=await tfetch(W('https://generativelanguage.googleapis.com/v1alpha/auth_tokens'),9000,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({uses:1})});const j=await r.json();if(!j.name)throw new Error((j.error&&j.error.message)||'sin token');return j.name}
+async function spCap(X){if(X.cb||X.cw||X.mode!=='live'||SP.x!==X||(X.cn=(X.cn||0)+1)>5)return;X.cb=1;try{const G='wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1',u=S.gkey?G+'beta.GenerativeService.BidiGenerateContent?key='+encodeURIComponent(S.gkey):G+'alpha.GenerativeService.BidiGenerateContentConstrained?access_token='+encodeURIComponent(await spToken());if(SP.x!==X)return;
+  const ws=new WebSocket(u);let up=false;ws.onopen=()=>ws.send(JSON.stringify({setup:{model:'models/'+SP_CAP[(X.ci||0)%2],generationConfig:{responseModalities:['TEXT']},inputAudioTranscription:{}}}));
+  ws.onmessage=async m=>{let d=m.data;if(d instanceof Blob)d=await d.text();else if(d instanceof ArrayBuffer)d=new TextDecoder().decode(d);let j;try{j=JSON.parse(d)}catch(e){return}if(SP.x!==X){ws.close();return}if(j.setupComplete){up=true;X.cw=ws;X.cb=0;return}
+    const c=j.serverContent;if(!c||!X.capOn)return;if(c.interimInputTranscription&&c.interimInputTranscription.text)spCapT(X,(X.capB||'')+c.interimInputTranscription.text);else if(c.inputTranscription&&c.inputTranscription.text){X.capB=(X.capB||'')+c.inputTranscription.text.trim()+' ';spCapT(X,X.capB)}};
+  ws.onclose=()=>{if(X.cw===ws)X.cw=null;X.cb=0;if(!up)X.ci=(X.ci||0)+1;if(SP.x===X&&X.st!=='end')setTimeout(()=>spCap(X),up?300:1500)}}catch(e){X.cb=0}}
+function spCapT(X,t){spUc(X);X.uc.c=t;spUw(X)}
+function spUc(X){if(X.uc)return;X.uc={r:'u',t:''};const i=X.cur?X.tr.indexOf(X.cur):-1;if(i>=0)X.tr.splice(i,0,X.uc);else X.tr.push(X.uc)}
+function spUw(X){const u=X.uc;u.t=(u.c||u.m||'').replace(/\s+/g,' ').trim();const L=' '+clN(u.t)+' ';X.words.forEach(w=>{if(!w.ok&&spUsed(L,w.w)){w.ok=true;try{sfx('ok')}catch(e){}}});spUi(X,1)}
 /* se cayó la conexión: vuelve a entrar con lo ya conversado */
 async function spDrop(X,e){const P=X.parts[X.pi];X.ws=null;X.act=false;spStopPlay(X);X.rc=(X.rc||0)+1;if(X.rc>3){X.st='err';X.err='Se cortó la conexión varias veces. Tu conversación está guardada: toca «Terminar y ver mi nivel».';spDraw();return}
   P.rec=1;P.hist='\n\nConversation so far:\n'+X.tr.filter(t=>t.r!=='p').slice(-14).map(t=>(t.r==='u'?'Student: ':'You: ')+t.t).join('\n');X.st='con';spUi(X);if(/quota|exhaust|resource|limit/i.test(e.reason||''))X.mi++;const tr=X.tr.length,ks=X.ks;X.ks=null;await spPartGo(X);X.ks=ks}
@@ -3113,9 +3124,8 @@ function spMsg(X,j){const s=j.serverContent;if(!s)return;
   if(s.interrupted){spStopPlay(X);X.cur=null}
   if(s.outputTranscription&&s.outputTranscription.text)spTxt(X,'a',s.outputTranscription.text);
   ((s.modelTurn||{}).parts||[]).forEach(p=>{if(p.inlineData&&p.inlineData.data)spPlay(X,p.inlineData.data)});
-  if(s.turnComplete||s.generationComplete){X.td=true;if(s.turnComplete){X.cur=null;X.uc=null}}}
-function spTxt(X,r,t){const k=r==='u'?'uc':'cur';if(!X[k]){if(r==='a'&&!t.trim())return;X[k]={r,t:'',id:X.tr.length};const ai=r==='u'&&X.cur;if(ai){const i=X.tr.indexOf(X.cur);X.tr.splice(i,0,X[k])}else X.tr.push(X[k])}
-  X[k].t+=t;if(r==='u'){const L=' '+clN(X[k].t)+' ';X.words.forEach(w=>{if(!w.ok&&spUsed(L,w.w)){w.ok=true;try{sfx('ok')}catch(e){}}})}else if(/end of (this|the) (part|test|exam|interview)/i.test(X[k].t))X.fin=true;spUi(X,1)}
+  if(s.turnComplete||s.generationComplete){X.td=true;if(s.turnComplete)X.cur=null}}
+function spTxt(X,r,t){if(r==='u'){spUc(X);X.uc.m=(X.uc.m||'')+t;return spUw(X)}if(!X.cur){if(!t.trim())return;X.cur={r,t:''};X.tr.push(X.cur)}X.cur.t+=t;if(/end of (this|the) (part|test|exam|interview)/i.test(X.cur.t))X.fin=true;spUi(X,1)}
 function spUsed(L,w){const k=clN(w).replace(/^to /,'');if(L.includes(' '+k+' '))return true;if(k.includes(' ')){const a=k.split(' ');return new RegExp(' '+a[0].replace(/e$/,'')+'\\w{0,4} '+a.slice(1).join(' ').replace(/[^\w ']/g,'')+' ').test(L)}return k.length>3&&new RegExp(' '+k.replace(/[^\w]/g,'').replace(/(e|y)$/,'')+'\\w{0,4} ').test(L)}
 function spPlay(X,b64){const ac=X.ac,b=atob(b64),n=b.length>>1,f=ac.createBuffer(1,n,24000),c=f.getChannelData(0);for(let i=0;i<n;i++){let v=b.charCodeAt(2*i)|(b.charCodeAt(2*i+1)<<8);if(v>32767)v-=65536;c[i]=v/32768}
   const s=ac.createBufferSource(),g=ac.createGain();g.gain.value=vol();s.buffer=f;s.connect(g);g.connect(ac.destination);const at=Math.max(ac.currentTime+.06,X.nt||0);s.start(at);X.nt=at+f.duration;X.src=X.src||new Set();X.src.add(s);s.onended=()=>X.src.delete(s);if(X.st!=='ai'&&X.st!=='user'){X.st='ai';spUi(X)}}
@@ -3123,14 +3133,14 @@ function spStopPlay(X){(X.src||new Set()).forEach(s=>{try{s.stop()}catch(e){}});
 function spFrame(X,a,r){if(SP.x!==X||X.mode!=='live'||!X.ws)return;const now=Date.now(),P=X.parts[X.pi],hp=spS().hp;X.lvl=r;
   if(X.mute||X.st==='con'||X.st==='think'&&!hp||(X.st==='ai'&&!hp)){X.rg=[];X.hot=0;return}
   X.nf=X.nf==null?.006:X.nf;if(!X.act&&r<X.nf*2.2+.004)X.nf=X.nf*.94+r*.06;const th=Math.min(.045,Math.max(X.st==='ai'?.03:.011,X.nf*2.8));
-  if(!X.act){X.rg=X.rg||[];X.rg.push(a);if(X.rg.length>5)X.rg.shift();X.hot=r>th?(X.hot||0)+1:0;if(X.hot>=2){X.act=true;X.lv0=now;X.us=now;X.rw=[];X.vf=X.hot;if(X.st==='ai')spStopPlay(X);X.cur=null;X.uc=null;spSend(X,{realtimeInput:{activityStart:{}}});X.rg.forEach(f=>{spAud(X,f);spKeep(X,f)});X.rg=[];X.st='user';spUi(X)}return}
+  if(!X.act){X.rg=X.rg||[];X.rg.push(a);if(X.rg.length>5)X.rg.shift();X.hot=r>th?(X.hot||0)+1:0;if(X.hot>=2){X.act=true;X.lv0=now;X.us=now;X.rw=[];X.vf=X.hot;if(X.st==='ai')spStopPlay(X);X.cur=null;X.uc=null;X.capB='';X.capOn=1;spSend(X,{realtimeInput:{activityStart:{}}});X.rg.forEach(f=>{spAud(X,f);spKeep(X,f)});X.rg=[];X.st='user';spUi(X)}return}
   spAud(X,a);spKeep(X,a);const sil=X.ut&&P.k==='p2'?1900:P.sil;X.rw=X.rw||[];X.rw.push(r);const nw=Math.round(sil/100);if(X.rw.length>nw)X.rw.shift();
   /* ruido parejo (ventilador, calle) durante toda la pausa = ya no está hablando */
   const flat=X.rw.length>=nw&&Math.max(...X.rw)<Math.min(...X.rw)*2+.004;if(r>th*.75&&!flat){X.lv0=now;X.vf++}
   if(flat){X.nf=Math.max(...X.rw)/1.6;X.lv0=Math.min(X.lv0,now-sil-1)}if(now-X.lv0>sil||now-X.us>170000)spDone()}
-const spAud=(X,f)=>spSend(X,{realtimeInput:{audio:{data:spB64(f),mimeType:'audio/pcm;rate=16000'}}});
+const spAud=(X,f)=>{const m={realtimeInput:{audio:{data:spB64(f),mimeType:'audio/pcm;rate=16000'}}};spSend(X,m);if(X.cw&&X.cw.readyState===1)try{X.cw.send(JSON.stringify(m))}catch(e){}};
 function spKeep(X,f){if(X.an<16000*270){X.aud.push(f);X.an+=f.length}}
-function spDone(){const X=SP.x;if(!X)return;if(X.mode==='sr'){spSrEnd(X);return}if(!X.act)return;X.act=false;X.sec+=(X.lv0-X.us)/1000;X.ut++;X.td=false;X.wait=Date.now();X.st='think';spSend(X,{realtimeInput:{activityEnd:{}}});spUi(X)}
+function spDone(){const X=SP.x;if(!X)return;if(X.mode==='sr'){spSrEnd(X);return}if(!X.act)return;X.act=false;X.sec+=(X.lv0-X.us)/1000;X.ut++;X.td=false;X.wait=Date.now();X.st='think';spSend(X,{realtimeInput:{activityEnd:{}}});try{X.cw&&X.cw.send(JSON.stringify({realtimeInput:{audioStreamEnd:true}}))}catch(e){}spUi(X)}
 function spTap(){const X=SP.x;if(!X)return;if(X.st==='user')return spDone();if(X.st==='ai'&&X.mode==='live'&&X.td){spStopPlay(X);X.st='listen';spUi(X)}}
 function spSay(t){const X=SP.x;if(!X||X.st==='con')return;if(X.mode==='sr'){X.sr&&X.sr.abort();spSrReply(X,t);return}if(X.act){X.act=false;spSend(X,{realtimeInput:{activityEnd:{}}})}spStopPlay(X);X.cur=null;X.td=false;X.wait=Date.now();X.st='think';spSend(X,{realtimeInput:{text:t}});spUi(X)}
 function spTick(X){if(SP.x!==X)return;const e=$('sp-tm');if(e){const s=Math.floor((Date.now()-X.t0)/1000);e.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
@@ -3165,7 +3175,7 @@ function spUi(X,only){if(SP.x!==X)return;const st=$('sp-st');if(!only&&st){st.te
   const w=$('sp-ws');if(w)w.innerHTML='<small>Intenta usar:</small> '+X.words.map(x=>'<span class="'+(x.ok?'ok':'')+'" title="'+esc(x.es)+'">'+(x.ok?'✓ ':'')+esc(x.w)+'</span>').join('');
   const t=$('sp-tr');if(!t)return;const hd=spS().hd;t.innerHTML=X.tr.slice(-40).map(m=>m.r==='p'?'<div class="sp-sep">'+esc(m.t)+'</div>':'<div class="sp-m '+m.r+'">'+(m.r==='a'&&hd?'<button class="sp-hid" onclick="this.outerHTML=esc(this.dataset.t)" data-t="'+esc(m.t.trim())+'">👁 Ver lo que dijo</button>':esc(m.t.trim()))+'</div>').join('')+(X.st==='user'&&!X.uc?'<div class="sp-m u"><span class="sp-dots">•••</span></div>':'');t.scrollTop=t.scrollHeight}
 function spHelp(){const e=$('sp-help'),X=SP.x;if(!e||!X)return;if(!e.classList.toggle('hide'))e.innerHTML=(X.parts[X.pi].kit||[1]).map(i=>{const k=SP.d.kit[i];return '<div class="ue-n"><small>'+esc(k[1])+'</small>'+k[3].slice(0,5).map(p=>'<b>'+esc(p[0])+'</b><span>'+esc(p[1])+'</span>').join('')+'</div>'}).join('')}
-function spKill(X){X.st0=X.st;X.st='end';clearInterval(X.tk);clearTimeout(X.sto);spStopPlay(X);try{X.ws&&X.ws.close()}catch(e){}X.ws=null;try{X.sr&&X.sr.abort()}catch(e){}X.sr=null;try{speechSynthesis.cancel()}catch(e){}try{X.ms&&X.ms.getTracks().forEach(t=>t.stop())}catch(e){}try{X.nd&&X.nd.disconnect()}catch(e){}setTimeout(()=>{try{X.ac&&X.ac.close()}catch(e){}},300);try{X.wl&&X.wl.release()}catch(e){}}
+function spKill(X){X.st0=X.st;X.st='end';clearInterval(X.tk);clearTimeout(X.sto);spStopPlay(X);try{X.ws&&X.ws.close()}catch(e){}X.ws=null;try{X.cw&&X.cw.close()}catch(e){}X.cw=null;try{X.sr&&X.sr.abort()}catch(e){}X.sr=null;try{speechSynthesis.cancel()}catch(e){}try{X.ms&&X.ms.getTracks().forEach(t=>t.stop())}catch(e){}try{X.nd&&X.nd.disconnect()}catch(e){}setTimeout(()=>{try{X.ac&&X.ac.close()}catch(e){}},300);try{X.wl&&X.wl.release()}catch(e){}}
 /* salir: si ya hablaste, se guarda igual */
 function spQuit(){const X=SP.x;if(!X)return spGo('home');spKill(X);const r=spStore(X);SP.x=null;if(r)toast('Conversación guardada en «Mis conversaciones»');spGo('home')}
 function spStore(X){const tr=X.tr.map(t=>({r:t.r,t:t.t.replace(/\s+/g,' ').trim()})).filter(t=>t.t),U=tr.filter(t=>t.r==='u');if(!U.length)return null;const w=U.map(t=>clN(t.t)).join(' ').split(' ').filter(Boolean);
@@ -3180,7 +3190,7 @@ async function spEval(id,wav){const r=spS().h.find(x=>x.id===id);if(!r)return;if
   SP.ev=id;delete r.er;if(SP.v==='res')spRes();try{if(!wav&&IDB.ok)wav=await idbGet('blob','sp:'+id).catch(()=>null);const parts=[];if(wav){parts.push({inlineData:{mimeType:'audio/wav',data:spB64(new Uint8Array(await wav.arrayBuffer()))}})}
     parts.push({text:'Evaluate the SPEAKING of a Spanish-speaking student of English.'+(wav?' The audio contains only the student\'s turns, joined together. Trust the AUDIO over the transcript, because the automatic transcript may hide mistakes.':' There is no audio: judge pronunciation as null.')+(r.ty==='exam'?' This was a practice of an end-of-intermediate speaking exam (B1+ expected).':'')+'\n\nTRANSCRIPT:\n'+r.tr.map(t=>t.r==='p'?'['+t.t+']':(t.r==='u'?'STUDENT: ':'EXAMINER: ')+t.t).join('\n').slice(0,14000)+'\n\nBe honest and do not inflate: a student who only gives short simple sentences with frequent basic errors is A2. Return JSON: {"level":"A1|A1+|A2|A2+|B1|B1+|B2|B2+|C1","sc":{"gv":0-5 in steps of 0.5 (grammar and vocabulary, Cambridge scale where 3 = solid pass at B1+),"dm":0-5 (discourse: length, fluency, linking),"pr":0-5 or null (pronunciation),"ic":0-5 (interaction)},"sum":"2 sentences in Spanish, tú, kind but honest","good":["max 2 specific strengths, Spanish"],"fix":[{"s":"exact words the student said","b":"correct and natural version","w":"why, max 12 words in Spanish"}] (4 to 8, most important first),"pron":[{"w":"word","p":"simple phonetic hint for Spanish speakers","tip":"max 10 words in Spanish"}] (max 5, only problems really heard),"phr":[{"en":"useful phrase that would have raised the level here","es":"Spanish"}] (4),"up":"model answer: rewrite the student\'s weakest answer at the next level, 40-60 words, English","next":"one concrete thing to practise next, Spanish, max 20 words"}'});
     const j=await gemRequest(S.gmodel||'gemini-3.5-flash-lite',{systemInstruction:{parts:[{text:'You are a strict but encouraging Cambridge speaking examiner. Reply with ONE valid JSON object only.'}]},contents:[{role:'user',parts}],generationConfig:{maxOutputTokens:7000,temperature:.2,responseMimeType:'application/json'}},90000,true);
-    const t=((((j.candidates||[])[0]||{}).content||{}).parts||[]).map(x=>x.text||'').join(''),o=JSON.parse((t.match(/\{[\s\S]*\}/)||['{}'])[0]);if(!o.level||!o.sc)throw new Error('respuesta incompleta');const q=spS().h.find(x=>x.id===id);if(q){q.ev=o;save()}}
+    const t=((((j.candidates||[])[0]||{}).content||{}).parts||[]).map(x=>x.text||'').join(''),o=JSON.parse((t.match(/\{[\s\S]*\}/)||['{}'])[0]);if(!o.level||!o.sc)throw new Error('respuesta incompleta');const q=spS().h.find(x=>x.id===id);if(q){(Array.isArray(o.phr)?o.phr:[]).forEach(f=>{f.en=f.en||f.s||''});q.ev=o;save()}}
   catch(e){const q=spS().h.find(x=>x.id===id);if(q)q.er=errText(e);console.warn(e)}SP.ev=null;if(SP.v==='res'&&SP.sid===id)spRes()}
 function spRes(){const el=$('spv'),r=spS().h.find(x=>x.id===SP.sid);if(!r)return spGo('home');const e=r.ev,A=x=>Array.isArray(x)?x:[];$('v-speak').classList.add('in');
   let h='<div class="cl-head"><button onclick="spGo(\'home\')" aria-label="Volver a Habla">←</button><div class="grow"><h3>'+esc(r.t)+'</h3><span class="msg">'+esc(clDate(r.ts,{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}))+'</span></div></div>';
@@ -4177,7 +4187,7 @@ function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n)toast('📅 Hoy tienes '+n+' cosas en tu plan');save()}}catch(e){}},9000);
 
 
-/* ===================== v45.42: recordar la pestaña, seguir sonando en segundo plano ===================== */
+/* ===================== v45.43: recordar la pestaña, seguir sonando en segundo plano ===================== */
 (function(){const o=show,OKV=['home','search','vocab','reading','writing','learn','progress','listening','settings','favs','hub','test'];
   const T0=Date.now();window.show=function(v){const r=o.apply(this,arguments);try{if(OKV.includes(v)&&Date.now()-T0>2500)localStorage.setItem('sf_view',JSON.stringify({v,t:Date.now()}))}catch(e){}return r}})();
 setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getItem('sf_view')||'null');if(!j||Date.now()-j.t>8*3600e3||j.v==='home')return;
@@ -10272,7 +10282,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='46r';
+const LIBCV='46s';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
