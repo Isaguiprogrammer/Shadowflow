@@ -82,7 +82,17 @@ for lv in('A1','A2','B1','B2','C1'):
     for t in T:
         c=[len(p.get('g') or p.get('q')) for p in t['p']];w=[len(re.sub(r'\{\d+\}','x',p['x']).split()) for p in t['p'] if 'x' in p];print(lv,t['t'],c,w)
         if lv in('B2','C1') and c!=[8,8,8,6]:bad.append((lv,t['t'],c))
-ids=[a['id'] for v in OUT.values() for a in v['a']];assert len(ids)==len(set(ids))
+W={};cur=None
+for l in open(H+'/../write_src/W.txt',encoding='utf8').read().split('\n'):
+    if not l.strip():continue
+    if l[0]=='@':lv=l[1:].strip();W[lv]=[];continue
+    if l.startswith('#A '):
+        i,ic,t,s=[x.strip() for x in l[3:].split('|')];cur={'id':'w_'+i,'ic':ic,'t':t,'s':s,'n':[],'q':[]};W[lv].append(cur)
+    elif l.startswith('= '):cur['n'].append([x.strip() for x in l[2:].split('|')]+['']*(3-len(l.split('|'))))
+    else:cur['q'].append(line(l,lv,False))
+for k,v in W.items():OUT[k]['w']=v
+print('writing',sum(len(a['q']) for v in W.values() for a in v))
+ids=[a['id'] for v in OUT.values() for a in v['a']+v.get('w',[])];assert len(ids)==len(set(ids))
 json.dump(OUT,open(H+'/../../content/use_en.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 print(N,'total',sum(a+b for _,a,_,b in N.values()),os.path.getsize(H+'/../../content/use_en.json'))
 for b in bad:print('!!',b)
