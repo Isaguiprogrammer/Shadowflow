@@ -1,0 +1,346 @@
+@AD01
+=neg|🤝|Negociar con un proveedor|Negociación|1|Ceder a cambio de algo
+sit: Tu proveedor sube los precios un quince por ciento y tú no puedes trasladarlo a tus clientes.
+goal: Conocer sus razones, poner alternativas sobre la mesa e intercambiar concesiones.
+ini: I'd like to understand what's behind the increase.~Me gustaría entender qué hay detrás del aumento.
+pre: How much room for manoeuvre do you have?~¿Cuánto margen de maniobra tiene?
+res: We'd be prepared to …, on condition that …~Estaríamos dispuestos a …, con la condición de que …
+rea: That's a non-starter for us.~Para nosotros eso es inviable. | I can work with that.~Con eso puedo trabajar.
+des: If we were to commit to …, you'd be in a position to …~Si nos comprometiéramos a …, usted podría …
+seg: What would you need from us?~¿Qué necesitaría de nosotros?
+man: Let's put the price aside for a moment.~Dejemos el precio de lado un momento.
+A: I've read your letter, and before we talk about numbers, I'd like to understand what's behind the increase. Fifteen per cent in one go is unusual after six years of working together.
+B: I know, and I'd have preferred to spread it over time. Energy costs have hit us hard, and two of our own suppliers have gone out of business. Frankly, at the current price we lose money on every order you place.
+A: I don't doubt it, but fifteen is a non-starter for us. I can't pass it on to my customers without losing the smaller ones. How much room for manoeuvre do you have?
+B: On the price itself, very little. Perhaps twelve, if you paid within fifteen days instead of sixty.
+A: Let's put the price aside for a moment, because I suspect your real problem is uncertainty. You never know how much we're going to order, do you?
+B: That's true. Last winter we kept two people on for an order that never arrived.
+A: Then what if we were to commit to a minimum quantity for eighteen months? You'd be in a position to plan your staff and buy materials in bulk, and we'd expect that saving to be reflected in the price.
+B: That changes things. With a guaranteed volume, I could come down to eight, on condition that you confirm each quarter thirty days in advance.
+A: I can work with eight for the first year, provided that we look at it again if energy prices fall. It should work in both directions, not only when costs go up.
+B: That's reasonable, although I'd want the same clause to apply if they rise by more than ten per cent.
+A: Agreed, with a ceiling of three points either way. Shall I put that in writing by Thursday, while we both still remember what we meant?
+bld: The price is too high.;Fifteen per cent is too much, because I'd lose customers.;If we committed to a minimum order, could you bring the price down?;If we were to commit to a minimum order for eighteen months, you'd be able to plan ahead, and we'd expect that saving to be reflected in the price.|No pidas una rebaja: ofrece algo que resuelva su problema y pon condición.
+voc: room for manoeuvre~margen de maniobra~We have little room for manoeuvre. | non-starter~idea inviable~That proposal is a non-starter. | on condition that~con la condición de que~I agreed on condition that he paid first. | to pass on~trasladar (un costo)~They passed the cost on to us. | in bulk~al por mayor~It's cheaper to buy in bulk. | clause~cláusula~There's a clause about delays.
+var: That's a non-starter.~We simply couldn't accept that.;I'm afraid that's out of the question. | We'd be prepared to…, on condition that…~We could…, provided that…;In exchange for…, we'd be willing to…
+pA: Eres el comprador. Averigua qué necesita el otro y cambia volumen por precio.
+pB: Eres el proveedor. Tus costos son reales: cede solo si recibes algo a cambio.
+meta: Averigua o explica el interés real;Rechaza una oferta con razón;Intercambia una concesión por otra;Cierren condiciones exactas
+tw: A film producer wants to use a farmer's land for three months, right in the harvest season.
+=iae|🤖|Debatir la inteligencia artificial y el empleo|Tecnología y economía|2|Distinguir hechos, predicciones y valores
+sit: Dos colegas de una editorial discuten si usar IA para traducir libros.
+goal: Separar lo que se sabe de lo que se teme y defender una postura matizada.
+ini: Let's separate two things here.~Separemos dos cosas aquí.
+pre: On what grounds do you say that?~¿En qué te basas para decirlo?
+res: That may well be the case, but …~Es muy posible, pero …
+rea: I'd dispute that.~Eso lo discutiría. | I'll grant you that.~Eso te lo concedo.
+des: The assumption behind that is …~El supuesto detrás de eso es … | It doesn't follow that …~De ahí no se sigue que …
+seg: At what cost, though?~¿Pero a qué costo?
+man: We may be talking at cross purposes.~Quizás hablamos de cosas distintas.
+A: The board wants us to use AI for the first draft of every translation. I don't see what's so outrageous about it. It would cut the time by half.
+B: Let's separate two things here: whether it's faster, which I accept, and whether it's the same job. Correcting a mediocre text for eight hours isn't translating. It's a different profession, and a duller one.
+A: That may well be the case, but translators already use dictionaries and memory software, and nobody calls that the end of the profession.
+B: I'll grant you that. But a dictionary doesn't make decisions. The assumption behind your comparison is that this is just another tool, when it actually produces the text and leaves us to look for mistakes.
+A: Which is still skilled work. And we could publish authors that nobody translates now because it's too expensive. More books, more readers, possibly more jobs.
+B: Possibly. I'd dispute the last part, though. It doesn't follow that cheaper books mean better-paid translators. When things get cheaper, somebody usually absorbs the difference, and it's rarely the shareholders.
+A: So what are you suggesting? That we ignore it while everybody else moves ahead?
+B: No. I'm suggesting that we decide where it's acceptable. Manuals and catalogues, fine. Novels and poetry, no, or at least not without telling the reader and paying the translator the full rate.
+A: I could defend that in front of the board, especially the transparency part. The full rate will be harder.
+B: Then ask them what they think they're selling. If it's words by the kilo, they don't need us. If it's a voice, they'd better pay the people who can hear one.
+bld: AI will take our jobs.;AI will probably change our jobs rather than remove them.;AI may well make us faster, but it doesn't follow that our work will be better paid.;AI may well make us faster, but it doesn't follow that our work will be better paid. That depends on who decides how it's used, which is why I'd set limits before we adopt it.|Predicción prudente + falacia que evitas + de qué depende + postura.
+voc: to grant~conceder (un argumento)~I'll grant you that. | on what grounds~con qué fundamento~On what grounds did they refuse? | it doesn't follow that~de ahí no se sigue que~It doesn't follow that he's guilty. | to dispute~discutir, cuestionar~Nobody disputes the facts. | shareholder~accionista~The shareholders voted no. | at cross purposes~sin entenderse, de cosas distintas~We're talking at cross purposes.
+var: I'd dispute that.~I'm not convinced that's true.;I'd question that. | I'll grant you that.~I accept that point.;Fair point, I can't argue with that.
+pA: Defiendes usar la IA. Da beneficios reales y responde sin caricaturizar al otro.
+pB: Tienes objeciones. Cuestiona los supuestos y propón límites, no una prohibición.
+meta: Separa un hecho de una predicción;Cuestiona un supuesto;Concede un punto al otro;Propongan un límite razonable
+tw: A hospital wants an AI system, not a nurse, to answer night calls from patients.
+@AD02
+=ponencia|🎤|Responder preguntas tras una presentación|Académico|2|Defender tu trabajo ante preguntas duras
+sit: Presentaste un estudio sobre teletrabajo y bienestar, y una experta te cuestiona.
+goal: Reformular la pregunta, reconocer límites y defender lo que sí demuestras.
+ini: If I may, I'd like to challenge …~Si me permite, quisiera cuestionar …
+pre: How do you account for …?~¿Cómo explica …? | To what extent can we …?~¿Hasta qué punto podemos …?
+res: That's a limitation I'd readily acknowledge.~Es una limitación que reconozco sin problema.
+rea: Let me make sure I've understood the question.~Permítame confirmar que entendí la pregunta.
+des: What the data do suggest is …~Lo que los datos sí sugieren es …
+seg: Wouldn't it be equally plausible that …?~¿No sería igual de plausible que …?
+man: I'd be cautious about claiming that.~Sería cauto al afirmar eso.
+A: Thank you for a very clear talk. If I may, I'd like to challenge your main conclusion. You say that working from home improves well-being, but your participants chose to work from home. Wouldn't it be equally plausible that happier people simply make that choice?
+B: Let me make sure I've understood the question. You're suggesting that the arrow might point in the opposite direction: well-being first, and remote work second?
+A: Precisely. Or that both depend on something else, such as having a decent salary and a spare room.
+B: That's a limitation I'd readily acknowledge, and I should have stated it more clearly. We didn't assign people to groups, so I'd be cautious about claiming that one thing causes the other.
+A: Then what are we left with?
+B: What the data do suggest is something narrower. We followed the same people for a year, and when their companies called them back to the office, their sleep and their mood got worse within weeks. That's harder to explain by personality, because the person hadn't changed.
+A: That is more interesting. But how do you account for the group whose mood improved when they went back?
+B: That surprised us too. Most of them lived alone or shared a small flat, which fits your point about the spare room. If I had to summarise it in one sentence, I'd say it isn't the place that matters most, but whether people had any say in it.
+A: So your study is really about control, not about location.
+B: I think that's a better title than mine, and I may steal it, with your permission. The next step would be to test it with people who are given a choice at random.
+A: You have my permission, as long as you send me the results.
+bld: You're right.;You're right, that's a limitation of the study.;That's a limitation I'd readily acknowledge. We can't say that one thing causes the other.;That's a limitation I'd readily acknowledge, so I'd be cautious about claiming a cause. What the data do suggest, though, is that people's mood changed when their situation did.|Concede el límite y vuelve a lo que sí puedes sostener.
+voc: to account for~explicar, dar razón de~How do you account for the change? | to acknowledge~reconocer~He acknowledged his mistake. | plausible~plausible, verosímil~It's a plausible theory. | to claim~afirmar~They claim it's safe. | to have a say in~tener voz en~I had no say in the decision. | narrower~más acotado~We need a narrower question.
+var: How do you account for that?~What do you put that down to?;How would you explain that? | I'd be cautious about that.~I wouldn't go that far.;I'd hesitate to say that.
+pA: Eres la experta. Cuestiona la conclusión con respeto y no sueltes el tema.
+pB: Defiende tu estudio: reformula, reconoce límites y precisa lo que demuestra.
+meta: Reformula o precisa la pregunta;Reconoce o señala una limitación;Defiende una conclusión más precisa;Planteen el siguiente paso
+tw: An architect presents a plan for a new school, and a retired fireman in the audience is worried.
+=eti|⚖️|Un dilema ético en el trabajo|Ética|3|Sopesar principios en conflicto
+sit: Descubres que un compañero querido alteró un informe de seguridad por presión.
+goal: Examinar principios en conflicto, anticipar consecuencias y decidir cómo actuar.
+ini: I need to think this through with someone.~Necesito pensar esto con alguien.
+pre: What do you owe him, and what do you owe everyone else?~¿Qué le debes a él y qué les debes a los demás?
+res: It's not as clear-cut as it looks.~No es tan evidente como parece.
+rea: I don't envy you.~No te envidio.
+des: By staying silent, I'd be …~Si me callara, estaría … | However sympathetic I am, …~Por mucho que lo comprenda, …
+seg: Would you say the same if you didn't like him?~¿Dirías lo mismo si no te cayera bien?
+man: Let me play devil's advocate.~Déjame hacer de abogado del diablo.
+A: I need to think this through with someone who doesn't work here. A colleague changed the dates on a safety report. He's a good man, he's got two kids, and I'm fairly sure he was pressured into it.
+B: I don't envy you. When you say safety, do you mean paperwork, or could somebody get hurt?
+A: That's what keeps me awake. The lift was due for an inspection in April, and it hasn't been done. It's probably fine. But "probably" is doing a lot of work in that sentence.
+B: Let me play devil's advocate. If you talk to him first, he might fix it quietly, and nobody loses their job.
+A: I've considered that. But if he fixes it quietly, whoever put pressure on him will do it to the next person. By staying silent, I'd be protecting him and them at the same time.
+B: So what do you owe him, and what do you owe the people who get into that lift every morning?
+A: I owe him honesty. I owe them their safety, and that comes first, however sympathetic I am. When I say it out loud, it's not as difficult as it seemed at three in the morning.
+B: Would you say the same if you didn't like him?
+A: I'd have reported it on the first day, which is a rather uncomfortable answer. It means that I've been confusing loyalty with justice.
+B: It means you're human. Is there a way of doing both? You could tell him tonight that you're going to report it tomorrow, so he has the chance to do it himself and explain who asked him to.
+A: And the lift gets closed first thing in the morning, whatever he decides. I think I could look him in the eye if I did it like that.
+bld: I should report it.;I should report it because someone could get hurt.;However sympathetic I am, I have to report it, because someone could get hurt.;However sympathetic I am, people's safety comes first. By staying silent, I'd be protecting the person who put pressure on him, so I'll tell him before I report it.|Empatía + principio que pesa más + costo del silencio + forma justa de actuar.
+voc: clear-cut~evidente, sin matices~The case isn't clear-cut. | devil's advocate~abogado del diablo~I'm just playing devil's advocate. | to pressure into~presionar para que haga algo~They pressured him into signing. | to owe~deber~I owe you an apology. | loyalty~lealtad~Loyalty has its limits. | to report~denunciar, informar~She reported the accident.
+var: It's not that clear-cut.~It isn't black and white.;There's more to it than that. | Let me play devil's advocate.~Let me argue the opposite for a moment.;Suppose someone said the opposite.
+pA: Cuenta el dilema, muestra qué principios chocan y llega a una decisión.
+pB: No des la respuesta. Pregunta, haz de abogado del diablo y pon a prueba la coherencia.
+meta: Nombra dos principios en conflicto;Anticipa una consecuencia;Responde o plantea una objeción fuerte;Decidan una forma justa de actuar
+tw: A doctor discovers that a famous patient, who is also a close friend, has been driving with very poor eyesight.
+@AD03
+=eco|📈|Debatir el salario mínimo|Economía|2|Argumentar con evidencias incompletas
+sit: En un programa de radio, una economista y el dueño de una cafetería debaten una subida del salario mínimo.
+goal: Usar evidencia con prudencia, cuestionar cifras y encontrar condiciones de acuerdo.
+ini: The evidence is more mixed than people think.~La evidencia es más mixta de lo que se cree.
+pre: Compared with what?~¿Comparado con qué?
+res: All other things being equal, …~Si todo lo demás permanece igual, …
+rea: That's a sweeping statement.~Es una generalización. | With respect, that's not what I said.~Con respeto, eso no es lo que dije.
+des: In the short term, …, but over time …~A corto plazo, …, pero con el tiempo …
+seg: Who ends up paying for it?~¿Quién termina pagándolo?
+man: Let me finish the point.~Permítame terminar la idea.
+A: Everybody talks about the minimum wage as if it only affected big companies. I employ nine people. If it goes up by twenty per cent, I'll have to let two of them go. It's simple arithmetic.
+B: I don't doubt your accounts, but the evidence is more mixed than people think. Some studies find job losses, others find hardly any, and a lot depends on how large the rise is and how fast it comes.
+A: With respect, a study doesn't pay my rent. In the short term, that money has to come from somewhere.
+B: It does. And part of it often comes from people staying longer, because you don't have to train somebody new every three months. How many people left your café last year?
+A: Six. All right, that's a fair question. It probably cost me more than I'd like to admit.
+B: Let me finish the point, because I'm not claiming that it's free. If prices go up a little, customers pay some of it. If profits go down, you pay some of it. What I'd challenge is the idea that the only possible answer is to dismiss people.
+A: But my customers aren't rich. If I charge them another fifty pence, they'll make their coffee at home. You're assuming they won't notice.
+B: That's a real risk in poorer areas, and it's precisely why I wouldn't defend the same figure for the whole country, or the same date for a café and a bank.
+A: Now we're getting somewhere. If it came in over three years, and small businesses paid less tax during that time, I could live with it. I might even be in favour.
+B: And I could defend that without embarrassment, provided that somebody published the results every year. If it hurts the people it's meant to help, we should be willing to stop.
+bld: Raising wages costs jobs.;Raising wages may cost some jobs in the short term.;Raising wages may cost some jobs in the short term, but it can also mean that fewer people leave.;Raising wages may cost some jobs in the short term, but it can also mean that fewer people leave. A lot depends on how fast it's done, which is why I'd introduce it over three years.|Cautela + efecto contrario + de qué depende + política concreta.
+voc: minimum wage~salario mínimo~The minimum wage went up. | sweeping statement~generalización excesiva~That's a sweeping statement. | mixed evidence~evidencia mixta~The evidence is mixed. | to let someone go~despedir (eufemismo)~They had to let ten people go. | in the short term~a corto plazo~It helps in the short term. | to dismiss~despedir; descartar~He was dismissed in June.
+var: The evidence is mixed.~The studies point in different directions.;There's no clear consensus. | That's a sweeping statement.~That's a bit of a generalisation.;I don't think you can say that about everyone.
+pA: Tienes un negocio pequeño. Explica el costo real y di qué condiciones aceptarías.
+pB: Eres economista. Usa la evidencia con prudencia y no prometas milagros.
+meta: Usa una evidencia o experiencia con cautela;Cuestiona una generalización;Distingue corto y largo plazo;Encuentren condiciones de acuerdo
+tw: A university wants to replace all student grants with loans that are paid back only by those who earn well.
+=cri|🔥|Calmar a un cliente en plena crisis|Trabajo|3|Asumir responsabilidad y recuperar confianza
+sit: Un fallo de tu empresa dejó a un cliente importante sin ventas durante todo un sábado.
+goal: Asumir la responsabilidad sin excusas, dar hechos y reconstruir la confianza.
+ini: I'm not going to make excuses.~No voy a poner excusas.
+pre: What guarantee do I have that …?~¿Qué garantía tengo de que …?
+res: Here's what we know so far.~Esto es lo que sabemos hasta ahora.
+rea: You have every right to be angry.~Tiene todo el derecho de estar molesto.
+des: What went wrong was …, and the responsibility is ours.~Lo que falló fue …, y la responsabilidad es nuestra.
+seg: What's the most urgent thing for you right now?~¿Qué es lo más urgente para usted ahora?
+man: I'd rather tell you I don't know than …~Prefiero decirle que no lo sé que …
+A: I've got forty-one shops that couldn't take a single card payment on the busiest Saturday of the year. I don't want an apology. I want to know what happened.
+B: You have every right to be angry, and I'm not going to make excuses. Here's what we know so far. We updated the system on Friday night, the update contained an error, and nobody on our side had tested it with more than ten shops at once. The responsibility is ours.
+A: Why on earth would you update anything the night before a holiday?
+B: Because the procedure allowed it, and it shouldn't have. From today, there are no updates in the seven days before a public holiday. I signed that this morning.
+A: That's very nice, but what guarantee do I have that it won't happen again next month?
+B: I can't guarantee that nothing will ever fail, and I'd rather tell you that than make a promise I can't keep. What I can guarantee is that if it fails, your shops will be able to charge offline within two minutes. We're installing that this week, at our expense.
+A: And Saturday's losses? My finance director has a figure in mind, and you're not going to like it.
+B: I expect not. Send it to me with last year's sales for the same day, and I'll give you an answer by Wednesday, not a "we're looking into it". What's the most urgent thing for you right now?
+A: My shop managers. They spent ten hours being shouted at for something they hadn't done.
+B: Then let me write to them today, with my name on it, saying exactly whose fault it was. It won't bring back the sales, but they shouldn't have to carry this for us.
+A: Do that. It's the first thing anybody has said since Saturday that makes me want to stay.
+bld: We're sorry for the problem.;We're sorry. The update contained an error that we hadn't tested.;The update contained an error that we hadn't tested, and the responsibility is ours. Your shops will be able to work offline from this week.;The update contained an error that we hadn't tested, and the responsibility is ours. I can't promise that nothing will ever fail, but if it does, your shops will be able to work offline within two minutes.|Hecho + responsabilidad + promesa honesta y verificable.
+voc: at our expense~a nuestro cargo~We'll repair it at our expense. | to have every right to~tener todo el derecho a~You have every right to complain. | to look into~investigar~We're looking into it. | why on earth~por qué diablos~Why on earth did you do that? | trust~confianza~It takes years to build trust. | to make excuses~poner excusas~Stop making excuses.
+var: The responsibility is ours.~This is on us.;We got this wrong. | I can't guarantee that.~I'd be lying if I promised that.;That's not a promise I can make.
+pA: Eres el cliente furioso. Exige hechos, no disculpas, y pon a prueba cada promesa.
+pB: Representas a la empresa. Asume la culpa, promete solo lo que puedes cumplir.
+meta: Explica o exige los hechos;Asume o señala la responsabilidad;Ofrece o prueba una garantía realista;Acuerden un paso con fecha
+tw: A wedding photographer has lost all the photos of the ceremony and has to talk to the couple.
+@AD04
+=viv|🏙️|Debatir una política de vivienda|Políticas públicas|2|Anticipar efectos no deseados
+sit: Dos concejales discuten si poner un tope a los alquileres en su ciudad.
+goal: Defender una política, anticipar efectos no deseados y diseñar una salida.
+ini: Nobody disputes that there's a problem.~Nadie discute que hay un problema.
+pre: What happens to the people who …?~¿Qué pasa con las personas que …?
+res: The intention is sound, but the design …~La intención es buena, pero el diseño …
+rea: That's precisely my concern.~Esa es precisamente mi preocupación.
+des: One unintended consequence might be …~Una consecuencia no deseada podría ser …
+seg: And in the long run?~¿Y a largo plazo?
+man: Let's distinguish between … and …~Distingamos entre … y …
+A: Nobody disputes that there's a problem. A nurse in this city now spends more than half of her salary on rent. I'm proposing a cap on increases for three years, and I'd like your vote.
+B: The intention is sound, but I'm worried about the design. If owners can't raise the rent, some of them will sell, or let the building fall apart, and in five years we'd have fewer flats and worse ones.
+A: That's precisely why it's temporary. I'm not suggesting that a cap builds a single house. I'm suggesting that it stops people from being thrown out while we do build them.
+B: Temporary measures have a habit of becoming permanent, though. Once you've got two hundred thousand voters with a protected rent, who's going to be brave enough to remove it?
+A: That's a fair political point. Then let's write the end date into the law, so that extending it requires a new vote and not just silence.
+B: That would reassure me. Let's also distinguish between a widow who rents out one flat and a fund that owns three thousand. The same rule for both would be easy to write and very hard to defend.
+A: I'd be open to exempting small owners. What happens, in your version, to the people who are looking for a home now? A cap protects the ones who are inside, not the ones who are outside.
+B: That's my deepest objection, and I'm glad you said it before I did. Unless we release public land for building this year, we'd be helping one generation at the expense of the next.
+A: Then link the two: no cap unless the building plan is approved on the same day.
+B: If you put that in the text, you've got my vote, and probably two more that I shouldn't mention.
+bld: Rents are too high, so we need a cap.;A cap would help tenants now, but it wouldn't build new homes.;A cap would help tenants now, but one unintended consequence might be fewer flats in the long run.;A cap would help tenants now, but one unintended consequence might be fewer flats in the long run. That's why I'd only support it if a building plan were approved on the same day.|Beneficio + efecto no deseado + condición que lo corrige.
+voc: cap~tope, límite~There's a cap on prices. | unintended consequence~consecuencia no deseada~The law had unintended consequences. | sound~sólido, sensato~It's a sound argument. | tenant~inquilino~The tenants complained. | to exempt~eximir~Children are exempt from the tax. | at the expense of~a costa de~He won at the expense of his friends.
+var: The intention is sound, but…~I share the aim, but…;It's a worthy goal, but… | In the long run, …~Over the years, …;Looking further ahead, …
+pA: Defiendes el tope a los alquileres. Anticipa críticas y mejora tu propuesta.
+pB: Compartes el objetivo, no el diseño. Señala efectos no deseados y pon condiciones.
+meta: Defiende o cuestiona la medida;Señala un efecto no deseado;Distingue entre grupos distintos;Rediseñen la propuesta juntos
+tw: A city wants to make all public transport free, starting next month.
+=inv|💼|Convencer a una inversionista|Persuasión profesional|3|Persuadir reconociendo riesgos
+sit: Buscas financiamiento para una empresa que repara electrodomésticos a domicilio.
+goal: Contar una historia con números, admitir el punto débil y convertirlo en argumento.
+ini: Let me start with a problem you've probably had.~Permítame empezar con un problema que seguro ha tenido.
+pre: What stops a bigger company from copying you?~¿Qué impide que una empresa más grande los copie?
+res: That's our weakest point, and here's what we're doing about it.~Es nuestro punto más débil, y esto es lo que hacemos al respecto.
+rea: You haven't sold me yet.~Todavía no me convence. | Now you've got my attention.~Ahora tiene mi atención.
+des: To put that into perspective, …~Para ponerlo en perspectiva, …
+seg: Walk me through the numbers.~Explíqueme los números.
+man: If there's one thing I'd like you to remember, it's …~Si hay algo que quiero que recuerde, es …
+A: I've got fifteen minutes and three more meetings today. Why should I care about washing machines?
+B: Let me start with a problem you've probably had. Your machine breaks, somebody tells you that the visit costs eighty pounds, and you end up buying a new one that you didn't want. Most of those machines need a part that costs less than a sandwich.
+A: That happened to me in March, as it happens. Go on.
+B: We charge nothing for the visit if we can't repair it. Last year we fixed seven out of ten machines on the first visit, and more than half of our customers called us again for something else.
+A: Walk me through the numbers. If you charge nothing for three visits out of ten, how do you make money?
+B: On the parts, and on a yearly plan that costs less than one repair. To put that into perspective, a customer on the plan is worth four times as much to us as a single visit.
+A: You haven't sold me yet. What stops a bigger company from copying you next year with fifty vans?
+B: That's our weakest point, so I'd rather raise it than hide it. They can copy the price. What they can't copy quickly is the people. It takes us a year to train a technician, and we run our own school, where eleven of our fourteen technicians started from zero.
+A: So your real product is the school, not the repairs.
+B: I'd say the repairs pay for the school, and the school protects the repairs. That's what I'd use your money for: two more classes, not more advertising.
+A: Now you've got my attention. What would make you walk away from my offer?
+B: If you asked me to close the school in order to grow faster. If there's one thing I'd like you to remember, it's that without it we're just a van with a phone number.
+bld: We repair machines.;We repair seven out of ten machines on the first visit.;We repair seven out of ten machines on the first visit, and half of our customers call us again.;A big company could copy our price, but not our people. We train them ourselves for a year, and that's why half of our customers call us again.|Dato + prueba de confianza + punto débil convertido en fortaleza.
+voc: to put into perspective~poner en perspectiva~Let me put that into perspective. | to walk someone through~explicar paso a paso~Walk me through your plan. | to raise (an issue)~plantear~She raised an important question. | to walk away from~retirarse de~He walked away from the deal. | van~furgoneta~We bought a second van. | first-hand~de primera mano~I know it first-hand.
+var: You haven't sold me yet.~I'm still not convinced.;I'd need more than that. | That's our weakest point.~That's where we're vulnerable.;That's what worries us most.
+pA: Eres la inversionista. Interrumpe con preguntas duras y busca el punto débil.
+pB: Presenta tu proyecto con una historia y números. Admite tu debilidad antes de que la encuentren.
+meta: Presenta o exige datos;Admite o encuentra un punto débil;Convierte una objeción en argumento;Dejen claro qué se pide y el límite
+tw: A teacher asks a football club to pay for a chess programme in poor schools.
+@AD05
+=agu|💧|Discutir un conflicto internacional por el agua|Asuntos internacionales|3|Representar intereses y buscar salidas
+sit: Dos países comparten un río y uno quiere construir una represa. Hablan sus delegados.
+goal: Representar una postura, reconocer la necesidad del otro y buscar garantías verificables.
+ini: Let me be frank about our position.~Permítame ser franco sobre nuestra postura.
+pre: What assurances can you give us?~¿Qué garantías nos puede dar?
+res: We're not opposed in principle.~No nos oponemos en principio.
+rea: I must take issue with that.~Tengo que discrepar con eso.
+des: Were that to happen, …~Si eso llegara a ocurrir, …
+seg: How would that be verified?~¿Cómo se verificaría?
+man: I suggest we set that aside and focus on …~Sugiero dejar eso a un lado y centrarnos en …
+A: Let me be frank about our position. Forty per cent of our villages have electricity for only four hours a day. The dam isn't a matter of pride for us. It's the difference between a hospital that works at night and one that doesn't.
+B: No one in my delegation questions that need. We're not opposed to the dam in principle. But three million of our farmers live downstream, and were the river to drop in April, they'd lose the whole harvest.
+A: I must take issue with that. Our engineers estimate that the flow would fall by five per cent at most.
+B: In a normal year, perhaps. My question is about a dry one. Who decides, in a drought, whether the water turns your turbines or reaches our fields?
+A: Under international practice, it would be up to both of us to consult.
+B: With respect, consultation is a polite word for being informed afterwards. What assurances can you give us that we'd be asked before and not told later?
+A: I can't accept a veto. No government could sell that at home. What I could take back to my ministry is a minimum flow in the dry months, written into the agreement.
+B: That would be a serious step. How would it be verified? Your figures and ours have never matched.
+A: Then let neither of us measure it. A neutral team could publish the readings every day, where any farmer can see them on a phone.
+B: That I could defend at home. And the filling of the lake? If you fill it in two years, we'd feel it immediately. If you took six, we might barely notice.
+A: Six is too long for a country that's waiting for light. Let's say four, slower in any year when the rains fail.
+B: I'd need to consult, but I think you've just described something that both of us could survive politically. I suggest we write it down before anybody makes a speech.
+bld: We need the water.;We're not against the dam, but we need water for our farmers.;We're not opposed to the dam in principle, but were the river to drop in April, our farmers would lose everything.;We're not opposed to the dam in principle. However, were the river to drop in April, our farmers would lose everything, so we'd need a minimum flow, measured by a neutral team.|Reconocer + riesgo hipotético formal + garantía verificable.
+voc: assurance~garantía, seguridad~He gave us his assurance. | downstream~río abajo~The town is downstream. | drought~sequía~The drought lasted two years. | to take issue with~discrepar de~I take issue with that figure. | flow~caudal, flujo~The flow of the river changed. | veto~veto~They have a right of veto.
+var: I must take issue with that.~I'm afraid I can't accept that figure.;I have to disagree there. | We're not opposed in principle.~We have no objection as such.;In theory, we could accept it.
+pA: Representas al país que quiere la represa. Defiende la necesidad y ofrece garantías.
+pB: Representas al país de río abajo. Reconoce su necesidad y exige garantías verificables.
+meta: Defiende un interés sin atacar;Plantea un escenario hipotético;Rechaza algo y ofrece alternativa;Definan una garantía verificable
+tw: Two countries both claim that a famous traditional dish is theirs, and a festival is about to start.
+=imp|📣|Defender una decisión impopular|Liderazgo|2|Sostener una decisión bajo presión
+sit: Diriges un hospital y vas a cerrar una sala que la comunidad quiere. Un periodista te entrevista.
+goal: Explicar la decisión, no evadir preguntas y mostrar qué costó.
+ini: I'd be the first to admit that …~Sería el primero en admitir que …
+pre: Isn't that just another way of saying …?~¿No es solo otra forma de decir …?
+res: I wouldn't put it like that.~Yo no lo diría así. | The honest answer is …~La respuesta sincera es …
+rea: That's a loaded question.~Es una pregunta tendenciosa.
+des: Had we kept it open, …~Si la hubiéramos mantenido abierta, …
+seg: What do you say to the families who …?~¿Qué les dice a las familias que …?
+man: I haven't finished answering your first question.~No he terminado de responder su primera pregunta.
+A: Two thousand people have signed a petition to save the maternity ward, and you're closing it on the first of June. Aren't you simply putting money before babies?
+B: That's a loaded question, but I'll answer it, because people deserve an answer. The honest one is that the ward isn't safe any more. We need five specialists to keep it open at night, and for eleven months we've had two.
+A: Isn't that just another way of saying that you didn't pay enough to attract them?
+B: Partly, yes. I'd be the first to admit that we started looking too late, and that's my responsibility. But we've offered more than any hospital in the region, and nobody has applied since October.
+A: So women will have to travel forty minutes, in labour, at night. What do you say to them?
+B: I haven't finished answering your first question, and the two are connected. Had we kept it open, one of those women would sooner or later have arrived at three in the morning and found nobody who could operate. I'm not willing to wait for that night in order to prove that I was right.
+A: That sounds convincing, but forty minutes is still forty minutes.
+B: It is, and I won't pretend that it's an improvement for everybody. There'll be an ambulance reserved for this at all hours, and women who live furthest away can stay near the other hospital for the last week, free of charge.
+A: And if somebody offers you five specialists tomorrow?
+B: Then I'll reopen it, and I'll be delighted to be proved wrong on your programme. The equipment stays where it is.
+A: Many people will say that they've heard promises like that before.
+B: They have, and they're right to be suspicious. That's why the number of applications will be published every month. They needn't trust me. They can count.
+bld: We're closing it because it's not safe.;We're closing it because we don't have enough specialists at night.;Had we kept it open, sooner or later someone would have arrived at night and found nobody who could operate.;I'd be the first to admit that we acted late. But had we kept it open, sooner or later someone would have arrived at night and found nobody who could operate.|Admite tu error y muestra qué habría pasado sin la decisión.
+voc: loaded question~pregunta tendenciosa~That's a loaded question. | ward~sala, pabellón de hospital~She's on the children's ward. | petition~petición (firmas)~I signed the petition. | sooner or later~tarde o temprano~Sooner or later, he'll find out. | free of charge~sin costo~The service is free of charge. | to be proved wrong~que demuestren que te equivocaste~I'd love to be proved wrong.
+var: That's a loaded question.~I don't accept the way you've put that.;There's an assumption in that question. | The honest answer is…~To be perfectly frank, …;If I'm honest, …
+pA: Eres el periodista. Haz preguntas incómodas y no aceptes evasivas.
+pB: Defiende tu decisión: admite errores, explica la alternativa y no evadas.
+meta: Responde o insiste sin evasivas;Admite o señala un error;Usa una hipótesis sobre el pasado;Ofrece o exige algo comprobable
+tw: The director of a zoo has decided to stop showing its most famous animal to the public.
+@AD06
+=fus|🏛️|Negociar una fusión con intereses enfrentados|Negociación|3|Manejar una negociación completa
+sit: Dos universidades quieren unirse. Una tiene dinero; la otra, prestigio. Negocian sus rectores.
+goal: Dirigir la agenda, leer lo que no se dice, manejar un punto muerto y cerrar con precisión.
+ini: Before we get into detail, may I suggest an agenda?~Antes de entrar en detalle, ¿puedo sugerir una agenda?
+pre: What would you find hardest to give up?~¿Qué le costaría más ceder?
+res: I'm reading between the lines here, but …~Leo entre líneas, pero …
+rea: I'd be doing you a disservice if I agreed to that.~Le haría un flaco favor si aceptara eso.
+des: Not only would that …, but it would also …~Eso no solo …, sino que también …
+seg: Is that a red line, or a preference?~¿Es una línea roja o una preferencia?
+man: We seem to have reached an impasse.~Parece que llegamos a un punto muerto.
+A: Before we get into detail, may I suggest an agenda? The name, the staff and the campus, in that order. If we start with the campus, we'll never get to the rest.
+B: I'd reverse it, if you don't mind. The name is what the newspapers will ask about, but the staff are what my people lose sleep over. I can't discuss a logo with four hundred families waiting for news.
+A: That's fair. Then let me put my cards on the table. We can guarantee every permanent contract for three years. After that, there'd have to be a single structure, and I'd be doing you a disservice if I pretended otherwise.
+B: I appreciate your candour. I'm reading between the lines here, but when you say a single structure, you mean yours, don't you?
+A: In administration, largely, yes. In research, I'd be mad to touch anything. Your physics department is the reason we're having this conversation.
+B: Then say so in the document. Not only would that calm the department, but it would also make it far harder for your successor to change his mind. What about the name?
+A: Our board expects ours to come first. They're putting in two thirds of the money.
+B: And mine expects a name that's been on the door for a hundred and forty years to stay there. We seem to have reached an impasse.
+A: Is that a red line, or a preference?
+B: Losing the name altogether is a red line. Where it goes isn't. If the merged university carried yours, and the science faculty and its degrees carried ours, I could look my former students in the face.
+A: That's rather elegant. My board gets the front door, and you keep the part that people actually come for. I'd have to insist on one thing, though: a single degree certificate, with both names on it, for the first ten years.
+B: You're asking for our reputation on your certificates.
+A: I am. And I'm offering to pay for your new laboratories, which you've been postponing since 2015.
+B: Then make it the laboratories and the contracts in the same clause, so that one can't be dropped without the other. If we've understood each other, I'll recommend it on Monday, and I'll expect a great deal of shouting.
+bld: We want to keep our name.;Losing our name is a red line, but its position isn't.;Losing our name altogether is a red line. Where it goes isn't, provided that the science faculty keeps it.;Losing our name altogether is a red line. Where it goes isn't, provided that the science faculty keeps it. Not only would that reassure our graduates, but it would also protect the reputation you're paying for.|Separa línea roja de preferencia y muestra que tu petición también le conviene al otro.
+voc: impasse~punto muerto~The talks reached an impasse. | red line~línea roja~That's a red line for us. | candour~franqueza~I appreciate your candour. | to put your cards on the table~poner las cartas sobre la mesa~Let's put our cards on the table. | to do someone a disservice~hacer un flaco favor~You do yourself a disservice. | to read between the lines~leer entre líneas~You have to read between the lines.
+var: Is that a red line?~Is that non-negotiable?;How firm are you on that? | We've reached an impasse.~We're going round in circles.;We're stuck on this point.
+pA: Tienes el dinero. Dirige la agenda, sé franco y distingue tus límites de tus deseos.
+pB: Tienes el prestigio. Protege a tu gente, lee entre líneas y convierte el bloqueo en trato.
+meta: Dirige o cambia la agenda;Aclara qué es límite y qué es preferencia;Resuelve un bloqueo con una opción nueva;Cierren con términos precisos
+tw: Two rival newspapers in the same small city have to share one building and one printing machine to survive.
+=lib|🗽|Debatir la libertad de expresión en redes|Debate complejo|3|Sostener una tesis y revisarla en vivo
+sit: Una abogada y un escritor debaten si las plataformas deben borrar mentiras dañinas.
+goal: Definir términos, poner a prueba principios con casos límite y revisar tu propia tesis.
+ini: It hinges on what we mean by …~Todo depende de qué entendemos por …
+pre: Where does that leave …?~¿Y dónde deja eso a …?
+res: I'd draw a distinction between … and …~Distinguiría entre … y …
+rea: That's a slippery slope.~Es una pendiente resbaladiza. | You've put your finger on it.~Ha dado en el clavo.
+des: Taken to its logical conclusion, …~Llevado hasta sus últimas consecuencias, …
+seg: By whose standards?~¿Según los criterios de quién?
+man: Allow me to rephrase that.~Permítame reformularlo.
+A: My position is simple. If a lie can get somebody killed, a platform that spreads it to millions has no business calling itself neutral. It should take it down.
+B: It hinges on what we mean by a lie. A lot of things that were deleted as false turned out, a year later, to be at least debatable. By whose standards, and how quickly, are we going to decide?
+A: By the standards we already use in court. Nobody defends the right to shout "fire" in a crowded theatre.
+B: That comparison is overused, if I may say so. In the theatre there's one voice and one room. Online, taken to its logical conclusion, your rule makes a handful of companies the editors of the whole world, and they answer to nobody we voted for.
+A: You've put your finger on what worries me most about my own position. But where does yours leave the nurse who receives threats because somebody invented a story about her?
+B: Not alone, I hope. I'd draw a distinction between a false opinion and a campaign against a person. The second isn't speech in any interesting sense. It's harassment, and we've had laws against that for a long time.
+A: Laws that take two years. The threats arrive in two minutes.
+B: Then the problem is speed, not principle. What troubles me about deletion is that it's invisible. Slow the message down, show who paid for it, tell people that it's disputed, and I'd have far fewer objections.
+A: Allow me to rephrase my position, then, because I think you've moved me. I'd reserve removal for direct, immediate danger to identifiable people. For everything else, I'd reduce its reach, publicly, with a right of appeal.
+B: And I'd concede that "more speech" isn't an answer when one side has ten thousand automatic accounts. That isn't a debate. It's noise with a budget.
+A: So we agree on the extremes and disagree about the middle.
+B: Which is where a democracy is supposed to disagree. I only ask that whoever decides about the middle can be named, questioned and replaced.
+bld: Platforms should delete lies.;Platforms should delete lies that put people in danger.;It hinges on what we mean by a lie. I'd reserve removal for direct danger to identifiable people.;It hinges on what we mean by a lie. I'd reserve removal for direct danger to identifiable people, because, taken to its logical conclusion, a broader rule would make a few companies the editors of the whole world.|Define el término + límite preciso + adónde llevaría una regla más amplia.
+voc: to hinge on~depender de~It all hinges on the weather. | slippery slope~pendiente resbaladiza~That argument is a slippery slope. | to concede~admitir, conceder~She conceded the point. | harassment~acoso~He was accused of harassment. | reach~alcance~The post had a huge reach. | right of appeal~derecho a apelar~There's no right of appeal.
+var: It hinges on the definition.~It all comes down to the definition.;Everything turns on the definition. | You've put your finger on it.~That's exactly the crux of it.;You've hit the nail on the head.
+pA: Defiendes borrar las mentiras peligrosas. Responde a los casos límite y ajusta tu tesis.
+pB: Desconfías de quien borra. Cuestiona definiciones, distingue casos y concede algo.
+meta: Define un término clave;Pon a prueba un principio con un caso límite;Concede algo importante;Revisen o precisen la tesis
+tw: A museum has to decide whether to keep showing the work of a great artist who did terrible things.

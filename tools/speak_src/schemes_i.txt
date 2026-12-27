@@ -1,0 +1,549 @@
+@I01
+=pri|🏢|Tu primer día en un trabajo|Trabajo|1|Pedir información sin parecer perdido
+sit: Es tu primer día en una oficina y una compañera te enseña cómo funciona todo.
+goal: Preguntar lo que necesitas, comprobar que entendiste y mostrar iniciativa.
+ini: I'm new here. Could you show me …?~Soy nuevo aquí. ¿Me podrías enseñar …?
+pre: Who should I ask about …?~¿A quién le pregunto sobre …? | How does … work?~¿Cómo funciona …?
+res: The main thing is to …~Lo principal es … | You're supposed to …~Se supone que debes …
+rea: Good to know.~Bueno saberlo. | That makes sense.~Tiene sentido.
+des: In my last job, we used to …~En mi trabajo anterior solíamos …
+seg: Is there anything I should avoid?~¿Hay algo que deba evitar?
+man: Let me just write that down.~Déjame anotarlo. | Just to check, …~Solo para confirmar, …
+A: Morning! You must be Lucía. I'm Priya. I've been here for four years, so I'm showing you around today.
+B: Nice to meet you, Priya. I'm a bit nervous, to be honest, so thanks for doing this. Where should I start?
+A: The main thing is to check the shared calendar every morning, because meetings often move. If you're going to be late, you're supposed to message the team, not just your manager.
+B: Good to know. Let me just write that down. And who should I ask if something goes wrong with my computer?
+A: That's Omar, on the second floor. He looks serious, but he's lovely. Just don't call him. He hates phone calls, so send him a message first.
+B: That makes sense. In my last job, we used to do everything by phone, and nobody ever remembered what they'd said. Is there anything else I should avoid?
+A: Don't book the small meeting room on Fridays. The director uses it, and she never writes it in the calendar. We've all made that mistake.
+B: Ha, thanks for the warning! Just to check, I look at the calendar first, I message Omar about computers, and I stay away from the small room on Fridays.
+A: Perfect. You'll be fine. Shall we get a coffee before everyone arrives?
+bld: How does this work?;Could you show me how this works?;Could you show me how this works? In my last job, we used a different system, so I want to be sure I do it correctly.|Pregunta amable + tu experiencia: así pides ayuda sin parecer perdido.
+voc: to show someone around~enseñar el lugar a alguien~She showed me around the office. | to be supposed to~se supone que~We're supposed to wear a badge. | to avoid~evitar~Avoid the lift at nine o'clock. | used to~solía~I used to work in a bank. | to make sense~tener sentido~That makes sense now. | to stay away from~mantenerse lejos de~Stay away from that machine.
+var: Could you show me how it works?~Would you mind explaining how it works?;I'm not sure how this works. Could you help me? | Just to check, …~So, if I've understood correctly, …;Let me make sure I've got this right.
+pA: Llevas años en la empresa. Explica tres cosas útiles, una de ellas no escrita en ningún lado.
+pB: Es tu primer día. Pregunta, confirma lo que entiendes y cuenta algo de tu trabajo anterior.
+meta: Pide o da 3 informaciones;Comprueba que se entendió;Cuenta algo de una experiencia anterior;Pregunta qué evitar o adviértelo
+tw: It is the first day of a volunteer at an animal shelter, and one of the dogs has just escaped.
+=vie|📱|Ponerse al día con un viejo amigo|Social|2|Resumir años de vida y mostrar interés
+sit: Te encuentras por casualidad con alguien del colegio después de ocho años.
+goal: Contar los cambios importantes, preguntar por los suyos y proponer volver a verse.
+ini: I can't believe it's you!~¡No puedo creer que seas tú!
+pre: What have you been up to?~¿Qué has estado haciendo? | Are you still …ing?~¿Sigues …?
+res: Since we left school, I've …~Desde que salimos del colegio, he …
+rea: Good for you!~¡Qué bien por ti! | I didn't expect that!~¡No me lo esperaba!
+des: Things have changed a lot since …~Las cosas han cambiado mucho desde …
+seg: How did that happen?~¿Cómo pasó eso?
+man: We should catch up properly.~Deberíamos ponernos al día con calma.
+A: Excuse me, are you Martín? I can't believe it's you! It's Sofía, from school!
+B: Sofía! Wow, you haven't changed at all! It must be eight years. What have you been up to?
+A: Where do I start? I studied law for two years, and I hated every minute of it. So I left, my parents didn't speak to me for a month, and now I'm a sound engineer.
+B: I didn't expect that! You were the girl who always fell asleep in music class. How did that happen?
+A: A friend's band needed help one night, and I've been doing it ever since. I've been on tour with two bands this year. And you? Are you still playing basketball?
+B: I had to stop, actually. I hurt my knee three years ago. It was hard, because it was my whole life. But I started training kids in my neighbourhood, and I enjoy it more than playing.
+A: Good for you! You were always patient with the younger ones. Are you still in touch with anybody from our class?
+B: Only with Bruno. He's just had twins, so he hasn't slept since April. Listen, I've got to run, but we should catch up properly.
+A: Definitely. I'm in town until Thursday. Let me give you my number, and bring Bruno, if he can stay awake!
+bld: I changed my job.;I studied law, but I left after two years.;I studied law, but I left after two years because I hated it, and I've been working as a sound engineer ever since.|Antes + cambio + razón + situación actual con «ever since».
+voc: to be up to~andar haciendo~What have you been up to? | ever since~desde entonces~We've been friends ever since. | to catch up~ponerse al día~Let's catch up over lunch. | to be in touch~estar en contacto~We're still in touch. | to hurt~lastimarse~I hurt my back. | properly~bien, como se debe~I haven't slept properly.
+var: What have you been up to?~What are you doing these days?;How have you been? | Good for you!~I'm really happy for you.;That's great to hear.
+pA: Reconoces a tu antiguo compañero. Cuenta un cambio grande en tu vida.
+pB: Te sorprende el encuentro. Cuenta algo que tuviste que dejar y qué hiciste después.
+meta: Resume qué ha cambiado;Explica por qué pasó algo;Haz 2 preguntas de seguimiento;Propón o acepta volver a verse
+tw: You meet your old primary school teacher, and the teacher remembers you as a terrible student.
+@I02
+=vec|🔊|Hablar con un vecino ruidoso|Convivencia|1|Quejarte sin crear un enemigo
+sit: Tu vecino de arriba hace ruido hasta tarde y mañana trabajas.
+goal: Explicar el problema con calma, escuchar su razón y proponer una solución.
+ini: Hi, I live downstairs. Have you got a moment?~Hola, vivo abajo. ¿Tienes un momento?
+pre: Would you be able to …?~¿Podrías …? | Did you know that …?~¿Sabías que …?
+res: I had no idea it was so loud.~No sabía que se oía tanto. | I'll try to …~Intentaré …
+rea: I really appreciate it.~Te lo agradezco mucho. | Oh, how embarrassing!~¡Ay, qué vergüenza!
+des: The walls are so thin that …~Las paredes son tan delgadas que …
+seg: What time would be OK for you?~¿Qué hora te vendría bien?
+man: I don't want to be difficult, but …~No quiero ser pesado, pero …
+A: Hi, I'm Elena. I live downstairs. Sorry to bother you, have you got a moment?
+B: Sure. Is something wrong?
+A: Well, I don't want to be difficult, but I can hear your music very clearly at night. The walls are so thin that I actually know all the words by now! The problem is that I start work at six.
+B: Oh, how embarrassing! I had no idea it was so loud. It isn't music, actually. I teach guitar online to students in Australia, so for them it's the morning.
+A: Really? That explains why the same song stops and starts again. How many nights a week do you teach?
+B: Three or four, usually until one. I can't change the time, because of my students, but I could move to the other room. It's above the garage, not above your bedroom.
+A: That would make a huge difference. And would you be able to close the window? I think most of the sound comes from there.
+B: Of course. It gets quite hot, but I'll buy a fan. Look, take my number. If you can still hear me, send me a message, and I'll stop immediately.
+A: I really appreciate it. I was worried about knocking on your door, to be honest.
+B: I'm glad you did. My last neighbour called the police without saying a word to me!
+bld: You're too loud.;I can hear your music at night.;I can hear your music at night, and I start work at six.;I can hear your music at night, and I start work at six. Would you be able to turn it down after eleven?|Hecho + cómo te afecta + petición concreta. Sin «you always».
+voc: downstairs~en el piso de abajo~My aunt lives downstairs. | thin walls~paredes delgadas~Hotels often have thin walls. | to turn down~bajar (volumen)~Could you turn it down? | to bother~molestar~Sorry to bother you. | to make a difference~marcar la diferencia~A new lamp makes a big difference. | to knock on~tocar (la puerta)~Someone knocked on my door.
+var: Sorry to bother you.~Sorry to disturb you.;I hope I'm not interrupting. | Would you be able to close it?~Do you think you could close it?;Would it be possible to close it?
+pA: El ruido no te deja dormir. Quéjate con calma y busca una solución.
+pB: Tienes un motivo para el ruido. Discúlpate, explícalo y ofrece un cambio.
+meta: Explica el problema o el motivo;Muestra comprensión;Propón una solución concreta;Acuerden qué hacer si se repite
+tw: A neighbour's tree is full of fruit, but the fruit keeps falling on the other neighbour's car.
+=via|🗺️|Organizar un viaje en grupo|Viajes|2|Equilibrar gustos y presupuestos
+sit: Cuatro amigos quieren viajar cinco días y no se ponen de acuerdo. Tú y otro lo organizan.
+goal: Proponer, considerar a los demás y llegar a un plan realista.
+ini: Right, we need to decide …~Bueno, tenemos que decidir …
+pre: How would you feel about …?~¿Qué te parecería …? | Can everyone afford it?~¿Todos pueden pagarlo?
+res: I'm happy with that, as long as …~Me parece bien, siempre que …
+rea: That's not a bad idea.~No es mala idea. | I can't see that working.~No veo que funcione.
+des: The advantage is that …~La ventaja es que … | Otherwise, …~Si no, …
+seg: What if we split it?~¿Y si lo dividimos?
+man: Where were we?~¿En qué estábamos?
+A: Right, we need to decide today, otherwise the flights will be even more expensive. How would you feel about five days in the capital?
+B: I'm not against it, but Nico hates big cities, and Paula's just lost her job, so I don't think everyone can afford it.
+A: Good point, I'd forgotten about Paula. What about the coast? The advantage is that we could go by bus and share one flat with a kitchen.
+B: That's not a bad idea. If we cook for ourselves, we'll save a lot. The thing is, the last time we shared a flat, you two spent the whole weekend arguing about the cleaning.
+A: That's true. What if we made a list this time? Two people cook, two people clean, and we change every day.
+B: OK, I'm happy with that, as long as nobody wakes me up before nine. And what would we do there? Nico will want to go diving, but it's expensive.
+A: We don't have to do everything together. He could go diving in the morning while we're at the beach, and we'd all meet for lunch.
+B: That could work. So, the coast, by bus, one flat, and free mornings. Shall I write to the others?
+A: Yes, but give them two dates, not five. If we give them too many options, we'll still be talking about this in December!
+bld: Let's go to the coast.;What about the coast? We could go by bus.;What about the coast? We could go by bus and cook for ourselves, so everyone could afford it.|Propuesta + ventaja + a quién beneficia.
+voc: to afford~poder pagar~I can't afford a new phone. | otherwise~si no, de lo contrario~Hurry up, otherwise we'll be late. | to split~dividir~Let's split the bill. | to argue~discutir~They argue about money. | to share~compartir~We share a kitchen. | realistic~realista~Let's be realistic.
+var: How would you feel about the coast?~What do you reckon about the coast?;Would you be up for the coast? | I can't see that working.~I'm not convinced.;I don't think that would work.
+pA: Quieres decidir hoy. Propón y adapta el plan a los demás.
+pB: Piensas en los problemas de cada persona. Señálalos y ofrece alternativas.
+meta: Propón 2 opciones;Piensa en las necesidades de otros;Resuelve un problema práctico;Resume el plan final
+tw: Two colleagues have to organise a farewell dinner for a boss that nobody likes very much.
+@I04
+=pro|🎓|Pedir más plazo a un profesor|Estudios|1|Justificar una petición con honestidad
+sit: No vas a llegar a la fecha de entrega de un trabajo universitario.
+goal: Explicar la situación sin excusas, mostrar lo que ya hiciste y proponer una fecha.
+ini: Thanks for seeing me. I wanted to ask about …~Gracias por recibirme. Quería preguntar por …
+pre: Would there be any chance of …?~¿Habría alguna posibilidad de …?
+res: I should have come to you earlier.~Debí venir antes. | I can't promise, but …~No puedo prometerlo, pero …
+rea: I can see your point.~Entiendo tu punto. | That's reasonable.~Es razonable.
+des: So far, I've …, but I still need to …~Hasta ahora he …, pero todavía necesito …
+seg: What exactly is holding you up?~¿Qué te está retrasando exactamente?
+man: What I'm trying to say is …~Lo que intento decir es …
+A: Come in, Rafael. What can I do for you?
+B: Thanks for seeing me. I wanted to ask about the research project. Would there be any chance of handing it in a week later?
+A: The date has been on the website since September. What exactly is holding you up?
+B: I know, and I should have come to you earlier. My plan was to interview fifteen people, but the clinic only gave me permission last Monday. So far, I've written the introduction and done four interviews, but I still need the rest.
+A: I see. Couldn't you write it with the four you've got?
+B: I could, but I don't think the conclusions would be worth much. Four people from the same family don't really represent anybody. What I'm trying to say is that I'd rather hand in something late and useful than something quick and empty.
+A: I can see your point. But if I give you a week, I have to be fair to the others who finished on time.
+B: Of course. Would it be reasonable if I lost some marks for being late? I'm willing to accept that. And I could send you what I've written so far by tomorrow, so you can see it's real.
+A: That's reasonable. Send me the first part tomorrow, and you've got until Friday week. But, Rafael, eight interviews are enough. Learn when to stop.
+bld: I need more time.;Could I have one more week?;Could I have one more week? I've done four interviews, but I need at least eight.;Could I have one more week? I've done four interviews, but the clinic only gave me permission on Monday. I can show you what I've written so far.|Petición + lo hecho + causa + prueba.
+voc: deadline~fecha límite~The deadline is Friday. | to hand in~entregar~I handed in my essay. | to hold up~retrasar~The traffic held us up. | so far~hasta ahora~So far, so good. | to be willing to~estar dispuesto a~I'm willing to help. | marks~nota, puntos (británico)~She got good marks.
+var: Would there be any chance of a later date?~Is there any way I could hand it in later?;I was wondering if I could have a few more days. | I should have come earlier.~I know I've left this late.;I'm sorry I didn't tell you before.
+pA: Eres el profesor. Pide detalles, pon un obstáculo y decide con una condición.
+pB: Pide más plazo con honestidad: muestra avances y ofrece algo a cambio.
+meta: Pide o cuestiona con respeto;Explica causa y avance;Ofrece o exige algo a cambio;Acuerden fecha y condición
+tw: A musician asks the organiser of a festival to change the day of the concert, two days before.
+=mal|💔|Dar una mala noticia|Social|3|Comunicar algo difícil con tacto
+sit: Tienes que decirle a tu mejor amigo que no podrás ir a su boda.
+goal: Preparar el terreno, decirlo con claridad, aceptar su reacción y ofrecer algo real.
+ini: There's something I need to tell you.~Hay algo que tengo que decirte.
+pre: How do you feel about it?~¿Cómo te sientes con esto? | Is there really no way?~¿De verdad no hay forma?
+res: I wish I could, but …~Ojalá pudiera, pero …
+rea: I'm gutted.~Estoy destrozado (británico). | I can't pretend I'm not disappointed.~No voy a fingir que no me decepciona.
+des: The reason I'm telling you now is …~Te lo digo ahora porque …
+seg: Isn't there anything we can do?~¿No hay nada que podamos hacer?
+man: I don't want this to come between us.~No quiero que esto nos separe.
+A: Have you got a minute? There's something I need to tell you, and I'd rather do it in person.
+B: That sounds serious. What's going on?
+A: I won't be able to come to the wedding. My sister's operation has been moved, and it's that same Saturday. She hasn't got anyone else to stay with her.
+B: Oh. I can't pretend I'm not disappointed. You were going to give the speech. Is there really no way?
+A: I've tried everything. I asked if they could change it, but the next date would be in three months, and she can't wait that long. I wish I could be in two places at once.
+B: No, of course. Your sister comes first. I'm gutted, but I'd do the same. Does anybody else know?
+A: No, I wanted you to be the first. And the reason I'm telling you now is that you've still got three weeks to find someone for the speech. Although I was thinking of something.
+B: Go on.
+A: What if I recorded it? I've already written it, and there's a story about your driving test that nobody else can tell properly.
+B: Not the driving test, please! All right, record it. And the first weekend she's better, the three of us are having dinner, and you're paying.
+bld: I can't come.;I won't be able to come because my sister's having an operation.;I won't be able to come because my sister's having an operation. I'm really sorry, and I wanted you to be the first to know.;I won't be able to come because my sister's having an operation. I'm really sorry, but I'd like to record the speech, if you still want it.|Noticia clara + causa + disculpa + algo que sí puedes hacer.
+voc: in person~en persona~I'd rather say it in person. | disappointed~decepcionado~I was disappointed with the film. | gutted~destrozado, muy triste (británico, informal)~He was gutted when he lost. | to pretend~fingir~Don't pretend you're asleep. | to come first~ser lo primero~My family comes first. | speech~discurso~Her speech was very funny.
+var: There's something I need to tell you.~I've got some bad news.;This isn't easy to say. | I wish I could, but I can't.~I'd give anything to be there.;If there were any way, I'd do it.
+pA: Da la mala noticia con claridad, sin rodeos infinitos, y ofrece algo a cambio.
+pB: Recibes la noticia. Muestra lo que sientes, pregunta y decide cómo seguir.
+meta: Di o recibe la noticia con claridad;Expresa un sentimiento;Explica o pregunta la causa;Busquen algo que lo compense
+tw: Someone has to tell a friend that they accidentally sold the friend's old guitar.
+@I05
+=aho|💰|Hablar de dinero sin pelear|Finanzas|1|Justificar prioridades y proponer un plan
+sit: Tú y tu pareja quieren ahorrar, pero gastan de forma muy distinta.
+goal: Hablar de gastos sin acusar, explicar qué te importa y acordar un plan medible.
+ini: Can we talk about money for a second?~¿Podemos hablar de dinero un momento?
+pre: What do you actually spend it on?~¿En qué lo gastas en realidad? | What could we live without?~¿De qué podríamos prescindir?
+res: It may look like a lot, but …~Puede parecer mucho, pero …
+rea: I hadn't realised it was that much.~No me había dado cuenta de que era tanto.
+des: It adds up to … a month.~Suma … al mes. | What matters to me is …~Lo que me importa es …
+seg: How much is realistic?~¿Cuánto es realista?
+man: I'm not blaming you. I just think …~No te culpo. Solo creo que …
+A: Can we talk about money for a second? I looked at our account last night, and at this rate we won't have the deposit for a flat until we're fifty.
+B: That bad? I thought we were doing all right. We hardly ever go out.
+A: That's what I thought. I'm not blaming you, but we order food four times a week, and it adds up to nearly three hundred a month.
+B: I hadn't realised it was that much. But I get home at nine, and the last thing I want to do is cook. And, to be fair, you've got three gyms.
+A: Two gyms! OK, that's fair. I only go to one of them. I could cancel the other tomorrow, and that would save us forty.
+B: What matters to me is that we don't stop enjoying ourselves. My parents saved every penny for years, and I don't remember a single holiday.
+A: I don't want that either. So how much is realistic? What if we ordered food once a week, on Fridays, and cooked something big on Sundays that lasts until Wednesday?
+B: I could live with that. And I'd like to keep a small amount each that nobody asks about. Otherwise I'll feel I have to explain every coffee.
+A: Agreed. So one takeaway a week, one gym, and fifty each with no questions. Let's look at it again in three months and see if it's working.
+bld: We spend too much.;We spend three hundred a month on takeaways.;We spend three hundred a month on takeaways, so we won't have the deposit soon.;We spend three hundred a month on takeaways. If we ordered food once a week, we could save more than half of that.|Dato exacto + consecuencia + propuesta con «If we…, we could…».
+voc: to add up to~sumar~It adds up to a lot of money. | deposit~depósito, cuota inicial~We need a deposit for the flat. | takeaway~comida para llevar (británico)~Let's get a takeaway. | hardly ever~casi nunca~I hardly ever cook. | to live without~vivir sin~I couldn't live without music. | at this rate~a este ritmo~At this rate, we'll never finish.
+var: It adds up to three hundred.~That comes to three hundred.;Altogether, it's about three hundred. | I could live with that.~That seems fair to me.;I'd be OK with that.
+pA: Viste la cuenta y estás preocupado. Usa datos, no acusaciones.
+pB: No quieres dejar de disfrutar. Defiende tu punto y acepta un cambio.
+meta: Usa un dato concreto;Explica qué es importante para ti;Reconoce un gasto propio;Acuerden un plan que se pueda medir
+tw: Two business partners own a small café, and one of them keeps giving free food to friends.
+=mov|📵|Debatir los celulares en clase|Educación|2|Defender una postura y responder objeciones
+sit: En una reunión del colegio se discute si prohibir los celulares.
+goal: Dar tu postura con razones y ejemplos, y responder a la objeción más fuerte.
+ini: Personally, I'm in favour of …~Personalmente, estoy a favor de …
+pre: But isn't that a bit extreme?~¿Pero no es un poco extremo? | What about students who …?~¿Y los estudiantes que …?
+res: I take your point, but …~Acepto tu punto, pero …
+rea: I'd never thought of it like that.~Nunca lo había visto así.
+des: Take my son, for example.~Mira a mi hijo, por ejemplo. | On top of that, …~Además de eso, …
+seg: Can you give me an example?~¿Me das un ejemplo?
+man: Going back to what you said about …~Volviendo a lo que dijiste de …
+A: Personally, I'm in favour of banning phones at school. I'm a teacher, and I repeat every instruction three times because half of the class is looking at a screen under the table.
+B: I take your point, but isn't a complete ban a bit extreme? My daughter looks up words she doesn't know, and she films the experiments so she can study them at home.
+A: That's the ideal student, though. For every girl who films an experiment, there are ten who are playing. On top of that, some of them film their classmates to make fun of them.
+B: That's terrible, and I agree it has to stop. But if we hide the phones, are we teaching them to control themselves, or just to wait until three o'clock?
+A: I'd never thought of it like that. Still, we don't teach people to drive by giving them the keys on the first day. They need rules first and freedom later.
+B: That's a good comparison. Then why not do it step by step? No phones for the younger ones, and for the older ones, only when the teacher asks for them.
+A: That sounds more realistic than what I had in mind. The difficult part would be making every teacher follow the same rule.
+B: True. Going back to what you said about filming, I'd write that rule first, and in big letters, whatever we decide about the rest.
+bld: Phones are bad.;I think phones should be banned because students don't listen.;I think phones should be banned because students don't listen. For example, I repeat every instruction three times.;I think phones should be banned because students don't listen. For example, I repeat every instruction three times. I know they can be useful, but only when the teacher asks for them.|Postura + razón + ejemplo propio + concesión.
+voc: in favour of~a favor de~I'm in favour of the change. | to ban~prohibir~They banned cars in the centre. | to look up~buscar (información)~I looked up the word. | on top of that~además de eso~It's late. On top of that, it's raining. | to make fun of~burlarse de~They made fun of his hat. | step by step~paso a paso~We'll do it step by step.
+var: I'm in favour of it.~I'm all for it.;I think it's a good idea. | I take your point, but…~That may be true, but…;I agree up to a point, but…
+pA: Estás a favor de prohibir los celulares. Da razones y responde a las objeciones.
+pB: Estás en contra de una prohibición total. Pon ejemplos y propón otra regla.
+meta: Defiende una postura con 2 razones;Da un ejemplo real;Responde a una objeción;Acerquen posiciones
+tw: A town wants to close its only library and use the building as a gym.
+@I06
+=car|🔀|Pedir consejo sobre cambiar de carrera|Decisiones profesionales|1|Pensar en voz alta y sopesar opciones
+sit: Tienes un trabajo estable que te aburre y te ofrecen otro más arriesgado.
+goal: Exponer el dilema, sopesar pros y contras y reaccionar a preguntas difíciles.
+ini: I'm in two minds about something.~Estoy indeciso sobre algo.
+pre: What's the worst that could happen?~¿Qué es lo peor que podría pasar? | What's your gut feeling?~¿Qué te dice el instinto?
+res: On the one hand, …; on the other, …~Por un lado, …; por otro, …
+rea: I see why you're torn.~Entiendo por qué estás dividido.
+des: If I stayed, I'd …, whereas if I left, …~Si me quedara, …, mientras que si me fuera, …
+seg: Would you regret it if you said no?~¿Te arrepentirías si dijeras que no?
+man: The way I see it, …~Yo lo veo así: …
+A: Can I pick your brain? I'm in two minds about a job offer, and I have to answer by Monday.
+B: Of course. What's the offer?
+A: It's a tiny company that makes apps for hospitals. On the one hand, I'd finally be doing something useful. On the other, they've only got money for eighteen months, and my current job is boring but completely safe.
+B: I see why you're torn. When you say boring, do you mean that you're tired this month, or that you've felt like this for years?
+A: For years. I know exactly what I'll be doing on a Tuesday in March. If I stayed, I'd be comfortable, whereas if I left, I'd probably learn more in six months than I have in the last four years.
+B: And what's the worst that could happen? Imagine that the company closes after a year and a half.
+A: I'd have to look for work again. I've got savings for about five months, and there's quite a lot of demand for people like me, so I wouldn't starve.
+B: Then the risk isn't as big as it sounds. The way I see it, you've already decided, and you want somebody to give you permission.
+A: Ouch. Maybe. But what would my family say? My dad has worked for the same company for thirty years.
+B: Your dad started working in a different world. Would you regret it if you said no and saw somebody else doing that job?
+A: Yes. Straight away. All right, I'm going to ask them two more questions about the money, and if the answers are clear, I'll say yes.
+bld: I don't know what to do.;I'm in two minds about a job offer.;I'm in two minds about a job offer. On the one hand, it's more interesting, but on the other, it's less safe.;I'm in two minds about a job offer. If I stayed, I'd be comfortable, whereas if I left, I'd learn much more, even though it's less safe.|Dilema + dos lados + hipótesis con «If I…, I'd…».
+voc: in two minds~indeciso~I'm in two minds about the trip. | torn~dividido entre dos opciones~I'm torn between the two. | to pick someone's brain~pedir opinión a alguien que sabe~Can I pick your brain about this? | whereas~mientras que~He's quiet, whereas she's loud. | savings~ahorros~I spent all my savings. | to regret~arrepentirse~I don't regret it.
+var: I'm in two minds.~I can't make up my mind.;I keep changing my mind. | The way I see it, …~From where I'm standing, …;If you ask me, …
+pA: Explica tu dilema con los dos lados y llega a una decisión.
+pB: No decidas por tu amigo. Haz preguntas que lo hagan pensar y di cómo lo ves.
+meta: Presenta los dos lados;Usa una hipótesis con if;Haz o responde una pregunta difícil;Llega a una decisión o próximo paso
+tw: Someone has been offered a free house in a village where only thirty people live.
+=aut|🚲|Debatir una ciudad sin autos|Medioambiente|2|Argumentar con causas y consecuencias
+sit: El municipio quiere cerrar el centro a los autos. Una vecina y un comerciante conversan.
+goal: Explicar consecuencias para distintos grupos y proponer una medida intermedia.
+ini: Have you heard about the plan to …?~¿Te enteraste del plan de …?
+pre: Who would it affect most?~¿A quién afectaría más?
+res: It depends on how they do it.~Depende de cómo lo hagan.
+rea: I'm sceptical about that.~Soy escéptico con eso. | That's a real concern.~Es una preocupación real.
+des: This would lead to …~Esto llevaría a … | As a consequence, …~Como consecuencia, …
+seg: How would that work in practice?~¿Cómo funcionaría en la práctica?
+man: Let's not forget that …~No olvidemos que …
+A: Have you heard about the plan to close the centre to cars? I think it's the best news we've had in years.
+B: You don't have a shop there. I'm sceptical, because half of my customers come from outside, and they carry heavy things. If they can't park, they'll go to the shopping centre instead.
+A: That's a real concern, but people don't stop buying. They just arrive in a different way. Besides, the air here is so bad that my son has to use an inhaler in winter.
+B: I'm sorry to hear that. I'm not saying pollution isn't a problem. I'm saying that small shops can't survive six months without customers while people get used to it.
+A: Fair enough. How would it work in practice if deliveries were allowed before ten in the morning, and there were free buses from the car parks outside?
+B: That would help, provided that the buses came every five minutes and not every half an hour. But let's not forget the older people. My mother can't walk from the bus stop to the doctor's.
+A: You're right, and I hadn't thought about them. They could give permits to people with health problems. What if they tried it at weekends first, so everybody could see the effects?
+B: I could support that. If sales go up on Saturdays, I'll be the first to ask for more. And if they go down, at least we'll have proof.
+A: Then come to the meeting on Tuesday and say exactly that. They need to hear it from someone who isn't already convinced.
+bld: Cars are bad for the city.;If we closed the centre to cars, the air would be cleaner.;If we closed the centre to cars, the air would be cleaner, and as a consequence fewer children would get ill.;If we closed the centre to cars, the air would be cleaner. However, small shops could lose customers, so I'd try it at weekends first.|Medida + efecto positivo + riesgo + propuesta intermedia.
+voc: pollution~contaminación~Pollution is worse in winter. | sceptical~escéptico~I'm sceptical about the results. | provided that~siempre que~I'll go provided that you come too. | permit~permiso~You need a permit to park here. | to get used to~acostumbrarse a~I got used to the cold. | delivery~entrega, reparto~The delivery arrives at nine.
+var: This would lead to fewer cars.~The result would be fewer cars.;That would mean fewer cars. | I'm sceptical about that.~I'm not so sure it would work.;I have my doubts.
+pA: Apoyas el plan. Explica beneficios y adapta tu propuesta a los problemas.
+pB: Tienes un negocio y dudas. Explica los riesgos y di qué te haría cambiar de opinión.
+meta: Explica una causa y su consecuencia;Piensa en otro grupo afectado;Responde a un riesgo;Propongan una solución intermedia
+tw: A company wants to build a huge wind farm next to a beautiful tourist beach.
+@I07
+=reu|📊|Proponer una idea en una reunión|Trabajo|1|Presentar, convencer y aceptar mejoras
+sit: Quieres que tu equipo deje las reuniones diarias. Tu jefa no está convencida.
+goal: Presentar el problema con datos, proponer una prueba y responder a sus dudas.
+ini: I'd like to run something by you.~Quisiera comentarte una idea.
+pre: What makes you think it would work?~¿Qué te hace pensar que funcionaría?
+res: What I have in mind is …~Lo que tengo en mente es …
+rea: I'm open to it, but …~Estoy abierta, pero … | You've clearly thought this through.~Se nota que lo has pensado bien.
+des: The figures speak for themselves.~Las cifras hablan por sí solas. | It would free up …~Liberaría …
+seg: How would we know if it's working?~¿Cómo sabríamos si funciona?
+man: Coming back to your question, …~Volviendo a tu pregunta, …
+A: Have you got ten minutes? I'd like to run something by you before Thursday's meeting. It's about our daily catch-up.
+B: Go ahead, although I should warn you that I'm the one who started it.
+A: I know, and it made sense when there were five of us. Now there are fourteen, and I counted: last week each person spoke for two minutes and listened for forty. That's about nine hours of work a day for the whole team.
+B: When you put it like that, it sounds terrible. But if we stop, people will start working on the same thing without knowing it. That's exactly what happened two years ago.
+A: That's my worry too. So what I have in mind is a short written update before ten o'clock, and one proper meeting on Wednesdays, only for the things that need a discussion.
+B: I'm open to it, but I know this team. Half of them won't write anything unless somebody chases them.
+A: Coming back to that, we could try it for a month. If fewer than twelve people write their update, we go back to the old system, and I'll make the coffee for a year.
+B: You've clearly thought this through. How would we know if it's working, apart from the coffee?
+A: I'd look at two things: whether we deliver on time, and whether people feel informed. I've written three questions we could send them now and again in four weeks.
+B: Good. Present it on Thursday, but let me speak first. If I say that I was wrong, nobody will feel they have to defend me.
+bld: The meeting is too long.;The meeting takes forty minutes, and each of us only speaks for two.;The meeting takes forty minutes, and each of us only speaks for two, so we lose nine hours a day as a team.;The meeting costs us nine hours a day as a team. What I have in mind is a written update, which we could try for a month before deciding.|Dato + costo + propuesta + prueba con plazo.
+voc: to run something by someone~comentar una idea a alguien~Let me run this by my boss. | to think through~pensar bien~We haven't thought it through. | to free up~liberar (tiempo)~It would free up my afternoons. | to chase~perseguir, insistir~I had to chase him for the money. | figures~cifras~The figures look good. | catch-up~reunión corta para ponerse al día~We have a catch-up on Mondays.
+var: I'd like to run something by you.~Could I get your opinion on something?;I've got an idea I'd like to share. | I'm open to it, but…~I like the idea in principle, but…;I could be persuaded, but…
+pA: Presenta tu idea con un dato, ofrece una prueba y responde a las dudas.
+pB: Eres la jefa. No rechaces, pero exige pruebas y pon un riesgo real sobre la mesa.
+meta: Presenta o cuestiona con un dato;Propón una prueba con plazo;Responde a una preocupación;Definan cómo medir el resultado
+tw: An employee wants to convince a restaurant owner to remove half of the dishes from the menu.
+=mle|🧩|Aclarar un malentendido|Social|2|Reparar una relación y reformular
+sit: Una amiga está molesta por un mensaje tuyo que sonó frío.
+goal: Averiguar qué entendió, aclarar qué querías decir y asumir tu parte.
+ini: I get the feeling that …~Tengo la sensación de que …
+pre: Have I done something to upset you?~¿Hice algo que te molestara?
+res: What I meant was …~Lo que quise decir fue … | It came across as …~Sonó como …
+rea: That never crossed my mind.~Eso ni se me pasó por la cabeza.
+des: Looking back, I can see why …~Mirándolo ahora, entiendo por qué …
+seg: How did it sound to you?~¿Cómo te sonó a ti?
+man: Can we start again?~¿Podemos empezar de nuevo?
+A: I get the feeling that you've been avoiding me since Friday. Have I done something to upset you?
+B: It's nothing. Well, no, it isn't nothing. I told you I'd got the job, and you answered "OK, great" and then asked me for the keys.
+A: Oh no. How did it sound to you?
+B: As if you didn't care. I'd been waiting for that call for two months, and you were the first person I told. It came across as "good for you, now do me a favour".
+A: That never crossed my mind, but looking back, I can see why it sounded so cold. I was standing outside your building in the rain, and I read your message in two seconds. What I meant was that we'd celebrate properly when I saw you.
+B: And then you didn't say anything when you saw me.
+A: Because you gave me the keys and closed the door! I thought you were in the middle of something, so I left. We were both waiting for the other one to speak.
+B: That's a bit ridiculous, isn't it? I suppose I could have told you instead of being quiet for five days.
+A: And I could have read your message like a normal person. I'm really sorry. You worked so hard for this. Can we start again? Tell me the news as if I didn't know.
+B: OK. Guess who's got a job at the museum, with her own office and a window?
+bld: I didn't mean that.;What I meant was that we'd celebrate later.;I'm sorry it sounded cold. What I meant was that we'd celebrate later.;I can see why it sounded cold, and I'm sorry. I was in a hurry, and what I meant was that we'd celebrate properly when I saw you.|Reconoce el efecto antes de explicar tu intención.
+voc: to come across as~dar la impresión de~He comes across as arrogant. | to upset~molestar, herir~I didn't want to upset you. | to cross your mind~pasarse por la cabeza~It never crossed my mind. | looking back~mirando atrás~Looking back, it was a mistake. | misunderstanding~malentendido~It was just a misunderstanding. | as if~como si~He talks as if he knew everything.
+var: What I meant was…~What I was trying to say was…;I didn't put it very well. I meant that… | Have I upset you?~Is something bothering you?;Did I say something wrong?
+pA: Notas distancia. Pregunta, escucha y repara sin ponerte a la defensiva.
+pB: Estás dolida. Explica qué te molestó y reconoce también tu parte.
+meta: Pregunta o explica qué molestó;Aclara la intención;Reconoce el efecto en el otro;Cierren con un nuevo comienzo
+tw: A chef heard a customer laughing and thinks the customer was making fun of the food.
+@I08
+=aum|💵|Pedir un aumento|Trabajo|1|Defender tu valor con evidencias
+sit: Llevas dos años en la empresa, haces más de lo que dice tu contrato y no te han subido el sueldo.
+goal: Presentar resultados, decir una cifra y manejar un «ahora no».
+ini: I'd like to talk about my salary.~Quisiera hablar de mi sueldo.
+pre: What would need to happen for …?~¿Qué tendría que pasar para que …?
+res: Since I took over …, we've …~Desde que me hice cargo de …, hemos …
+rea: I appreciate your honesty.~Aprecio tu sinceridad. | I'd expected a different answer.~Esperaba otra respuesta.
+des: That's well above what I was hired to do.~Eso va mucho más allá de aquello para lo que me contrataron.
+seg: Could we agree on a date?~¿Podríamos acordar una fecha?
+man: Before we move on, …~Antes de seguir, …
+A: Thanks for making time. I'd like to talk about my salary. I've been here for two years, and my role looks very different from the one I applied for.
+B: You do an excellent job, and everybody knows it. What did you have in mind?
+A: Since I took over the online shop, sales have gone up by a third, and I've trained the two people who joined in spring. That's well above what I was hired to do, so I think an increase of twelve per cent would be fair.
+B: I appreciate your honesty, but twelve per cent is a lot, and the budget for this year is closed. I couldn't give you that even if I wanted to.
+A: I understand that you can't change the budget today. But I'd expected a different answer, given the results. What would need to happen for it to be possible?
+B: If the numbers stay like this until March, I'd have a strong case. I can't promise the whole amount, but I could ask for eight and a new job title.
+A: The title matters to me, because it would reflect what I actually do. Could we agree on a date and put it in writing, so neither of us has to remember this conversation?
+B: That's fair. Let's say the tenth of March. Is there anything I can do for you in the meantime?
+A: Yes, there is. There's a data course in January that costs less than one per cent of my salary. If the company paid for it, I'd be ready for that new role before I had it.
+B: That I can sign today.
+bld: I want more money.;I think I deserve an increase because I work hard.;Since I took over the online shop, sales have gone up by a third, so I think an increase would be fair.;Since I took over the online shop, sales have gone up by a third, which is well above what I was hired to do. That's why I think an increase of twelve per cent would be fair.|No «trabajo duro»: resultado + comparación con tu contrato + cifra.
+voc: to take over~hacerse cargo de~She took over the project. | increase~aumento~I asked for a pay increase. | budget~presupuesto~It isn't in the budget. | to have a strong case~tener buenos argumentos~You've got a strong case. | in the meantime~mientras tanto~In the meantime, call me. | to deserve~merecer~You deserve a holiday.
+var: I think that would be fair.~I believe that reflects my work.;That seems reasonable to me. | What would need to happen?~What would it take?;Under what conditions could you say yes?
+pA: Pide el aumento con dos resultados y una cifra. Si dicen que no, negocia otra cosa.
+pB: Eres el jefe. Valoras a la persona, pero hay un límite real. Ofrece un camino.
+meta: Presenta o evalúa 2 resultados;Di o discute una cifra;Maneja un «no» sin rendirte;Acuerden fecha o alternativa
+tw: A babysitter has looked after the same three children for years and now there are five.
+=fak|📰|Hablar de una noticia falsa en familia|Tecnología|3|Cuestionar una fuente sin humillar
+sit: Tu tío comparte en el grupo familiar una noticia de salud que parece falsa.
+goal: Preguntar por la fuente, explicar tus dudas y proteger la relación.
+ini: I saw what you posted about …~Vi lo que publicaste sobre …
+pre: Where did you come across it?~¿Dónde lo encontraste? | Who's behind it?~¿Quién está detrás?
+res: I'd take it with a pinch of salt.~Lo tomaría con pinzas.
+rea: I'm not saying you're wrong.~No digo que estés equivocado. | I can see why it's convincing.~Entiendo por qué convence.
+des: What made me suspicious was …~Lo que me hizo sospechar fue …
+seg: What would change your mind?~¿Qué te haría cambiar de opinión?
+man: Let me put it another way.~Déjame decirlo de otra forma.
+A: Uncle Raúl, I saw what you posted about the fruit that cures diabetes. Where did you come across it?
+B: A friend sent it to me. It's from a doctor in Germany. Your aunt has already bought two kilos!
+A: I can see why it's convincing. It's well made. But I looked for that doctor, and what made me suspicious was that he doesn't appear anywhere except in that video.
+B: Maybe they've removed him from the internet. The pharmaceutical companies don't want us to know these things, do they?
+A: I'm not saying those companies are angels. They've done some terrible things. But who's behind the video? At the end there's a link to buy the powder for ninety dollars.
+B: I didn't get to the end. Still, fruit can't hurt anybody.
+A: The fruit can't, no. What worries me is that Aunt Rosa might stop taking her tablets because she thinks she doesn't need them any more. Let me put it another way: if it were true, wouldn't her doctor be happy to tell her?
+B: Hmm. She did say something about taking only half. I thought it was a good sign.
+A: Then please ask her doctor before she changes anything. I'll go with her, if she likes. And I'd take anything with a "buy now" button with a pinch of salt.
+B: All right. I'll delete it from the group. But I'm not throwing away two kilos of fruit!
+A: Don't! Make a cake. I'll be there on Sunday.
+bld: That's fake.;I'm not sure that's true.;I'm not sure that's true, because I couldn't find that doctor anywhere.;I can see why it's convincing, but I couldn't find that doctor anywhere, and there's a link to buy the product. I'd take it with a pinch of salt.|Entiende primero, da la evidencia y sugiere, no sentencies.
+voc: to come across~encontrar por casualidad~I came across an old photo. | with a pinch of salt~con pinzas, con reservas~Take his stories with a pinch of salt. | suspicious~sospechoso, desconfiado~I was suspicious of the price. | source~fuente~What's the source? | tablets~pastillas~Take two tablets a day. | convincing~convincente~It was a convincing story.
+var: Where did you come across it?~Where did you read that?;Who sent it to you? | I'd take it with a pinch of salt.~I'd be careful with that.;I wouldn't trust it completely.
+pA: Crees que la noticia es falsa. Cuestiónala sin hacer quedar mal al otro.
+pB: Crees en la noticia. Defiéndela al principio y reacciona a buenos argumentos.
+meta: Pregunta o explica la fuente;Da una razón para dudar o creer;Muestra respeto por el otro;Acuerden qué hacer
+tw: A colleague believes an email that says the company is going to close next month.
+@I09
+=can|📞|Cancelar un servicio que no te dejan cancelar|Servicios|1|Mantenerte firme y cortés
+sit: Quieres dar de baja tu internet y el agente hace todo para retenerte.
+goal: Decir tu decisión, resistir ofertas y conseguir una confirmación.
+ini: I'm calling to cancel …~Llamo para cancelar …
+pre: Is there a reason why you can't …?~¿Hay alguna razón por la que no pueda …?
+res: I've made up my mind.~Ya tomé la decisión. | With all due respect, …~Con todo respeto, …
+rea: That's beside the point.~Eso no viene al caso. | I hear what you're saying.~Entiendo lo que dice.
+des: I was told that …, which turned out not to be true.~Me dijeron que …, lo cual resultó no ser cierto.
+seg: Could you confirm that in an email?~¿Me lo puede confirmar por correo?
+man: As I said, …~Como le dije, …
+A: Good afternoon. I'm calling to cancel my internet contract. I've got my customer number here.
+B: I'm sorry to hear that. May I ask why you're leaving us? I see that you've been with us for three years.
+A: The connection goes down almost every evening. I've reported it five times, and I was told that a technician would come, which turned out not to be true.
+B: I do apologise. As a loyal customer, you could have our faster package at half the price for six months. How does that sound?
+A: I hear what you're saying, but a faster connection that doesn't work is still a connection that doesn't work. I've made up my mind. I'd like to cancel, please.
+B: I understand. I just need to pass you to another department, and the waiting time is about forty minutes.
+A: With all due respect, that's what happened the last two times, and both calls were cut off. Is there a reason why you can't do it yourself?
+B: Well, technically, I can make the request, but there may be a charge for ending the contract early.
+A: The contract ended in May. I've got it in front of me, page four. As I said, I don't want to argue. I'd just like the cancellation, the final date and the amount I owe, if there is one.
+B: You're right, I can see that now. There's no charge. The service will stop on the thirtieth.
+A: Thank you. Could you confirm that in an email while I'm still on the line? I'll wait.
+bld: I want to cancel.;I'm calling to cancel my contract.;I'm calling to cancel my contract because the connection fails every evening.;I'm calling to cancel my contract. I've reported the problem five times, and nothing has changed, so I've made up my mind.|Decisión + historial + cierre firme. No abras la puerta a la negociación.
+voc: to make up your mind~decidirse~Have you made up your mind? | to go down~caerse (internet)~The system went down. | beside the point~que no viene al caso~The price is beside the point. | to be cut off~cortarse (llamada)~We were cut off. | to owe~deber (dinero)~How much do I owe you? | charge~cargo, cobro~There's no extra charge.
+var: I've made up my mind.~My decision is final.;I'm not going to change my mind. | That's beside the point.~That's not really the issue.;That isn't why I'm calling.
+pA: Quieres cancelar. No aceptes ofertas ni desvíos y pide confirmación escrita.
+pB: Tu trabajo es retener al cliente. Ofrece, pregunta y pon trabas creíbles.
+meta: Di o cuestiona la decisión;Explica el historial del problema;Rechaza u ofrece una alternativa;Consigan una confirmación
+tw: Someone wants to leave a gym, but the manager insists that they can only do it in person at five in the morning.
+=arr|⏳|Hablar de lo que habrías hecho distinto|Social|2|Reflexionar sobre el pasado
+sit: Dos amigos miran fotos viejas y hablan de decisiones que cambiaron su vida.
+goal: Hablar de arrepentimientos, imaginar otra vida y sacar una conclusión.
+ini: Do you ever wonder what would have happened if …?~¿Alguna vez te preguntas qué habría pasado si …?
+pre: What would you have done?~¿Qué habrías hecho tú?
+res: If I'd known, I would have …~Si lo hubiera sabido, habría …
+rea: Don't be so hard on yourself.~No seas tan duro contigo.
+des: I wish I'd …~Ojalá hubiera … | Mind you, …~Eso sí, …
+seg: Do you still regret it?~¿Todavía te arrepientes?
+man: Funny you should say that.~Qué curioso que lo digas.
+A: Look at this one! We were nineteen. Do you ever wonder what would have happened if you'd gone to Madrid with that theatre group?
+B: More often than I'd admit. If I'd gone, I would probably have spent a couple of years sleeping on sofas. But I might have become an actor. I'll never know.
+A: Do you still regret it?
+B: I regret how I decided, not what I decided. I said no because I was afraid, and I told everybody it was for my studies. If I'd stayed for a good reason, it wouldn't bother me. What about you?
+A: Funny you should say that. I wish I'd spoken to my brother before he moved. We'd had a stupid argument about a car, and we didn't talk for three years.
+B: I remember. But you two are close now, aren't you?
+A: We are, but he had a daughter during that time, and I missed her first steps and her first words. If I'd made one phone call, I would have been there.
+B: Don't be so hard on yourself. He could have called you as well. Mind you, neither of you has ever been good at saying sorry.
+A: True. I suppose that's why I call people straight away now, even when I'm still angry. It's cheaper than three years.
+B: Then you learned something from it. I should probably look up that theatre group. They do classes for beginners on Thursdays, you know.
+bld: I didn't go.;I wish I'd gone to Madrid.;If I'd gone to Madrid, I might have become an actor.;If I'd gone to Madrid, I might have become an actor. I don't regret staying, but I regret saying no because I was afraid.|Hecho → deseo → otra vida posible → lo que aprendiste.
+voc: to wonder~preguntarse~I wonder where he is. | mind you~eso sí, ahora bien (británico)~It was cold. Mind you, it was January. | to miss~perderse algo~I missed the first part. | might have~podría haber~He might have forgotten. | to be hard on~ser duro con~Don't be so hard on him. | to be close~ser muy unidos~My sister and I are close.
+var: I wish I'd gone.~I should have gone.;If only I'd gone! | Do you regret it?~Would you do it again?;Would you change anything?
+pA: Pregunta por una decisión del pasado y cuenta un arrepentimiento tuyo.
+pB: Habla de una decisión con honestidad y ayuda a tu amigo a verla de otra forma.
+meta: Usa If I'd… o I wish I'd…;Imagina otro resultado;Consuela o cuestiona al otro;Saca una conclusión
+tw: Two former bandmates meet after their old song has suddenly become famous without them.
+@I10
+=fee|🪞|Dar un comentario difícil|Trabajo|1|Ser claro y útil sin destruir
+sit: Diriges un equipo y una persona brillante interrumpe y corrige a todos en público.
+goal: Describir la conducta, explicar su efecto, escuchar y acordar un cambio.
+ini: I'd like to give you some feedback, if that's OK.~Quisiera darte un comentario, si te parece bien.
+pre: How do you think the meeting went?~¿Cómo crees que fue la reunión?
+res: That wasn't my intention.~No era mi intención.
+rea: I'm glad you brought that up.~Me alegra que lo menciones. | That's hard to hear.~Es duro oír eso.
+des: The effect is that …~El efecto es que … | It's not so much … as …~No es tanto … como …
+seg: What would help you to …?~¿Qué te ayudaría a …?
+man: I'd like to come back to …~Me gustaría volver a …
+A: Thanks for staying. I'd like to give you some feedback about this morning, if that's OK. How do you think the meeting went?
+B: Fine, I think. We solved the pricing problem in twenty minutes. I was quite pleased with it, actually.
+A: You did solve it, and nobody else had seen that mistake. What I noticed, though, is that you interrupted Hana three times, and the third time you finished her sentence and corrected it.
+B: Because it was wrong. If I hadn't said anything, we'd have lost another half an hour.
+A: Possibly. It's not so much that you corrected her as how you did it. The effect is that she didn't speak again, and she's the only one who's been in touch with that client. So we found your mistake, but we may have missed hers.
+B: That's hard to hear. That wasn't my intention at all. Where I come from, we argue about everything, and then we go and have lunch together.
+A: I'm glad you brought that up, because I don't think you mean any harm, and I don't want you to be less direct. I'd like you to be direct ten seconds later.
+B: Ten seconds is a long time when you can see the answer.
+A: I know. What would help you to wait? Some people write it down first.
+B: Maybe that. And you could give me a sign, if you see that I'm doing it again. Should I say something to Hana?
+A: I would. Not a speech, just a question. Ask her what she was going to say about the client. I think you'll be surprised.
+bld: You're rude in meetings.;You interrupted Hana three times.;You interrupted Hana three times, and she didn't speak again.;You interrupted Hana three times, and she didn't speak again. I'd like you to keep being direct, but to let people finish first.|Conducta que se vio + efecto + lo que quieres conservar + cambio.
+voc: feedback~comentarios sobre el trabajo de alguien~Can I give you some feedback? | to bring up~mencionar, sacar un tema~She brought up the problem. | to interrupt~interrumpir~Please don't interrupt. | to mean harm~tener mala intención~He didn't mean any harm. | direct~directo, franco~She's very direct. | not so much … as~no tanto … como~It's not so much difficult as boring.
+var: How do you think it went?~What did you make of it?;How did it feel to you? | That wasn't my intention.~I didn't mean it like that.;I never meant to do that.
+pA: Da el comentario con un hecho y su efecto. Conserva lo bueno de la persona.
+pB: Recibes una crítica que no esperabas. Defiéndete un poco, escucha y propón algo.
+meta: Describe o discute un hecho concreto;Explica el efecto;Reconoce algo válido del otro;Acuerden un cambio observable
+tw: A singing teacher has to tell a rich and enthusiastic student that he sings very badly.
+=tur|🏝️|Debatir el turismo masivo|Sociedad|3|Matizar una postura y reconocer costos
+sit: Una guía turística y un vecino discuten qué hacer con su pueblo, lleno de visitantes.
+goal: Presentar los dos lados, matizar y proponer medidas con sus costos.
+ini: It's a double-edged sword.~Es un arma de doble filo.
+pre: Who really benefits?~¿Quién se beneficia de verdad?
+res: Up to a point, yes.~Hasta cierto punto, sí.
+rea: That's easy for you to say.~Para ti es fácil decirlo. | You've got a point there.~Ahí tienes razón.
+des: It's not a question of …, but of …~No es cuestión de …, sino de …
+seg: Where would you draw the line?~¿Dónde pondrías el límite?
+man: To go back to the main issue, …~Volviendo al tema principal, …
+A: My landlord has just told me that he's turning my flat into a holiday rental. I was born on that street, and I can't afford to live on it any more.
+B: I'm really sorry. I feel awful, because I'm one of the people who bring the visitors. But before tourism, half of the town had left to look for work, my parents included.
+A: Up to a point, yes. But who really benefits now? The hotels belong to companies that aren't even from here, and the jobs last four months a year.
+B: You've got a point there. In November I clean offices. Still, the bakery, the taxis and the museum live from it. It's a double-edged sword.
+A: Then it's not a question of having tourists or not, but of how many. Yesterday there were three cruise ships, and the buses were so full that my grandmother walked home from the hospital.
+B: That's unacceptable. Where would you draw the line? One ship a day?
+A: One ship, and a limit on holiday flats. No more than one in ten per street, for example. And the visitors should pay a small tax that goes to the buses and the hospital.
+B: I'd support the tax. My only concern is that a limit on flats would hurt people like Mrs Quispe, who rents one room and lives on that money.
+A: That's fair. Then make a difference between somebody who rents a room at home and a company that owns forty flats.
+B: Now that I could defend in front of the other guides. They think every rule is against them.
+bld: Tourism is bad.;Tourism brings jobs, but it also makes rents go up.;Tourism brings jobs, but it also makes rents go up, so local people have to leave.;Tourism is a double-edged sword. It brings jobs, but rents go up and local people have to leave. It's not a question of stopping it, but of putting a limit on holiday flats.|Los dos lados + consecuencia + «not a question of…, but of…».
+voc: double-edged sword~arma de doble filo~Fame is a double-edged sword. | landlord~dueño, arrendador~My landlord is very kind. | rental~alquiler~It's a holiday rental. | to draw the line~poner el límite~I draw the line at lying. | tax~impuesto~They pay a tourist tax. | to live on~vivir de (dinero)~She lives on her pension.
+var: Up to a point.~To some extent.;I agree in part. | It's a double-edged sword.~It cuts both ways.;There are two sides to it.
+pA: El turismo te perjudica. Critica con ejemplos y propón límites justos.
+pB: Vives del turismo. Defiéndelo, reconoce sus costos y negocia las medidas.
+meta: Presenta los dos lados;Matiza una generalización;Da un ejemplo de alguien afectado;Propongan una medida con condiciones
+tw: A quiet village has become famous because of a TV series, and fans walk into people's gardens.
+@I12
+=mdr|🕊️|Mediar entre dos personas|Trabajo y sociedad|2|Resumir posiciones y buscar puntos comunes
+sit: Dos socios de un taller no se hablan. Tú medias y hablas primero con uno de ellos.
+goal: Escuchar sin tomar partido, reformular y convertir quejas en intereses.
+ini: My role isn't to decide who's right.~Mi papel no es decidir quién tiene razón.
+pre: What do you need in order to …?~¿Qué necesitas para …?
+res: From my perspective, …~Desde mi punto de vista, …
+rea: So, if I'm hearing you correctly, …~Entonces, si te entiendo bien, …
+des: Underneath all this, there's …~En el fondo de todo esto hay …
+seg: What do you think he'd say about that?~¿Qué crees que diría él?
+man: Let's park that for a moment.~Dejemos eso a un lado un momento.
+A: Before we start, my role isn't to decide who's right. I'll have the same conversation with Víctor this afternoon. What would you like me to understand?
+B: That I'm exhausted. I open the workshop at seven, I deal with the suppliers, I do the accounts, and he appears at eleven with a coffee and some brilliant idea.
+A: So, if I'm hearing you correctly, it isn't only the hours. It's that the work you do seems to be invisible.
+B: Exactly. When a customer says thank you, they say it to him. He's never once said that the business would collapse without me, and it would.
+A: What do you think he'd say if he were sitting here?
+B: Probably that he brings in the customers. And that's true, I'm not blind. When he was ill last year, we lost two big orders because nobody could talk to people the way he does.
+A: So each of you does something the other one can't, and neither of you feels appreciated for it. Would that be a fair way of putting it?
+B: I hadn't looked at it from that angle, but yes, I suppose it is.
+A: Let's park the question of who works more for a moment. What would you need in order to keep working together for another year?
+B: Two things. That he takes over the suppliers, because he's better at arguing with them than I am. And that we sit down once a week, with the numbers on the table, so I'm not the only one who worries.
+A: Those are both very concrete. May I share them with him in those words, or would you rather tell him yourself?
+B: I'd rather say it myself, but with you in the room. We're both too stubborn to do it alone.
+bld: They're both angry.;She feels tired, and he feels criticised.;Each of them does something the other can't, but neither feels appreciated.;Each of them does something the other can't, but neither feels appreciated. So the question isn't who works more, but what each of them needs in order to go on.|De la emoción al interés: nombra lo común y cambia la pregunta.
+voc: to take sides~tomar partido~I don't want to take sides. | to feel appreciated~sentirse valorado~Everyone wants to feel appreciated. | stubborn~terco~My father is very stubborn. | to collapse~derrumbarse~The company collapsed. | supplier~proveedor~We changed our supplier. | to park (a topic)~dejar un tema para después~Let's park that question.
+var: If I'm hearing you correctly, …~So what you're saying is …;Let me see if I've got this right. | Let's park that for a moment.~Can we come back to that later?;Let's leave that to one side.
+pA: Eres el mediador. No tomes partido: reformula y busca qué necesita la persona.
+pB: Estás enfadada con tu socio. Desahógate, pero responde con honestidad a las preguntas.
+meta: Reformula lo que dijo el otro o acláralo;Considera el punto de vista del ausente;Pasa de la queja a una necesidad;Definan un próximo paso
+tw: Two sisters have inherited one house. One wants to sell it, and the other wants to live in it.
+=exp|🧠|Explicar algo complejo a quien no sabe|Académico|3|Simplificar sin mentir y responder dudas
+sit: Tu abuela te pregunta cómo «piensa» la inteligencia artificial de tu teléfono.
+goal: Explicar con una comparación, comprobar que se entiende y reconocer los límites.
+ini: Think of it as …~Piénsalo como …
+pre: Does that make sense so far?~¿Se entiende hasta ahora?
+res: Strictly speaking, …~En sentido estricto, …
+rea: That's a brilliant question.~Es una pregunta brillante. | You've lost me.~Me perdí.
+des: In other words, …~En otras palabras, … | The catch is that …~El truco es que …
+seg: So does that mean …?~¿Entonces eso significa …?
+man: Bear with me.~Tenme paciencia.
+A: Everybody talks about this artificial intelligence. Does the telephone really think? Explain it to me, but without strange words.
+B: I'll try. Think of it as somebody who has read millions of letters but has never left the house. If you start a sentence, that person can guess how it goes on, because they've seen so many similar ones.
+A: Like when your grandfather finished my sentences?
+B: Exactly like that! He didn't read your mind. He'd just been listening to you for fifty years. Does that make sense so far?
+A: Yes. But he often finished them wrong, and he was always very sure of himself.
+B: That's a brilliant observation, because this has the same problem. The catch is that it chooses what sounds likely, not what's true. So it can invent a book that doesn't exist and give you the author's name.
+A: So does that mean it lies?
+B: Strictly speaking, no. In order to lie, you have to know the truth. It would be fairer to say that it can be wrong without noticing. That's why I use it to get ideas, but I check anything important.
+A: And does it feel anything when I say good night to it?
+B: Bear with me, because people who know far more than I do disagree about this. Most of them would say that there's no good evidence that it does. It answers kindly because people answer kindly in the texts it learned from.
+A: In other words, it's polite because we were polite. I'll keep saying good night, then. It's good for me, if not for the telephone.
+bld: It guesses words.;It guesses the next word because it has read millions of texts.;Think of it as somebody who has read millions of letters. It guesses how a sentence goes on.;Think of it as somebody who has read millions of letters and guesses how a sentence goes on. The catch is that it chooses what sounds likely, not what's true.|Comparación cotidiana + cómo funciona + el límite.
+voc: think of it as~piénsalo como~Think of it as a game. | the catch~el truco, la trampa~It's free, so what's the catch? | strictly speaking~en sentido estricto~Strictly speaking, a tomato is a fruit. | bear with me~tenme paciencia~Bear with me, I'm nearly there. | likely~probable~It's likely to rain. | in other words~en otras palabras~In other words, we lost.
+var: Think of it as a library.~It's a bit like a library.;Imagine a library. | You've lost me.~I'm not following you.;Could you go over that again?
+pA: No sabes nada del tema. Haz preguntas inteligentes y pide que simplifiquen.
+pB: Explica con una comparación, comprueba que se entiende y reconoce lo que no se sabe.
+meta: Usa o pide una comparación;Comprueba que se entiende;Corrige o plantea una duda;Reconozcan un límite
+tw: A mechanic has to explain to a worried customer why a car that looks perfect is dangerous.

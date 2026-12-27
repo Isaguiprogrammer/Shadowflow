@@ -29,7 +29,6 @@ for t in T:
 assert not W
 for b in ('A1','A2','B1','B2','C1'):
     n=[len(' '.join(t['L'][b]).split()) for t in T];print(b,min(n),max(n),sum(n)//len(n))
-V=json.load(open(H+'/vocab4.json',encoding='utf8'))
-out={'ex':E,'tipos':T,'voc':V}
+out={'ex':E,'tipos':T}
 json.dump(out,open(H+'/../../content/exams_en.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
-print({k:len(v) for k,v in E.items()},len(T),len(V))
+print({k:len(v) for k,v in E.items()},len(T))

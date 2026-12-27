@@ -1,0 +1,543 @@
+@B02
+=fam|👨‍👩‍👧|Hablar de tu familia|Social|1|Dar información y mostrar interés
+sit: En el descanso de clase, un compañero ve la foto de tu celular y te pregunta por tu familia.
+goal: Decir quién es quién, qué hace cada uno y preguntar por la familia del otro.
+ini: Is this your family?~¿Esta es tu familia?
+pre: Have you got any brothers or sisters?~¿Tienes hermanos? | What does she do?~¿A qué se dedica ella?
+res: This is my …~Este/a es mi … | He's a …, and she works in a …~Él es …, y ella trabaja en …
+rea: She looks like you!~¡Se parece a ti! | That's a big family!~¡Qué familia tan grande!
+des: She's thirty and she's married.~Tiene treinta años y está casada. | We live together.~Vivimos juntos.
+seg: How old is he?~¿Cuántos años tiene él? | And your parents?~¿Y tus padres?
+man: Wait, who's this?~Espera, ¿quién es este? | Tell me about your family.~Cuéntame de tu familia.
+A: Nice photo! Is this your family?~¡Linda foto! ¿Es tu familia?
+B: Yes, it is. This is my mum, and this is my sister Carla.~Sí. Esta es mi mamá y esta es mi hermana Carla.
+A: She looks like you! How old is she?~¡Se parece a ti! ¿Cuántos años tiene?
+B: She's thirty. She's a teacher, and she's got two children.~Treinta. Es profesora y tiene dos hijos.
+A: Wait, who's this man with the dog?~Espera, ¿quién es este hombre con el perro?
+B: That's my grandad. He's eighty and he walks five kilometres every day!~Es mi abuelo. ¡Tiene ochenta y camina cinco kilómetros cada día!
+A: Wow! My family is very small. It's only my dad and me.~¡Guau! Mi familia es muy pequeña. Solo mi papá y yo.
+B: And what does your dad do?~¿Y a qué se dedica tu papá?
+A: He's a taxi driver. He works at night, so we have breakfast together.~Es taxista. Trabaja de noche, así que desayunamos juntos.
+bld: This is my sister.;This is my sister Carla. She's a teacher.;This is my sister Carla. She's a teacher, and she lives near us with her two children.|Nombre, trabajo y dónde o con quién vive.
+voc: married~casado/a~My cousin is married. | grandad~abuelo (informal)~My grandad is very funny. | to look like~parecerse a~You look like your mum. | have got~tener (británico)~I've got two brothers. | together~juntos~We eat together on Sundays. | only~solo, solamente~There are only three of us.
+var: Have you got any brothers?~Do you have any brothers?;Are you an only child? | What does he do?~What's his job?;Where does he work?
+pA: Ves una foto en el celular de tu compañero. Pregunta quién es cada persona.
+pB: Te preguntan por tu familia. Habla de tres personas y pregunta tú también.
+meta: Habla de 3 personas o pregunta por ellas;Di trabajo y edad de alguien;Reacciona con interés;Devuelve una pregunta
+tw: You are at a wedding and the person next to you does not know anybody. Explain who the people are.
+=rut|⏰|Comparar rutinas|Estudios|2|Hablar de hábitos y horarios
+sit: Tú y un compañero quieren estudiar juntos, pero primero tienen que saber cómo es el día del otro.
+goal: Contar tu día con horas, preguntar por el del otro y encontrar un momento libre.
+ini: What time do you finish work?~¿A qué hora sales del trabajo?
+pre: Do you work on Saturdays?~¿Trabajas los sábados? | When are you free?~¿Cuándo estás libre?
+res: I usually get up at …~Normalmente me levanto a las … | I never … in the morning.~Nunca … por la mañana.
+rea: That's early!~¡Qué temprano! | Poor you!~¡Pobre!
+des: After work, I …, and then I …~Después del trabajo, … y luego …
+seg: What do you do after that?~¿Qué haces después de eso?
+man: So you're free on …, right?~Entonces estás libre el …, ¿no?
+A: Let's study together! What time do you finish work?~¡Estudiemos juntos! ¿A qué hora sales del trabajo?
+B: At six, but I get home at half past seven. The bus is very slow.~A las seis, pero llego a casa a las siete y media. El bus es muy lento.
+A: Poor you! I usually get up at five because I work in a bakery.~¡Pobre! Yo normalmente me levanto a las cinco porque trabajo en una panadería.
+B: At five? That's early! And what do you do in the afternoon?~¿A las cinco? ¡Qué temprano! ¿Y qué haces por la tarde?
+A: I sleep a little, and then I go to the gym. I never study at night.~Duermo un poco y luego voy al gimnasio. Nunca estudio de noche.
+B: Hmm, that's difficult. Do you work on Saturdays?~Mmm, es difícil. ¿Trabajas los sábados?
+A: Yes, but only in the morning. After two o'clock I'm free.~Sí, pero solo por la mañana. Después de las dos estoy libre.
+B: Perfect! Saturday at three, in the library.~¡Perfecto! El sábado a las tres, en la biblioteca.
+A: Great. I'll bring bread and cheese!~Genial. ¡Yo llevo pan y queso!
+bld: I get up at five.;I usually get up at five because I start work at six.;I usually get up at five because I start work at six, and then I sleep a little in the afternoon.|Hora + «because» + qué haces después.
+voc: to get up~levantarse~I get up at seven. | to get home~llegar a casa~She gets home late. | usually~normalmente~I usually walk to work. | half past~y media~It starts at half past six. | free~libre~Are you free tomorrow? | slow~lento~This computer is slow.
+var: When are you free?~What day is good for you?;Are you free on Friday? | That's early!~So early!;I can't get up at five!
+pA: Quieres estudiar con tu compañero. Pregunta su horario y busca un día.
+pB: Tienes un horario complicado. Cuenta tu día y ayuda a encontrar una hora.
+meta: Cuenta tu día con horas;Pregunta por el horario del otro;Di algo que haces siempre o nunca;Acuerden día y hora
+tw: Two people who share a flat both need the bathroom at the same time every morning.
+@B03
+=mer|🛍️|Comprar en una tienda|Compras y comida|1|Pedir talla, color y precio
+sit: Buscas un regalo para tu mamá y tienes poco dinero.
+goal: Decir qué buscas, pedir otra opción y decidir según el precio.
+ini: Hi, I'm looking for …~Hola, busco … | Can I help you?~¿Le puedo ayudar?
+pre: Have you got this in blue?~¿Tiene esto en azul? | How much are these?~¿Cuánto cuestan estos?
+res: It's for my mum.~Es para mi mamá. | I'll take this one.~Me llevo este.
+rea: It's lovely, but it's too expensive.~Es precioso, pero es muy caro.
+des: She doesn't like big bags.~No le gustan los bolsos grandes. | I've only got twenty pounds.~Solo tengo veinte libras.
+seg: Is there anything cheaper?~¿Hay algo más barato?
+man: Let me think.~Déjeme pensar. | Can I see that one?~¿Puedo ver aquel?
+A: Good morning. Can I help you?~Buenos días. ¿Le puedo ayudar?
+B: Yes, please. I'm looking for a present for my mum.~Sí, por favor. Busco un regalo para mi mamá.
+A: What about this bag? It's new.~¿Qué tal este bolso? Es nuevo.
+B: It's lovely, but she doesn't like big bags. How much are these scarves?~Es precioso, pero no le gustan los bolsos grandes. ¿Cuánto cuestan estos pañuelos?
+A: They're thirty-five pounds. They're from Italy.~Treinta y cinco libras. Son de Italia.
+B: Oh, that's too expensive. I've only got twenty pounds. Is there anything cheaper?~Uy, es muy caro. Solo tengo veinte libras. ¿Hay algo más barato?
+A: These ones are eighteen. We've got red, green and grey.~Estos cuestan dieciocho. Tenemos rojo, verde y gris.
+B: Have you got this one in blue? Blue is her favourite colour.~¿Tiene este en azul? El azul es su color favorito.
+A: Let me see. Yes, this is the last one!~A ver. Sí, ¡es el último!
+B: Perfect, I'll take it. Can I change it if she doesn't like it?~Perfecto, me lo llevo. ¿Lo puedo cambiar si no le gusta?
+A: Of course. Just keep the receipt.~Claro. Solo guarde el recibo.
+bld: I want a bag.;I'm looking for a bag for my mum.;I'm looking for a small bag for my mum, but I've only got twenty pounds.|Di qué buscas, para quién y tu límite.
+voc: scarf~bufanda, pañuelo~I need a warm scarf. | cheap~barato~This shop is very cheap. | too expensive~demasiado caro~It's too expensive for me. | present~regalo~This present is for you. | receipt~recibo~Here's your receipt. | to change~cambiar~Can I change these shoes?
+var: I'm looking for a present.~I need a present.;I want to buy a present for my mum. | I'll take it.~I'll have this one, please.;This one, please.
+pA: Trabajas en la tienda. Ofrece dos o tres opciones y ayuda al cliente a decidir.
+pB: Buscas un regalo y tienes un límite de dinero. Rechaza una opción y elige otra.
+meta: Di qué se busca y para quién;Pregunta o di precio y color;Rechaza u ofrece otra opción con una razón;Cierra la compra
+tw: The customer wants to buy a birthday cake, but the shop closes in five minutes and there are only two cakes left.
+=que|📅|Quedar con un amigo|Social|2|Invitar, decir que no y proponer otra cosa
+sit: Quieres salir con un amigo el fin de semana, pero él no puede el día que propones.
+goal: Invitar, dar una razón si no puedes y proponer otro plan.
+ini: Are you busy on …?~¿Estás ocupado el …? | Do you want to …?~¿Quieres …?
+pre: What time shall we meet?~¿A qué hora quedamos? | Where shall we meet?~¿Dónde quedamos?
+res: I'd love to, but I can't.~Me encantaría, pero no puedo. | Yes, good idea!~¡Sí, buena idea!
+rea: What a pity!~¡Qué pena! | Great!~¡Genial!
+des: I have to work on Saturday.~Tengo que trabajar el sábado.
+seg: How about Sunday?~¿Y el domingo?
+man: OK, so Sunday at four.~Bien, entonces el domingo a las cuatro.
+A: Hi, Tom! Are you busy on Saturday?~¡Hola, Tom! ¿Estás ocupado el sábado?
+B: Yes, I am. I have to work until eight. Why?~Sí. Tengo que trabajar hasta las ocho. ¿Por qué?
+A: There's a free concert in the park. Do you want to come?~Hay un concierto gratis en el parque. ¿Quieres venir?
+B: I'd love to, but I can't. What a pity!~Me encantaría, pero no puedo. ¡Qué pena!
+A: Don't worry. How about Sunday? We can go to the cinema.~No te preocupes. ¿Y el domingo? Podemos ir al cine.
+B: Sunday is good, but I don't like the cinema very much. I always fall asleep!~El domingo está bien, pero no me gusta mucho el cine. ¡Siempre me duermo!
+A: OK, so let's play football and then eat something.~Bueno, entonces juguemos fútbol y luego comamos algo.
+B: Yes, good idea! What time shall we meet?~¡Sí, buena idea! ¿A qué hora quedamos?
+A: At four, in front of the station. And bring some water!~A las cuatro, frente a la estación. ¡Y trae agua!
+bld: I can't.;I'd love to, but I can't on Saturday.;I'd love to, but I can't on Saturday because I have to work. How about Sunday?|Nunca dejes un «no» solo: razón + otra propuesta.
+voc: busy~ocupado~I'm busy this week. | to have to~tener que~I have to study tonight. | until~hasta~I work until six. | to fall asleep~quedarse dormido~I fall asleep on the bus. | in front of~enfrente de~Wait in front of the bank. | to meet~quedar, encontrarse~Let's meet at five.
+var: Do you want to come?~Would you like to come?;Come with us! | How about Sunday?~What about Sunday?;Is Sunday OK for you?
+pA: Invita a tu amigo. Si no puede, propone otro día u otro plan.
+pB: No puedes el día que te proponen. Da una razón y ayuda a encontrar otro plan.
+meta: Invita o responde a la invitación;Da una razón;Propón otra opción;Confirma hora y lugar
+tw: You invite a friend to dinner at your home, but your friend cannot eat fish and you only have fish.
+@B04
+=gus|🎧|Descubrir gustos en común|Social|1|Hablar de gustos con detalles
+sit: Conoces a una persona en una fiesta y buscan algo en común.
+goal: Decir qué te gusta y por qué, y encontrar algo que les guste a los dos.
+ini: What kind of music do you like?~¿Qué tipo de música te gusta?
+pre: Do you like cooking?~¿Te gusta cocinar? | Who's your favourite …?~¿Quién es tu … favorito?
+res: I really like …, but I don't like …~Me gusta mucho …, pero no me gusta … | I can't stand …~No soporto …
+rea: Me too!~¡Yo también! | Really? I don't.~¿En serio? Yo no.
+des: I like it because it's …~Me gusta porque es … | My friends and I often …~Mis amigos y yo muchas veces …
+seg: How often do you go?~¿Cada cuánto vas?
+man: What else do you like?~¿Qué más te gusta?
+A: Good song! What kind of music do you like?~¡Buena canción! ¿Qué tipo de música te gusta?
+B: I really like rock, but I don't like this song. It's a bit slow. And you?~Me gusta mucho el rock, pero esta canción no. Es un poco lenta. ¿Y a ti?
+A: I like salsa because I love dancing. Can you dance?~Me gusta la salsa porque me encanta bailar. ¿Sabes bailar?
+B: No, I can't! I've got two left feet. What else do you like?~¡No! Tengo dos pies izquierdos. ¿Qué más te gusta?
+A: I like being outside. I go walking in the mountains every month.~Me gusta estar al aire libre. Voy a caminar a la montaña cada mes.
+B: Me too! How often do you go to the mountains near here?~¡Yo también! ¿Cada cuánto vas a las montañas de por aquí?
+A: Two or three times a year. I prefer the north because there aren't many people.~Dos o tres veces al año. Prefiero el norte porque no hay mucha gente.
+B: I don't know the north. My friends always want to go to the beach, and I can't stand the sun!~No conozco el norte. Mis amigos siempre quieren ir a la playa, ¡y no soporto el sol!
+A: Then come with us next month. No sun and no salsa, I promise!~Entonces ven con nosotros el próximo mes. ¡Sin sol y sin salsa, lo prometo!
+bld: I like walking.;I like walking because it's quiet.;I like walking in the mountains because it's quiet, and I go with my friends every month.|Gusto + razón + con quién y cada cuánto.
+voc: kind of~tipo de~What kind of films do you like? | can't stand~no soportar~I can't stand the noise. | outside~afuera~The children are outside. | twice a year~dos veces al año~We travel twice a year. | to prefer~preferir~I prefer tea. | a bit~un poco~I'm a bit tired.
+var: I really like it.~I love it.;I'm really into it. | I don't like it.~It's not for me.;I'm not a big fan.
+pA: Empieza la conversación en la fiesta y busca algo en común.
+pB: Tienes gustos diferentes a los del otro. Dilos con razones y busca algo que compartan.
+meta: Di dos gustos con razón;Di algo que no te gusta;Pregunta cada cuánto o qué más;Encuentren algo en común
+tw: You share a long bus journey with a stranger. There is only one film, and you both have to choose it.
+=res|🍽️|Resolver un error en el restaurante|Compras y comida|2|Señalar un problema con amabilidad
+sit: Estás en un restaurante y te traen un plato que no pediste.
+goal: Llamar al mesero, explicar el error y pedir una solución sin ser grosero.
+ini: Excuse me, I think there's a mistake.~Disculpe, creo que hay un error.
+pre: Could you change it, please?~¿Me lo puede cambiar, por favor? | How long does it take?~¿Cuánto demora?
+res: I'm so sorry.~Lo siento mucho. | I ordered the …, not the …~Pedí el/la …, no el/la …
+rea: No problem.~No hay problema. | Oh, I see.~Ah, ya veo.
+des: I can't eat nuts.~No puedo comer nueces. | We're in a hurry.~Tenemos prisa.
+seg: Would you like something while you wait?~¿Quiere algo mientras espera?
+man: Can I have the bill, please?~¿Me trae la cuenta, por favor?
+A: Here you are. One chicken curry with rice.~Aquí tiene. Un pollo al curry con arroz.
+B: Excuse me, I think there's a mistake. I ordered the vegetable curry, not the chicken.~Disculpe, creo que hay un error. Pedí el curry de verduras, no el de pollo.
+A: Oh, I'm so sorry! This is for table six. Your curry is coming.~¡Ay, lo siento mucho! Es para la mesa seis. Su curry ya viene.
+B: No problem. How long does it take? We're in a hurry because our film starts at eight.~No hay problema. ¿Cuánto demora? Tenemos prisa porque la película empieza a las ocho.
+A: About ten minutes. Would you like some bread while you wait? It's free.~Unos diez minutos. ¿Quiere pan mientras espera? Es gratis.
+B: Yes, please. Are there any nuts in it? My friend can't eat nuts.~Sí, por favor. ¿Tiene nueces? Mi amiga no puede comer nueces.
+A: No, there aren't. But there are nuts in the chocolate cake, so be careful.~No. Pero la torta de chocolate sí tiene, así que cuidado.
+B: Thank you for telling me. And can I have the bill now, please? Then we can leave at half past seven.~Gracias por avisarme. ¿Y me trae la cuenta ahora, por favor? Así podemos irnos a las siete y media.
+A: Of course. And your drinks are free tonight, because it was our mistake.~Claro. Y sus bebidas van gratis hoy, porque el error fue nuestro.
+bld: This is wrong.;I think there's a mistake.;I think there's a mistake. I ordered the soup, not the salad.;I think there's a mistake. I ordered the soup, not the salad. Could you change it, please?|Suaviza con «I think», da el dato y pide la solución.
+voc: mistake~error~It's my mistake. | to order~pedir~I ordered a pizza. | bill~cuenta~The bill, please. | in a hurry~con prisa~Sorry, I'm in a hurry. | nuts~frutos secos~I can't eat nuts. | while~mientras~Sit here while you wait.
+var: I think there's a mistake.~Sorry, this isn't my food.;I'm afraid this isn't what I ordered. | Can I have the bill?~Could we pay, please?;The bill, please.
+pA: Eres el mesero y te equivocaste. Discúlpate y ofrece una solución.
+pB: Te trajeron otro plato y tienes prisa. Explícalo con amabilidad y pide una solución.
+meta: Explica o reconoce el error;Pide u ofrece una solución;Pregunta por el tiempo o un ingrediente;Termina con amabilidad
+tw: In a hotel, the guest has the key to a room and there is already somebody inside.
+@B05
+=aye|📆|Contar qué hiciste ayer|Social|1|Contar hechos pasados en orden
+sit: Es lunes y un compañero te ve muy cansado.
+goal: Contar tu día de ayer en orden y preguntar por el del otro.
+ini: You look tired! What did you do yesterday?~¡Te ves cansado! ¿Qué hiciste ayer?
+pre: Where did you go?~¿Adónde fuiste? | Did you have a good time?~¿La pasaste bien?
+res: First, I …. Then, I …~Primero, …. Luego, …
+rea: Oh no!~¡Ay, no! | Lucky you!~¡Qué suerte!
+des: It was …, but …~Fue …, pero … | In the end, we …~Al final, …
+seg: What happened next?~¿Qué pasó después?
+man: And what about your Sunday?~¿Y tu domingo?
+A: You look tired! What did you do yesterday?~¡Te ves cansada! ¿Qué hiciste ayer?
+B: I helped my brother with his new flat. First, we carried all the boxes. There were forty!~Ayudé a mi hermano con su piso nuevo. Primero cargamos todas las cajas. ¡Eran cuarenta!
+A: Forty? Oh no! Did you have a lift?~¿Cuarenta? ¡Ay, no! ¿Había ascensor?
+B: Yes, but it didn't work. We went up and down the stairs all morning.~Sí, pero no funcionaba. Subimos y bajamos las escaleras toda la mañana.
+A: And what happened next?~¿Y qué pasó después?
+B: Then we wanted to cook, but we didn't find the pans. In the end, we ate pizza on the floor. It was fun! And what about your Sunday?~Luego quisimos cocinar, pero no encontramos las ollas. Al final comimos pizza en el piso. ¡Fue divertido! ¿Y tu domingo?
+A: It was very quiet. I got up late, I called my grandma and I watched three films.~Fue muy tranquilo. Me levanté tarde, llamé a mi abuela y vi tres películas.
+B: Three films? Lucky you! Were they good?~¿Tres películas? ¡Qué suerte! ¿Eran buenas?
+A: The first two were terrible, but I cried in the last one!~Las dos primeras eran malísimas, ¡pero con la última lloré!
+bld: I helped my brother.;Yesterday I helped my brother with his flat.;Yesterday I helped my brother with his flat. First, we carried the boxes, and then we ate pizza on the floor.|Cuándo + qué + dos acciones en orden con «first» y «then».
+voc: to carry~cargar, llevar~Can you carry this bag? | stairs~escaleras~The stairs are over there. | in the end~al final~In the end, we stayed at home. | to happen~pasar, ocurrir~What happened? | quiet~tranquilo~It's a quiet street. | to find~encontrar~I didn't find my keys.
+var: What did you do yesterday?~How was your Sunday?;Did you do anything nice yesterday? | It was fun.~We had a great time.;I really enjoyed it.
+pA: Ves cansado a tu compañero. Pregunta por su día y cuenta el tuyo.
+pB: Tuviste un día largo. Cuéntalo en orden, con un problema y cómo terminó.
+meta: Cuenta 4 acciones en orden;Usa first, then o in the end;Pregunta qué pasó después;Di cómo te sentiste
+tw: Two friends did not see each other at a big party last night. Each one tells the other what happened there.
+=des|🧥|Describir a una persona|Ciudad y viajes|2|Describir para que otro la reconozca
+sit: No puedes ir al aeropuerto y un amigo recogerá a tu prima, a quien no conoce.
+goal: Describir cómo es, qué lleva puesto y dar información para encontrarla.
+ini: Can you do me a favour?~¿Me haces un favor?
+pre: What does she look like?~¿Cómo es físicamente? | What's she wearing?~¿Qué lleva puesto?
+res: She's tall, with short dark hair.~Es alta, con pelo corto y oscuro.
+rea: OK, that helps.~Bien, eso ayuda.
+des: She's wearing a yellow jacket.~Lleva una chaqueta amarilla. | She's very friendly.~Es muy amable.
+seg: Has she got glasses?~¿Usa lentes?
+man: So she's tall and she's got a yellow jacket, right?~Entonces es alta y tiene chaqueta amarilla, ¿no?
+A: Can you do me a favour? My cousin arrives at five, and I have to work.~¿Me haces un favor? Mi prima llega a las cinco y tengo que trabajar.
+B: Sure, I can go to the airport. But I don't know her. What does she look like?~Claro, puedo ir al aeropuerto. Pero no la conozco. ¿Cómo es?
+A: She's tall and thin, with short dark hair. She's about twenty-five.~Es alta y delgada, con pelo corto y oscuro. Tiene unos veinticinco.
+B: There are a lot of tall women with dark hair! What's she wearing?~¡Hay muchas mujeres altas de pelo oscuro! ¿Qué lleva puesto?
+A: Good question. She's wearing a yellow jacket and white trainers. And she's got a huge green suitcase.~Buena pregunta. Lleva una chaqueta amarilla y zapatillas blancas. Y tiene una maleta verde enorme.
+B: OK, that helps. Is she shy? Does she speak Spanish?~Bien, eso ayuda. ¿Es tímida? ¿Habla español?
+A: She isn't shy at all! She talks a lot, but only in English, so it's good practice for you.~¡No es nada tímida! Habla mucho, pero solo en inglés, así que te sirve de práctica.
+B: So she's tall, she's got a yellow jacket and a green suitcase. What's her name?~Entonces es alta, tiene chaqueta amarilla y maleta verde. ¿Cómo se llama?
+A: Emily. Thank you! Dinner is on me tonight.~Emily. ¡Gracias! Hoy invito yo la cena.
+bld: She's tall.;She's tall, with short dark hair.;She's tall, with short dark hair, and she's wearing a yellow jacket.|Cuerpo, pelo y ropa: de lo general al detalle que la distingue.
+voc: to look like~verse, parecer~What does he look like? | to wear~llevar puesto~I'm wearing my new shoes. | thin~delgado~He's tall and thin. | shy~tímido~I was a shy child. | suitcase~maleta~My suitcase is heavy. | huge~enorme~They live in a huge house.
+var: What does she look like?~Can you describe her?;How will I know it's her? | Can you do me a favour?~Could you help me with something?;I need a favour.
+pA: Pide el favor y describe a la persona hasta que tu amigo pueda reconocerla.
+pB: Vas a recoger a alguien que no conoces. Haz preguntas hasta estar seguro.
+meta: Describe o pregunta por el físico;Habla de la ropa;Di o pregunta cómo es su carácter;Repite los datos para confirmar
+tw: A small child is lost in a supermarket. The father describes the child to a worker.
+@B07
+=fin|🏕️|Planear el fin de semana|Social|1|Hablar de planes e intenciones
+sit: Tú y un amigo van a ir de campamento y todavía no han preparado nada.
+goal: Decir qué vas a hacer, repartir tareas y prever un problema.
+ini: What are we going to do about …?~¿Qué vamos a hacer con …?
+pre: Who's going to bring the …?~¿Quién va a llevar el/la …? | What if it rains?~¿Y si llueve?
+res: I'm going to …~Voy a … | I'll do that.~Yo me encargo.
+rea: Good point.~Buen punto. | You're joking!~¡Estás bromeando!
+des: We need …, so I'm going to …~Necesitamos …, así que voy a …
+seg: Have we got enough …?~¿Tenemos suficiente …?
+man: So you're bringing …, and I'm bringing …~Entonces tú llevas … y yo llevo …
+A: We're leaving on Saturday and we haven't got anything ready. Who's going to bring the tent?~Salimos el sábado y no tenemos nada listo. ¿Quién va a llevar la carpa?
+B: I'm going to borrow my uncle's tent. It's old, but it's big enough for four people.~Voy a pedirle prestada la carpa a mi tío. Es vieja, pero alcanza para cuatro.
+A: Great. I'm going to buy the food on Friday. What do you want to eat?~Genial. Yo voy a comprar la comida el viernes. ¿Qué quieres comer?
+B: Something easy, like pasta and fruit. And coffee, please! I can't wake up without coffee.~Algo fácil, como pasta y fruta. ¡Y café, por favor! No me despierto sin café.
+A: Good point. And what if it rains? The weather is going to be bad on Sunday.~Buen punto. ¿Y si llueve? El domingo va a hacer mal tiempo.
+B: You're joking! Then let's walk to the lake on Saturday and play cards in the tent on Sunday.~¡Estás bromeando! Entonces caminemos al lago el sábado y juguemos cartas en la carpa el domingo.
+A: That's a good plan. Are you going to drive, or shall we take the bus?~Es un buen plan. ¿Vas a manejar o tomamos el bus?
+B: I'll drive, but you pay for the petrol. So I'm bringing the tent and the car, and you're bringing the food.~Yo manejo, pero tú pagas la gasolina. Entonces yo llevo la carpa y el auto, y tú la comida.
+A: Deal! And two umbrellas, just in case.~¡Trato hecho! Y dos paraguas, por si acaso.
+bld: I'm going to buy food.;I'm going to buy food on Friday after work.;I'm going to buy food on Friday after work because the shops are closed near the lake.|Plan + cuándo + por qué.
+voc: tent~carpa~We slept in a tent. | to borrow~pedir prestado~Can I borrow your pen? | enough~suficiente~We haven't got enough water. | ready~listo~Dinner is ready. | petrol~gasolina (británico)~The car needs petrol. | good point~buen punto~Good point. I didn't think of that.
+var: I'm going to do it.~I'll do that.;Leave it to me. | What if it rains?~What do we do if it rains?;Have we got a plan B?
+pA: Organiza el viaje: reparte tareas y piensa en los problemas.
+pB: Acepta algunas tareas, rechaza una con razón y ofrece ideas.
+meta: Di dos planes con going to;Reparte o acepta tareas;Piensa en un problema y su solución;Resume quién hace qué
+tw: You are preparing a surprise party for a friend, and the friend is coming home two hours early.
+=tre|🚆|Comprar un billete de tren|Ciudad y viajes|2|Preguntar opciones y elegir
+sit: Estás en una estación del Reino Unido y perdiste tu tren.
+goal: Explicar qué necesitas, comparar horarios y precios y elegir.
+ini: I've just missed my train to …~Acabo de perder mi tren a …
+pre: What time is the next one?~¿A qué hora es el próximo? | Do I have to change?~¿Tengo que hacer transbordo?
+res: A single, please.~Solo ida, por favor. | There's one at ten past three.~Hay uno a las tres y diez.
+rea: That's a long wait!~¡Es mucha espera!
+des: I need to be there before six.~Necesito estar ahí antes de las seis.
+seg: Which one is quicker?~¿Cuál es más rápido?
+man: So I change at …, is that right?~Entonces hago transbordo en …, ¿verdad?
+A: Hello. I've just missed my train to York. What time is the next one?~Hola. Acabo de perder mi tren a York. ¿A qué hora es el próximo?
+B: The next direct train is at half past four. It gets there at quarter to seven.~El próximo directo sale a las cuatro y media. Llega a las siete menos cuarto.
+A: That's too late. My friend's birthday dinner starts at six. Is there anything earlier?~Es muy tarde. La cena de cumpleaños de mi amiga empieza a las seis. ¿Hay algo antes?
+B: There's one at ten past three, but you have to change at Leeds. You've got eight minutes between the trains.~Hay uno a las tres y diez, pero tiene que hacer transbordo en Leeds. Tiene ocho minutos entre trenes.
+A: Eight minutes? I've got a heavy suitcase. Is it easy to change there?~¿Ocho minutos? Tengo una maleta pesada. ¿Es fácil cambiar ahí?
+B: Yes, it's the next platform, so you don't need to use the stairs.~Sí, es el andén de al lado, así que no necesita usar las escaleras.
+A: OK, I'll take that one. Can I use my old ticket?~Bien, tomo ese. ¿Puedo usar mi billete anterior?
+B: I'm afraid you can't, because it was only for the one o'clock train. A single is twenty-two pounds.~Me temo que no, porque era solo para el tren de la una. Uno de ida cuesta veintidós libras.
+A: Oh well. One single, please. So I change at Leeds and I arrive before six, is that right?~Ni modo. Uno de ida, por favor. Entonces cambio en Leeds y llego antes de las seis, ¿verdad?
+B: That's right. Platform five, and hurry up!~Así es. Andén cinco, ¡y apúrese!
+bld: I need a ticket.;I need a ticket to York.;I need a ticket to York, and I have to be there before six.;I've just missed my train to York, and I have to be there before six. Is there anything earlier?|Cuenta el problema y tu límite antes de pedir.
+voc: to miss a train~perder un tren~I missed the last train. | platform~andén~The train leaves from platform two. | single~billete de ida~A single to Bath, please. | return~billete de ida y vuelta~Is a return cheaper? | to change~hacer transbordo~You change at Oxford. | earlier~más temprano~Is there an earlier bus?
+var: What time is the next one?~When does the next train leave?;Is there another train soon? | I'll take that one.~That one's fine.;I'd like that one, please.
+pA: Perdiste tu tren y tienes que llegar a una hora. Pregunta opciones y elige.
+pB: Trabajas en la estación. Ofrece dos opciones con sus ventajas y problemas.
+meta: Explica el problema o la solución;Compara dos opciones;Pregunta o da precio y horario;Repite los datos para confirmar
+tw: The last bus has gone and it is raining. The person has to get to a hospital to visit a friend.
+@B08
+=med|🤒|En el consultorio|Salud|1|Describir síntomas y entender consejos
+sit: Llevas tres días sintiéndote mal y vas al médico.
+goal: Describir qué te pasa y desde cuándo, y preguntar qué debes hacer.
+ini: What seems to be the problem?~¿Qué le sucede?
+pre: How long have you had it?~¿Desde cuándo lo tiene? | Can I go to work?~¿Puedo ir a trabajar?
+res: I've got a …~Tengo … | It started …~Empezó …
+rea: Oh dear.~Vaya. | That's a relief!~¡Qué alivio!
+des: It gets worse at night.~Empeora de noche. | It hurts when I …~Me duele cuando …
+seg: Does it hurt here?~¿Le duele aquí?
+man: Sorry, how many times a day?~Perdón, ¿cuántas veces al día?
+A: Good morning. What seems to be the problem?~Buenos días. ¿Qué le sucede?
+B: I've got a terrible headache and a sore throat. It started on Monday.~Tengo un dolor de cabeza terrible y dolor de garganta. Empezó el lunes.
+A: Oh dear. Did you take anything for it?~Vaya. ¿Tomó algo?
+B: I drank a lot of tea with honey, but it didn't help. It gets worse at night, so I'm not sleeping.~Tomé mucho té con miel, pero no ayudó. Empeora de noche, así que no duermo.
+A: Let me have a look. Does it hurt when you eat?~Déjeme ver. ¿Le duele cuando come?
+B: Yes, a lot. I only had soup yesterday. Is it serious?~Sí, mucho. Ayer solo tomé sopa. ¿Es grave?
+A: No, it isn't. It's a very common virus. You should rest for two or three days and drink a lot of water.~No. Es un virus muy común. Debería descansar dos o tres días y tomar mucha agua.
+B: That's a relief! But I work with children. Can I go to work tomorrow?~¡Qué alivio! Pero trabajo con niños. ¿Puedo ir a trabajar mañana?
+A: No, you shouldn't. Stay at home until you feel better. And come back if you aren't better on Friday.~No debería. Quédese en casa hasta sentirse mejor. Y regrese si no está mejor el viernes.
+B: All right. So rest, water and no work. Thank you, doctor.~De acuerdo. Entonces descanso, agua y nada de trabajo. Gracias, doctora.
+bld: My head hurts.;I've got a headache, and it started on Monday.;I've got a headache, and it started on Monday. It gets worse at night, so I'm not sleeping.|Qué te duele, desde cuándo y cómo te afecta.
+voc: headache~dolor de cabeza~I often get headaches. | sore throat~dolor de garganta~She's got a sore throat. | to get worse~empeorar~The pain is getting worse. | should~debería~You should see a doctor. | to rest~descansar~I need to rest today. | relief~alivio~What a relief!
+var: What seems to be the problem?~How can I help you today?;What's the matter? | You should rest.~Try to rest.;It's a good idea to rest.
+pA: Eres el médico. Pregunta por los síntomas y da dos consejos.
+pB: Te sientes mal. Explica qué tienes, desde cuándo y qué te preocupa.
+meta: Describe o pregunta 2 síntomas;Di o pregunta desde cuándo;Da o pide un consejo;Confirma qué hay que hacer
+tw: Someone calls a vet because their dog ate a whole chocolate cake.
+=vac|🏖️|Contar tus vacaciones|Social|2|Contar una experiencia con opinión
+sit: Vuelves de vacaciones y un compañero quiere saberlo todo.
+goal: Contar adónde fuiste, qué salió bien y qué salió mal.
+ini: Welcome back! How was your holiday?~¡Bienvenido! ¿Qué tal tus vacaciones?
+pre: What was the weather like?~¿Qué tiempo hizo? | Who did you go with?~¿Con quién fuiste?
+res: It was amazing, except for …~Fue increíble, excepto por …
+rea: That sounds awful!~¡Suena horrible! | I'm so jealous!~¡Qué envidia!
+des: The best part was …~Lo mejor fue … | The worst part was …~Lo peor fue …
+seg: Would you go back?~¿Volverías?
+man: Anyway, tell me about your week.~En fin, cuéntame de tu semana.
+A: Welcome back! How was your holiday?~¡Bienvenida! ¿Qué tal tus vacaciones?
+B: It was amazing, except for the first day. We arrived at the hotel, and our suitcases weren't on the bus!~Fue increíble, excepto el primer día. Llegamos al hotel ¡y nuestras maletas no estaban en el bus!
+A: That sounds awful! What did you do?~¡Suena horrible! ¿Qué hicieron?
+B: We called the bus company, and they found them the next morning. So we went to the beach in our jeans!~Llamamos a la empresa y las encontraron a la mañana siguiente. ¡Así que fuimos a la playa en jeans!
+A: Ha! What was the weather like?~¡Ja! ¿Qué tiempo hizo?
+B: Hot and sunny every day. The best part was a boat trip. We saw dolphins, and one swam next to us for ten minutes.~Calor y sol todos los días. Lo mejor fue un paseo en bote. Vimos delfines, y uno nadó al lado de nosotros diez minutos.
+A: I'm so jealous! Was it expensive?~¡Qué envidia! ¿Fue caro?
+B: The boat trip was, but the food was cheap, and we stayed in a small family hotel. The owner cooked fish for us every night.~El paseo sí, pero la comida era barata y nos quedamos en un hotelito familiar. El dueño nos cocinaba pescado cada noche.
+A: Would you go back?~¿Volverías?
+B: Tomorrow! But this time I'd put a T-shirt in my handbag. Anyway, tell me about your week.~¡Mañana mismo! Pero esta vez pondría una camiseta en mi bolso de mano. En fin, cuéntame de tu semana.
+bld: It was good.;It was good because the beach was beautiful.;It was amazing, except for the first day. The best part was a boat trip, because we saw dolphins.|Opinión general + una excepción + lo mejor con su razón.
+voc: holiday~vacaciones (británico)~I'm on holiday. | trip~viaje corto, paseo~The boat trip was great. | awful~horrible~The coffee was awful. | to stay~alojarse, quedarse~We stayed in a hotel. | owner~dueño~The owner is very nice. | to be jealous~tener envidia~I'm jealous of your trip!
+var: How was your holiday?~Did you have a good holiday?;So, how was it? | The best part was the trip.~What I liked most was the trip.;My favourite day was the boat trip.
+pA: Pregunta por el viaje con interés: el tiempo, lo mejor, lo peor.
+pB: Cuenta tu viaje. Tiene que haber un problema y algo inolvidable.
+meta: Cuenta o pregunta qué pasó;Di lo mejor y lo peor;Reacciona a lo que oyes;Di si volverías o pregúntalo
+tw: The person did not travel: a cousin came to visit for a week and never wanted to leave the sofa.
+@B09
+=com|⚖️|Comparar dos pisos|Decisiones|1|Comparar y justificar
+sit: Tú y un amigo van a compartir piso y vieron dos opciones.
+goal: Comparar tamaño, precio y ubicación, y decidir juntos.
+ini: So, which one did you prefer?~Entonces, ¿cuál preferiste?
+pre: Is it worth the extra money?~¿Vale la pena pagar más? | What's more important to you?~¿Qué es más importante para ti?
+res: The first one is bigger, but …~El primero es más grande, pero …
+rea: That's true.~Es verdad. | I'm not so sure.~No estoy tan seguro.
+des: It's much closer to …, so we can …~Está mucho más cerca de …, así que podemos …
+seg: What about the noise?~¿Y el ruido?
+man: Let's compare them again.~Comparémoslos otra vez.
+A: So, which flat did you prefer?~Entonces, ¿qué piso preferiste?
+B: The first one, I think. It's bigger and it's got a balcony. The second one is darker.~El primero, creo. Es más grande y tiene balcón. El segundo es más oscuro.
+A: That's true, but the second one is much closer to the centre. We can walk to work in fifteen minutes.~Es verdad, pero el segundo está mucho más cerca del centro. Podemos ir a pie al trabajo en quince minutos.
+B: And how long does it take from the first one?~¿Y cuánto se demora desde el primero?
+A: Almost an hour, and we need two buses. Buses aren't cheap.~Casi una hora, y necesitamos dos buses. Los buses no son baratos.
+B: Hmm, I didn't think about that. But the second flat is more expensive. Is it worth the extra money?~Mmm, no pensé en eso. Pero el segundo es más caro. ¿Vale la pena pagar más?
+A: I think so. It's fifty pounds more, but we don't have to pay for the bus, so it's almost the same.~Creo que sí. Son cincuenta libras más, pero no pagamos bus, así que es casi lo mismo.
+B: What about the noise? There's a bar downstairs.~¿Y el ruido? Hay un bar abajo.
+A: That's the worst thing about it. Let's go back on a Friday night and listen!~Eso es lo peor. ¡Volvamos un viernes por la noche y escuchemos!
+B: Good idea. If it's quiet, let's take it. If it isn't, I want my balcony!~Buena idea. Si es tranquilo, lo tomamos. Si no, ¡quiero mi balcón!
+bld: The first flat is bigger.;The first flat is bigger, but it's further from the centre.;The first flat is bigger, but it's further from the centre, so we need two buses to get to work.|Comparación + «but» + consecuencia con «so».
+voc: worth it~que vale la pena~It's expensive, but it's worth it. | closer~más cerca~This shop is closer. | further~más lejos~The station is further than the bank. | dark~oscuro~My room is quite dark. | almost~casi~I'm almost ready. | downstairs~abajo (otro piso)~The kitchen is downstairs.
+var: I prefer the first one.~I like the first one better.;The first one is better for me. | I'm not so sure.~Hmm, I don't know.;Maybe, but I'm not sure.
+pA: Prefieres el piso cerca del centro. Compara y convence a tu amigo.
+pB: Prefieres el piso grande con balcón. Compara, escucha y busquen una solución.
+meta: Haz 3 comparaciones;Da una razón práctica;Pregunta qué es más importante;Tomen una decisión
+tw: Two brothers have to choose one pet for the family: a big dog or an old cat.
+=exp|🌍|Preguntar por experiencias|Social|2|Preguntar por experiencias y seguir el tema
+sit: Hablas con alguien que ha viajado y trabajado en varios lugares.
+goal: Preguntar por experiencias, pedir detalles y contar la tuya.
+ini: Have you ever …?~¿Alguna vez has …?
+pre: What was it like?~¿Cómo fue? | When was that?~¿Cuándo fue eso?
+res: Yes, I have. I …~Sí. Yo … | No, I've never …, but I'd like to.~No, nunca he …, pero me gustaría.
+rea: No way!~¡No puede ser! | That's incredible!~¡Es increíble!
+des: I was really nervous at first, but …~Al principio estaba muy nervioso, pero …
+seg: What did you learn from it?~¿Qué aprendiste de eso?
+man: That reminds me of …~Eso me recuerda a …
+A: Have you ever worked in another country?~¿Alguna vez has trabajado en otro país?
+B: Yes, I have. I picked apples on a farm in New Zealand for three months.~Sí. Recogí manzanas en una granja en Nueva Zelanda durante tres meses.
+A: No way! What was it like?~¡No puede ser! ¿Cómo fue?
+B: Really hard at first. We started at six in the morning, and my back hurt every day. But I met people from ten different countries.~Muy duro al principio. Empezábamos a las seis de la mañana y me dolía la espalda todos los días. Pero conocí gente de diez países.
+A: And did you speak English all the time?~¿Y hablabas inglés todo el tiempo?
+B: I had to! In the first week I only said yes and no. By the end, I told jokes. Have you ever lived away from home?~¡Tenía que hacerlo! La primera semana solo decía sí y no. Al final contaba chistes. ¿Alguna vez has vivido lejos de casa?
+A: No, I've never lived abroad, but I'd like to. That reminds me of my sister. She went to Canada for a year and she stayed for six!~No, nunca he vivido en el extranjero, pero me gustaría. Eso me recuerda a mi hermana. ¡Se fue a Canadá por un año y se quedó seis!
+B: That happens a lot! What stops you from going?~¡Pasa mucho! ¿Qué te impide ir?
+A: Honestly, I'm a bit scared of being alone. And I haven't saved enough money yet.~La verdad, me da un poco de miedo estar solo. Y todavía no he ahorrado suficiente.
+B: I was scared too. But you're only alone for the first two days, believe me.~Yo también tenía miedo. Pero solo estás solo los dos primeros días, créeme.
+bld: I worked on a farm.;I've worked on a farm in New Zealand.;I've worked on a farm in New Zealand. It was hard at first, but I met people from ten countries.|Abre con «I've…» y cuenta los detalles en pasado simple.
+voc: ever~alguna vez~Have you ever eaten snails? | abroad~en el extranjero~He lives abroad. | at first~al principio~At first, I didn't like it. | to save money~ahorrar~I'm saving money for a trip. | to remind of~recordar a~You remind me of my aunt. | scared of~con miedo de~I'm scared of flying.
+var: What was it like?~How was it?;Tell me more about it! | No way!~Are you serious?;You're kidding!
+pA: Pregunta por una experiencia y sigue el tema con dos preguntas más.
+pB: Cuenta una experiencia real o inventada con detalles, y pregunta también.
+meta: Pregunta o responde con have you ever;Da 3 detalles o pídelos;Reacciona de forma natural;Conecta con una historia propia
+tw: One person has just appeared on a TV cooking programme, and it went very badly.
+@B10
+=con|💡|Dar un consejo a un amigo|Social|1|Aconsejar sin mandar
+sit: Un amigo está agotado: trabaja, estudia y no duerme.
+goal: Escuchar, preguntar antes de aconsejar y sugerir dos soluciones.
+ini: Are you OK? You seem a bit down.~¿Estás bien? Te noto un poco decaído.
+pre: Have you talked to …?~¿Has hablado con …? | What have you tried?~¿Qué has intentado?
+res: I don't know what to do.~No sé qué hacer. | I've tried that, but …~Ya lo intenté, pero …
+rea: That must be hard.~Debe ser difícil. | I know what you mean.~Sé a qué te refieres.
+des: If I were you, I'd …~Si yo fuera tú, … | You could …, or maybe …~Podrías …, o quizás …
+seg: Would that work for you?~¿Eso te serviría?
+man: Do you want advice, or do you just want to talk?~¿Quieres un consejo o solo hablar?
+A: Are you OK? You seem a bit down today.~¿Estás bien? Hoy te noto un poco decaído.
+B: I'm just really tired. I work all day, I've got classes at night, and I haven't slept well for weeks.~Solo estoy muy cansado. Trabajo todo el día, tengo clases de noche y no duermo bien hace semanas.
+A: That must be hard. Do you want advice, or do you just want to talk?~Debe ser difícil. ¿Quieres un consejo o solo hablar?
+B: Advice, please. I'm thinking of leaving the course, but I've already paid for it.~Un consejo, por favor. Estoy pensando en dejar el curso, pero ya lo pagué.
+A: Don't leave it yet. Have you talked to your teacher about it?~No lo dejes todavía. ¿Has hablado con tu profesora?
+B: No, I haven't. I feel embarrassed because I haven't done the last three exercises.~No. Me da vergüenza porque no he hecho los últimos tres ejercicios.
+A: If I were you, I'd send her a message tonight. Teachers see this all the time. And you could move to the Saturday group.~Si yo fuera tú, le escribiría esta noche. Los profesores ven esto todo el tiempo. Y podrías pasarte al grupo del sábado.
+B: I didn't know there was a Saturday group! But that's my only day with my daughter.~¡No sabía que había grupo los sábados! Pero es mi único día con mi hija.
+A: How long is the class? Maybe your mum could look after her in the morning, and you'd still have the afternoon.~¿Cuánto dura la clase? Quizás tu mamá podría cuidarla en la mañana, y aún tendrías la tarde.
+B: That could work. And I'd get my evenings back. Thanks, I feel better already.~Podría funcionar. Y recuperaría mis noches. Gracias, ya me siento mejor.
+bld: Talk to your teacher.;You should talk to your teacher.;If I were you, I'd talk to your teacher, because she can help you find another group.|De orden a consejo: «If I were you, I'd…» + razón.
+voc: to seem~parecer~You seem happy today. | advice~consejo(s)~Can you give me some advice? | embarrassed~avergonzado~I was so embarrassed! | to look after~cuidar~I look after my nephew. | to leave a course~dejar un curso~He left the course in May. | already~ya~I've already eaten.
+var: If I were you, I'd rest.~Why don't you rest?;Maybe you should rest. | That must be hard.~That sounds really tough.;I'm sorry to hear that.
+pA: Tu amigo está mal. Pregunta antes de aconsejar y ofrece dos opciones.
+pB: Cuenta tu problema, di qué has intentado y por qué algo no te sirve.
+meta: Explica o pregunta el problema;Muestra empatía;Da o pide dos consejos;Decide un primer paso
+tw: A friend has to give a speech at a wedding tomorrow and has not written a single word.
+=per|🎒|Recuperar algo perdido|Ciudad y viajes|2|Explicar qué pasó con precisión
+sit: Dejaste tu mochila en un tren y vas a la oficina de objetos perdidos.
+goal: Explicar cuándo y dónde la perdiste, describirla y demostrar que es tuya.
+ini: I think I've left my bag on …~Creo que dejé mi mochila en …
+pre: Has anyone handed it in?~¿Alguien la ha entregado? | What's it made of?~¿De qué material es?
+res: I was sitting near the …~Estaba sentado cerca de …
+rea: Thank goodness!~¡Menos mal!
+des: There's a … inside, with my name on it.~Dentro hay un/una … con mi nombre.
+seg: Can you remember anything else?~¿Recuerda algo más?
+man: How can I prove it's mine?~¿Cómo puedo demostrar que es mía?
+A: Hello, I think I've left my rucksack on the train from Brighton. Has anyone handed it in?~Hola, creo que dejé mi mochila en el tren de Brighton. ¿Alguien la ha entregado?
+B: We've got five rucksacks from this morning. What time was your train?~Tenemos cinco mochilas de esta mañana. ¿A qué hora era su tren?
+A: It arrived at twenty past nine. I was talking on the phone, and I got off without it.~Llegó a las nueve y veinte. Estaba hablando por teléfono y me bajé sin ella.
+B: It happens every day. Can you describe it?~Pasa todos los días. ¿La puede describir?
+A: It's dark blue, medium size, and it's made of cotton. One of the pockets is broken.~Es azul oscuro, mediana, de algodón. Uno de los bolsillos está roto.
+B: Two of them are dark blue. Can you remember what was inside?~Dos son azul oscuro. ¿Recuerda qué había dentro?
+A: Yes, there's a grey jumper, a water bottle and a notebook with my name on it. My name's Diego Salas.~Sí, hay una chompa gris, una botella de agua y un cuaderno con mi nombre. Me llamo Diego Salas.
+B: Let me check. Jumper, yes. Bottle, yes. And the notebook says Diego. Is there a sandwich too?~Déjeme revisar. Chompa, sí. Botella, sí. Y el cuaderno dice Diego. ¿Hay un sándwich también?
+A: Thank goodness! Yes, that's my lunch. Where did they find it?~¡Menos mal! Sí, es mi almuerzo. ¿Dónde la encontraron?
+B: A little girl gave it to the guard. Please sign here, and don't forget it again!~Una niña se la dio al revisor. Firme aquí, por favor, ¡y no la olvide otra vez!
+bld: I lost my bag.;I left my bag on the train.;I left my blue bag on the 9.20 train, and there's a notebook inside with my name on it.|Dónde, cuándo y un detalle que solo tú sabes.
+voc: rucksack~mochila (británico)~My rucksack is heavy. | to hand in~entregar~Somebody handed in my wallet. | to get off~bajarse~I get off at the next stop. | made of~hecho de~It's made of wood. | jumper~chompa, suéter (británico)~Take a jumper. | broken~roto~The door is broken.
+var: I've left it on the train.~I forgot it on the train.;It's still on the train! | Can you describe it?~What does it look like?;Can you tell me more about it?
+pA: Perdiste algo importante. Explica qué pasó y descríbelo con detalles.
+pB: Trabajas en objetos perdidos. Haz preguntas para saber si es suyo.
+meta: Cuenta o pregunta cuándo y dónde;Describe o pide 3 detalles;Demuestra o comprueba quién es el dueño;Cierra con amabilidad
+tw: Somebody left a birthday present in a taxi, and the driver calls to ask what is inside.
+@B11
+=sus|😱|Contar un susto|Social|1|Contar una historia que enganche
+sit: Estás cenando con amigos y todos cuentan una anécdota.
+goal: Dar contexto, crear tensión, contar el momento clave y cerrar.
+ini: You'll never guess what happened to me!~¡No vas a adivinar lo que me pasó!
+pre: What were you doing there?~¿Qué hacías ahí? | So what did you do?~¿Y qué hiciste?
+res: I was …ing when suddenly …~Estaba …, cuando de repente …
+rea: You must have been terrified!~¡Debiste estar aterrado!
+des: It was dark, and I couldn't …~Estaba oscuro y no podía … | It turned out that …~Resultó que …
+seg: And then?~¿Y entonces?
+man: Wait, it gets better.~Espera, ahora viene lo mejor.
+A: You'll never guess what happened to me last night!~¡No vas a adivinar lo que me pasó anoche!
+B: What? Tell me!~¿Qué? ¡Cuéntame!
+A: I was alone at home, and I was reading in bed when suddenly I heard a noise in the kitchen.~Estaba solo en casa, leyendo en la cama, cuando de repente oí un ruido en la cocina.
+B: Oh no! You must have been terrified. So what did you do?~¡Ay, no! Debiste estar aterrado. ¿Y qué hiciste?
+A: I took the only thing I had, which was a hairbrush, and I walked down the corridor. It was completely dark, and I could hear someone eating.~Agarré lo único que tenía, un cepillo de pelo, y caminé por el pasillo. Estaba totalmente oscuro y se oía a alguien comiendo.
+B: Eating? A thief who was hungry?~¿Comiendo? ¿Un ladrón con hambre?
+A: Wait, it gets better. I turned on the light, and there was a cat on the table with my chicken in its mouth! It turned out that I'd left the window open.~Espera, ahora viene lo mejor. Prendí la luz ¡y había un gato en la mesa con mi pollo en la boca! Resultó que había dejado la ventana abierta.
+B: Ha! And whose cat was it?~¡Ja! ¿Y de quién era el gato?
+A: My neighbour's. She said he's on a diet, and that's why he visits other people's kitchens!~De mi vecina. Dice que está a dieta ¡y por eso visita cocinas ajenas!
+B: Poor cat! Something similar happened to me once, but it was a bird, and I was in the shower.~¡Pobre gato! Una vez me pasó algo parecido, pero era un pájaro y yo estaba en la ducha.
+bld: I heard a noise.;I was reading in bed when I heard a noise.;I was reading in bed when suddenly I heard a noise in the kitchen, and I was so scared that I couldn't move.|Qué hacías + «when suddenly» + cómo te sentiste.
+voc: suddenly~de repente~Suddenly, the lights went out. | terrified~aterrado~I was terrified of the dark. | to turn out that~resultar que~It turned out that he was right. | thief~ladrón~The thief ran away. | corridor~pasillo~It's at the end of the corridor. | to guess~adivinar~Guess who I saw!
+var: You'll never guess what happened!~Something really strange happened to me.;Listen to this! | You must have been scared.~I'd be so scared!;That sounds terrifying.
+pA: Cuenta una anécdota con tensión y final sorprendente.
+pB: Escucha con interés, pregunta y cuenta luego algo parecido.
+meta: Da contexto con was/were …ing;Crea tensión con un momento clave;Reacciona o provoca reacción;Cierra con un final claro
+tw: Someone got into the wrong car in a car park and started talking to the driver.
+=pis|🏠|Pedir permiso y poner reglas en casa|Convivencia|2|Pedir, negar y negociar con tacto
+sit: Compartes piso y quieres que un amigo se quede una semana.
+goal: Pedir permiso, escuchar las dudas y acordar condiciones.
+ini: Would you mind if …?~¿Te molestaría si …?
+pre: How long is he staying?~¿Cuánto se queda? | Is it OK if I …?~¿Está bien si …?
+res: I don't mind, as long as …~No me molesta, siempre que … | I'd rather you didn't.~Preferiría que no.
+rea: I understand.~Entiendo. | That's fair.~Es justo.
+des: Last time, …, and it was a problem because …~La última vez, … y fue un problema porque …
+seg: What would make it OK for you?~¿Qué haría que estés de acuerdo?
+man: So we agree that …~Entonces quedamos en que …
+A: Can I ask you something? Would you mind if my friend Leo stayed with us for a week?~¿Te puedo preguntar algo? ¿Te molestaría si mi amigo Leo se queda una semana?
+B: A whole week? To be honest, I'd rather he didn't. I've got exams, and I need to study here.~¿Una semana entera? La verdad, preferiría que no. Tengo exámenes y necesito estudiar aquí.
+A: I understand. He's looking for a room because he's starting a new job on Monday, and hotels are too expensive for him.~Entiendo. Busca cuarto porque empieza un trabajo el lunes, y los hoteles son muy caros para él.
+B: I see. But last time your cousin came, he watched TV until two in the morning, and nobody washed the dishes.~Ya veo. Pero la última vez que vino tu primo vio tele hasta las dos de la mañana y nadie lavó los platos.
+A: You're right, that was awful. What would make it OK for you?~Tienes razón, fue horrible. ¿Qué haría que estés de acuerdo?
+B: Well, I don't mind if he stays for four nights, as long as the living room is quiet after ten.~Bueno, no me molesta si se queda cuatro noches, siempre que la sala esté en silencio después de las diez.
+A: That's fair. He goes to bed early anyway. And he loves cooking, so he could make dinner for the three of us.~Es justo. De todas formas se acuesta temprano. Y le encanta cocinar, así que podría hacer la cena para los tres.
+B: OK, now I'm more interested! But he can't use my towels.~Bien, ¡ahora me interesa más! Pero no puede usar mis toallas.
+A: Of course not. So we agree: four nights, quiet after ten, and he cooks.~Claro que no. Entonces quedamos: cuatro noches, silencio después de las diez y él cocina.
+B: And you wash up. Every night!~Y tú lavas los platos. ¡Todas las noches!
+bld: Can Leo stay?;Would you mind if Leo stayed for a week?;Would you mind if Leo stayed for a week? He's starting a new job, and he's very quiet.|Pide con «Would you mind if…», da la razón y calma la preocupación.
+voc: would you mind if~te molestaría si~Would you mind if I opened the window? | as long as~siempre que~You can go as long as you call me. | I'd rather~preferiría~I'd rather stay at home. | to wash up~lavar los platos (británico)~It's your turn to wash up. | towel~toalla~I need a clean towel. | fair~justo~That's not fair!
+var: Would you mind if he stayed?~Is it OK if he stays?;Do you think he could stay? | I'd rather you didn't.~I'm not very comfortable with that.;I'd prefer it if you didn't.
+pA: Pide permiso, reconoce un problema anterior y negocia condiciones.
+pB: Tienes dudas. Explica por qué y pon dos condiciones.
+meta: Pide permiso o responde con tacto;Explica una preocupación o razón;Propón una condición;Resume el acuerdo
+tw: One flatmate wants to paint the living room black. The other one works from home there.
+@B12
+=met|🚀|Hablar de tus metas|Estudios y futuro|1|Explicar planes con pasos y condiciones
+sit: Un orientador te pregunta qué quieres hacer los próximos años.
+goal: Explicar tu meta, los pasos, los obstáculos y por qué te importa.
+ini: Where do you see yourself in five years?~¿Dónde te ves en cinco años?
+pre: What's stopping you?~¿Qué te lo impide? | What will you do if …?~¿Qué harás si …?
+res: I'm hoping to …~Espero … | I haven't decided yet, but …~Todavía no he decidido, pero …
+rea: That's ambitious!~¡Qué ambicioso!
+des: The first step is to …~El primer paso es … | If I pass, I'll …~Si apruebo, …
+seg: Why is that important to you?~¿Por qué es importante para ti?
+man: Let me explain what I mean.~Déjeme explicar lo que quiero decir.
+A: So, tell me. Where do you see yourself in five years?~Cuéntame. ¿Dónde te ves en cinco años?
+B: I'm hoping to open my own bakery. At the moment I work in a supermarket, but I've always loved baking, and my friends already buy cakes from me.~Espero abrir mi propia pastelería. Ahora trabajo en un supermercado, pero siempre me ha encantado la repostería, y mis amigos ya me compran tortas.
+A: That's ambitious! What's the first step?~¡Qué ambicioso! ¿Cuál es el primer paso?
+B: The first step is to finish my business course in July. I'm good at baking, but I'm not very good with numbers, so I need to learn how to plan the costs.~El primer paso es terminar mi curso de negocios en julio. Soy bueno horneando, pero no con los números, así que necesito aprender a planear los costos.
+A: And what's the biggest problem at the moment?~¿Y cuál es el mayor problema ahora?
+B: Money, of course. I've saved about half of what I need. If I don't have enough next year, I'll start in my own kitchen and sell online.~El dinero, claro. He ahorrado casi la mitad de lo que necesito. Si no me alcanza el próximo año, empezaré en mi cocina y venderé por internet.
+A: That sounds sensible. Why is this so important to you?~Suena sensato. ¿Por qué es tan importante para ti?
+B: Because my grandmother taught me everything, and she never had the chance to do it herself. I'd like to put her name on the door.~Porque mi abuela me enseñó todo, y ella nunca tuvo la oportunidad. Me gustaría poner su nombre en la puerta.
+A: What a lovely reason. What can we do to help you?~Qué linda razón. ¿Qué podemos hacer para ayudarte?
+B: Do you know anyone who has opened a small business? I'd love to ask them what went wrong.~¿Conoce a alguien que haya abierto un negocio pequeño? Me encantaría preguntarle qué salió mal.
+bld: I want a bakery.;I'm hoping to open a bakery in two years.;I'm hoping to open a bakery in two years. First, I need to finish my course.;I'm hoping to open a bakery in two years. First, I need to finish my course, and if I save enough money, I'll look for a small shop.|Meta + plazo + primer paso + condición con «if».
+voc: ambitious~ambicioso~She's young and ambitious. | step~paso~What's the next step? | sensible~sensato~That's a sensible idea. | at the moment~en este momento~I'm not working at the moment. | to be good at~ser bueno en~He's good at maths. | chance~oportunidad~Give me a chance.
+var: I'm hoping to open a shop.~I'd like to open a shop.;My plan is to open a shop. | What's stopping you?~What's the main problem?;What do you still need?
+pA: Eres el orientador. Pregunta por la meta, los pasos y qué pasará si algo falla.
+pB: Explica una meta tuya con pasos, un obstáculo y un plan B.
+meta: Explica o pregunta la meta;Habla de pasos concretos;Usa una condición con if;Di o pregunta por qué importa
+tw: An 80-year-old man tells his family that he wants to travel around the world alone.
+=dec|🤝|Llegar a una decisión en pareja|Estudios|3|Opinar, discrepar y decidir
+sit: En clase les piden elegir una actividad para recibir a estudiantes extranjeros.
+goal: Dar tu opinión, reaccionar a la del otro, discrepar con amabilidad y decidir.
+ini: Shall I start?~¿Empiezo yo?
+pre: What do you think about …?~¿Qué piensas de …? | Do you agree?~¿Estás de acuerdo?
+res: In my opinion, … is the best because …~En mi opinión, … es lo mejor porque …
+rea: I see what you mean, but …~Entiendo lo que dices, pero … | Exactly!~¡Exacto!
+des: For example, if they don't speak Spanish, …~Por ejemplo, si no hablan español, …
+seg: Why do you think so?~¿Por qué lo crees?
+man: So, shall we choose …?~Entonces, ¿elegimos …? | Let's talk about the next one.~Hablemos de la siguiente.
+A: Shall I start? We've got a museum visit, a cooking class or a football match.~¿Empiezo yo? Tenemos una visita al museo, una clase de cocina o un partido de fútbol.
+B: Go ahead. What do you think about the museum?~Adelante. ¿Qué piensas del museo?
+A: In my opinion, it isn't the best for the first day because the guide speaks very fast, and they've just arrived. They'll be tired.~En mi opinión, no es lo mejor para el primer día porque el guía habla muy rápido y acaban de llegar. Estarán cansados.
+B: I see what you mean, but it's the cheapest one, and they'd learn about our history. What about the football match?~Entiendo lo que dices, pero es la más barata y aprenderían nuestra historia. ¿Y el partido?
+A: I love football, but not everybody can play, so some of them would just sit and watch. Do you agree?~Me encanta el fútbol, pero no todos saben jugar, así que algunos solo se sentarían a mirar. ¿Estás de acuerdo?
+B: Yes, exactly. That's why I prefer the cooking class. If they cook together, they'll have to talk, even if their Spanish isn't very good.~Sí, exacto. Por eso prefiero la clase de cocina. Si cocinan juntos, tendrán que hablar, aunque su español no sea muy bueno.
+A: That's a good reason. The only problem is that some people can't eat certain things. We should ask them before.~Es una buena razón. El único problema es que algunos no pueden comer ciertas cosas. Deberíamos preguntarles antes.
+B: You're right. We could send them a short message this week. And we could do the museum on the third day.~Tienes razón. Podríamos mandarles un mensaje corto esta semana. Y podríamos dejar el museo para el tercer día.
+A: Great, so we both like that idea. Shall we choose the cooking class, then?~Genial, entonces a los dos nos gusta. ¿Elegimos la clase de cocina?
+B: Yes, let's go for that one. I hope they like spicy food!~Sí, vamos con esa. ¡Espero que les guste el picante!
+bld: I like the cooking class.;In my opinion, the cooking class is the best.;In my opinion, the cooking class is the best because they'll have to talk to each other.;In my opinion, the cooking class is the best because they'll have to talk to each other. What do you think?|Opinión + razón + pasar el turno al otro.
+voc: in my opinion~en mi opinión~In my opinion, it's too long. | to agree~estar de acuerdo~I agree with you. | each other~el uno al otro~They help each other. | even if~aunque~I'll go even if it rains. | spicy~picante~This soup is spicy. | to go for~elegir~I'll go for the blue one.
+var: What do you think?~How do you feel about it?;Do you agree? | I see what you mean, but…~That's true, but…;Maybe, but…
+pA: Empieza tú. Opina sobre cada opción y pregunta qué piensa tu compañero.
+pB: Discrepa al menos una vez con una razón y ayuda a decidir.
+meta: Da 2 opiniones con razón;Discrepa con amabilidad;Pregunta la opinión del otro;Decidan juntos
+tw: Your class has won a small prize. You have to agree on how to spend the money.
