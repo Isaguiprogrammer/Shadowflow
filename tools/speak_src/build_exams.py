@@ -14,6 +14,21 @@ for blk in open(H+'/types.txt',encoding='utf8').read().strip().split('\n\n'):
     l=blk.split('\n');h=l[0].split('|');assert len(l)==11 and len(h)==5,(h,len(l))
     st=[x.split('~') for x in l[2:7]];assert all(len(x)==3 for x in st),h
     T.append({'id':h[0],'i':h[1],'n':h[2],'w':h[3],'f':h[4],'q':l[1].split(';'),'s':st,'xq':l[7],'x':[l[8],l[9]],'e':l[10]})
+# cada tipo en 5 dificultades; [entre corchetes] = la frase que se reutiliza
+W={}
+for blk in open(H+'/types_lv.txt',encoding='utf8').read().strip().split('\n\n'):
+    l=blk.split('\n');i,q=l[0][1:].split(' ',1);o={}
+    assert len(l)==31,(i,len(l))
+    for k,b in enumerate(('A1','A2','B1','B2','C1')):
+        r=l[1+6*k:7+6*k];assert r[0]==b,(i,b,r[0])
+        assert all(x.count('[')==x.count(']')>0 for x in r[1:]),(i,b)
+        o[b]=r[1:]
+    W[i]=(q,o)
+for t in T:
+    q,o=W.pop(t['id']);t['xq']=q;t['L']=o;t['s']=[[x[0]] for x in t['s']];del t['x']
+assert not W
+for b in ('A1','A2','B1','B2','C1'):
+    n=[len(' '.join(t['L'][b]).split()) for t in T];print(b,min(n),max(n),sum(n)//len(n))
 V=json.load(open(H+'/vocab4.json',encoding='utf8'))
 out={'ex':E,'tipos':T,'voc':V}
 json.dump(out,open(H+'/../../content/exams_en.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
