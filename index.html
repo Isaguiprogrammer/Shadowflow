@@ -1531,7 +1531,7 @@ body.lwbody{overflow:hidden}
 </head>
 <body>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>v45.48</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 1</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -1658,7 +1658,7 @@ body.lwbody{overflow:hidden}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow v45.48</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 1</span></div>
  </div>
 </section>
 
@@ -1883,6 +1883,7 @@ body.lwbody{overflow:hidden}
 <div id="onb" class="hide"></div>
 <div id="toast" class="hide"></div>
 
+<script src="lib/lvl/en.js"></script>
 <script>
 var NO_EXAM=true;
 /* ===================== 1. ALMACÉN ===================== */
@@ -2740,7 +2741,7 @@ let vtab=null,RV={list:[],i:0,show:false,mode:'due',done:0,ok:0};
 const isToday=t=>new Date(t||0).toDateString()===new Date().toDateString();
 function dueItems(){const n=Date.now(),a=[];Object.values(S.vocab).forEach(v=>{if((v.due||0)<=n)a.push({k:'w',r:v})});S.phrases.forEach(p=>{if((p.due||0)<=n)a.push({k:'p',r:p})});return a}
 function todayItems(){const a=[];Object.values(S.vocab).forEach(v=>{if(isToday(v.added))a.push({k:'w',r:v})});S.phrases.forEach(p=>{if(isToday(p.added))a.push({k:'p',r:p})});return a}
-const itLv=it=>(it.k==='w'?wLevel(it.r.w):it.r.lv)||'';
+const itLv=it=>(it.k==='w'?wLevel(it.r.w):phLv(it.r))||'';
 function clsItems(){const f=clF(RV.cid);if(!f)return [];const seen=new Set();return clW(f).filter(w=>w.en&&w.es).map(w=>{clVoc(w,f);const r=clVocOf(w.en);return r&&!seen.has(r)&&(seen.add(r),1)?{k:r.w?'w':'p',r}:null}).filter(Boolean)}
 function rvPool(){if(RV.mode==='cls')return clsItems();return (RV.mode==='today'?todayItems():dueItems()).filter(it=>S.rvlv==='all'||itLv(it)===S.rvlv)}
 function rvStart(mode){
@@ -2771,9 +2772,9 @@ function renderVocab(){
     '<div class="row">Nivel '+lvSelect('',wLevel(v.w),true,'data-a="lvw" data-k="'+esc(v.w)+'"')+'<button data-a="say" data-k="'+esc(v.w)+'">🔊</button><button data-a="card" data-k="'+esc(v.w)+'">📇 Tarjeta</button>'+(v.vid&&!String(v.vid).startsWith('file:')?'<button data-a="go" data-k="'+esc(v.w)+'">▶ Ver en video</button>':'')+'<button data-a="exw" data-k="'+esc(v.w)+'">💬 Explicar</button><button data-a="delw" data-k="'+esc(v.w)+'">🗑</button></div><div class="xout"></div></details>').join('')||'<p class="msg">'+(all.length?'No hay palabras en este nivel.':'Guarda palabras con ⭐ desde la ventana de una palabra (toca una palabra en el video).')+'</p>');
   }
   else if(vtab==='phrases'){
-    el.innerHTML=filBar(S.phrases,p=>p.lv)+(S.phrases.map((p,i)=>(S.vfil!=='all'&&p.lv!==S.vfil)?'':
-    '<details class="vi"><summary>'+lvTag(p.lv)+' '+esc(p.t)+'</summary><div class="es">'+esc(p.es||'')+'</div><div class="msg">'+(p.added?'📅 Agregada el '+esc(clDate(p.added))+' · ':'')+esc(p.vtitle||'')+(p.vid?' · '+fmt(p.time||0):'')+'</div>'+
-    '<div class="row">Nivel '+lvSelect('',p.lv,true,'data-a="lvp" data-i="'+i+'"')+'<button data-a="sayp" data-i="'+i+'">🔊</button>'+(p.vid&&!String(p.vid).startsWith('file:')?'<button data-a="gop" data-i="'+i+'">▶ Ver en video</button>':'')+'<button data-a="exp" data-i="'+i+'">💬 Explicar</button><button data-a="delp" data-i="'+i+'">🗑</button></div><div class="xout"></div></details>').join('')||'<p class="msg">Guarda frases con el botón 💾 Frase mientras ves un video.</p>');
+    el.innerHTML=filBar(S.phrases,phLv)+(S.phrases.map((p,i)=>(S.vfil!=='all'&&phLv(p)!==S.vfil)?'':
+    '<details class="vi"><summary>'+lvTag(phLv(p))+' '+esc(p.t)+'</summary><div class="es">'+esc(p.es||'')+'</div><div class="msg">'+(p.added?'📅 Agregada el '+esc(clDate(p.added))+' · ':'')+esc(p.vtitle||'')+(p.vid?' · '+fmt(p.time||0):'')+'</div>'+
+    '<div class="row">Nivel '+lvSelect('',phLv(p),true,'data-a="lvp" data-i="'+i+'"')+'<button data-a="sayp" data-i="'+i+'">🔊</button>'+(p.vid&&!String(p.vid).startsWith('file:')?'<button data-a="gop" data-i="'+i+'">▶ Ver en video</button>':'')+'<button data-a="exp" data-i="'+i+'">💬 Explicar</button><button data-a="delp" data-i="'+i+'">🗑</button></div><div class="xout"></div></details>').join('')||'<p class="msg">Guarda frases con el botón 💾 Frase mientras ves un video.</p>');
   }
   else if(vtab==='games')renderGamesMenu();
   else if(vtab==='tutor')renderVTutor();
@@ -2832,7 +2833,7 @@ function renderReview(){
   el.innerHTML=h;
 }
 /* ===================== MIS CLASES: carpetas por fecha + traductor español ⇄ inglés ===================== */
-const CL={cid:null,r:null,tok:0,tm:null,dir:null,form:false,edit:null,q:''},CLD={d:null,p:null,na:null},CL_DV='1';
+const CL={cid:null,r:null,tok:0,tm:null,dir:null,form:false,edit:null,q:''},CLD={d:null,p:null,na:null},CL_DV='2';
 const clId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const clToday=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const clDate=(s,o)=>{const d=typeof s==='number'?new Date(s):new Date(s+'T12:00:00');return isNaN(d)?'':d.toLocaleDateString('es-PE',o||{day:'numeric',month:'short',year:'numeric'})};
@@ -5122,7 +5123,12 @@ function lvColor(sel){if(!sel||!sel.classList||!sel.classList.contains('lvsel'))
 function lvSelect(id,cur,allowNone,attrs){
   return '<select class="lvsel'+(LEVELS.includes(cur)?' lv-'+cur:'')+'"'+(id?' id="'+id+'"':'')+(attrs?' '+attrs:'')+' title="Nivel (toca para cambiarlo)">'+(allowNone?'<option value=""'+(cur?'':' selected')+'>?</option>':'')+LEVELS.map(l=>'<option'+(cur===l?' selected':'')+'>'+l+'</option>').join('')+'</select>';
 }
-function wLevel(k){const m=S.wmeta[k];if(m&&m.manual&&LEVELS.includes(m.lv))return m.lv;const v=S.vocab[k];if(v&&LEVELS.includes(v.lv))return v.lv;const c=cefrOf(k);if(c)return c;return m&&LEVELS.includes(m.lv)?m.lv:''}
+function wLevel(k){const m=S.wmeta[k];if(m&&m.manual&&LEVELS.includes(m.lv))return m.lv;const v=S.vocab[k];if(v&&LEVELS.includes(v.lv))return v.lv;const c=cefrOf(k);if(c)return c;return m&&LEVELS.includes(m.lv)?m.lv:estLv(k)}
+/* palabra fuera de la lista con nivel: estimado por frecuencia de uso (lib/lvl/en.js); lo muy raro es C2 */
+let LVLM=null;
+function estLv(k){const w=String(k||'').toLowerCase().replace(/[’‘]/g,"'").trim().replace(/'s$/,'');if(TL()!=='en'||!/^[a-z]+(['-][a-z]+)*$/.test(w)||!window.SF_LVL)return '';if(!LVLM){LVLM=new Map();Object.entries(SF_LVL).forEach(([l,t])=>t.split(' ').forEach(x=>LVLM.set(x,l)))}return LVLM.get(w)||'C2'}
+/* frases: el nivel de su palabra más difícil */
+function phLv(p){if(p&&LEVELS.includes(p.lv))return p.lv;let top='';(String(p&&p.t||'').toLowerCase().match(/[a-z]+(['’-][a-z]+)*/g)||[]).forEach(w=>{const l=wLevel(w);if(LEVELS.indexOf(l)>LEVELS.indexOf(top))top=l});return top}
 function setWordLv(k,l,manual){
   if(!S.wmeta[k])S.wmeta[k]={};
   S.wmeta[k].lv=l;if(manual)S.wmeta[k].manual=true;
@@ -10550,7 +10556,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='46x';
+const LIBCV='beta1';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
