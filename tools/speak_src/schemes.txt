@@ -1,0 +1,343 @@
+@B01
+=con|👋|Conocer a alguien|Social|1|Iniciar y presentarte
+sit: Es el primer día de clases y te sientas al lado de una persona que no conoces.
+goal: Saludar, presentarte, preguntar datos básicos y devolver la pregunta.
+ini: Hi! Is this seat free?~¡Hola! ¿Está libre este asiento? | Hello, I'm Rosa.~Hola, soy Rosa.
+pre: What's your name?~¿Cómo te llamas? | Where are you from?~¿De dónde eres? | Are you a student?~¿Eres estudiante?
+res: My name's …~Me llamo … | I'm from …, but I live in …~Soy de …, pero vivo en … | Yes, I am. / No, I'm not.~Sí. / No.
+rea: Nice to meet you!~¡Mucho gusto! | Oh, really?~¿Ah, sí?
+des: I study at …~Estudio en … | I work in a …~Trabajo en un/una …
+seg: And you?~¿Y tú? | How do you spell that?~¿Cómo se escribe?
+man: Sorry, can you say that again?~Perdón, ¿puedes repetirlo? | See you on Monday!~¡Nos vemos el lunes!
+A: Hi! Is this seat free?~¡Hola! ¿Está libre este asiento?
+B: Yes, it is. Hello, I'm Rosa. What's your name?~Sí. Hola, soy Rosa. ¿Cómo te llamas?
+A: My name's Kenji. Nice to meet you.~Me llamo Kenji. Mucho gusto.
+B: Nice to meet you too. Sorry, how do you spell that?~Igualmente. Perdón, ¿cómo se escribe?
+A: K-E-N-J-I. I'm from Japan, but I live here now. And you?~K-E-N-J-I. Soy de Japón, pero ahora vivo aquí. ¿Y tú?
+B: I'm from Cusco. Are you a student?~Soy de Cusco. ¿Eres estudiante?
+A: No, I'm not. I'm a cook. I work in a Japanese restaurant.~No. Soy cocinero. Trabajo en un restaurante japonés.
+B: Oh, really? I love Japanese food!~¿Ah, sí? ¡Me encanta la comida japonesa!
+A: Great! Come and visit us. Oh, here's the teacher.~¡Genial! Ven a visitarnos. Ah, ya llegó la profesora.
+bld: I live in Lima.;I live in Lima with my parents.;I live in Lima with my parents, near the airport.|Primero el lugar, luego con quién y al final dónde exactamente.
+bld: I'm a nurse.;I'm a nurse. I work in a hospital.;I'm a nurse. I work in a big hospital in the centre.|Di tu trabajo y añade dónde.
+voc: seat~asiento~Is this seat free? | to spell~deletrear~How do you spell your name? | cook~cocinero/a~My brother is a cook. | to live~vivir~They live near here. | near~cerca de~I work near my house. | See you!~¡Nos vemos!~See you tomorrow!
+var: What's your name?~Sorry, what's your name again?;I'm Rosa, and you are…? | Nice to meet you.~Good to meet you.;Lovely to meet you. | Where are you from?~Are you from here?;Which city are you from?
+pA: Entras al aula y no conoces a nadie. Empieza tú la conversación.
+pB: Estás sentado y alguien nuevo te habla. Responde y muestra interés.
+meta: Saluda y preséntate;Haz 3 preguntas;Reacciona a algo que te diga;Despídete
+tw: You meet a new neighbour in the lift on the first day in your building.
+=caf|☕|Pedir en una cafetería|Compras y comida|1|Pedir y preguntar precios
+sit: Estás en una cafetería, quieres comer algo y no entiendes todo el menú.
+goal: Pedir con educación, preguntar qué hay, saber el precio y pagar.
+ini: Hello! Can I have …, please?~¡Hola! ¿Me da …, por favor? | Hi! Are you ready to order?~¡Hola! ¿Listo para pedir?
+pre: What's in the …?~¿Qué lleva el/la …? | Do you have any …?~¿Tienen …? | How much is it?~¿Cuánto es?
+res: A large one, please.~Uno grande, por favor. | No, thank you. That's all.~No, gracias. Eso es todo.
+rea: That sounds good.~Suena bien. | Oh, that's a shame.~Ay, qué pena.
+des: With milk, but no sugar.~Con leche, pero sin azúcar. | I don't eat meat.~No como carne.
+seg: And for you?~¿Y para usted? | Is it hot or cold?~¿Es caliente o frío?
+man: One moment, please.~Un momento, por favor. | Can I pay by card?~¿Puedo pagar con tarjeta?
+A: Hello! What can I get you?~¡Hola! ¿Qué le sirvo?
+B: Hi! Can I have a coffee with milk, please?~¡Hola! ¿Me da un café con leche, por favor?
+A: Small or large?~¿Pequeño o grande?
+B: A large one, please. And what's in this sandwich?~Uno grande, por favor. ¿Y qué lleva este sándwich?
+A: Chicken, tomato and cheese.~Pollo, tomate y queso.
+B: Hmm, I don't eat meat. Do you have any cakes?~Mmm, no como carne. ¿Tienen pasteles?
+A: Yes, we have chocolate cake and apple cake. The apple cake is warm.~Sí, de chocolate y de manzana. El de manzana está tibio.
+B: That sounds good! One apple cake, please. How much is it?~¡Suena bien! Uno de manzana, por favor. ¿Cuánto es?
+A: That's six pounds fifty. Is it to take away?~Son seis libras con cincuenta. ¿Es para llevar?
+B: No, it's for here. Can I pay by card?~No, es para aquí. ¿Puedo pagar con tarjeta?
+A: Of course. Here you are.~Claro. Aquí tiene.
+bld: A tea, please.;Can I have a tea, please?;Can I have a small tea with lemon, please?|«Can I have…?» suena mucho más educado que «I want…».
+bld: I don't eat meat.;I don't eat meat, but I eat fish.|Une dos ideas con «but».
+voc: to order~pedir~Are you ready to order? | to take away~para llevar~Two coffees to take away, please. | for here~para comer aquí~It's for here, thanks. | warm~tibio, caliente~The bread is warm. | by card~con tarjeta~Can I pay by card? | Here you are.~Aquí tiene.~Here you are. Enjoy!
+var: Can I have a coffee, please?~Could I get a coffee, please?;A coffee for me, please. | How much is it?~How much is that, please?;What's the total? | That's all.~Nothing else, thanks.;Just that, thank you.
+pA: Trabajas en la cafetería. Atiende al cliente, ofrécele opciones y cóbrale.
+pB: Eres el cliente. Pide algo de comer y de beber, pregunta qué lleva y paga.
+meta: Pide o atiende con educación;Pregunta por un ingrediente u opción;Pregunta o di el precio;Agradece y cierra
+tw: The food the customer wants is finished. The customer has to choose something different at an ice cream shop.
+=dir|📍|Preguntar cómo llegar|Ciudad y viajes|2|Pedir ayuda e indicaciones
+sit: Estás en una ciudad nueva, sin internet, y buscas un lugar.
+goal: Detener a alguien con educación, preguntar dónde está algo y confirmar que entendiste.
+ini: Excuse me. Can you help me?~Disculpe. ¿Me puede ayudar?
+pre: Where's the nearest …?~¿Dónde está el/la … más cercano/a? | Is it far from here?~¿Está lejos de aquí?
+res: It's next to the …~Está al lado de … | Go straight on and turn left.~Siga recto y gire a la izquierda.
+rea: Oh, that's easy!~¡Ah, es fácil! | Sorry, I don't know.~Lo siento, no sé.
+des: It's a big white building.~Es un edificio blanco y grande. | It's five minutes on foot.~Son cinco minutos a pie.
+seg: Left or right?~¿Izquierda o derecha? | Is there a bus?~¿Hay un autobús?
+man: So, straight on and then left?~Entonces, ¿recto y luego a la izquierda? | Slowly, please.~Despacio, por favor.
+A: Excuse me. Can you help me? Where's the nearest chemist's?~Disculpe. ¿Me puede ayudar? ¿Dónde está la farmacia más cercana?
+B: The chemist's? It's on Park Street, next to the bank.~¿La farmacia? Está en Park Street, al lado del banco.
+A: Is it far from here?~¿Está lejos de aquí?
+B: No, it's five minutes on foot. Go straight on and turn left at the traffic lights.~No, son cinco minutos a pie. Siga recto y gire a la izquierda en el semáforo.
+A: Sorry, slowly, please. Straight on and then left?~Perdón, despacio, por favor. ¿Recto y luego a la izquierda?
+B: Yes, left at the traffic lights. It has a big green sign.~Sí, a la izquierda en el semáforo. Tiene un letrero verde grande.
+A: Oh, that's easy! Is it open now?~¡Ah, es fácil! ¿Está abierta ahora?
+B: I think so. It closes at eight.~Creo que sí. Cierra a las ocho.
+A: Thank you very much!~¡Muchas gracias!
+B: You're welcome. Have a nice day!~De nada. ¡Que tenga un buen día!
+bld: It's next to the bank.;It's next to the bank, on Park Street.;It's next to the bank, on Park Street, five minutes from here.|Da la referencia, la calle y la distancia.
+bld: Where's the station?;Excuse me, where's the station?;Excuse me, where's the nearest train station?|Empieza siempre con «Excuse me».
+voc: chemist's~farmacia~Is there a chemist's near here? | traffic lights~semáforo~Turn right at the traffic lights. | straight on~recto~Go straight on for two minutes. | next to~al lado de~The hotel is next to the park. | on foot~a pie~It's ten minutes on foot. | sign~letrero~Look for the blue sign.
+var: Can you help me?~Do you have a minute?;Can I ask you something? | Where's the chemist's?~Is there a chemist's near here?;I'm looking for a chemist's. | You're welcome.~No problem!;Any time.
+pA: Estás perdido. Pide ayuda y confirma las indicaciones con tus palabras.
+pB: Un turista te pregunta por un lugar. Explícale cómo llegar.
+meta: Empieza con «Excuse me» o responde con amabilidad;Usa dos indicaciones;Pregunta o di la distancia;Confirma lo que entendiste
+tw: You are inside a very big hospital and need to find the right room for a visit.
+@B06
+=fin|🗓️|Contar el fin de semana|Social|1|Narrar en pasado y preguntar más
+sit: Es lunes y conversas con un compañero mientras esperan el ascensor.
+goal: Contar qué hiciste con orden y detalles, y preguntar para que el otro siga hablando.
+ini: How was your weekend?~¿Qué tal tu fin de semana? | Did you do anything nice?~¿Hiciste algo bueno?
+pre: Who did you go with?~¿Con quién fuiste? | What was it like?~¿Qué tal estuvo?
+res: It was great, thanks. I went to …~Genial, gracias. Fui a … | Nothing special. I stayed at home.~Nada especial. Me quedé en casa.
+rea: That sounds like fun!~¡Suena divertido! | Oh no! What did you do?~¡Ay, no! ¿Y qué hiciste?
+des: First we …, and then we …~Primero …, y luego … | The best part was when …~La mejor parte fue cuando …
+seg: And what happened next?~¿Y qué pasó después? | How long did it take?~¿Cuánto tardaron?
+man: Anyway, what about you?~En fin, ¿y tú? | You should come next time.~Deberías venir la próxima vez.
+A: Morning, Lucía! How was your weekend?~¡Buenos días, Lucía! ¿Qué tal tu fin de semana?
+B: It was brilliant, but I'm really tired. I went camping with my cousins. We left on Saturday morning and drove for three hours. The place was beautiful, next to a lake, and there was nobody there!~Buenísimo, pero estoy muy cansada. Fui de campamento con mis primos. Salimos el sábado por la mañana y manejamos tres horas. El lugar era hermoso, al lado de un lago, ¡y no había nadie!
+A: That sounds like fun! Did you swim in the lake?~¡Suena divertido! ¿Nadaste en el lago?
+B: No, it was too cold. But we made a fire and cooked dinner. The best part was the sky at night. And then, at two in the morning, it started to rain!~No, estaba muy fría. Pero hicimos una fogata y cocinamos. La mejor parte fue el cielo de noche. Y entonces, a las dos de la mañana, ¡empezó a llover!
+A: Oh no! What did you do?~¡Ay, no! ¿Y qué hicieron?
+B: We slept in the car, all four of us. It wasn't very comfortable, but we laughed a lot. Anyway, what about you?~Dormimos en el auto, los cuatro. No fue muy cómodo, pero nos reímos mucho. En fin, ¿y tú?
+A: Mine was quieter. I helped my dad to paint the kitchen on Saturday. It took all day, because he wanted to change the colour twice! On Sunday I just stayed in bed and watched a series.~El mío fue más tranquilo. El sábado ayudé a mi papá a pintar la cocina. Tardamos todo el día, ¡porque quiso cambiar el color dos veces! El domingo solo me quedé en la cama viendo una serie.
+B: Twice? Which colour did he choose in the end?~¿Dos veces? ¿Qué color eligió al final?
+A: White, the same as before!~¡Blanco, igual que antes!
+bld: We went camping.;We went camping with some friends last Saturday.;Last Saturday we went camping with some friends, and we slept next to a lake.;Last Saturday we went camping with some friends, and we slept next to a lake, but it rained all night.|Añade quién, cuándo, un detalle y un problema. El problema hace interesante la historia.
+bld: It was fun.;It was fun because everybody cooked something different.|No dejes el adjetivo solo: explica por qué.
+voc: to go camping~ir de campamento~We go camping every summer. | in the end~al final~In the end, we took a taxi. | it took all day~tomó todo el día~It took all day to clean the house. | brilliant~buenísimo (muy británico)~The concert was brilliant! | to stay in~quedarse en casa~I was tired, so I stayed in. | anyway~en fin, como sea~Anyway, tell me about your trip.
+var: How was your weekend?~Did you have a good weekend?;What did you get up to at the weekend? | It was fun.~We had a great time.;I really enjoyed it. | And you?~What about you?;How about yours?
+pA: Tu compañero parece cansado. Pregúntale por su fin de semana y haz al menos 3 preguntas de seguimiento.
+pB: Cuenta tu fin de semana real o inventado, con un problema que ocurrió.
+meta: Cuenta o pregunta en pasado;Usa «first», «then» o «in the end»;Reacciona a lo que oyes;Haz una pregunta de seguimiento
+tw: You meet an old school friend after the holidays. Something funny or strange happened during the trip.
+=rop|👕|Comprar y cambiar ropa|Compras y comida|2|Pedir opinión y resolver un problema
+sit: Compraste una chaqueta ayer, no te queda bien y vuelves a la tienda.
+goal: Explicar el problema, pedir otra talla, opinar sobre la ropa y decidir.
+ini: Hi, I bought this yesterday, but …~Hola, compré esto ayer, pero … | Can I help you with anything?~¿Le ayudo en algo?
+pre: Do you have it in a bigger size?~¿Lo tiene en una talla más grande? | Can I try it on?~¿Me lo puedo probar?
+res: I'm just looking, thanks.~Solo estoy mirando, gracias. | It's a bit tight.~Me queda un poco ajustado.
+rea: That colour really suits you.~Ese color te queda muy bien. | I'm not sure about it.~No me convence.
+des: I like the colour, but the sleeves are too long.~Me gusta el color, pero las mangas son muy largas.
+seg: How does it feel?~¿Cómo lo siente? | What about this one?~¿Y qué tal este?
+man: Let me check for you.~Déjeme revisar. | Can I think about it?~¿Puedo pensarlo?
+A: Hello! Can I help you with anything?~¡Hola! ¿Le ayudo en algo?
+B: Yes, please. I bought this jacket yesterday, but I didn't try it on, and it's a bit tight. I can't close it! Do you have it in a bigger size?~Sí, por favor. Compré esta chaqueta ayer, pero no me la probé y me queda un poco ajustada. ¡No la puedo cerrar! ¿La tiene en una talla más grande?
+A: Let me check for you. I'm sorry, we only have a large in brown. We sold the last black one this morning.~Déjeme revisar. Lo siento, solo tenemos la talla grande en marrón. Vendimos la última negra esta mañana.
+B: Hmm, I'm not sure about brown. I wanted black because I wear it to work, and all my trousers are grey or black.~Mmm, el marrón no me convence. Quería negra porque la uso para el trabajo, y todos mis pantalones son grises o negros.
+A: What about this dark blue one? It's the same price, and it's warmer. Would you like to try it on?~¿Y esta azul oscuro? Cuesta lo mismo y abriga más. ¿Quiere probársela?
+B: OK, why not? … Oh, it's really comfortable. What do you think? Are the sleeves too long?~Bueno, ¿por qué no? … Oh, es muy cómoda. ¿Qué opina? ¿Las mangas son muy largas?
+A: Not at all, they're perfect. That colour really suits you.~Para nada, están perfectas. Ese color le queda muy bien.
+B: Thanks! I'll take it, then. Can I change it for the black one? I've got the receipt here.~¡Gracias! Entonces me la llevo. ¿Puedo cambiarla por la negra? Aquí tengo el recibo.
+A: Of course. And if there's any problem, you've got thirty days to bring it back.~Por supuesto. Y si hay algún problema, tiene treinta días para devolverla.
+bld: It's too small.;I like it, but it's too small.;I like the colour, but it's too small, and I can't close it.;I like the colour, but it's too small. Do you have it in a bigger size?|Di algo positivo, luego el problema y termina con una pregunta.
+bld: This one is warmer.;This one is warmer than the black one.;This one is warmer than the black one, and it isn't more expensive.|Compara dos cosas y añade otra ventaja.
+voc: to try on~probarse~Can I try these shoes on? | tight / loose~ajustado / suelto~These jeans are too tight. | to suit someone~quedarle bien (el estilo)~Blue really suits you. | sleeve~manga~The sleeves are too short. | receipt~recibo~Have you got the receipt? | to bring something back~devolver~You can bring it back in thirty days.
+var: It's too small.~It doesn't fit me.;I need a bigger one. | I'll take it.~I'd like to buy this one.;OK, this is the one! | I'm not sure about it.~It's not really my style.;I don't know, it looks a bit strange on me.
+pA: Eres el vendedor. No tienes lo que pide el cliente: ofrécele otras opciones.
+pB: Eres el cliente. Tu compra tiene un problema: explícalo y decide qué hacer.
+meta: Explica el problema o pregunta por él;Compara dos opciones;Da tu opinión sobre una prenda;Llega a una decisión
+tw: The customer bought shoes as a birthday present for their mother, but she already has the same pair, and there is no receipt.
+=cas|🏠|Enseñar tu casa|Casa y familia|2|Describir un lugar con detalles
+sit: Una persona quiere alquilar un cuarto en tu casa y viene a verla.
+goal: Describir cuartos y zona, decir lo bueno y lo malo, y preguntar por las reglas.
+ini: Come in! Let me show you around.~¡Pasa! Te muestro la casa. | Hi, I'm here about the room.~Hola, vengo por el cuarto.
+pre: What's the area like?~¿Cómo es la zona? | Is there anywhere to park?~¿Hay dónde estacionar?
+res: There's a … opposite the …~Hay un … enfrente de … | It's quite small, but it gets a lot of light.~Es bastante pequeño, pero entra mucha luz.
+rea: Wow, it's bigger than I thought!~¡Guau, es más grande de lo que pensaba! | Oh, I see.~Ah, entiendo.
+des: You can see the park from the window.~Desde la ventana se ve el parque. | The only problem is that …~El único problema es que …
+seg: How many people live here?~¿Cuántas personas viven aquí? | Are there any rules?~¿Hay reglas?
+man: Do you have any other questions?~¿Tienes alguna otra pregunta? | Can I let you know tomorrow?~¿Te puedo avisar mañana?
+A: Hi, I'm Tom. I'm here about the room.~Hola, soy Tom. Vengo por el cuarto.
+B: Hi, Tom! Come in, let me show you around. This is the living room. It isn't very big, but it's the warmest room in the house. We usually eat here together on Fridays.~¡Hola, Tom! Pasa, te muestro la casa. Esta es la sala. No es muy grande, pero es el lugar más abrigado de la casa. Solemos comer aquí juntos los viernes.
+A: That's nice! How many people live here?~¡Qué bien! ¿Cuántas personas viven aquí?
+B: Three: me, my sister and a student from Chile. And this is your room. There's a bed, a desk and a big wardrobe. You can see the park from the window, and it gets a lot of light in the morning.~Tres: yo, mi hermana y un estudiante de Chile. Y este es tu cuarto. Hay una cama, un escritorio y un armario grande. Desde la ventana se ve el parque y entra mucha luz por la mañana.
+A: Wow, it's bigger than I thought! What's the area like? Is it noisy?~¡Guau, es más grande de lo que pensaba! ¿Cómo es la zona? ¿Es ruidosa?
+B: It's quiet during the week. The only problem is that there's a bar on the corner, so it can be a bit noisy on Saturdays. But the bus stop is two minutes away, and there's a cheap supermarket opposite the house.~Es tranquila durante la semana. El único problema es que hay un bar en la esquina, así que los sábados puede ser un poco ruidosa. Pero el paradero está a dos minutos y hay un supermercado barato enfrente.
+A: I see. Are there any rules?~Entiendo. ¿Hay reglas?
+B: Just two: we don't smoke inside, and everybody cleans the kitchen after cooking. Do you have any other questions?~Solo dos: no fumamos adentro y todos limpian la cocina después de cocinar. ¿Tienes alguna otra pregunta?
+A: No, I think that's everything. I really like it, but I'm seeing another flat this afternoon. Can I let you know tomorrow?~No, creo que eso es todo. Me gusta mucho, pero esta tarde veo otro piso. ¿Te puedo avisar mañana?
+bld: There's a desk.;There's a big desk next to the window.;There's a big desk next to the window, so it's a good place to study.|Di qué hay, dónde está y para qué sirve.
+bld: The area is quiet.;The area is quiet, but there's a bar on the corner.;The area is quiet, but there's a bar on the corner, so it can be noisy at weekends.|Lo bueno, el problema (but) y el resultado (so).
+voc: to show someone around~enseñarle un lugar~I'll show you around the office. | wardrobe~armario~There's a wardrobe in every room. | opposite~enfrente de~The bank is opposite the school. | it gets a lot of light~entra mucha luz~The kitchen gets a lot of light. | on the corner~en la esquina~There's a shop on the corner. | to let someone know~avisar~Let me know before Friday.
+var: The only problem is…~The bad thing is…;One thing you should know is… | What's the area like?~Do you like living here?;Is it a nice area? | It's near the bus stop.~It's two minutes from the bus stop.;The bus stop is just round the corner.
+pA: Buscas cuarto. Pregunta por la casa, la zona y las reglas antes de decidir.
+pB: Alquilas un cuarto. Muestra la casa y sé honesto sobre un problema.
+meta: Describe o pregunta por dos espacios;Usa «there is / there are»;Menciona o pregunta por un problema;Cierra diciendo qué pasará después
+tw: You are showing a holiday house to a family with small children and a dog. The house has stairs and a swimming pool.
+@I03
+=ent|💼|Responder en una entrevista|Trabajo|1|Hablar de tu experiencia con pruebas
+sit: Entrevista para un puesto de atención al cliente en una empresa mediana.
+goal: Contar una experiencia con resultado, hablar de una debilidad sin hundirte y hacer buenas preguntas al final.
+ini: Thanks for coming in. Shall we start with …?~Gracias por venir. ¿Empezamos con …? | Thank you for seeing me.~Gracias por recibirme.
+pre: Can you tell me about a time when …?~¿Me puede contar de una ocasión en que …? | What does a typical day look like?~¿Cómo es un día típico?
+res: I've been working in … for …~Llevo … trabajando en … | I was responsible for …~Estuve a cargo de …
+rea: That's a good question.~Es una buena pregunta. | I see. And how did you deal with that?~Entiendo. ¿Y cómo lo manejó?
+des: What I learned from that was …~Lo que aprendí de eso fue … | As a result, …~Como resultado, …
+seg: Could you give me an example?~¿Me podría dar un ejemplo? | How big is the team I'd be joining?~¿De qué tamaño es el equipo al que me uniría?
+man: Is that the kind of thing you were asking about?~¿Es eso lo que me preguntaba? | Before we finish, is there anything you'd like to ask?~Antes de terminar, ¿quiere preguntar algo?
+A: Thanks for coming in, Andrea. Shall we start with your current job? What do you actually do?
+B: Of course. I've been working at a travel agency for two years. At first I only answered emails, but since last March I've been responsible for customers who have a problem during their trip, so I'm usually the person who picks up the phone when something goes wrong.
+A: That sounds stressful. Can you tell me about a time when a customer was really angry?
+B: Yes, there was a family who arrived at their hotel at midnight and found out that it was full. The father was shouting at me, and to be honest, I understood him. I told him exactly what I was going to do and how long I'd need, and I called him back every fifteen minutes, even when I had no news. Within an hour they had another hotel. What I learned from that was that people can accept a problem, but they can't accept silence.
+A: I like that. And what would your manager say you need to improve?
+B: Probably that I find it hard to pass work on to other people. I used to stay late because I wanted to finish everything myself. Lately I've started sharing my open cases at the end of the day, and it's working, although I still have to remind myself.
+A: That's an honest answer. Before we finish, is there anything you'd like to ask?
+B: Yes, two things. How big is the team I'd be joining? And what do the people who do well here have in common?
+A: There are nine of you, and I'd say curiosity. The ones who ask why a customer is calling, not just what they want.
+bld: I solved problems.;I was responsible for solving customers' problems.;I was responsible for solving customers' problems, and I reduced the waiting time.;I was responsible for solving customers' problems, and I reduced the waiting time from two days to four hours.|Cambia una tarea vaga por responsabilidad + resultado que se pueda medir.
+bld: I'm not good at delegating.;I used to find it hard to delegate, so I stayed late.;I used to find it hard to delegate, but lately I've started sharing my cases at the end of the day.|Debilidad: di qué pasaba y qué haces ahora para mejorar.
+voc: to be responsible for~estar a cargo de~She's responsible for training new staff. | to deal with~manejar, encargarse de~I deal with complaints every day. | to pick up the phone~contestar el teléfono~Nobody picked up the phone. | to pass something on~pasar algo a otra persona~Can you pass this on to Laura? | to have in common~tener en común~What do good managers have in common? | within an hour~en menos de una hora~I'll reply within an hour.
+var: I was in charge of…~I was responsible for…;My job was to make sure that… | I learned that…~It taught me that…;What I took from it was that… | Can you give me an example?~What would that look like in practice?;Could you walk me through it?
+pA: Eres el entrevistador. Pide ejemplos concretos y no aceptes respuestas vagas.
+pB: Eres el candidato. Usa una experiencia tuya con problema, acción y resultado.
+meta: Cuenta o pide un ejemplo concreto;Menciona un resultado;Habla de una debilidad o pregunta por ella;Haz una pregunta inteligente al final
+tw: It is an interview for a volunteer job at a festival, and the candidate has no work experience at all.
+=com|🤯|Hablar con un compañero que no cumple|Trabajo y estudios|2|Señalar un problema sin atacar
+sit: Haces un proyecto en pareja y la otra persona no ha entregado su parte.
+goal: Decir el problema con hechos, escuchar la otra versión y acordar algo concreto.
+ini: Have you got a minute? I wanted to talk about …~¿Tienes un minuto? Quería hablar de …
+pre: Is everything all right?~¿Está todo bien? | How do you see it?~¿Tú cómo lo ves?
+res: You're right, I should have told you.~Tienes razón, debí avisarte. | To be fair, …~Para ser justos, …
+rea: I had no idea.~No tenía idea. | I get that, but …~Lo entiendo, pero …
+des: The thing is, …~El asunto es que … | When you don't reply, I end up …~Cuando no respondes, termino …
+seg: What would make it easier for you?~¿Qué te lo haría más fácil? | So what do you suggest?~¿Entonces qué propones?
+man: Let me check I've understood.~Déjame ver si entendí. | Shall we say Thursday, then?~¿Quedamos en el jueves, entonces?
+A: Hey, have you got a minute? I wanted to talk about the presentation.
+B: Sure. I know, I know, I haven't sent you my slides yet.
+A: Well, that's part of it. We agreed on Monday, and it's Wednesday. When you don't reply, I end up doing both parts, just in case, and last night I was up until two. Is everything all right?
+B: Not really, to be honest. They've changed my shifts at work, so I get home at eleven. But you're right, I should have told you instead of disappearing.
+A: I had no idea. I'm sorry about that. I get that you're exhausted, but I can't present your half if I haven't seen it.
+B: Fair enough. To be fair, though, you chose the topic on your own, and I didn't feel very involved. I'm not using that as an excuse, but it didn't help.
+A: OK, I can see that. I was in a hurry, and I didn't even ask you. So what would make it easier for you now?
+B: If I could do the interviews instead of the statistics, I could record them on my break. I'm much better with people than with numbers.
+A: That actually works for me, because I've already done half of the statistics. Shall we say Thursday night for the first two interviews?
+B: Thursday's tight. I can do one by Thursday and the other by Saturday, and I'll message you if anything changes.
+A: Deal. One on Thursday, one on Saturday, and a message if there's a problem.
+bld: You never help me.;You didn't send your part on Monday.;We agreed on Monday, and I haven't received your part.;We agreed on Monday, and I haven't received your part, so I ended up working until two.|Quita «never» y «always». Hecho + efecto en ti: así la otra persona no se defiende.
+bld: I'm sorry.;I'm sorry I didn't tell you.;I'm sorry I didn't tell you. I should have sent you a message as soon as my shifts changed.|Una buena disculpa dice qué hiciste mal y qué debiste hacer.
+voc: to end up (doing)~terminar (haciendo)~I ended up cooking for everyone. | just in case~por si acaso~Take an umbrella, just in case. | shift~turno de trabajo~I'm on the night shift this week. | fair enough~me parece justo, entendido~Fair enough, I'll do it. | to feel involved~sentirse parte~The new students don't feel involved. | tight~justo de tiempo~The deadline is really tight.
+var: You didn't do your part.~I noticed that your part is still missing.;I'm still waiting for your half. | I understand, but…~I hear you, but…;I see where you're coming from, but… | Deal.~That works for me.;Let's do that, then.
+pA: Tu compañero no cumplió. Habla sin atacar y llega a un acuerdo con fecha.
+pB: No entregaste tu parte y tienes un motivo. Reconoce tu error, pero di también lo que te molestó.
+meta: Describe el problema con un hecho;Pregunta por la otra versión;Reconoce algo del otro;Acuerda qué, quién y cuándo
+tw: Two flatmates share a kitchen. One of them never washes up, but the other one has been using food that is not theirs.
+=rec|🧾|Reclamar y conseguir una solución|Viajes y servicios|3|Quejarte con firmeza y negociar
+sit: Llegas al hotel y la habitación no es la que reservaste.
+goal: Explicar la diferencia entre lo prometido y lo recibido, rechazar una mala oferta y negociar otra.
+ini: I'm afraid there's a problem with …~Me temo que hay un problema con …
+pre: Would it be possible to …?~¿Sería posible …? | What can you offer me instead?~¿Qué me puede ofrecer a cambio?
+res: I'm sorry about that. Let me see what I can do.~Lo siento. Déjeme ver qué puedo hacer. | I'm afraid we're fully booked.~Me temo que estamos completos.
+rea: I appreciate that, but …~Se lo agradezco, pero … | That's not really good enough.~Eso no es suficiente.
+des: According to my booking, …~Según mi reserva, … | I chose this hotel because …~Elegí este hotel porque …
+seg: Could you put that in writing?~¿Me lo podría dar por escrito? | When will it be ready?~¿Cuándo estará listo?
+man: What if we …?~¿Y si …? | Let me explain why it matters.~Déjeme explicarle por qué importa.
+A: Good evening. Is everything all right with your room?
+B: I'm afraid there's a problem with it. According to my booking, I've got a quiet room with a desk, but you've given me one above the bar, and there's no desk at all. I've got an online interview at eight tomorrow morning, so I can't just put up with it.
+A: I'm so sorry about that. Unfortunately, we're fully booked tonight because of the conference. I could offer you a free breakfast.
+B: I appreciate that, but breakfast doesn't solve the problem. I chose this hotel because the website promised a quiet place to work, and I paid extra for it. What else can you offer me?
+A: I understand. Let me see what I can do. There's a meeting room on the first floor that nobody's using tomorrow morning. You could have it from seven.
+B: That would help with the interview, thank you. But I still have to sleep above a bar. What time does the music stop?
+A: At midnight, officially, although people sometimes stay a bit longer.
+B: What if I took the meeting room tomorrow, and you moved me to a quieter room for the second night and refunded the extra I paid for tonight? I think that would be fair for both of us.
+A: I can move you tomorrow after eleven, and I can refund the difference. I can't do anything about the music tonight, but I'll ask them to turn it down.
+B: That's reasonable. Could you put that in writing, please? Just so there's no confusion with your colleague in the morning.
+A: Of course. I'll send you an email right now.
+bld: The room is bad.;The room isn't what I booked.;I booked a quiet room, but you've given me one above the bar.;I booked a quiet room because I have to work, but you've given me one above the bar.|Compara lo prometido con lo recibido y explica por qué te importa.
+bld: I want my money.;I'd like a refund.;Would it be possible to refund the difference?;If you can't change the room tonight, would it be possible to refund the difference?|Con una condición (if) dejas al otro una salida y suenas firme.
+voc: fully booked~completo, sin cupo~The restaurant is fully booked on Fridays. | to put up with~aguantar, tolerar~I can't put up with this noise. | refund~reembolso / reembolsar~They gave me a full refund. | in writing~por escrito~Please confirm it in writing. | to turn down~bajar (volumen); rechazar~Could you turn the music down? | reasonable~razonable~That's a reasonable price.
+var: That's not good enough.~I was hoping for something better than that.;I'm afraid that doesn't solve the problem. | Can I have a refund?~Would you be able to refund part of it?;I think I'm entitled to a refund. | OK.~That sounds fair.;I can live with that.
+pA: Trabajas en la recepción y tienes límites: no puedes darle todo lo que pide.
+pB: Eres el cliente. Rechaza la primera oferta y negocia una mejor sin perder la calma.
+meta: Compara lo prometido con lo recibido;Rechaza o haz una oferta con educación;Propón una solución con «what if» o «if»;Confirma el acuerdo
+tw: An airline has lost the passenger's suitcase, and inside there were the clothes for a wedding that is tomorrow.
+@I11
+=per|📣|Convencer a alguien escéptico|Empresa|1|Persuadir respondiendo a las dudas
+sit: Quieres que tu empresa pruebe una herramienta de IA, y tu directora desconfía.
+goal: Partir de lo que le preocupa a la otra persona, dar evidencia proporcionada y pedir un paso pequeño.
+ini: I know you've got reservations about …, so let me start there.~Sé que tienes reservas sobre …, así que empiezo por ahí.
+pre: What would you need to see to feel comfortable with it?~¿Qué necesitarías ver para sentirte tranquila? | Is it the cost that worries you, or …?~¿Te preocupa el costo, o …?
+res: That's a legitimate concern, and I don't have a perfect answer.~Es una preocupación legítima y no tengo una respuesta perfecta. | It's not so much … as …~No es tanto … como …
+rea: I'll grant you that.~Eso te lo concedo. | You've put your finger on it.~Diste en el clavo.
+des: The way I see it, the real risk is …~Tal como lo veo, el verdadero riesgo es … | Bear in mind that …~Ten en cuenta que …
+seg: Suppose that worked. What would your next objection be?~Supón que funcionara. ¿Cuál sería tu siguiente objeción?
+man: Can I come back to something you said earlier?~¿Puedo volver a algo que dijiste antes? | What I'm asking for is …, nothing more.~Lo que pido es …, nada más.
+A: I know you've got reservations about using AI with our customers, so let me start there rather than with the sales pitch. What worries you most: the cost, or what happens when it gets something wrong?
+B: The second one, by a long way. We've spent ten years building a reputation for treating people properly. I don't want a machine throwing that away in an afternoon.
+A: That's a legitimate concern, and I share it. That's why I'm not suggesting it should talk to customers at all. What takes up our team's time isn't so much answering people as looking for information. On an average call, four of the nine minutes are spent searching through old notes. The tool would do that part, and a person would still do the talking.
+B: I'll grant you that the searching is painful. But every supplier promises to save us time, and then we spend six months learning how to use the thing.
+A: You've put your finger on it, and it did happen with the last system. The difference, I'd argue, is that we rolled that one out to eighty people at once. I'd start with five volunteers, for six weeks, and measure two things: how long calls take and how many customers ring back.
+B: And if the numbers look good but the team hates it?
+A: Then we stop. I'd rather lose six weeks than force something on people who know the job better than I do. In fact, I'd like them to have the final say.
+B: Hmm. What about our customers' data? That's the question the board will ask me, not the one about minutes.
+A: I don't have a complete answer yet, and I'd be wary of anyone who claimed to. What I can do is bring in our legal adviser before we sign anything, and limit the trial to cases with no personal details.
+B: So you're not asking me to approve the project, only the trial.
+A: Exactly. Five people, six weeks and a decision based on what we find. If I'm wrong, you'll have it in writing.
+bld: We should use this tool.;This tool would save the team four minutes per call.;It's not so much about technology as about giving the team four minutes back on every call.;I know the last system disappointed us, but this isn't so much about technology as about giving the team four minutes back on every call.|Empieza por su objeción, reformula el tema y termina con un beneficio que a esa persona le importe.
+bld: It's a good idea.;I'm asking for a six-week trial.;I'm asking for a six-week trial with five volunteers, after which the team decides.|Cuanto más pequeña y concreta es la petición, más difícil es decir que no.
+voc: to have reservations about~tener reservas sobre~The board has reservations about the plan. | to roll out~implantar, desplegar~They rolled out the new system in May. | to take up time~ocupar tiempo~Meetings take up half my week. | to be wary of~desconfiar de~I'd be wary of quick promises. | to have the final say~tener la última palabra~The team should have the final say. | by a long way~por mucho~It's the best option by a long way.
+var: That's true.~I'll grant you that.;There's no arguing with that. | The real problem is…~What this really comes down to is…;At the heart of it is… | Let's try it.~What do we have to lose by testing it?;I'd suggest we put it to the test.
+pA: Quieres convencer a tu jefa de una idea. Empieza por sus dudas y pide algo pequeño.
+pB: Eres la persona escéptica. No cedas fácilmente: pide evidencia y plantea dos objeciones.
+meta: Nombra la preocupación del otro o plantea una;Concede un punto antes de argumentar;Usa un dato o ejemplo concreto;Termina con una petición o condición clara
+tw: You want the residents of your building to pay for solar panels, but half of them are retired and don't expect to see the benefit.
+=dec|🧭|Aconsejar en una decisión profesional|Carrera y finanzas|2|Analizar opciones sin decidir por el otro
+sit: Un amigo duda entre un empleo estable y una empresa nueva que le ofrece menos sueldo.
+goal: Hacer preguntas que aclaren, separar hechos de miedos y dar tu opinión sin imponerla.
+ini: I could do with a second opinion.~Me vendría bien otra opinión. | What's holding you back?~¿Qué te frena?
+pre: What would have to happen for you to regret it?~¿Qué tendría que pasar para que te arrepientas? | How long could you manage without …?~¿Cuánto tiempo aguantarías sin …?
+res: On paper it makes no sense, and yet …~En el papel no tiene sentido, y sin embargo … | I keep going back and forth.~No me decido.
+rea: Hang on, that's a different issue.~Espera, eso es otro tema. | I hadn't looked at it that way.~No lo había visto así.
+des: There's a difference between … and …~Hay una diferencia entre … y … | If it were me, I'd be inclined to …~Si fuera yo, me inclinaría por …
+seg: Is that a fact, or is it something you're afraid of?~¿Es un hecho o algo que temes?
+man: Let's take one thing at a time.~Vamos por partes. | Tell me if I'm overstepping, but …~Dime si me estoy metiendo demasiado, pero …
+A: I could do with a second opinion. That start-up I told you about has offered me a job. It's thirty per cent less money, but I'd be running my own team. I keep going back and forth.
+B: Congratulations, first of all! So what's holding you back? Is it just the salary?
+A: Mainly. On paper it makes no sense: I've got a secure job, a good pension, and I finally understand the photocopier. And yet I've been thinking about it every night for two weeks.
+B: That tells you something, although it might only be telling you that you're bored. There's a difference between wanting this job and wanting to leave the one you've got. If your current boss offered you a team tomorrow, would you still be tempted?
+A: Ouch. I hadn't looked at it that way. Honestly? I'd probably stay.
+B: Then it may be worth asking before you hand in your notice. But let's take one thing at a time. If the company went under in a year, how long could you manage?
+A: Six months, maybe seven if I stopped eating out. My real fear is that I'd come back to the market at forty-two with a failure on my CV.
+B: Is that a fact, or is it something you're afraid of? Because I've hired people, and someone who's built a team from scratch is hardly a risk. I'd be more concerned about the money they've got left. Have you asked them how long their funding will last?
+A: No, I felt it would be rude.
+B: Tell me if I'm overstepping, but they're asking you to bet your savings on them. It's the least they can answer. If it were me, I'd be inclined to have both conversations this week, theirs and your boss's, and only then decide.
+A: So I'm not choosing between two jobs yet. I'm choosing which questions to ask.
+B: Exactly. And whatever you go for, I'll help you to celebrate. You're paying, though, while you still have a salary.
+bld: I don't know what to do.;I'm torn between staying and leaving.;I'm torn between staying, which is safe, and leaving, which is what excites me.;I'm torn between staying, which is safe, and leaving, which is what excites me, although I suspect I'm mostly just bored.|Nombra las dos opciones, dales un valor a cada una y añade una duda honesta sobre ti.
+bld: You should ask them.;If it were me, I'd ask them.;If it were me, I'd be inclined to ask them how long their funding will last before deciding anything.|Suaviza el consejo y hazlo más preciso a la vez.
+voc: I could do with~me vendría bien~I could do with a coffee. | to hold someone back~frenar a alguien~Fear is holding her back. | to hand in your notice~presentar la renuncia~He handed in his notice on Monday. | to go under~quebrar (una empresa)~Two shops in our street went under. | from scratch~desde cero~We built the website from scratch. | to be torn between~estar dividido entre~I'm torn between two offers.
+var: You should…~Have you considered…?;It might be worth…-ing | I can't decide.~I'm in two minds about it.;I keep changing my mind. | That's not the same thing.~I think you're mixing up two things there.;Those are two separate questions.
+pA: Tienes una decisión difícil, real o inventada. Explica tus dudas y responde con sinceridad.
+pB: Tu amigo te pide consejo. Pregunta antes de opinar y no decidas por él.
+meta: Presenta un dilema o haz dos preguntas que lo aclaren;Separa un hecho de un miedo;Usa una hipótesis con «if»;Da o pide una opinión sin imponerla
+tw: A friend wants to use all her savings to buy a flat with her partner of eight months, because prices are rising.
+=deb|📊|Debatir una tendencia con matices|Economía y sociedad|3|Discutir datos y llegar a una posición común
+sit: En un seminario discuten si la semana laboral de cuatro días debería extenderse a todos.
+goal: Cuestionar un dato sin atacar, distinguir casos, reformular la postura del otro y ajustar la tuya.
+ini: I'd like to question the assumption that …~Me gustaría cuestionar el supuesto de que …
+pre: Who exactly are we talking about here?~¿De quiénes hablamos exactamente? | How far can we generalise from that?~¿Hasta dónde podemos generalizar a partir de eso?
+res: It depends on what we mean by …~Depende de qué entendamos por … | Only up to a point.~Solo hasta cierto punto.
+rea: That's a stronger argument than the one I was expecting.~Es un argumento más fuerte del que esperaba. | I'm not sure that follows.~No estoy seguro de que eso se deduzca.
+des: What the figures don't show is …~Lo que las cifras no muestran es … | By the same logic, …~Con la misma lógica, …
+seg: Would you say the same about …?~¿Dirías lo mismo de …?
+man: So, if I've understood you, you're saying …~Entonces, si te entendí, dices que … | Where does that leave us?~¿Dónde nos deja eso?
+A: Everyone quotes the trials where people worked four days and produced just as much. I'd like to question the assumption that this tells us anything about the whole economy.
+B: Go on. The results looked pretty convincing to me: less stress, fewer resignations and stable profits.
+A: They were, for the companies that took part. But those companies volunteered. They already believed in it, and most of them were offices. How far can we generalise from that to a hospital or a restaurant?
+B: That's a fair challenge. I'd still say it proves that a lot of office time is wasted, which nobody was willing to admit before. As for hospitals, you'd obviously need more staff. The question is whether tired nurses are really cheaper in the long run.
+A: That's a stronger argument than the one I was expecting. But somebody has to pay for those extra nurses. If the state does, it means higher taxes; if it doesn't, we end up with two classes of workers: those who can compress their week and those who can't.
+B: Haven't we already got that? People in offices have been working from home for years, and nobody banned it because bus drivers couldn't.
+A: Touché. I'm not saying we should ban it, though. My point is that we shouldn't sell it as progress for everyone when it's progress for some.
+B: So, if I've understood you, you're not against the shorter week. You're against applying one model everywhere.
+A: Precisely. I'd be far more comfortable with a goal, say, fewer hours by a certain date, and with each sector finding its own way there.
+B: I could go along with that, provided it doesn't become an excuse to do nothing. Without a deadline, every industry will claim to be the exception.
+A: Agreed. A common goal, different routes and a date that actually means something.
+B: Look at us, reaching an agreement in under five days.
+bld: The study is wrong.;The study only looked at offices.;The study is convincing, but it only looked at offices.;The study is convincing as far as it goes, but since the companies volunteered, I'd hesitate to apply it to a hospital.|Reconoce el valor, señala el límite y explica qué no se puede concluir.
+bld: I disagree.;I'm not sure that follows.;I'm not sure that follows, because the same could be said of working from home.|Ataca el razonamiento, no a la persona, y usa un caso paralelo.
+voc: to question an assumption~cuestionar un supuesto~We need to question that assumption. | to take part~participar~Sixty firms took part in the trial. | in the long run~a la larga~It's cheaper in the long run. | to compress~comprimir~They compressed five days into four. | provided (that)~siempre que~I'll sign, provided we set a date. | as far as it goes~dentro de sus límites~The report is useful as far as it goes.
+var: I don't agree.~I'd take issue with that.;I see it rather differently. | In other words…~What you're really saying is…;Let me put that another way. | It depends.~It varies enormously from one sector to another.;That holds true for some people, but not for all.
+pA: Defiendes que la medida no sirve para todos. Cuestiona la evidencia con respeto.
+pB: Defiendes la medida. Responde a los límites que te señalen y ajusta tu postura si hace falta.
+meta: Cuestiona o defiende un dato;Distingue dos casos distintos;Reformula lo que dijo la otra persona;Busca un punto en común con condiciones
+tw: The discussion is about whether cities should limit short-term holiday rentals, in a place where many families live from tourism.
