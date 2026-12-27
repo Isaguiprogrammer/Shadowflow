@@ -1,0 +1,350 @@
+[
+{
+"i": "🎓",
+"en": "Education",
+"es": "Educación",
+"v": [
+[
+"good education",
+"high-quality education"
+],
+[
+"learn",
+"acquire knowledge / develop skills"
+],
+[
+"student",
+"learner / undergraduate"
+],
+[
+"teacher",
+"educator / lecturer / tutor"
+],
+[
+"school",
+"educational institution"
+],
+[
+"important",
+"crucial / vital / paramount"
+],
+[
+"help",
+"facilitate / foster / nurture"
+]
+],
+"c": [
+[
+"to pursue higher education",
+"cursar estudios superiores"
+],
+[
+"to bridge the educational gap",
+"cerrar la brecha educativa"
+],
+[
+"to foster critical thinking",
+"fomentar el pensamiento crítico"
+],
+[
+"to cater to diverse learning styles",
+"atender a diversos estilos de aprendizaje"
+],
+[
+"to equip students with skills",
+"dotar a los estudiantes de habilidades"
+],
+[
+"to place a strong emphasis on",
+"poner mucho énfasis en"
+],
+[
+"to keep pace with technological advances",
+"seguir el ritmo de la tecnología"
+],
+[
+"to instil a love for learning",
+"inculcar el amor por aprender"
+]
+],
+"k": [
+[
+"It is widely acknowledged that…",
+"Introducir una verdad aceptada"
+],
+[
+"There is a growing concern that…",
+"Introducir un problema"
+],
+[
+"This raises the question of whether…",
+"Plantear una duda"
+],
+[
+"The benefits of … far outweigh the drawbacks",
+"Concluir"
+]
+]
+},
+{
+"i": "💼",
+"en": "Work",
+"es": "Trabajo",
+"v": [
+[
+"job",
+"occupation / profession / career path"
+],
+[
+"worker",
+"employee / staff member"
+],
+[
+"boss",
+"employer / supervisor / line manager"
+],
+[
+"earn money",
+"generate income / secure a livelihood"
+],
+[
+"good salary",
+"competitive remuneration"
+],
+[
+"jobless",
+"unemployed / out of work"
+],
+[
+"very busy",
+"overwhelmed / under pressure"
+]
+],
+"c": [
+[
+"to climb the career ladder",
+"ascender en la carrera"
+],
+[
+"to achieve a healthy work-life balance",
+"equilibrar trabajo y vida"
+],
+[
+"to experience job satisfaction",
+"sentir satisfacción laboral"
+],
+[
+"to face job insecurity",
+"enfrentar inseguridad laboral"
+],
+[
+"to be made redundant",
+"ser despedido por reestructuración"
+],
+[
+"to take on responsibilities",
+"asumir responsabilidades"
+],
+[
+"to meet tight deadlines",
+"cumplir plazos ajustados"
+],
+[
+"to foster a positive working environment",
+"fomentar un buen ambiente de trabajo"
+]
+],
+"k": [
+[
+"In today's competitive job market…",
+"Dar contexto"
+],
+[
+"It is becoming increasingly common for…",
+"Describir una tendencia"
+],
+[
+"This can be attributed to…",
+"Explicar una causa"
+],
+[
+"Employers should strive to…",
+"Recomendar"
+],
+[
+"In the long run, this could lead to…",
+"Predecir una consecuencia"
+]
+]
+},
+{
+"i": "🌍",
+"en": "Environment",
+"es": "Medio ambiente",
+"v": [
+[
+"pollution",
+"environmental degradation / contamination"
+],
+[
+"rubbish",
+"waste / litter"
+],
+[
+"weather change",
+"climate change / global warming"
+],
+[
+"save the planet",
+"protect the environment"
+],
+[
+"clean energy",
+"renewable energy"
+],
+[
+"bad for nature",
+"harmful to ecosystems"
+],
+[
+"use less",
+"reduce consumption / minimise waste"
+],
+[
+"green",
+"environmentally friendly / sustainable"
+]
+],
+"c": [
+[
+"to combat climate change",
+"combatir el cambio climático"
+],
+[
+"to reduce carbon emissions",
+"reducir las emisiones de carbono"
+],
+[
+"to adopt sustainable practices",
+"adoptar prácticas sostenibles"
+],
+[
+"to deplete natural resources",
+"agotar los recursos naturales"
+],
+[
+"to raise environmental awareness",
+"concienciar sobre el medio ambiente"
+],
+[
+"to pose a threat to biodiversity",
+"amenazar la biodiversidad"
+],
+[
+"to invest in renewable energy",
+"invertir en energías renovables"
+]
+],
+"k": [
+[
+"There is mounting evidence that…",
+"Introducir un hecho probado"
+],
+[
+"This has far-reaching consequences for…",
+"Describir el impacto"
+],
+[
+"Immediate action must be taken to…",
+"Pedir acción urgente"
+],
+[
+"Failure to address this issue could result in…",
+"Advertir de consecuencias"
+]
+]
+},
+{
+"i": "💻",
+"en": "Technology",
+"es": "Tecnología",
+"v": [
+[
+"new tech",
+"cutting-edge technology / innovative solutions"
+],
+[
+"use tech",
+"harness digital tools"
+],
+[
+"the internet",
+"the digital realm / the online world"
+],
+[
+"phone",
+"mobile device"
+],
+[
+"social media",
+"social networking platforms"
+],
+[
+"information",
+"data / digital content"
+],
+[
+"problem",
+"challenge / issue / ethical concern"
+]
+],
+"c": [
+[
+"to keep up with technological advances",
+"estar al día con la tecnología"
+],
+[
+"to revolutionise the way we live",
+"revolucionar la forma de vivir"
+],
+[
+"to raise ethical concerns",
+"plantear preocupaciones éticas"
+],
+[
+"to have a profound impact on",
+"tener un profundo impacto en"
+],
+[
+"to bridge the digital divide",
+"cerrar la brecha digital"
+],
+[
+"to rely heavily on technology",
+"depender mucho de la tecnología"
+],
+[
+"to pose a threat to privacy",
+"amenazar la privacidad"
+]
+],
+"k": [
+[
+"There is no denying that…",
+"Afirmar algo indiscutible"
+],
+[
+"One of the main concerns surrounding…",
+"Introducir un problema"
+],
+[
+"Striking a balance between … and …",
+"Hablar de equilibrio"
+],
+[
+"As technology continues to evolve…",
+"Hablar del futuro"
+]
+]
+}
+]
