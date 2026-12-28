@@ -11,7 +11,7 @@ Una voz habla y otra la repite un instante después: eso es hacer *shadowing*. L
 - **Se toca = borde (`--tap`) + relleno (`--btn`) + canto inferior.** Sin borde = solo información.
 - **Letra:** títulos en Instrument Sans (`--fd`), lectura en Inter (`--f`; trae los símbolos fonéticos). Las dos van en `lib/fonts` y las pilas siempre empiezan por `SF Icons`. Descripciones a 14 px como mínimo.
 - **Ancho completo:** `main` no tiene ancho máximo; el margen es `--pad`. El texto corrido se limita a 78 caracteres.
-- **Inicio:** una acción (`.hoy`), el progreso de 14 días (`.vz`: la sombra es la meta, la barra son los minutos) y dos listas agrupadas (`.gl`). No añadir tarjetas sueltas.
+- **Inicio:** una acción (`.hoy`), el progreso de 14 días (`.vz`: la sombra es la meta, la barra son los minutos) y, si existe, lo que quedó a medias (`.gl`). No añadir tarjetas sueltas.
 - **Entrada:** script al principio de `<body>`. Máximo 1,5 s, una vez al día (`sf_intro_day`), se salta con toque o tecla, se apaga en Ajustes (`sf_intro`) y no sale con movimiento reducido. `?intro=1` la fuerza.
 - **Esperas:** `skl(renglones, título)`. Nunca «Cargando…».
 - **Movimiento:** `--ease`, 140–300 ms; todo respeta `prefers-reduced-motion`.
@@ -20,3 +20,4 @@ Una voz habla y otra la repite un instante después: eso es hacer *shadowing*. L
 - **Retroceder:** `#nvbk` arriba a la izquierda salvo en Inicio; el «atrás» del celular hace lo mismo (`nvBack`) y la lista vuelve a su sitio (`PLC`).
 - **Íconos:** Phosphor. Los emojis del código se dibujan como íconos con `lib/fonts/sf-icons.woff2`. Para uno nuevo, añade una línea a `tools/icons/map.txt`, ejecuta `build_font.py <assets de @phosphor-icons/core>` y copia el `unicode-range` al `@font-face` de `index.html`.
 - **Pizarra** (`#learn.lwon`): siempre oscura, también con el tema claro.
+- **Cada pantalla, solo lo suyo:** nada de atajos, tarjetas o textos que lleven a otra sección; para eso está el menú. Excepciones: Inicio (la acción del día y lo que quedó a medias) y «Mi plan» (sus tareas). Tampoco repetir en una pantalla lo que ya muestran sus pestañas o la cabecera.
