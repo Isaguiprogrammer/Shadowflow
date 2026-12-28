@@ -26,13 +26,14 @@ Son objetivos de la app, no cifras oficiales de Cambridge.
 
 ```
 Write a reading text for CEFR {LEVEL} about: {TOPIC}.
-LENGTH: between {MIN} and {MAX} words, counted by software; aim for {MID}. Use {N} paragraphs.
+LENGTH: between {MIN} and {MAX} words, in total, counted by software; a shorter text is rejected.
+Write EXACTLY {N} paragraphs of {LOW}–{HIGH} words EACH. Never write a one- or two-sentence paragraph.
 STYLE: {STYLE}.
 Give it concrete details, a clear thread, at least three pronouns or phrases that refer back to earlier ideas, and an ending worth reading.
 Return {"title":"","topic":"one word","paragraphs":["",""]}
 ```
 
-El código cuenta las palabras. Si queda fuera del rango pide alargar o cortar, dos veces como máximo. Después falla con un mensaje.
+El código cuenta las palabras. Si queda fuera del rango, dice al modelo cuántas palabras tiene cada párrafo y cuántas debe tener, y pide reescribirlo (cuatro veces como máximo). Se queda siempre con la versión más cercana. Si aun así no entra, falla con un mensaje.
 
 ## Paso 2: preguntas
 
