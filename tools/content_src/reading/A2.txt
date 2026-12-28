@@ -1,0 +1,365 @@
+## wrong-suitcase | The Wrong Suitcase | Travel
+Last month Hanna flew from Manchester to Lisbon for her cousin's wedding. The flight was short, and she arrived in the afternoon. At the airport she took a small green suitcase and went straight to her hotel by taxi.
+
+When she opened the suitcase in her room, she had a big surprise. There were six pairs of men's shoes and a trumpet inside! Her own suitcase was also green, but it had a yellow ribbon on it. She was in a hurry at the airport, so she didn't look for the ribbon.
+
+There was a phone number on the trumpet case, so she called it. A man called Rui answered. He was a musician, and he was very worried, because he had a concert that evening. He had Hanna's suitcase, with her blue dress in it.
+
+They met in a café near the river an hour later. Rui was so happy that he bought her a coffee and a cake. Then he asked, "Whose wedding are you going to?" Hanna told him, and he started to laugh. His band was going to play at the same wedding the next day!
+? What was the mistake, and how did they solve it? (Puedes responder en español.) | Hanna took another person's suitcase, called the owner, and they met to change them. | wrong/suitcase/another/maleta/equivocada/otra ; call/phone/met/meet/llamó/teléfono/encontraron/café
+Q detail 2 | What was different about Hanna's own suitcase?
++ It had something yellow on it | Tenía una cinta amarilla.
+c It was a different colour | También era verde.
+o It was much bigger | No se compara el tamaño.
+> Her own suitcase was also green, but it had a yellow ribbon on it.
+Q inference 2 | Why did Hanna take the wrong suitcase?
++ She didn't check it carefully | Tenía prisa y no buscó la cinta.
+r Rui gave it to her | Se conocieron después.
+o Hers was still on the plane | La tenía Rui.
+> She was in a hurry at the airport, so she didn't look for the ribbon.
+Q detail 3 | Why was Rui worried?
++ He needed his trumpet that night | Tenía un concierto esa noche.
+o He missed his flight | No se dice eso.
+r He lost his blue dress | El vestido era de Hanna.
+> he was very worried, because he had a concert that evening
+Q reference 3 | "so she called it." What did Hanna call?
++ The phone number | Estaba en el estuche de la trompeta.
+r The hotel | No llamó al hotel.
+r The airport | Tampoco llamó al aeropuerto.
+> There was a phone number on the trumpet case, so she called it.
+Q detail 4 | Why did Rui laugh?
++ They were both going to the same event | Su banda iba a tocar en esa boda.
+c Hanna was not going to the wedding | Hanna sí iba.
+o He knew Hanna from school | No se conocían.
+> His band was going to play at the same wedding the next day!
+
+## allotment | A Garden in the City | Nature
+Two years ago, Priya and her husband moved to a flat in Leeds. They liked it, but it didn't have a garden. Priya grew up on a farm in India, and she missed the smell of the earth after rain.
+
+One day a neighbour told her about the allotments behind the train station. An allotment is a small piece of land that you can rent from the city. It isn't expensive, but you often have to wait. Priya waited for fourteen months!
+
+When she finally got the key, the land was full of stones and old bottles. It took three weekends to clean it. Then she planted beans, tomatoes and chillies. The tomatoes died in the first cold week, but the chillies were stronger than she expected.
+
+Now she goes there every evening after work. The man next to her, Colin, is eighty, and he has more experience than anyone. He gives her advice about the weather, and she gives him chillies. He says they are too hot for him, but he always asks for more.
+
+Next spring, Priya is going to try the tomatoes again. This time she will plant them later.
+? Why did Priya want an allotment? (Puedes responder en español.) | She grew up on a farm, missed the land, and her flat had no garden. | farm/india/missed/granja/campo/extrañaba ; garden/flat/jardín/departamento/piso
+Q vocabulary 2 | What is an allotment?
++ Land that people rent to grow things | Es un terreno pequeño que alquila la ciudad.
+r A flat behind a station | Está detrás de la estación, pero no es un piso.
+o A shop that sells plants | No se vende nada allí.
+> An allotment is a small piece of land that you can rent from the city.
+Q detail 2 | What was the problem with getting one?
++ It took a long time | Esperó catorce meses.
+c It cost a lot of money | El texto dice que no es caro.
+o Her husband didn't want it | No se dice qué pensaba él.
+> Priya waited for fourteen months!
+Q detail 3 | What happened to the first tomatoes?
++ The cold killed them | Murieron la primera semana fría.
+r Colin ate them | Colin pide chiles, no tomates.
+c They grew better than the chillies | Los chiles resistieron mejor.
+> The tomatoes died in the first cold week
+Q reference 4 | "He says they are too hot for him." What are "they"?
++ The chillies | Son lo que ella le regala.
+r The evenings | No habla del clima.
+r The tomatoes | Los tomates murieron.
+> He gives her advice about the weather, and she gives him chillies.
+Q inference 5 | What did Priya learn from her first year?
++ To wait for warmer weather | Los plantará más tarde.
+e Never to plant tomatoes | Va a intentarlo otra vez.
+o To buy tomatoes in a shop | No se menciona.
+> This time she will plant them later.
+
+## first-snow | The Day the Buses Stopped | Weather
+On the second of February, it snowed in our town for nine hours. In the morning the streets were white and very quiet. The buses stopped, the school was closed, and my father couldn't start the car.
+
+My father is a cook in a home for old people. He usually drives to work in fifteen minutes. That day he decided to walk. "They still have to eat," he said, and he put on two pairs of socks. I went with him because I wanted to see the snow.
+
+It took us almost two hours. We walked past the park, where some teenagers were making a snowman bigger than a door. We helped a woman with a pushchair and we fell down twice.
+
+When we arrived, only one other worker was there. She was tired, because she had stayed all night. My father made vegetable soup and I cut the bread. I also carried the plates to the tables. An old lady called Mrs Dean held my hand and said it was the coldest hand in England.
+
+We slept there that night, on two sofas. The next day the buses started again, but I was sorry to go home.
+? Why was this day important for the writer? (Puedes responder en español.) | He/She walked with the father through the snow and helped old people. | snow/walk/nieve/caminó/caminar/father/padre ; help/old/soup/ayudó/ancianos/mayores/trabajo/work
+Q detail 1 | Why couldn't the father drive to work?
++ His car didn't work | No pudo arrancar el coche.
+o He lost his keys | No se habla de llaves.
+r The home was closed | Lo que cerró fue la escuela.
+> my father couldn't start the car
+Q inference 2 | "They still have to eat." What does this show about the father?
++ He cares about the old people | Va a pie para que ellos coman.
+c He doesn't want to go | Al contrario, decide caminar.
+r He is hungry himself | «They» son los ancianos.
+> "They still have to eat," he said
+Q detail 4 | Why was the other worker tired?
++ She didn't go home the night before | Se quedó toda la noche.
+r She walked for two hours | Eso lo hicieron el padre y el hijo.
+o She was ill | No se dice.
+> She was tired, because she had stayed all night.
+Q detail 4 | What did the writer do in the home?
++ Helped with the meal | Cortó pan y llevó platos.
+r Made the soup | La sopa la hizo el padre.
+o Cleaned the rooms | No aparece.
+> My father made vegetable soup and I cut the bread.
+Q tone 5 | How did the writer feel at the end?
++ A little sad to leave | «I was sorry to go home».
+c Happy to be home | Dice lo contrario.
+e Very angry about the snow | No hay enfado en el texto.
+> The next day the buses started again, but I was sorry to go home.
+
+## repair-cafe | Don't Throw It Away | Community
+On the first Saturday of every month, the library in Hexham becomes a Repair Café. People bring broken things: lamps, bikes, toys and clothes. Volunteers try to repair them, and nobody has to pay.
+
+Last week I took my grandmother's radio. It was made in 1968, and it was silent for ten years. A shop told me that a new radio was cheaper than the repair. But this radio is special, because my grandmother listened to it every morning.
+
+I sat with a volunteer called Farid. He didn't take the radio from me. He gave me a screwdriver and said, "You open it." I was nervous, but he explained every step. The problem was only a small wire, and the new one cost forty pence.
+
+While I was working, I looked around. A boy was learning to sew a button. Two women were trying to repair a coffee machine, but it was too old. "We can't save everything," Farid told me. "About one thing in three goes home broken."
+
+My radio didn't. When I turned it on, there was music, and everybody in the room looked up and smiled.
+? What is a Repair Café and why did the writer go there? (Puedes responder en español.) | It is a place where volunteers help you repair things for free. The writer took a grandmother's old radio. | repair/broken/reparar/arreglar/rotas ; radio/grandmother/abuela
+Q detail 1 | How much do people pay for a repair?
++ Nothing | «Nobody has to pay».
+r Forty pence | Fue el precio del cable nuevo.
+o One pound | No aparece esa cantidad.
+> Volunteers try to repair them, and nobody has to pay.
+Q inference 2 | Why didn't the writer buy a new radio?
++ The old one had memories | Su abuela la escuchaba cada mañana.
+c New ones were more expensive | La nueva era más barata.
+o The shop didn't sell radios | No se dice eso.
+> But this radio is special, because my grandmother listened to it every morning.
+Q detail 3 | How did Farid help?
++ He taught the writer to do it | Le dio el destornillador y explicó los pasos.
+c He repaired the radio alone | No se la quitó de las manos.
+o He sold the writer a new radio | No vendió nada.
+> He gave me a screwdriver and said, "You open it."
+Q detail 4 | What does Farid say about the things people bring?
++ Some can't be repaired | Una de cada tres vuelve rota.
+e All of them can be repaired | Dice que no pueden salvar todo.
+c Most of them go home broken | Es solo una de cada tres.
+> "About one thing in three goes home broken."
+Q reference 4 | "My radio didn't." What didn't the radio do?
++ Go home broken | Continúa la frase de Farid.
+r Play music | Sí sonó música.
+o Cost any money | Habla de volver rota.
+> "About one thing in three goes home broken."
+
+## night-market-job | My Evening Job | Work
+I am a student in Cardiff, and I needed some extra money last autumn. My friend Tariq was working for a food delivery company, but he said it was boring and wet. Then I saw a card in the window of a noodle shop: "Help wanted. Evenings only. You must like people."
+
+The owner, Mrs Lau, asked me only two questions. "Can you carry three plates? Can you smile when you are tired?" I said yes, but only the second answer was true. In my first week I broke seven plates.
+
+The work was harder than I imagined. We were busiest between seven and nine, and I had to remember everything because Mrs Lau didn't like notebooks. But I soon learned the names of the regular customers. One man always ate alone and always left a drawing on the table. Mrs Lau has kept all of them. They are on the kitchen wall.
+
+I don't work there now, because I have exams in June. But last Friday I went back as a customer. Mrs Lau brought me my noodles and then gave me three dirty plates. "Show me," she said. I carried them to the kitchen, and I didn't break any.
+? How did the writer change during the job? (Puedes responder en español.) | At first the writer broke plates, but later could carry them well and knew the customers. | broke/plates/first/rompió/platos/principio ; learn/carry/better/aprendió/llevar/mejor/names/nombres
+Q detail 1 | Why didn't the writer want Tariq's job?
++ It didn't sound interesting | Tariq dijo que era aburrido.
+o It paid very little | No se habla del sueldo.
+r It was only in the evenings | Eso es del restaurante.
+> he said it was boring and wet
+Q inference 2 | "Only the second answer was true." What does this mean?
++ The writer couldn't carry three plates | La primera pregunta era sobre los platos.
+c The writer couldn't smile | Esa respuesta sí era verdad.
+e The writer lied about everything | Solo una respuesta era falsa.
+> I said yes, but only the second answer was true.
+Q detail 3 | What was difficult about the job?
++ Remembering what people wanted | No podía usar cuaderno.
+o Cooking the noodles | No se dice que cocinara.
+r Making drawings for customers | Los dibujos los hacía un cliente.
+> I had to remember everything because Mrs Lau didn't like notebooks
+Q reference 3 | "Mrs Lau has kept all of them." What are "them"?
++ The drawings | Están en la pared de la cocina.
+r The plates | El escritor rompió siete.
+r The customers' names | Los nombres no se guardan en la pared.
+> One man always ate alone and always left a drawing on the table.
+Q detail 4 | Why did the writer stop working there?
++ To study | Tiene exámenes en junio.
+c Mrs Lau was unhappy with the work | Se llevan bien.
+o The shop closed | Volvió como cliente.
+> I don't work there now, because I have exams in June.
+
+## walking-group | Ten Thousand Steps | Health
+In January, my doctor told me that I had to move more. I am a computer programmer, so I sit for about nine hours a day. I bought a watch that counts steps. On the first day it said 1,900. My doctor wanted 10,000!
+
+At first I walked alone in the evenings, but it was dark and I got bored quickly. After two weeks the watch was in a drawer. Then my colleague Ruth invited me to her walking group. They meet at half past six every morning, by the bridge.
+
+I hate early mornings, and I nearly said no. But walking with other people is much easier than walking alone. We talk about films, children and football, and an hour goes by very fast. If someone doesn't come, the others send a message. Nobody wants to get that message, so everybody comes!
+
+There are nine of us now. The youngest is nineteen and the oldest is seventy-three, and she is also the fastest. In September we are going to walk across Wales together. It will take six days.
+
+Yesterday I found my old watch. I put it on, walked with the group, and forgot to look at it.
+? Why did the group help the writer more than the watch? (Puedes responder en español.) | Walking with other people is easier and more fun, and they send a message if you don't come. | people/together/group/talk/gente/grupo/juntos/hablar/hablan ; message/easier/fun/mensaje/fácil/divertido/motiv
+Q detail 1 | Why did the writer need more exercise?
++ The job means sitting all day | Pasa unas nueve horas sentado.
+o The writer was ill for a long time | No se dice.
+r The writer worked near a bridge | En el puente se reúne el grupo.
+> I am a computer programmer, so I sit for about nine hours a day.
+Q inference 2 | "After two weeks the watch was in a drawer." What happened?
++ The writer stopped trying | Guardó el reloj porque dejó de caminar.
+o The watch was broken | No se dice que se rompiera.
+r Ruth put it there | Ruth aparece después.
+> After two weeks the watch was in a drawer.
+Q detail 3 | What happens when a person doesn't come?
++ The others write to them | Les mandan un mensaje.
+e They must leave the group | No hay ese castigo.
+o They pay some money | No se habla de dinero.
+> If someone doesn't come, the others send a message.
+Q detail 4 | What do we know about the oldest person?
++ She walks faster than the others | «She is also the fastest».
+c She walks slowly | Es la más rápida.
+r She is nineteen | Esa es la edad del más joven.
+> the oldest is seventy-three, and she is also the fastest
+Q inference 5 | What does the last sentence tell us?
++ The writer now enjoys walking | Ya no necesita contar los pasos.
+c The writer still counts every step | Se olvidó de mirar el reloj.
+o The watch counts wrongly | No se habla de errores.
+> I put it on, walked with the group, and forgot to look at it.
+
+## lighthouse-weekend | A Weekend in a Lighthouse | Travel
+For my mother's sixtieth birthday, my sister and I wanted to do something different. Mum doesn't like parties, and she has enough scarves. So we rented an old lighthouse in the north of Scotland for two nights.
+
+The journey was long. We took two trains and a boat, and Mum asked "Where are we going?" about forty times. When she saw the tall white building, she stopped asking and just looked at it.
+
+There was no television and no internet. There were a hundred and twelve steps to the bedroom, so nobody wanted to forget anything downstairs. The first evening was a little boring. We didn't know what to do without our phones. My sister found an old game in a cupboard, and we played until midnight.
+
+On Sunday there was a storm. The wind was louder than a train, and the waves were higher than the walls of the garden. I was frightened, but Mum was at the window with a cup of tea. "When I was a girl, I wanted to be a sailor," she said. We didn't know that!
+
+We came home tired and a bit wet. Mum says it was better than any party.
+? Was it a good present for Mum? Why? (Puedes responder en español.) | Yes. She doesn't like parties and she enjoyed the lighthouse and the storm. | yes/good/better/sí/buen/mejor ; party/parties/storm/lighthouse/fiesta/tormenta/faro/different/diferente
+Q detail 1 | Why didn't they give Mum a scarf?
++ She already has a lot of them | «She has enough scarves».
+o Scarves were too expensive | No se habla de precios.
+c She wanted a party | No le gustan las fiestas.
+> Mum doesn't like parties, and she has enough scarves.
+Q inference 2 | Mum asked the same question about forty times because...
++ the place was a surprise | No sabía adónde iban.
+o she couldn't hear well | No se dice.
+c she didn't want to travel | Al llegar se queda mirando, encantada.
+> Mum asked "Where are we going?" about forty times
+Q detail 3 | Why did people try not to forget things downstairs?
++ It was a long way up and down | Había ciento doce escalones.
+o It was cold downstairs | No se menciona.
+r There was a storm | La tormenta fue el domingo.
+> There were a hundred and twelve steps to the bedroom, so nobody wanted to forget anything downstairs.
+Q detail 4 | How was Mum during the storm?
++ Calm | Estaba en la ventana con su té.
+r Frightened | Quien tuvo miedo fue el escritor.
+o Ill | No se dice.
+> I was frightened, but Mum was at the window with a cup of tea.
+Q reference 4 | "We didn't know that!" What is "that"?
++ Mum's old dream | De niña quería ser marinera.
+r The weather that day | La tormenta la veían todos.
+r The rules of the game | El juego fue la primera noche.
+> "When I was a girl, I wanted to be a sailor," she said.
+
+## lost-language | Grandad's Recipe | Food
+My grandfather came to Birmingham from Cyprus in 1961. He opened a small restaurant, and people travelled across the city for his lamb. When he died, the recipe was lost. He never wrote it down, because he said a recipe was like a joke: you had to be there.
+
+My aunt tried to make it many times. It was good, but it was never the same. Something was missing.
+
+Last summer I visited his village for the first time. I don't speak much Greek, so I showed people an old photo of him outside the restaurant. A very old man looked at it and started to cry. He was my grandfather's best friend at school!
+
+He took me to his kitchen, and his wife cooked lunch. When I tasted the lamb, I was eight years old again. I asked her for the secret. She laughed and pointed at the garden. It was a little plant with grey leaves, and it only grows near the sea.
+
+I can't grow it in Birmingham, but she sends me a small bag every Christmas. On those days, the whole family comes to my house, and nobody says that something is missing.
+? What was the problem, and how was it solved? (Puedes responder en español.) | The recipe was lost. In Cyprus, an old woman showed the writer the missing plant. | recipe/lost/receta/perdió/perdida ; plant/village/cyprus/planta/pueblo/chipre/friend/amigo
+Q detail 1 | Why was the recipe lost?
++ There was no written copy | Nunca la escribió.
+o The restaurant burned down | No se dice.
+c He didn't want anyone to eat it | La gente cruzaba la ciudad para comerla.
+> He never wrote it down
+Q inference 2 | What was the problem with the aunt's lamb?
++ One thing wasn't in it | Le faltaba la planta.
+e It was terrible | Estaba buena, pero no era igual.
+o She cooked it too long | No se menciona.
+> Something was missing.
+Q reference 3 | "A very old man looked at it." What did he look at?
++ A picture of the grandfather | Era una foto antigua.
+r The restaurant | Solo aparece en la foto.
+r The recipe | La receta no estaba escrita.
+> I showed people an old photo of him outside the restaurant
+Q inference 4 | "When I tasted the lamb, I was eight years old again." This means the taste...
++ brought back memories | Le recordó su niñez.
+c was completely new | Lo conocía de niño.
+o was only for children | No habla de comida infantil.
+> When I tasted the lamb, I was eight years old again.
+Q detail 5 | How does the writer get the plant now?
++ By post, once a year | Se la envía cada Navidad.
+c From a garden in Birmingham | Allí no puede crecer.
+o From the supermarket | No se menciona.
+> I can't grow it in Birmingham, but she sends me a small bag every Christmas.
+
+## shared-bike | The City on Two Wheels | Transport
+Three years ago, the traffic in Norwell was terrible. It took forty minutes to cross the centre by car. The bus was cheaper, but it was often late. So the city bought six hundred orange bikes, and anyone could use them for one pound an hour.
+
+In the first month, there were a lot of problems. People left bikes in the river, in trees and once on the roof of the police station! Many people thought the plan was a waste of money. The newspaper called it "The Orange Mistake".
+
+Then the city made two changes. It built more places to leave the bikes, and it gave a free hour to people who brought a bike back from a strange place. Teenagers started to look for lost bikes at weekends, like a game.
+
+Today about nine thousand people use the bikes every week. Crossing the centre is faster now, even for drivers, because there are fewer cars. The air is cleaner, too. There is still one problem: on sunny days there aren't enough bikes, and people have to wait.
+
+Last week the newspaper asked for more of them. The colour, they wrote, was not so bad after all.
+? How did people's opinion of the bikes change? (Puedes responder en español.) | At first they thought it was a mistake, but now many people use them and want more. | mistake/bad/waste/error/malo/mal/desperdicio ; more/use/like/más/usan/gustan/bueno/mejor
+Q detail 1 | What was wrong with the bus?
++ It didn't come on time | Llegaba tarde a menudo.
+c It was more expensive than the car | Era más barato.
+o It didn't go to the centre | No se dice.
+> The bus was cheaper, but it was often late.
+Q detail 2 | What did some people do in the first month?
++ They left bikes in silly places | En el río, en árboles y en un tejado.
+o They painted the bikes | No se menciona.
+e They stole all the bikes | El texto no dice eso.
+> People left bikes in the river, in trees and once on the roof of the police station!
+Q inference 3 | Why did teenagers look for lost bikes?
++ They got free time on a bike | La ciudad regalaba una hora.
+r They got one pound for each bike | Una libra es el precio por hora.
+o The police asked them to | La policía no les pide nada.
+> it gave a free hour to people who brought a bike back from a strange place
+Q detail 4 | Why do drivers cross the centre faster now?
++ Fewer people drive | Hay menos coches.
+o The streets are wider | No se habla de eso.
+r The buses are faster | El texto habla de menos coches.
+> Crossing the centre is faster now, even for drivers, because there are fewer cars.
+Q tone 5 | What does the newspaper think of the bikes now?
++ It likes them | Pide más bicicletas.
+c It still thinks they are a mistake | Eso pensaba al principio.
+o It wants a different colour | Dice que el color no está tan mal.
+> Last week the newspaper asked for more of them.
+
+## school-radio | Radio Room 12 | School
+Last year, our school had an empty classroom with a broken heater. Nobody wanted to use it. Then our English teacher, Miss Adeyemi, found an old microphone in a cupboard and had an idea. "Let's make a radio programme," she said.
+
+There were five of us in the beginning. I was too shy to speak, so I chose the music and pressed the buttons. Our first programme was seven minutes long, and three people listened to it. One of them was Miss Adeyemi's mother.
+
+We made a lot of mistakes. Once we forgot to turn off the microphone, and the whole school heard Callum talking about the headteacher's shoes. The headteacher heard it, too. The next day he came to Room 12 wearing bright red boots, and he asked for an interview! After that, everybody wanted to listen.
+
+Now we have a programme every Wednesday. We talk to cooks, cleaners and parents about their lives. People tell us surprising things. The woman who cleans our classroom was a famous dancer in Brazil.
+
+In May, Callum was ill, and there was nobody to read the news. I looked at the microphone for a long time. Then I turned it on and said, "Good morning."
+? How did the radio change the writer? (Puedes responder en español.) | At first the writer was too shy to speak, but in the end read the news on the radio. | shy/tímido/tímida/afraid/miedo/vergüenza ; speak/news/good morning/habló/hablar/noticias/micrófono
+Q detail 1 | Why was the classroom free?
++ It was cold | La calefacción estaba rota.
+o It was too small | No se dice.
+e It was dangerous | El texto solo habla del calefactor.
+> our school had an empty classroom with a broken heater
+Q detail 2 | What did the writer do at first?
++ Worked without speaking | Elegía música y apretaba botones.
+r Read the news | Eso lo hacía Callum.
+c Asked people questions | Era demasiado tímido para hablar.
+> I was too shy to speak, so I chose the music and pressed the buttons.
+Q inference 3 | What do we learn about the headteacher?
++ He has a sense of humour | Llegó con botas rojas y pidió una entrevista.
+c He was very angry | Respondió con una broma.
+o He was a bad teacher | No se dice nada de eso.
+> The next day he came to Room 12 wearing bright red boots, and he asked for an interview!
+Q detail 4 | What do they talk about in the programme now?
++ The lives of ordinary people | Cocineros, limpiadores y padres.
+r Only the headteacher's shoes | Fue un error, no el tema.
+o Famous singers | No se mencionan.
+> We talk to cooks, cleaners and parents about their lives.
+Q inference 5 | What happened at the end?
++ The writer spoke on the radio | Dijo «Good morning» al micrófono.
+c The programme stopped | El programa siguió.
+r Callum came back to read | Callum estaba enfermo.
+> Then I turned it on and said, "Good morning."
