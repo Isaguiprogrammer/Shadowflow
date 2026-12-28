@@ -1931,7 +1931,7 @@ html.light .ipa{color:var(--g)!important}
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 14</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 15</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -2056,7 +2056,7 @@ html.light .ipa{color:var(--g)!important}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 14</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 15</span></div>
  </div>
 </section>
 
@@ -3603,7 +3603,7 @@ function tkGoals(X){const Z=X.ss,V=Z.st.filter(x=>!x.skip),A=V.filter(x=>x.k==='
 /* corrección escrita debajo de tu frase (no interrumpe la voz) */
 async function spCoach(X,u){const pr=X.ex&&X.ex.m==='p',cr=(X.parts[X.pi]||{}).corr;if(!u||X.ks&&!pr||X.ty==='ctl'||X.ty==='exam'&&!pr||(X.cof||0)>1)return;const md=cr&&spCm()!=='end'?'now':spCm();if(md==='end'||!hasG())return;const ui=X.tr.indexOf(u),aq=((ui>0?X.tr.slice(0,ui):[]).filter(t=>t.r==='a').pop()||{}).t||'';await sleep(1300);const t=(u.t||'').trim();if(t.split(/\s+/).length<(cr?2:4))return;
   try{const j=await gemRequest(S.gmodel||'gemini-3.5-flash-lite',{systemInstruction:{parts:[{text:'You correct the spoken English of a Spanish-speaking student (level '+X.lv+'). The text is an automatic transcript of speech: ignore punctuation, capital letters, fillers, false starts and contractions. Mark real grammar and vocabulary mistakes'+(cr?', and expressions that are correct but that a native speaker would not say':'')+'. Reply with ONE JSON object only.'}]},contents:[{role:'user',parts:[{text:(cr&&aq?'The other person said: "'+aq.trim().slice(-500)+'"\n':'')+'The student said: "'+t.slice(0,1500)+'"\nReturn {"e":[{"s":"exact wrong words (max 10 words)","b":"correct version","w":"why, in Spanish, max 14 words","k":"one-word category in English, such as tense, article, preposition, order, agreement, vocabulary","imp":true if it makes the message hard to understand or is a serious basic mistake for this level}]} with at most 2 items, most important first, or {"e":[]} if it is correct.'+(cr&&aq?' Add "off":true ONLY if the answer clearly has nothing to do with what the other person said or asked, or makes no sense (asking to repeat, greeting or asking something back is fine), and then "how":"what the question was asking, in Spanish, max 18 words".':'')}]}],generationConfig:{maxOutputTokens:500,temperature:.1,responseMimeType:'application/json'}},20000,true);
-    const x=((((j.candidates||[])[0]||{}).content||{}).parts||[]).map(p=>p.text||'').join(''),o=JSON.parse((x.match(/\{[\s\S]*\}/)||['{}'])[0]);X.ck=X.ck||{};const E=fxClean(o.e,t).filter(f=>{const k=f.k||'x';X.ck[k]=(X.ck[k]||0)+1;return md==='now'||f.imp===true||X.ck[k]>=2}).slice(0,2).map(f=>({s:String(f.s),b:String(f.b),w:String(f.w||'')}));if(cr&&o.off===true)E.unshift({off:1,s:'',b:'',w:String(o.how||'')});if(E.length){u.fx=E;if(SP.x===X)spUi(X,1)}X.cof=0}catch(e){X.cof=(X.cof||0)+1;console.warn('coach',e&&e.message)}}
+    const x=((((j.candidates||[])[0]||{}).content||{}).parts||[]).map(p=>p.text||'').join(''),o=aiParse(x);X.ck=X.ck||{};const E=fxClean(o.e,t).filter(f=>{const k=f.k||'x';X.ck[k]=(X.ck[k]||0)+1;return md==='now'||f.imp===true||X.ck[k]>=2}).slice(0,2).map(f=>({s:String(f.s),b:String(f.b),w:String(f.w||'')}));if(cr&&o.off===true)E.unshift({off:1,s:'',b:'',w:String(o.how||'')});if(E.length){u.fx=E;if(SP.x===X)spUi(X,1)}X.cof=0}catch(e){X.cof=(X.cof||0)+1;console.warn('coach',e&&e.message)}}
 const spFx=(c,w)=>'<div class="sp-co">'+c.map(f=>f.off?'<p><small>⚠ Eso no responde la pregunta</small>'+esc(f.w||'Vuelve a leer la pregunta.')+'</p>':f.re?'<p><small>Lo repetiste</small><s>'+esc(f.s)+'</s> → <b>'+esc(f.b)+'</b></p>':'<p><small>'+(w?'Lo que escribí':'Lo que dije')+'</small><s>'+esc(f.s)+'</s></p><p><small>Corrección</small><b>'+esc(f.b)+'</b></p>'+(f.w&&!f.re?'<p><small>Explicación</small>'+esc(f.w)+'</p>':'')).join('<hr>')+'</div>';
 /* las demás conversaciones también tienen final */
 function spNote(X){if(X.pf)return pfNote(X);if((X.parts[X.pi]||{}).ty)return tyNote(X);if(X.ss)return tkNote(X);const P=X.parts[X.pi],n=X.ut+1,ex=(Date.now()-X.t0)/6e4,end0=P.max&&n>=P.max||P.min&&ex>=P.min,wait=!!(end0&&X.gl&&!P.exam&&pfEff(X)<X.gl.tg&&n<(P.max||99)+8&&ex<(P.min||99)+5),end=end0&&!wait;if(P.clos)return P.exam?tkD('Say exactly: "'+SP_END+'"'):tkD('Say goodbye in one short sentence. Ask nothing.');
@@ -4009,9 +4009,12 @@ function pfNote(X){const P=X.pf,n=(X.ut||0)+1,ex=(Date.now()-X.t0)/6e4;if(P.clos
 async function pfCheck(X,now){const P=X.pf;if(!P||!hasG()||(P.cf||0)>2||P.busy)return;P.busy=1;if(!now)await sleep(1500);const t=pfSaid(X).trim(),nw=pfStats(t).words;if(nw<8){P.busy=0;return}const k=Object.keys(P.need||PF_NEED[P.band]);
   try{const o=await pfJson('You check a spoken answer (automatic transcript) from a student of English. Be strict: repeated ideas, filler and text unrelated to the question do not count.','Question: "'+P.q+'"\nAnswer so far: """'+t.slice(0,6000)+'"""\nReturn {"rel":0-100 percentage of the words that are relevant to the question AND add new information,"off":true if the latest part is mostly unrelated or meaningless,"rep":true if it mostly repeats the same ideas,"has":{"r":number of different reasons,"e":number of examples,"cm":comparisons,"cq":consequences,"ct":opposing views considered,"z":conclusions}}',500,20000);
     if(o&&o.has&&o.rel!=null){P.ai=o;P.aiw=nw;P.cf=0;if(SP.x===X)pfCard(X,1)}}catch(e){P.cf=(P.cf||0)+1;console.warn('pf',e&&e.message)}P.busy=0}
-async function pfJson(sys,text,max,ms,wav){const parts=[];if(wav)parts.push({inlineData:{mimeType:'audio/wav',data:spB64(new Uint8Array(await wav.arrayBuffer()))}});parts.push({text});
+/* la IA a veces deja una coma de más o un salto de línea dentro de un texto: se arregla antes de leer */
+function aiParse(x){const m=(String(x).match(/\{[\s\S]*\}/)||['{}'])[0];try{return JSON.parse(m)}catch(e){let o='',q=0,b=0;for(const c of m){if(q){if(b)b=0;else if(c==='\\')b=1;else if(c==='"')q=0;o+=c==='\n'?'\\n':c==='\t'?' ':c==='\r'?'':c}else{if(c==='"')q=1;if(c==='}'||c===']')o=o.replace(/,\s*$/,'');o+=c}}return JSON.parse(o)}}
+async function pfJson(sys,text,max,ms,wav){for(let k=0;;k++)try{return await pfJson1(sys,text,max,ms,wav)}catch(e){if(k||!(e instanceof SyntaxError))throw e}}
+async function pfJson1(sys,text,max,ms,wav){const parts=[];if(wav)parts.push({inlineData:{mimeType:'audio/wav',data:spB64(new Uint8Array(await wav.arrayBuffer()))}});parts.push({text});
   const j=await gemRequest(S.gmodel||'gemini-3.5-flash-lite',{systemInstruction:{parts:[{text:sys+' Reply with ONE valid JSON object only.'}]},contents:[{role:'user',parts}],generationConfig:{maxOutputTokens:max,temperature:.1,responseMimeType:'application/json'}},ms,true);
-  const x=((((j.candidates||[])[0]||{}).content||{}).parts||[]).map(p=>p.text||'').join('');return JSON.parse((x.match(/\{[\s\S]*\}/)||['{}'])[0])}
+  const x=((((j.candidates||[])[0]||{}).content||{}).parts||[]).map(p=>p.text||'').join('');return aiParse(x)}
 /* contador en vivo */
 function pfCard(X,force){const e=$('sp-stp'),P=X.pf;if(!e||!P||SP.x!==X)return;const now=Date.now();if(!force&&now-(P.pt||0)<500)return;P.pt=now;const N=pfNow(X);if(N.eff>P.tg*.6&&N.st.words-(P.aiw||0)>=35&&now-(P.ct||0)>9000){P.ct=now;pfCheck(X,1)}const pct=Math.min(100,Math.round(N.eff/P.tg*100));
   const q=N.off?'Te saliste del tema: vuelve a la pregunta.':N.rep?'Estás repitiendo: di algo nuevo.':!N.st.words?'Empieza cuando quieras.':N.miss.length?'Te falta: '+N.miss.map(k=>PF_LB[k]+(N.need[k]>1?' ('+N.has[k]+' de '+N.need[k]+')':'')).join(', ')+'.':N.eff<P.tg?'Buen contenido. Sigue desarrollando hasta el tiempo.':'Tiempo y contenido cumplidos. Termina tu idea.';
@@ -5291,7 +5294,7 @@ function setLevel(l){
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const nwords=t=>(String(t).trim().match(/\S+/g)||[]).length;
 const mmss=s=>{s=Math.max(0,Math.floor(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
-function errText(e){return e&&e.message==='NOKEY'?'Agrega tu API Key de Google Gemini en ⚙.':(e&&e.message)||String(e)}
+function errText(e){if(e instanceof SyntaxError)return 'la IA respondió incompleto, vuelve a intentarlo';return e&&e.message==='NOKEY'?'Agrega tu API Key de Google Gemini en ⚙.':(e&&e.message)||String(e)}
 async function gemText(system,contents,o){
   o=o||{};
   if(!hasG())throw new Error('NOKEY');
@@ -11296,7 +11299,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta14';
+const LIBCV='beta15';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
