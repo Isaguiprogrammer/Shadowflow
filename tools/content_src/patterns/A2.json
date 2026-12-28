@@ -1,0 +1,111 @@
+{"lv":"A2",
+"pat":[
+{"id":"email-amigo","i":"✉️","t":"Email a un amigo","d":"Para responder a un amigo, contarle tus noticias y preguntarle por las suyas.","w":[50,90],
+"s":[
+["Saludo","Hi …,","Escribe el nombre de tu amigo y una coma."],
+["Reacciona a su mensaje","Thanks for your email. It was great to hear about …","Agradece y comenta algo que tu amigo te contó."],
+["Da tu noticia","I … last week. / I'm going to … this weekend.","Cuenta lo principal: qué pasó o qué vas a hacer."],
+["Añade detalles","It's really …, but … / There are … and …","Da dos o tres detalles: personas, horarios, cosas buenas o difíciles."],
+["Pregunta por él o ella","What about you? Do you …?","Haz una o dos preguntas para que te responda."],
+["Despedida","Write soon, …","Cierra con una fórmula corta y tu nombre."]],
+"l":[["Thanks for your email.","Gracias por tu email."],["Guess what!","¡Adivina qué!"],["By the way, …","Por cierto, …"],["What about you?","¿Y tú?"],["I have to go now.","Ya me tengo que ir."],["Write soon,","Escríbeme pronto,"]],
+"f":["Saludo y despedida informales, no de carta formal","Respondes a todo lo que tu amigo pregunta","Pasado simple para noticias y going to para planes","Al menos una pregunta bien formada con do o did"],
+"q":[
+["Your English friend Tom has a new job. In his email, he asks about your new English course. Write back to him. Tell him about your class and your plans with your classmates, and ask him about his job.","Responde a Tom: cuéntale de tu curso y tus compañeros, y pregúntale por su trabajo."],
+["Your friend Emma is back from her holiday in Wales. She wants to know what you are going to do this weekend. Write back to her. Tell her your plans and ask about her trip.","Responde a Emma: cuéntale tus planes para el fin de semana y pregúntale por su viaje."],
+["Your friend Jack passed his driving test last week. He asks about your new flat. Write back to him. Say congratulations and tell him when you moved, what the flat is like and who lives with you.","Responde a Jack: felicítalo y cuéntale cuándo te mudaste, cómo es el departamento y con quién vives."]],
+"m":"Hi Tom,\n\nThanks for your email. It was great to hear about your new job!\n\nI started my English course last week. My teacher is really friendly and there are twelve people in my class. We have lessons on Mondays and Wednesdays. The listening activities are difficult, but the speaking games are fun. On Friday, I'm going to have lunch with two of my classmates.\n\nWhat about you? Do you like your new office?\n\nWrite soon,\nLucía"},
+
+{"id":"viaje-dia","i":"📖","t":"Contar un día o viaje","d":"Para contar en orden algo que te pasó y cómo te sentiste.","w":[55,90],
+"s":[
+["Cuándo, dónde y con quién","Last …, I went to … / I was at … with …","Sitúa la historia: fecha, lugar y personas que estaban contigo."],
+["Cómo empezó","First, we …","Cuenta lo primero que hiciste, con verbos en pasado."],
+["Qué hiciste después","After that, we … and …","Añade una o dos acciones más en orden."],
+["Un problema o sorpresa","We were … when suddenly …","Cuenta algo inesperado, bueno o malo, y qué hiciste."],
+["Cómo terminó","In the end, … It was …","Di cómo acabó el día y cómo te sentiste."]],
+"l":[["First, …","Primero, …"],["After that, …","Después de eso, …"],["Then …","Luego …"],["Suddenly, …","De repente, …"],["Two hours later, …","Dos horas después, …"],["In the end, …","Al final, …"]],
+"f":["Verbos en pasado simple, regulares e irregulares","Los hechos siguen un orden claro","Conectores de tiempo como first, then, after that","Dices cómo te sentiste, no solo qué hiciste"],
+"q":[
+["Your English class has a blog. This month's topic is day trips. Write about a day trip you went on with family or friends. Say where you went, what you did and what surprised you.","Cuenta una excursión de un día: adónde fuiste, qué hiciste y qué te sorprendió."],
+["A student magazine wants true stories about a day when everything went wrong. Write about your day. Say where you were, what happened and how the day finished.","Cuenta un día en que todo salió mal: dónde estabas, qué pasó y cómo terminó."],
+["Your friend Olivia was ill and missed your birthday party. Write the story of the day for her. Say who came, what you did and what the best moment was.","Cuéntale a Olivia tu fiesta de cumpleaños: quién fue, qué hicieron y cuál fue el mejor momento."]],
+"m":"Last month, I went to a lake in the mountains with my cousins. It was a sunny Saturday and we were very excited.\n\nFirst, we took a bus early in the morning. After that, we walked around the lake and ate fish in a small restaurant.\n\nIn the afternoon, we were on a boat when suddenly it started to rain. We didn't have any umbrellas, so we got really wet!\n\nIn the end, we went home tired but happy. It was a fantastic day."},
+
+{"id":"lugar","i":"🏙","t":"Describir un lugar","d":"Para explicar cómo es un lugar, qué hay y por qué visitarlo.","w":[55,90],
+"s":[
+["Qué lugar es y dónde está","… is a … in … It is near … / It is … from …","Di el nombre, el tipo de lugar y dónde queda."],
+["Cómo es","It is … and very …, with …","Usa dos o tres adjetivos y un detalle que se vea."],
+["Qué hay y qué se puede hacer","There are lots of … and you can …","Nombra lugares y actividades, no solo una lista de cosas."],
+["Lo que más te gusta","My favourite part is … because …","Elige una sola cosa y explica por qué te gusta."],
+["Tu recomendación","You should … because …","Da un consejo: cuándo ir, qué llevar o qué probar."]],
+"l":[["next to","al lado de"],["not far from","no muy lejos de"],["There are lots of …","Hay muchos/muchas …"],["It is famous for …","Es famoso por …"],["for example","por ejemplo"],["You should visit …","Deberías visitar …"]],
+"f":["There is y there are bien usados","Adjetivos variados, no solo nice, big o beautiful","Preposiciones de lugar correctas: in, near, next to","Una recomendación con should y una razón"],
+"q":[
+["A travel website wants short texts about small towns. Describe a town in your country that you like. Say where it is, what people can do there and when they should visit.","Describe un pueblo de tu país: dónde está, qué se puede hacer y cuándo conviene ir."],
+["Your school is making a guide for new students from other countries. Describe a café or a park near the school. Say what it is like, what you can do there and why you like it.","Describe un café o parque cerca de tu escuela: cómo es, qué se puede hacer y por qué te gusta."],
+["A student from Ireland is going to stay with your family for two weeks. Describe your neighbourhood to him. Say what there is near your home and which places he should visit.","Describe tu barrio a un estudiante irlandés: qué hay cerca de tu casa y qué debería visitar."]],
+"m":"Villa de Leyva is a small town in Colombia. It is about four hours from Bogotá by bus.\n\nIt is quiet and very old, with white houses and stone streets. There are lots of cafés and museums, and you can go for long walks in the hills.\n\nMy favourite part is the Saturday market because the fruit is fresh and cheap.\n\nYou should visit the town in December because there is a festival of lights. Bring a jacket: the evenings are cold!"},
+
+{"id":"invitacion","i":"🎉","t":"Invitar a alguien","d":"Para invitar a una persona a un plan y darle todos los datos.","w":[50,85],
+"s":[
+["Saludo e invitación","Hi …, I'm having … / I have tickets for … Would you like to come?","Di qué vas a celebrar o hacer e invita directamente."],
+["Cuándo y dónde","It's on … at … in …","Escribe el día, la hora y el lugar exactos."],
+["Qué van a hacer","We're going to … and …","Cuenta dos o tres actividades para que le den ganas de ir."],
+["Qué llevar o cómo llegar","Can you bring …? / You can take the … to …","Pide algo o explica cómo llegar, de forma amable."],
+["Pide respuesta y despídete","Let me know by … I hope you can come!","Di hasta qué día puede responder y firma."]],
+"l":[["Would you like to come?","¿Te gustaría venir?"],["It starts at …","Empieza a las …"],["Let's meet at …","Nos vemos en … / a las …"],["Can you bring …?","¿Puedes traer …?"],["Let me know by Friday.","Avísame a más tardar el viernes."],["I hope you can come!","¡Espero que puedas venir!"]],
+"f":["Would you like to + verbo para invitar","Día, hora y lugar están claros","On con días y at con horas","Planes con going to o presente continuo"],
+"q":[
+["It is your birthday next week and you want to have a picnic in the park. Write an email to your English friend Sam. Invite him, say when and where it is, and ask him to bring something.","Invita a Sam a tu picnic de cumpleaños: cuándo, dónde y qué puede llevar."],
+["Your sister finished university last week and your family is having a dinner at home for her. Write a message to your English neighbour, Helen. Invite her, say what time it starts and what you are going to eat.","Invita a tu vecina Helen a la cena de tu hermana: a qué hora empieza y qué van a comer."],
+["You have two tickets for a concert on Friday night. Write a message to Ben, a classmate from Scotland. Invite him, tell him about the music and explain how to get there.","Invita a Ben a un concierto el viernes: qué música es y cómo llegar."]],
+"m":"Hi Sam,\n\nIt's my birthday next week and I'm having a picnic. Would you like to come?\n\nIt's on Saturday at one o'clock in Hill Park, next to the lake.\n\nWe're going to have lunch, play volleyball and listen to music. My brother is making a chocolate cake!\n\nCan you bring something to drink, please? You should also bring a jacket because it gets cold in the evening.\n\nLet me know by Thursday. I hope you can come!\n\nDani"},
+
+{"id":"pedir-info","i":"🔍","t":"Pedir información","d":"Para escribir a una escuela, hotel o centro y hacer preguntas con cortesía.","w":[50,85],
+"s":[
+["Saludo formal","Dear Sir or Madam, / Dear Mr …,","Usa el apellido si lo sabes; si no, Sir or Madam."],
+["Por qué escribes","I saw your … and I am interested in …","Di dónde viste la información y qué te interesa."],
+["Datos sobre ti","I am … and I would like to …","Da solo los datos útiles: quién eres, fechas, cuántas personas."],
+["Tus preguntas","Could you tell me …, please? What time …?","Haz dos o tres preguntas concretas, una por frase."],
+["Agradece y despídete","Thank you for your help. I look forward to your reply. Yours …,","Da las gracias. Yours sincerely si usaste el apellido; Yours faithfully si no."]],
+"l":[["I am interested in …","Me interesa …"],["I would like to …","Me gustaría …"],["Could you tell me …, please?","¿Me podría decir …, por favor?"],["How much does it cost?","¿Cuánto cuesta?"],["Is it possible to …?","¿Es posible …?"],["I look forward to your reply.","Espero su respuesta."]],
+"f":["Tono formal: sin hi, contracciones ni signos de exclamación","Orden correcto en las preguntas: What time does …?","Could y would like para pedir con cortesía","Preguntas por toda la información que pide la consigna"],
+"q":[
+["You want to study English in Brighton in July. You found a language school on the internet. Write an email to the school. Ask about the price, the timetable and where you can stay.","Escribe a una escuela de inglés: pregunta el precio, el horario y dónde puedes alojarte."],
+["You saw a poster for a Saturday cooking class at a community centre. Write an email to the organiser, Mr Patel. Ask how much it costs, how long it is and what you need to bring.","Escribe al señor Patel sobre la clase de cocina: precio, duración y qué hay que llevar."],
+["You are going to visit Edinburgh with your parents in October. Write an email to a small hotel. Ask about family rooms, breakfast and the best way to get there from the airport.","Escribe a un hotel de Edimburgo: habitaciones familiares, desayuno y cómo llegar desde el aeropuerto."]],
+"m":"Dear Sir or Madam,\n\nI saw your website and I am interested in your summer English courses.\n\nI am a student from Peru and I would like to study in Brighton for three weeks in July.\n\nCould you tell me the price of the course, please? What time do the lessons start and finish? Is it possible to stay with a family near the school?\n\nThank you for your help. I look forward to your reply.\n\nYours faithfully,\nDiego Ramos"},
+
+{"id":"comparar","i":"⚖️","t":"Comparar dos cosas","d":"Para decir en qué se parecen dos cosas y cuál prefieres.","w":[55,90],
+"s":[
+["Presenta las dos cosas","I want to compare … and …","Nombra las dos opciones y di por qué las conoces."],
+["En qué se parecen","Both … have … / Both are …","Escribe una cosa que las dos tienen en común."],
+["Primera diferencia","However, … is …er than …","Compara con un adjetivo: precio, tamaño, ruido o comodidad."],
+["Otra diferencia","On the other hand, … is better / more … than …","Muestra ahora una ventaja de la otra opción."],
+["Tu preferencia","I prefer … / I think … is better because …","Elige una y da una o dos razones personales."]],
+"l":[["Both … and …","Tanto … como …"],["However, …","Sin embargo, …"],["On the other hand, …","Por otro lado, …"],["… is cheaper than …","… es más barato que …"],["… is not as big as …","… no es tan grande como …"],["I prefer … because …","Prefiero … porque …"]],
+"f":["Comparativos correctos: cheaper, more expensive, better","Usas than, no that, después del comparativo","Comparas las dos cosas en los mismos aspectos","Terminas con una preferencia y una razón"],
+"q":[
+["Your school magazine has a question for its readers: is it better to live in a city or in a village? Compare the two and say which one you prefer.","Compara vivir en una ciudad y en un pueblo, y di qué prefieres."],
+["Your cousin from Canada is going to visit your country, but she only has three days. Compare two places that she can visit and say which one is better for her.","Compara dos lugares de tu país y dile a tu prima cuál es mejor para ella."],
+["Your English class is talking about food and money. Compare eating at home and eating in restaurants. Say which one you like more and why.","Compara comer en casa y comer en restaurantes, y di qué te gusta más y por qué."]],
+"m":"I want to compare life in a city and life in a village. I live in a big city, but my grandparents live in a small village.\n\nBoth places have friendly people and good schools.\n\nHowever, the city is noisier and more expensive than the village. The air is cleaner in the village too.\n\nOn the other hand, public transport is better in the city than in the village, and it is easier to find a job.\n\nI prefer the city because it is more exciting and I love concerts."}
+],
+"voc":[
+{"i":"✈️","es":"Viajes y vacaciones","en":"Travel and holidays",
+"v":[["go to","travel to"],["a trip for one day","a day trip"],["very old","ancient"],["very tired","exhausted"],["bags","luggage"],["see the city","go sightseeing"]],
+"c":[["go on holiday","ir de vacaciones"],["book a hotel","reservar un hotel"],["catch a train","tomar un tren"],["miss the bus","perder el autobús"],["stay with friends","quedarse en casa de amigos"],["take photos","tomar fotos"],["get lost","perderse"],["have a great time","pasarla muy bien"]],
+"k":[["Last summer, I went to …","para empezar a contar un viaje"],["The journey took …","para decir cuánto duró el camino"],["The best thing was …","para destacar lo mejor"],["Next year, I'm going to …","para hablar de un plan futuro"]]},
+{"i":"🏙","es":"Ciudades y lugares","en":"Towns and places",
+"v":[["nice","lovely"],["with a lot of people","crowded"],["with a lot of noise","noisy"],["very big","huge"],["not dangerous","safe"],["the centre","the city centre"]],
+"c":[["in the city centre","en el centro de la ciudad"],["near the river","cerca del río"],["public transport","transporte público"],["a pedestrian street","una calle peatonal"],["a street market","un mercado callejero"],["a beautiful view","una vista hermosa"],["a quiet area","una zona tranquila"],["five minutes on foot","a cinco minutos a pie"]],
+"k":[["It is a good place for …","para decir a quién o para qué le sirve"],["In the centre, there is …","para ubicar algo importante"],["It is famous for …","para decir por qué se conoce"],["You can get there by …","para explicar cómo llegar"]]},
+{"i":"🗓","es":"Planes y tiempo libre","en":"Plans and free time",
+"v":[["like a lot","enjoy"],["fun","exciting"],["see friends","meet friends"],["say yes","accept"],["ask to come","invite"],["not working or studying","free"]],
+"c":[["go out with friends","salir con amigos"],["have a party","hacer una fiesta"],["go for a walk","salir a caminar"],["stay at home","quedarse en casa"],["I'd love to!","¡Me encantaría!"],["I'm sorry, but I can't.","Lo siento, pero no puedo."],["Are you free on …?","¿Estás libre el …?"],["See you there!","¡Nos vemos allá!"]],
+"k":[["Would you like to …?","para invitar a alguien"],["Why don't we …?","para proponer un plan"],["I'm sorry, but I have to …","para rechazar y dar una razón"],["In my free time, I usually …","para hablar de tus hábitos"]]},
+{"i":"❤️","es":"Sentimientos y opiniones","en":"Feelings and opinions",
+"v":[["very happy","delighted"],["very good","fantastic"],["very bad","terrible"],["sad about a result","disappointed"],["afraid","frightened"],["not interesting","boring"]],
+"c":[["feel nervous","sentirse nervioso"],["be proud of","estar orgulloso de"],["be worried about","estar preocupado por"],["be tired of","estar cansado de"],["get angry","enojarse"],["laugh a lot","reírse mucho"],["change your mind","cambiar de opinión"],["be good at","ser bueno para"]],
+"k":[["I think that …","para dar tu opinión"],["I felt … because …","para explicar una emoción"],["For me, the most important thing is …","para decir qué valoras más"],["I don't agree because …","para mostrar desacuerdo con una razón"]]}
+]}

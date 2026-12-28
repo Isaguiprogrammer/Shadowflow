@@ -1,0 +1,121 @@
+{"lv":"B1",
+"pat":[
+{"id":"advice-email","i":"✉️","t":"Email informal con consejos","d":"Un amigo te cuenta un problema y te pide ayuda por escrito.",
+"w":[90,140],
+"s":[
+["Saludo y reacción","Hi …, Thanks for your email. I'm sorry to hear that … / It's great that …","Saluda por su nombre y reacciona a lo que te contó."],
+["Primer consejo","If I were you, I'd … because …","Da tu mejor consejo y explica por qué funciona."],
+["Segundo consejo","You could also … That way, you'll …","Agrega otra idea y di qué resultado tendrá."],
+["Tu experiencia","When I …, I … and it really helped.","Cuenta en pasado algo parecido que te ayudó."],
+["Cierre","Let me know how it goes. Take care, …","Anima a tu amigo, pide noticias y firma."]
+],
+"l":[["If I were you, I'd …","Yo en tu lugar, …"],["Why don't you …?","¿Por qué no …?"],["You should …","Deberías …"],["It might be a good idea to …","Podría ser buena idea …"],["That way, …","Así, …"],["Let me know how it goes.","Cuéntame cómo te va."]],
+"f":["Das al menos dos consejos con su razón","Usas should, could e If I were you","Tono amistoso, con contracciones y saludo informal","Respondes al problema concreto de tu amigo"],
+"q":[
+["Your friend Megan has just moved to a new city for work and she feels lonely. Write an email to give her some advice about meeting people.","Aconseja a una amiga que se mudó y se siente sola."],
+["Your cousin Leo has an important exam in three weeks, but he can't concentrate at home. Write an email and suggest what he can do.","Sugiere a tu primo cómo concentrarse y prepararse para su examen."],
+["Your friend Tom wants to get fit, but he hates gyms and doesn't have much money. Write an email with your advice.","Aconseja a un amigo que quiere ponerse en forma gastando poco."]
+],
+"m":"Hi Megan,\n\nThanks for your email. I'm sorry to hear that you feel lonely in Bristol. Moving to a new city is never easy!\n\nIf I were you, I'd join a club because it's the quickest way to meet people. You love singing, so why don't you look for a local choir?\n\nYou could also invite someone from work for a coffee. That way, you'll get to know your colleagues better, and they might introduce you to their friends.\n\nWhen I moved to Leeds, I didn't know anyone either. I started playing volleyball on Tuesdays and it really helped. After a month, I had a group of friends.\n\nDon't worry, things will get better soon. Let me know how it goes!\n\nTake care,\nSofia"},
+{"id":"story","i":"📖","t":"Historia corta en pasado","d":"Cuando te piden contar algo que pasó, real o inventado.",
+"w":[90,140],
+"s":[
+["La escena","It was … and I was …ing when …","Di cuándo, dónde y qué estabas haciendo."],
+["El problema","Suddenly, … I realised that …","Cuenta qué cambió o qué salió mal."],
+["La acción","First, I … Then I … because …","Narra en orden qué hiciste para resolverlo."],
+["El final","In the end, … I felt … because …","Explica cómo terminó todo y cómo te sentiste."]
+],
+"l":[["Suddenly, …","De repente, …"],["While I was …ing, …","Mientras yo estaba …ndo, …"],["As soon as …","En cuanto …"],["A few minutes later, …","Unos minutos después, …"],["Luckily, …","Por suerte, …"],["In the end, …","Al final, …"]],
+"f":["Combinas pasado simple y pasado continuo","Ordenas los hechos con conectores de tiempo","Hay un problema y un final claro","Cuentas emociones con adjetivos variados"],
+"q":[
+["Your college website wants short stories. Write a story that begins with this sentence: It was almost midnight and I was waiting for the last bus.","Escribe una historia que empiece con la frase dada."],
+["A travel blog is collecting true stories about journeys that went wrong. Write about a trip when you had a problem.","Cuenta un viaje en el que algo salió mal."],
+["Your English teacher has asked you to write a story with the title 'The Wrong Suitcase'.","Escribe una historia con el título «La maleta equivocada»."]
+],
+"m":"It was almost midnight and I was waiting for the last bus. It was raining, and I was listening to music when an old man sat down next to me.\n\nSuddenly, the bus arrived and he got on quickly. While I was looking for my money, the doors closed and the bus left! A few seconds later, I realised that he had left his wallet on the bench.\n\nFirst, I shouted, but the driver didn't hear me. Then I picked up the wallet and ran to the next stop because the bus was waiting at a red light. Luckily, I got there just in time.\n\nIn the end, the man thanked me and paid for my ticket. I was wet and tired, but I felt really happy because I had helped someone."},
+{"id":"opinion","i":"💭","t":"Texto de opinión simple","d":"Cuando te preguntan si estás de acuerdo con una idea y por qué.",
+"w":[90,140],
+"s":[
+["Tema y opinión","Nowadays, many people … In my opinion, …","Presenta el tema y di claramente qué piensas."],
+["Primera razón","Firstly, … For example, …","Da tu razón más fuerte con un ejemplo real."],
+["Segunda razón","Another reason is that … This means that …","Agrega otra razón y explica su consecuencia."],
+["La otra idea","On the other hand, some people think that … However, …","Menciona una opinión contraria y respóndela brevemente."],
+["Conclusión","To sum up, I believe that …","Repite tu opinión con otras palabras."]
+],
+"l":[["In my opinion, …","En mi opinión, …"],["Firstly, …","En primer lugar, …"],["For example, …","Por ejemplo, …"],["Another reason is that …","Otra razón es que …"],["However, …","Sin embargo, …"],["To sum up, …","En resumen, …"]],
+"f":["Tu opinión queda clara desde el inicio","Cada razón lleva un ejemplo o explicación","Usas however y because correctamente","La conclusión coincide con tu opinión inicial"],
+"q":[
+["Your school wants to ban mobile phones during lessons. Do you think this is a good idea? Write your opinion for the school website.","Opina si se deben prohibir los celulares en clase."],
+["A local newspaper asks its readers: Should public transport be free for everyone? Write your answer and give reasons.","Di si el transporte público debería ser gratis para todos."],
+["Your English teacher asks: Is it better to work from home or in an office? Write your opinion.","Explica si prefieres trabajar en casa o en una oficina."]
+],
+"m":"Nowadays, many people take their phones everywhere, even to school. In my opinion, banning phones during lessons is a good idea.\n\nFirstly, phones make it difficult to concentrate. For example, when my phone vibrates in class, I stop listening to the teacher because I want to read the message.\n\nAnother reason is that students talk more without their phones. This means that they work better in groups and get to know their classmates.\n\nOn the other hand, some people think that phones are useful for learning because you can look up new words quickly. However, most schools have computers or dictionaries that students can use.\n\nTo sum up, I believe that phones should stay in our bags during lessons. We can always use them at lunchtime!"},
+{"id":"review","i":"⭐","t":"Reseña de algo que probaste","d":"Para recomendar o no una película, un restaurante, una app o un lugar.",
+"w":[90,140],
+"s":[
+["Presentación","I recently … It's a … which …","Di qué es, dónde está o de qué trata."],
+["Lo mejor","The best thing about it is … I also liked …","Describe dos cosas buenas con adjetivos precisos."],
+["Lo peor","The only problem is that … It was a bit …","Señala un punto débil sin exagerar."],
+["Recomendación","I'd recommend it to anyone who … I'd give it … out of five.","Di para quién es ideal y ponle nota."]
+],
+"l":[["It's about …","Trata de …"],["The best thing about it is …","Lo mejor es …"],["What I didn't like was …","Lo que no me gustó fue …"],["Although …","Aunque …"],["It's worth …ing","Vale la pena …"],["I'd recommend it to …","Se lo recomendaría a …"]],
+"f":["Das datos básicos de lo que reseñas","Incluyes un punto positivo y uno negativo","Usas adjetivos más precisos que good o bad","Terminas con una recomendación y para quién"],
+"q":[
+["A food website wants reviews of small local restaurants. Write a review of a place where you have eaten recently.","Reseña un restaurante pequeño donde comiste hace poco."],
+["Your school magazine needs film and series reviews for the holidays. Write a review of something you have watched this month.","Reseña una película o serie que viste este mes."],
+["An online shop has asked you to review an app or a gadget that you use every week. Write your review.","Reseña una app o un aparato que usas cada semana."]
+],
+"m":"I recently had dinner at Casa Lola, a small Mexican restaurant near the train station. It's a family business which opened last year.\n\nThe best thing about it is the food. I ordered the chicken tacos, and they were delicious and really fresh. I also liked the atmosphere because the walls are covered with colourful paintings, and the waiters are very friendly.\n\nThe only problem is that the place is tiny. Although we had booked a table, we waited for twenty minutes, and it was a bit noisy.\n\nI'd recommend it to anyone who enjoys spicy food and doesn't want to spend too much. It's worth booking early, especially at weekends. I'd give it four out of five."},
+{"id":"complaint","i":"📣","t":"Queja simple por escrito","d":"Cuando compraste algo o pagaste un servicio y no salió bien.",
+"w":[90,140],
+"s":[
+["Saludo y motivo","Dear Sir or Madam, I am writing to complain about …","Saluda con formalidad y di de qué te quejas."],
+["Qué pasó","On …, I … Unfortunately, …","Explica los hechos con fecha, lugar y datos."],
+["Más detalles","In addition, … When I …, … told me that …","Agrega otro problema o la respuesta que recibiste."],
+["Qué quieres","I would like … Could you please …?","Pide una solución concreta con cortesía."],
+["Cierre formal","I look forward to hearing from you. Yours faithfully, …","Cierra con una fórmula formal y tu nombre completo."]
+],
+"l":[["I am writing to complain about …","Escribo para quejarme de …"],["Unfortunately, …","Lamentablemente, …"],["In addition, …","Además, …"],["I was disappointed because …","Me sentí decepcionado/a porque …"],["I would like a refund.","Quisiera un reembolso."],["I look forward to hearing from you.","Quedo a la espera de su respuesta."]],
+"f":["Explicas el problema con fechas y datos","Pides una solución concreta y realista","Tono formal y cortés, sin contracciones","Saludo y despedida formales que combinan"],
+"q":[
+["You bought a pair of headphones online, but they stopped working after a few days. Write an email to the shop to complain and ask for a solution.","Quéjate a la tienda por unos audífonos que fallaron."],
+["You stayed at a hotel last weekend, but the room was not like the photos on the website. Write an email to the hotel manager.","Escribe al hotel porque la habitación no era como en las fotos."],
+["You paid for an online English course, but two of the classes were cancelled. Write an email to the language school.","Reclama a la escuela por dos clases canceladas que pagaste."]
+],
+"m":"Dear Sir or Madam,\n\nI am writing to complain about some headphones which I bought from your website.\n\nOn 3 May, I ordered a pair of black wireless headphones for £45. Unfortunately, they stopped working properly after only four days. I have charged them several times, but there is no sound on the left side.\n\nIn addition, your customer service was disappointing. When I called on Monday, the assistant told me that I had to wait two weeks for an answer.\n\nI would like a full refund or a new pair of headphones. Could you please tell me how to return the old ones? I have attached a photo of my receipt.\n\nI look forward to hearing from you.\n\nYours faithfully,\nDaniel Rojas"},
+{"id":"article","i":"📰","t":"Artículo corto para una revista","d":"Para una revista o web que pide textos interesantes de sus lectores.",
+"w":[90,140],
+"s":[
+["Título y gancho","Have you ever …? If …, you'll …","Pon un título breve y hazle una pregunta al lector."],
+["Tu tema","For me, … I've … since …","Presenta tu elección y di desde cuándo la conoces."],
+["Por qué importa","What I love most is … It makes me feel …","Explica con detalles por qué es especial."],
+["Un ejemplo","Last …, I … It was …","Cuenta en pasado un momento breve y concreto."],
+["Invitación final","So, why not …? You might …","Termina hablando al lector y dejándole una idea."]
+],
+"l":[["Have you ever …?","¿Alguna vez has …?"],["Imagine …","Imagina …"],["What I love most is …","Lo que más me gusta es …"],["Not only that, but …","No solo eso, sino que …"],["That's why …","Por eso …"],["So, why not …?","Entonces, ¿por qué no …?"]],
+"f":["El título y el inicio atraen al lector","Hablas directamente al lector con preguntas","Combinas presente perfecto y pasado simple","Das detalles personales, no ideas generales"],
+"q":[
+["An international student magazine is looking for articles called 'A Hobby That Changed My Life'. Write an article about your hobby and why it is important to you.","Escribe un artículo sobre un pasatiempo que te cambió la vida."],
+["A travel website wants articles about places that tourists don't usually visit. Write an article about a special place in your area.","Presenta un lugar especial de tu zona que pocos turistas conocen."],
+["Your company's online magazine wants articles about people who inspire us. Write an article about someone you admire.","Escribe sobre una persona que admiras y por qué te inspira."]
+],
+"m":"A Hobby That Changed My Life\n\nHave you ever felt bored on a Sunday afternoon? If you have, you'll understand why I started baking bread.\n\nFor me, baking is much more than cooking. I've been making my own bread since 2022, and I've learned to be patient because you can't hurry good bread!\n\nWhat I love most is the smell in the kitchen. It makes me feel calm, even after a stressful week. That's why I never check my phone while I'm baking.\n\nLast winter, I took a warm loaf to my neighbour, who lives alone. We talked for two hours, and now we have breakfast together every Saturday.\n\nSo, why not try it this weekend? You might make a new friend too."}
+],
+"voc":[
+{"i":"✈️","es":"Viajes y transporte","en":"Travel and transport",
+"v":[["trip (from A to B)","journey"],["very big","huge"],["old (building)","historic"],["full of people","crowded"],["get to (a place)","arrive at"],["nice (view)","spectacular"]],
+"c":[["go sightseeing","hacer turismo"],["book a room in advance","reservar una habitación con anticipación"],["miss a flight","perder un vuelo"],["go on a day trip","hacer una excursión de un día"],["get lost","perderse"],["try the local food","probar la comida local"],["travel on a budget","viajar con poco dinero"],["be delayed","tener retraso"]],
+"k":[["The place I enjoyed most was …","Para destacar tu lugar favorito"],["If you ever go to …, you should …","Para recomendar algo a un viajero"],["The journey took …, but …","Para contar cuánto duró el viaje"],["It's a great place for people who …","Para decir a quién le gustaría"]]},
+{"i":"💻","es":"Tecnología y redes sociales","en":"Technology and social media",
+"v":[["internet page","website"],["put (a photo)","post"],["look for (information)","search for"],["bad (for you)","harmful"],["easy to use","user-friendly"],["fast (internet)","high-speed"]],
+"c":[["spend time online","pasar tiempo en internet"],["keep in touch with friends","mantener el contacto con amigos"],["share personal information","compartir información personal"],["have a good connection","tener buena conexión"],["turn off notifications","desactivar las notificaciones"],["run out of battery","quedarse sin batería"],["be addicted to your phone","ser adicto al celular"],["take a break from screens","descansar de las pantallas"]],
+"k":[["Thanks to technology, we can …","Para presentar una ventaja"],["The problem with social media is that …","Para presentar una desventaja"],["I couldn't live without … because …","Para hablar de algo que usas mucho"],["When I was younger, people used to …","Para comparar el pasado con hoy"]]},
+{"i":"⚽","es":"Salud y vida sana","en":"Health and healthy living",
+"v":[["very tired","exhausted"],["do sport","exercise regularly"],["sick","ill"],["worried and tired","stressed"],["get better","recover"],["good (food)","healthy"]],
+"c":[["keep fit","mantenerse en forma"],["have a balanced diet","llevar una dieta equilibrada"],["get enough sleep","dormir lo suficiente"],["cut down on sugar","reducir el azúcar"],["give up smoking","dejar de fumar"],["go for a run","salir a correr"],["feel under pressure","sentirse bajo presión"],["catch a cold","resfriarse"]],
+"k":[["One way to stay healthy is to …","Para dar un consejo de salud"],["If you don't …, you'll …","Para advertir de una consecuencia"],["I've felt much better since I …","Para contar un cambio que te ayudó"],["Even if you're busy, you can …","Para responder a una excusa común"]]},
+{"i":"💼","es":"Trabajo y estudios","en":"Work and studies",
+"v":[["job (for life)","career"],["get (new skills)","develop"],["boss","manager"],["hard (task)","challenging"],["get (good marks)","achieve"],["people at work","colleagues"]],
+"c":[["apply for a job","solicitar un empleo"],["have a job interview","tener una entrevista de trabajo"],["earn a good salary","ganar un buen sueldo"],["work long hours","trabajar muchas horas"],["meet a deadline","cumplir con una fecha límite"],["pass an exam","aprobar un examen"],["take a course","hacer un curso"],["gain experience","adquirir experiencia"]],
+"k":[["I'm interested in … because …","Para explicar qué te interesa"],["I've been a … for …","Para decir cuánto tiempo llevas en algo"],["What I find difficult is …","Para hablar de una dificultad"],["In the future, I'd like to …","Para contar tus planes o metas"]]}
+]}
