@@ -1983,7 +1983,7 @@ body.cine .nvtop{display:none}
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 21</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 22</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
@@ -2107,7 +2107,7 @@ body.cine .nvtop{display:none}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 21</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 22</span></div>
  </div>
 </section>
 
@@ -5230,7 +5230,7 @@ function wrSync(){
   $('w-path').classList.toggle('hide',v!=='path');$('w-pbar').innerHTML=v==='task'&&S.wr.path?wpBar():'';
   if(v==='path'&&!$('w-path').innerHTML)wpRender();
 }
-function wrView(v){
+function wrView(v){setTimeout(()=>{try{wrLvFix()}catch(e){}},0);
   S.wrv=v;
   if(v==='free'&&S.wr.path){Object.assign(S.wr,{task:'',points:[],useful:[],sample:'',sampleP:[],text:'',analysis:null,view:false,checked:'',note:'',path:null});renderWr()}
   if(v==='path'){$('w-path').innerHTML='';PA.id=null}if(v==='esq'){$('w-esq').innerHTML='';WE.v='home';WE.more=0;SP.tx=null}
@@ -5363,7 +5363,7 @@ function syncLevels(){['w-level','r-level','l-level','p-level','h-level'].forEac
 function setLevel(l){
   if(['A1','A2','B1','B2','C1','C2'].includes(l)&&TL()==='en'&&SP.d&&!NV.lk&&!lvIs(l,tyCy())){const s=spS(),b=GL_B[l][0],id=(s.cyb||{})[b]||pfCy()[GL_B[l][1]].id;s.tcy=s.cy0=id;s.lv=l;delete s.xs;SP.xs=null;SP.pfs=null;setTimeout(()=>{if(NV.v==='speak'&&SP.v==='home')renderSpeak()},0)}
   if(!['A1','A2','B1','B2','C1','C2'].includes(l))return;
-  S.level=l;S.wr.level=l;S.rd.level=l;save();syncLevels();
+  S.level=l;S.wr.level=l;S.rd.level=l;save();syncLevels();try{wrLvFix()}catch(e){}
   if(typeof wrCount==='function')wrCount();
   buildChunks();
   if(cur&&mode!=='read'&&chunks.length)setMode(mode);
@@ -10755,7 +10755,9 @@ function alPractice(){if(!exFile){toast('Primero sube o elige un audio');return}
 
 
 function rdPanel(w){const ai=$('rd-ai'),own=$('r-own');const showAi=w==='ai'&&ai.classList.contains('hide'),showOwn=w==='own'&&own.classList.contains('hide');ai.classList.toggle('hide',!showAi);own.classList.toggle('hide',!showOwn);$('rd-aib').classList.toggle('on',showAi);$('rd-ownb').classList.toggle('on',showOwn);document.querySelectorAll('.rd-lv').forEach(e=>e.textContent=S.level)}
-setInterval(()=>{document.querySelectorAll('.rd-lv').forEach(e=>{if(e.textContent!==S.level)e.textContent=S.level})},1500);
+setInterval(()=>{document.querySelectorAll('.rd-lv').forEach(e=>{if(e.textContent!==S.level)e.textContent=S.level});wrLvFix()},1500);
+/* el largo recomendado sale siempre del nivel que se muestra (antes podía quedarse el de una tarea anterior) */
+function wrLvFix(){const e=$('w-level');if(!e||S.wr.path||(e.value===S.level&&S.wr.level===S.level&&wrLvFix.l===S.level))return;wrLvFix.l=S.wr.level=e.value=S.level;wrLenOpts();wrCount();renderWrGuide();save()}
 
 /* ===================== v36: idiomas, intro con pose, rapidez y “qué se puede tocar” ===================== */
 const TLS={
@@ -11379,7 +11381,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta21';
+const LIBCV='beta22';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -14493,7 +14495,7 @@ function nvMark(){const p=nvPlace();if(!NV.cur){NV.cur=p;return nvBar()}if(!nvEq
 show=wrap(show,v=>{NV.v=v==='files'?'listening':v==='study'&&!cur?'search':v});rdView=wrap(rdView);wrView=wrap(wrView);lsView=wrap(lsView);setVtab=wrap(setVtab);pTab=wrap(pTab);spTab=wrap(spTab);const _s=show;show=function(v,...a){return _s.call(this,grpTo(v),...a)}}
 /* la pantalla ya trae su propia salida (volver, salir, cerrar): se usa esa */
 function nvOwn(){const s=$('v-'+(window._sec||'home'));if(!s)return null;const ok=b=>b.checkVisibility?b.checkVisibility():b.offsetParent;for(const b of s.querySelectorAll('button')){if(b.closest('.row.seg,#drawer,.sp-tr')||b.disabled||!ok(b))continue;const t=b.textContent.trim(),l=(b.getAttribute('aria-label')||'')+' '+(b.title||'');if(/^←/.test(t)&&t.length<26&&!/Parte|Fragmento/.test(t)||/^(Volver|Salir|Terminar y ver)/.test(l.trim())&&/^(←|✕|◀)?$/.test(t.slice(0,1))||/^🎯 Volver a/.test(t)||t==='Salir'&&!b.closest('.sp-bt'))return b}return null}
-function nvBar(){const e=$('nvbk');if(!e)return;const own=nvOwn(),home=NV.v==='home',arrow=own&&/^(←|🎯)/.test(own.textContent.trim());if(own&&/^←/.test(own.textContent.trim())&&own.parentNode.matches('.al-head'))own.classList.add('nv-own');e.classList.toggle('hide',home||!!arrow);
+function nvBar(){const e=$('nvbk');if(!e)return;const own=nvOwn(),home=NV.v==='home'||NV.v==='menu',arrow=own&&/^(←|🎯)/.test(own.textContent.trim());if(own&&/^←/.test(own.textContent.trim())&&own.parentNode.matches('.al-head'))own.classList.add('nv-own');e.classList.toggle('hide',home||!!arrow);
   const p=NV.st[NV.st.length-1],t=own?'Salir':nvName(p||nvUp()),b=e.firstElementChild,x=own?'Salir':'Volver a '+t;if(b.title!==x){b.title=x;b.setAttribute('aria-label',x)}nvGuard()}
 function nvBack(){const pop=$('pop');if(pop&&!pop.classList.contains('hide')){closePop();return}const ov=$('tlpk');if(ov&&ov.classList.contains('on')){tlPickClose();return}const own=nvOwn();if(own){own.click();setTimeout(nvBar,60);return}
   const p=NV.st.pop()||nvUp();NV.go=1;try{if(p.v==='menu')show(p.s);else{if(p.v==='reading')S.rdview=p.s||'main';if(p.v==='search')S.lsview=p.s;if(p.v==='writing'&&!(S.wr.path&&p.s==='free'))S.wrv=p.s;if(p.v==='progress')window._ptab=p.s;if(p.v==='speak'){SP.v='home';spS().tab=p.s}if(NV.v!==p.v||p.v==='speak'||p.v==='progress')show(p.v);if(p.v==='reading')rdView(p.s||'main');if(p.v==='search')lsView(p.s||'search');if(p.v==='writing')wrView(S.wrv||'free');if(p.v==='vocab'&&p.s)setVtab(p.s)}}catch(e){console.warn('atrás',e)}finally{NV.go=0}
