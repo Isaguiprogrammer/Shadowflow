@@ -1931,7 +1931,7 @@ html.light .ipa{color:var(--g)!important}
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 15</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 16</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="study" title="YouTube, tus audios/videos, examen e historial"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="2"/><rect x="16.5" y="14" width="4.5" height="7" rx="2"/></svg></span><span class="nvl">Listening</span></button>
@@ -2056,7 +2056,7 @@ html.light .ipa{color:var(--g)!important}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 15</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 16</span></div>
  </div>
 </section>
 
@@ -4010,7 +4010,7 @@ async function pfCheck(X,now){const P=X.pf;if(!P||!hasG()||(P.cf||0)>2||P.busy)r
   try{const o=await pfJson('You check a spoken answer (automatic transcript) from a student of English. Be strict: repeated ideas, filler and text unrelated to the question do not count.','Question: "'+P.q+'"\nAnswer so far: """'+t.slice(0,6000)+'"""\nReturn {"rel":0-100 percentage of the words that are relevant to the question AND add new information,"off":true if the latest part is mostly unrelated or meaningless,"rep":true if it mostly repeats the same ideas,"has":{"r":number of different reasons,"e":number of examples,"cm":comparisons,"cq":consequences,"ct":opposing views considered,"z":conclusions}}',500,20000);
     if(o&&o.has&&o.rel!=null){P.ai=o;P.aiw=nw;P.cf=0;if(SP.x===X)pfCard(X,1)}}catch(e){P.cf=(P.cf||0)+1;console.warn('pf',e&&e.message)}P.busy=0}
 /* la IA a veces deja una coma de más o un salto de línea dentro de un texto: se arregla antes de leer */
-function aiParse(x){const m=(String(x).match(/\{[\s\S]*\}/)||['{}'])[0];try{return JSON.parse(m)}catch(e){let o='',q=0,b=0;for(const c of m){if(q){if(b)b=0;else if(c==='\\')b=1;else if(c==='"')q=0;o+=c==='\n'?'\\n':c==='\t'?' ':c==='\r'?'':c}else{if(c==='"')q=1;if(c==='}'||c===']')o=o.replace(/,\s*$/,'');o+=c}}return JSON.parse(o)}}
+function aiParse(x){const m=(String(x).match(/\{[\s\S]*\}/)||[])[0];if(!m)throw new SyntaxError('sin respuesta');try{return JSON.parse(m)}catch(e){let o='',q=0,b=0;for(const c of m){if(q){if(b)b=0;else if(c==='\\')b=1;else if(c==='"')q=0;o+=c==='\n'?'\\n':c==='\t'?' ':c==='\r'?'':c}else{if(c==='"')q=1;if(c==='}'||c===']')o=o.replace(/,\s*$/,'');o+=c}}return JSON.parse(o)}}
 async function pfJson(sys,text,max,ms,wav){for(let k=0;;k++)try{return await pfJson1(sys,text,max,ms,wav)}catch(e){if(k||!(e instanceof SyntaxError))throw e}}
 async function pfJson1(sys,text,max,ms,wav){const parts=[];if(wav)parts.push({inlineData:{mimeType:'audio/wav',data:spB64(new Uint8Array(await wav.arrayBuffer()))}});parts.push({text});
   const j=await gemRequest(S.gmodel||'gemini-3.5-flash-lite',{systemInstruction:{parts:[{text:sys+' Reply with ONE valid JSON object only.'}]},contents:[{role:'user',parts}],generationConfig:{maxOutputTokens:max,temperature:.1,responseMimeType:'application/json'}},ms,true);
@@ -11299,7 +11299,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta15';
+const LIBCV='beta16';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
