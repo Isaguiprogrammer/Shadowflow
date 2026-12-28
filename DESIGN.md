@@ -2,14 +2,16 @@
 
 Una voz habla y otra la repite un instante después: eso es hacer *shadowing*. La onda y su sombra son el único motivo gráfico (entrada y progreso de Inicio).
 
-- **Color:** pizarra azul muy oscura (`--bg`, `--p`, `--p2`, `--p3`) y un solo acento, azul apagado (`--a`; `--a2` al pasar, `--a3` borde, `--a4` canto y sombra). Verde y rojo solo significan bien o mal. Sin morados, neón ni degradados.
+- **Color:** pizarra azul muy oscura (`--bg`, `--p`, `--p2`, `--p3`) y un solo acento, azul apagado de fábrica (`--a`; `--a2` al pasar, `--a3` borde, `--a4` canto y sombra). Verde y rojo solo significan bien o mal. Sin morados, neón ni degradados.
+- **Paletas:** 8 colores (`html[data-c]`), cada uno en oscuro y claro. Se generan con `python3 tools/palettes.py index.html`, que también comprueba el contraste. Nunca escribir un color de acento a mano: usar `--a`, o `color-mix` con `--a`. `--d1…--d4` son las superficies siempre oscuras.
+- **Nombres:** antes de crear una clase corta, buscar si ya existe; `.now` es la palabra que suena.
 - **Amarillo (`--hl`):** solo para la palabra que está sonando en los subtítulos, y las estrellas ganadas. En ningún otro sitio.
 - **Azul sólido** = la acción principal de la pantalla (`button.on`, `.og-cta`). Una por bloque.
 - **Seleccionado** = `--sel` de fondo, `--at` de letra y borde. Nunca azul sólido.
 - **Se toca = borde (`--tap`) + relleno (`--btn`) + canto inferior.** Sin borde = solo información.
 - **Letra:** títulos en Instrument Sans (`--fd`), lectura en Inter (`--f`; trae los símbolos fonéticos). Las dos van en `lib/fonts` y las pilas siempre empiezan por `SF Icons`. Descripciones a 14 px como mínimo.
 - **Ancho completo:** `main` no tiene ancho máximo; el margen es `--pad`. El texto corrido se limita a 78 caracteres.
-- **Inicio:** una acción (`.now`), el progreso de 14 días (`.vz`: la sombra es la meta, la barra son los minutos) y dos listas agrupadas (`.gl`). No añadir tarjetas sueltas.
+- **Inicio:** una acción (`.hoy`), el progreso de 14 días (`.vz`: la sombra es la meta, la barra son los minutos) y dos listas agrupadas (`.gl`). No añadir tarjetas sueltas.
 - **Entrada:** script al principio de `<body>`. Máximo 1,5 s, una vez al día (`sf_intro_day`), se salta con toque o tecla, se apaga en Ajustes (`sf_intro`) y no sale con movimiento reducido. `?intro=1` la fuerza.
 - **Esperas:** `skl(renglones, título)`. Nunca «Cargando…».
 - **Movimiento:** `--ease`, 140–300 ms; todo respeta `prefers-reduced-motion`.
