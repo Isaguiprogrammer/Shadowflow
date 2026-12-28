@@ -4,8 +4,8 @@
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color":"#111413",
- "theme_color":"#111413",
+ "background_color":"#10161e",
+ "theme_color":"#10161e",
  "lang": "es",
  "description": "Shadowing, Listening, Reading y Writing en inglés",
  "icons": [

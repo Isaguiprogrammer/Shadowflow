@@ -1,14 +1,20 @@
-# ShadowFlow: sistema visual «Subtítulo»
+# ShadowFlow: sistema visual «La voz y su sombra»
 
-La app gira en torno a subtítulos que se iluminan mientras alguien habla. De ahí sale todo.
+Una voz habla y otra la repite un instante después: eso es hacer *shadowing*. La onda y su sombra son el único motivo gráfico (entrada y progreso de Inicio).
 
-- **Color:** tinta (`--bg`, `--p`, `--p2`, `--p3`) y un solo acento, amarillo subtítulo (`--a`). Verde y rojo solo significan bien o mal. Sin degradados de color ni brillos.
-- **Amarillo sólido** = la acción principal de la pantalla (`button.on`, `.og-cta`). Una por bloque.
-- **Seleccionado** = texto resaltado (`--sel` de fondo, `--at` de letra). Nunca amarillo sólido.
-- **Se toca = borde ámbar (`--tap`) + relleno (`--btn`) + canto inferior.** Sin borde = solo información. Nada pulsable puede parecer texto suelto.
-- **Listas** (`.ue-list`, `.hm-tile`, `.ls-card`, `.rp-card`): botones con borde y flecha a la derecha.
-- **Retroceder:** `#nvbk` arriba a la izquierda en todas las pantallas salvo Inicio. Si la pantalla trae su propia salida (`.cl-head`), se usa esa. El «atrás» del celular hace lo mismo (`nvBack`).
-- **Letra:** Atkinson Hyperlegible Next con cero sin barra (`tools/icons/plain_zero.py`). `--f` siempre empieza por `SF Icons`.
-- **Íconos:** Phosphor. Los emojis del código se dibujan como íconos con `lib/fonts/sf-icons.woff2`. Para uno nuevo, añade una línea a `tools/icons/map.txt`, ejecuta `build_font.py <assets de @phosphor-icons/core>` y copia el `unicode-range` que imprime al `@font-face` de `index.html`.
-- **Títulos:** sin ícono delante, sin mayúsculas forzadas.
+- **Color:** pizarra azul muy oscura (`--bg`, `--p`, `--p2`, `--p3`) y un solo acento, azul apagado (`--a`; `--a2` al pasar, `--a3` borde, `--a4` canto y sombra). Verde y rojo solo significan bien o mal. Sin morados, neón ni degradados.
+- **Amarillo (`--hl`):** solo para la palabra que está sonando en los subtítulos, y las estrellas ganadas. En ningún otro sitio.
+- **Azul sólido** = la acción principal de la pantalla (`button.on`, `.og-cta`). Una por bloque.
+- **Seleccionado** = `--sel` de fondo, `--at` de letra y borde. Nunca azul sólido.
+- **Se toca = borde (`--tap`) + relleno (`--btn`) + canto inferior.** Sin borde = solo información.
+- **Letra:** títulos en Instrument Sans (`--fd`), lectura en Inter (`--f`; trae los símbolos fonéticos). Las dos van en `lib/fonts` y las pilas siempre empiezan por `SF Icons`. Descripciones a 14 px como mínimo.
+- **Ancho completo:** `main` no tiene ancho máximo; el margen es `--pad`. El texto corrido se limita a 78 caracteres.
+- **Inicio:** una acción (`.now`), el progreso de 14 días (`.vz`: la sombra es la meta, la barra son los minutos) y dos listas agrupadas (`.gl`). No añadir tarjetas sueltas.
+- **Entrada:** script al principio de `<body>`. Máximo 1,5 s, una vez al día (`sf_intro_day`), se salta con toque o tecla, se apaga en Ajustes (`sf_intro`) y no sale con movimiento reducido. `?intro=1` la fuerza.
+- **Esperas:** `skl(renglones, título)`. Nunca «Cargando…».
+- **Movimiento:** `--ease`, 140–300 ms; todo respeta `prefers-reduced-motion`.
+- **Resultados de Habla:** `spTop` = nota, una mejora, siguiente paso. El resto va plegado.
+- **Un solo nivel en Habla:** `setCy(id)` es la única forma de cambiarlo; la banda y el nivel de la cabecera salen de ahí. Nota para aprobar: `OK_N` (70).
+- **Retroceder:** `#nvbk` arriba a la izquierda salvo en Inicio; el «atrás» del celular hace lo mismo (`nvBack`) y la lista vuelve a su sitio (`PLC`).
+- **Íconos:** Phosphor. Los emojis del código se dibujan como íconos con `lib/fonts/sf-icons.woff2`. Para uno nuevo, añade una línea a `tools/icons/map.txt`, ejecuta `build_font.py <assets de @phosphor-icons/core>` y copia el `unicode-range` al `@font-face` de `index.html`.
 - **Pizarra** (`#learn.lwon`): siempre oscura, también con el tema claro.
