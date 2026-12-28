@@ -33,7 +33,7 @@ Give it concrete details, a clear thread, at least three pronouns or phrases tha
 Return {"title":"","topic":"one word","paragraphs":["",""]}
 ```
 
-El código cuenta las palabras. Si queda fuera del rango, dice al modelo cuántas palabras tiene cada párrafo y cuántas debe tener, y pide reescribirlo (cuatro veces como máximo). Se queda siempre con la versión más cercana. Si aun así no entra, falla con un mensaje.
+El código cuenta las palabras. Si falta texto, pide párrafos nuevos y los inserta: reescribir entero no servía, porque el modelo volvía a quedarse corto. Si sobra, pide recortar. Son cuatro intentos como máximo. Si las preguntas fallan después, el texto se conserva para el siguiente intento.
 
 ## Paso 2: preguntas
 

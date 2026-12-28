@@ -1974,7 +1974,7 @@ body.cine .nvtop,body.sprun #subnav,main:has(#learn.lwon) #subnav{display:none}
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 19</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 20</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
@@ -2097,7 +2097,7 @@ body.cine .nvtop,body.sprun #subnav,main:has(#learn.lwon) #subnav{display:none}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 19</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 20</span></div>
  </div>
 </section>
 
@@ -11358,7 +11358,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta19';
+const LIBCV='beta20';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -14603,19 +14603,23 @@ function rmCheckQ(q,t){const g=RM_GEN[t.lv];if(!q||!q.q||!RM_SK[q.skill]||!Array
   const ev=rmQt(q.evidence),i=t.p.findIndex(p=>p.includes(ev));if(!ev||ev.split(' ').length<3||i<0)return null;return{skill:q.skill,p:+q.paragraph?i+1:0,q:rmQt(q.q),ev,o:O.map(o=>o.ok?{t:o.t,why:o.why,ok:1}:{t:o.t,why:o.why,trap:o.trap})}}
 async function rmBlind(t,Q){const V=Q.map(q=>rmShuf(q.o.map((_,i)=>i))),u='TEXT:\n'+t.p.join('\n')+'\n\n'+Q.map((q,i)=>(i+1)+'. '+q.q+'\n'+V[i].map((k,j)=>'  '+(j+1)+') '+q.o[k].t).join('\n')).join('\n')+'\n\nAnswer every question using only the text. "best": number of the best option. "also": numbers of any OTHER option that a careful examiner could also defend (usually none). Return {"a":[{"best":1,"also":[]}]} with '+Q.length+' items.';
   const j=await pfJson('You are a meticulous exam checker. Reply with ONE valid JSON object.',u,1200,60000),A=(j&&j.a)||[];return Q.filter((q,i)=>{const a=A[i];return a&&q.o[V[i][+a.best-1]]&&q.o[V[i][+a.best-1]].ok&&!(a.also||[]).length})}
-async function rmMake(lv,topic,words,say){const g=RM_GEN[lv];say('Escribiendo el texto…');let j=await pfJson(RM_SYS,rmTextPrompt(lv,topic,words),5000,90000),P=(j.paragraphs||[]).map(rmQt).filter(Boolean),w=rmWc(P);
-  const mid=Math.round((g.w[0]+g.w[1])/2),off=x=>x<g.w[0]?g.w[0]-x:x>g.w[1]?x-g.w[1]:0;
-  for(let k=0;k<4&&off(w);k++){say('Ajustando la longitud ('+w+' palabras)…');const n=Math.max(P.length,rmNp(lv)),each=Math.round(mid/n);
-    const r=await pfJson(RM_SYS,'This CEFR '+lv+' text has '+w+' words and it must have between '+g.w[0]+' and '+g.w[1]+'. Rewrite it as EXACTLY '+n+' paragraphs of about '+each+' words EACH. Now: '+P.map((x,i)=>'paragraph '+(i+1)+' has '+rmWc([x])+' words').join(', ')+'. '+(w<g.w[0]?'Develop the short paragraphs with new, concrete details, examples and consequences':'Shorten the long paragraphs')+'; keep the story, the level and the style ('+g.s+'). Return {"title":"","topic":"","paragraphs":[]}.\n'+JSON.stringify({title:j.title,topic:j.topic,paragraphs:P}),6000,90000),q=(r.paragraphs||[]).map(rmQt).filter(Boolean),nw=rmWc(q);if(q.length&&off(nw)<off(w)){j=Object.assign({},j,r);P=q;w=nw}}
-  if(w<g.w[0]||w>g.w[1])throw new Error('El texto salió con '+w+' palabras y el nivel pide de '+g.w[0]+' a '+g.w[1]+'. Inténtalo otra vez.');
-  const t={id:'ai'+Date.now(),ai:1,lv,title:rmQt(j.title)||'Reading',topic:rmQt(j.topic),p:P,w,open:[],q:[],tf:[],d:Date.now()};
+async function rmMake(lv,topic,words,say){const g=RM_GEN[lv],W0=RM.wip;let t=W0&&W0.lv===lv&&W0.tp===(topic||'')?W0.t:null;
+  if(!t){say('Escribiendo el texto…');const j=await pfJson(RM_SYS,rmTextPrompt(lv,topic,words),6000,90000);let P=(j.paragraphs||[]).map(rmQt).filter(Boolean),w=rmWc(P);const mid=Math.round((g.w[0]+g.w[1])/2),off=x=>x<g.w[0]?g.w[0]-x:x>g.w[1]?x-g.w[1]:0,num=()=>P.map((x,i)=>'['+(i+1)+'] '+x).join('\n');
+    /* corto: se piden párrafos nuevos y se insertan (nunca encoge); largo: se reescribe más breve */
+    for(let k=0;k<4&&off(w);k++){say('Ajustando la longitud ('+w+' palabras)…');if(w<g.w[0]){const need=mid-w,n=Math.max(1,Math.round(need/(rmEasy(lv)?35:95)));
+        const r=await pfJson(RM_SYS,'CEFR '+lv+' text:\n'+num()+'\n\nWrite '+n+' NEW paragraph'+(n>1?'s':'')+' of about '+Math.round(need/n*1.15)+' words each to go inside this text, never after the last paragraph. Same story or argument, same level and style ('+g.s+'), new concrete details, no repetition, smooth links with the paragraphs around. Return {"insert":[{"after":1,"text":""}]} where "after" is the number of the paragraph it follows.',5000,90000);
+        const I=(r.insert||[]).map(x=>({a:Math.max(1,Math.min(P.length-1||1,Math.round(+x.after||1))),t:rmQt(x.text)})).filter(x=>x.t).sort((x,y)=>y.a-x.a);const Q=P.slice();I.forEach(x=>{if(rmWc(Q)<g.w[0]&&rmWc(Q.concat(x.t))<=g.w[1]*1.15)Q.splice(x.a,0,x.t)});P=Q}
+      else{const r=await pfJson(RM_SYS,'This CEFR '+lv+' text has '+w+' words and the maximum is '+g.w[1]+'. Cut about '+(w-mid)+' words without changing the story, the level or the style. Return {"paragraphs":[]}.\n'+num(),6000,90000),Q=(r.paragraphs||[]).map(x=>rmQt(x).replace(/^\[\d+\] /,'')).filter(Boolean);if(Q.length&&off(rmWc(Q))<off(w))P=Q}
+      w=rmWc(P)}
+    if(off(w))throw new Error('El texto salió con '+w+' palabras y el nivel pide de '+g.w[0]+' a '+g.w[1]+'. Inténtalo otra vez.');
+    t={id:'ai'+Date.now(),ai:1,lv,title:rmQt(j.title)||'Reading',topic:rmQt(j.topic),p:P,w,open:[],q:[],tf:[],d:Date.now()};RM.wip={lv,tp:topic||'',t}}
   for(let k=0;k<2&&t.q.length<g.q[0];k++){say(k?'Completando las preguntas…':'Escribiendo las preguntas…');const r=await pfJson(RM_SYS,rmQuizPrompt(t,Math.min(g.q[1],g.q[1]-t.q.length+1),!t.open.length)+(t.q.length?'\nDo not repeat these questions: '+t.q.map(q=>q.q).join(' | '):''),7000,90000);
     if(!t.open.length)t.open=(r.open||[]).slice(0,rmEasy(lv)?1:2).map(o=>({q:rmQt(o.q),model:rmQt(o.model),keys:(o.keys||[]).map(x=>(Array.isArray(x)?x:[x]).map(z=>String(z).toLowerCase()).filter(Boolean)).filter(x=>x.length)})).filter(o=>o.q&&o.model&&o.keys.length);
     const Q=(r.questions||[]).map(q=>rmCheckQ(q,t)).filter(Boolean);if(!Q.length)continue;say('Comprobando que cada pregunta tenga una sola respuesta…');t.q=t.q.concat(await rmBlind(t,Q)).slice(0,g.q[1])}
-  if(!t.open.length||t.q.length<Math.max(3,g.q[0]-2))throw new Error('Las preguntas no pasaron la comprobación. Inténtalo otra vez.');
-  t.q.forEach((q,i)=>{q.id='q'+(i+1);q.o.forEach((o,k)=>o.id=q.id+'abcd'[k])});t.few=t.q.length<g.q[0]?1:0;return t}
+  if(!t.open.length||t.q.length<Math.max(3,g.q[0]-2))throw new Error('Las preguntas no pasaron la comprobación. Pulsa otra vez: el texto ya está escrito y solo faltan ellas.');
+  t.q.forEach((q,i)=>{q.id='q'+(i+1);q.o.forEach((o,k)=>o.id=q.id+'abcd'[k])});t.few=t.q.length<g.q[0]?1:0;RM.wip=null;return t}
 {const _g=rdGen;rdGen=async function(){if(TL()!=='en')return _g.apply(this,arguments);if(RM.gen)return;rdRead();const msg=$('r-msg'),lv=RM_LV.includes(rmS().glv)?rmS().glv:RM_LV.includes(S.level)?S.level:'B1',words=(S.rd.words&&S.rd.words.length)?S.rd.words.slice(0,8):S.rd.useSaved?rmShuf(Object.keys(S.vocab)).slice(0,5):[];
-  if(!hasG()){aiErr(msg,new Error('NOKEY'));return}RM.gen=1;try{const t=await rmMake(lv,S.rd.topic,words,x=>msg.textContent=x);const s=rmS();s.ai.unshift(t);s.ai=s.ai.slice(0,12);save();msg.textContent=t.few?'Esta lectura trae '+t.q.length+' preguntas: descarté las que tenían más de una respuesta posible.':'';rmAi();if(!$('v-reading').classList.contains('hide'))rmOpen(t.id,'p')}catch(e){aiErr(msg,e)}RM.gen=0}}
+  if(!hasG()){aiErr(msg,new Error('NOKEY'));return}RM.gen=1;try{const t=await rmMake(lv,S.rd.topic,words,x=>msg.textContent=x);const s=rmS();s.ai.unshift(t);s.ai=s.ai.slice(0,12);save();msg.textContent=t.few?'Esta lectura trae '+t.q.length+' preguntas: descarté las que tenían más de una respuesta posible.':'';rmAi();if(!$('v-reading').classList.contains('hide'))rmOpen(t.id,'p')}catch(e){aiErr(msg,e);if(RM.wip&&!/ya está escrito/.test(e.message))msg.insertAdjacentHTML('beforeend',' El texto ya está escrito: pulsa otra vez y solo se harán las preguntas.')}RM.gen=0}}
 function rmAi(){const e=$('rm-ai');if(!e)return;const L=TL()==='en'?rmS().ai:[];e.innerHTML=L.length?'<h3>Tus lecturas creadas</h3><div class="rm-ls">'+L.map(t=>{const p=(rmS().p[t.id]||{}).p;return '<button class="sheet rp-card" onclick="rmOpen(\''+t.id+'\',\'p\')"><div class="row"><b class="grow">'+esc(t.title)+'</b>'+(p?'<span class="ue-p '+(p.ok?'ok':'mid')+'">'+p.b+' %</span>':'')+'</div><span class="msg">'+esc(t.lv)+' · '+t.w+' palabras · '+t.q.length+' preguntas</span></button>'}).join('')+'</div>':''}
 function rmPanel(){const en=TL()==='en',b=$('rm-gl'),q=$('r-n').closest('label'),lab=q&&q.previousElementSibling;if(b){b.innerHTML=en?'<select id="rm-glv" aria-label="Nivel" onchange="rmS().glv=this.value;save();rmPanel()">'+RM_LV.map(l=>'<option'+(l===(RM_LV.includes(rmS().glv)?rmS().glv:S.level)?' selected':'')+'>'+l+'</option>').join('')+'</select>':'<b class="rd-lv">'+esc(S.level)+'</b>'}
   if(q)q.classList.toggle('hide',en);if(lab)lab.classList.toggle('hide',en);const i=$('rm-gi');if(i){const g=RM_GEN[RM_LV.includes(rmS().glv)?rmS().glv:RM_LV.includes(S.level)?S.level:'B1'];i.textContent=en?g.w[0]+' a '+g.w[1]+' palabras y '+g.q[0]+' o más preguntas. Tarda cerca de un minuto.':''}}
