@@ -2161,7 +2161,8 @@ body:has(#v-study:not(.hide) #studywrap:not(.hide)) .nvtop{display:none}body:has
 .vid>.vs-c{inset:0;display:flex;justify-content:space-between;align-items:center;padding:0 8px;height:82%;pointer-events:none;transition:opacity .25s}.vs-c span{display:flex;gap:6px}.vs-c.idle{opacity:.35}
 .vs-c button,html.light .vs-c button{pointer-events:auto;width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;border:1px solid #ffffff59;background:#000000a6;color:#fff;box-shadow:none;font-size:.86rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center}.vs-c button:hover{background:#000000d9}
 .pr .vs-sk{display:none}
-.vs-h{margin:10px 0 0}.vs-o{display:flex;gap:6px;margin:10px 0 0}.vs-o>*{flex:1 1 auto;min-width:0;min-height:44px;margin:0;padding:0 10px;font-size:.88rem;white-space:nowrap}.vs-o select{padding:0 22px 0 10px}.vs-o #favbtn{flex:none}.vs-o #drbtn{flex:none;padding:0 12px}@media(max-width:800px){.vs-o #speed{flex:0 1 72px}}
+.vs-h{margin:10px 0 0}.vs-o{display:flex;gap:6px;margin:10px 0 0}.vs-o>*{flex:1 1 auto;min-width:0;min-height:44px;margin:0;padding:0 10px;font-size:.88rem;white-space:nowrap}.vs-o select{padding:0 3px 0 9px}.vs-o #favbtn{flex:none}.vs-o #drbtn{flex:none;padding:0 12px}
+.vs-sp{display:flex;align-items:center;gap:12px;min-height:50px;margin:0 0 8px;padding:0 0 0 14px}.vs-sp select{min-height:44px;width:110px}
 .card .fdtag{top:38px;left:8px;color:#fff}
 #practice>.row:first-child{flex-wrap:nowrap}#practice>.row:first-child>.grow{min-width:0}
 #verr button{margin-left:6px;min-height:40px}
@@ -2284,7 +2285,7 @@ body.cine .nvtop{display:none}
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 25</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 26</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
@@ -2407,7 +2408,7 @@ body.cine .nvtop{display:none}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 25</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 26</span></div>
  </div>
 </section>
 
@@ -2590,7 +2591,6 @@ body.cine .nvtop{display:none}
         <div class="vs-o">
           <button id="favbtn" onclick="toggleFav()">☆ Guardar</button>
           <select id="mode" onchange="setMode(this.value)" aria-label="Qué hacer con el video"><option value="read">Leer</option><option value="speak">Hablar</option><option value="dict">Dictado</option><option value="order">Ordenar</option><option value="cloze">Huecos</option></select>
-          <select id="speed" onchange="setSpeed(this.value)" aria-label="Velocidad"><option value="0.5">0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
           <button id="drbtn" onclick="toggleDrawer()" aria-expanded="false" aria-label="Más opciones">Más</button>
         </div>
       </div>
@@ -2598,6 +2598,7 @@ body.cine .nvtop{display:none}
     </div>
     <aside id="drawer" role="dialog" aria-label="Opciones del video">
       <div class="row vs-dh"><h3 class="grow">Opciones del video</h3><button onclick="toggleDrawer()" aria-label="Cerrar">✕</button></div>
+      <label class="vs-sp"><span class="grow">Velocidad</span><select id="speed" onchange="setSpeed(this.value)" aria-label="Velocidad"><option value="0.5">0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select></label>
       <button class="vs-sw" id="loopbtn" aria-pressed="false" onclick="toggleLoop()">Repetir la línea actual</button>
       <button class="vs-sw" id="apbtn" aria-pressed="false" onclick="toggleAP()">Pausar al final de cada línea</button>
       <button class="vs-sw" id="vidloopbtn" aria-pressed="false" onclick="vidLoopToggle()">Repetir el video al terminar</button>
@@ -2981,7 +2982,7 @@ function now(){try{if(cur.type==='yt')return(ytp&&ytp.getCurrentTime)?ytp.getCur
 function seek(t){try{if(cur.type==='yt'){ytp&&ytp.seekTo&&ytp.seekTo(Math.max(0,t),true);ytp&&ytp.playVideo&&ytp.playVideo()}else{$('locvid').currentTime=Math.max(0,t);$('locvid').play()}}catch(e){}}
 function pauseP(){try{if(!cur)return;cur.type==='yt'?ytp&&ytp.pauseVideo&&ytp.pauseVideo():$('locvid').pause()}catch(e){}}
 function getDur(){try{if(cur.type==='yt'&&ytp&&ytp.getDuration)return ytp.getDuration()||0}catch(e){}return cur&&cur.type==='file'?($('locvid').duration||0):0}
-function setSpeed(v){v=parseFloat(v);try{cur.type==='yt'?ytp&&ytp.setPlaybackRate&&ytp.setPlaybackRate(v):($('locvid').playbackRate=v)}catch(e){}}
+function setSpeed(v){v=parseFloat(v);try{cur.type==='yt'?ytp&&ytp.setPlaybackRate&&ytp.setPlaybackRate(v):($('locvid').playbackRate=v)}catch(e){}try{vsSw()}catch(e){}}
 
 /* el reproductor avisa cuando está listo; si no lo hace, se prueba solo con la otra dirección de YouTube antes de molestar */
 let ytRdy=false,ytTm=0;
@@ -3409,7 +3410,7 @@ function replay(){if(act>=0&&subs[act].s!=null)seek(subs[act].s)}
 function vidLoopToggle(){S.vidLoop=!S.vidLoop;save();vsSw()}
 function toggleLoop(){loop=!loop;vsSw()}
 function toggleAP(){autoPause=!autoPause;apLine=-1;vsSw()}
-function vsSw(){[['loopbtn',loop],['apbtn',autoPause],['vidloopbtn',S.vidLoop]].forEach(([i,v])=>{$(i).classList.toggle('on',!!v);$(i).setAttribute('aria-pressed',!!v)});const n=(loop?1:0)+(autoPause?1:0)+(S.vidLoop?1:0);$('drbtn').textContent='Más'+(n?' · '+n:'')}
+function vsSw(){[['loopbtn',loop],['apbtn',autoPause],['vidloopbtn',S.vidLoop]].forEach(([i,v])=>{$(i).classList.toggle('on',!!v);$(i).setAttribute('aria-pressed',!!v)});const v=$('speed').value,n=(loop?1:0)+(autoPause?1:0)+(S.vidLoop?1:0);$('drbtn').textContent='Más'+(v!=='1'?' · '+v+'x':n?' · '+n:'')}
 /* el panel vive fuera de la sección para que quede fijo sobre la pantalla */
 document.body.appendChild($('drawer'));
 function drSet(o){const d=$('drawer'),w=d.classList.contains('open');if(w===o)return;d.classList.toggle('open',o);$('drbtn').setAttribute('aria-expanded',o);if(o){vsSw();d.scrollTop=0;d.querySelector('.vs-dh button').focus({preventScroll:true})}else $('drbtn').focus({preventScroll:true})}
@@ -11743,7 +11744,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta25';
+const LIBCV='beta26';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
