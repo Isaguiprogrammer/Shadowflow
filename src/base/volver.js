@@ -1,0 +1,32 @@
+/* ===================== RETROCEDER: un solo comportamiento en toda la app (botón, y atrás del celular) ===================== */
+const nvUp=()=>NV.v!=='menu'&&NAVG[navGrp(NV.v)]?{v:'menu',s:navGrp(NV.v)}:{v:'home',s:''};
+const NV={v:'home',st:[],d:0,cur:null},NV_N={home:'Inicio',search:'YouTube',favs:'Videos guardados',listening:'Audios locales',vhist:'Historial',files:'Archivos',study:'Video',reading:'Reading',writing:'Writing',learn:'Gramática',vocab:'Vocabulario',test:'Test de nivel',progress:'Perfil',settings:'Ajustes',use:'Práctica',speak:'Speaking'};
+const NV_S={reading:{main:'Lector',path:'Ruta de lectura',saved:'Guardados',books:'Libros'},writing:{free:'Writing libre',path:'Textos por nivel',esq:'Conversaciones',task:'Tarea',saved:'Guardados'},search:{search:'YouTube',path:'Ruta de Listening'},progress:{res:'Perfil',plan:'Plan',st:'Estadísticas'},vocab:{cls:'Mis clases',words:'Palabras',phrases:'Frases',review:'Repasar',today:'Hoy',games:'Juegos',tutor:'Tutor'}};
+function nvPlace(){const v=NV.v;let s='';try{s=v==='menu'?window._mg||'output':v==='reading'?S.rdview||'main':v==='writing'?S.wrv||'free':v==='search'?S.lsview||'search':v==='progress'?window._ptab||'res':v==='vocab'?vtab||'':v==='speak'&&SP.v==='home'?spS().tab||'esq':v==='speak'?(NV.cur&&NV.cur.v==='speak'?NV.cur.s:'esq'):''}catch(e){}return {v,s}}
+const nvEq=(a,b)=>!!a&&!!b&&a.v===b.v&&a.s===b.s;
+function nvName(p){if(!p)return 'Inicio';if(p.v==='menu')return mnT(p.s);if(p.v==='speak'){const t=SP_TB.find(x=>x[0]===p.s);return t?t[2]:NV_N.speak}return (NV_S[p.v]||{})[p.s]||NV_N[p.v]||'Inicio'}
+/* apunta cada cambio de pantalla */
+function nvMark(){const p=nvPlace();if(!NV.cur){NV.cur=p;return nvBar()}if(!nvEq(p,NV.cur)){if(nvEq(NV.st[NV.st.length-1],p))NV.st.pop();else{NV.st.push(NV.cur);if(NV.st.length>40)NV.st.shift()}NV.cur=p;if(p.v==='home')NV.st=[];if(p.v==='menu')NV.st=[{v:'home',s:''}]}nvBar()}
+{const wrap=(f,pre)=>function(){NV.d++;try{if(pre)pre.apply(null,arguments);return f.apply(this,arguments)}finally{if(!--NV.d&&!NV.go)nvMark()}};
+show=wrap(show,v=>{NV.v=v==='files'?'listening':v==='study'&&!cur?'search':v});rdView=wrap(rdView);wrView=wrap(wrView);lsView=wrap(lsView);setVtab=wrap(setVtab);pTab=wrap(pTab);spTab=wrap(spTab);const _s=show;show=function(v,...a){return _s.call(this,grpTo(v),...a)}}
+/* la pantalla ya trae su propia salida (volver, salir, cerrar): se usa esa */
+function nvOwn(){const s=$('v-'+(window._sec||'home'));if(!s)return null;const ok=b=>b.checkVisibility?b.checkVisibility():b.offsetParent;for(const b of s.querySelectorAll('button')){if(b.closest('.row.seg,#drawer,.sp-tr')||b.disabled||!ok(b))continue;const t=b.textContent.trim(),l=(b.getAttribute('aria-label')||'')+' '+(b.title||'');if(/^←/.test(t)&&t.length<26&&!/Parte|Fragmento/.test(t)||/^(Volver|Salir|Terminar y ver)/.test(l.trim())&&/^(←|✕|◀)?$/.test(t.slice(0,1))||/^🎯 Volver a/.test(t)||t==='Salir'&&!b.closest('.sp-bt'))return b}return null}
+function nvBar(){const e=$('nvbk');if(!e)return;const own=nvOwn(),home=NV.v==='home'||NV.v==='menu',arrow=own&&/^(←|🎯)/.test(own.textContent.trim());if(own&&/^←/.test(own.textContent.trim())&&own.parentNode.matches('.al-head'))own.classList.add('nv-own');e.classList.toggle('hide',home||!!arrow);
+  const p=NV.st[NV.st.length-1],t=own?'Salir':nvName(p||nvUp()),b=e.firstElementChild,x=own?'Salir':'Volver a '+t;if(b.title!==x){b.title=x;b.setAttribute('aria-label',x)}nvGuard()}
+function nvBack(){const pop=$('pop');if(pop&&!pop.classList.contains('hide')){closePop();return}const ov=$('tlpk');if(ov&&ov.classList.contains('on')){tlPickClose();return}const own=nvOwn();if(own){own.click();setTimeout(nvBar,60);return}
+  const p=NV.st.pop()||nvUp();NV.go=1;try{if(p.v==='menu')show(p.s);else{if(p.v==='reading')S.rdview=p.s||'main';if(p.v==='search')S.lsview=p.s;if(p.v==='writing'&&!(S.wr.path&&p.s==='free'))S.wrv=p.s;if(p.v==='progress')window._ptab=p.s;if(p.v==='speak'){SP.v='home';spS().tab=p.s}if(NV.v!==p.v||p.v==='speak'||p.v==='progress')show(p.v);if(p.v==='reading')rdView(p.s||'main');if(p.v==='search')lsView(p.s||'search');if(p.v==='writing')wrView(S.wrv||'free');if(p.v==='vocab'&&p.s)setVtab(p.s)}}catch(e){console.warn('atrás',e)}finally{NV.go=0}
+  NV.cur=nvPlace();if(p.v==='home')NV.st=[];nvBar();try{window.scrollTo({top:0})}catch(e){}}
+/* atrás del celular o del navegador: retrocede dentro de la app en vez de cerrarla */
+let nvUrl=location.href;
+function nvGuard(){try{if(NV.v!=='home'&&!(history.state&&history.state.nv)){history.pushState({nv:1},'');nvUrl=location.href}}catch(e){}}
+window.addEventListener('popstate',()=>{if(location.href!==nvUrl){nvUrl=location.href;return}const pop=$('pop'),tp=$('tlpk');if(NV.v!=='home'||pop&&!pop.classList.contains('hide')||tp&&tp.classList.contains('on'))nvBack()});
+try{let q=0;new MutationObserver(()=>{if(q)return;q=1;setTimeout(()=>{q=0;nvBar()},90)}).observe(document.querySelector('main'),{childList:true,subtree:true})}catch(e){}
+/* ===================== TU LUGAR EN LA LISTA: al volver, la lista queda donde la dejaste ===================== */
+const PLC={st:[],q:'.ue-it,.hm-tile,.gl button,.lx-card,.rp-card,.ls-card,.rz-r,.game,.pf-map button,.card,.hub-f'};
+const plcN=e=>((e.querySelector('b')||e).textContent||'').trim().slice(0,60);
+function plcBack(){let n=0;const go=()=>{for(let i=PLC.st.length-1;i>=0;i--){const p=PLC.st[i],s=$(p.v);if(!s||s.classList.contains('hide'))continue;const L=[...s.querySelectorAll(PLC.q)].filter(e=>plcN(e)===p.t),e=L[p.k]||L[0];if(e&&e.getClientRects().length){PLC.st.length=i;const to=()=>window.scrollTo({top:Math.max(0,scrollY+e.getBoundingClientRect().top-p.y),behavior:'instant'});to();const y=scrollY;setTimeout(()=>{if(e.isConnected&&Math.abs(scrollY-y)<3)to()},170);return}}if(++n<16)setTimeout(go,70)};go()}
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('button,summary,[onclick]');if(!b)return;
+  const back=b.closest('#nvbk')||/^(←|🎯 Volver)/.test(b.textContent.trim())&&b.textContent.trim().length<32||/^(Volver|Salir)/.test(b.getAttribute('aria-label')||'');
+  if(back){setTimeout(plcBack,0);return}
+  const it=b.closest(PLC.q),s=it&&it.closest('main>section');if(!s)return;const t=plcN(it),L=[...s.querySelectorAll(PLC.q)].filter(e=>plcN(e)===t);PLC.st.push({v:s.id,t,k:Math.max(0,L.indexOf(it)),y:it.getBoundingClientRect().top});if(PLC.st.length>30)PLC.st.shift()},true);
+window.addEventListener('popstate',()=>setTimeout(plcBack,0));

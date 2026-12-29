@@ -1,0 +1,28 @@
+/* ---------- tema claro ---------- */
+html.light{--bg:#f7f8f8;--p:#ffffff;--p2:#f2f4f3;--p3:#eaeceb;--t:#161c23;--m:#566074;--b:rgba(15,23,42,.10);--b2:rgba(15,23,42,.18);color-scheme:light}
+html.light body{background:var(--bg);color:var(--t)}
+:where(html.light) button{background:#eef0ef;border-color:#d9dedc;color:#303c4a}
+:where(html.light) button:hover{background:#e3e7e5;border-color:#b9c0bc}
+:where(html.light) button:active,:where(html.light) button.on,:where(html.light) .tab.on{background:var(--a);border-color:var(--a);color:var(--on)}
+html.light header{background:rgba(255,255,255,.82)!important;border-bottom:1px solid var(--b)}
+html.light .nav-main{background:rgba(255,255,255,.92)!important;border-color:var(--b)!important}
+html.light .nav-main a,html.light .nav-main button{color:#354353}
+html.light .wkd i,html.light .node,html.light .cnode,html.light .lf-num{background:#eeefee;color:#161c23}
+html.light .link,html.light .lf-pbar,html.light .gbar,html.light .wmeter,html.light .bar2,html.light .lx-bar,html.light .hub-seq i,html.light .lx-dots i{background:#e5e8e6}
+html.light .lc-d,html.light .gap,html.light input,html.light textarea{background:#fff}
+html.light .vbadge,html.light #gembar{background:rgba(255,255,255,.92);color:var(--t)}
+html.light .hm-ring .rbg,html.light .lf-ring .b,html.light .ring .bg{stroke:#eaeceb}
+html.light .pw-badge{color:#7c2d12}
+.pw-tl{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:700;color:var(--m)}.pw-trl{font-size:.7rem;color:var(--m);text-transform:uppercase;letter-spacing:.06em;margin-right:4px}
+html.light #tlbtn,html.light select.lvsel.hlv{background-color:#eef0ef;color:#303c4a;border-color:#d9dedc}
+html.light select.lvsel.hlv{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%230c4a6e' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")}
+html.light .qchip{color:var(--at)!important;background:#f7f7f7!important}
+html.light .rw:hover,html.light .w:hover{background:color-mix(in srgb,var(--a) 8.4%,transparent);color:#2e3a47}
+html.light main a,html.light .msg a{color:var(--at)}
+html.light .tl-card,html.light .tl-opt{background:#fff;border-color:#e8eae9;color:#161c23}
+html.light .tl-opt small{color:#64748b}
+html.light .tl-opt.on{background:#f9f9f9;border-color:var(--a)}
+html.light #al-wpill{background:#fff;color:var(--at)}
+html.light input,html.light textarea,html.light select:not(.hlv){background:#fff;color:var(--t)}
+html.light .og-cta,html.light .hm-go{color:#fff}
+

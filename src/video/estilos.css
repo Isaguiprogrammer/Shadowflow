@@ -1,0 +1,21 @@
+/* video: controles en dos filas y panel de opciones */
+body:has(#v-study:not(.hide) #studywrap:not(.hide)) .nvtop{display:none}body:has(#v-study:not(.hide) #studywrap:not(.hide)) main{padding-bottom:0}
+#studywrap{height:calc(100dvh - 92px)}#studymain{gap:10px}.vs-l{flex:none;min-width:0}
+.vs-h{display:flex;align-items:center;gap:10px;margin:0 0 10px}.vs-h>button{flex:none;width:44px;height:44px;padding:0;display:inline-flex;align-items:center;justify-content:center}
+#vtitle{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:1.02rem;line-height:1.25;overflow-wrap:anywhere}
+.vs-m{display:flex;align-items:center;gap:8px;margin-top:3px;color:var(--m);font-size:.84rem;min-width:0}.vs-m .ell{min-width:0}.vs-m select.lvsel{flex:none;min-height:0;height:28px;padding:0 4px 0 8px;font-size:.8rem;width:96px;min-width:0}
+#studymain .vidw{width:min(100%,calc(46dvh*16/9));margin:0 auto}#studymain .vidw .vid{margin:0}
+#verr:empty{display:none}#verr{margin:8px 0 0}html.light #verr{color:#7a4d00}
+.vid>.vs-c{inset:0;display:flex;justify-content:space-between;align-items:center;padding:0 8px;height:82%;pointer-events:none;transition:opacity .25s}.vs-c span{display:flex;gap:6px}.vs-c.idle{opacity:.35}
+.vs-c button,html.light .vs-c button{pointer-events:auto;width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;border:1px solid #ffffff59;background:#000000a6;color:#fff;box-shadow:none;font-size:.86rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center}.vs-c button:hover{background:#000000d9}
+.pr .vs-sk{display:none}
+.vs-h{margin:10px 0 0}.vs-o{display:flex;gap:6px;margin:10px 0 0}.vs-o>*{flex:1 1 auto;min-width:0;min-height:44px;margin:0;padding:0 10px;font-size:.88rem;white-space:nowrap}.vs-o select{padding:0 3px 0 9px}.vs-o #favbtn{flex:none}.vs-o #drbtn{flex:none;padding:0 12px}
+.vs-sp{display:flex;align-items:center;gap:12px;min-height:50px;margin:0 0 8px;padding:0 0 0 14px}.vs-sp select{min-height:44px;width:110px}
+.card .fdtag{top:38px;left:8px;color:#fff}
+#practice>.row:first-child{flex-wrap:nowrap}#practice>.row:first-child>.grow{min-width:0}
+#verr button{margin-left:6px;min-height:40px}
+.card .vt{display:block}.card .vm{display:flex;align-items:center;gap:6px;margin-top:5px}
+.vs-sh{display:flex;align-items:center;gap:12px}.vs-sh .msg{margin:2px 0 0}
+.card .star,html.light .card .star{color:#fff}
+.fdl{display:flex;flex-direction:column;gap:8px;margin:12px 0;max-height:44dvh;overflow-y:auto}.fdl button{display:flex;align-items:center;gap:10px;min-height:50px;padding:0 14px;text-align:left;flex:none}.fdl b{font-weight:600}.fdl small{font-size:.84rem}
+.fdn{flex-wrap:nowrap;gap:8px}.fdn input{min-width:0}.fdx{margin-top:12px;width:100%}#popc .vs-dh h2{margin:0;font-size:1.25rem}

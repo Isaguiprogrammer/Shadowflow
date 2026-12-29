@@ -1,0 +1,29 @@
+</style>
+</head>
+<body>
+<script>
+/* entrada: una voz y su sombra. Dura 1,5 s como máximo (la cierra el CSS aunque la página siga cargando), una vez al día, se salta con un toque o una tecla */
+(function(){try{const L=localStorage,f=/[?&]intro=1/.test(location.search),d=new Date(),day=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+  if(!f&&(L.getItem('sf_intro')==='off'||L.getItem('sf_intro_day')===day||matchMedia('(prefers-reduced-motion: reduce)').matches))return;L.setItem('sf_intro_day',day);
+  const N=45,V=[...Array(N)].map((_,i)=>{const x=i/(N-1);return .07+.93*Math.pow(Math.sin(Math.PI*x),1.3)*(.42+.58*Math.abs(Math.sin(i*1.15)*Math.cos(i*.43)))}),w='<div class="si-w" aria-hidden="true">'+V.map((h,i)=>'<i style="--n:'+i+';--h:'+Math.round(h*100)+'%"></i>').join('')+'</div>',e=document.createElement('div');
+  e.id='splash';e.innerHTML=w+w+'<div class="si-t"><span>Shadow</span><span>Flow</span></div>';document.body.appendChild(e);
+  const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
+</script>
+<header>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 27</small></div></div>
+  <nav class="nav-main">
+    <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
+    <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
+    <button class="tab" data-v="input" title="Recibir: escuchar y leer"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.8V15"/><path d="m7.5 10.8 4.5 4.4 4.5-4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Input</span></button>
+    <button class="tab" data-v="english" title="Gramática, vocabulario y formatos de examen"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4.5a2 2 0 1 1 4 0V6h3.5A1.5 1.5 0 0 1 19 7.5V11h.5a2 2 0 1 1 0 4H19v3.5a1.5 1.5 0 0 1-1.5 1.5H14v-1a2 2 0 1 0-4 0v1H6.5A1.5 1.5 0 0 1 5 18.500V15H4.500a2 2 0 1 1 0-4H5V7.5A1.500 1.500 0 0 1 6.500 6H10z"/></svg></span><span class="nvl">Use of English</span></button>
+  </nav>
+  <div class="nav-aux">
+    <button id="tlbtn" onclick="tlPicker()" title="Idioma que estudias">🇬🇧</button><select id="h-level" class="lvsel hlv" onchange="setLevel(this.value);if(!$('v-home').classList.contains('hide'))renderHome()" title="Tu nivel (se aplica a toda la app)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
+    <span id="hdr" class="hstat"></span>
+    <button class="tab icon" data-v="progress" title="Perfil y estadísticas">👤</button>
+    <button class="tab icon" data-v="settings" title="Ajustes">⚙</button>
+  </div>
+</header>
+<main>
+<div class="nvtop"><div id="nvbk" class="hide"><button onclick="nvBack()">← Volver</button></div></div>
+

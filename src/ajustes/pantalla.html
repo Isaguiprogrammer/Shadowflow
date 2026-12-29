@@ -1,0 +1,86 @@
+<section id="v-settings" class="hide">
+ <div class="setwrap st2">
+  <div class="st-head"><div class="grow"><h2>Ajustes</h2><p class="msg">Los cambios se guardan solos.</p></div><span id="s-msg" class="st-saved"></span></div>
+
+  <div class="st-card">
+    <div class="st-title">General</div>
+    <div class="st-row"><span class="st-ic">🌓</span><div class="grow"><b>Tema</b><small>Oscuro o claro</small></div><div class="seg" id="s-theme"><button data-t="dark" onclick="thSet('dark')">🌙 Oscuro</button><button data-t="light" onclick="thSet('light')">☀ Claro</button></div></div>
+    <div class="st-row th-r"><span class="st-ic">🎨</span><div class="grow"><b>Color de la app</b><small>Cada color funciona en oscuro y en claro</small></div></div>
+    <div class="th-g" role="group" aria-label="Color de la app"></div>
+    <div class="st-row"><span class="st-ic">🎓</span><div class="grow"><b>Idioma que estudias</b><small>Cada idioma guarda su propio progreso</small></div><button id="s-tl" class="st-tlbtn" onclick="tlPicker()">🇬🇧 Inglés</button></div>
+    <div class="st-row nat-pick"><span class="st-ic">🌍</span><div class="grow"><b>Idioma de las traducciones</b><small>Tu idioma nativo</small></div><select id="s-nat" class="st-sel"></select></div>
+    <div class="st-row"><span class="st-ic">🔤</span><div class="grow"><b>Tamaño del texto</b></div><div class="seg" id="s-fsseg"></div><select id="s-fs" hidden><option value="0.9">Pequeño</option><option value="1">Normal</option><option value="1.1">Grande</option><option value="1.2">Muy grande</option></select></div>
+    <div class="st-row"><span class="st-ic">🔈</span><div class="grow"><b>Volumen</b><small id="s-volv"></small></div><input id="s-vol" class="st-range" type="range" min="0" max="100" step="5" oninput="S.vol=this.value/100;$('s-volv').textContent=this.value+'%'"></div>
+    <div class="st-row"><span class="st-ic">✨</span><div class="grow"><b>Animación de entrada</b><small>Una onda de voz corta, una vez al día</small></div><label class="sw"><input type="checkbox" id="s-intro" onchange="try{localStorage.setItem('sf_intro',this.checked?'on':'off')}catch(e){}"><i></i></label></div>
+    <div class="st-row"><span class="st-ic">🎉</span><div class="grow"><b>Sonidos y celebraciones</b><small>Efectos al acertar y confeti</small></div><label class="sw"><input type="checkbox" id="s-sfx"><i></i></label></div>
+  </div>
+
+  <div class="st-card" style="display:none" id="s-voz-card">
+    <div class="st-title">Voz</div>
+    <div class="st-row"><span class="st-ic">🗣</span><div class="grow"><b>Motor de voz</b><small>La IA suena más natural; la del navegador funciona sin internet</small></div><select id="s-eng" class="st-sel"><option value="browser">Navegador</option><option value="gemini">IA natural</option></select></div>
+    <div class="st-row"><span class="st-ic">🎙</span><div class="grow"><b>Voz del navegador</b></div><select id="s-voice" class="st-sel st-wide"></select></div>
+    <div class="st-row"><span class="st-ic">⏩</span><div class="grow"><b>Velocidad</b></div><select id="s-vrate" class="st-sel"><option value="0.6">0.6x</option><option value="0.75">0.75x</option><option value="0.9">0.9x</option><option value="1">1x</option><option value="1.15">1.15x</option></select></div>
+    <div class="st-row own"><span class="st-ic">✨</span><div class="grow"><b>Voces IA</b><small>Modelo · femenina · masculina</small></div><input id="s-tmodel" class="st-sel" placeholder="gemini-3.8-flash-tts"><select id="s-gvf" class="st-sel"></select><select id="s-gvm" class="st-sel"></select></div>
+    <div class="st-row"><button class="st-btn" onclick="testVoice()">▶ Probar voz</button><span id="v-test" class="msg"></span></div>
+  </div>
+
+  <div class="st-card" style="display:none" id="s-vid-card">
+    <div class="st-title">Ejercicios con videos</div>
+    <div class="st-row"><span class="st-ic">✂</span><div class="grow"><b>Palabras por frase</b><small>Cómo se cortan las frases en Hablar, Dictado, Ordenar y Completar</small></div><div class="stepper"><button onclick="stStep(-1)">−</button><input id="s-chunk" type="number" min="3" max="9" readonly><button onclick="stStep(1)">+</button></div></div>
+  </div>
+
+  <div class="st-card">
+    <div class="st-title">Tus datos</div>
+    <div id="s-acc" class="st-accl"></div>
+    <div class="st-acts">
+      <button class="st-act" onclick="exportData()"><span class="st-ai">⬇</span><b>Exportar copia</b><small>Descarga un archivo con todo tu progreso</small></button>
+      <label class="st-act"><input type="file" accept=".json" hidden onchange="importData(this.files[0])"><span class="st-ai">⬆</span><b>Importar copia</b><small>Restaura tu progreso desde ese archivo</small></label>
+      <button class="st-act" onclick="askPersist()"><span class="st-ai">🛡</span><b>Proteger datos</b><small>Pide al navegador que no los borre</small></button>
+    </div>
+    <details class="st-adv"><summary>Almacenamiento y audio sin conexión</summary>
+      <div id="s-store" class="msg" style="margin:8px 0"></div>
+      <p id="s-lib" class="msg"></p>
+      <div class="row"><button class="st-btn" onclick="libAll();setTimeout(fillLib,500)">⬇ Guardar la pronunciación de mis palabras</button><button class="st-btn" onclick="clearCache()">🧹 Limpiar caché</button></div>
+      <p class="msg">Limpiar caché borra traducciones y diccionario temporales; tus palabras, progreso y archivos se conservan. El reconocimiento de voz funciona en Chrome, Edge y Safari; Brave suele desactivarlo.</p>
+    </details>
+  </div>
+
+  <div class="st-card own">
+    <div class="st-title">Administrador <span class="chip">solo tú lo ves</span></div>
+    <details class="st-adv" open><summary>🧠 IA (Gemini) <span id="c-g" class="chip"></span></summary>
+      <label class="lab">API Key de Google Gemini</label>
+      <div class="row"><input id="s-gkey" type="password" class="grow" placeholder="AIza... o AQ...." autocomplete="off"><button onclick="togglePw('s-gkey')" title="Mostrar/ocultar">👁</button></div>
+      <label class="lab">Modelo</label><input id="s-gmodel" style="width:100%" placeholder="gemini-3.5-flash-lite">
+      <div class="row" style="margin-top:8px"><button class="st-btn" onclick="testGemini()">⚡ Probar conexión</button><span id="g-test" class="msg"></span></div>
+      <p class="msg">También la usan el Tutor, "Explicar" y la transcripción de audios. La clave sale de aistudio.google.com → Get API key.</p>
+    </details>
+    <details class="st-adv"><summary>🔎 Búsqueda en YouTube <span id="c-y" class="chip"></span></summary>
+      <label class="lab">API Key de YouTube</label>
+      <div class="row"><input id="s-api" type="password" class="grow" placeholder="AIza..." autocomplete="off"><button onclick="togglePw('s-api')" title="Mostrar/ocultar">👁</button></div>
+      <p class="msg">Cada búsqueda gasta 100 de 10.000 unidades diarias (≈100 búsquedas).</p>
+    </details>
+    <details class="st-adv"><summary>☁ Worker de Cloudflare <span id="c-w" class="chip"></span></summary>
+      <label class="lab">URL del Worker</label><input id="s-worker" style="width:100%" placeholder="https://tu-worker.tu-usuario.workers.dev">
+      <p class="msg">Para crearlo: dash.cloudflare.com → Workers &amp; Pages → Create → Worker → Edit code, pega este código y Deploy.</p>
+      <pre id="wcode"></pre><button class="st-btn" onclick="copyWorker()">Copiar código</button>
+    </details>
+    <details class="st-adv" ontoggle="if(this.open)pfAdm()"><summary>🏆 Tiempos del reto de speaking</summary>
+      <p class="msg">Un ciclo por línea: B01 1:00. Se guarda en tu cuenta. El valor general está en content/speak_goals.json.</p>
+      <textarea id="pf-adm" rows="8" style="width:100%"></textarea><label class="lab">Nota mínima para aprobar</label><input id="pf-adm-min" type="number" min="50" max="100" style="width:100%">
+      <div class="row"><button class="st-btn" onclick="pfAdmSave()">Guardar</button><button class="st-btn" onclick="delete spS().goals;save();pfAdm();toast('Valores originales')">Restaurar</button><button class="st-btn" onclick="delete spS().cy0;save();toast('Elige de nuevo tu ciclo en Speaking')">Cambiar mi ciclo inicial</button></div>
+    </details>
+    <details class="st-adv"><summary>💎 Premium (pruebas)</summary>
+      <div class="st-row" style="border:none"><div class="grow"><b>Ver la app como usuario gratis</b><small>Para revisar qué ve alguien sin Premium (B2, C1 y C2 bloqueados; 3 clases gratis por nivel hasta B1).</small></div><label class="sw"><input type="checkbox" id="s-simfree" onchange="S.simFree=this.checked;save();toast(this.checked?'Viendo como usuario gratis':'Viendo como Premium')"><i></i></label></div>
+    </details>
+    <details class="st-adv"><summary>🔐 IA para todos sin mostrar tus claves <span id="c-wk" class="chip"></span></summary>
+      <p class="msg">En tu Worker → Settings → Variables and Secrets añade <code>GEMINI_KEY</code> y <code>YT_KEY</code>. Así cualquier persona que abra tu página tiene IA y búsqueda sin configurar nada y sin ver tus claves.</p>
+      <p class="msg">🔒 En Google Cloud → Credenciales, limita cada clave a <code>https://isaguiprogrammer.github.io/*</code>.</p>
+      <div class="row"><button class="st-btn" onclick="wPing().then(updChips)">🔄 Comprobar Worker</button><button class="st-btn" onclick="S.owner=false;save();toast('Ajustes de administrador ocultos. Para verlos otra vez abre la página con #admin al final del enlace');fillSettings()">🙈 Ocultar esta sección</button></div>
+    </details>
+  </div>
+
+  <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 27</span></div>
+ </div>
+</section>
+

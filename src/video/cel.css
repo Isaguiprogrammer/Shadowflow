@@ -1,0 +1,2 @@
+@media(max-width:800px){body:has(#v-study:not(.hide) #studywrap:not(.hide)) main{padding-top:10px;padding-bottom:0}#studywrap{height:calc(100dvh - 146px - env(safe-area-inset-bottom))}.vs-pc{display:none}#studymain .vidw{width:min(100%,calc(38dvh*16/9))}
+ #drawer{top:auto;left:0;right:0;width:auto;max-height:82dvh;border-radius:18px 18px 0 0;padding-bottom:calc(20px + env(safe-area-inset-bottom))}}

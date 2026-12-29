@@ -1,0 +1,46 @@
+<section id="v-study" class="hide">
+  <div class="vbar"></div>
+  <div id="nostudy"><p class="msg">Elige un video de YouTube (🔎) o abre un audio/video de tu dispositivo.</p><button class="on" onclick="document.getElementById('file3').click()">📁 Abrir audio o video local (mp3, mp4, webm, mov, m4a, wav)</button></div>
+  <div id="studywrap" class="hide">
+    <div id="studymain">
+      <div class="vs-l">
+        <div class="vidw"><div class="vid"><div id="ytbox"><div id="ytp"></div></div><video id="locvid" class="hide" controls playsinline></video>
+          <div class="vs-c" id="vsc" role="group" aria-label="Moverse por el video"><span>
+            <button onclick="step(-1)" title="Línea anterior" aria-label="Línea anterior">⏮</button><button class="vs-sk" onclick="skip(-10)" aria-label="Retroceder 10 segundos">−10</button></span><span>
+            <button class="vs-sk" onclick="skip(10)" aria-label="Avanzar 10 segundos">+10</button><button onclick="step(1)" title="Línea siguiente" aria-label="Línea siguiente">⏭</button></span></div></div></div>
+        <div id="verr" class="msg err" role="status"></div>
+        <div id="resbar" class="resbar hide"></div>
+        <div class="vs-h"><button class="vs-bk" onclick="nvBack()" aria-label="Atrás"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="grow"><b id="vtitle"></b><div class="vs-m"><span id="vch" class="ell"></span><select id="vlv" class="lvsel" aria-label="Nivel del video" onchange="setVidLv(this.value)"></select></div></div></div>
+        <div class="vs-o">
+          <button id="favbtn" onclick="toggleFav()">☆ Guardar</button>
+          <select id="mode" onchange="setMode(this.value)" aria-label="Qué hacer con el video"><option value="read">Leer</option><option value="speak">Hablar</option><option value="dict">Dictado</option><option value="order">Ordenar</option><option value="cloze">Huecos</option></select>
+          <button id="drbtn" onclick="toggleDrawer()" aria-expanded="false" aria-label="Más opciones">Más</button>
+        </div>
+      </div>
+      <div id="stage"><div id="subs" class="subs"></div><div id="practice" class="hide"></div></div>
+    </div>
+    <aside id="drawer" role="dialog" aria-label="Opciones del video">
+      <div class="row vs-dh"><h3 class="grow">Opciones del video</h3><button onclick="toggleDrawer()" aria-label="Cerrar">✕</button></div>
+      <label class="vs-sp"><span class="grow">Velocidad</span><select id="speed" onchange="setSpeed(this.value)" aria-label="Velocidad"><option value="0.5">0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select></label>
+      <button class="vs-sw" id="loopbtn" aria-pressed="false" onclick="toggleLoop()">Repetir la línea actual</button>
+      <button class="vs-sw" id="apbtn" aria-pressed="false" onclick="toggleAP()">Pausar al final de cada línea</button>
+      <button class="vs-sw" id="vidloopbtn" aria-pressed="false" onclick="vidLoopToggle()">Repetir el video al terminar</button>
+      <button class="vs-sw vs-pc" id="cinebtn" aria-pressed="false" onclick="toggleDrawer();cineToggle()">Ampliar el video</button>
+      <h4>Subtítulos</h4>
+      <p class="msg">Ahora: <span id="srclabel">—</span></p>
+      <div class="row"><button onclick="toggleDrawer();aiTranscribeStudy()">Hacerlos de nuevo con IA</button><button id="prebtn" class="hide" onclick="preStart(true)">Marcar cada palabra a tiempo</button></div>
+      <details id="dsync"><summary>Van adelantados o atrasados: <span id="offlabel">+0.0s</span></summary>
+        <div class="row"><button onclick="nudge(-.5)">Adelantar</button><button onclick="nudge(.5)">Retrasar</button><button onclick="setOff(0);setScale(1)">Restablecer</button></div>
+        <p class="msg">También puedes mantener pulsada la línea que estás oyendo.</p>
+      </details>
+      <details id="dsrc"><summary>Usar otro texto o la letra de una canción</summary>
+        <div class="row"><input id="lq" class="grow" placeholder="Artista - Canción" aria-label="Artista y canción"><button onclick="lyricsSearch()">Buscar letra</button></div>
+        <div id="lres"></div>
+        <textarea id="raw" placeholder="Pega aquí el texto o los subtítulos" aria-label="Texto o subtítulos"></textarea>
+        <div class="row"><button class="on" onclick="applyManual()">Usar este texto</button><button onclick="document.getElementById('subfile').click()">Subir un archivo</button><input type="file" id="subfile" class="hide" accept=".srt,.vtt,.lrc,.txt,text/*" onchange="loadSubFile(this.files[0])"></div>
+        <p id="srcmsg" class="msg"></p>
+      </details>
+    </aside>
+  </div>
+</section>

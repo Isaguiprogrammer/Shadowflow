@@ -1,0 +1,35 @@
+/* v38 */
+.lx-area{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
+.lx-area button{display:flex;align-items:center;gap:12px;text-align:left;padding:12px 14px;border-radius:16px;background:var(--p);border:1.5px solid var(--b2);color:var(--t)}
+.lx-area button b{display:block;font-size:1rem}.lx-area button small{display:block;color:var(--m);font-weight:500;font-size:.75rem;margin-top:2px}
+.lx-area button.on{background:linear-gradient(135deg,color-mix(in srgb,var(--m) 17.6%,transparent),color-mix(in srgb,var(--a) 10.8%,transparent));border-color:var(--a);color:var(--t);box-shadow:0 10px 26px -14px color-mix(in srgb,var(--m) 72%,transparent)}
+.lx-area button.on small{color:#dde0de}html.light .lx-area button.on small{color:var(--a)}
+.la-ic{font-size:1.7rem}
+@media(max-width:520px){.lx-area button small{display:none}.la-ic{font-size:1.3rem}}
+#st-savebar{position:sticky;bottom:calc(10px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;gap:12px;margin:18px 0 8px;padding:12px 14px;border-radius:16px;background:var(--p);border:1px solid var(--b2);box-shadow:0 12px 30px -12px rgba(0,0,0,.6)}
+#st-savebar .og-cta{width:auto;padding:10px 18px;margin:0}
+@media(max-width:700px){#st-savebar{bottom:calc(84px + env(safe-area-inset-bottom))}}
+html.tlx .wl,html.tlx .sn,html.tlx .lx-stem,html.tlx .lx-orig,html.tlx .ex-fix,html.tlx .gword,html.tlx .lx-ex,html.tlx .ex-text div{unicode-bidi:plaintext}
+html.tl-rtl .wl,html.tl-rtl .sn{text-align:start}
+/* v39 */
+.ownv{display:none}body.isowner .ownv{display:block}
+#s-viewcard{border-color:rgba(251,191,36,.45);background:linear-gradient(135deg,rgba(251,191,36,.08),transparent 60%),var(--p)}
+#vwpill{position:fixed;left:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9000;border-radius:999px;padding:8px 14px;font-size:.78rem;font-weight:800;background:#fbbf24!important;color:#1c1917!important;border:none;box-shadow:0 10px 24px -8px rgba(0,0,0,.6)}
+@media(max-width:700px){#vwpill{bottom:calc(84px + env(safe-area-inset-bottom))}}
+.lib-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.lib-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}@media(max-width:700px){.lib-grid{grid-template-columns:1fr 1fr}}
+.lib-grid>div{background:var(--p2);border:1px solid var(--b);border-radius:12px;padding:10px}.lib-grid b{font-size:.82rem}.lib-grid small{color:var(--m);font-size:.72rem}
+.lib-bar{height:6px;border-radius:9px;background:var(--p3);overflow:hidden;margin:6px 0 3px}.lib-bar i{display:block;height:100%;background:var(--a);border-radius:9px}.lib-bar.big{height:9px}
+.lib-run{margin-top:10px}
+.pw-lvb{font-size:.7rem;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--a);color:#0c0f13;margin-left:6px}
+.pw-lvb.lv-A1{background:#4ade80}.pw-lvb.lv-A2{background:#a3e635}.pw-lvb.lv-B1{background:var(--a)}.pw-lvb.lv-B2{background:var(--a)}.pw-lvb.lv-C1{background:#d79aa8}.pw-lvb.lv-C2{background:#f87171}
+#tut{position:fixed;inset:0;z-index:9800;display:none}#tut.on{display:block}
+.tut-hole{position:fixed;border-radius:14px;box-shadow:0 0 0 9999px rgba(3,4,8,.72);border:2px solid var(--a);transition:all .25s cubic-bezier(.2,.9,.3,1);pointer-events:none}
+.tut-bub{position:fixed;width:min(320px,calc(100vw - 20px));background:var(--p);border:1px solid var(--b2);border-radius:16px;padding:14px 16px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7);animation:tutIn .25s ease}
+.tut-bub b{font-size:1rem}.tut-bub p{margin:6px 0 10px;color:var(--m);font-size:.88rem;line-height:1.45}.tut-k{font-size:.7rem;font-weight:800;color:var(--at);letter-spacing:.06em}
+@keyframes tutIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+#st-tutbtn{white-space:nowrap}
+.tut-act{display:flex;gap:8px;justify-content:space-between;align-items:center}
+#st-savebar{flex-wrap:wrap}#st-savebar .msg{min-width:180px}
+.tg-steps{display:flex;flex-direction:column;gap:4px;font-size:.82rem;color:var(--m);align-self:stretch;text-align:left;background:var(--p2);border-radius:12px;padding:10px 12px}.tg-bg{margin-top:4px;font-size:.8rem}
+/*MONCSS-START*/

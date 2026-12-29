@@ -1,0 +1,16 @@
+<section id="v-search" class="hide">
+  <div class="vbar"></div>
+  <div id="ls-path"></div>
+  <div class="hero vs-sh"><div class="grow"><h2>YouTube</h2><p class="msg">Música, podcasts, charlas o series, con subtítulos y traducción en cada línea.</p></div><button onclick="mnGo('study','favs')">☆ Guardados</button></div>
+  <div class="row">
+    <div class="grow sbox"><input id="q" style="width:100%" autocomplete="off" placeholder="Busca (cualquier orden de palabras) o pega un enlace"><div id="sug" class="sug hide"></div></div>
+    <select id="s-dur" style="display:none" title="Duración de los videos" onchange="S.sdur=this.value;save();if($('q').value.trim())doSearch()"><option value="all">⏱ Hasta 60 min</option><option value="short">Cortos · menos de 4 min</option><option value="medium">Medios · 4 a 20 min</option><option value="long">Podcasts · 20 a 60 min</option><option value="xlong">Largos · 1 a 3 horas</option></select>
+    <button class="on" onclick="doSearch()">Buscar</button>
+  </div>
+  <div id="s-chips" class="qchips"></div>
+  <p id="smsg" class="msg"></p>
+  <div id="results" class="grid"></div>
+</section>
+
+<section id="v-favs" class="hide"><div class="vbar"></div><div class="lhead"><div class="grow"><h2>Videos guardados</h2></div><button onclick="fdNew()">＋ Nueva carpeta</button></div><div id="fdbar" class="fdbar"></div><div id="favgrid" class="grid"></div></section>
+

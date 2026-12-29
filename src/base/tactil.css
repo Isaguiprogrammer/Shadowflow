@@ -1,0 +1,17 @@
+/* css:limpieza */
+.lz-gs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:0 0 14px}.ue-it.lz-g{align-items:flex-start;gap:12px}.ue-it.lz-g::after{display:none}.lz-g .lz-b{color:var(--at);margin-top:2px}.lz-no .ue-ic,.lz-no b{color:var(--m)}
+.lz-a>summary small{font-size:.875rem;font-weight:400}.lz-i{margin:0 0 12px}.lz-l{margin:4px 0 8px;font-weight:600}.lz-a .row{margin-bottom:10px}.lz-v{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:4px 0 14px}
+/* se toca con el dedo: 44 px de alto y filas ordenadas */
+@media(max-width:800px),(pointer:coarse){
+.row.seg>button,.seg>button,.ls-lv button,.fil button,.qchip,.al-tabs button,.al-tools button,.al-now button,.al-qcfg,.al-menu button,.rx-ops button,.cl-act button,#vbody .row>button,#vbody select,#rd-main .row button,.lz-v select,#ls-path .row button,.ls-pl button,.gend button,.cl-head>button:first-child,.cl-head>button,.al-head>button,.tgt button,#v-search>.row>button{min-height:44px}
+.row.seg>button,.seg>button,.ls-lv button,.ls-pl button,.cl-act button{min-width:44px}
+.row.seg,.ls-lv,.fil,.qchips{gap:8px}.ls-lv button{flex:1 1 44px;max-width:96px;padding:6px 10px}
+.fil button{flex:1 1 auto;padding:6px 10px;font-size:.875rem}.fil .msg{flex-basis:100%}
+.qchip{padding:8px 14px;font-size:.9rem}
+.al-more>button{width:44px;height:44px}.sfp-bar button{min-width:44px;min-height:44px}.sfp-bar{gap:0;padding:8px 6px}.sfp-host.aud{height:312px}
+}
+@media(max-width:400px){#rd-path .row.seg{gap:6px}#rd-path .row.seg>button{flex:1 1 38px;min-width:38px;padding:8px 4px}.ls-pl .ls-sp{gap:5px}.ls-pl .ls-sp button{min-width:36px;padding:5px 8px}}
+@media(max-width:600px){.lz-gs{grid-template-columns:repeat(2,minmax(0,1fr))}.ue-it.lz-g{padding:12px;gap:8px;min-height:84px}.lz-g .ue-ic{width:22px;font-size:1.2rem}
+.lz-a .row.seg>button{flex:1 1 100%;text-align:left}.lz-a .row>button{flex:1 1 auto}}
+/* fin css:limpieza */
+

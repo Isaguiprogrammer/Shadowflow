@@ -1,0 +1,42 @@
+# ShadowFlow: cómo trabajar aquí
+App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin framework. El dueño escribe en español, no programa y usa sobre todo el celular. Respóndele en español, corto y sin tecnicismos.
+
+## Regla principal: ir solo a lo que pide
+1. El código está en `src/`, una carpeta por pantalla. **`index.html` lo genera `tools/armar.py`: no se edita ni se lee.**
+2. Busca, no leas de corrido: `docs/MAPA.md` dice qué archivo es cada cosa; `grep "^nombre " docs/funciones.txt` da archivo y línea. Con `npm i && npm run indice`: `npm run buscar -- nombre` (código y quién la usa) y `npm run usos -- nombre`.
+3. No abras `src/contenido/` ni `src/base/datos-niveles.js`: son datos enormes.
+
+| Dice | Carpeta |
+|---|---|
+| Inicio, misión, racha, búho, cartas | `src/inicio` |
+| Usuario nuevo, bienvenida | `src/bienvenida` |
+| YouTube, video, subtítulos, guardados, carpetas | `src/video` |
+| Listening, audios | `src/listening` |
+| Reading, libros | `src/reading` |
+| Speaking, voz, Mi ciclo, Reto, Examen | `src/speaking` |
+| Writing, conversaciones escritas | `src/writing` |
+| Práctica por temas, Test de nivel | `src/gramatica` |
+| Mis errores | `src/errores` |
+| Clases | `src/aprender` |
+| Palabras, frases, Juegos, Mis clases | `src/vocabulario` |
+| Perfil, nivel, estadísticas, plan | `src/perfil`, `src/seguimiento` |
+| Ajustes | `src/ajustes` |
+| Menús, «Volver», cuenta, IA, colores | `src/base` |
+
+## Celular y PC
+- «En el CEL se ve mal» → solo `src/<pantalla>/cel.css` (hasta 800 px). «En la PC» → solo `src/<pantalla>/pc.css` (desde 801 px). Lo de una no afecta a la otra. En video, `listas-cel.css` son las listas.
+- Un arreglo de aparato no toca `estilos.css`. Si hace falta cambiar JS o HTML, mira los dos.
+
+## Probar en proporción al cambio
+- Cambio pequeño: `python3 tools/armar.py && node tools/revisar.js && node tools/pruebas/ver.js <pantalla> <cel|pc>` y mirar esa captura (`/tmp/sf/`). Nada más.
+- JS compartido (`src/base`) o varias pantallas: además `bash tools/pruebas/completas.sh`.
+- Publicar: `bash tools/publicar.sh <número> "qué cambió"` (sube a `main`; GitHub Pages tarda 1–2 min). La última versión está en `src/base/cuerpo.html`.
+- Di siempre la versión y qué no se probó (celular real, micrófono, IA real).
+
+## No romper
+- Nunca borrar datos del usuario: `localStorage` `shadowflow_v5`, IndexedDB, progreso, vocabulario. Datos nuevos en `S` se unen con `SF_MERGE`.
+- Parchar, no reescribir. No eliminar contenido sin que lo pida.
+- El repositorio es público: ninguna clave de IA o YouTube, ni documentos privados del dueño. Las claves viven en su Worker de Cloudflare. La de Firebase es pública a propósito.
+- El orden de `src/orden.txt` importa: varias funciones se envuelven más abajo.
+- Reglas de diseño en `DESIGN.md`; lee solo la parte de la pantalla que toques.
+- `tools/inject_mon.py`, `gen_cls_js.py` y `palettes.py` son de antes de separar el código y escriben en `index.html`: no usarlos sin adaptarlos a `src/`.

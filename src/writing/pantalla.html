@@ -1,0 +1,35 @@
+<section id="v-writing" class="hide">
+  <div class="row seg" id="wr-seg"><button id="wv-free" class="on" onclick="wrView('free')">✍ Libre</button><button id="wv-path" onclick="wrView('path')">🎯 Textos por nivel</button><button id="wv-esq" onclick="wrView('esq')">💬 Conversaciones</button><button id="w-hbtn" onclick="wrHistToggle()">⭐ Guardados (<span id="w-hn">0</span>)</button></div>
+  <div id="w-path" class="hide"></div><div id="w-esq" class="hide"></div>
+  <div class="sheet wrhead">
+    <div class="wrtop">
+      <div><div class="wrttl">Escribir libre</div><div class="msg" style="margin:2px 0 0">Elige el tipo de texto, crea una tarea, escribe y pulsa Revisar.</div></div>
+      <span id="w-ai" class="wrai"></span>
+    </div>
+    <div class="wrgrid">
+      <div class="wrf"><span class="wrl">1 · Tipo de texto</span><div id="w-types" class="wrseg"></div>
+        <select id="w-type" class="hide"><option>Essay</option><option>Email</option><option>Review</option><option>Story</option></select></div>
+      <div class="wrf"><span class="wrl">2 · Nivel</span><div class="wr-lvchip">Tu nivel: <b class="rd-lv"></b> <small class="msg">(cámbialo arriba)</small></div><select id="w-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select></div>
+      <div class="wrf"><span class="wrl">3 · Extensión</span><select id="w-len" title="Extensión del boceto modelo" onchange="S.wr.len=this.value;save();wrCount();renderWrGuide()"></select></div>
+    </div>
+    <div class="wrf" style="margin-top:10px"><span class="wrl">4 · Palabras que quieres usar (opcional)</span>
+      <div class="row" style="margin:4px 0 0"><button onclick="wrPick()">🎲 3 al azar</button><button onclick="pkOpen('wr')">🔎 Elegir mis palabras</button><div id="w-words" class="row grow" style="margin:0"></div></div>
+    </div>
+    <div id="wr-pick" class="hide sheet" style="margin:10px 0 0"></div>
+    <div class="row wract"><button class="on big2" onclick="wrGuide()">✨ Crear tarea</button><button id="w-sbtn" onclick="wrToggleSample()">👁 Ocultar boceto</button></div>
+  </div>
+  <div id="w-hist" class="sheet hide" style="margin-bottom:10px"></div>
+  <div id="w-pbar"></div>
+  <div id="w-guide"></div>
+  <div class="sheets">
+    <div class="sheet">
+      <div class="sh" id="w-tlabel">Tu texto</div>
+      <textarea id="w-text" placeholder="Write your text here... (deja una línea en blanco entre párrafos)" autocapitalize="sentences"></textarea>
+      <div id="w-view" class="annot hide"></div>
+      <div class="row" style="margin-top:8px"><span id="w-count" class="msg"></span><span class="grow"></span><button id="w-edit" class="hide" onclick="wrEdit()">✏ Editar</button><button onclick="wrSaveDraft()" title="Guardar este texto sin revisarlo">⭐ Guardar</button><button class="on" onclick="wrCheck()">✔ Revisar</button></div>
+      <div id="w-legend" class="msg hide"><span class="hr">rojo</span> errores · <span class="hy">amarillo</span> repetidas/básicas · <span class="hb">azul</span> buenos conectores</div>
+    </div>
+    <div class="sheet"><div class="sh">Corrección</div><div id="w-analysis"><p class="msg">Escribe tu texto y pulsa Revisar.</p></div></div>
+  </div>
+</section>
+

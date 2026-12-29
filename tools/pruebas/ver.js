@@ -1,0 +1,30 @@
+// Mira UNA pantalla: captura + errores + desbordes + textos cortados + botones pequeños + contraste.
+//   node tools/pruebas/ver.js video cel            pantallas: ver la lista P · aparato: cel | pc | ambos · tema: claro
+//   node tools/pruebas/ver.js video cel --js "toggleDrawer()"      ejecuta algo antes de la captura
+const {chromium}=require('./nav'),fs=require('fs'),A=process.argv.slice(2),OUT=process.env.OUT||'/tmp/sf';fs.mkdirSync(OUT,{recursive:true});
+const m=(g,a,b)=>`show('${g}');mnGo('${a}','${b}')`;
+const P={inicio:"show('home')",output:"show('output')",input:"show('input')",english:"show('english')",perfil:"show('progress')",estadisticas:"show('progress');pTab('st')",ajustes:"show('settings')",
+ escribir:m('output','writing','free'),textos:m('output','writing','path'),conversaciones:m('output','writing','esq'),speaking:m('output','speak','esq'),resistencia:m('output','speak','rst'),libre:m('output','speak','lib'),reto:m('output','speak','ret'),examen:m('output','speak','exa'),
+ buscar:m('input','study','search')+";$('q').value='english';doSearch()",listening:m('input','study','path'),audios:m('input','study','listening'),guardados:m('input','study','favs'),historial:m('input','study','vhist'),video:"openYT(_V[0])",
+ reading:m('input','reading','path'),temas:m('english','use','use'),errores:m('english','use','err'),test:m('english','test','test'),clases:m('english','learn','home'),clases2:m('english','learn','lv'),palabras:m('english','vocab','words'),juegos:m('english','vocab','games'),bienvenida:''};
+const [pan,ap='ambos']=A.filter(x=>x[0]!=='-'&&x!=='claro'&&A[A.indexOf(x)-1]!=='--js'),js=A.includes('--js')?A[A.indexOf('--js')+1]:'';
+if(!(pan in P)){console.log('Pantallas: '+Object.keys(P).join(', '));process.exit(1)}
+const D={cel:{viewport:{width:360,height:705},isMobile:true,hasTouch:true,deviceScaleFactor:2},pc:{viewport:{width:1366,height:768}}};
+(async()=>{const S0=await require('./servidor')(),b=await chromium.launch();let mal=0;
+for(const d of ap==='ambos'?['cel','pc']:[ap]){const c=await b.newContext({...D[d],serviceWorkers:'block',reducedMotion:'reduce'}),p=await c.newPage(),er=[];p.on('pageerror',e=>er.push(e.message));
+ await c.route(/^https?:\/\/(?!localhost)/,r=>/ytimg/.test(r.request().url())?r.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180"><rect width="320" height="180" fill="#46708f"/></svg>'}):r.abort());
+ await p.goto(`http://localhost:${S0.puerto}/index.html`);await p.waitForTimeout(900);
+ if(pan!=='bienvenida'){await p.evaluate(th=>{thSet(th);S.onboarded=true;S.onb2=1;S.tl='en';S.level='B1';S.owner=true;S.wcap={gem:true,yt:true,ts:Date.now()};$('onb').classList.add('hide');document.body.classList.remove('obopen');['header','main'].forEach(q=>document.querySelector(q).inert=false);S.tut={all:1};Object.keys(TUT).concat('menu','tabs').forEach(k=>S.tut[k]=1);
+  const T=['The benefits of doing nothing ⏲️ 6 Minute English','twenty one pilots - Ride (Official Video)','How to speak so that people want to listen | Julian Treasure','Adele - Hello','Why do we dream? - Amy Adkins'];window._V=T.map((t,i)=>{const id=String.fromCharCode(97+i).repeat(11);S.vlv[id]={lv:['B1','B1','B2','A2','C1'][i],src:'ai'};return{id,title:t,ch:'BBC Learning English',thumb:'https://i.ytimg.com/vi/'+id+'/mqdefault.jpg',dur:(i+2)*97}});
+  S.folders=[{id:'f1',name:'Música',ic:'🎵'}];S.favs=_V.slice(0,3).map((v,i)=>({...v,fd:i?'f1':''}));S.vhist=_V.map((v,i)=>({type:'yt',...v,ts:Date.now()-i*4e6}));searchVideos=async()=>_V;S.cache.aaaaaaaaaaa=[1,2,3,4,5].map(i=>({s:i*4,e:i*4+4,t:'This is line number '+i+' of the video, and it goes on.'}));
+  window.YT={Player:function(e,o){Object.assign(this,{loadVideoById(){},playVideo(){},pauseVideo(){},seekTo(){},destroy(){},setPlaybackRate(){},getPlayerState:()=>2,getCurrentTime:()=>5,getDuration:()=>300,getVideoData:()=>({})});setTimeout(()=>o.events.onReady(),50)}}},A.includes('claro')?'light':'dark');
+  await p.evaluate(async()=>{await spLoad();await rmLoad()});await p.evaluate(require('./state.js')).catch(()=>{});await p.evaluate(P[pan])}
+ await p.waitForTimeout(1100);if(js){await p.evaluate(js);await p.waitForTimeout(500)}
+ const f=`${OUT}/${pan}-${d}.png`;await p.screenshot({path:f});
+ await p.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+ const r=await p.evaluate(async cel=>{const vis=e=>e.checkVisibility({checkOpacity:true,checkVisibilityCSS:true})&&e.getBoundingClientRect().width>1,n=e=>((e.tagName==='SELECT'?e.options[e.selectedIndex]?.text:e.innerText)||e.getAttribute('aria-label')||e.id||e.className||'').toString().trim().replace(/\s+/g,' ').slice(0,30),B=[...document.querySelectorAll('button,select,a[href],input')].filter(e=>vis(e)&&!e.closest('body>header'));
+  const x=await axe.run(document,{runOnly:['color-contrast','button-name','label','select-name'],resultTypes:['violations']});
+  const cut=B.filter(e=>{if(e.tagName!=='SELECT')return e.scrollWidth>e.clientWidth+2&&getComputedStyle(e).overflowX!=='auto';const s=getComputedStyle(e),q=document.createElement('canvas').getContext('2d');q.font=s.font;return q.measureText(e.options[e.selectedIndex]?.text||'').width+parseFloat(s.paddingLeft)+parseFloat(s.paddingRight)+18>e.clientWidth+1}).map(n);
+  return{desborde:document.documentElement.scrollWidth>innerWidth+1,cortados:[...new Set(cut)],pequenos:cel?[...new Set(B.filter(e=>{const q=e.getBoundingClientRect();return e.tagName!=='INPUT'&&(q.height<40||q.width<32)&&!e.closest('p,.wl')}).map(n))]:[],axe:x.violations.map(v=>v.id+': '+v.nodes.slice(0,4).map(k=>k.target[0]).join(' | '))}},d==='cel');
+ const ok=!er.length&&!r.desborde&&!r.cortados.length;if(!ok)mal++;console.log((ok?'BIEN ':'MAL  ')+pan+' '+d+' → '+f);er.length&&console.log('  errores:',er.slice(0,3));r.desborde&&console.log('  se sale de la pantalla');r.cortados.length&&console.log('  textos cortados:',r.cortados.slice(0,6));r.pequenos.length&&console.log('  botones pequeños:',r.pequenos.slice(0,6));r.axe.length&&console.log('  accesibilidad:',r.axe.join(' ; ').slice(0,300));await c.close()}
+await b.close();S0.cerrar();process.exit(mal?1:0)})();

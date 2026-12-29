@@ -1,0 +1,2 @@
+@media(min-width:1000px),(orientation:landscape) and (max-height:520px){#studymain{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(300px,1fr);gap:20px}.vs-l{overflow-y:auto}#studymain .vidw{width:100%}#stage{min-height:0}}
+@media(min-width:1000px){#studymain .vidw{width:min(100%,calc((100dvh - 300px)*16/9))}}

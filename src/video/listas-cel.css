@@ -1,0 +1,14 @@
+@media(max-width:800px){
+ .vs-sh .msg,.vs-sh h2{display:none}.vs-sh{margin:-62px 0 16px;min-height:46px;justify-content:flex-end;pointer-events:none}.vs-sh .grow{display:none}.vs-sh button,#v-favs .lhead button{pointer-events:auto;min-height:46px}
+ #v-favs .lhead{display:block;position:relative;margin:0 0 10px}#v-favs .lhead h2{font-size:1.35rem}#v-favs .lhead button{position:absolute;right:0;top:-66px}
+ #s-chips,#fdbar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*var(--pad)) 10px;padding:2px var(--pad) 4px}#s-chips>*,#fdbar>*{flex:none}#s-chips::-webkit-scrollbar,#fdbar::-webkit-scrollbar{display:none}
+ #results,#favgrid{display:flex;flex-direction:column;gap:8px}
+ #results .card,#favgrid .card{display:grid;grid-template-columns:136px minmax(0,1fr) 44px;grid-template-rows:auto auto;align-items:center;min-height:78px;transform:none}
+ #results .card.skel{height:78px!important}
+ #results .card>img,#favgrid .card>img{grid-area:1/1/3/2;width:136px;height:77px;aspect-ratio:auto;border-radius:0}
+ #results .card>div:not(.rbar),#favgrid .card>div:not(.rbar){grid-area:1/2/3/3;padding:6px 4px 6px 10px;font-size:.86rem;line-height:1.28;max-height:78px;overflow:hidden}#results .card>div:not(.rbar) br,#favgrid .card>div:not(.rbar) br{display:none}
+ .card .vt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.card .vm{display:flex;align-items:center;gap:6px;margin-top:4px}.card .vm small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}
+ #results .card .star,#favgrid .card .star,html.light #results .card .star,html.light #favgrid .card .star{position:static;grid-area:1/3/3/4;width:44px;height:44px;padding:0;background:none;border:0;box-shadow:none;color:var(--t)}
+ #results .card .dur,#favgrid .card .dur{top:auto;bottom:auto;left:0;grid-area:2/1;position:relative;align-self:end;justify-self:end;left:-5px;top:-6px;z-index:1}
+ #results .card .rbar,#favgrid .card .rbar{right:auto;width:136px}.card .rtime{display:none}#favgrid .card .fdtag{display:none}
+}

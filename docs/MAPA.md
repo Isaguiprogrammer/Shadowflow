@@ -1,0 +1,167 @@
+# Mapa del código
+
+Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/funciones.txt`.
+
+## ajustes
+- `src/ajustes/cel.css` · 3 líneas, 1 KB
+- `src/ajustes/pc.css` · 3 líneas, 1 KB
+- `src/ajustes/pantalla.html` · 86 líneas, 10 KB
+- `src/ajustes/ajustes.js` · 80 líneas, 9 KB · 12. AJUSTES Y COPIAS
+
+## aprender
+- `src/aprender/estilos-juegos-curso.css` · 217 líneas, 29 KB
+- `src/aprender/estilos.css` · 163 líneas, 22 KB
+- `src/aprender/estilos-clase.css` · 170 líneas, 21 KB
+- `src/aprender/cel.css` · 3 líneas, 1 KB
+- `src/aprender/pc.css` · 3 líneas, 1 KB
+- `src/aprender/curso.js` · 148 líneas, 75 KB · 38. APRENDER · CURSO A1–C2 (progresivo, estilo Cambridge)
+- `src/aprender/aprender.js` · 330 líneas, 49 KB · 41c. APRENDER v30: niveles, pizarra, progreso y Premium
+- `src/aprender/temario.js` · 141 líneas, 37 KB · ---------- temario completo por idioma: las clases que faltan se crean solas con IA al abr
+- `src/aprender/clase-y-meses.js` · 217 líneas, 34 KB · v44: niveles por meses (M1–M6), clase en blanco y examen final de cada mes
+
+## base
+- `src/base/cabeza.html` · 18 líneas, 2 KB
+- `src/base/estilos-1-base.css` · 285 líneas, 30 KB
+- `src/base/estilos-2-movil.css` · 31 líneas, 3 KB
+- `src/base/estilos-3-v32-v33.css` · 113 líneas, 16 KB
+- `src/base/estilos-4-v34-v39.css` · 173 líneas, 34 KB
+- `src/base/tema-claro.css` · 28 líneas, 3 KB
+- `src/base/estilos-5-v38.css` · 35 líneas, 5 KB
+- `src/base/diseno.css` · 304 líneas, 37 KB
+- `src/base/diseno-2.css` · 131 líneas, 18 KB
+- `src/base/tactil.css` · 17 líneas, 2 KB
+- `src/base/paletas.css` · 26 líneas, 7 KB
+- `src/base/navegacion.css` · 33 líneas, 5 KB
+- `src/base/cel.css` · 3 líneas, 1 KB
+- `src/base/pc.css` · 3 líneas, 1 KB
+- `src/base/cuerpo.html` · 29 líneas, 4 KB
+- `src/base/pantallas-vacias.html` · 9 líneas, 1 KB
+- `src/base/pie.html` · 10 líneas, 1 KB
+- `src/base/almacen.js` · 98 líneas, 11 KB · puntos de unión entre módulos: tareas para «Para hoy», aviso de actividad terminada y unió
+- `src/base/audio-palabras.js` · 100 líneas, 10 KB · Audio integrado: ~30.000 palabras + todo el curso, en audio/*.bin (se guarda en el disposi
+- `src/base/datos-niveles.js` · 13 líneas, 361 KB · 2b. NIVELES CEFR INTEGRADOS (instantáneo, sin IA)
+- `src/base/navegacion.js` · 56 líneas, 8 KB · 3. NAVEGACIÓN
+- `src/base/diccionario.js` · 88 líneas, 8 KB · 7. PRONUNCIACIÓN, TRADUCCIÓN, DICCIONARIO
+- `src/base/ia.js` · 79 líneas, 8 KB · 13. IA (JSON)
+- `src/base/gemini.js` · 59 líneas, 5 KB · v45.48: recordar la pestaña, seguir sonando en segundo plano
+- `src/base/tutor.js` · 50 líneas, 5 KB · 20. TUTOR IA (Aprender + Vocabulario)
+- `src/base/voz-lectura.js` · 119 líneas, 9 KB · 21. LECTURA EN VOZ ALTA (Examen → Reading)
+- `src/base/niveles.js` · 87 líneas, 8 KB · 22. NIVELES CEFR (palabras, frases, videos)
+- `src/base/celebraciones.js` · 45 líneas, 4 KB · 35. CELEBRACIONES (confeti, XP, sonidos)
+- `src/base/voz-ia.js` · 104 líneas, 9 KB · 26. FRASES DESDE CADA LÍNEA
+- `src/base/pwa.js` · 11 líneas, 1 KB · 33. PWA (app instalable)
+- `src/base/cuenta.js` · 178 líneas, 20 KB · Cuentas y sincronización (Firebase)
+- `src/base/premium-examen.js` · 123 líneas, 21 KB · v32: marca, entrada, prueba de 5, límites y examen
+- `src/base/idiomas.js` · 63 líneas, 9 KB · v36: idiomas, intro con pose, rapidez y “qué se puede tocar”
+- `src/base/idiomas-2.js` · 142 líneas, 34 KB · v38: 5 idiomas más (español, coreano, italiano, hindi, árabe)
+- `src/base/biblioteca.js` · 167 líneas, 35 KB · v39: biblioteca compartida, material ×3, niveles por idioma, vistas, tutoriales
+- `src/base/volver.js` · 32 líneas, 7 KB · RETROCEDER: un solo comportamiento en toda la app (botón, y atrás del celular)
+- `src/base/fin.html` · 3 líneas, 1 KB
+
+## bienvenida
+- `src/bienvenida/estilos.css` · 84 líneas, 14 KB
+- `src/bienvenida/cel.css` · 3 líneas, 1 KB
+- `src/bienvenida/pc.css` · 3 líneas, 1 KB
+- `src/bienvenida/bienvenida.js` · 290 líneas, 59 KB · 39. PRESENTACIÓN INICIAL (v28)
+
+## contenido
+- `src/contenido/clases-1.js` · 2025 líneas, 355 KB · 41b. CURSO COMPLETO A1→C2 (clases nuevas)
+- `src/contenido/cursos-idiomas.js` · 232 líneas, 52 KB · ---------- cursos de inicio por idioma (A1–A2) ----------
+- `src/contenido/meses-en.js` · 1080 líneas, 265 KB · textos extra para los exámenes de M5 (lectura) y M6 (escucha) de cada nivel
+- `src/contenido/meses-pt.js` · 657 líneas, 202 KB · Portugués A1: 10 clases nuevas de gramática (v44.14)
+- `src/contenido/meses-zh.js` · 449 líneas, 156 KB · Chino A1: 10 clases nuevas de gramática (v44.19)
+- `src/contenido/meses-otros.js` · 278 líneas, 525 KB · FR A1: clases nuevas (generado por gen_cls_js.py)
+
+## errores
+- `src/errores/estilos.css` · 13 líneas, 4 KB
+- `src/errores/cel.css` · 3 líneas, 1 KB
+- `src/errores/pc.css` · 3 líneas, 1 KB
+- `src/errores/errores.js` · 110 líneas, 23 KB · módulo:errores
+
+## gramatica
+- `src/gramatica/cel.css` · 3 líneas, 1 KB
+- `src/gramatica/pc.css` · 3 líneas, 1 KB
+- `src/gramatica/use-of-english.js` · 96 líneas, 20 KB · USE OF ENGLISH A1–C1: áreas, exámenes completos, prueba por nivel y repaso de errores
+- `src/gramatica/test-de-nivel.js` · 110 líneas, 24 KB · TEST DE NIVEL (solo inglés)
+- `src/gramatica/limpieza.js` · 34 líneas, 7 KB · módulo:limpieza
+
+## inicio
+- `src/inicio/estilos-viejos.css` · 39 líneas, 5 KB
+- `src/inicio/estilos-v28.css` · 192 líneas, 23 KB
+- `src/inicio/estilos.css` · 83 líneas, 17 KB
+- `src/inicio/cel.css` · 3 líneas, 1 KB
+- `src/inicio/pc.css` · 3 líneas, 1 KB
+- `src/inicio/pantalla.html` · 3 líneas, 1 KB
+- `src/inicio/viejo.js` · 22 líneas, 3 KB · 34. INICIO (dashboard)
+- `src/inicio/inicio.js` · 283 líneas, 55 KB · módulo:inicio
+
+## listening
+- `src/listening/estilos.css` · 46 líneas, 6 KB
+- `src/listening/cel.css` · 3 líneas, 1 KB
+- `src/listening/pc.css` · 3 líneas, 1 KB
+- `src/listening/barra-e-historial.js` · 69 líneas, 12 KB · 3b. LISTENING: barra, archivos e historial
+- `src/listening/examen.js` · 276 líneas, 22 KB · 19. EXAMEN · LISTENING (estilo Navigate)
+- `src/listening/audio-ia.js` · 588 líneas, 83 KB · 25. LISTENING: AUDIO GENERADO CON IA (speechSynthesis o Gemini TTS)
+- `src/listening/audios-locales.js` · 105 líneas, 20 KB · v33: Echo (mascota), reproductor propio y Audios locales
+- `src/listening/ruta-vieja.js` · 115 líneas, 16 KB · RUTA DE LISTENING
+- `src/listening/listening-en.js` · 232 líneas, 47 KB · módulo:listening
+
+## perfil
+- `src/perfil/estilos-nivel.css` · 17 líneas, 5 KB
+- `src/perfil/cel.css` · 3 líneas, 1 KB
+- `src/perfil/pc.css` · 3 líneas, 1 KB
+- `src/perfil/plan.js` · 66 líneas, 12 KB · PLAN DIARIO, RECORDATORIOS Y ESTADÍSTICAS SEMANALES
+- `src/perfil/perfil.js` · 13 líneas, 2 KB · 40. PERFIL
+- `src/perfil/progreso.js` · 52 líneas, 7 KB · 30. ALMACENAMIENTO
+- `src/perfil/nivel.js` · 96 líneas, 17 KB · módulo:bienvenida
+
+## reading
+- `src/reading/cel.css` · 3 líneas, 1 KB
+- `src/reading/pc.css` · 3 líneas, 1 KB
+- `src/reading/pantalla.html` · 118 líneas, 14 KB
+- `src/reading/reading.js` · 123 líneas, 17 KB · 15. READING
+- `src/reading/guardados-y-ruta.js` · 91 líneas, 10 KB · 23. READING: TEXTOS GUARDADOS
+- `src/reading/libros.js` · 137 líneas, 15 KB · 24. LIBROS (Project Gutenberg / Gutendex)
+- `src/reading/practica.js` · 43 líneas, 11 KB · LECTURA: por habilidad, formatos de examen, tiempo y resumen
+- `src/reading/reading-en.js` · 146 líneas, 35 KB · LECTURA EN INGLÉS: ReadingModule (A1–C2) ===================== Textos en content/read_en.j
+
+## seguimiento
+- `src/seguimiento/estilos.css` · 10 líneas, 2 KB
+- `src/seguimiento/seguimiento.js` · 139 líneas, 23 KB · módulo:seguimiento
+
+## speaking
+- `src/speaking/cel.css` · 3 líneas, 1 KB
+- `src/speaking/pc.css` · 3 líneas, 1 KB
+- `src/speaking/speaking.js` · 857 líneas, 214 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
+
+## video
+- `src/video/estilos.css` · 21 líneas, 3 KB
+- `src/video/listas-cel.css` · 14 líneas, 3 KB
+- `src/video/estilos-2.css` · 8 líneas, 2 KB
+- `src/video/cel.css` · 2 líneas, 1 KB
+- `src/video/pc.css` · 2 líneas, 1 KB
+- `src/video/buscar-y-guardados.html` · 16 líneas, 2 KB
+- `src/video/pantalla.html` · 46 líneas, 5 KB
+- `src/video/reproductor.js` · 120 líneas, 10 KB · 4. REPRODUCTOR
+- `src/video/fuentes-subtitulos.js` · 202 líneas, 14 KB · 5. FUENTES DE SUBTÍTULOS
+- `src/video/subtitulos.js` · 131 líneas, 10 KB · 6. SUBTÍTULOS, SINCRONÍA Y RENDER
+- `src/video/practica.js` · 132 líneas, 10 KB · 10. MODOS DE PRÁCTICA
+- `src/video/buscar-y-guardados.js` · 126 líneas, 14 KB · 11. BÚSQUEDA, FAVORITOS
+- `src/video/transcribir-ia.js` · 155 líneas, 12 KB · 18. TRANSCRIPCIÓN IA [MM:SS] (audio/video local)
+- `src/video/sincronia-whisper.js` · 164 líneas, 14 KB · Sincronía precisa (palabra por palabra)
+
+## vocabulario
+- `src/vocabulario/cel.css` · 3 líneas, 1 KB
+- `src/vocabulario/pc.css` · 3 líneas, 1 KB
+- `src/vocabulario/pantalla.html` · 5 líneas, 1 KB
+- `src/vocabulario/palabras.js` · 111 líneas, 12 KB · 9. VOCABULARIO, FRASES Y REPASO
+- `src/vocabulario/mis-clases.js` · 118 líneas, 21 KB · MIS CLASES: carpetas por fecha + traductor español ⇄ inglés
+- `src/vocabulario/juegos.js` · 309 líneas, 39 KB · 36. APRENDER · MINIJUEGOS DE VOCABULARIO
+
+## writing
+- `src/writing/cel.css` · 3 líneas, 1 KB
+- `src/writing/pc.css` · 3 líneas, 1 KB
+- `src/writing/pantalla.html` · 35 líneas, 4 KB
+- `src/writing/writing.js` · 286 líneas, 37 KB · 14. WRITING
+- `src/writing/ruta.js` · 60 líneas, 8 KB · Ruta de escritura
+- `src/writing/versiones.js` · 31 líneas, 8 KB · ESCRITURA: comparar versiones, errores repetidos y práctica corta

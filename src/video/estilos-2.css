@@ -1,0 +1,8 @@
+#stage{min-height:150px}
+#drawer,#drawer.open{position:fixed;z-index:70;background:var(--bg2,var(--p));border:1px solid var(--b);padding:16px;overflow-y:auto;overscroll-behavior:contain;box-shadow:0 0 0 100vmax #0009}
+#drawer{display:none;top:0;right:0;bottom:0;width:min(420px,92vw);border-radius:0}#drawer.open{display:block}
+#drawer h3{margin:0}#drawer h4{margin:20px 0 6px}#drawer .row{flex-wrap:wrap;gap:8px}#drawer .row>button{min-height:44px}.vs-dh{margin:0 0 12px}#drawer details{margin-top:10px}#drawer summary{min-height:32px;display:flex;align-items:center;gap:6px}
+.vs-sw,.vs-sw.on,html.light .vs-sw,html.light .vs-sw.on{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:50px;margin:0 0 8px;padding:0 14px;text-align:left;background:var(--btn);color:var(--t)}
+.vs-sw::after{content:"";flex:none;width:44px;height:26px;border-radius:13px;background:radial-gradient(circle at 13px 50%,var(--t) 0 9px,transparent 9.5px),color-mix(in srgb,var(--t) 22%,transparent)}.vs-sw.on::after{background:radial-gradient(circle at 31px 50%,var(--p) 0 9px,transparent 9.5px),var(--a)}
+.vs-w{padding:14px 8px;font-size:1rem}.vs-w p{color:var(--m);margin:6px 0 12px}.vs-w .row{margin-top:14px;flex-wrap:wrap}
+body.cine .vs-h,body.cine .vs-o{display:none}body.cine #studymain{display:flex}body.cine #studymain .vidw{width:min(100%,calc(78vh*16/9))}

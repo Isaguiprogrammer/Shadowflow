@@ -1,0 +1,21 @@
+{
+  "name": "shadowflow",
+  "private": true,
+  "description": "Herramientas de trabajo de ShadowFlow. La app no usa nada de esto al abrirse.",
+  "scripts": {
+    "armar": "python3 tools/armar.py",
+    "revisar": "node tools/revisar.js",
+    "ver": "node tools/pruebas/ver.js",
+    "completas": "bash tools/pruebas/completas.sh",
+    "buscar": "DO_NOT_TRACK=1 codegraph node",
+    "usos": "DO_NOT_TRACK=1 codegraph callers",
+    "indice": "DO_NOT_TRACK=1 codegraph init . >/dev/null 2>&1 || DO_NOT_TRACK=1 codegraph sync ."
+  },
+  "devDependencies": {
+    "@colbymchenry/codegraph": "^1.6.7",
+    "axe-core": "^4.14.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "playwright": "^1.66.1"
+  }
+}
