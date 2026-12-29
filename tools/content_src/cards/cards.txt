@@ -1,0 +1,202 @@
+# Cartas de Inicio: tipo|nivel|inglés|español|ejemplo|traducción del ejemplo|nota
+# tipo: x = expresión, c = curiosidad. El id sale del inglés: no cambies el inglés de una carta publicada.
+x|A2|It's not my cup of tea|No es lo mío|Horror films aren't really my cup of tea.|Las películas de terror no son lo mío.|Se usa casi siempre en negativo y suena amable: dices que algo no te gusta sin criticarlo.
+x|A2|A piece of cake|Pan comido|The driving test was a piece of cake.|El examen de conducir fue pan comido.|Úsalo para algo que resultó muy fácil, no para comida de verdad.
+x|A2|Take your time|Tómate tu tiempo|Take your time. There's no rush.|Tómate tu tiempo. No hay prisa.|Muy útil cuando alguien busca una palabra o su tarjeta en la caja.
+x|A2|Never mind|No importa, déjalo|Never mind, I'll do it myself.|Déjalo, ya lo hago yo.|También sirve para quitarle peso a un error: «Never mind, it happens».
+x|A2|I'm starving|Me muero de hambre|What's for dinner? I'm starving.|¿Qué hay de cenar? Me muero de hambre.|Es una exageración cotidiana. «Hungry» es lo neutral.
+x|A2|Fingers crossed|Crucemos los dedos|I have the interview tomorrow. Fingers crossed!|Mañana tengo la entrevista. ¡Crucemos los dedos!|Se dice sola, sin verbo, para desear suerte.
+x|A2|Better late than never|Más vale tarde que nunca|You finally called! Better late than never.|¡Por fin llamaste! Más vale tarde que nunca.|Es casi igual que en español, así que ya la tienes ganada.
+x|A2|Same here|Yo también, igual yo|I'm exhausted. – Same here.|Estoy agotado. – Yo también.|Más corto que «me too» y sirve también con frases negativas.
+x|A2|It's up to you|Tú decides|We can walk or take the bus. It's up to you.|Podemos caminar o ir en bus. Tú decides.|Deja la decisión al otro. Cuidado con el tono: seco puede sonar a desinterés.
+x|A2|Sleep on it|Consúltalo con la almohada|Don't answer now. Sleep on it.|No respondas ahora. Consúltalo con la almohada.|Misma idea que en español, pero sin almohada.
+x|A2|Help yourself|Sírvete tú mismo|There's coffee in the kitchen. Help yourself.|Hay café en la cocina. Sírvete.|Si son varias personas: «Help yourselves».
+x|A2|Keep in touch|Seguimos en contacto|It was lovely to see you. Keep in touch!|Qué gusto verte. ¡Seguimos en contacto!|Buena forma de cerrar un correo a un amigo.
+x|A2|Give me a hand|Échame una mano|Can you give me a hand with these boxes?|¿Me echas una mano con estas cajas?|«Give a hand» también puede ser aplaudir: «Give her a big hand!».
+x|A2|I can't wait|Tengo muchas ganas|I can't wait to see you on Saturday.|Tengo muchas ganas de verte el sábado.|No es impaciencia: es ilusión. Va seguido de «to» y un verbo.
+x|A2|No worries|No hay problema|Sorry I'm late. – No worries.|Perdón por la tardanza. – No pasa nada.|Vale para aceptar una disculpa y para responder a un «thanks».
+x|A2|My treat|Yo invito|Put your money away. It's my treat.|Guarda tu dinero. Yo invito.|En el pub oirás «It's my round»: me toca pagar esta ronda.
+x|A2|Long time no see|Cuánto tiempo sin verte|Hey, Ana! Long time no see!|¡Hola, Ana! ¡Cuánto tiempo!|La gramática está rota a propósito: es una frase hecha.
+x|A2|On the way|De camino|I'll buy some bread on the way home.|Compraré pan de camino a casa.|«In the way» es otra cosa: estorbar. Una letra lo cambia todo.
+x|A2|Once in a blue moon|Muy de vez en cuando|We eat out once in a blue moon.|Comemos fuera muy de vez en cuando.|Una «blue moon» es la segunda luna llena del mismo mes: pasa cada dos o tres años.
+x|A2|So far, so good|Por ahora, todo bien|How's the new job? – So far, so good.|¿Qué tal el nuevo trabajo? – Por ahora, bien.|Respuesta perfecta para algo que acaba de empezar.
+x|B1|Break the ice|Romper el hielo|He told a joke to break the ice.|Contó un chiste para romper el hielo.|De aquí sale «icebreaker»: el juego o la pregunta con que empieza una reunión.
+x|B1|Hit the books|Ponerse a estudiar|I've got an exam on Monday, so I need to hit the books.|Tengo examen el lunes, así que me toca estudiar.|Para irse a dormir se usa el mismo verbo: «hit the sack».
+x|B1|Under the weather|Indispuesto, algo enfermo|I'm feeling a bit under the weather today.|Hoy me siento algo mal.|Es para un malestar leve: un resfriado, no algo serio.
+x|B1|Cost an arm and a leg|Costar un ojo de la cara|The repairs cost an arm and a leg.|La reparación costó un ojo de la cara.|En español pagamos con un ojo; en inglés, con un brazo y una pierna.
+x|B1|The ball is in your court|Te toca mover ficha|I've made my offer. The ball is in your court.|Ya hice mi oferta. Ahora te toca a ti.|Viene del tenis: la pelota está en tu lado de la pista.
+x|B1|Get out of hand|Salirse de control|The party got a bit out of hand.|La fiesta se salió un poco de control.|Con cosas, no con personas: una situación, un gasto, una broma.
+x|B1|Call it a day|Dejarlo por hoy|We've done enough. Let's call it a day.|Ya hicimos bastante. Dejémoslo por hoy.|Suena bien al final de una reunión, y también ahora mismo.
+x|B1|Let the cat out of the bag|Irse de la lengua|Don't let the cat out of the bag. It's a surprise party.|No te vayas de la lengua. Es una fiesta sorpresa.|El gato es el secreto: una vez fuera, no hay quien lo meta otra vez.
+x|B1|Kill two birds with one stone|Matar dos pájaros de un tiro|If I cycle to work, I kill two birds with one stone.|Si voy al trabajo en bici, mato dos pájaros de un tiro.|En español hay un tiro; en inglés, una piedra.
+x|B1|It costs a fortune|Cuesta una fortuna|Parking here costs a fortune.|Estacionar aquí cuesta una fortuna.|El sujeto es el objeto caro, no la persona: «It cost me a fortune».
+x|B1|Out of the blue|De la nada|She called me out of the blue after ten years.|Me llamó de la nada después de diez años.|El azul es el del cielo: algo cae sin aviso, como un rayo en un día claro.
+x|B1|Pull someone's leg|Tomarle el pelo a alguien|Relax, I'm only pulling your leg.|Tranquilo, solo te estoy tomando el pelo.|Es una broma amistosa. Para un engaño de verdad se usa «trick» o «deceive».
+x|B1|Get cold feet|Echarse atrás por miedo|He got cold feet before the speech.|Le entró miedo antes del discurso.|Se dice mucho de quien duda justo antes de casarse.
+x|B1|Miss the boat|Dejar pasar la oportunidad|Tickets sold out. We missed the boat.|Se agotaron las entradas. Se nos pasó la oportunidad.|También se oye «that ship has sailed»: ese barco ya zarpó.
+x|B1|See eye to eye|Estar de acuerdo|My sister and I don't always see eye to eye.|Mi hermana y yo no siempre estamos de acuerdo.|Casi siempre va en negativo y con «on»: «on politics», «on money».
+x|B1|On the same page|En sintonía, de acuerdo|Let's make sure we're on the same page.|Asegurémonos de estar de acuerdo.|Frase clásica de oficina para comprobar que todos entendieron igual.
+x|B1|Speak of the devil|Hablando del rey de Roma|Speak of the devil! We were just talking about you.|¡Hablando del rey de Roma! Justo hablábamos de ti.|En español aparece un rey; en inglés, el diablo.
+x|B1|It slipped my mind|Se me olvidó|Sorry, your birthday completely slipped my mind.|Perdona, se me olvidó por completo tu cumpleaños.|Suena menos brusco que «I forgot»: el olvido se escapó solo.
+x|B1|Bite off more than you can chew|Abarcar más de lo que puedes|Three jobs? You've bitten off more than you can chew.|¿Tres trabajos? Abarcaste más de lo que puedes.|La imagen es clara: un bocado demasiado grande.
+x|B1|Make up your mind|Decidirse|Make up your mind: tea or coffee?|Decídete: ¿té o café?|Si cambias de opinión después: «I've changed my mind».
+x|B1|Have a sweet tooth|No resistirse a lo dulce|I've got a sweet tooth, so I never skip dessert.|Me encanta lo dulce, así que nunca me salto el postre.|Es solo un diente, en singular.
+x|B1|Cut corners|Hacer algo a medias para ahorrar|They cut corners and the roof leaks.|Ahorraron donde no debían y el techo gotea.|Es tomar la curva por dentro: llegas antes, pero mal.
+x|B1|A blessing in disguise|No hay mal que por bien no venga|Losing that job was a blessing in disguise.|Perder ese trabajo resultó ser una suerte.|Algo que parecía malo y al final te ayudó.
+x|B1|Go the extra mile|Esforzarse más de lo pedido|Our teacher always goes the extra mile.|Nuestra profesora siempre da más de lo que le piden.|Queda muy bien en una carta de presentación.
+x|B1|Get the hang of it|Agarrarle la mano, el truco|It's tricky at first, but you'll get the hang of it.|Al principio cuesta, pero ya le agarrarás el truco.|Va con cosas prácticas: conducir, cocinar, pronunciar la «th».
+x|B1|In the long run|A la larga|It's cheaper in the long run.|A la larga sale más barato.|Su pareja es «in the short run», a corto plazo.
+x|B1|Not the end of the world|No es el fin del mundo|If we miss the train, it's not the end of the world.|Si perdemos el tren, no es el fin del mundo.|Muy útil para tranquilizar a alguien, o a ti mismo.
+x|B1|Easier said than done|Del dicho al hecho hay mucho trecho|Just relax? Easier said than done.|¿Que me relaje? Es fácil decirlo.|Se puede decir sola, como respuesta.
+x|B1|Learn something by heart|Aprender algo de memoria|She learnt the whole poem by heart.|Se aprendió todo el poema de memoria.|Los británicos escriben «learnt»; los estadounidenses, «learned».
+x|B1|Give it a go|Inténtalo|I've never tried surfing, but I'll give it a go.|Nunca hice surf, pero lo voy a intentar.|Muy británico. En Estados Unidos es más normal «give it a try».
+x|B1|Have butterflies in your stomach|Tener mariposas en el estómago|I had butterflies in my stomach before going on stage.|Tenía mariposas en el estómago antes de salir a escena.|En inglés son nervios de cualquier tipo, no solo de amor.
+x|B1|Rain or shine|Llueva o truene|He runs every morning, rain or shine.|Corre todas las mañanas, llueva o truene.|Los carteles de eventos la usan para decir que no se cancela.
+x|B1|Be snowed under|Estar tapado de trabajo|I can't today, I'm snowed under.|Hoy no puedo, estoy tapado de trabajo.|La nieve es el trabajo. Suele ir con «with»: «snowed under with emails».
+x|B1|Think outside the box|Pensar de forma original|We need to think outside the box on this one.|Con esto hay que pensar de otra manera.|Se usa tanto en empresas que a algunos ya les suena a cliché.
+x|B1|Sit tight|Espera con calma|Sit tight. I'll be there in ten minutes.|Espera ahí. Llego en diez minutos.|No habla de sillas: pide que no hagas nada por ahora.
+x|B2|Bite the bullet|Hacer de tripas corazón|I bit the bullet and called the dentist.|Me armé de valor y llamé al dentista.|Aceptas algo desagradable porque ya no tiene sentido aplazarlo.
+x|B2|Beat around the bush|Andarse por las ramas|Stop beating around the bush and tell me.|Deja de andarte por las ramas y dímelo.|Los británicos también dicen «beat about the bush».
+x|B2|Burn the midnight oil|Quedarse trabajando hasta tarde|She's been burning the midnight oil to finish her thesis.|Se queda hasta tarde para acabar la tesis.|El aceite es el de las lámparas de antes de la luz eléctrica.
+x|B2|Hit the nail on the head|Dar en el clavo|You've hit the nail on the head. That's the problem.|Has dado en el clavo. Ese es el problema.|Casi igual que en español, pero nombra la cabeza del clavo.
+x|B2|Jump on the bandwagon|Subirse al carro|Every brand is jumping on the bandwagon.|Todas las marcas se están subiendo al carro.|El «bandwagon» era el carro de la banda de música en los desfiles.
+x|B2|The last straw|La gota que colmó el vaso|Being late again was the last straw.|Llegar tarde otra vez fue la gota que colmó el vaso.|Es la última pajita que le rompe la espalda al camello.
+x|B2|Take it with a pinch of salt|No creérselo del todo|He exaggerates, so take it with a pinch of salt.|Exagera, así que no te lo creas del todo.|En Estados Unidos es «a grain of salt».
+x|B2|A storm in a teacup|Una tormenta en un vaso de agua|It was a storm in a teacup, nothing more.|Fue una tormenta en un vaso de agua, nada más.|Los estadounidenses cambian la taza de té por una tetera: «a tempest in a teapot».
+x|B2|Get the wrong end of the stick|Entender todo al revés|You've got the wrong end of the stick. She's my cousin.|Lo entendiste al revés. Es mi prima.|Muy británica: agarraste el palo por el lado equivocado.
+x|B2|Read between the lines|Leer entre líneas|Read between the lines: they're not happy.|Lee entre líneas: no están contentos.|Es justo lo que te piden las preguntas de inferencia.
+x|B2|Back to square one|Volver a empezar de cero|The deal fell through, so we're back to square one.|El trato se cayó, así que volvemos a empezar de cero.|«Square» es una casilla: como volver a la salida en un juego de mesa.
+x|B2|Steal someone's thunder|Quitarle protagonismo a alguien|I didn't want to steal your thunder at the wedding.|No quería quitarte protagonismo en la boda.|Se cuenta que nació en un teatro de Londres, cuando copiaron una máquina de truenos.
+x|B2|The elephant in the room|Lo que todos ven y nadie dice|Let's talk about the elephant in the room: money.|Hablemos de lo que nadie menciona: el dinero.|Un problema enorme y evidente que se evita por incomodidad.
+x|B2|Sit on the fence|No tomar partido|You can't sit on the fence forever. Choose a side.|No puedes quedarte siempre en el medio. Elige un lado.|En un ensayo de opinión conviene no hacerlo: toma una postura.
+x|B2|Play it by ear|Improvisar sobre la marcha|I don't have a plan. Let's play it by ear.|No tengo un plan. Improvisemos sobre la marcha.|Viene de tocar música de oído, sin partitura.
+x|B2|Turn a blind eye|Hacer la vista gorda|The manager turned a blind eye to the problem.|El gerente hizo la vista gorda ante el problema.|Se asocia con el almirante Nelson, que se llevó el catalejo a su ojo ciego.
+x|B2|At the drop of a hat|A la mínima, sin pensarlo|He'd travel at the drop of a hat.|Viajaría sin pensarlo dos veces.|Dejar caer un sombrero servía para dar la salida en carreras y peleas.
+x|B2|A drop in the ocean|Un grano de arena en el desierto|It helps, but it's a drop in the ocean.|Ayuda, pero es muy poco para lo que hace falta.|En inglés la imagen es una gota en el océano.
+x|B2|Cut to the chase|Ir al grano|Let me cut to the chase: we need more time.|Voy al grano: necesitamos más tiempo.|Viene del cine mudo: pasar directo a la escena de la persecución.
+x|B2|Get a taste of your own medicine|Probar tu propia medicina|Now he's waiting for her: a taste of his own medicine.|Ahora es él quien espera: prueba su propia medicina.|Se parece tanto al español que cuesta olvidarla.
+x|B2|Be the best of both worlds|Tener lo mejor de los dos mundos|Working from home two days a week is the best of both worlds.|Trabajar dos días en casa es tener lo mejor de los dos mundos.|Muy útil en Speaking para defender un punto medio.
+x|B2|There's no such thing as a free lunch|Nadie da nada gratis|The app is free, but there's no such thing as a free lunch.|La app es gratis, pero nadie da nada gratis.|«Free» es «gratis» aquí, no «libre».
+x|B2|Down to earth|Sencillo, con los pies en la tierra|She's famous, but really down to earth.|Es famosa, pero muy sencilla.|Es un cumplido. Delante de un nombre lleva guiones: «a down-to-earth person».
+x|B2|Rule of thumb|Regla práctica|As a rule of thumb, allow two hours at the airport.|Como regla práctica, calcula dos horas en el aeropuerto.|Una guía aproximada que nace de la experiencia, no de una fórmula.
+x|B2|Keep an eye on|Echar un ojo a|Could you keep an eye on my bag, please?|¿Puedes echarle un ojo a mi bolso, por favor?|Con «an eye out for» cambia: estar atento por si aparece algo.
+x|B2|Off the top of my head|Así, de memoria|Off the top of my head, I'd say fifty people.|Así de memoria, diría que cincuenta personas.|Avisa de que no lo has comprobado. Te da margen para equivocarte.
+x|B2|Weigh up the pros and cons|Sopesar los pros y los contras|Weigh up the pros and cons before you sign.|Sopesa los pros y los contras antes de firmar.|«Weigh» se pronuncia igual que «way».
+x|C1|Bend over backwards|Desvivirse por alguien|They bent over backwards to make us feel welcome.|Se desvivieron para que nos sintiéramos en casa.|Doblarse hacia atrás cuesta mucho: por eso significa un gran esfuerzo.
+x|C1|Barking up the wrong tree|Ir por el camino equivocado|If you think I did it, you're barking up the wrong tree.|Si crees que fui yo, te equivocas de persona.|El perro ladra a un árbol, pero el animal está en otro.
+x|C1|A double-edged sword|Un arma de doble filo|Fame is a double-edged sword.|La fama es un arma de doble filo.|La «w» de «sword» no se pronuncia: suena /sɔːd/.
+x|C1|Throw in the towel|Tirar la toalla|After six months, they threw in the towel.|Después de seis meses, tiraron la toalla.|Viene del boxeo en los dos idiomas.
+x|C1|Hedge your bets|No jugárselo todo a una carta|She applied to five universities to hedge her bets.|Postuló a cinco universidades para no jugárselo todo a una.|«Hedging» también es suavizar lo que afirmas: «it seems», «it may».
+x|C1|Pass the buck|Pasarle la pelota a otro|Stop passing the buck and take responsibility.|Deja de pasar la pelota y asume tu responsabilidad.|«The buck stops here» es lo contrario: la responsabilidad es mía.
+x|C1|Leave no stone unturned|No dejar piedra sin mover|The police left no stone unturned.|La policía no dejó piedra sin mover.|Se usa sobre todo con búsquedas e investigaciones.
+x|C1|Take the bull by the horns|Agarrar el toro por los cuernos|She took the bull by the horns and asked for a pay rise.|Agarró el toro por los cuernos y pidió un aumento.|En Estados Unidos dirían «a raise».
+x|C1|Move the goalposts|Cambiar las reglas a mitad de camino|Every time we finish, they move the goalposts.|Cada vez que acabamos, cambian las reglas.|Los «goalposts» son los postes de la portería.
+x|C1|A vicious circle|Un círculo vicioso|Stress and bad sleep form a vicious circle.|El estrés y dormir mal forman un círculo vicioso.|Lo contrario es «a virtuous circle», y también existe en español.
+x|C1|Stick to your guns|Mantenerse firme|Everyone disagreed, but she stuck to her guns.|Nadie estaba de acuerdo, pero ella se mantuvo firme.|Era la orden para los artilleros: no abandonar el puesto.
+x|C1|In a nutshell|En pocas palabras|In a nutshell, the plan failed.|En pocas palabras, el plan falló.|Cabe en la cáscara de una nuez. Perfecta para cerrar una respuesta larga.
+x|C1|It goes without saying|Está de más decirlo|It goes without saying that you're invited.|Está de más decir que estás invitado.|Curioso: anuncias que no hace falta decirlo y luego lo dices.
+x|C1|Be a far cry from|No parecerse en nada a|This flat is a far cry from our old house.|Este departamento no se parece en nada a nuestra antigua casa.|Va siempre con «from». Sirve para comparar en un ensayo.
+x|C1|Know the ropes|Conocer el oficio|Ask Priya. She knows the ropes.|Pregúntale a Priya. Conoce esto a fondo.|Las cuerdas son las de un barco de vela. «Show me the ropes»: enséñame cómo va.
+x|C1|To make matters worse|Para colmo|We got lost and, to make matters worse, it started to rain.|Nos perdimos y, para colmo, empezó a llover.|Un conector muy bueno para contar una anécdota.
+c|A2|Goodbye|Adiós|We said goodbye at the station.|Nos despedimos en la estación.|«Goodbye» es «God be with you» encogido por el uso. Igual que «adiós» viene de «a Dios».
+c|A2|Fortnight|Quincena, dos semanas|We're going to Wales for a fortnight.|Vamos a Gales dos semanas.|Es «fourteen nights» comprimido. En Reino Unido se usa mucho; en Estados Unidos, casi nada.
+c|A2|Breakfast|Desayuno|I never skip breakfast.|Nunca me salto el desayuno.|Es «break» + «fast»: romper el ayuno. Por eso suena /ˈbrekfəst/ y no «breik».
+c|A2|Queue|Fila, cola|There's a long queue outside the bakery.|Hay una fila larga fuera de la panadería.|Tiene cinco letras y suena como una sola: la Q. Los estadounidenses dicen «line».
+c|A2|Wednesday|Miércoles|The class is on Wednesday.|La clase es el miércoles.|Es el día de Woden, un dios germánico. La primera «d» no suena: /ˈwenzdeɪ/.
+c|A2|Hello|Hola|She answered the phone and said hello.|Contestó el teléfono y dijo hola.|Se hizo popular con el teléfono. Alexander Graham Bell prefería contestar «ahoy».
+c|A2|Brunch|Desayuno tardío|Shall we meet for brunch on Sunday?|¿Nos vemos el domingo para un brunch?|Es «breakfast» + «lunch». Lo mismo pasa con «smog»: «smoke» + «fog».
+c|A2|Football|Fútbol|He plays football every Thursday.|Juega fútbol todos los jueves.|«Soccer» también nació en Inglaterra: era un apodo de «association football».
+c|A2|Cheers|Salud; gracias; adiós|Here's your coffee. – Cheers!|Aquí tienes tu café. – ¡Gracias!|En Reino Unido sirve para brindar, para dar las gracias y hasta para despedirse.
+c|A2|You all right?|¿Qué tal?|You all right? – Yeah, not bad. You?|¿Qué tal? – Bien, ¿y tú?|En Reino Unido es un saludo, no preocupación. No hace falta contar cómo estás de verdad.
+c|A2|I|Yo|My sister and I live in Lima.|Mi hermana y yo vivimos en Lima.|«I» va siempre en mayúscula, incluso a mitad de frase. «Me», «my» y «we» no.
+c|A2|OK|Está bien, de acuerdo|Is it OK if I sit here?|¿Está bien si me siento aquí?|Empezó como una broma en un periódico de Boston en 1839: «oll korrect», «all correct» mal escrito.
+c|A2|Sandwich|Sándwich|I'll have a cheese sandwich, please.|Un sándwich de queso, por favor.|Se llama así por el conde de Sandwich, un noble inglés del siglo XVIII.
+c|A2|Twelve|Doce|The shop closes at twelve.|La tienda cierra a las doce.|«Eleven» y «twelve» significaban «queda uno» y «quedan dos» después de contar diez.
+c|A2|Double-u|La letra W|My name starts with a W.|Mi nombre empieza por W.|Se llama «doble u» porque al principio se escribía así: «uu».
+c|A2|Avocado|Aguacate, palta|I'd like toast with avocado.|Quiero una tostada con aguacate.|«Avocado», «tomato» y «chocolate» llegaron al inglés desde el náhuatl, a través del español.
+c|B1|Window|Ventana|Could you open the window?|¿Puedes abrir la ventana?|Viene del nórdico antiguo «vindauga»: «ojo del viento».
+c|B1|Daisy|Margarita (flor)|She picked a daisy for her gran.|Cortó una margarita para su abuela.|Es «day's eye», el ojo del día: la flor se abre por la mañana y se cierra de noche.
+c|B1|Muscle|Músculo|I pulled a muscle at the gym.|Me dio un tirón en el gimnasio.|Viene del latín «musculus», «ratoncito». La «c» no suena: /ˈmʌsl/.
+c|B1|Island|Isla|They live on a small island.|Viven en una isla pequeña.|La «s» nunca se pronunció: alguien la añadió por parecerse a «isle», que sí viene del latín.
+c|B1|Debt|Deuda|He finally paid off his debt.|Por fin pagó su deuda.|La «b» es muda. Se añadió para recordar el latín «debitum», aunque nadie la decía.
+c|B1|Knight|Caballero medieval|The knight never took off his helmet.|El caballero nunca se quitaba el casco.|Hace siglos sonaban la «k» y la «gh». Hoy se dice igual que «night».
+c|B1|Beef|Carne de res|We're having roast beef on Sunday.|El domingo hay rosbif.|El animal es «cow» (inglés antiguo) y el plato «beef» (francés): los normandos comían lo que otros criaban.
+c|B1|Dreamt|Soñó, soñado|I dreamt I could fly.|Soñé que podía volar.|«Dreamt» y sus derivados son las únicas palabras comunes del inglés que acaban en «-mt».
+c|B1|Bookkeeper|Contador, tenedor de libros|Our bookkeeper checks every invoice.|Nuestra contadora revisa cada factura.|Tiene tres pares de letras dobles seguidos: oo, kk, ee.
+c|B1|Typewriter|Máquina de escribir|My grandfather still uses a typewriter.|Mi abuelo aún usa una máquina de escribir.|Se puede escribir entera con la fila de arriba del teclado. Pruébalo.
+c|B1|The quick brown fox|El veloz zorro marrón|The quick brown fox jumps over the lazy dog.|El veloz zorro marrón salta sobre el perro perezoso.|Esa frase usa todas las letras del alfabeto inglés. Por eso aparece en las muestras de letra.
+c|B1|Pyjamas|Pijama|He answered the door in his pyjamas.|Abrió la puerta en pijama.|Llegó de la India: significaba «prenda para las piernas». En Estados Unidos se escribe «pajamas».
+c|B1|Mind the gap|Cuidado con el hueco|Mind the gap between the train and the platform.|Cuidado con el hueco entre el tren y el andén.|Se oye en el metro de Londres desde finales de los años sesenta. «Mind» aquí es «ten cuidado».
+c|B1|Cardigan|Chaqueta de punto|It's chilly. Take a cardigan.|Hace fresco. Llévate una chaqueta.|Se llama así por el conde de Cardigan, un militar británico del siglo XIX.
+c|B2|Run|Correr, y mucho más|She runs a small business.|Dirige un pequeño negocio.|El Oxford English Dictionary recoge más de 600 sentidos del verbo «run»: correr, dirigir, funcionar, gotear…
+c|B2|Clue|Pista|I haven't got a clue.|No tengo ni idea.|Un «clew» era un ovillo de hilo, como el que ayudó a Teseo a salir del laberinto.
+c|B2|Nice|Agradable|What a nice surprise!|¡Qué sorpresa tan agradable!|En la Edad Media «nice» significaba «ignorante» o «tonto». Tardó siglos en volverse amable.
+c|B2|Silly|Tonto, bobo|Don't be silly, of course you can come.|No seas bobo, claro que puedes venir.|Hizo el viaje contrario a «nice»: hace mil años quería decir «feliz» o «bendito».
+c|B2|Robot|Robot|The robot vacuums while we're out.|El robot aspira mientras no estamos.|Es una palabra checa: «robota» es trabajo forzado. La estrenó una obra de teatro en 1920.
+c|B2|Lord|Señor, lord|The lord of the manor owned the land.|El señor de la finca era dueño de las tierras.|En inglés antiguo era «hlafweard», «guardián del pan».
+c|B2|Ye Olde|El viejo (en letreros)|We had lunch at Ye Olde Tea Shoppe.|Comimos en Ye Olde Tea Shoppe.|Esa «Y» no era una Y: era la letra «þ», que sonaba «th». Siempre se leyó «the».
+c|B2|Ampersand|El signo &|There's an ampersand in the company name.|El nombre de la empresa lleva un &.|Los niños recitaban el alfabeto y acababan con «and per se and». De decirlo rápido salió «ampersand».
+c|C1|Facetious|Chistoso fuera de lugar|Sorry, I was being facetious.|Perdona, estaba bromeando.|Contiene las cinco vocales en orden: a, e, i, o, u. Suena /fəˈsiːʃəs/.
+c|C1|Uncopyrightable|Que no admite derechos de autor|Facts are uncopyrightable.|Los hechos no admiten derechos de autor.|Con 15 letras y ninguna repetida, es una de las palabras más largas del inglés con esa rareza.
+
+# Frases para repetir en voz alta («Repite 5 frases»): r|nivel|inglés|español
+r|A1|Nice to meet you.|Mucho gusto.
+r|A1|My name is Ana and I'm from Peru.|Me llamo Ana y soy de Perú.
+r|A1|I live with my family.|Vivo con mi familia.
+r|A1|I get up at seven.|Me levanto a las siete.
+r|A1|Can I have a coffee, please?|¿Me da un café, por favor?
+r|A1|I like music and football.|Me gustan la música y el fútbol.
+r|A1|Where is the station?|¿Dónde está la estación?
+r|A1|I don't understand. Can you repeat that?|No entiendo. ¿Puede repetir?
+r|A1|How much is this?|¿Cuánto cuesta esto?
+r|A1|See you tomorrow.|Nos vemos mañana.
+r|A2|What do you do at the weekend?|¿Qué haces el fin de semana?
+r|A2|I'm looking for a cheap hotel.|Busco un hotel barato.
+r|A2|Yesterday I went to the cinema with a friend.|Ayer fui al cine con un amigo.
+r|A2|Could you speak a bit more slowly?|¿Podría hablar un poco más despacio?
+r|A2|I've never been to London.|Nunca he estado en Londres.
+r|A2|It was raining, so we stayed at home.|Llovía, así que nos quedamos en casa.
+r|A2|I'm going to start a new job in June.|Voy a empezar un trabajo nuevo en junio.
+r|A2|Do you need any help?|¿Necesitas ayuda?
+r|A2|This one is better than that one.|Este es mejor que ese.
+r|A2|Let's meet outside the bank at six.|Nos vemos a las seis fuera del banco.
+r|B1|I've been learning English for two years.|Llevo dos años aprendiendo inglés.
+r|B1|If I had more time, I'd read more.|Si tuviera más tiempo, leería más.
+r|B1|In my opinion, it depends on the person.|En mi opinión, depende de la persona.
+r|B1|I'm not sure I agree with you.|No estoy seguro de estar de acuerdo contigo.
+r|B1|The film was much better than I expected.|La película fue mucho mejor de lo que esperaba.
+r|B1|I used to play the guitar when I was younger.|De joven tocaba la guitarra.
+r|B1|Would you mind opening the window?|¿Te importaría abrir la ventana?
+r|B1|I'm looking forward to hearing from you.|Espero tu respuesta con ganas.
+r|B1|We should leave now, or we'll miss the bus.|Deberíamos salir ya, o perderemos el bus.
+r|B1|That's exactly what I was thinking.|Eso es justo lo que estaba pensando.
+r|B2|I wish I'd started learning earlier.|Ojalá hubiera empezado a aprender antes.
+r|B2|It's not that simple, though I see your point.|No es tan simple, aunque entiendo lo que dices.
+r|B2|By the time we arrived, the film had already started.|Cuando llegamos, la película ya había empezado.
+r|B2|What I like most about my job is the people.|Lo que más me gusta de mi trabajo es la gente.
+r|B2|She's supposed to be here by now.|Ya debería estar aquí.
+r|B2|I could do with a cup of tea.|Me vendría bien una taza de té.
+r|B2|On the whole, I'd say it was worth it.|En general, diría que valió la pena.
+r|B2|He turned down the offer without thinking twice.|Rechazó la oferta sin pensarlo dos veces.
+r|B2|You might want to double-check the address.|Convendría que revisaras la dirección.
+r|B2|I'd rather stay in than go out tonight.|Esta noche prefiero quedarme en casa a salir.
+r|C1|Had I known, I would have called you straight away.|De haberlo sabido, te habría llamado enseguida.
+r|C1|Not only was it late, but it was also broken.|No solo llegó tarde, sino que además estaba roto.
+r|C1|It's hardly surprising that people feel tired.|No es nada sorprendente que la gente esté cansada.
+r|C1|There's a lot to be said for keeping things simple.|Hacer las cosas simples tiene muchas ventajas.
+r|C1|I'd be inclined to take a different approach.|Yo me inclinaría por otro enfoque.
+r|C1|The findings should be treated with caution.|Los resultados deben tomarse con cautela.
+r|C1|What strikes me is how quickly it all changed.|Lo que me llama la atención es lo rápido que cambió todo.
+r|C1|Let's not jump to conclusions just yet.|No saquemos conclusiones todavía.
+r|C1|It boils down to trust, more than anything else.|Todo se reduce a la confianza, más que nada.
+r|C1|I can't help thinking we've missed something.|No puedo evitar pensar que se nos escapó algo.
+r|C2|Be that as it may, the question still stands.|Sea como sea, la pregunta sigue en pie.
+r|C2|Little did we know how much it would matter.|Poco imaginábamos cuánto iba a importar.
+r|C2|The argument holds up, albeit with reservations.|El argumento se sostiene, aunque con reservas.
+r|C2|She has an uncanny ability to read a room.|Tiene una habilidad asombrosa para captar el ambiente.
+r|C2|I wouldn't go so far as to call it a failure.|Yo no llegaría a llamarlo un fracaso.
+r|C2|Suffice it to say, it didn't go to plan.|Baste decir que no salió según lo previsto.
+r|C2|It's a moot point, now that the deadline has passed.|Ya no tiene sentido discutirlo: el plazo terminó.
+r|C2|He made a passing remark that stuck with me.|Hizo un comentario de pasada que se me quedó grabado.
+r|C2|Were it up to me, I'd leave it exactly as it is.|Si de mí dependiera, lo dejaría tal como está.
+r|C2|The devil, as ever, is in the detail.|El diablo, como siempre, está en los detalles.

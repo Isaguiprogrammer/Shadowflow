@@ -1,0 +1,484 @@
+## hard-to-save | Why We Struggle to Save | Money | monologue | content/audio/ls/en/B1_0
+F: Most of us know we should save more money. Ask almost anyone, and they will tell you they intend to start next month. So why does next month never seem to arrive?
+F: Economists have a name for the problem: present bias. It simply means that we value things we can have today more than bigger rewards that come later. A coffee now feels real. A pension in thirty years feels like somebody else's problem.
+F: Some people try to fight this with willpower, but that rarely works for long. A much better approach is to make saving automatic. If a small amount leaves your account on the day you are paid, you never have the chance to spend it, and after a few weeks you hardly notice it is gone.
+F: Another trick is to give your savings a purpose. Researchers found that people who saved for a specific goal, such as a holiday or a new bike, put away far more than people who just saved for a rainy day. The goal makes the sacrifice feel worthwhile.
+F: It also helps to keep your savings out of sight. If your spending money and your savings are in the same account, it is very easy to dip into the savings without really deciding to. Many people open a second account at a different bank, one they never look at on their phone. Out of sight really can mean out of mind. And if there is an emergency, you can still reach the money, but it takes a few days, which gives you time to ask yourself whether it really is an emergency.
+F: Finally, start small. Many people give up because they believe that ten pounds a week is too little to matter. But the habit is more important than the amount. Once the habit is in place, it is easy to increase it when you get a pay rise. So don't wait for next month. Set it up today, even if it is only a few pounds.
+? What advice does the speaker give? Write two ideas. | Make saving automatic, save for a specific goal, keep the money in another account and start small. | automatic/automatically/goal/purpose/holiday ; small/account/bank/habit/today/sight
+? Why does the speaker think that willpower is not enough? | Because we care more about what we can have now than about bigger rewards in the future. | now/today/present/spend/chance ; future/later/long/reward/rewards/bias/pension
+Q inference 2 | Why does the speaker mention a coffee and a pension?
++ To compare something close with something far away | Uno es de hoy; la otra, de dentro de treinta años.
+o To show that coffee has become too expensive | No habla del precio del café.
+r To explain how much a pension will cost in thirty years | Treinta años es la distancia, no un cálculo.
+e To say that people should never buy coffee | Es un ejemplo, no una prohibición.
+> A coffee now feels real. A pension in thirty years feels like somebody else's problem.
+Q detail 3 | What happens when saving is automatic?
++ People soon stop noticing the payment | Al cabo de unas semanas casi no se nota.
+c People need a lot more willpower | Justo se evita depender de la voluntad.
+r People get their pay a few weeks later | El dinero sale el mismo día que cobras.
+e People never spend too much again | Solo dice que no gastas esa cantidad.
+> after a few weeks you hardly notice it is gone
+Q detail 4 | Who managed to save the most?
++ Those who knew what the money was for | Ahorraban para un viaje o una bicicleta.
+r Those who were getting ready for a rainy day | Ese grupo ahorró bastante menos.
+o Those who had the highest pay | El sueldo no se compara.
+r Those who already had a new bike | La bicicleta era la meta, aún no la tenían.
+> people who saved for a specific goal, such as a holiday or a new bike, put away far more
+Q vocabulary 5 | If you "dip into" your savings, you...
++ use some of that money | Sacas un poco, casi sin decidirlo.
+c put more money in | Es lo contrario: el dinero sale.
+r check them on your phone | El teléfono se menciona para otra cosa.
+r move them to a different bank | Ese es el consejo para evitarlo.
+> it is very easy to dip into the savings without really deciding to
+Q inference 5 | Why is it good that you can't get the money immediately?
++ You can think again before using it | Tienes tiempo de ver si es una emergencia de verdad.
+o The bank pays you more | No se habla de intereses.
+c You can't use it in an emergency | Sí puedes, pero tarda unos días.
+r You have time to get a pay rise | El aumento aparece en otro consejo.
+> which gives you time to ask yourself whether it really is an emergency
+Q inference 6 | Which idea would the speaker agree with?
++ A tiny sum every week is worth it | Importa más el hábito que la cantidad.
+c It's better to wait for a pay rise before you start | Dice que empieces hoy.
+r Ten pounds a week is too little | Eso lo creen quienes abandonan.
+e You should save the same amount all your life | Aconseja subirla cuando ganes más.
+> But the habit is more important than the amount.
+
+## coastal-path | A Day on the Coastal Path | Travel and nature | interview | content/audio/ls/en/B1_1
+M: I'm joined today by Hannah Price, who has just walked the whole of the Welsh coastal path. Hannah, that's over eight hundred miles. Whatever possessed you?
+F: Honestly, a bad year. I'd lost my job in the spring and I was spending far too much time indoors, staring at a screen. A friend said, why don't you just walk? So I did.
+M: And how long did it take?
+F: Eleven weeks, though I took a few rest days when the weather turned nasty. I'd planned to camp every night, but after the second week of rain I started booking small guest houses whenever I could.
+M: What was the hardest part?
+F: Not the distance, funnily enough. It was the loneliness in the first fortnight. After that I got to know the people on the way, a farmer who gave me eggs, a woman who ran a tiny café in the middle of nowhere. They made the journey.
+M: Did anything go seriously wrong along the way?
+F: Plenty of small things. I lost a boot in a bog in the first week, and I had to walk four miles in a wet sock before I found a shop. And once I got badly lost in thick fog, and ended up knocking on a stranger's door to ask the way. She gave me tea and a slice of cake and then drove me to the right path. People are kinder than we imagine.
+M: Would you do it again?
+F: Definitely, but not alone. I'd love to take my sister. She says I'm mad, but I think I can persuade her, if I promise good weather. Which, of course, I can't.
+? What problems did Hannah have on the walk? Write two. | She felt lonely at the start, it rained a lot, she lost a boot and she got lost in the fog. | lonely/loneliness/alone/rain/weather ; boot/sock/fog/lost/bog
+? How did other people help her? | A farmer gave her eggs, and a stranger gave her tea and cake and drove her to the right path. | farmer/stranger/woman/people/friend ; eggs/tea/cake/drove/path/way/kind/café
+Q vocabulary 1 | "Whatever possessed you?" shows that the presenter finds her decision...
++ surprising | Es como decir «¿cómo se te ocurrió?».
+c quite normal | Con esa frase expresa asombro.
+o boring | Le interesa: por eso la entrevista.
+o too expensive | No habla de dinero.
+> Hannah, that's over eight hundred miles. Whatever possessed you?
+Q inference 2 | Why did Hannah go on this walk?
++ She needed a change after a hard time | Había perdido el trabajo y pasaba el día encerrada.
+r A friend wanted her company | La amiga le dio la idea, pero no fue.
+c She was working too hard | Se había quedado sin trabajo.
+r She wanted to get away from the rain | La lluvia llegó durante el viaje.
+> Honestly, a bad year.
+Q detail 4 | What changed after the second week?
++ She slept indoors more often | Empezó a reservar casas de huéspedes.
+e She camped every night | Ese era el plan, pero la lluvia lo cambió.
+r She stopped walking for two weeks | Solo descansó algunos días.
+o She travelled part of the way by bus | No habla de autobuses.
+> after the second week of rain I started booking small guest houses whenever I could
+Q reference 6 | "They made the journey." Who are "they"?
++ The people she met | El granjero, la mujer del café y los demás.
+r The first two weeks | Esas fueron las más difíciles.
+o Her friends from home | Hizo el camino sola.
+r The guest houses she booked | Las menciona antes, en otra respuesta.
+> After that I got to know the people on the way
+Q inference 8 | Why does Hannah talk about the tea and cake?
++ To show how kind strangers can be | Luego lo resume: la gente es más amable de lo que creemos.
+r To recommend a café on the path | El café es de otra mujer.
+r To explain why she got lost | Se perdió por la niebla.
+o To show how little food she had | No dice que le faltara comida.
+> People are kinder than we imagine.
+Q detail 10 | What does Hannah say about doing the walk again?
++ She'd like company next time | Quiere llevar a su hermana.
+c Once was enough for her | Responde «definitely».
+r Her sister has already agreed | La hermana dice que está loca.
+e She'll only go if the weather is good | Bromea: sabe que eso no se puede prometer.
+> Definitely, but not alone.
+
+## community-garden | Setting Up a Community Garden | Community | monologue | content/audio/ls/en/B1_2
+M: Last year our street was a rather sad place. There was a patch of waste ground at the end where people dumped old mattresses, and nobody seemed to care. Then a neighbour of mine, Mrs Okafor, said, why don't we grow something there?
+M: It sounded like a lovely idea, but we quickly discovered it was not so simple. First, we had to find out who owned the land. It turned out to be the council, so we wrote a letter asking for permission. We waited six weeks for a reply, and when it arrived, it said yes, but only if we had insurance.
+M: That nearly ended the project. Insurance cost more than we could afford. In the end, a local hardware shop agreed to pay for the first year in exchange for a small sign saying that they supported us. I think that was the turning point.
+M: After that, things moved quickly. Thirty volunteers came on the first Saturday to clear the ground. We built raised beds from old pallets and a primary school lent us some tools. By July, we were picking tomatoes, beans and more courgettes than anybody wanted.
+M: Of course, getting a garden started is only half of the work. Keeping it going is harder. We have a rota now, so that every household looks after the beds for one week at a time, and nobody is stuck with it all summer. We have also built a compost heap, which the children love, mainly because it smells terrible. Every month we have a swap table, where people leave seeds and spare plants, and take whatever they like.
+M: What surprised me most was not the vegetables, but the neighbours. People who had lived next to each other for years without speaking now stand chatting over the beds every evening. If you are thinking of doing the same, my advice is simple. Don't wait until everything is perfect. Just start with one bed and see who turns up.
+? What problem did the group have, and how did they solve it? | They couldn't pay for insurance, so a local shop paid for the first year in exchange for a sign. | insurance/money/afford/permission/council ; shop/sign/paid/pay/hardware
+? How has the garden changed the street? | Neighbours who never spoke now chat there every evening. | neighbour/neighbours/neighbor/neighbors/people ; chat/chatting/talk/talking/speak/friends/meet
+Q detail 2 | What was the council's answer?
++ It agreed, with one condition | Dijo que sí, si tenían seguro.
+c It refused | La respuesta fue sí, pero con un requisito.
+r It offered to pay for the insurance | El primer año lo pagó una tienda.
+o It asked them to buy the land | No habla de comprar el terreno.
+> it said yes, but only if we had insurance
+Q vocabulary 3 | The "turning point" was the moment when...
++ the project started to go well | Hasta ahí casi fracasa; después todo fue rápido.
+c the group gave up the idea | Casi termina, pero siguieron.
+r the first year ended | Un año es lo que pagó la tienda.
+o the group had to change street | «Turning» aquí no habla de calles.
+> I think that was the turning point.
+Q inference 3 | What did the shop get from the deal?
++ Some publicity | Un cartel diciendo que los apoyaba.
+r Free vegetables all summer | Las verduras no eran parte del trato.
+o Its money back | Pagó el seguro, no lo prestó.
+r Some old tools | Las herramientas las prestó una escuela.
+> in exchange for a small sign saying that they supported us
+Q inference 5 | Why did the neighbours make a rota?
++ To share the work fairly | Cada casa se encarga una semana.
+r To give the children something to do | A los niños les gusta el compost.
+c To let one person look after everything | Se busca que nadie cargue con todo.
+r To exchange plants and seeds | Para eso está la mesa de intercambio.
+> nobody is stuck with it all summer
+Q detail 6 | What didn't the speaker expect?
++ That people in the street would get to know one another | Llevaban años sin hablarse.
+r That there would be so many courgettes | Lo cuenta, pero dice que no fue lo más sorprendente.
+r That the compost would smell so bad | Eso les gusta a los niños.
+o That the garden would be so expensive every year | Solo habla del coste del seguro.
+> What surprised me most was not the vegetables, but the neighbours.
+Q main_idea 6 | What is his advice for other streets?
++ Begin with something little | Empezar con un solo bancal.
+c Plan every detail first | Dice que no esperes a que sea perfecto.
+r Find thirty volunteers first | Eso pasó allí, pero no lo aconseja.
+o Choose good neighbours | Los vecinos cambiaron gracias al huerto.
+> Just start with one bed and see who turns up.
+
+## hybrid-working | Trying Out Hybrid Working | Work | dialogue | content/audio/ls/en/B1_3
+F: So, how did you find the first month of the new hybrid system, Dan?
+M: Mixed, to be honest. I love not having a long commute twice a week, and I get far more done at home in the morning. But I do miss the chat by the coffee machine.
+F: Same here. I thought I'd enjoy working at home, but by Wednesday I'm talking to the cat. And the video calls wear me out.
+M: That's the problem, isn't it? Everything has to be scheduled. At the office, if I had a quick question, I'd just walk over. Now I have to send a message and wait.
+F: Maybe we should all be in on the same days. At the moment half the team is in on Monday and the other half on Thursday, so we hardly ever meet.
+M: Good point. I'll suggest it at the meeting. And I'd like to try a rule that we don't book calls on Fridays, so people can think in peace.
+F: I'd vote for that. Although I suspect the manager won't agree. She likes having everybody available all the time.
+M: She did say she was open to feedback in the last survey, though.
+F: Did she? I must have missed that. Even so, I think she'd want proof that it improves things, figures, not just feelings. If we can show her that fewer people are travelling in on the same day and more of us are finishing our work on time, she might listen. Perhaps we could keep a diary for a couple of weeks.
+M: Well, we won't know until we ask, will we?
+? What do Dan and his colleague want to change? | They want everybody in the office on the same days and no calls on Fridays. | same/together/days/day/office ; friday/fridays/calls/call
+? What is good and what is bad about working at home for them? | Dan gets more done and doesn't travel, but they miss people and the video calls are tiring. | commute/travel/more/morning/done ; miss/chat/calls/tired/tiring/alone/lonely/cat/wait
+Q detail 2 | What does Dan say about working at home?
++ His mornings are more productive | Por la mañana le rinde mucho más.
+r He has started talking to his cat | Eso le pasa a ella.
+c He misses his long journey to work | Le encanta no tener que hacerlo.
+o His house is too noisy to concentrate | No habla de ruido.
+> I get far more done at home in the morning
+Q inference 3 | Why does the woman mention her cat?
++ To show that she feels lonely | A mitad de semana ya no tiene con quién hablar.
+o To explain why she needs to be at home | No dice que tenga que cuidarlo.
+r To complain that it interrupts her calls | Las llamadas la cansan, pero no por el gato.
+c To show how much she enjoys the quiet | Pensaba que le gustaría, y no es así.
+> I thought I'd enjoy working at home, but by Wednesday I'm talking to the cat.
+Q detail 4 | What does Dan find annoying?
++ Simple questions take longer now | Antes iba a la mesa del otro; ahora escribe y espera.
+e Nobody replies to his messages | Responden, pero hay que esperar.
+r He has to walk a long way to ask something | Eso era en la oficina, y era rápido.
+o His computer is too slow | No habla de su equipo.
+> Now I have to send a message and wait.
+Q detail 5 | What is the woman's idea?
++ Choosing shared office days | Así todo el equipo coincidiría.
+r Having no calls on Fridays | Esa idea es de Dan.
+c Splitting the team into two halves | Eso ya pasa, y es el problema.
+o Moving to a smaller office | Nadie propone mudarse.
+> Maybe we should all be in on the same days.
+Q inference 9 | What would help the manager to say yes?
++ Evidence that the changes work | Quiere datos, no solo sensaciones.
+r Hearing how everybody feels | Ella dice «figures, not just feelings».
+r Another survey | La encuesta ya se hizo.
+o A cheaper system | No se habla de costes.
+> I think she'd want proof that it improves things, figures, not just feelings.
+Q tone 10 | How does Dan feel at the end?
++ Ready to try | Prefiere preguntar antes que rendirse.
+c Sure that the manager will refuse | La que lo sospecha es ella.
+e Certain that the plan will work | Dice que no lo sabrán hasta preguntar.
+o Angry with his colleague | La conversación es amistosa.
+> Well, we won't know until we ask, will we?
+
+## worst-journey | The Worst Journey of My Life | Travel stories | monologue | content/audio/ls/en/B1_4
+F: I'd been looking forward to the conference in Edinburgh for months. I was giving my first ever presentation, and I'd prepared everything carefully. What I hadn't prepared for was the journey.
+F: It began at the station in Manchester. My train was cancelled, so I had to take a later one, which meant I would arrive at midnight. Not ideal, but still manageable. Then, just outside Carlisle, the train stopped. A tree had fallen across the line, and we sat there for almost three hours with no food, no signal, and a very loud group of football fans.
+F: When we finally reached Carlisle, the replacement bus had already left. I managed to get a taxi with two other passengers, a retired teacher and a young man on his way to a wedding. We shared the cost, which was a huge amount, and talked the whole way.
+F: I reached the hotel at four in the morning, and found that my suitcase, with my best suit inside, had been left on the train. I had to give my presentation at nine in jeans and a borrowed jacket.
+F: A few weeks later, the railway company sent me a letter of apology and a voucher for thirty pounds. I worked out that it covered about a third of the taxi fare, so I wrote back and politely said so. To my surprise they sent a cheque for the rest. I framed the letter. It reminds me that even the most miserable journey can have a surprising ending, as long as you are prepared to complain, politely.
+F: Strangely, it went really well. Perhaps I was too tired to be nervous. And the retired teacher, as it happens, turned up in the audience and asked the first question. So the story has a happy ending, though I have never taken a train north in winter since.
+? What went wrong on the journey? Write two problems. | Her train was cancelled, a tree stopped the next one, she missed the bus and she lost her suitcase. | cancelled/canceled/tree/stopped/late/train ; bus/suitcase/suit/luggage/taxi/food/signal/hours
+? Why does she say the story has a happy ending? | Her presentation went well and the railway company paid for the taxi. | presentation/talk/well/teacher/question ; company/cheque/money/paid/letter/taxi/audience/tired/nervous
+Q inference 1 | How did she feel before she left home?
++ Excited and well prepared | Llevaba meses esperándolo y lo tenía todo listo.
+c Worried about the journey | No había pensado en el viaje.
+c Sorry that she had agreed to speak | Al contrario: le hacía mucha ilusión.
+o Bored with preparing presentations | Era la primera que daba.
+> I'd been looking forward to the conference in Edinburgh for months.
+Q detail 2 | Why did the train stop near Carlisle?
++ Something was blocking the way | Un árbol había caído sobre la vía.
+r Some football fans were causing trouble | Solo hacían ruido mientras esperaban.
+r The train had been cancelled | Se canceló el primero, en Manchester.
+o There was too much snow | No habla de nieve.
+> A tree had fallen across the line
+Q detail 3 | What do we learn about the taxi?
++ She didn't pay for all of it | Lo pagaron entre tres pasajeros.
+r It was taking the driver to a wedding | A la boda iba otro pasajero.
+c Nobody spoke during the trip | Hablaron todo el camino.
+o It got to the hotel before midnight | Llegó a las cuatro de la madrugada.
+> We shared the cost, which was a huge amount, and talked the whole way.
+Q inference 4 | Why did she wear somebody else's jacket?
++ Her own clothes hadn't arrived with her | La maleta se quedó en el tren.
+r Her suit was at the hotel | El traje iba en la maleta perdida.
+o Her suit was dirty after the trip | No la tenía para poder ponérselo.
+o She wanted to look more relaxed | No fue una elección.
+> my suitcase, with my best suit inside, had been left on the train
+Q inference 5 | What did she tell the railway company?
++ That £30 wasn't enough | El vale cubría un tercio del taxi.
+c That she was happy with the voucher | Escribió porque no alcanzaba.
+r That she had framed their letter | Lo hizo, pero no se lo contó a ellos.
+e That she would never travel by train again | Solo evita ir al norte en invierno.
+> it covered about a third of the taxi fare, so I wrote back and politely said so
+Q reference 6 | "Strangely, it went really well." What went well?
++ Her presentation | Por eso habla de los nervios y del público.
+r Her complaint | Eso lo contó justo antes, pero no encaja con «audience».
+r The taxi ride | Fue la noche anterior.
+o The journey home | No cuenta cómo volvió.
+> Perhaps I was too tired to be nervous.
+
+## bakery-flat | The Flat Above the Bakery | Home | dialogue | guion F=bf_lily M=bm_george v=0.95
+M: Well, what did you think? I loved it.
+F: It's lovely, yeah. Big windows, nice kitchen. I'm just not sure about being over a bakery.
+M: But that smell! Who doesn't like the smell of fresh bread?
+F: At eleven in the morning, everybody does. But they open at six, Adam. So they must start work at, what, three? Right under our bedroom.
+M: Hmm. I hadn't thought of that. But the agent said you stop noticing the noise after a week or so.
+F: The agent lives on the other side of town! Of course she'd say that.
+M: OK, but look at the rent. It's a hundred pounds a month less than the last one, and you could walk to work.
+F: I know. That's what worries me. Why is it so cheap? And why did the last people only stay for six months?
+M: Actually, I asked her that, while you were measuring the bedroom.
+F: And? It was the noise, wasn't it?
+M: No, they never complained about the noise. It was the baker. Every evening he left them a box of cakes, the ones he hadn't sold.
+F: And they moved out because of that?
+M: Well, she said that after six months, none of their clothes fitted them any more.
+F: Hang on. Free cakes? Every evening?
+M: Every evening.
+F: And you've only just told me this? Adam, call her back, quick, before somebody else does!
+? What is good and what is bad about the flat? | It is cheap, has big windows and is near her work, but the bakery starts work very early and could be noisy. | cheap/cheaper/rent/windows/kitchen/work/cakes/smell ; noise/noisy/early/three/bakery/bedroom/sleep
+? Why does the woman change her mind? | She finds out that the baker gives the people in the flat free cakes every evening. | cake/cakes ; free/baker/every/evening/box
+Q inference 4 | What worries the woman about the bakery?
++ It could wake her up | Trabajarían de madrugada, justo debajo del dormitorio.
+c She can't stand the smell of bread | Dice que ese olor le gusta a todo el mundo.
+o It might be a fire risk | No habla de peligro.
+r It is busy at eleven in the morning | Las once es por el olor, no por la gente.
+> So they must start work at, what, three? Right under our bedroom.
+Q inference 6 | "The agent lives on the other side of town!" What does the woman mean?
++ The agent hasn't had to live with the noise | Habla sin haberlo vivido.
+r The agent would like to live in this flat | Dice que vive lejos, nada más.
+o The agent takes too long to answer | No se queja de eso.
+r The agent will be too far away to help them | Le molesta su opinión, no la distancia.
+> Of course she'd say that.
+Q detail 7 | What advantage does Adam mention?
++ It would be easy for her to get to work | Podría ir caminando.
+r The bedroom is bigger than in the last flat | Ella mide el dormitorio, pero no los comparan.
+c It is quieter than the last flat | El ruido es justo la duda.
+o They wouldn't have to buy any furniture | No se habla de muebles.
+> you could walk to work
+Q tone 8 | How does the woman feel about the rent?
++ Suspicious | Si es tan barato, cree que hay algo raro.
+c Disappointed | El precio es bajo, no alto.
+o Embarrassed | Nada le da vergüenza.
+c Relieved | El precio la preocupa en vez de tranquilizarla.
+> That's what worries me. Why is it so cheap?
+Q inference 13 | Why did the last people leave?
++ They were putting on weight | Tantos pasteles, y la ropa ya no les quedaba.
+r They couldn't sleep | Nunca se quejaron del ruido.
+r There was no space for all their clothes | «Fitted» habla de la talla, no del armario.
+o They argued with the baker | El panadero era amable con ellos.
+> none of their clothes fitted them any more
+Q inference 16 | What does the woman want at the end?
++ To take the flat | Quiere llamar antes de que otro se lo quede.
+c To forget about the flat | Los pasteles la convencen.
+r To ask the agent more about the noise | Quiere llamar para quedárselo.
+o To see it again before she decides | Tiene prisa: no pide otra visita.
+> Adam, call her back, quick, before somebody else does!
+
+## cat-sitter | Instructions for the Cat Sitter | Home | monologue | guion F=bf_isabella v=0.8
+F: Hi Priya, it's Helen. We're at the airport, and I've just realised that I never finished that list I left you. So, sorry, this is going to be a long message.
+F: OK, food. Monty gets a whole tin in the morning and half a tin at night. He'll tell you he's starving. He isn't. If you give him more, he'll be sick on the rug. It's always the rug, never the floor.
+F: The back door's a bit difficult. You have to pull it towards you while you turn the key. And if the alarm goes off, don't panic. The neighbours are used to it.
+F: What else? Oh, the plants! The little one in the kitchen needs water on Wednesday. The big one in the hall doesn't need anything, because it's plastic. The last cat sitter watered it for two weeks. She was so proud of how green it was that I, well, I never told her.
+F: Now, by Tuesday you'll probably be wondering about the other cat. The fat grey one, on the sofa. We haven't got another cat. He belongs to the man at number nine, and he just walks in. Please don't feed him, whatever he says.
+F: Right, they're calling our flight. Help yourself to anything in the fridge. Oh, and Priya? When you do feed him, because everybody does, he likes the tuna. Bye!
+? What does Priya have to do in Helen's house? Write two things. | She has to feed Monty twice a day and water the little plant on Wednesday. | feed/food/tin/cat/monty ; plant/water/door/key/wednesday
+? What is funny about the plant in the hall? | It is plastic, but the last cat sitter watered it for two weeks. | plastic/fake/real ; water/watered/sitter
+Q inference 1 | Why is Helen leaving this message?
++ Her written instructions weren't complete | No terminó la lista que dejó.
+r Her flight is going to be late | Está en el aeropuerto, pero no hay retraso.
+o Priya has lost the list | No dice que se perdiera.
+o She has forgotten her keys | No le falta nada para viajar.
+> I never finished that list I left you
+Q inference 2 | "He'll tell you he's starving." What does Helen mean?
++ Monty will pretend he needs more food | Pide comida, pero ya ha comido bastante.
+c Monty often doesn't get enough to eat | Helen dice «he isn't».
+r Monty is ill at the moment | Se pone malo solo si come de más.
+r Monty only eats at night | Come por la mañana y por la noche.
+> He'll tell you he's starving. He isn't.
+Q detail 3 | What does Helen say about the back door?
++ There's a special way to open it | Hay que tirar de ella mientras giras la llave.
+r The neighbours have a key to it | Los vecinos solo están acostumbrados a la alarma.
+c It should never be used | Explica cómo abrirla.
+o It doesn't close properly | El problema es abrirla.
+> You have to pull it towards you while you turn the key.
+Q inference 4 | Why didn't Helen tell the last cat sitter about the plant?
++ She didn't want to embarrass her | Estaba muy orgullosa de su planta.
+c She was angry that it had died | Es de plástico: no puede morir.
+r She wanted it to have more water | No necesita agua.
+o She hadn't noticed the mistake | Sí lo notó: por eso lo cuenta.
+> She was so proud of how green it was that I, well, I never told her.
+Q detail 5 | Who is the grey cat?
++ A visitor from another house | Es del hombre del número nueve.
+r Helen's second cat | «We haven't got another cat».
+o A lost cat that needs a home | Tiene dueño.
+c An old cat that stays in the garden | Se sube al sofá como si viviera allí.
+> He belongs to the man at number nine, and he just walks in.
+Q inference 6 | What does Helen expect to happen?
++ Priya will feed the grey cat | «Everybody does»: sabe que nadie se resiste.
+c Priya will do exactly what the message says | Cuenta con que no cumpla esa parte.
+r Monty will eat all the tuna | El atún le gusta al gato gris.
+o The neighbour will come to complain | No habla de quejas.
+> When you do feed him, because everybody does, he likes the tuna.
+
+## station-voice | The Voice on the Platform | Work | interview | guion M=bm_fable F=bf_emma v=0.83
+M: If you've ever caught a train at Castlebridge station, you've already heard my guest today. Ruth Calder, could you say hello in your, er, your other voice?
+F: "We are sorry to announce." There you are. That's the one everybody hates.
+M: So how did you get the job? Are you an actor?
+F: No, not at all! I used to sell tickets there. One winter the recording system broke down, and my boss needed someone to read out the times. I had a terrible cold, so nobody wanted to sit near me. That's honestly why he picked me.
+M: And then, when they bought a new system, they asked you again.
+F: They did. I spent three days in a room the size of a cupboard. You don't just say "the ten fifteen to Oxford", you see. You say "ten". Then you say "fifteen". And you say every town twice, once as if it's in the middle of a sentence and once as if it's at the end. By the third day, I didn't believe that Oxford existed.
+M: And what does your family think?
+F: My daughter says it's like being told off in public. She was late home once, when she was a teenager, and there I was, telling the whole platform that the last train had left.
+M: Do you ever listen to yourself?
+F: Well, last month I was chatting to a friend outside the café, and I heard this woman say that the doors were closing. And I thought, she sounds very calm. It can't be my train.
+M: And was it?
+F: It was. I'd like to complain, but I know exactly what she'd say.
+? How did Ruth become the voice of the station? | She sold tickets there, and when the system broke down her boss asked her to read out the times. | ticket/tickets/station/cold/boss ; system/broke/recording/read/times
+? What happened to Ruth last month? | She missed her own train because she didn't pay attention to her own announcement. | missed/miss/train ; voice/announcement/herself/doors/listen/friend/chatting/talking
+Q inference 2 | Why do people dislike Ruth's famous sentence?
++ It means bad news for them | Tras «we are sorry to announce» viene un problema.
+r Her voice sounds as if she has a cold | El resfriado fue hace años.
+o It is much too loud | No se habla del volumen.
+r It tells them to say hello | Saludar es lo que le pide el presentador.
+> "We are sorry to announce." There you are. That's the one everybody hates.
+Q detail 4 | Why did Ruth's boss choose her the first time?
++ She was sitting on her own | Estaba resfriada y nadie quería estar cerca.
+c She had worked as an actor | Dice que no, para nada.
+r She knew all the train times | Solo tenía que leerlos.
+o She had the clearest voice | No dice que la eligiera por eso.
+> I had a terrible cold, so nobody wanted to sit near me. That's honestly why he picked me.
+Q inference 6 | Why did Ruth begin to doubt that Oxford existed?
++ She had repeated the name so many times | De tanto decirlo dejó de sonarle real.
+o She had never been there by train | No cuenta si ha estado allí.
+r No train went there at ten fifteen | La hora es solo un ejemplo.
+r The room had no windows or maps | Dice que era pequeña, nada más.
+> By the third day, I didn't believe that Oxford existed.
+Q vocabulary 8 | Someone who is "told off" is...
++ criticised for doing something wrong | La hija llegaba tarde y sentía que la regañaban.
+c thanked for being helpful | Es casi lo contrario.
+r told the time of the next train | «Told off» no es «informado».
+o told to turn off a phone | Nadie habla de apagar nada.
+> My daughter says it's like being told off in public.
+Q inference 10 | Why did Ruth miss her train?
++ She didn't take the announcement seriously | La voz sonaba tan tranquila que no se apuró.
+c She couldn't hear the announcement | La oyó y pensó en ella.
+r She was working in the café | Charlaba fuera con una amiga.
+r The recording system had broken down | Eso pasó años antes.
+> And I thought, she sounds very calm. It can't be my train.
+Q tone 12 | How does Ruth sound at the end?
++ Amused at herself | La voz le respondería «we are sorry».
+c Seriously angry with the station | Lo dice en broma: la voz es suya.
+o Nervous about losing her job | No habla de perderlo.
+r Sorry for her daughter | La historia de la hija ya terminó.
+> I'd like to complain, but I know exactly what she'd say.
+
+## cave-tour | Before We Go In | Free time | announcement | guion M=bm_lewis v=0.93
+M: Right, can everybody hear me at the back? Good. Welcome to Hollow Hill Caves. My name's Gareth, and I'll be your guide for the next hour.
+M: A few things before we go in. First, your helmets. I know they're not pretty. But the roof's very low in places, and when a head meets a rock, the rock always wins.
+M: Second, it's eleven degrees down there, summer and winter. So if you've left your jacket in the car, because it's such a lovely day, now's the time to run and get it. I'll wait.
+M: You can take photos, but no flash, please, because of the bats. They sleep all day, and they hate being woken up. My teenage son's exactly the same.
+M: About halfway, we'll stop in the biggest cave, and I'll turn off all the lights, just for a minute. You won't be able to see your own hand. Most people love it. If you don't think you will, tell me quietly before we start, and I'll give you a small torch.
+M: And last, please stay together. There are fourteen of you. I count everybody in, and I count everybody out. On Sunday I took twelve people in, and I came out with thirteen! A man from the morning tour had stopped to look at the rocks, and nobody had noticed. He told me it was the best two hours of his life. His wife didn't agree. OK? Helmets on, and mind your heads!
+? What rules does Gareth give the visitors? Write two. | They have to wear a helmet, stay together and take photos without flash. | helmet/helmets/head/jacket ; together/flash/photos/photo/bats
+? What happened on Sunday? | A man from the morning tour was left in the cave and came out with Gareth's group. | man/one/thirteen/13/someone/person ; morning/left/cave/tour/group/rocks/stopped
+Q inference 2 | What is Gareth's point about heads and rocks?
++ It's wise to wear a helmet | Si te golpeas, pierdes tú: por eso el casco.
+o Rocks sometimes fall from the roof | Dice que el techo es bajo, no que caiga.
+e Nobody has ever been hurt there | Avisa justo de que puedes golpearte.
+r The helmets are too heavy to wear | Solo admite que no son bonitos.
+> when a head meets a rock, the rock always wins
+Q inference 3 | Why might some visitors need to go back to their cars?
++ They aren't dressed for the cold | Fuera hace buen día, pero dentro hay once grados.
+c They can't take cameras inside | Se pueden hacer fotos, sin flash.
+o They have to pay for parking | No habla del aparcamiento.
+r They have left their helmets there | Lo que quizá dejaron es la chaqueta.
+> So if you've left your jacket in the car, because it's such a lovely day, now's the time to run and get it.
+Q inference 4 | What do we learn about Gareth's son?
++ He isn't good at getting up | Como los murciélagos, odia que lo despierten.
+r He is interested in bats | Solo los compara en broma.
+r He takes photos of the caves | Las fotos son de los visitantes.
+o He works there as a guide | No dice que trabaje allí.
+> They sleep all day, and they hate being woken up. My teenage son's exactly the same.
+Q detail 5 | What can visitors do if they are afraid of the dark?
++ Ask Gareth for a light | Les da una linterna si se lo dicen antes.
+c Leave the caves halfway | A la mitad paran, pero no se sale.
+r Hold another visitor's hand | La mano es la que no podrás ver.
+o Wait until the lights are repaired | Las apaga él a propósito.
+> tell me quietly before we start, and I'll give you a small torch
+Q inference 6 | Why did Gareth come out with thirteen people on Sunday?
++ An earlier group had left someone behind | Un hombre de la mañana seguía dentro.
+r He had counted his group wrong | Contó bien: había uno de más.
+o A child had come in without a ticket | Era un hombre adulto.
+c One of his own visitors had got lost | Los suyos eran doce y salieron todos.
+> A man from the morning tour had stopped to look at the rocks, and nobody had noticed.
+Q reference 6 | "His wife didn't agree." She didn't agree that...
++ it had been a wonderful time | Para él fueron las mejores dos horas; para ella, no.
+r he had been in the cave all that time | Eso no lo discute nadie.
+r the rocks were worth looking at | No sabemos qué opina de las rocas.
+o the tour was too expensive | No se habla del precio.
+> He told me it was the best two hours of his life. His wife didn't agree.
+
+## grandads-messages | Yours Sincerely, Grandad | Family | monologue | guion M=bm_daniel v=0.77
+M: My grandad got his first mobile phone when he was eighty-one. My mum bought it for him, for emergencies. He put it in a drawer, to keep it safe.
+M: After a few months, I persuaded him to try sending a message. And the first one said: "Dear Callum, I hope you are well. It is raining here. The beans are growing nicely. Yours sincerely, your grandfather." It had taken him forty minutes.
+M: Well, I thought I was helping, so I gave him a lesson. I told him that nobody writes like that any more. You don't need "Dear". You don't need your name, because my phone knows it's you. You can just write "yes", or even the letter K, for "OK".
+M: He's a good student, my grandad. The next week, I wrote to tell him that I'd passed my driving test, after failing it three times. I wrote about ten lines. And he answered: "K".
+M: I looked at that K for a long time. I'd taught him to do it, and I hated it.
+M: So I rang him, and I said I'd been wrong, and could I please have the rain and the beans back? He was quiet for a second. Then he said, "Oh, thank goodness. I thought young people were just rude."
+M: Now he writes every Sunday. And I write back properly, with "Dear Grandad" at the top. It takes me ages. But last week, under a photo of his beans, there was one small yellow smiling face. And I've got no idea who taught him that.
+? What did Callum teach his grandad, and why was he sorry later? | He taught him to write very short messages, but then his grandad answered his big news with just one letter. | short/shorter/k/quick/lesson ; test/news/driving/hated/cold/letter/beans/answer/answered
+? How do Callum and his grandad write to each other now? | They write long messages properly, like letters, every Sunday. | dear/properly/letter/letters/long/longer ; sunday/week/garden/beans/photo/face/grandad
+Q inference 1 | What does the drawer tell us about Grandad?
++ He wasn't really going to use the phone | Guardado en un cajón no sirve en una emergencia.
+c He always carried it for emergencies | Para eso se lo compraron, pero lo guardó.
+o He was angry with Callum's mum | No dice que se enfadara.
+r He couldn't remember where it was | Lo puso ahí a propósito.
+> He put it in a drawer, to keep it safe.
+Q inference 2 | What was unusual about Grandad's first message?
++ It was written like a letter | Lleva «Dear» y «Yours sincerely».
+c It was only one word long | Eso llegó después de la lección.
+r It was about an emergency | Habla de la lluvia y de las judías.
+o It was full of mistakes | No menciona errores.
+> "Dear Callum, I hope you are well. It is raining here. The beans are growing nicely. Yours sincerely, your grandfather."
+Q detail 3 | What did Callum advise Grandad to do?
++ Leave out everything that isn't necessary | Ni «Dear» ni el nombre: basta una letra.
+c Put his name at the end of every message | Le dice que el nombre sobra.
+o Send photos instead of words | La foto llega mucho después.
+r Write to him about the garden | De eso ya escribía él solo.
+> You can just write "yes", or even the letter K, for "OK".
+Q inference 5 | Why did Callum hate his grandad's answer?
++ His big news deserved something warmer | Le contó algo importante y recibió una sola letra.
+c Grandad hadn't followed his advice | Lo siguió al pie de la letra.
+r It arrived after a very long time | El que tardó mirando la K fue Callum.
+r Grandad thought he had failed again | Lo que contó es que aprobó.
+> I'd taught him to do it, and I hated it.
+Q tone 6 | How did Grandad feel when Callum rang him?
++ Relieved | «Thank goodness» es «menos mal».
+c Disappointed | Le alegra volver a escribir como antes.
+o Confused | Lo entiende enseguida.
+e Furious | Bromea con lo de «rude», sin enfado.
+> Then he said, "Oh, thank goodness. I thought young people were just rude."
+Q main_idea 0 | What is the main idea of the story?
++ A quick message is not always the best one | Echa de menos la lluvia y las judías.
+e Old people can't learn to use technology | El abuelo aprende, y rápido.
+r Phones should only be used in an emergency | Para eso se compró, pero la historia va de otra cosa.
+c Young people don't want long messages | Callum pide que vuelvan.
+> could I please have the rain and the beans back?

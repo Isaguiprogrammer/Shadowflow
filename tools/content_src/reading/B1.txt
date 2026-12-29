@@ -9,11 +9,11 @@ They were partly right. In the first month, somebody left eleven copies of the s
 
 The box has changed the village in another way, too. The nearest real library closed in 2015, and since then older people have had fewer places to meet. Now there is often a small group standing outside the box, even when it is raining, discussing a story or complaining about its ending. Martha has put a bench there, because the conversations were getting longer.
 
-It has not solved every problem. The box is tiny, it is freezing in winter, and it can't replace a building with computers and a librarian. Martha is honest about that. "A phone box is not a library," she says. "But if we had waited for a new library, we would still be waiting."
+It has not solved every problem. The box is tiny, it is freezing in winter, and it can't replace a building with computers and a librarian. Martha is honest about that. "A phone box is not a library," she says. "But we could wait years for a new one, or we could start with this."
 
 Other villages have written to ask for advice. She always gives them the same answer: buy a good lock for the door, and then never use it.
-? What is the main idea of the text? | A village turned an unused phone box into a free book exchange, and it also gave people a place to meet. | book/library ; phone box/box ; meet/community/people/village/together/talk
-? What does Martha think about the project? Give evidence from the text. | She is proud but realistic: she says it is not a real library, but it is better than waiting. | proud/positive/happy/good/honest/realistic/useful ; not a library/not replace/waiting/better/small/tiny
+? What is the main idea of the text? | A village turned an unused phone box into a free book exchange, and it also gave people a place to meet. | book/library/read/reading/exchange ; phone/box/telephone ; meet/meeting/community/people/village/villagers/together/talk/neighbours/neighbors
+? What does Martha think about the project? Give evidence from the text. | She is proud but realistic: she says it is not a real library, but it is better than waiting. | proud/positive/happy/good/great/like/likes/pleased/glad/honest/realistic/useful/satisfied/worth ; not a library/isn't a library/not replace/can't replace/cannot replace/not perfect/limits/problem/wait/waiting/better/small/tiny/cold/freezing/bench/lock/start
 Q inference 2 | Why were the villagers surprised?
 + They hadn't noticed that the box mattered to them | Pasaban a diario sin pensar en ella hasta que la iban a quitar.
 c They were still using it every day | Nadie la usaba desde hacía años.
@@ -22,16 +22,16 @@ r The phone company gave them books | Los libros fueron idea de Martha.
 > the villagers were surprised to discover how much they cared
 Q detail 3 | How does the book exchange work?
 + It depends on trust | Nadie comprueba si dejas un libro.
-c Readers must register before they borrow | No hay carné ni fecha.
+c Readers must register before they borrow | No hay tarjeta ni fecha.
 e You always have to leave two books | Se pide uno, y ni siquiera se comprueba.
 o Martha chooses what people can take | El texto no lo dice.
 > If you take one, you should leave another, but nobody checks.
-Q reference 4 | "They were partly right." Who are "They"?
+Q reference 3 | "They were partly right." Who are "They"?
 + The neighbours who had doubts | Son los del párrafo anterior.
 r The people who left cookery books | Son el ejemplo, no los que opinan.
 r The children who leave drawings | Aparecen después.
 r The workers of the phone company | No se habla de ellos aquí.
-> They were partly right.
+> Some neighbours were not sure about this.
 Q vocabulary 6 | "It can't replace a building" means that the phone box can't...
 + do the same job as a real library | «Replace» es «sustituir».
 o be moved to another building | No habla de moverla.
@@ -43,9 +43,9 @@ Q tone 6 | What is Martha's attitude to the project?
 c Disappointed with the results | Lo ve como algo que valió la pena.
 e Certain that libraries are no longer needed | Dice que la cabina no es una biblioteca.
 o Annoyed with other villages | Les da consejos.
-> "But if we had waited for a new library, we would still be waiting."
+> "But we could wait years for a new one, or we could start with this."
 Q synthesis 0 | Which sentence best summarises the text?
-+ A small local idea has brought both reading and company to a village | Une las dos ideas: los libros y el encuentro.
++ A small idea has brought a village books and company | Une las dos ideas: los libros y el encuentro.
 e A phone box has solved all the problems of village life | El texto dice que no lo ha resuelto todo.
 r An old library has been moved into a phone box | La biblioteca cerró; la cabina es otra cosa.
 c Villagers bought an old phone box because they still needed it to make calls | Ya nadie la usaba para llamar.
@@ -65,22 +65,22 @@ What happened next surprised her. People came out of their houses with water and
 A local newspaper wrote about her, and hundreds of people have sent her messages. Most are kind. One man asked why she was proud of being last. Joanna has a printed answer, which she keeps next to the cardboard medal. "There were four hundred runners behind the winner," it says, "and thousands of people behind me. They were on their sofas."
 
 She has already signed up for next year. Her aim is to finish in under seven hours, or at least before the chairs have gone.
-? What is the main idea of the text? | Joanna finished last in a marathon, but she is proud because she never gave up. | last/slow/seven hours ; proud/happy/best/success ; give up/continue/finish/finished/tried
-? Why did she refuse to get into the car? Give evidence. | She wanted to finish; she said she would always wonder what would have happened. | finish/continue/give up/regret/wonder ; always/said/car/wanted/moment
+? What is the main idea of the text? | Joanna finished last in a marathon, but she is proud because she never gave up. | last/slow/slowest/seven hours ; proud/happy/best/success/victory/win/satisfied/achievement ; give up/gave up/giving up/stop/never/continue/continued/finish/finished/tried/keep/kept
+? How did other people help Joanna during the race? Give evidence. | People came out with water and biscuits, and a teenager rode beside her and told her jokes. | water/biscuit/cookies/food/drink/house/neighbours/neighbors/people ; teenager/boy/girl/bicycle/bike/joke/laugh/company/beside/with her/encourage/encouraged/support/supported/clap/clapped
 Q detail 2 | What made Joanna start running?
-+ A health problem in her family | Su hermano tuvo un problema de corazón.
++ Her brother's illness | Su hermano tuvo un problema de corazón.
 r Her own heart problem | El enfermo fue su hermano.
 o An invitation from her school | No se dice eso.
 c Her love of sport as a child | De niña se escondía para no jugar.
 > her brother had a serious heart problem, and the doctor told the whole family to take more care of themselves
 Q vocabulary 3 | "She did not become fast, but she became regular." Here, "regular" means that she...
-+ ran often and didn't miss many days | Corría cuatro veces por semana.
++ ran several times a week | Corría cuatro veces por semana.
 r was an ordinary runner | «Regular» aquí es constancia, no «normal».
 o ran at the same speed as others | No se compara con nadie.
 c ran only when she felt like it | Corría aunque quisiera quedarse en la cama.
 > She ran four times a week before her early shift
 Q inference 4 | Why did Joanna refuse to get into the car?
-+ She thought she would regret it later | «I will always wonder».
++ She would be sorry later | «I will always wonder».
 o She didn't trust the driver | El conductor fue educado.
 c Her knee had stopped hurting | Le empezó a doler y siguió igual.
 e She was sure that she would win | Iba la última.
@@ -95,10 +95,10 @@ Q tone 7 | How does Joanna talk about next year's race?
 + With humour and determination | Quiere mejorar y bromea con las sillas.
 c With fear and regret | Ya se ha apuntado.
 e With complete confidence that she will win | Solo quiere bajar de siete horas.
-o With anger at the organisers | No hay enfado.
+o With anger at the organisers | No muestra enojo.
 > Her aim is to finish in under seven hours, or at least before the chairs have gone.
 Q synthesis 0 | What is the best summary of the text?
-+ Being last can still be a victory if you do not stop | Es la idea que une toda la historia.
++ Finishing last can still be a victory | Es la idea que une toda la historia.
 e Anyone can run a marathon without preparation | Entrenó durante años.
 c A runner failed because her knee was injured | Terminó la carrera.
 o Newspapers should write about slow runners and forget the winners | El texto no propone eso.
@@ -118,24 +118,24 @@ Not everyone is happy. A few customers find the low lights inconvenient because 
 Sales have not fallen, which was the company's biggest worry. In fact, people stay longer and buy slightly more during the Quiet Hour, although Paul does not like to talk about that. He thinks it is the wrong reason to do it.
 
 Two other supermarkets in the town have copied the idea. Carys is pleased, but she hopes that one day it will not need a special name. Leon has a simpler view. On his first visit he walked around the whole shop, chose a packet of biscuits and gave his mother some surprising news. "This is a nice shop," he said. "When did they build it?"
-? What is the main idea of the text? | A supermarket has a quiet hour that started for an autistic boy and helps many other people. | quiet/noise/silence ; autism/autistic/boy/leon/child ; many/people/others/customers/help
-? Is the writer positive about the Quiet Hour? Give evidence. | Yes: many people came, sales did not fall and other shops copied it. | yes/positive/good/success ; eighty/sales/copied/people/nurse/longer/more
+? What is the main idea of the text? | A supermarket has a quiet hour that started for an autistic boy and helps many other people. | quiet/noise/noisy/silence/silent/sound/music/calm ; autism/autistic/boy/leon/child/children/son/carys/mother ; many/people/others/customers/help/benefit/older
+? Is the writer positive about the Quiet Hour? Give evidence. | Yes: many people came, sales did not fall and other shops copied it. | yes/good/like/likes/success/successful/support/supports/approves/great/idea ; eighty/sales/copied/copy/nurse/longer/more/buy/many/helps/helped/older/headache/nice shop/other shops/other supermarkets
 Q detail 2 | Why did Carys use to shop late at night?
-+ To avoid taking her son to a noisy place | El ruido puede ser doloroso para Leon.
++ To keep her son away from noise | El ruido puede ser doloroso para Leon.
 o To pay lower prices | No se habla de precios.
 r To speak to the manager alone | Le escribió, no fue a verlo.
 o To do it after her work | No se dice a qué hora trabaja.
 > His mother, Carys, used to do the shopping at eleven at night so that he did not have to come.
 Q inference 3 | What did Paul discover when he listened?
-+ Most of the noise had no real purpose | Solo tres de catorce sonidos hacían falta.
++ Most of the noise was unnecessary | Solo tres de catorce sonidos hacían falta.
 e Every sound in the shop was useless | Tres sí eran necesarios.
-c Customers had asked for the music | Nadie había preguntado nunca por qué.
+o Customers had asked for the music | El texto no dice que la pidieran.
 o The machines needed to be repaired | No habla de averías.
 > He counted fourteen different sounds, and he realised that only three of them were necessary.
 Q detail 4 | What was surprising about the first Quiet Hour?
-+ It attracted many people without autism | Vinieron enfermeras, mayores y gente con dolor de cabeza.
++ It attracted many people without autism | Vinieron una enfermera, mayores y gente con dolor de cabeza.
 c Only ten families appeared | Eso esperaba; vinieron más de ochenta.
-r It was used mainly by workers of the shop | La enfermera era una clienta.
+r It was used mainly by the shop's workers | La enfermera era una clienta.
 o It lasted the whole morning | No se dice.
 > Some had autistic children, but many did not.
 Q reference 6 | "Sales have not fallen, which was the company's biggest worry." What was the worry?
@@ -145,20 +145,20 @@ c That people would stay longer | Eso pasó y fue bueno.
 r That the lights were too low | Fue una queja de clientes.
 > Sales have not fallen, which was the company's biggest worry.
 Q inference 7 | What does Carys hope for the future?
-+ That all shops will be calmer as a normal thing | Así no haría falta un nombre especial.
++ That quiet shops will be normal | Así no haría falta un nombre especial.
 c That the Quiet Hour will end soon | Está contenta con la idea.
 o That Leon will work in the shop | No se menciona.
 r That the hour will have a better name | No quiere otro nombre, sino que no haga falta.
 > she hopes that one day it will not need a special name
 Q synthesis 0 | Which sentence best summarises the text?
-+ A change made for one child turned out to help many people | Empieza con Leon y termina ayudando a muchos.
++ An idea for one child has helped many people | Empieza con Leon y termina ayudando a muchos.
 e Supermarkets should never play any music | El texto no va tan lejos.
 c A supermarket lost many of its customers because of a strange new idea | Las ventas no bajaron.
 r A manager stopped the music because he disliked it | Lo hizo por la carta de Carys.
 > More than eighty people came.
 
 ## bread-by-post | The Baker Who Travels by Train | Work
-At a quarter past four in the morning, the platform at Whitby station is usually empty, except for one man with four large boxes. Inside them there are ninety loaves of bread, and they are still warm. The man is Ibrahim Sadiq, and he is probably the only baker in the country who does not own a van.
+At a quarter past four in the morning, the platform at Whitby station is usually empty, except for one man with nine large boxes. Inside them there are ninety loaves of bread, and they are still warm. The man is Ibrahim Sadiq, and he is probably the only baker in the country who does not own a van.
 
 Ibrahim learned to bake in Aleppo, where his family had a bakery for three generations. When he arrived in England in 2016, he could not find work as a baker, so he washed dishes in a hotel. He baked at night in the hotel kitchen because he missed the smell. One morning the owner found a loaf on the table and ate half of it before breakfast. She asked him to make twenty for the guests the next day.
 
@@ -169,8 +169,8 @@ Now he gets off at each station, puts a box on a table and gets back on. The who
 The work is tiring. If the train is cancelled, ninety loaves go to a local school, and he earns nothing that day. He has also received offers from two supermarkets, which would let him sleep until seven. He has refused both of them. They wanted bread that stays soft for ten days. "Bread is not a piece of furniture," he says.
 
 Last winter the company planned to stop the early train because it carried so few passengers. More than two thousand people signed a letter to save it. Some of them had never been on that train in their lives, but they had eaten what it brought. The train still runs, and it now has a name painted on the side. It is written in English and in Arabic, and it means "Good Morning".
-? What is the main idea of the text? | Ibrahim is a baker from Syria who delivers his bread by train to small villages, and people value it. | baker/bread ; train/station/railway ; village/people/community/customers
-? Why did he refuse the supermarkets? Give evidence. | He cares about quality: they wanted bread that stays soft for ten days, and he says bread is not furniture. | quality/fresh/real/good ; ten days/soft/furniture/supermarket
+? What is the main idea of the text? | Ibrahim is a baker from Syria who delivers his bread by train to small villages, and people value it. | baker/bread/bakes/loaves/ibrahim ; train/station/railway ; village/people/community/customers/valley/deliver/delivers/syria
+? Why did he refuse the supermarkets? Give evidence. | He cares about quality: they wanted bread that stays soft for ten days, and he says bread is not furniture. | quality/fresh/real/good/better/proper/natural/traditional/care/cares/taste ; ten days/10 days/soft/furniture/long time/last/lasts
 Q detail 2 | Why did Ibrahim bake at night in the hotel?
 + It reminded him of his old life | Extrañaba el olor.
 r The owner had asked him to | Ella lo descubrió después.
@@ -178,19 +178,19 @@ o He needed to sell bread to pay his rent | No se dice.
 e He hated washing dishes | El texto no llega a decir eso.
 > He baked at night in the hotel kitchen because he missed the smell.
 Q inference 3 | Why was the first train a good solution?
-+ There was plenty of space and it went where he needed | Iba casi vacío y paraba en nueve pueblos.
++ It had room and served many villages | Iba casi vacío y paraba en nueve pueblos.
 c It would wait for him if he was late | No podía esperarlo.
 o It was free for bakers | No se habla del precio.
 r It was the only train of the day | Era el primero, no el único.
 > the railway line passes through nine small stations along the valley, and the first train is almost always empty
 Q inference 4 | What does the story about the tin show?
-+ The customers are honest and generous | Solo falló dos veces, y sobraba dinero.
++ His customers are honest | Solo falló dos veces, y sobraba dinero.
 c Some customers have stolen money | Al contrario, había dinero de más.
 r Ibrahim makes mistakes when he counts | Habla de lo que dejan los clientes.
 e Nobody has ever paid the wrong amount | Pasó dos veces.
 > the tin has been wrong only twice, and both times there was too much in it
 Q vocabulary 5 | "Bread is not a piece of furniture." What does Ibrahim mean?
-+ Bread should be eaten fresh, not kept for a long time | Los muebles duran; el pan no debería.
++ Bread should be eaten fresh | Los muebles duran; el pan no debería.
 o Bread shouldn't be put on a table | Es una comparación, no una regla.
 c Bread that lasts ten days is better | Rechazó hacer ese pan.
 r Supermarkets sell tables as well as food | «Furniture» es solo una imagen.
@@ -202,7 +202,7 @@ r The company | La empresa quería quitar el tren.
 o The school | No aparece en este párrafo.
 > Some of them had never been on that train in their lives, but they had eaten what it brought.
 Q synthesis 0 | Which sentence best summarises the text?
-+ A newcomer found his own way of working and became part of the community | Resume su camino y el apoyo de la gente.
++ A newcomer found his place through his own work | Resume su camino y el apoyo de la gente.
 c A baker gave up his work because trains were unreliable | Sigue trabajando.
 e Small bakers who work alone always produce better bread than large supermarkets | El texto cuenta un caso, no una regla.
 r A railway company opened a bakery in a small town | La panadería es de Ibrahim.
@@ -222,8 +222,8 @@ That is perhaps the most interesting part of the project. In the second week, th
 Some of them have now made new rules. The most popular one is a bowl near the front door where everybody leaves their phone before dinner. The rule works only if it is the same for everyone, the students say. Nia's father lasted two days before he asked for his phone back, but he is trying again.
 
 Mr Bevan is planning next year's project already. He won't say what it is about, although he has promised that no parents will be counted. He checked his phone twice while he was telling me this. When I mentioned it, he laughed and put it in a drawer.
-? What is the main idea of the text? | Students counted how often parents use their phones, and this led families to talk about it. | parent/parents ; phone/phones ; count/talk/conversation/rules/students
-? What does the writer think of the project? Give evidence. | It is useful but not scientific; the best part was asking and talking. | useful/interesting/positive/good ; not scientific/small/asking/talk/conversation/understand
+? What is the main idea of the text? | Students counted how often parents use their phones, and this led families to talk about it. | parent/adult/father/mother ; phone/mobile/screen ; count/counted/student/talk/conversation/rule/habit/teenager/family/families
+? What does the writer think of the project? Give evidence. | It is useful but not scientific; the best part was asking and talking. | useful/interesting/positive/good/great/like/likes/liked/valuable/success/successful/worth/important ; not scientific/not a scientific/wasn't scientific/small/asking/asked/talk/talked/conversation/understand/understood/reasons/rules/families/family/questions
 Q detail 2 | What did Mr Bevan not expect?
 + The subject that the class picked | Él pensaba en otro tema.
 c That football results would be boring | Eso sí lo pensaba.
@@ -231,31 +231,31 @@ r That the students would need his daughter's help | Su hija participó, no ayud
 o That the parents would be angry with him | No se dice.
 > "I have to admit that I didn't expect them to choose this," he says.
 Q inference 3 | What did the parents' guesses show?
-+ They didn't realise how much they used their phones | Casi todos calcularon de menos.
++ They had no idea of the real number | Casi todos calcularon de menos.
 c They knew their habits very well | Fallaron en sus cálculos.
 e They were all lying to their children | Se equivocaron; no se dice que mintieran.
 o They thought that work was more important than family | El texto no lo afirma.
 > Almost all the guesses were too low
 Q inference 4 | "If you only count, you don't understand." What does Nia mean?
-+ Numbers don't explain the reasons for people's behaviour | Hay madres con buenos motivos.
++ Numbers don't explain why people do things | Hay madres con buenos motivos.
 o Maths is too difficult for her class | No se queja de las matemáticas.
 c Counting was the best part of the project | Dice que no basta con contar.
 r Parents don't understand their children | Habla del estudio, no de los padres.
 > The students also noticed that many parents had good reasons.
-Q reference 6 | "Some of them have now made new rules." Who are "them"?
+Q reference 5 | "Some of them have now made new rules." Who are "them"?
 + The families | Son las del final del párrafo anterior.
 r The students in the class | Las reglas son de casa, no de clase.
 r The bosses | Solo se mencionan como motivo de preocupación.
 r The teachers | Solo hay un profesor.
-> Some of them have now made new rules.
+> In several families, the conversation continued long after the homework was finished.
 Q tone 7 | Why does the writer mention Mr Bevan's phone at the end?
-+ To show with humour that adults have the same habit | Miró el teléfono mientras hablaba del tema.
++ To joke that he does the same thing | Miró el teléfono mientras hablaba del tema.
 e To prove that he is a bad teacher | El tono es amable.
 o To explain what the next school project will be about | Él no quiere contarlo.
 c To show that he follows the new rules | Hizo justo lo contrario.
 > He checked his phone twice while he was telling me this.
 Q synthesis 0 | Which sentence best summarises the text?
-+ A school project made families think and talk about their habits | Es el resultado más importante.
++ A school project started a conversation at home | Es el resultado más importante.
 c A scientific study proved that parents are worse than teenagers | El texto dice que no fue científico.
 e Phones should be forbidden in every home | Nadie propone eso.
 r Teenagers have promised to use their phones less | Lo que se contó fue el uso de los padres.
@@ -270,19 +270,19 @@ The first person I spoke to was a businessman with a laptop, which he had not op
 
 There were also two students who use the ferry because it is cheaper, and a woman who has crossed every day since her husband died. He used to work on the boat. She doesn't talk much, but the crew always keep the same seat for her. When she was in hospital last spring, nobody sat in it for three weeks, even though there was no sign.
 
-I have to be fair to the bridge. It has made life easier for many people, especially for ambulances and for parents who are late for school. Gwen agrees. Her own sister uses it. She does not think that one thing is right and the other is wrong. "The bridge is for arriving," she told me. "This is for going."
+I have to be fair to the bridge. It has made life easier for many people, especially for ambulances and for parents who are late for school. Gwen agrees. Her own sister uses it. Gwen does not think that one thing is right and the other is wrong. "The bridge is for arriving," she told me. "This is for going."
 
 The ferry still has financial problems. It lost almost half of its passengers in the first six months, and the ticket price has gone up twice. The local council will decide in the autumn if it can continue to help. If it stops, the boat will probably be sold.
 
-On my way back, the river was grey and flat, and the engine made everything shake a little. I had planned to write some notes. Instead, I watched a bird that was standing on a piece of wood and travelling slowly towards the sea. When we reached the other side, I realised that I had not looked at my watch once. I also realised that I had left my car on the wrong side of the river.
-? What is the main idea of the text? | Some people still choose the slow ferry instead of the fast bridge because it gives them time, peace or memories. | ferry/boat ; bridge ; time/peace/calm/slow/quiet/memories/relax
-? What does the writer feel about the ferry in the end? Give evidence. | The writer enjoyed it: watched a bird and did not look at the watch. | enjoy/enjoyed/like/likes/relaxed/calm/positive ; bird/watch/notes/time
+I stayed on the boat for two more crossings. During the last one, the river was grey and flat, and the engine made everything shake a little. I had planned to write some notes. Instead, I watched a bird that was standing on a piece of wood and travelling slowly towards the sea. When we reached the other side, I realised that I had not looked at my watch once. I also realised that I had left my car on the wrong side of the river.
+? What is the main idea of the text? | Some people still choose the slow ferry instead of the fast bridge because it gives them time, peace or memories. | ferry/boat ; bridge/fast/faster/slow/slower/quick ; time/peace/calm/quiet/memories/relax/relaxing/prefer/enjoy/value/still
+? What does the writer feel about the ferry in the end? Give evidence. | The writer enjoyed it: watched a bird and did not look at the watch. | enjoy/enjoyed/like/likes/liked/love/loved/relaxed/calm/positive/happy/peace/peaceful/good/pleasant ; bird/watch/clock/notes/time/car/forgot/river
 Q inference 2 | "Nobody asks the bridge." What does Gwen mean?
 + People only question the slow option | Todos asumen que lo rápido no necesita explicación.
 o The bridge has no workers | No habla del personal.
 c The bridge was a mistake | Más tarde dice que el puente está bien.
 r The writer should go and visit the bridge | No es un consejo.
-> "Everybody asks me that," she said.
+> "Everybody asks me that," she said. "Nobody asks the bridge."
 Q detail 3 | Why does the businessman take the ferry?
 + It gives him a short time in peace | Nadie puede pedirle nada durante el viaje.
 c He can work on his laptop there | Ni siquiera lo ha abierto.
@@ -302,13 +302,13 @@ r The engine of the boat | El motor aparece después.
 r The ticket price | El precio ha subido, no se detiene.
 > The local council will decide in the autumn if it can continue to help. If it stops, the boat will probably be sold.
 Q tone 7 | What is the effect of the last sentence?
-+ It is a joke that shows how relaxed the writer was | Se olvidó hasta del coche.
++ It shows how relaxed the writer was | Se olvidó hasta del carro.
 c It shows that the writer hated the journey | Disfrutó el viaje.
 e It proves that the ferry is dangerous | No hay ningún peligro.
 o It explains why the bridge was built | No tiene relación.
 > I also realised that I had left my car on the wrong side of the river.
 Q synthesis 0 | Which sentence best summarises the text?
-+ The fastest way isn't always the one that people value most | Es lo que une a todos los pasajeros.
++ People don't always want the fastest way | Es lo que une a todos los pasajeros.
 e Bridges make life worse for everybody | El texto reconoce sus ventajas.
 c The ferry closed because nobody needed it | Sigue funcionando.
 r A businessman who hated the bridge saved the ferry with his own money | Él solo es un pasajero.
@@ -328,16 +328,16 @@ Both of them have been asked the same thing many times: what can two people with
 Kofi now works as an engineer, and he moved to Doreen's town last year. He says the job was better, but his mother is not completely convinced that this was the reason. He has a small flat with an excellent kitchen that he hardly uses.
 
 Doreen is seventy-nine now, and she has bought a new phone. Kofi offered to copy all her numbers into it. She let him do most of them, but she typed his number herself, slowly and without her glasses. "If I make a mistake," she told him, "somebody else might need lunch."
-? What is the main idea of the text? | A message sent to the wrong number started a long friendship between an old woman and a student. | wrong/mistake/message ; friend/friends/friendship ; old/young/student/age/woman
-? What kind of person is Doreen? Give evidence. | Generous and funny: she invited a stranger to lunch and cooks for everybody. | generous/kind/friendly/funny/open/warm ; lunch/invite/invited/cook/cooks/cooked
+? What is the main idea of the text? | A message sent to the wrong number started a long friendship between an old woman and a student. | wrong/mistake/message/accident/error ; friend/friendship/relationship/close ; old/older/elderly/young/student/woman/doreen/kofi/stranger
+? What kind of person is Doreen? Give evidence. | Generous and funny: she invited a stranger to lunch and cooks for everybody. | generous/kind/friendly/funny/open/warm/nice/welcoming/humour/humorous/caring/helpful/hospitable/good ; lunch/invite/invited/cook/food/potatoes/stranger/student/army/drive/graduation/joke/jokes
 Q detail 1 | Who was the first message for?
 + A member of Doreen's family | Era para su nieto.
 r A student she had met before | No lo conocía.
 o A friend from her work | No se menciona ninguno.
 c Nobody in particular | Tenía un destinatario claro.
-> tried to send a message to her grandson
+> Doreen Marsh, who was then seventy-one, tried to send a message to her grandson.
 Q inference 2 | Why does the writer say that Kofi had eaten pasta for five days?
-+ To show why the invitation was attractive | Explica por qué las papas sonaban tan bien.
++ To show why he wanted the lunch | Explica por qué las papas sonaban tan bien.
 e To show that he was extremely poor | El texto no dice tanto.
 o To explain why he was ill | No estaba enfermo.
 r To describe what Doreen was cooking | Ella cocinaba papas.
@@ -346,22 +346,22 @@ Q detail 3 | How did Kofi react to his friends' advice?
 + He took care, but he still went | Fue acompañado y quedaron en la estación.
 c He followed it and stayed at home | Sí fue.
 e He thought that they were stupid | Entendió su preocupación.
-r He asked his mother to go with him | Lo acompañó su compañero de piso.
+r He asked his mother to go with him | Lo acompañó su compañero de departamento.
 > Kofi understood why they were worried, so he asked his flatmate to come too
 Q vocabulary 3 | "I always cook for an army." Doreen means that she...
-+ makes far more food than she needs | Es una expresión: cocina para muchos.
++ always cooks too much | Es una expresión: cocina para muchos.
 r used to be a cook for soldiers | No es literal.
 o doesn't enjoy cooking | No se dice.
 c cooked only enough for one person | Había de sobra para dos.
 > "I had expected one student and I got two," she says.
 Q inference 6 | What does Kofi's mother think about his move?
 + He also wanted to live near Doreen | Duda de que fuera solo por el trabajo.
-c The new job was worse | No opina sobre eso.
+o The new job was worse | No opina sobre eso.
 o He should come back home | No se dice.
 r The kitchen in his flat is too small | La cocina es excelente.
 > his mother is not completely convinced that this was the reason
 Q synthesis 0 | Which sentence best summarises the text?
-+ A small mistake and a kind answer changed two lives | Une el error con la amistad.
++ A mistake led to a lasting friendship | Une el error con la amistad.
 e Young people should always trust strangers | Kofi fue con cuidado.
 c An old woman learned that sending messages is dangerous | Terminó siendo algo bueno.
 r A grandson and his grandmother became closer | La amistad es con Kofi, no con el nieto.
@@ -379,10 +379,10 @@ Teachers have noticed some changes that they had not planned. A boy called Reece
 It has not all been easy. The hens are noisy, and a neighbour who works at night complained twice. The school has moved the hen house to the other side of the building, and the pupils took him a box of eggs with a letter to apologise. There was also a sad week in January, when one of the hens died. Some parents felt that young children should not see that. Mrs Lindqvist did not agree. The class held a short ceremony, and they talked about it openly. "They asked better questions than most adults," she says.
 
 If the project continues to go well, the school will add a vegetable garden next year. The pupils have already voted on what to plant, and carrots won easily. Nobody has told the hens, who will probably eat them first.
-? What is the main idea of the text? | A city school keeps hens so that children learn responsibility and where food comes from. | hen/hens ; school/children/pupils ; learn/responsible/responsibility/food
-? What does Mrs Lindqvist believe about learning? Give evidence. | Children learn better by doing real things; she chose real hens instead of a film. | real/doing/practice/responsible/experience ; film/hens/better/died/questions
+? What is the main idea of the text? | A city school keeps hens so that children learn responsibility and where food comes from. | hen/hens/chicken/animal ; school/children/pupils/students/kids ; learn/learnt/responsible/responsibility/food/eggs/teach/teaches/taught/care
+? What does Mrs Lindqvist believe about learning? Give evidence. | Children learn better by doing real things; she chose real hens instead of a film. | real/doing/do things/practice/practise/practical/responsible/responsibility/experience/active ; film/hen/hens/better/died/death/questions/farm/eggs/animals/look after/clean/care
 Q detail 2 | Why did the headteacher want the hens?
-+ Her pupils knew little about how food is produced | La mitad creía que los huevos vienen del supermercado.
++ Many pupils knew little about farms | La mitad creía que los huevos vienen del supermercado.
 o The school needed to earn money | Vender huevos fue una consecuencia.
 r The parents had asked for them | Los padres creían que era una broma.
 o The kitchen needed more eggs | No se menciona ese motivo.
@@ -394,7 +394,7 @@ r The parents | Compran los huevos.
 o The teachers | No aparecen en este párrafo.
 > The pupils clean the hen house, give them food and water, and write down the number of eggs.
 Q inference 4 | Why did Reece's behaviour change?
-+ He felt that somebody needed him | Tenía que abrir el gallinero cada mañana.
++ He had a job that mattered | Tenía que abrir el gallinero cada mañana.
 o His parents punished him | No se habla de castigos.
 c He was allowed to stay at home | Ya no falta nunca.
 r He received money from the eggs | El dinero lo deciden entre todos.
@@ -407,12 +407,12 @@ o It asked him to work with the hens | No se dice.
 > The school has moved the hen house to the other side of the building
 Q tone 5 | What does Mrs Lindqvist think about the week when the hen died?
 + It was sad but valuable | La clase habló y preguntó con madurez.
-c The children shouldn't have known about it | Eso pensaban algunos padres.
+r The children shouldn't have known about it | Eso pensaban algunos padres.
 o It was the neighbour's fault | No se culpa a nadie.
 e It was a reason to end the project | Quieren ampliarlo.
 > "They asked better questions than most adults," she says.
 Q synthesis 0 | Which sentence best summarises the text?
-+ Caring for animals has taught pupils more than the school expected | Hubo efectos que no se habían planeado.
++ Looking after hens has taught pupils a lot | Hubo efectos que no se habían planeado.
 c The project failed because the hens were too noisy | Continúa y va a crecer.
 e City children can't learn without animals | El texto no afirma eso.
 r A school has become a small farm that sells its food to local supermarkets | Vende huevos a los padres.
@@ -425,23 +425,23 @@ Oskar, who used to work for a furniture company, started collecting objects when
 
 Today the museum has more than nine hundred objects. Anyone can give one, but there are two rules. The object must be worth less than five pounds, and it must come with a true story of no more than a hundred words. "If something is expensive, people look at the price," Oskar explains. "If it is cheap, they have to look at the story."
 
-Some of the cards are funny. The umbrella was used to defend a sandwich from a bird. Others are harder to read. The red glove belongs to a woman who lost the other one on the day when she met her husband. She kept this one for forty years, although it was useless, and gave it to the museum when he died.
+Some of the cards are funny. The umbrella was used to defend a sandwich from a bird. Others are harder to read. The red glove belonged to a woman who lost the other one on the day when she met her husband. She kept this one for forty years, although it was useless, and gave it to the museum when he died.
 
 Not everybody understands the place. A journalist called it "a room full of rubbish", and a few visitors ask where the real museum is. Oskar has put the newspaper article on the wall, between a key and a birthday candle, with its own card. He says that it fits the rules perfectly.
 
-Entrance is free, but the museum has started to receive support from local schools. Teachers bring their classes and ask each pupil to choose one thing from home and find out where it came from. The children often discover that they have never asked their grandparents a real question before.
+Entrance is free, and the museum has started to receive support from local schools. Teachers bring their classes and ask each pupil to choose one thing from home and find out where it came from. The children often discover that they have never asked their grandparents a real question before.
 
 I left with a strange feeling. That evening I looked at the objects on my own desk, and I tried to imagine which one I would give. I chose an old pencil. Then I noticed that I could not remember who had given it to me, and I picked up the phone to call my father.
-? What is the main idea of the text? | A small museum shows cheap everyday objects because their stories are valuable. | museum ; ordinary/cheap/everyday/simple/objects ; story/stories/memories
-? Why must the objects be cheap? Give evidence. | So that visitors pay attention to the story, not the price. | story/stories ; price/expensive/money/value
+? What is the main idea of the text? | A small museum shows cheap everyday objects because their stories are valuable. | museum/oskar/collection ; ordinary/cheap/everyday/simple/common/normal/objects/things ; story/stories/memories/memory/meaning/history/lives
+? What can schoolchildren learn from the museum? Give evidence. | They learn about their own families: they choose an object from home and ask their grandparents about it. | home/object/thing/family/families/origin/past/history/story/stories/come from/came from ; grandparents/grandfather/grandmother/grandpa/grandma/ask/question/talk/listen
 Q detail 2 | What gave Oskar the idea for the museum?
-+ His mother's memories of her things | Le contó una historia de cada objeto.
++ His mother's stories | Le contó una historia de cada objeto.
 r His work for a furniture company | Es su antiguo trabajo, no la idea.
 o A visit to a famous museum | No se menciona.
 r A newspaper article about old objects | El artículo llegó después.
 > She had to throw away a lot of things, and she told him a story about each of them.
 Q inference 3 | Why does Oskar accept only cheap objects?
-+ He wants visitors to think about their meaning | Así hay que mirar la historia.
++ He cares about the stories | Así hay que mirar la historia.
 o He is afraid of thieves | No habla de robos.
 e He believes that expensive things are always ugly | No dice nada de eso.
 o He can't pay for better ones | Los objetos son regalos.
@@ -451,21 +451,21 @@ Q reference 4 | "She kept this one for forty years." What is "this one"?
 r The umbrella | Es de otra historia.
 r The glove she lost | Ese ya no lo tenía.
 r The card with the story | La tarjeta es del museo.
-> The red glove belongs to a woman who lost the other one on the day when she met her husband.
+> The red glove belonged to a woman who lost the other one on the day when she met her husband.
 Q tone 5 | How did Oskar react to the journalist's opinion?
 + With good humour | Expuso el artículo como un objeto más.
-c With anger | No se enfadó: lo colgó en la pared.
+c With embarrassment | No le dio vergüenza: lo colgó en la pared.
 o With an angry letter to the newspaper | No se dice.
 e He decided to close the museum | Sigue abierto.
 > He says that it fits the rules perfectly.
 Q inference 7 | Why did the writer call his or her father?
-+ The visit had made the writer curious about the past | Quería saber de dónde venía el lápiz.
++ The writer wanted to know the pencil's story | Quería saber de dónde venía el lápiz.
 o The writer had lost a pencil | Lo tenía en la mesa.
-r The father wanted to visit the museum | No se dice.
+o The father wanted to visit the museum | No se dice.
 e The writer never spoke to the family | El texto no lo afirma.
 > Then I noticed that I could not remember who had given it to me
 Q synthesis 0 | Which sentence best summarises the text?
-+ Simple objects can be valuable because of the lives behind them | Es la idea del museo.
++ Simple objects matter because of their stories | Es la idea del museo.
 e Famous museums are a waste of time | El texto no los critica.
 c People throw away their objects because most of them have no stories | Cada objeto tiene una historia.
 r A shoe shop in Hull sells old objects to visitors | El museo está encima de la tienda.
@@ -485,16 +485,16 @@ There have been other effects as well. Bats have returned to the old bridge, and
 A few residents still think that the streets are too dark, and the discussion at town meetings can be lively. Alan says that this is normal. "We changed something that people had stopped noticing," he explains. "When you do that, you have to be ready to talk."
 
 Other towns have asked for the plan of the lamps, and Glenmoor sends it for free. But Alan gives them another piece of advice first. Before you explain anything, he says, turn everything off for one hour and ask people to come outside. If they look up, you won't need the plan.
-? What is the main idea of the text? | A town changed its street lights to see the stars, and it saved money and helped nature too. | light/lights/lamps ; stars/sky ; money/electricity/save/animals/bats/sleep/safe
-? How did the group treat people who disagreed? Give evidence. | With respect: they listened to worries and asked for better light, not darkness. | respect/listen/listened/seriously/understood/carefully ; better light/safe/safety/darkness/worries/station
+? What is the main idea of the text? | A town changed its street lights to see the stars, and it saved money and helped nature too. | light/lights/lamp ; star/stars/sky/milky way/dark ; money/electricity/save/animals/bats/sleep/safe/safely/visitors/tourists/hotel/better/nature/environment
+? How did the group treat people who disagreed? Give evidence. | With respect: they listened to worries and asked for better light, not darkness. | respect/respectfully/listen/seriously/understood/understand/understanding/carefully/politely/kindly/well/fairly/attention ; better light/better lights/safe/safety/safely/darkness/worry/worries/worried/fears/afraid/crime/accidents/station/hospital/solution/compromise
 Q inference 1 | "The sky looked like weak tea." What does this tell us?
-+ The sky was never really dark | Las luces lo teñían de un color pálido.
++ The sky was too bright | Las luces lo teñían de un color pálido.
 o The town had dirty water | Es una comparación.
 c The stars were easy to see | Solo se veían unas treinta.
 o It rained every night | No se habla de lluvia.
 > the sky above them looked like weak tea
 Q detail 2 | How did people discover what they were missing?
-+ An accident took away their electricity | Una tormenta causó el apagón.
++ The electricity failed one night | Una tormenta causó el apagón.
 r A scientist gave a talk | El científico llegó después, por los murciélagos.
 o The school organised a visit | No se dice.
 r Alan showed them photographs | Alan también lo vio esa noche.
@@ -502,23 +502,23 @@ r Alan showed them photographs | Alan también lo vio esa noche.
 Q inference 3 | "They did not ask for darkness. They asked for better light." Why is this important?
 + It shows that they listened to people's fears | Buscaron una solución segura para todos.
 c It shows that they didn't care about safety | Tomaron en serio la preocupación.
-r It shows that the council was right to refuse | Al final las luces cambiaron.
+c It shows that the council was right to refuse | Al final las luces cambiaron.
 o It shows that new lamps are expensive | No se habla del precio.
 > The group took these worries seriously.
 Q reference 4 | "If somebody walks past, they get brighter again." What are "they"?
 + The new lamps | Suben la luz cuando pasa alguien.
 r The streets near the station | Esas siempre están iluminadas.
 r The stars | Habla de la calle.
-r The people who walk past | Es «somebody», no «they».
+r The people who walk past | Lo que brilla más son las luces, no las personas.
 > most of them become weaker after eleven o'clock. If somebody walks past, they get brighter again.
 Q detail 5 | What has happened to the hotel?
-+ It has guests in a season that used to be quiet | Antes estaba vacío en invierno.
++ It now has guests in winter | Antes estaba vacío en invierno.
 c It has closed because it is too dark | Está lleno.
 o It has bought new lamps | No se dice.
 r It has become a place to study bats | Los murciélagos están en el puente.
 > The small hotel, which used to be empty in winter, is full of visitors
 Q synthesis 0 | Which sentence best summarises the text?
-+ By changing its lights carefully, a town gained much more than a view | Ahorro, animales, turismo y estrellas.
++ Better lights brought a town many benefits | Ahorro, animales, turismo y estrellas.
 e Towns are always safer without street lights | El pueblo mantuvo la luz donde hacía falta.
 c A town lost most of its visitors after it decided to turn off all its lights | Ganó visitantes.
 r A storm destroyed the lights of a town forever | El apagón duró una noche.

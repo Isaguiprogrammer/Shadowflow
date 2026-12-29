@@ -6,7 +6,7 @@ Her bus is number 42. It goes from the station to the hospital. Many nurses and 
 Rosa likes her job because she can talk to people. An old man called Mr Hill sits behind her every day. He tells her funny stories. She doesn't like the winter, because the streets are dark and wet.
 
 She finishes work at two in the afternoon. She goes home, eats lunch and sleeps for an hour.
-? What is this text about? Write one or two ideas. (Puedes responder en español.) | It is about Rosa, a bus driver, and her working day. | rosa/driver/bus/conductora/chofer/autobús ; job/work/day/trabajo/día/rutina
+? What is this text about? Write one or two ideas. (Puedes responder en español.) | It is about Rosa, a bus driver, and her working day. | rosa/driver/drive/drives/driving/bus/buses/conductora/chofer/autobús/camión/maneja/conduce ; job/work/works/day/morning/routine/life/trabajo/trabaja/día/rutina/vida/jornada
 Q detail 1 | How does Rosa go to the bus station?
 + By bike | «Cycles» quiere decir que va en bicicleta.
 o On foot | El texto no dice que camine.
@@ -22,10 +22,10 @@ Q reference 3 | "He tells her funny stories." Who is "He"?
 o Rosa's boss | No se habla de ningún jefe.
 r A doctor | Los médicos están en otro párrafo.
 > An old man called Mr Hill sits behind her every day.
-Q detail 3 | What is difficult for Rosa in winter?
+Q detail 3 | What doesn't Rosa like in winter?
 + The streets | Están oscuras y mojadas.
 o The money | No se habla de dinero.
-e All the people | Al contrario: le gusta hablar con la gente.
+c The people | Al contrario: le gusta hablar con la gente.
 > She doesn't like the winter, because the streets are dark and wet.
 Q main_idea 0 | What is the best title for this text?
 + A Day with a Bus Driver | Cuenta su día, de la mañana a la tarde.
@@ -41,7 +41,7 @@ He looks under his bed. There are two shoes and a ball, but there is no cat. He 
 "Is she in the garden?" asks his mum. They open the door, but the garden is empty.
 
 Then Sam hears a small noise. It comes from the bathroom. Pepper is in the basket with the clean towels. She has four very small kittens next to her!
-? Why is this a special day for Sam? (Puedes responder en español.) | He can't find his cat, and then he finds her with four kittens. | cat/pepper/gato/gata ; kittens/babies/gatitos/crías/four/cuatro
+? Why is this a special day for Sam? (Puedes responder en español.) | He can't find his cat, and then he finds her with four kittens. | cat/cats/pepper/pet/gato/gata/mascota ; kitten/kittens/baby/babies/four/mother/gatitos/gatito/crías/bebés/hijos/cuatro/nacieron/mamá
 Q detail 1 | What colour are Pepper's feet?
 + White | Es negra, pero con las patas blancas.
 r Black | Negro es el color del cuerpo.
@@ -71,12 +71,12 @@ o A new cat from the street | No es otra gata, es Pepper.
 ## market-day | Saturday Market | Shopping
 There is a market in our town every Saturday. It opens at eight in the morning and closes at one. You can buy fruit, bread, cheese and flowers.
 
-I go with my grandfather. He always takes a big blue bag. First we go to the fruit man. His apples are small, but they are very sweet. Six apples are one pound.
+I go with my grandfather. He always takes a big blue bag. First we go to the fruit man. His apples are small, but they are very sweet. Six apples cost one pound.
 
 Then we go to the bread shop on wheels. It is an old white van! A woman called Joy sells bread and cakes there. My favourite is the chocolate cake, but my grandfather likes the lemon one.
 
 We don't buy fish at the market, because it is expensive. We get it at the supermarket. After that, we sit in the square and eat our cake.
-? What do the writer and the grandfather do on Saturdays? (Puedes responder en español.) | They go to the market, buy fruit and bread, and eat cake in the square. | market/mercado ; buy/fruit/bread/cake/compran/fruta/pan/pastel/comen
+? What do the writer and the grandfather do on Saturdays? (Puedes responder en español.) | They go to the market, buy fruit and bread, and eat cake in the square. | market/mercado/feria ; buy/buys/shop/shopping/fruit/apple/bread/cake/square/compra/compran/comprar/compras/fruta/manzanas/pan/pastel/pasteles/torta/tarta/comen/plaza
 Q detail 1 | When does the market close?
 + At one o'clock | «Closes at one».
 r At eight o'clock | A las ocho abre.
@@ -111,7 +111,7 @@ Now he has a swimming class every Tuesday evening. There are seven people in the
 The teacher's name is Dan. He is young and patient. The water is warm, but Mr Osei is a little afraid. Dan says, "Put your face in the water and count to five."
 
 After four weeks, Mr Osei can swim ten metres. It is not far, but he is very happy. In August, he wants to go into the sea with his grandchildren.
-? Why does Mr Osei go to the class? (Puedes responder en español.) | He can't swim and he wants to swim in the sea with his grandchildren. | swim/nadar ; grandchildren/nietos/sea/mar/family/familia
+? Why does Mr Osei go to the class? (Puedes responder en español.) | He can't swim and he wants to swim in the sea with his grandchildren. | swim/swims/swimming/learn/nada/nadar/aprender ; grandchildren/grandchild/grandkids/family/sea/beach/nietos/nietas/mar/playa/familia
 Q detail 2 | Who is the oldest person in the class?
 + Edith | Tiene setenta y cuatro años.
 c Mr Osei | El texto dice que no es el mayor.
@@ -124,12 +124,12 @@ o His friends | No se habla de amigos.
 > His grandchildren love the sea, but he always sits on the beach and watches them.
 Q detail 3 | How does Mr Osei feel in the water at first?
 + A little scared | «Afraid» y «scared» significan lo mismo.
-e Very angry | No está enfadado.
-o Very cold | El agua está tibia.
+o Very angry | El texto no dice que esté enojado.
+c Very cold | El agua está tibia.
 > The water is warm, but Mr Osei is a little afraid.
 Q detail 4 | What can he do after a month?
 + Swim a short distance | Diez metros: «it is not far».
-e Swim very far | El texto dice que no es lejos.
+c Swim very far | El texto dice que no es lejos.
 r Teach other people | El que enseña es Dan.
 > After four weeks, Mr Osei can swim ten metres.
 Q main_idea 0 | What does the story show?
@@ -153,7 +153,7 @@ The Wi-Fi password is on the fridge door.
 
 See you soon,
 Nadia
-? Who is Leila and why does Nadia write to her? (Puedes responder en español.) | Leila is new in the flat. Nadia gives her information because she is at work. | new/flat/room/nueva/piso/departamento/cuarto ; information/help/work/información/ayuda/trabajo
+? Who is Leila and why does Nadia write to her? (Puedes responder en español.) | Leila is new in the flat. Nadia gives her information because she is at work. | new/flatmate/roommate/room/flat/apartment/house/live/lives/nueva/compañera/cuarto/habitación/piso/departamento/apartamento/casa/vivir/vive ; information/info/help/welcome/explain/rules/tell/tells/work/job/información/informar/ayuda/ayudar/bienvenida/explicar/explica/reglas/instrucciones/trabajo/trabajando
 Q detail 3 | What is the problem with the desk?
 + The light is broken | «The lamp doesn't work» es que no funciona.
 o It is very small | Lo pequeño es la cocina.
@@ -172,7 +172,7 @@ e On any day | Solo de noche, no siempre.
 Q detail 5 | What can Leila eat tonight?
 + Soup | Está en la cocina para ella.
 o Fish | No aparece en el mensaje.
-r Nothing until Nadia comes | Nadia le dice que coma.
+c Nothing until Nadia comes | Nadia le dice que coma.
 > There is some vegetable soup on the cooker.
 Q main_idea 0 | Why does Nadia write this message?
 + To help a new flatmate | Da la bienvenida e información.
@@ -188,16 +188,16 @@ The castle is on a hill. It is eight hundred years old. There are forty-one step
 At half past twelve the children have lunch on the grass. Mia has a cheese sandwich, but her friend Ben has no food. His lunch is on his kitchen table at home! Mia gives him half of her sandwich and an apple.
 
 In the afternoon it rains, so they go into the castle shop. Ben buys a pen for Mia. "Thank you for lunch," he says.
-? What happens to Ben on the trip? (Puedes responder en español.) | He forgets his lunch, Mia shares her food, and he buys her a pen. | lunch/food/almuerzo/comida ; mia/share/gives/pen/comparte/da/bolígrafo/lapicero
+? What happens to Ben on the trip? (Puedes responder en español.) | He forgets his lunch, Mia shares her food, and he buys her a pen. | lunch/food/sandwich/hungry/forget/forgets/forgot/almuerzo/comida/comer/sándwich/olvida/olvidó/hambre ; mia/share/sharing/gives/gave/half/friend/pen/buy/buys/bought/comparte/compartió/compartir/da/dio/mitad/amiga/bolígrafo/lapicero/lapicera/pluma/compra/compró/regala/regaló
 Q detail 2 | What can the children see from the top?
 + Water and some houses | Un río y tres pueblos pequeños.
 o The sea and a beach | El mar no aparece.
-r Their school | El texto no la menciona desde arriba.
+o Their school | El texto no dice que se vea.
 > From the top, you can see the river and three small villages.
 Q detail 3 | Why has Ben got no food?
 + It is at his house | Está en la mesa de su cocina.
 o He is not hungry | No se dice eso.
-r It is on the bus | El texto dice otro lugar.
+c It is on the bus | El texto dice que está en su casa.
 > His lunch is on his kitchen table at home!
 Q reference 3 | "Mia gives him half of her sandwich." Who is "him"?
 + Ben | Es el amigo sin comida.
@@ -206,13 +206,13 @@ r A teacher | No se habla de ellos aquí.
 > Mia has a cheese sandwich, but her friend Ben has no food.
 Q detail 4 | Why do they go into the shop?
 + The weather is bad | Llueve por la tarde.
-o They need lunch | Ya han comido.
+c They need lunch | Ya han comido.
 e They want to buy everything | Solo se cuenta que Ben compra un bolígrafo.
 > In the afternoon it rains, so they go into the castle shop.
 Q inference 4 | Why does Ben buy a pen?
 + Mia is kind to him | Es para dar las gracias por la comida.
 o Mia has no pens | El texto no lo dice.
-r His teacher asks him | Nadie se lo pide.
+o His teacher asks him | Nadie se lo pide.
 > "Thank you for lunch," he says.
 
 ## new-neighbours | The New Neighbours | People
@@ -223,7 +223,7 @@ The daughter is called Ania. She is eleven, and she is in my class. She speaks P
 Her grandmother doesn't speak much English, but she smiles a lot. On Sunday she comes to our door with a plate of small, hot pies. They have potato and cheese in them. My brother eats five!
 
 Now my mum wants to make something for them. She can't cook very well, but her apple cake is good.
-? What do we learn about the new neighbours? (Puedes responder en español.) | They are a Polish family, they are friendly, and Ania plays the violin. | poland/polish/polonia/polaca/polacos ; friendly/pies/violin/violín/amables/empanadas/family/familia
+? What do we learn about the new neighbours? (Puedes responder en español.) | They are a Polish family, they are friendly, and Ania plays the violin. | poland/polish/polonia/polaco/polaca/polacos/three/father/daughter/grandmother/tres/padre/hija/abuela ; friendly/kind/nice/good/smile/smiles/share/pies/violin/music/amables/amable/simpáticos/simpática/buenos/generosos/sonríe/comparten/empanadas/violín/música
 Q detail 1 | How many people are in the new family?
 + Three | El padre, la hija y la abuela.
 o Four | No hay madre en la lista.
@@ -258,7 +258,7 @@ At ten o'clock he gives the patients their medicine. At midnight he drinks tea w
 There is a boy in room 9. His name is Leo and he can't sleep. He misses his dog. Tomas has an idea. He finds a small toy dog in a box and gives it to Leo. Ten minutes later, Leo is asleep.
 
 At seven, Tomas walks home. The sun is up and people go to work. He closes the curtains and goes to bed.
-? What does Tomas do to help Leo? (Puedes responder en español.) | He gives him a toy dog, and Leo can sleep. | toy/dog/juguete/perro/peluche ; sleep/asleep/duerme/dormir/better/mejor
+? What does Tomas do to help Leo? (Puedes responder en español.) | He gives him a toy dog, and Leo can sleep. | toy/toys/dog/dogs/juguete/peluche/perro/perrito ; give/gives/gave/sleep/sleeps/slept/asleep/better/happy/da/dio/regala/entrega/duerme/duerma/dormir/durmió/dormido/mejor/tranquilo
 Q detail 1 | When does Tomas finish work?
 + In the morning | A las siete de la mañana.
 r In the evening | A las nueve de la noche empieza.
@@ -270,9 +270,9 @@ r A patient | Los pacientes toman medicina.
 o Tomas's mother | No aparece en el texto.
 > At midnight he drinks tea with Kim, the other nurse.
 Q detail 3 | Why is Leo awake?
-+ He thinks about his dog | «Misses» es «echa de menos».
++ He thinks about his dog | «Misses» es «extraña».
 o He is hungry | No se dice eso.
-o The hospital is noisy | El hospital está tranquilo.
+c The hospital is noisy | El hospital está tranquilo.
 > He misses his dog.
 Q vocabulary 3 | "Leo is asleep" means...
 + he is sleeping | «Asleep» es «dormido».
@@ -281,7 +281,7 @@ o he is at home | Sigue en el hospital.
 > Ten minutes later, Leo is asleep.
 Q detail 4 | What do other people do when Tomas goes home?
 + They start their day | Van al trabajo.
-c They go to bed | El que se acuesta es Tomas.
+r They go to bed | El que se acuesta es Tomas.
 o They visit the hospital | No se dice.
 > The sun is up and people go to work.
 
@@ -293,10 +293,10 @@ The children don't like it at first. Ella is fourteen and she wants to talk to h
 In the morning they make pancakes. Then they walk by the river with their dog, Toast. After lunch they play cards at the big table. Dad always loses, and everybody laughs.
 
 At six o'clock Mum opens the box. Jack takes his phone, but Ella is busy. She is in the garden with a book.
-? What happens on Sundays in this family? (Puedes responder en español.) | They don't use phones. They cook, walk and play together. | phone/phones/teléfono/celular/móvil ; together/play/walk/cook/juegan/caminan/juntos/cocinan
+? What happens on Sundays in this family? (Puedes responder en español.) | They don't use phones. They cook, walk and play together. | phone/phones/mobile/screen/teléfono/celular/celulares/móvil/móviles/pantallas ; together/play/walk/cook/cards/pancakes/without/box/don't use/not use/no phone/no use/juegan/jugar/caminan/pasean/cocinan/cartas/juntos/sin/caja/no usan/no usar/guardan
 Q detail 1 | Where are the phones on Sunday?
 + In a box | Una caja roja en la cocina.
-o In the car | No se habla del coche.
+o In the car | No se habla de ningún carro.
 r On the big table | En la mesa juegan a las cartas.
 > The four phones go into a red box in the kitchen.
 Q detail 2 | What does Ella want at first?
@@ -311,8 +311,8 @@ e Everybody | Todos ríen, pero pierde uno.
 > Dad always loses, and everybody laughs.
 Q inference 4 | What do we understand about Ella at six o'clock?
 + She doesn't need her phone now | Está ocupada con un libro.
-c She runs to get her phone | El que lo toma es Jack.
-o She is angry with Mum | No hay enfado en el texto.
+r She runs to get her phone | El que toma su teléfono es Jack.
+o She is angry with Mum | El texto no dice que esté enojada.
 > Jack takes his phone, but Ella is busy.
 Q main_idea 0 | What is the text about?
 + A family rule | Un domingo sin teléfonos.
@@ -327,8 +327,8 @@ Bea knows the names of all her customers. She knows their drinks, too. I say "Go
 
 On the wall there is a board with small pieces of paper. Each paper is a free coffee. Some people buy two coffees: they drink one and leave the other for a person with no money.
 
-On cold days, there are many papers on the board. In the evening, it is often empty. "People are good," says Bea, and she cleans the tables.
-? What is special about this café? (Puedes responder en español.) | It is very small and people leave free coffees for people with no money. | free/coffee/gratis/café ; money/people/help/dinero/personas/gente/ayudan/small/pequeño
+On cold mornings, the board is full of papers. In the evening, it is often empty. "People are good," says Bea, and she cleans the tables.
+? What is special about this café? (Puedes responder en español.) | It is very small and people leave free coffees for people with no money. | free/pay/pays/two coffees/gratis/pagan/paga/pagar/pagado/regalan/regalado/invitan/dos cafés ; money/poor/need/help/other/others/another/person/people/small/tables/names/dinero/pobres/necesita/necesitan/ayuda/ayudan/ayudar/otra/otras/otros/gente/personas/pequeño/pequeña/mesas/nombres
 Q detail 1 | Why do people take their coffee away?
 + There isn't much space | Solo hay dos mesas.
 o The coffee is cheap | No se habla del precio.
@@ -337,7 +337,7 @@ c The owner is not friendly | Bea conoce a todos.
 Q detail 2 | What does the writer drink?
 + Tea | Té con leche.
 r Coffee | Es lo que toman otros.
-o Milk without tea | Es té con leche.
+c Milk without tea | Es té con leche.
 > I say "Good morning", and my tea with milk is ready!
 Q vocabulary 3 | "A free coffee" is a coffee...
 + you don't pay for | «Free» aquí es «gratis».
@@ -347,10 +347,10 @@ o without milk | No habla de la leche.
 Q reference 4 | "In the evening, it is often empty." What is "it"?
 + The board | Ya no quedan papeles.
 r The café | Habla de los papeles, no de los clientes.
-r The cup | No aparece ninguna taza.
-> On cold days, there are many papers on the board.
+o The cup | No aparece ninguna taza.
+> On cold mornings, the board is full of papers.
 Q inference 4 | Why is the board empty in the evening?
 + People use the free coffees | Los toman quienes los necesitan.
-c Nobody buys coffee | Hay muchos papeles cada día.
+c Nobody buys coffee | Muchos compran dos y dejan uno.
 r Bea cleans the board | Lo que limpia son las mesas.
 > In the evening, it is often empty.

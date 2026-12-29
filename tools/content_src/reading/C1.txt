@@ -14,8 +14,8 @@ None of this amounts to an argument for hardship. The romance of doing things th
 What seems worth resisting is not convenience itself but the assumption that effort is always a cost. Some efforts are merely tedious, and we are well rid of them. Others turn out, on inspection, to have been carrying something else. The walk to the shop was also a conversation; the letter that took an hour to write was, for that very reason, worth keeping; the child who was allowed to struggle with a shoelace for ten excruciating minutes was learning rather more than how to tie it. Remove the effort and, more often than not, the passenger goes with it.
 
 Perhaps, then, the useful question is not whether something saves time, but what the time is being saved for. Asked this, most of us would mention family, friends or sleep. It is a little awkward, therefore, that so many of the minutes rescued by one device should end up being spent on another. I had intended to finish this paragraph an hour ago, but my groceries were being delivered, and the app wished to know how I would rate the experience.
-? What is the main argument of the text? | Convenience removes effort but often shifts work elsewhere, becomes compulsory and removes things of value, so we should ask what time is saved for. | convenience/convenient ; work/effort/labour/time ; hidden/shift/shifts/moved/lose/lost/value/necessity/compulsory/cost
-? What is the writer's stance on convenience? Give evidence. | Critical but balanced: the writer admits how much suffering it has removed, but questions the idea that effort is always a cost. | balanced/critical/ambivalent/not against/moderate/nuanced ; suffering/mercy/washing machine/effort/cost/shoelace/ready meal/hardship
+? What is the main argument of the text? | Convenience removes effort but often shifts work elsewhere, becomes compulsory and removes things of value, so we should ask what time is saved for. | hidden/shift/move/moving/transfer/unpaid/necessity/necessary/compulsory/obligation/forced/price/cost/invisible/ourselves/others ; lose/losing/lost/loss/value/valuable/worth/meaning/benefit/question/ask
+? What is the writer's stance on convenience? Give evidence. | Critical but balanced: the writer admits how much suffering it has removed, but questions the idea that effort is always a cost. | balanced/critical/ambivalent/not against/moderate/nuanced/mixed/neither/both ; suffering/mercy/washing machine/effort/cost/shoelace/ready meal/hardship
 Q inference 2 | What does the washing machine example demonstrate?
 + Savings can be cancelled out by higher expectations | Lavamos más porque las normas subieron.
 c Domestic work practically disappeared within a generation | Las horas no se desplomaron.
@@ -64,9 +64,9 @@ e Modern inventions have brought nothing but new forms of slavery, and we would 
 c Since convenience has given us back our time, objections to it are merely sentimental | El texto duda de esa promesa.
 r Because companies are lazy, customers ought to refuse to scan, print or label anything | No pide un boicot.
 > What seems worth resisting is not convenience itself but the assumption that effort is always a cost.
-T The writer accepts that convenience has relieved real suffering. | Lo dice expresamente.
-F Historians say that people washed clothes less often after the machine arrived. | Las lavaban más a menudo.
 N The writer has stopped using self-service checkouts. | No cuenta nada de eso.
+F Historians say that people washed clothes less often after the machine arrived. | Las lavaban más a menudo.
+T The writer accepts that convenience has relieved real suffering. | Lo dice expresamente.
 
 ## maps-lie | Every Map Is an Argument | Geography
 It is not often that a map loses an argument, largely because so few people think of arguing with one. We may quarrel with a politician or a price, but a map seems merely to report. There is the river; here is the road; the border runs, unmistakably, along the ridge. Yet of all the documents in common use, maps are among the most opinionated, and it is precisely their air of neutrality that makes them so persuasive.
@@ -84,8 +84,8 @@ It might be supposed that satellites have put an end to all this. The digital ma
 One response would be to distrust maps altogether, but that would be as foolish as distrusting language because people tell lies in it. A better one is practised by teachers who ask their students to draw a map of their own neighbourhood from memory and then to compare the results. Invariably, the drawings differ. One child includes every dog; another, every shop; a third, who has recently been bullied, marks with great care the streets that he does not use. None of these is wrong. Laid side by side, they show more clearly than any lecture that a map is a selection, and that selections have authors.
 
 What we ought to ask of a map, then, is what we would ask of any witness: not only whether it is telling the truth, but which truth, for whom, and what it has been careful not to mention. I keep one of those children's drawings above my desk. The school is the size of a continent, home is a dot at the edge, and between the two, in capital letters, someone has written "LONG".
-? What is the main argument of the text? | Maps seem neutral, but they always select and distort, so they express choices and power and should be read critically. | map/maps ; neutral/objective/choice/choices/select/selection/distort/distorts/opinion/argument/biased ; power/critical/question/ask/author/authors
-? Does the writer believe we should distrust maps? Give evidence. | No: that would be as foolish as distrusting language; we should question them like a witness. | no/not/question/critically/carefully ; language/witness/foolish/ask/children/drawings
+? What is the main argument of the text? | Maps seem neutral, but they always select and distort, so they express choices and power and should be read critically. | neutral/objective/impartial/innocent/opinion/opinionated/argument/bias/biased/subjective/truth/reality ; choice/choose/choosing/select/selection/distort/distortion/omit/leave out/left out/author/decide/decided/power/critical/critically/question/ask/influence
+? Does the writer believe we should distrust maps? Give evidence. | No: that would be as foolish as distrusting language; we should question them like a witness. | no/not/doesn/question/critically/carefully ; language/witness/foolish/ask/children/drawings/selection/which truth
 Q inference 1 | Why, according to the writer, are maps so persuasive?
 + They appear to have no point of view | Su aire de neutralidad convence.
 c They openly defend a political position | Lo hacen sin que se note.
@@ -93,7 +93,7 @@ o They are drawn by people with scientific training | No es el motivo que da.
 e They have never been known to contain an error | Nadie dice que sean perfectos.
 > it is precisely their air of neutrality that makes them so persuasive
 Q inference 2 | What does the writer say about Mercator's intentions?
-+ They were practical and not political | Servía a los marineros.
++ They were practical and had no political purpose | Servía a los marineros.
 c They were to make northern countries look superior | «Had not set out to flatter the north».
 r They were to provide schools with a clear wall map | Llegó a las aulas después.
 o They were to show the true size of each continent | Sacrificó precisamente el área.
@@ -120,7 +120,7 @@ Q inference 6 | What is the point of the comparison with Jerusalem?
 + Digital maps flatter the individual | Ahora el centro somos nosotros.
 o Medieval maps were surprisingly accurate | No se discute su precisión.
 c Digital maps have made us less self-centred | Fomentan lo contrario.
-r Religious sites are missing from modern maps | No es el tema.
+o Religious sites are missing from modern maps | No es el tema.
 > Ours puts us there.
 Q inference 7 | What does the bullied child's map illustrate?
 + What we include depends on what we have lived through | Marca las calles que evita.
@@ -154,8 +154,8 @@ There is a further loss, less often remarked upon. Boredom used to be shared. Ch
 I am aware of how this sounds. Every generation is convinced that the next has been ruined by its amusements, and the novel, the cinema and the bicycle were all denounced in their day. Nor should one forget that those who praise empty time have usually been able to count on its ending. For a prisoner, or for someone who has been out of work for a year, boredom is not a charming source of ideas but a slow form of harm. What I have in mind is something far smaller: the gaps, five minutes here and ten there, that used to hold a day apart.
 
 Last month, having left my phone at home by mistake, I spent thirty-five minutes in a clinic with a fish tank. For the first ten I was close to panic. By the twentieth I had become acquainted with all seven fish, one of whom was plainly in charge. It was only when my name was called that I realised that I had solved, without having once thought about it, a problem which had been troubling me since the spring. I should like to say that I have left the phone at home ever since. I went back for it at once.
-? What is the main argument of the text? | By filling every empty moment with screens we avoid boredom, but we also lose its signal, its reflection and its shared moments. | boredom/bored/empty time/waiting ; screen/screens/phone/phones/filled/fill ; lose/loss/lost/value/signal/think/reflection/ideas
-? How balanced is the writer? Give evidence. | Quite balanced: admits that boredom is unpleasant and can harm prisoners or the unemployed, and laughs at own dependence on the phone. | balanced/honest/fair/admits/moderate/aware ; prisoner/unpleasant/harm/unemployed/generation/phone/back
+? What is the main argument of the text? | By filling every empty moment with screens we avoid boredom, but we also lose its signal, its reflection and its shared moments. | screen/phone/technology/device/filled/fill/filling/avoid/avoiding/constantly/busy ; lose/losing/loss/lost/value/valuable/signal/think/thinking/reflection/ideas/benefit/useful/creative/creativity/imagination/share/shared
+? How balanced is the writer? Give evidence. | Quite balanced: admits that boredom is unpleasant and can harm prisoners or the unemployed, and laughs at own dependence on the phone. | balanced/honest/fair/admits/admit/moderate/aware/both/concede/acknowledge/recognise ; prisoner/unpleasant/harm/unemployed/work/generation/phone/back/evidence
 Q inference 1 | What exactly does the writer say has disappeared?
 + The feeling of being unoccupied | No la espera, sino no tener qué hacer.
 c The need to stand in queues or wait for trains | Eso sigue existiendo.
@@ -204,9 +204,9 @@ e Anyone who wishes to be creative must give up screens and seek out long period
 c Technology has rescued us from an experience that never had anything to offer | Defiende justo su valor.
 r Waiting rooms should be redesigned so that patients can talk about their problems | No propone reformas.
 > the gaps, five minutes here and ten there, that used to hold a day apart
-T Similar complaints were once made about the bicycle. | También se la criticó en su día.
 F The writer has given up carrying a phone. | Volvió por él enseguida.
 N The seven fish belonged to the doctor. | No se dice de quién eran.
+T Similar complaints were once made about the bicycle. | También se la criticó en su día.
 
 ## expert-amateurs | The Return of the Amateur | Knowledge
 There was a time when to be called an amateur was a compliment. The word comes, by way of French, from the Latin for "lover", and it described a person who pursued a subject for no better reason than affection. Charles Darwin held no university post. The clergyman Gilbert White, whose observations of the birds and worms of a single Hampshire parish are still in print, would have been astonished to hear his curiosity described as research. Only later did the term acquire its present flavour of blunt pencils and good intentions, so that "amateurish" is now something that we say of a badly built shelf.
@@ -224,8 +224,8 @@ What distinguishes the first kind of amateur from the second, then, is hardly a 
 Were universities to take this distinction seriously, they might worry less about who is allowed in and rather more about how people learn to change their minds. Some have started to do so. There are now projects in which local residents help to frame the questions, instead of simply gathering the answers, and in which it is the professor who has to explain herself. By all accounts these meetings are slow, repetitive and full of biscuits. They also have a way of throwing up questions that nobody with a career to consider would have dared to ask.
 
 A few years ago I met a retired postman who knew more about the mosses of North Wales than, in all probability, anyone alive. Specialists wrote to him from three continents. I asked whether he minded that he had never been given a title. He thought about it with his head on one side. He had once been offered an honorary degree, he said, but the ceremony was in April, and April was when things started to come up.
-? What is the main argument of the text? | Amateurs can make valuable contributions to knowledge, as long as they are willing to be corrected. | amateur/amateurs/enthusiast/enthusiasts/volunteers ; knowledge/science/contribute/contribution/valuable/research/useful ; corrected/contradicted/wrong/change/mind/honest/attitude
-? What separates good amateurs from bad ones, according to the writer? Give evidence. | Their attitude to being contradicted: the birdwatcher is grateful, while the self-appointed expert sees a conspiracy. | contradicted/corrected/wrong/error/mistake/criticism ; birdwatcher/warbler/conspiracy/grateful/expert/love/loves
+? What is the main argument of the text? | Amateurs can make valuable contributions to knowledge, as long as they are willing to be corrected. | knowledge/science/contribute/contributing/contribution/value/valuable/research/useful/important/discover/patience ; correct/corrected/correction/contradicted/wrong/mind/minds/honest/honesty/attitude/mistake/error/criticism/humble/title/qualification
+? What separates good amateurs from bad ones, according to the writer? Give evidence. | Their attitude to being contradicted: the birdwatcher is grateful, while the self-appointed expert sees a conspiracy. | contradicted/contradiction/corrected/correction/wrong/error/mistake/criticism/criticised/attitude ; birdwatcher/warbler/conspiracy/grateful/thankful/expert/love/learn
 Q inference 1 | Why does the writer mention Darwin and White?
 + To show that serious work was once done outside universities | Ninguno era académico de profesión.
 c To show that amateurs of the past were careless | Son ejemplos admirables.
@@ -274,12 +274,12 @@ e Institutions have outlived their usefulness, and knowledge should be returned 
 c Amateurs should limit themselves to collecting data for those who are qualified | Critica tratarlos así.
 r People who read widely on their own are entitled to the same authority as specialists | Es el error que denuncia.
 > I would suggest that it lies in their attitude to being contradicted.
+N The postman published a book about mosses. | No se menciona.
 T Some projects invite residents to help decide what to investigate. | Ayudan a formular las preguntas.
 F The word "amateur" has always been an insult. | Fue un elogio.
-N The postman published a book about mosses. | No se menciona.
 
 ## smell-of-place | The Sense We Forgot | Science
-Ask a group of people which of their senses they could most easily do without, and the answer rarely varies. Sight is unthinkable, hearing scarcely less so. It is smell that is thrown overboard first, usually with a joke about public transport. In one survey of young people, a startling proportion said that they would sooner give it up than their phone. The nose, it is generally felt, is a leftover: useful to dogs, wine merchants and our remote ancestors, and mildly embarrassing to everyone else.
+Ask a group of people which of their senses they could most easily do without, and the answer rarely varies. Sight is unthinkable, hearing scarcely less so. It is smell that is thrown overboard first, usually with a joke about public transport. In one survey of young people, a startling proportion said that they would sooner give it up than their phone or laptop. The nose, it is generally felt, is a leftover: useful to dogs, wine merchants and our remote ancestors, and mildly embarrassing to everyone else.
 
 This low opinion has a respectable pedigree. Philosophers from Plato onwards ranked the senses, and smell seldom did well, being thought too close to the body and too far from reason. In the nineteenth century, anatomists noted that the part of the brain devoted to it is proportionately smaller in humans than in many other mammals, and concluded that civilisation had, as it were, risen above it. So reasonable did this sound that for generations hardly anybody troubled to check. When researchers finally did, they found that human beings can detect certain substances in quantities so tiny as to put laboratory instruments to shame. What we lack is not so much the ability as the vocabulary.
 
@@ -294,8 +294,8 @@ For many people, all this became more than a curiosity during the pandemic of 20
 Cities, too, have their absences. The smells by which a district might once have been recognised with one's eyes shut, such as malt, leather, coal or the river at low tide, have for the most part been cleaned away, and few who lived among the originals would want them back. Nostalgia is most easily felt upwind. Even so, a handful of historians and chemists have begun to collect what they can, sampling the air of old libraries and reconstructing vanished scents from recipes, on the grounds that a past that can only be looked at is a past with something missing.
 
 I tested this on my father, who is ninety and who no longer always knows which year it is. A friend at such a project had lent me a small bottle labelled "Printing Works, 1950s". He sniffed it politely, frowned and handed it back. "They've let the ink dry out," he said. Then he told me, for the first time in his life and with perfect clarity, the name of the girl who used to bring round the tea.
-? What is the main argument of the text? | Smell is undervalued, but it is powerful, closely tied to memory and emotion, and we only notice its importance when it is missing. | smell/nose/scent/odour ; undervalued/underestimated/ignored/forgotten/low/unimportant/neglected ; memory/memories/emotion/emotions/powerful/important
-? What evidence shows that smell matters more than people think? | Patients who lost it felt cut off, and the father remembered a name thanks to a smell. | patients/pandemic/lost/losing/covid ; father/bottle/ink/baby/memory/remembered/jahai
+? What is the main argument of the text? | Smell is undervalued, but it is powerful, closely tied to memory and emotion, and we only notice its importance when it is missing. | undervalued/underestimated/underestimate/ignored/forgotten/forget/low/unimportant/neglected/dismissed/despised/inferior/useless/primitive ; memory/memories/emotion/feelings/powerful/power/important/importance/places/past/matter/miss/missing/connect/connected
+? What evidence shows that smell matters more than people think? | Patients who lost it felt cut off, and the father remembered a name thanks to a smell. | patients/pandemic/lost/losing/covid/loss/instruments/detect ; father/bottle/ink/baby/memory/memories/remembered/jahai/cut off/glass/distress/sad/suffered/food/bread/emotion
 Q inference 2 | What does the writer criticise about earlier views of smell?
 + They were accepted without being tested | Casi nadie se molestó en comprobarlo.
 c They exaggerated how sensitive the human nose is | La subestimaron.
@@ -304,7 +304,7 @@ r They were invented by philosophers who disliked anatomy | Fueron dos grupos di
 > So reasonable did this sound that for generations hardly anybody troubled to check.
 Q inference 3 | What does the case of the Jahai demonstrate?
 + Culture shapes how well we describe smells | Lo que cambia es si se habla de ello.
-r Their noses are physically superior to ours | «Much the same everywhere».
+c Their noses are physically superior to ours | «Much the same everywhere».
 c No language has abstract words for smells | La suya sí los tiene.
 o Hunting societies depend on smell to find colours | No se dice nada así.
 > What differs is whether anyone has thought it worth talking about.
@@ -345,8 +345,8 @@ c Since humans smell poorly, it is sensible to leave the matter to dogs and spec
 r Cities ought to bring back the smells of industry so that old people can remember | Pocos los querrían.
 > Only in its absence was the unregarded sense revealed to have been holding a good deal in place.
 T Some shops use machines to spread the smell of bread. | «Piped in from a machine».
-F Everyone who lost their sense of smell in 2020 recovered it. | Algunos la perdieron para siempre.
 N The father had been the owner of the printing works. | No se dice qué puesto tenía.
+F Everyone who lost their sense of smell in 2020 recovered it. | Algunos la perdieron para siempre.
 
 ## ruins-tourism | Why We Pay to Look at Ruins | Culture
 Every year, several million people travel a considerable distance, at some expense and generally in the heat, to look at buildings that have fallen down. They walk round temples without roofs and theatres without actors. They photograph columns that hold up nothing but the sky. Were the same structures to be found at the end of their own street, they would write to the council.
@@ -364,11 +364,11 @@ There are ruins, however, to which this language does not apply, and we are apt 
 Time, in other words, does not merely wear away buildings; it wears away the people who would have objected. We can enjoy the Colosseum because no one is left to tell us what it was like. That is perhaps the unspoken condition of the whole pleasure, and it is worth bearing in mind when we are moved by the melancholy of something whose owners could still be telephoned.
 
 None of this has stopped me from going. Last autumn I found myself in a small ruined theatre in the south of Turkey towards the end of the afternoon, alone except for a goat. I sat in the ninth row and tried to have the appropriate thoughts about the passing of all things. Before I could manage it, two boys appeared on the stage, looked round to see whether anyone was in charge, and began to kick a ball against a wall that had been standing, according to my guidebook, since the reign of Hadrian. I ought to have said something. Instead I found that I was watching the match, and that for the first time all day the place did not seem to be in ruins at all.
-? What is the main argument of the text? | We like ruins because they leave space for our imagination, but this pleasure depends on time and distance from those who suffered. | ruin/ruins ; imagination/imagine/openness/supply/interpret/meaning/room ; time/distance/people/suffering/suffered/ethical/lived/forgotten
-? What is the writer's attitude to photographs of abandoned towns? Give evidence. | Uneasy or critical: they ignore the people; residents of Detroit were tired of strangers calling it beautiful. | critical/uneasy/uncomfortable/disapproves/negative/doubtful ; detroit/people/residents/workers/lives/telephoned/owners
+? What is the main argument of the text? | We like ruins because they leave space for our imagination, but this pleasure depends on time and distance from those who suffered. | imagination/imagine/imagining/openness/gaps/unfinished/incomplete/fill/filling/supply/interpret/interpretation/meaning/room ; time/distance/people/suffering/suffered/ethical/moral/lived/lives/forgotten/owners/victims/respect
+? What is the writer's attitude to photographs of abandoned towns? Give evidence. | Uneasy or critical: they ignore the people; residents of Detroit were tired of strangers calling it beautiful. | critical/uneasy/uncomfortable/disapproves/disapprove/negative/doubtful/dislike/against/wrong/disrespectful/insensitive ; detroit/people/residents/workers/working/lives/telephoned/owners
 Q tone 1 | "They would write to the council." What does the writer point out here?
 + The oddness of our admiration | En casa nos quejaríamos de lo mismo.
-c The efficiency of local government | No es el tema.
+o The efficiency of local government | No es el tema.
 o The poor state of modern housing | Es un contraste imaginario.
 e The complete stupidity of tourists | La burla es amable y lo incluye.
 > Were the same structures to be found at the end of their own street
@@ -414,8 +414,8 @@ e Ruins ought to be left to collapse, since any attempt to preserve them is a fo
 c Ruins have been loved in every age because they teach the same lesson about pride | El gusto es reciente y la lección, variable.
 r Ruins became popular when travellers discovered that ancient stone could be reused | Eso ocurría antes de admirarlas.
 > Time, in other words, does not merely wear away buildings; it wears away the people who would have objected.
-T Stone from ancient monuments was reused in European palaces. | «Cut into handy blocks».
 F The writer told the boys to stop playing. | Se quedó mirando el partido.
+T Stone from ancient monuments was reused in European palaces. | «Cut into handy blocks».
 N The conservator had previously worked in Detroit. | No se dice nada de eso.
 
 ## open-offices | The Architecture of Interruption | Work
@@ -434,13 +434,13 @@ What the better designers seem to have grasped is that the question was wrongly 
 The irony is that the argument may have been overtaken by events. Having discovered during the pandemic that they could work at a kitchen table, many people now go to the office for the one thing that the open plan promised and so conspicuously failed to deliver, that is to say, each other. They come in on the same two days, they talk without stopping, and they go home to get some work done. Whether this counts as a success depends on what you suppose that an office is for.
 
 I visited one recently that had been redesigned at great expense by a firm with an excellent reputation. There were hammocks, a slide and a wall of living moss. On the fifth floor, wedged between a photocopier and a fire door, I came across a cupboard with a chair in it and a sheet of paper on the outside, on which people had written their names against the hours of the day. It was booked solid until the following Thursday.
-? What is the main argument of the text? | Open-plan offices promised collaboration but reduced it; what matters is giving workers control over when to be together or alone. | open/open-plan/office/offices ; collaboration/conversation/talk/communication/noise/interruption ; control/choice/choose/mixture/decide
-? What does the writer think of private offices? Give evidence. | They are not a perfect solution: decisions were made in secret, and new workers learn by listening. | not perfect/not ideal/problems/balanced/mixed/no ; closed/doors/secret/decision/decisions/recruits/listening/excluded
+? What is the main argument of the text? | Open-plan offices promised collaboration but reduced it; what matters is giving workers control over when to be together or alone. | collaboration/conversation/talk/talking/communication/communicate/noise/interruption/fail/failed/fewer/reduce/reduced/worse/distract/distraction ; control/choice/choose/choosing/mixture/decide/balance/both/variety/flexible/combination
+? What does the writer think of private offices? Give evidence. | They are not a perfect solution: decisions were made in secret, and new workers learn by listening. | perfect/ideal/problems/balanced/mixed/no/neither/both/disadvantages/advantages/critical/paradise ; closed/doors/secret/secretly/decision/recruits/listening/learn/learning/excluded/hidden
 Q inference 1 | What did the original designers hope to achieve?
 + A less hierarchical workplace | Los jefes dejarían de estar tras una puerta.
 c A cheaper way of housing employees | El objetivo no era ahorrar.
 o A healthier environment for people with allergies | «Pollen» es solo una comparación.
-r A clear separation between managers and staff | Querían eliminarla.
+c A clear separation between managers and staff | Querían eliminarla.
 > Managers would no longer be shut away behind doors.
 Q tone 2 | What does the writer imply about the word "collaboration"?
 + It was used to disguise a wish to save space | El vocabulario quedó, el ideal no.
@@ -484,16 +484,16 @@ e Offices have become pointless, since all serious work can now be done at a kit
 c Open offices failed because employees refused to abandon their potted plants | Las plantas fueron lo primero en irse.
 r Private offices should be restored, because talking to colleagues is a waste of time | Reconoce el valor de oír a otros.
 > The issue is not whether walls are good or bad but who decides when to have one.
-T New employees can learn by overhearing colleagues. | Aprenden cómo tratan a un cliente enfadado.
-F Electronic messages decreased after the move to open offices. | Aumentaron.
 N The redesigned office won an architectural award. | Solo se habla de su buena reputación.
+F Electronic messages decreased after the move to open offices. | Aumentaron.
+T New employees can learn by overhearing colleagues. | Aprenden cómo tratan a un cliente enfadado.
 
 ## left-handed | A World Made for the Other Hand | Society
 Roughly one person in ten is left-handed, and has been, as far as anyone can tell, for a very long time. Stencils of hands on the walls of prehistoric caves, made by blowing pigment round an outstretched palm, suggest a proportion not wildly different from today's. Few human characteristics have been so stable, and few have been so industriously discouraged.
 
 The evidence of hostility is preserved in language itself. The Latin word for "left" has given us "sinister"; the French one, "gauche", has come to mean socially clumsy. In English one can be in one's right mind, but not in one's left. Within living memory, schoolchildren in Britain had the offending hand tied to the chair, or were smacked with a ruler until they picked up the pen with the other. The practice was defended, as such practices usually are, on the grounds that it was for the child's own good. The world was made for right-handed people, and one had better get used to it.
 
-It is that last remark, offered as a plain statement of fact, that repays attention. The world was indeed made for right-handed people, in the sense that right-handed people had made it. Scissors, tin openers, the buttons on a camera and the spiral stairs of certain castles all take one kind of user for granted. No committee ever sat down to exclude the remaining ten per cent. They were simply not in the room, or, if they were, had long since learned not to mention it. Exclusion of this sort is seldom the work of villains. It is what happens when people design for themselves and mistake the result for everyone.
+It is that last remark, offered as a plain statement of fact, that repays attention. The world was indeed made for right-handed people, in the sense that right-handed people had made it. Scissors, tin openers, the buttons on a camera and the folding desks of certain lecture halls all take one kind of user for granted. No committee ever sat down to exclude the remaining ten per cent. They were simply not in the room, or, if they were, had long since learned not to mention it. Exclusion of this sort is seldom the work of villains. It is what happens when people design for themselves and mistake the result for everyone.
 
 Left-handers, for their part, have generally adapted, and with so little fuss that others are apt to conclude that there is no difficulty. Watch one of them use a pair of ordinary scissors, however, and you will see a small feat of engineering, in which the thumb pushes in a direction that the manufacturer never intended. Asked about it, most will say that they are used to it. That is no doubt true. It is also what people say about a great many things that ought to have been put right. The burden of adjustment, having been carried for so long, has become invisible even to those who are carrying it.
 
@@ -504,8 +504,8 @@ One might draw a moral from this, though it should be drawn lightly. To belong t
 Being left-handed is, admittedly, a very minor inconvenience, and it would be grotesque to set it beside the injustices for which the word "discrimination" is properly reserved. That, in a way, is what makes it so useful an example. Nobody feels accused by a tin opener. Because the stakes are so low, we can look at the mechanism calmly and see how it works: no malice, no conspiracy, just a long series of reasonable decisions taken by people who all happened to be holding the pen in the same hand.
 
 My grandmother was one of those whose arm was tied. She learned to write with her right hand, beautifully, and did so for eighty years; it was a point of pride. In the last weeks of her life, when she no longer knew any of us, a nurse gave her a pencil to keep her occupied. She turned it over once or twice. Then she moved it across to the other hand and, rather slowly, in the large, uneven letters of a child of five, she wrote her name.
-? What is the main argument of the text? | Left-handedness shows how a majority can exclude others without intending to, simply by designing the world for itself. | left/left-handed/left-handers/lefties ; majority/right-handed/minority ; design/designed/exclude/exclusion/unintentional/without/made
-? Why does the writer choose such a minor problem? Give evidence. | Because the stakes are low, nobody feels accused and the mechanism can be seen calmly. | low/minor/small/calm/calmly/nobody ; accused/tin opener/mechanism/stakes/example/discrimination
+? What is the main argument of the text? | Left-handedness shows how a majority can exclude others without intending to, simply by designing the world for itself. | majority/minority/minorities/right/others ; design/designed/exclude/excluding/exclusion/unintentional/unintentionally/intention/intend/ignore/invisible/unfair/burden/adapt/made
+? Why does the writer choose such a minor problem? Give evidence. | Because the stakes are low, nobody feels accused and the mechanism can be seen calmly. | low/minor/small/calm/calmly/nobody/trivial/serious/clear/clearly ; accuse/accused/tin opener/mechanism/stakes/example/discrimination
 Q inference 1 | What contrast does the first paragraph set up?
 + A constant trait and constant efforts to suppress it | Estable, y perseguida con empeño.
 c An ancient trait and its recent disappearance | La proporción casi no ha cambiado.
@@ -534,7 +534,7 @@ Q detail 5 | Why do left-handers do well in some sports?
 + Opponents are unfamiliar with them | Son raros, no mejores.
 c They have quicker reactions than other players | «It is not that they are better».
 o They begin to train at an earlier age | No se menciona.
-r They practise mainly against each other | Se enfrentan siempre a diestros.
+c They practise mainly against each other | Se enfrentan siempre a diestros.
 > Their opponents have had less practice against them
 Q reference 6 | "The reverse does not hold." What does this mean?
 + Majorities need not understand minorities | Puede vivir noventa años sin pensarlo.
@@ -574,8 +574,8 @@ The search for an authentic self is subject to similar difficulties, though here
 I do not think that the word can be got rid of, and I am not certain that I would wish it to be. Behind it there is often a decent instinct: a weariness with being sold to, a wish to meet people as they are and not as they have been told to appear. But that is a wish about how we deal with one another. It cannot be satisfied by an object, and still less by a performance arranged for our benefit, however tactfully the television has been moved.
 
 On my last evening in the village the coaches had gone, and I went back to pay a bill that I had forgotten. The chairs were out again. Eleven members of the family were squeezed round two tables pushed together, eating what looked like fish fingers and shouting at a football match. Nobody got up. The owner, no longer in his waistcoat, waved a fork at me to indicate that I should either sit down or stop standing in front of the screen. It was, I suppose, the moment that people have in mind when they book. I sat down, and I had the good sense not to take out my camera.
-? What is the main argument of the text? | Authenticity is a confused idea that says more about our feelings than about things; what matters is honesty between people. | authentic/authenticity/real/genuine ; feelings/confused/meaning/unclear/illusion/myth/wish ; honest/honesty/people/deal/deceive/relationship/change/tradition
-? Does the writer reject the idea completely? Give evidence. | No: there are real fakes, and behind the word there is a decent instinct to meet people as they are. | no/not completely/partly/not ; fake/fakes/bowl/instinct/decent/wish/communities
+? What is the main argument of the text? | Authenticity is a confused idea that says more about our feelings than about things; what matters is honesty between people. | feelings/feeling/confused/meaning/unclear/illusion/myth/wish/expect/expectation/performance/staged/stereotype ; honest/honesty/deal/deceive/deceiving/relationship/change/changing/tradition/contact/human/connection/each other
+? Does the writer reject the idea completely? Give evidence. | No: there are real fakes, and behind the word there is a decent instinct to meet people as they are. | no/not/not completely/partly/doesn ; fake/fakes/bowl/instinct/decent/wish/communities
 Q inference 1 | "The real thing has a television." What is the owner pointing out?
 + Visitors want something that reality doesn't match | La realidad incluye televisor.
 c His restaurant has nothing that is genuine | La comida es excelente y no cambia.
@@ -590,7 +590,7 @@ e No recipe deserves to be preserved | No llega a esa conclusión.
 > Nearly every recipe that is now guarded as ancient began life as somebody's experiment
 Q tone 3 | Why does it seem "only fitting" that the quotation has several supposed authors?
 + It is a joke about doubtful origins | Una frase sobre tradición, sin origen auténtico.
-r It proves that the quotation is extremely old | No se dice.
+o It proves that the quotation is extremely old | No se dice.
 c It shows that the line is worthless | «It is a good line».
 o It suggests that the authors were cooks | No tiene relación.
 > It is attributed to at least four different people
@@ -624,9 +624,9 @@ e Everything that is sold to tourists is false, and sensible people should stay 
 c Authenticity can be guaranteed if governments protect costumes and recipes | Duda de para quién se conserva.
 r The self is like a statue that must be uncovered by travelling to simple places | Critica justo esa imagen.
 > But that is a wish about how we deal with one another.
-T The food in the restaurant is the same whether or not tourists are there. | «Does not change».
 F The writer thinks that the word "authentic" should be abolished. | No está seguro de querer eliminarla.
 N The nephew has lived in an English-speaking country. | Solo se dice que habla inglés.
+T The food in the restaurant is the same whether or not tourists are there. | «Does not change».
 
 ## translation-machines | What the Machine Leaves Out | Languages
 Not long ago, a machine translation was something that one read aloud at parties. Menus offered "fried wife" and hotel signs invited guests to "take advantage of the chambermaid". Those days are largely over. A few seconds and a phone are now enough to produce, in dozens of languages, a version of a letter or a contract that is not merely comprehensible but often perfectly respectable, and people whose job it was to do the same thing have noticed that the telephone rings less.
@@ -644,8 +644,8 @@ That last phrase is worth lingering over. When a diplomat's interpreter chooses 
 In the meantime, the profession is adjusting, not always happily. A growing share of the work consists of what is known as post-editing, that is, of tidying up what a machine has produced, for a fraction of the former fee. Translators who do it report a peculiar kind of tiredness. It is harder, they say, to correct a sentence that is nearly right than to write a good one, because the plausible version sits there, blocking the view. One of them compared it to being asked to repaint a room without being allowed to move the furniture.
 
 She has translated Hungarian poetry for thirty years, an occupation that has never, she observes, been in much danger from anyone who wanted to make money. I asked her whether she had tried giving a poem to the machine. Of course she had. It had taken less than a second, and there was not a single mistake in it. She said this with some admiration. "It told me everything that the poem said," she went on, and looked out of the window for a while. "It was like being told about a joke by somebody who had been informed that it was funny."
-? What is the main argument of the text? | Machine translation is useful and accurate, but it cannot handle strangeness, silence and responsibility, which are the human part of translating. | machine/machines ; translation/translate/translator/translators ; strange/strangeness/silence/unsaid/responsibility/human/judgement/meaning/nuance
-? What is the writer's attitude to machine translation? Give evidence. | Balanced: grateful for its usefulness (nurse, refugee) but aware of what it loses. | balanced/fair/mixed/both/ambivalent/nuanced ; nurse/refugee/useful/patient/loses/lost/poem/hesitate/ordinary
+? What is the main argument of the text? | Machine translation is useful and accurate, but it cannot handle strangeness, silence and responsibility, which are the human part of translating. | useful/accurate/accuracy/good/quick/fast/help/improve/improving/practical/adequate/respectable/ordinary ; strange/strangeness/silence/unsaid/responsibility/responsible/human/judgement/judgment/meaning/nuance/feeling/emotion/context/lose/losing/lost/creative/hesitate/hesitation
+? What is the writer's attitude to machine translation? Give evidence. | Balanced: grateful for its usefulness (nurse, refugee) but aware of what it loses. | balanced/fair/mixed/both/ambivalent/nuanced/positive/grateful/appreciate ; nurse/refugee/useful/patient/loses/lost/poem/poetry/hesitate/ordinary/human
 Q inference 2 | What does the writer insist on before discussing losses?
 + Recognising how much good the technology does | Empieza por la enfermera y el refugiado.
 c Proving that the technology should be rejected | «Churlish to regret this».
@@ -656,7 +656,7 @@ Q inference 3 | Why is being "ordinary" a weakness of these systems?
 + They tend to correct what was deliberately unusual | «To put it right».
 c They make more mistakes than human beings do | No es la queja principal y mejoran rápido.
 o They are trained on texts of poor quality | Solo se dice que son muchísimos.
-r They return a different sentence every time | No se menciona.
+o They return a different sentence every time | No se menciona.
 > Feed them a strange one, and they will tend, with the best of intentions, to put it right.
 Q tone 4 | What does the writer feel about the translator's hesitation?
 + It is a sign of skill that goes unrewarded | «Invisible... and unpaid».
@@ -682,7 +682,7 @@ c The work is simple once the tools are ready | Cansa más que escribir de cero.
 r Translators have had to take jobs as decorators | Es una metáfora.
 o Publishers refuse to buy new furniture | No es literal.
 > because the plausible version sits there, blocking the view
-Q inference 8 | What does the poet's translator mean by her final comparison?
+Q inference 8 | What does the poetry translator mean by her final comparison?
 + The meaning had survived but the life had not | Sabe que es gracioso, pero no se ríe.
 c The machine had misunderstood the words of the poem | No había un solo error.
 o The original poem had been written as a joke | La broma es una comparación.
@@ -692,8 +692,8 @@ Q synthesis 0 | Which statement best synthesises the argument?
 + Machines handle the likely well, but translating also means interpreting silence and answering for it | Une utilidad, sentido y responsabilidad.
 e Machine translation is a fraud that will collapse once the public discovers its errors | Reconoce que es respetable.
 c Now that machines are accurate, human translators have nothing left to contribute | Explica qué aportan.
-r Translators should concentrate on poetry, since it is the most profitable branch of the profession | Nadie se hace rico con ella.
+c Translators should concentrate on poetry, since it is the most profitable branch of the profession | Nadie se hace rico con ella.
 > They depend on having understood not only the words but the silence round them
+N A Hungarian poet approved of the machine's version. | No se dice.
 T Post-editing is paid less than traditional translation. | «For a fraction of the former fee».
 F The machine's version of the poem was full of errors. | No tenía ninguno.
-N The Hungarian poet approved of the machine's version. | No se dice.

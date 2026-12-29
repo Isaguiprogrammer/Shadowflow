@@ -1,0 +1,347 @@
+## hotel-booking | Booking a Hotel Room | Travel | dialogue | content/audio/ls/en/A2_0
+F: Good afternoon, Seaview Hotel. How can I help you?
+M: Hello. I'd like to book a room for two nights, please. From Friday the twelfth.
+F: Let me check. Yes, we have a double room on the second floor. It has a view of the sea.
+M: That sounds nice. How much is it per night?
+F: It's ninety pounds a night, and breakfast is included.
+M: Great. Is there a swimming pool?
+F: Yes, there is, but it closes at eight in the evening. Can I have your name, please?
+M: Yes, it's David Brooks. B-R-O-O-K-S.
+F: Thank you, Mr Brooks. Your room is booked. Check-in is after two o'clock.
+? What does Mr Brooks book? Give two details. (Puedes responder en español.) | He books a double room for two nights, from Friday the twelfth, with breakfast. | room/habitación/cuarto/double/doble ; two nights/friday/twelfth/dos noches/viernes/12/sea/mar/breakfast/desayuno/ninety/90
+Q inference 2 | When is Mr Brooks going to leave the hotel?
++ On Sunday | Dos noches desde el viernes: sale el domingo.
+r On Friday | El viernes es el día que llega.
+r On the twelfth | El día doce es el viernes, cuando llega.
+> I'd like to book a room for two nights, please. From Friday the twelfth.
+Q inference 5 | How much is he going to pay for the room?
++ £180 | Son dos noches a noventa libras.
+r £90 | Ese es el precio de una sola noche.
+r £38 | «Ninety» es 90, no 19.
+> It's ninety pounds a night, and breakfast is included.
+Q vocabulary 5 | "Breakfast is included" means that Mr Brooks...
++ doesn't pay extra for it | El desayuno ya está en el precio.
+c has to pay more for it | «Included» quiere decir justo lo contrario.
+o can have it in his room | Nadie dice dónde se toma.
+> It's ninety pounds a night, and breakfast is included.
+Q detail 7 | What does the woman say about the pool?
++ It isn't open late | Cierra a las ocho de la noche.
+o It costs eight pounds | Ocho es la hora de cierre, no un precio.
+r It opens after two o'clock | A las dos ya se puede entrar a la habitación.
+> Yes, there is, but it closes at eight in the evening.
+Q inference 9 | Mr Brooks arrives at one o'clock. What is the problem?
++ He can't have his room yet | La entrada es después de las dos.
+r The pool is closed | La piscina cierra a las ocho, no a la una.
+c There are no free rooms | Su habitación ya está reservada.
+> Check-in is after two o'clock.
+
+## weekend-plans | Weekend Plans | Free time | dialogue | content/audio/ls/en/A2_1
+F: What are you doing this weekend, Jack?
+M: On Saturday I'm going to play football with my cousins. Then in the evening we're going to the cinema.
+F: Which film are you going to see?
+M: A new comedy. My sister says it's very funny. What about you?
+F: I'm visiting my grandparents on Sunday. They live in a village near the mountains.
+M: That sounds relaxing. How are you getting there?
+F: By train. It takes about two hours, and then my uncle picks me up at the station.
+M: Have a great time!
+? What are the two plans for the weekend? (Puedes responder en español.) | Jack is playing football and going to the cinema; the woman is visiting her grandparents. | football/cinema/film/fútbol/cine/película ; grandparents/village/abuelos/pueblo
+Q detail 2 | Who is Jack going to be with on Saturday?
++ His cousins | Juega al fútbol y va al cine con ellos.
+r His sister | Ella solo le recomendó la película.
+r His grandparents | Los abuelos son los de la mujer.
+> On Saturday I'm going to play football with my cousins.
+Q inference 4 | What do we know about Jack's sister?
++ She knows the film | Dice que es muy divertida.
+r She is going to the cinema with Jack | Él va con sus primos.
+o She doesn't like football | No se dice nada de eso.
+> My sister says it's very funny.
+Q reference 5 | "How are you getting there?" Where is "there"?
++ The grandparents' village | Es el lugar del que ella acaba de hablar.
+r The cinema | Al cine va Jack, no ella.
+r The station | La estación es solo parte del viaje.
+> They live in a village near the mountains.
+Q detail 7 | How does the woman get from the station to the village?
++ By car, with her uncle | «Picks me up» es «me recoge».
+r By train, in two hours | El tren la lleva hasta la estación.
+o On foot, with her grandparents | Nadie habla de caminar.
+> my uncle picks me up at the station
+Q main_idea 0 | Which sentence is true?
++ They have different plans | Él se queda con sus primos; ella visita a sus abuelos.
+c They are going away together | Cada uno tiene su propio plan.
+e They are busy all weekend | Solo hablan de un día cada uno.
+> I'm visiting my grandparents on Sunday.
+
+## doctor | At the Doctor's | Health | dialogue | content/audio/ls/en/A2_2
+F: Come in, please. What's the problem?
+M: I have a headache and a sore throat. I feel very tired, too.
+F: How long have you felt like this?
+M: Since Monday. I also have a cough at night.
+F: Let me look. Open your mouth, please. Yes, your throat is red. I don't think it's serious.
+M: Do I need medicine?
+F: Yes. Take this medicine twice a day, after meals. Drink a lot of water and stay at home for three days.
+M: Can I go to work tomorrow?
+F: No, you should rest. Come back next week if you don't feel better.
+? What does the doctor tell the man to do? Write two things. (Puedes responder en español.) | Take the medicine twice a day, drink water and stay at home. | medicine/twice/medicina/medicamento/dos veces ; water/home/rest/agua/casa/descansar/reposo
+Q detail 4 | What is different at night?
++ He coughs | «Cough» es tos: la tiene por la noche.
+r His throat is red | La doctora ve la garganta ahora, en la consulta.
+o He can't eat | No dice nada de comer.
+> I also have a cough at night.
+Q tone 5 | How does the doctor feel about his illness?
++ Calm | No cree que sea grave.
+c Very worried | Dice «I don't think it's serious».
+o Angry | Habla con amabilidad todo el tiempo.
+> I don't think it's serious.
+Q detail 7 | When does he take the medicine?
++ When he finishes a meal | «After meals» es después de comer.
+c Before he eats | Es después, no antes.
+r Every three days | Tres días es lo que se queda en casa.
+> Take this medicine twice a day, after meals.
+Q inference 8 | What does the man want to do tomorrow?
++ Go to work | Lo pregunta, pero ella le dice que no.
+r See the doctor again | Eso sería la semana que viene.
+r Stay in bed | Descansar es lo que le pide ella.
+> Can I go to work tomorrow?
+Q inference 9 | When does he need to see the doctor again?
++ Only if he is still ill | «If you don't feel better»: solo si no mejora.
+e Every week | Solo tendría que volver una vez.
+r After three days | Tres días es el descanso en casa.
+> Come back next week if you don't feel better.
+
+## radio-ad | A Radio Ad | Shopping | announcement | content/audio/ls2/en/a2-radio-ad
+N: Are you looking for a new phone? Come to TechWorld this weekend! On Saturday and Sunday, all phones are thirty percent cheaper. Buy any laptop and get a free bag. We also have headphones from only fifteen pounds. The shop opens at nine and closes at seven. You can find us on Park Road, next to the library. Don't miss it! TechWorld: the best prices in town.
+? Why is this a good weekend to go to TechWorld? (Puedes responder en español.) | Because phones are thirty percent cheaper on Saturday and Sunday. | phone/phones/teléfono/teléfonos/celular/celulares/móviles/laptop ; cheaper/thirty/30/price/barato/baratos/descuento/free/gratis
+Q main_idea 1 | What does this ad want people to do?
++ Visit the shop this weekend | La oferta es solo el sábado y el domingo.
+r Buy a phone online | Dice que vayas a la tienda.
+r Go to the library | La biblioteca solo ayuda a encontrar la tienda.
+> Come to TechWorld this weekend!
+Q inference 1 | A phone usually costs £100. How much is it on Saturday?
++ £70 | Treinta por ciento menos de cien es setenta.
+r £30 | Treinta es lo que se descuenta.
+r £87 | «Thirty» es 30, no 13.
+> On Saturday and Sunday, all phones are thirty percent cheaper.
+Q detail 1 | What can you get for free?
++ A bag | Es un regalo si compras un portátil.
+r A laptop | Hay que comprarlo para tener el regalo.
+r Some headphones | Cuestan desde quince libras.
+> Buy any laptop and get a free bag.
+Q vocabulary 1 | "Headphones from only fifteen pounds" means that...
++ £15 is the lowest price | «From» indica el precio más bajo.
+e all of them cost £15 | Es el precio mínimo; otros cuestan más.
+c £15 is the highest price | Es al contrario.
+> We also have headphones from only fifteen pounds.
+Q inference 1 | It's half past seven in the evening. Can you buy a phone at TechWorld?
++ No, because it closes at seven | A las siete y media ya está cerrada.
+r Yes, because it is open until nine | A las nueve abre por la mañana; no es la hora de cierre.
+o No, because it only sells laptops | También vende teléfonos.
+> The shop opens at nine and closes at seven.
+
+## best-holiday | My Best Holiday | Experiences | monologue | content/audio/ls/en/A2_4
+F: Last summer I went to Italy with my family. We stayed in a small town near the sea for ten days. Every morning we walked on the beach, and in the afternoon we visited old churches and museums. The food was fantastic. My favourite meal was a pizza with tomatoes and fresh cheese. One day it rained, so we stayed in the hotel and played cards. I also bought a present for my best friend, a beautiful blue scarf. I want to go back next year.
+? What did she do on her holiday? Write two things. (Puedes responder en español.) | She walked on the beach and visited old churches and museums. | beach/walked/playa/caminó/caminar ; church/churches/museum/museums/iglesias/museos/cards/cartas/pizza/scarf/bufanda
+Q detail 1 | What did the family do before lunch?
++ They walked by the sea | Cada mañana caminaban por la playa.
+r They visited museums | Los museos eran por la tarde.
+r They played cards | Eso fue solo el día de lluvia.
+> Every morning we walked on the beach
+Q detail 1 | How was the rainy day different?
++ They didn't go out | Se quedaron en el hotel.
+o They went home early | Volvieron a los diez días, no antes.
+r They went shopping for a scarf | No dice que la comprara ese día.
+> One day it rained, so we stayed in the hotel and played cards.
+Q detail 1 | Who is the scarf for?
++ A friend | Es un regalo para su mejor amiga.
+o Her mother | Viajó con su familia, pero no habla de su madre.
+r The woman herself | La compró para regalarla.
+> I also bought a present for my best friend, a beautiful blue scarf.
+Q inference 1 | How do we know that she liked the holiday?
++ She wants to repeat it | Quiere volver el año que viene.
+r She stayed for a year | «Next year» es cuando quiere volver.
+c She didn't want to visit churches | Los visitaba cada tarde.
+> I want to go back next year.
+Q main_idea 1 | What is the best title for her story?
++ Ten Days by the Sea | Pasaron diez días en un pueblo junto al mar.
+r Rain in Italy Every Day | Solo llovió un día.
+r How to Make a Pizza | La pizza es solo su comida favorita.
+> We stayed in a small town near the sea for ten days.
+
+## parcel | A Parcel for Flat Six | Neighbours | dialogue | guion F=bf_isabella M=bm_fable v=0.84
+M: Hi, I'm Leo, from flat six. I think you've got a parcel for me.
+F: Oh, yes! It came at about eleven. The man rang your bell, but you weren't in.
+M: No, I was at the dentist. Thanks for taking it.
+F: No problem. Is it a big box?
+M: Yes, quite big. It's a lamp for my desk.
+F: Hmm. That's strange. The big box is for flat sixteen. Yours is this small one.
+M: But that's too small for a lamp! Let me see. Well, it's got my name on it.
+F: Go on, open it!
+M: OK. Oh, no. It's just the light bulb. The lamp's coming on Thursday.
+F: So you've got a light, but you haven't got a lamp!
+M: Exactly. Er, are you at home on Thursday?
+F: Don't worry. I'll listen for the bell.
+? What is the surprise when Leo opens the box? (Puedes responder en español.) | There is only a light bulb in it. The lamp is coming on Thursday. | bulb/light/bombilla/bombillo/foco/luz ; lamp/thursday/lámpara/jueves
+Q detail 3 | Where was Leo when the parcel came?
++ At the dentist's | Por eso no abrió la puerta.
+r In his flat | Llamaron a su timbre, pero no estaba.
+o At work | Leo no habla de su trabajo.
+> No, I was at the dentist.
+Q inference 6 | Why is the woman surprised?
++ Leo's box is very small | Leo espera una caja grande, y esa es de otro.
+r Leo's box is for flat sixteen | La del dieciséis es la caja grande.
+o Leo's box is open | La abre él después.
+> The big box is for flat sixteen. Yours is this small one.
+Q detail 9 | What is in the box?
++ A light bulb | La lámpara viene otro día.
+r A lamp | Es lo que Leo esperaba.
+r A bell | El timbre es el de la puerta.
+> It's just the light bulb.
+Q inference 11 | Why does Leo ask about Thursday?
++ He needs her help again | La lámpara llega ese día y quizá no esté.
+r He wants to show her the lamp | Solo pregunta si estará en casa.
+o He wants to invite her to dinner | Nadie habla de cenar.
+> Er, are you at home on Thursday?
+Q vocabulary 12 | "I'll listen for the bell" means that the woman...
++ will take the next parcel, too | Va a estar atenta al timbre el jueves.
+o can't hear very well | No dice nada de eso.
+c will be out on Thursday | Al contrario: estará en casa.
+> Don't worry. I'll listen for the bell.
+
+## ferry-captain | A Message from the Captain | Travel | announcement | guion N=bm_george v=0.87
+N: Good morning, ladies and gentlemen. This is your captain speaking. Welcome on board the ferry to Saint Mary's Island.
+N: The wind is quite strong today, so we're going a little slower than usual. We'll arrive at twenty past twelve, and not at twelve o'clock. I'm sorry about that.
+N: The café on the first floor is open, and all hot drinks are half price until eleven. But please don't take them outside. Yesterday I got a cup of tea on my hat!
+N: You can't go back to your cars during the trip, so please keep your coats with you. It's cold out there.
+N: And now, the good news. If you look out of the windows on the left, you can see some dolphins. Oh, sorry! On the right. My left, your right. Enjoy the trip!
+? What good news and bad news does the captain give? (Puedes responder en español.) | The bad news is that they will arrive late. The good news is that they can see dolphins. | late/slow/slower/wind/twenty/tarde/lento/viento/retraso ; dolphin/dolphins/delfín/delfines/half price/mitad
+Q detail 2 | Why is the ferry going to be late?
++ Because of the wind | Hace viento y van más despacio.
+r Because of the dolphins | Los delfines son la buena noticia.
+o Because it left late | No dice que saliera tarde.
+> The wind is quite strong today, so we're going a little slower than usual.
+Q detail 2 | What time will they arrive?
++ 12:20 | «Twenty past twelve».
+r 12:00 | Esa era la hora de siempre.
+r 11:00 | A las once termina la oferta de bebidas.
+> We'll arrive at twenty past twelve, and not at twelve o'clock.
+Q inference 3 | What happened to the captain yesterday?
++ Someone's drink fell on him | Le cayó té en el sombrero desde arriba.
+r He lost his hat outside | El sombrero se mojó, no se perdió.
+o He made tea for the passengers | Solo recibió el té encima.
+> Yesterday I got a cup of tea on my hat!
+Q detail 4 | Why should people keep their coats with them?
++ They can't get them from their cars later | No se puede bajar a los autos durante el viaje.
+r The café is very cold | El frío es fuera, no en el café.
+o Somebody took a coat yesterday | Ayer pasó lo del té, no eso.
+> You can't go back to your cars during the trip, so please keep your coats with you.
+Q detail 5 | Where can passengers see the dolphins?
++ On their right | El capitán se corrige: es a la derecha de ellos.
+r On their left | Lo dice primero, pero es un error.
+o Behind the ferry | Solo habla de izquierda y derecha.
+> On the right. My left, your right.
+
+## party-message | Don't Tell Dan | Parties | monologue | guion F=bf_emma v=0.76
+F: Hi Omar, it's Nina. I'm calling about the surprise party for Dan on Saturday.
+F: We can't have it at my flat, because my neighbour's got a new baby. So it's at my parents' house, fourteen Mill Lane. It's the one with the blue door.
+F: Can you come at half past six? Dan's coming at seven, and we all need to be there before him.
+F: Please don't bring any food. My dad's cooking for thirty people, and there are only twelve of us! But can you bring your guitar?
+F: And please, please don't say anything to Dan. You're terrible with secrets! You always...
+F: Wait a minute. Oh, no. This isn't Omar's number. Dan? Is that you? Er, happy birthday?
+? What mistake does Nina make? (Puedes responder en español.) | She leaves the message on Dan's phone, so the party isn't a surprise now. | dan/wrong/number/phone/número/equivocado/equivocó/teléfono ; surprise/party/secret/omar/sorpresa/fiesta/secreto
+Q detail 2 | Why isn't the party at Nina's flat?
++ There is a baby next door | Su vecina acaba de tener un bebé.
+o Her flat is too small | No dice nada del tamaño.
+r Her parents are cooking there | Su padre cocina, pero en su propia casa.
+> We can't have it at my flat, because my neighbour's got a new baby.
+Q detail 3 | What time does Nina want Omar to come?
++ 6:30 | «Half past six».
+r 7:00 | A esa hora llega Dan.
+r 6:14 | Catorce es el número de la casa.
+> Can you come at half past six?
+Q inference 4 | What does Nina think about her dad's plan?
++ He is making too much food | Cocina para treinta y solo son doce.
+c There won't be enough food | Va a sobrar comida.
+r He is inviting too many people | Los invitados son doce; treinta es para cuántos cocina.
+> My dad's cooking for thirty people, and there are only twelve of us!
+Q detail 4 | What should Omar bring?
++ Something for music | Nina le pide la guitarra.
+c Something to eat | Le dice que no lleve comida.
+o Something for the baby | El bebé es de la vecina, no va a la fiesta.
+> But can you bring your guitar?
+Q inference 6 | What is the problem at the end?
++ Dan can hear about the party | El mensaje está en el teléfono de Dan.
+r Omar told Dan the secret | Quien lo cuenta, sin querer, es Nina.
+o Dan can't come on Saturday | Nadie dice eso.
+> This isn't Omar's number. Dan? Is that you?
+
+## island-postman | The Island Postman | Work | interview | guion F=bf_lily M=bm_lewis v=0.8
+F: Today I'm talking to Joe, the postman on a very small island. Joe, is it a quiet job?
+M: Quiet? Not really! There aren't many letters now, but there are lots of parcels. Yesterday I carried a chair.
+F: On your bike?
+M: No, on my back! It was for the farm, and the hill up there is too steep for a bike.
+F: And what's the worst thing about the job? The rain?
+M: No, I like the rain. And everybody asks me about dogs, but the dogs are my friends. It's the geese. The farm's got five of them, and they hate me!
+F: Oh dear! What do you do?
+M: I run!
+F: And do you get any letters, Joe?
+M: Not often. But last winter I hurt my leg, and I was at home for a month. Every day there was a card at my door. I've still got all of them.
+? What do you learn about Joe's job? Write two things. (Puedes responder en español.) | He carries a lot of parcels, and he has a problem with some geese. | parcel/parcels/letters/chair/paquetes/cartas/silla/postman/cartero ; geese/goose/gansos/dogs/perros/island/isla/hill/colina/rain/lluvia
+Q detail 2 | What does Joe carry most these days?
++ Parcels | Hay pocas cartas y muchos paquetes.
+c Letters | Dice que ya no hay muchas.
+r Chairs | La silla fue solo ayer.
+> There aren't many letters now, but there are lots of parcels.
+Q detail 4 | Why didn't Joe use his bike yesterday?
++ He had to go up a hill | La cuesta era demasiado empinada.
+r It was raining | La lluvia le gusta y no fue el motivo.
+r He hurt his leg | Eso pasó el invierno pasado.
+> the hill up there is too steep for a bike
+Q detail 6 | What is Joe's biggest problem?
++ Some birds | Los gansos de la granja lo odian.
+r The dogs | Los perros son sus amigos.
+r The weather | Dice que le gusta la lluvia.
+> It's the geese. The farm's got five of them, and they hate me!
+Q reference 10 | "I've still got all of them." What has Joe got?
++ The cards | Las que le dejaban en la puerta cada día.
+r The geese | Son de la granja.
+r The parcels | Los paquetes son para otras personas.
+> Every day there was a card at my door. I've still got all of them.
+Q inference 10 | What do the cards tell us?
++ People on the island like Joe | Le escribieron cuando estaba en casa sin trabajar.
+c Joe gets a lot of letters every week | Dice «not often».
+o Joe writes to his friends every day | Las tarjetas eran para él.
+> Every day there was a card at my door.
+
+## wrong-room | The Wrong Room | Learning | monologue | guion M=bm_daniel v=0.76
+M: Last September I decided to learn Italian. The class was on Thursday evenings, at a school near my office.
+M: On the first day I was late. I ran up the stairs, opened the door of room eight and sat down. But everyone else was standing.
+M: "Find a partner, please," the teacher said. Good, I thought. We're going to talk. Then the music started.
+M: It wasn't an Italian class. It was a dance class! My class was in room eighteen.
+M: I wanted to leave, but an older woman called Grace took my hand and said, "You're here now, so dance!" I was awful, but we laughed for an hour.
+M: The next week, I went to room eighteen. The teacher was very nice, but it wasn't the same.
+M: So, do I speak Italian now? No, not a word. But every Thursday, I dance with Grace.
+? Why was he in the wrong class, and what happened next? (Puedes responder en español.) | He went to room eight, not room eighteen. It was a dance class and he liked it. | room/eight/eighteen/sala/salón/aula/ocho/dieciocho/8/18/late/tarde ; dance/grace/baile/bailar/bailó
+Q inference 2 | What was strange when he sat down?
++ Nobody else had a seat | Todos los demás estaban de pie.
+r Everybody was late | El que llegó tarde fue él.
+o There was nobody in the room | Había profesora y alumnos.
+> But everyone else was standing.
+Q inference 3 | "Good, I thought." What did he think?
++ It was time to practise Italian | Creyó que iban a hablar en parejas.
+r It was time to dance | Eso lo entendió después, con la música.
+o It was time to go home | Quiso irse más tarde, no ahí.
+> "Find a partner, please," the teacher said. Good, I thought. We're going to talk.
+Q detail 4 | Where was the Italian class?
++ In room 18 | Entró en la ocho, pero era la dieciocho.
+r In room 8 | Ahí era la clase de baile.
+r In his office | La escuela estaba cerca de su oficina.
+> My class was in room eighteen.
+Q detail 5 | Why did he stay?
++ A woman asked him to dance | Grace le tomó la mano y lo animó.
+c He was a good dancer | Dice que lo hizo fatal.
+r The teacher was very nice | Eso lo dice de la clase de italiano.
+> an older woman called Grace took my hand and said, "You're here now, so dance!"
+Q inference 7 | What does he do on Thursdays now?
++ He goes to the dance class | Baila con Grace cada jueves.
+r He studies Italian | No sabe ni una palabra.
+e He goes to both classes | Solo siguió con el baile.
+> But every Thursday, I dance with Grace.

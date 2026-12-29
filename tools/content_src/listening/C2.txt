@@ -1,0 +1,606 @@
+## paradox-choice | The Paradox of Choice | Psychology | monologue | content/audio/ls/en/C2_0
+M: It is a commonplace of modern life that more choice means more freedom, and that more freedom must mean greater happiness. Yet a body of research, now several decades old, suggests something closer to the opposite.
+M: In one well-known study, shoppers in a supermarket were offered a stall of twenty-four varieties of jam on one day and just six on another. The larger display attracted more attention, as you would expect. But those who saw only six were roughly ten times more likely to buy. The abundance, it seems, was paralysing.
+M: Psychologists attribute this to what they call decision fatigue. Each choice carries a cost, in the time we spend weighing options, in the anxiety of getting it wrong, and, perhaps most insidiously, in the nagging sense that something better might have been available. That last feeling, regret, is amplified when the alternatives are numerous and attractive.
+M: The economist Herbert Simon drew a useful distinction between two kinds of decision-makers. 'Maximisers' strive to find the best possible option, and they are prepared to search exhaustively. 'Satisficers' look for something that is good enough, and stop once they find it. Paradoxically, the maximisers tend to achieve slightly better objective outcomes, and yet they report lower satisfaction and higher levels of regret.
+M: Now, I want to be careful here. This is not an argument for abolishing choice, nor for pretending that the person with fewer options is better off in any general sense. For someone denied a meaningful choice about their work or their medical treatment, the lack of it is a grave harm. The finding is narrower: that beyond a certain point, additional options in trivial matters cease to benefit us and begin to burden us.
+M: Consider also how the framing of a choice matters. A shop that advertises 'ninety per cent fat-free' sells more than one that announces 'ten per cent fat'. The facts are identical. What differs is the emotional colour, and we respond to colour far more than we admit. This is why the choice architecture of a website or a supermarket is never neutral. Someone has decided which option appears first, which is pre-ticked, and which is hidden in smaller type, and those decisions shape our behaviour more than any conscious preference.
+M: What might one do about it? Some suggest deliberately limiting one's own options, for instance, by deciding in advance that one will look at no more than three houses, or by adopting a few simple rules for routine purchases. Others advocate lowering one's standards, in the sense of accepting 'good enough' rather than tirelessly pursuing the perfect outcome.
+M: I find that second recommendation attractive, though I suspect it is easier to prescribe than to follow. The urge to optimise is deeply embedded in our culture, and is encouraged by an economy that profits from our dissatisfaction. To resist it may be, in a small way, an act of quiet rebellion.
+? Why are "maximisers" less happy, although they often choose better? | Because they compare endlessly and keep regretting the options that they didn't take. | regret/regrets/better/alternatives/missed/compare/comparing ; search/options/perfect/best/satisfied/satisfaction/exhaustively/more
+? What is the limit of the speaker's claim? | It applies only to too many options in trivial matters; in work or medical treatment, having no choice is a serious harm. | trivial/small/unimportant/jam/point/beyond ; work/medical/treatment/serious/harm/grave/important
+Q inference 2 | What does the experiment with the jam suggest?
++ What draws a crowd may also stop it from deciding | Atrajo más, pero vendió menos.
+c The more variety a shop displays, the more it sells | Con seis se vendió mucho más.
+r The smaller stall attracted the greater number of visitors | Llamó más la atención el grande.
+r Shoppers want to taste every jam before they choose one | No dice que probaran nada.
+> The abundance, it seems, was paralysing.
+Q detail 3 | Which cost of choosing does he consider the most insidious?
++ The suspicion of having missed something superior | La duda de que había algo mejor.
+r The hours that we spend comparing the alternatives | Es otro coste, menos dañino.
+r The fear of making a serious mistake | También lo cita, pero no como el peor.
+o The guilt of having spent more than one should | No menciona la culpa por gastar.
+> perhaps most insidiously, in the nagging sense that something better might have been available
+Q inference 5 | Why does the speaker mention medical treatment?
++ To mark out where his argument no longer applies | Ahí no poder elegir es un daño grave.
+c To show that patients are happier when others decide | Dice que la falta de elección es un mal.
+e To prove that all choice does harm in the long run | Su conclusión es más limitada.
+o To criticise the way in which hospitals are run | No habla de hospitales.
+> The finding is narrower
+Q inference 6 | What do the two ways of describing the same food illustrate?
++ Wording can steer us while the facts stay as they were | Mismos datos, distinto efecto.
+r The colour of the packaging has an effect on sales | «Colour» es emocional, no literal.
+c Customers do the sums before they put it in the basket | Reaccionan a la forma, no al dato.
+c One of the two labels is less accurate than the other | Dicen exactamente lo mismo.
+> we respond to colour far more than we admit
+Q tone 8 | How does he regard the advice to settle for "good enough"?
++ With approval, tempered by doubts about human nature | Le atrae, pero es difícil de cumplir.
+c With scorn, as it asks us to lower our standards | Le parece atractiva.
+e With certainty that it'd cure our unhappiness | No promete tanto.
+o With amusement at the people who first suggested it | No se burla de nadie.
+> I suspect it is easier to prescribe than to follow
+Q implication 8 | What does he imply by calling contentment "an act of quiet rebellion"?
++ There are businesses that would rather we stayed dissatisfied | La economía gana con nuestra insatisfacción.
+r People should take to the streets against supermarkets | «Quiet»: es una resistencia íntima.
+c Our culture encourages us to be happy with what we have | Nos empuja a optimizar.
+r Those who choose quickly are the enemies of progress | Quien elige pronto está más satisfecho.
+> encouraged by an economy that profits from our dissatisfaction
+Q synthesis 0 | Which statement best synthesises the talk?
++ In small matters, extra options soon cost us more than they give, and somebody arranges them | Une el coste y la «arquitectura».
+c Freedom and happiness always grow together, provided that one is ready to search thoroughly | Rebate precisamente esa idea.
+e Since choice is what makes us miserable, a society with fewer rights would be a happier one | Advierte que no defiende eso.
+r Those who look at no more than three houses end up with better homes than those who see many | Tres es solo un truco para limitarse.
+> additional options in trivial matters cease to benefit us and begin to burden us
+
+## public-broadcasting | A Roundtable on Public Broadcasting | Media | dialogue | content/audio/ls/en/C2_1
+F: The question before us is whether public broadcasting still has a place in a world saturated with streaming platforms. Mark, you've been a long-standing sceptic.
+M: I'm not hostile to the principle. I'm sceptical of the claim that it is indispensable. When the BBC was founded, scarcity of spectrum justified a public monopoly. Today, there is no scarcity of content, only of attention. So why should the state, through a compulsory licence fee, support one provider among thousands?
+W: Because abundance isn't the same as diversity. Commercial platforms optimise for engagement, which too often means sensationalism and the repetition of what is already popular. A public broadcaster is answerable to its audience as citizens, not merely as consumers. It can commission a documentary about a provincial town, or a children's programme that nobody will advertise against.
+M: That's the theory. In practice, public broadcasters have increasingly chased ratings by imitating their commercial rivals. It's hard to see what's distinctive about a talent show on a public channel.
+W: I'd concede that some of it is hard to defend. But that is an argument for holding the institution to its remit, not for dismantling it. And there's something else which tends to be overlooked: trust. In surveys across Europe, public broadcasters remain the most trusted source of news, at a time when misinformation is extraordinarily cheap to produce.
+M: Trust is also a vulnerability. If a single organisation is regarded as the arbiter of truth, then any hint of bias, real or imagined, becomes a crisis. And bias, I'd suggest, is inevitable. Every editor works within assumptions.
+W: Which is exactly why plurality matters. I'm not arguing for a monopoly, I'm arguing for an anchor. A reference point against which other sources can be judged.
+F: So, to put it crudely, Mark thinks the market will provide, and you think it won't.
+M: Let me play the devil's advocate. Is it not the case that public broadcasters can be captured by the government of the day?
+W: It is a real danger, and a history of such capture exists in several countries. The safeguards are institutional: independent boards, long-term funding settlements that are not renewed at the whim of a minister, and a culture of editorial independence that is jealously guarded. They are fragile, as the experience of some European states has shown. Yet I would argue that the fragility of a good institution is an argument for defending it, not for abandoning it to the market, which has its own forms of capture.
+M: I'd phrase it differently. I think that the market will provide something, but it may not be what a healthy democracy needs. Where I differ is on whether a licence fee is the right way to fund it.
+W: Then we may agree more than the label on the tin suggests.
+? Why does Mark doubt that public broadcasting is necessary today? | Because there is no longer a shortage of content, and public channels often imitate commercial ones. | scarcity/shortage/content/thousands/enough/plenty/spectrum ; ratings/imitate/imitating/copy/commercial/fee/licence/attention
+? What does the woman mean by an "anchor"? | A trusted reference point that people can use to judge other sources, not a monopoly. | reference/point/compare/judge/judged/measure ; trust/trusted/sources/monopoly/other/plurality
+Q inference 2 | What is Mark's opening position?
++ The original case for a public service has expired | Ya no hay escasez que la justifique.
+c The very idea of a public service is offensive | Dice que no es hostil al principio.
+o The BBC was a failure from its earliest days | No juzga sus comienzos.
+r There's still too little content to go round | Lo que escasea es la atención.
+> Today, there is no scarcity of content, only of attention.
+Q inference 3 | How does the woman answer the argument about abundance?
++ Thousands of programmes may still be much alike | Cantidad no es diversidad.
+c Commercial platforms look after citizens better | Los tratan como consumidores.
+r Children should be protected from advertising | Es un ejemplo de lo que nadie financia.
+r People would rather be consumers than citizens | Contrapone los dos papeles, no lo que prefieren.
+> abundance isn't the same as diversity
+Q inference 6 | Why does Mark describe trust as a weakness?
++ The more one is believed, the more any lapse costs | Cualquier sesgo se vuelve una crisis.
+c Audiences have already stopped believing the news | Son la fuente más fiable en Europa.
+e Every editor sets out to deceive the public | Habla de supuestos inevitables.
+r Channels that are trusted have the lowest ratings | Las audiencias son otro argumento suyo.
+> any hint of bias, real or imagined, becomes a crisis
+Q reference 10 | "Which has its own forms of capture." What does?
++ The market | También puede someter a los medios.
+r The government of the day | Es la captura de la que hablaba Mark.
+r An independent board | Es una de las protecciones.
+r A long-term settlement | Es otra protección.
+> not for abandoning it to the market, which has its own forms of capture
+Q implication 11 | What does Mark reveal when he rephrases his view?
++ His real quarrel is over who foots the bill | Discrepa del canon, no de la necesidad.
+c He now supports the fee he had criticised | Es justo en lo que difiere.
+r He thinks that the market meets every democratic need | Admite que quizá no baste.
+o He'd like ministers to choose the programmes | No propone eso.
+> Where I differ is on whether a licence fee is the right way to fund it.
+Q tone 12 | What is the effect of the woman's closing remark?
++ It gently points out that he has moved towards her | Coinciden más de lo que parecía.
+c It accuses him of having misled the audience | Es amable, no acusador.
+e It declares that she has won on every point | Dice «may», con prudencia.
+r It complains about the way he's been introduced | «Label» es una frase hecha.
+> Then we may agree more than the label on the tin suggests.
+Q synthesis 0 | Which statement best captures the discussion?
++ A quarrel about principle turns out to be, in large part, one about means | Al final solo separa cómo pagarlo.
+c Two people who began by agreeing find that they have almost nothing in common | Sucede al revés.
+e Both conclude that public channels are doomed, however they happen to be funded | Ninguno lo afirma.
+r The speakers agree that talent shows are what makes a public channel distinctive | Es el ejemplo de lo contrario.
+> I think that the market will provide something, but it may not be what a healthy democracy needs.
+
+## time-modern-mind | Time and the Modern Mind | Philosophy | monologue | content/audio/ls/en/C2_2
+F: There is a peculiar irony in the fact that we have never owned so many time-saving devices, and yet so many of us report feeling that we have no time at all. The sociologist Hartmut Rosa has called this the paradox of acceleration. Technology speeds up the tasks we perform, but instead of freeing us, it raises the pace of expectation.
+F: Consider email. It was supposed to replace the slow business of letters. And it did. But the effect was not to give us more leisure, rather, to multiply the number of exchanges, each expecting a reply within hours. We have mastered the art of the quick response, and in doing so, lost the permission to be slow.
+F: Rosa argues that the deeper problem is not speed in itself, but alienation. When life is a series of tasks to be completed, we begin to relate to the world instrumentally. A walk is exercise, a conversation is networking, a book is something to have read. What we lose is what he calls resonance, the sense of being genuinely moved or addressed by something outside ourselves.
+F: It is tempting, in response, to retreat. Entire industries now sell mindfulness, digital detoxes and weekends in the country. But there is a danger that these remedies merely reproduce the problem in another form. If I approach meditation as a technique for becoming more productive, then I've simply turned rest into another task.
+F: A more demanding solution is collective. It is no accident that the movements for a shorter working week, for the right to disconnect, and for protected time with family have all gained ground in recent years. They recognise that time is not only a personal resource, but a political one. Who controls how we spend our hours is, at bottom, a question of power.
+F: I would add one qualification, in fairness to the critics. There is a risk that talk of 'slowness' becomes a form of privilege. The ability to choose to slow down is much more available to a salaried professional than to a delivery driver paid by the task, or a carer working three jobs. For many people, time pressure is not a mindset but a material condition imposed by their circumstances. A serious politics of time must therefore begin with them, rather than with the weekend retreat. Otherwise, we merely turn a social problem into a lifestyle choice for the comfortable.
+F: None of this implies nostalgia. Few of us would wish to return to a world without antibiotics or air travel. But it does suggest that what we call progress should be measured not simply by what we can do faster, but by whether it leaves us room to attend, to linger and, occasionally, to do nothing at all, without apology.
+? What was the unexpected effect of email? | Instead of giving us free time, it multiplied messages and made people expect fast replies. | more/multiplied/multiply/messages/exchanges/number ; quick/fast/hours/reply/replies/response/slow/leisure/expect
+? Why is time a political question, according to the speaker? | Because some people control how others spend their hours, and many workers can't choose to slow down. | power/control/controls/who/decide/political ; driver/carer/workers/poor/privilege/choose/hours/circumstances
+Q inference 2 | We have "lost the permission to be slow". What has changed?
++ Taking one's time has come to look unacceptable | Se espera respuesta en horas.
+r Employers have made rules against long letters | «Permission» no es una norma escrita.
+c People now answer with greater care than before | Dominamos la respuesta rápida.
+c We send fewer messages than when we wrote letters | Los intercambios se multiplicaron.
+> each expecting a reply within hours
+Q inference 3 | "A book is something to have read." What is she criticising?
++ Caring about the result and not the experience | Importa tacharlo, no leerlo.
+c Reading for no better reason than pleasure | Eso es lo que se pierde.
+o Pretending to know books one has never opened | No habla de fingir.
+r Choosing books that are useful for networking | El «networking» es la conversación.
+> we begin to relate to the world instrumentally
+Q implication 4 | What does she suggest about mindfulness and digital detoxes?
++ They may be the same disease sold as its cure | El descanso se vuelve otra tarea.
+c They're the only remedy that has been shown to work | Advierte de su peligro.
+r They're a luxury that only delivery drivers can do without | Los repartidores aparecen en otro argumento.
+r They make people less productive when they go back | El problema es usarlos para producir más.
+> I've simply turned rest into another task
+Q inference 6 | Why does she bring in the delivery driver and the carer?
++ To remind us that not everybody has the option of slowing down | Su prisa la imponen las circunstancias.
+c To show that a change of attitude is all that anyone needs | No es una cuestión de mentalidad.
+e To argue that professionals never suffer from lack of time | Solo dice que tienen más margen.
+r To recommend that they be given weekends in the country | Critica ese punto de partida.
+> time pressure is not a mindset but a material condition imposed by their circumstances
+Q tone 6 | How does she treat the objection made by critics of "slowness"?
++ She takes their objection on board and builds on it | «In fairness to the critics».
+c She brushes it aside as mere envy of the comfortable | Le da la razón en parte.
+e She gives up her argument in the light of it | Lo matiza, no lo abandona.
+r She turns it against them by calling them privileged | El privilegio es el argumento de ellos.
+> I would add one qualification, in fairness to the critics.
+Q implication 7 | What do the last two words, "without apology", imply?
++ That we have come to feel guilty about idleness | Hoy parece que hay que justificarla.
+c That rest ought to be earned through hard work | Defiende no tener que excusarse.
+r That the critics of progress should say sorry | No pide disculpas a nadie.
+o That she's sorry for having spoken for so long | No habla de su charla.
+> occasionally, to do nothing at all
+Q synthesis 0 | Which statement best synthesises the talk?
++ Private escapes won't cure our haste, for who controls our time is a shared, political matter | Une crítica del retiro y solución colectiva.
+c We should give up modern inventions, which have brought us little except stress and loneliness | Rechaza la nostalgia.
+e Technology alone is to blame for our lack of time, and nothing can now be done to slow it down | Cita movimientos que ya avanzan.
+r If everyone learned to meditate properly, we'd finish our tasks sooner and enjoy more leisure | Es la trampa que denuncia.
+> A more demanding solution is collective.
+
+## art-apology | The Art of the Apology | Language | interview | content/audio/ls/en/C2_3
+M: You've spent twenty years studying how public figures apologise. Is there such a thing as a good apology?
+F: There is, though it's rarer than you would think. The best ones have a surprisingly simple structure: an acknowledgement of what happened, an acceptance of responsibility, an expression of regret, and a commitment to put it right. What you find in practice is that people, and especially institutions, leave out the second element.
+M: The famous 'mistakes were made'?
+F: Precisely. The passive voice is the great refuge of the unapologetic. It allows you to admit that something happened, while neatly removing yourself from the sentence. Equally common is the 'if' apology: 'I'm sorry if anyone was offended.' The grammar tells you everything. The offence is hypothetical, and the offended party is the problem.
+M: Yet audiences seem to forgive quite readily.
+F: Less readily than you might suppose, but it depends on what they are asked to forgive. My research suggests that people are far more tolerant of the original error than of the evasion that follows. Time and again, it's the cover-up, or the grudging statement, that sustains the anger long after the facts have faded.
+M: Is there a cultural dimension?
+F: A considerable one. In some cultures, an apology is a ritual, a way of restoring harmony, and it may be given without any claim of personal fault. In others, particularly in Anglophone countries, it is closely tied to admission of guilt, and therefore to legal liability. That explains why lawyers so often advise their clients to say as little as possible.
+M: Which makes a heartfelt apology a risk.
+M: Is there a difference between how men and women apologise?
+F: The research is more equivocal than the popular books suggest. Some studies find that women apologise more often, but they also find that women are more likely to perceive that an offence has occurred, so the threshold differs, rather than the propensity. What I think is more significant is power. Those with authority apologise less, and when they do, they are judged more harshly if the apology is seen as insincere. Apologising down a hierarchy is where it often goes most wrong.
+F: It does. And perhaps that is partly why it's so persuasive. An apology costs the speaker something, and its cost is what gives it value. One that costs nothing is, by definition, not worth much.
+M: So the lesson for the rest of us?
+F: Say it early, say it plainly, and resist the urge to explain. Explanation, however sincere, tends to sound like excuse.
+? What is wrong with "I'm sorry if anyone was offended"? | It treats the offence as something that perhaps didn't happen, and it suggests that the problem is the person who was offended. | if/hypothetical/perhaps/maybe/doubt/happen ; blame/blames/problem/offended/victim/person/responsibility
+? Why does an apology need to cost something? | Because its cost or risk is what makes it sincere and valuable; a free apology is worth little. | cost/costs/risk/liability/guilt/price ; value/worth/sincere/persuasive/mean/means
+Q detail 2 | Which step do institutions usually leave out?
++ Admitting that the fault was theirs | Aceptar la responsabilidad es el segundo paso.
+r Describing the events that took place | Es el primer elemento.
+r Expressing sorrow for the harm done | Es el tercero.
+r Promising to put matters right | Es el cuarto.
+> leave out the second element
+Q inference 4 | Why does she call the passive voice a "refuge"?
++ It concedes the event but conceals who caused it | «Mistakes were made»: ¿por quién?
+c It makes the speaker sound more responsible | Le permite salir de la frase.
+o It's considered more elegant in formal English | No habla de elegancia.
+r It gives shelter to those who've been offended | Protege al que no se disculpa.
+> neatly removing yourself from the sentence
+Q inference 6 | What keeps public anger alive, in her view?
++ The dodging that comes after the mistake | El encubrimiento molesta más que el error.
+c The seriousness of the original offence | Se tolera bastante mejor.
+r The cultural distance between those involved | La cultura es otro tema de la entrevista.
+r The speed with which the facts are forgotten | El enfado dura más que los hechos.
+> far more tolerant of the original error than of the evasion that follows
+Q inference 8 | Why do lawyers so often advise saying very little?
++ In some countries, saying sorry is as good as confessing | Se asocia a la culpa legal.
+c Apologies are never understood as a claim of personal fault | Eso ocurre en otras culturas.
+r An apology from a person in authority sounds false | Eso lo dice del poder, no de la ley.
+r They want harmony to be restored as soon as possible | Es la función ritual en otros lugares.
+> it is closely tied to admission of guilt, and therefore to legal liability
+Q implication 11 | What does she imply about "the popular books"?
++ They present a complicated matter as a simple one | La investigación es menos clara.
+c They understate how often women say sorry | Más bien lo exageran.
+e They're entirely without any basis in fact | Algunos estudios coinciden en parte.
+o They're written by those who hold authority | No dice quién los escribe.
+> The research is more equivocal than the popular books suggest.
+Q inference 12 | Why can a risky apology be so convincing?
++ The speaker visibly has something to lose | El coste le da valor.
+c It leaves the speaker's reputation untouched | Entonces no costaría nada.
+r It's usually accompanied by a sum of money | «Cost» no es dinero aquí.
+o It surprises an audience that had lost interest | No habla de sorpresa.
+> its cost is what gives it value
+Q synthesis 0 | Which statement best sums up her view?
++ A good apology owns the fault and gives up the comfort of defending itself | Pronto, claro y sin explicaciones.
+c A good apology sets out the reasons carefully so that nobody can misjudge them | Explicar suena a excusa.
+e People in power are by nature incapable of apologising in a sincere way | Lo hacen menos, no nunca.
+r Women's apologies are more effective, since they are offered so much more often | No los valora por la cantidad.
+> Say it early, say it plainly, and resist the urge to explain.
+
+## humanities-left | What Is Left of the Humanities? | Education | monologue | content/audio/ls/en/C2_4
+M: Every few years, somebody in government announces that universities should concentrate on subjects that lead to jobs. The humanities, by implication, are a luxury: pleasant, perhaps, but hard to justify when budgets are tight. I want to explain why I think that view is not simply mistaken, but self-defeating.
+M: Let me begin by conceding what is true. Many humanities graduates do struggle to find work that clearly relates to what they studied. And it would be dishonest to pretend that a degree in philosophy carries the same financial return as one in engineering. If that were the only measure, the case would be closed.
+M: But the argument rests on a narrow idea of what education is for. Employers, when asked what they want, rarely say specific technical knowledge, which becomes obsolete within a few years. What they consistently ask for are the ability to analyse a complicated problem, to write clearly, to weigh competing evidence and, increasingly, to exercise judgement where no rule applies. These are precisely the capacities the humanities cultivate.
+M: There is a deeper point as well. Societies do not merely need workers. They need citizens who can recognise propaganda, who understand how the present arose from the past, and who can imagine ways of living other than their own. A population that has been trained only to operate systems is poorly equipped to question them.
+M: Some defenders of the humanities, I think, undermine their own case by claiming too much. It is not true that studying literature makes people morally better, and the history of the twentieth century offers some grim counter-examples. The claim should be more modest: that these disciplines give us the tools and the habit of reflection, and that without them, our public conversation will be poorer.
+M: I would go further and say that the instrumental argument itself, the idea that every subject should be justified by its economic return, deserves to be challenged. We do not demand that music or sport or friendship be justified in this way, and nobody supposes they are therefore worthless. Education is not only a means to an end. It is also a way in which a society declares what it values. A nation which can only describe the worth of its universities in terms of earnings has, in a sense, already told us what it has stopped caring about.
+M: The question, then, is not whether society can afford the humanities. It is whether it can afford to do without the kind of thinking they sustain. I suspect that we shall find out, one way or another, rather sooner than we would like.
+? What do employers want, according to the speaker, and why does it matter? | They want people who can analyse, write clearly and use judgement, which is what the humanities teach. | analyse/analysis/write/writing/judgement/evidence/think/thinking ; humanities/cultivate/teach/skills/capacities/technical/obsolete
+? Why does he criticise some defenders of the humanities? | Because they claim too much: literature doesn't make people morally better. | claim/claiming/exaggerate/too much/overstate/undermine ; moral/morally/better/good/history
+Q inference 2 | Why does he begin with a concession?
++ To earn credit before he widens the question | Admite lo cierto y luego cambia la medida.
+c To let his opponents know that they've won | Solo ganarían con esa única medida.
+o To advise his listeners to study engineering | Es un ejemplo de rentabilidad.
+r To defend the graduates who can't find work | Expone un hecho que va contra él.
+> If that were the only measure, the case would be closed.
+Q detail 3 | What is the drawback of specific technical knowledge?
++ It soon goes out of date | Queda obsoleta en pocos años.
+c It's all that employers ask for | Rara vez la piden.
+r It requires too much judgement | El juicio lo aportan las humanidades.
+r It's hard to combine with clear writing | No opone ambas cosas.
+> which becomes obsolete within a few years
+Q implication 4 | What does he imply about a population trained "only to operate systems"?
++ It would be convenient for those in charge | No sabría cuestionar los sistemas.
+c It would be quick to see through propaganda | Eso exige otra formación.
+r It would no longer care for music or sport | Son ejemplos de otro argumento.
+r It would be able to imagine other ways of living | Es lo que perdería.
+> poorly equipped to question them
+Q inference 5 | What mistake do some defenders of the humanities make?
++ They promise a virtue that history doesn't bear out | El siglo XX lo desmiente.
+c They're far too modest about what they can offer | Pide más modestia.
+r They blame literature for the disasters of the past | Los contraejemplos los pone él.
+r They admit too readily that graduates earn little | Quien lo admite es él mismo.
+> It is not true that studying literature makes people morally better
+Q inference 6 | Why does he compare universities with friendship and music?
++ Some things matter without having to pay their way | Nadie les exige rentabilidad.
+c They ought to be judged by their economic value too | Es la idea que combate.
+r Students learn more from their friends than in class | Es una comparación, no un consejo.
+r Governments spend more on sport than on teaching | No compara presupuestos.
+> nobody supposes they are therefore worthless
+Q tone 7 | How does the speech end?
++ On a note of understated alarm | «Sooner than we would like».
+c With calm faith in the government's good sense | Teme las consecuencias.
+e With a furious demand that ministers resign | Es contenido, no furioso.
+r With relief that the matter will soon be settled | Preferiría no averiguarlo.
+> rather sooner than we would like
+Q synthesis 0 | Which statement best synthesises the argument?
++ Judging the humanities by salaries is a poor measure, and says something sad about whoever uses it | Une utilidad, ciudadanía y valores.
+c The humanities deserve support because their graduates earn as much as engineers in the long run | Admite que ganan menos.
+e Without the study of literature, people would lose all sense of the difference between right and wrong | Rechaza esa exageración.
+r Governments should pay for pleasant subjects, since a society needs its luxuries as well as its workers | «Luxury» es la idea que rebate.
+> A nation which can only describe the worth of its universities in terms of earnings has, in a sense, already told us what it has stopped caring about.
+
+## piano-hall | The Piano in the Hall | Family | dialogue | guion M=bm_fable F=bf_isabella
+M: You've labelled everything.
+F: I've labelled some things. Green's for the charity shop, yellow's for you, and white is, well, white's for discussion.
+M: There's an awful lot of green.
+F: There's an awful lot of house, Simon. And the agent's coming at four, so unless you were planning to shift a wardrobe with your opinions, could you take the other end of this?
+M: In a second. Why's the piano green?
+F: Because nobody plays it.
+M: Mum played it.
+F: Mum dusted it. She hadn't played a note since Dad went, and you'd know that if... No, never mind. Mind the step.
+M: If what?
+F: If nothing. It's heavy, that's all.
+M: I came when I could, Jude. It's a nine-hour flight.
+F: I know precisely how long it is. You mentioned it every time you weren't on one.
+M: Right. I suppose I deserved that.
+F: I've had it ready for a while, if I'm honest. It sounded better in the car.
+M: Look, I'm not saying keep the piano. Where would I put it? I've got a flat with a sofa, and a view of another flat. It's only, I learnt to count on that thing. You used to sit underneath it and shout out when I went wrong.
+F: You were always going wrong. It's the only reason I know the tune.
+M: Hang on. What's this? There's a white label on the stool.
+F: Is there?
+M: The piano's going to charity, but the stool's for discussion.
+F: It opens. The stool. It's where she kept the music, and, er, as it turns out, the postcards. All of yours. In order. I thought you'd better be the one to decide about those.
+M: You might have told me.
+F: I'm telling you now. I did think about not telling you, if that's any consolation. For most of an afternoon.
+M: What changed your mind?
+F: They're dreadful postcards. "Weather hot, food fine, love to Jude." Nine years, and every single one of them sends love to Jude. She never passed it on. Not once. I'd rather have liked to know.
+M: I assumed she had.
+F: Yes. Well. We all assumed a good deal in this house. It was practically the decor.
+M: What time did you say the agent was coming?
+F: Four.
+M: Could you ring and make it five?
+F: I made it five this morning. Sit down. You'll have to do the left hand. I only ever learnt the tune.
+? What is the woman angry about, although she never says it openly? | Her brother was abroad and hardly ever came, so she was left to look after their mother alone. | brother/away/abroad/flight/absent/visit/visited/came/far/years ; mother/mum/alone/help/care/cared/her/herself
+? What did she discover in the stool, and why did it matter to her? | Her brother's postcards, which always sent her love, although their mother had never told her. | postcards/postcard/cards ; love/mother/mum/passed/told/tell/never/message
+Q inference 8 | "You'd know that if... No, never mind." How would the sentence have ended?
++ If you'd been here more often | Le reprocha su ausencia y se contiene.
+r If you had learned to play better | No habla de su técnica.
+o If Dad had told you before he went | Es una idea sin apoyo en la charla.
+c If you hadn't spent so much time with her | El reproche es el contrario.
+> She hadn't played a note since Dad went
+Q tone 12 | "You mentioned it every time you weren't on one." What is she doing?
++ Turning his excuse against him | Él hablaba del vuelo para no venir.
+c Thanking him for having come so far | Es un dardo, no gratitud.
+r Checking how long the journey lasts | Dice que lo sabe de sobra.
+o Suggesting that he should have come by car | Lo del coche es dónde ensayó la frase.
+> I know precisely how long it is.
+Q inference 14 | "It sounded better in the car." What does she admit?
++ She'd rehearsed the remark, and it gave her no joy | La tenía lista, y dicha duele más.
+r The piano was in better condition before they moved it | «It» es la frase, no el piano.
+c She'd spoken without thinking about it first | La llevaba preparada hace tiempo.
+o She'd prefer to finish the conversation on the road | No propone irse.
+> I've had it ready for a while, if I'm honest.
+Q inference 18 | Why does she ask "Is there?" about the label on the stool?
++ She's pretending not to have planned the discovery | Ella puso todas las etiquetas.
+r She can't see the label from where she's sitting | Finge sorpresa.
+c She's angry that he has added a label of his own | Las etiquetas son de ella.
+o She'd meant to give the stool to the estate agent | No lo sugiere.
+> Is there?
+Q implication 24 | Why does she call the postcards "dreadful"?
++ To hide how much they've moved her | Le enviaban un cariño que nunca supo.
+c To persuade him to throw them all away | Las guardó para él.
+r To complain that they were written untidily | Critica lo soso del texto, en broma.
+e To let him know that she'll never forgive him | Está acercándose a él.
+> I'd rather have liked to know.
+Q implication 30 | What do we learn from "I made it five this morning"?
++ She'd been hoping all along for some time with him | Ya había hecho sitio para ese rato.
+r She'd got the time of the appointment wrong | Lo cambió a propósito.
+c She wants to get rid of the house as soon as she can | Ha retrasado al agente.
+o The agent had rung to say that he was running late | Llamó ella.
+> Sit down. You'll have to do the left hand.
+Q synthesis 0 | What is this conversation really about?
++ Two people finding a way back to each other without quite saying so | El piano es la excusa.
+c A brother and sister arguing over who should inherit something valuable | Nadie quiere quedarse el piano.
+e A family so damaged by its secrets that nothing can now be mended | Terminan tocando juntos.
+r A daughter's grief for a mother who used to play to her every day | La madre ya no tocaba.
+> We all assumed a good deal in this house.
+
+## critics-regret | A Table for One | Food | interview | guion M=bm_george F=bf_emma v=1.0
+M: Imogen Vail, for two decades, a bad review from you could empty a dining room. You've now written a book in which you appear to be, if not apologising, then clearing your throat.
+F: Ha. That's very good. I may steal that. No, I'm not apologising, exactly. An apology would suppose that I'd been wrong about the food, and I wasn't. The food was abominable.
+M: We're talking about one restaurant in particular.
+F: We are. A little place by the coast. I shan't name it, because I did quite enough of that the first time. The soup was grey, the fish had been dead rather longer than was polite, and I went home and wrote eight hundred words, and I enjoyed every one of them. That's what the chapter's about. Not that it was cruel. That it was fun.
+M: Readers adored it, as I recall.
+F: Of course they did. Nobody has ever had a kind review read aloud to them in a pub. Kindness doesn't travel. And you learn that, you know. Nobody tells you to be savage. Your editor simply rings you up on the good days.
+M: And the restaurant closed.
+F: It closed the following spring. Now, restaurants do close. The rent had gone up, and the chef, I've since been told, was already unwell. So I could tell you that it had nothing to do with me, and I'd very possibly be right. I notice, though, that I've looked into it rather thoroughly, for someone with a clear conscience.
+M: Did you ever meet the owner?
+F: Once, years later, at somebody's wedding. He was doing the catering. He came over, perfectly courteous, and he said, "I do hope you'll find everything to your liking," and I said it was delicious.
+M: And was it?
+F: I haven't the faintest idea. I couldn't taste a thing.
+M: Some of your colleagues will say that you've gone soft. That a critic who worries about feelings is, well, a publicist.
+F: And they'd have a point, which is irritating of them. If I say that everything's charming, I'm no use to the couple who've saved up for their anniversary. One owes them the truth. What I'd question is whether one owes them the jokes.
+M: Yet the jokes are why they read you.
+F: Yes. You've put your finger on the flaw in the whole enterprise, and it took me two hundred pages.
+M: So, would you write that review again?
+F: I'd write a shorter one. "Don't go." It has everything you need, and nobody would ever have heard of me.
+M: One last thing. I gather that the book's been reviewed rather harshly.
+F: In one paper, yes. Very unfair. Very funny, too, damn him. I've read it to everyone.
+? What exactly does the critic regret about her review? | Not that it was untrue, but that she enjoyed being cruel and wrote it to entertain. | fun/enjoyed/enjoy/enjoying/pleasure/jokes/funny/entertain ; cruel/true/truth/wrong/food/savage/review/harm
+? What is ironic about the end of the interview? | She has received a cruel and funny review herself, and she shares it with everybody, just as readers did with hers. | review/reviewed/harsh/harshly/unfair/critic/book ; funny/read/reads/shares/share/everyone/everybody/same/enjoys
+Q vocabulary 2 | "If not apologising, then clearing your throat." What does the interviewer suggest about the book?
++ It comes close to an apology without making one | Carraspea como quien va a decir algo.
+r It was written while she was recovering from a cold | Es una metáfora, no una tos.
+c It refuses to discuss anything she has done wrong | Trata justamente de eso.
+o It's so long that it leaves the reader exhausted | No comenta su extensión.
+> No, I'm not apologising, exactly.
+Q implication 6 | "Your editor simply rings you up on the good days." What is she implying?
++ She was rewarded for being cruel, though no one said so | Las llamadas llegaban cuando era feroz.
+c Her editor begged her to be kinder to restaurants | Nadie le pidió nada.
+r The newspaper only published her when the food was good | «Good days» son los de crítica mordaz.
+o She was paid a bonus for each restaurant that closed | No habla de primas.
+> Nobody tells you to be savage.
+Q inference 8 | What gives away her sense of guilt?
++ How carefully she has gone into the reasons for the closure | Nadie investiga tanto con la conciencia limpia.
+c The fact that she refuses to say when the restaurant closed | Dice que fue en primavera.
+r Her visits to the chef while he was unwell | Solo se enteró después.
+o The money that she sent to help with the rent | No envió dinero.
+> I've looked into it rather thoroughly, for someone with a clear conscience
+Q inference 10 | Why couldn't she taste anything at the wedding?
++ She was overcome by shame at his courtesy | Él fue amable, y eso la desarmó.
+r The food had been prepared without any care | Reconoce que no sabe cómo estaba.
+o She'd lost her sense of taste through illness | No lo menciona.
+c She was enjoying the party too much to notice | El momento la incomodó.
+> He came over, perfectly courteous
+Q inference 14 | What distinction does she draw about her duty to readers?
++ They have a right to honesty, but not to entertainment at a victim's cost | Verdad sí; las bromas, en duda.
+c They want to be amused, so a critic ought to put jokes before accuracy | Cuestiona justo eso.
+e They deserve nothing but praise for the places that they've saved up for | Eso no les serviría de nada.
+r They should decide for themselves whether her colleagues have gone soft | Los colegas la critican a ella.
+> What I'd question is whether one owes them the jokes.
+Q tone 20 | How does she react to the review of her own book?
++ She's stung, and can't help admiring it | Injusta, pero muy divertida.
+c She's indifferent, as she has stopped reading critics | Se la ha leído a todos.
+e She's so furious that she's planning her revenge | «Damn him» es casi un elogio.
+r She's delighted that somebody has praised her at last | La crítica es dura.
+> Very funny, too, damn him.
+Q synthesis 0 | Which statement best synthesises the interview?
++ She sees through the pleasure of cruelty, yet she's still not immune to it | Lo analiza y vuelve a caer al final.
+c She's come to believe that criticism does more harm than good and should stop | Los lectores merecen la verdad.
+e She accepts that she alone was to blame for the ruin of an excellent restaurant | La comida era pésima y hubo más causas.
+r She's written a book to win back the readers who'd grown tired of her kindness | Nunca fue famosa por amable.
+> You've put your finger on the flaw in the whole enterprise
+
+## chapel-cliff | Let It Fall | Heritage | dialogue | guion M=bm_daniel F=bf_lily v=0.94
+M: The chapel at Saint Orrin's has stood on that cliff for six hundred years. It's now eleven metres from the edge. I don't think it's sentimental to say that we should do something about it.
+F: I'd say it's entirely sentimental, and I don't mean that as an insult. I've been going there since I was a child. I simply don't think the sea's obliged to take my childhood into account.
+M: No, but the council might. There are engineers who could move it, stone by stone, to the far side of the road. It's been done with lighthouses.
+F: It has, and splendid feats they were. But then what have you got? A chapel in a car park. It was built so that sailors' wives could look out from it. You'd be saving the stones and losing the reason for them.
+M: With respect, by that logic, we'd empty every museum in the country. Most of what we value is somewhere it wasn't meant to be.
+F: That's a better point than I was hoping you'd make. All right. But a museum doesn't pretend. What I can't stomach is this notion that we can keep everything exactly as it was, for good, as though being lost weren't part of what happens to things. The village that the chapel served went over the edge two centuries ago. No one proposed moving that.
+M: No one had a crane. I'm not persuaded that we should make a philosophy out of our great-grandparents' lack of equipment.
+F: Ha. No. But do look at who's paying. Same budget, same year, and there are forty houses down the coast with the same problem and no stained glass. I've sat in those kitchens. Nobody brings a camera crew.
+M: And if we let the chapel go, do you honestly believe the money will find its way to those kitchens?
+F: No.
+M: No?
+F: I'd like to. I believe it'll go on a roundabout. But I can't ask people to give up their homes gracefully while we're airlifting an altar.
+M: Then let me shift my ground slightly. Suppose we don't move it. We record it, every stone, properly. We hold one last service. And then we leave it there, unfenced, until the weather decides.
+F: Unfenced? Your insurers would faint. But, yes. That's, in fact, what I came here to propose, and I'm a little put out that you've got there first.
+M: I haven't got there. I'm describing it in order to find out how much I'd mind.
+F: And?
+M: A great deal, as it turns out.
+F: Well, so would I. I think you've been assuming that I'm the one who doesn't mind. I've got a key to that chapel, you know. I'm the one who goes up and closes the windows when it rains.
+? Why does the woman object to moving the chapel? | It would lose its meaning away from the sea, and it would be unfair to people whose homes are also at risk. | sea/reason/meaning/place/purpose/sailors/car park/view ; houses/homes/people/kitchens/unfair/money/budget/paying
+? What do we discover about the woman in her last words, and why is it surprising? | She looks after the chapel herself, so she loves it, although she argued that it should be allowed to fall. | key/windows/closes/cares/care/looks/love/loves/minds ; fall/lost/argued/let/although/but/despite/surprising/go
+Q tone 6 | "That's a better point than I was hoping you'd make." What does this show?
++ She's honest enough to concede that she's been challenged | Habría preferido un argumento más flojo.
+c She'd expected him to defend his case with more skill | Le ha salido mejor de lo que quería.
+e She realises that her whole argument has collapsed | Sigue defendiéndolo.
+r She's afraid that the museums will have to be emptied | Era una exageración de él.
+> All right. But a museum doesn't pretend.
+Q inference 7 | What is the man's answer about the lost village?
++ People then had no means of saving it, so it proves nothing | Faltaba una grúa, no voluntad.
+c People then were wiser than we are about letting things go | Se niega a verlo como filosofía.
+r It ought to have been moved to the far side of the road | Ahí se movería la capilla.
+o It was abandoned long before it went into the sea | No se dice.
+> I'm not persuaded that we should make a philosophy out of our great-grandparents' lack of equipment.
+Q implication 8 | "Nobody brings a camera crew." What is she criticising?
++ Beauty draws a concern that ordinary hardship doesn't | Sin vidrieras, nadie mira esas casas.
+r Journalists have been filming people in their kitchens | Dice que nadie va a filmar.
+c The families along the coast have had too much publicity | No han tenido ninguna.
+r The stained glass is better known than the chapel | Las vidrieras son lo que falta en las casas.
+> there are forty houses down the coast with the same problem and no stained glass
+Q inference 12 | What does her answer about the roundabout reveal?
++ Her case rests on principle and not on any practical gain | Sabe que el dinero no llegará a las casas.
+c She's confident that the money will be wisely spent | Cree que acabará en una rotonda.
+r She'd like the road to the chapel to be improved | La rotonda es un ejemplo de despilfarro.
+e She's convinced that every council is dishonest | Solo se muestra escéptica.
+> I can't ask people to give up their homes gracefully while we're airlifting an altar
+Q inference 15 | Why does the man describe leaving the chapel to the weather?
++ To test his own feelings about losing it | Quiere saber cuánto le dolería.
+c To announce that he's come round to her view | «I haven't got there».
+r To reduce the cost of insuring the building | Los seguros son la broma de ella.
+o To frighten the council into taking action | No menciona esa intención.
+> I'm describing it in order to find out how much I'd mind
+Q implication 18 | What does her final revelation change?
++ We see that her argument went against her own heart | Ella cuida la capilla cuando llueve.
+c We see that she's been hiding a plan to save it | Sigue pensando que debe caer.
+r We learn that the building is locked to visitors | La llave importa por lo que ella hace.
+e We learn that she's the only person who ever goes | No dice que sea la única.
+> I think you've been assuming that I'm the one who doesn't mind.
+Q synthesis 0 | Which statement best captures the debate?
++ Two people who love the same place disagree about what loving it demands | Los dos sufrirían por perderla.
+c A sentimental man is defeated by a woman with no interest in the past | Ella también le tiene cariño.
+e Old buildings should never be moved, whatever the circumstances may be | Ella admite que fueron grandes hazañas.
+r The council must choose between a new roundabout and forty old houses | La rotonda es una suposición irónica.
+> A great deal, as it turns out.
+
+## defence-meetings | Button: Ongoing | Work | monologue | guion F=bf_isabella v=0.88
+F: I've been asked to say a few words this week in defence of the meeting, which is a little like being asked to say a few words in defence of damp. Nobody's in favour of it, and yet it gets in everywhere.
+F: Let me describe one. Last Tuesday, eleven of us gathered to decide whether a button should be blue. We had a slide about the button. We had somebody from Legal, who said that she had no view, at some length. And after fifty minutes we agreed, and I want to be scrupulously fair here, that there should be another meeting. And I came out of it feeling, God help me, rather refreshed.
+F: Now, that bothered me. So I've been trying to work out what on earth I'd enjoyed, and I've come to the unwelcome conclusion that it wasn't an inefficient way of choosing a colour. It was an extremely efficient way of doing something else. Gareth, who'd been passed over for the big job in the spring, got to say, "When I ran the last one", and nobody looked at the floor. The new designer made a joke, and it landed. And we found out, without anyone's having to say so, that our director wouldn't be here by Christmas, because she kept referring to the future as "you".
+F: Not a word of that's in the minutes. The minutes say, "Button: ongoing."
+F: I know the objection, because I've made it myself, loudly, for years. This could've been an email. And, yes, it could. The decision could've been an email. The rest of it couldn't, because the rest of it was the sort of thing that one only finds out while one's pretending to discuss something else. Human beings are shy animals. Put us in a room and tell us to be honest with one another, and we'll study our shoes. Give us a button, and out it all comes.
+F: I'm not going to get carried away. Most meetings are dreadful, and there's a special place in hell for the man who says, "Just to build on that", and then repeats it. If you run a company, by all means cancel half of them. Everybody will thank you, and they'll mean it.
+F: I'd only suggest that you keep an eye on what happens next. It'll be very quiet. People will be terribly productive. And one morning, in a perfectly formatted email, somebody whose face you can't quite picture will let you know that he's leaving, and that he's been unhappy for some time. You'll be astonished. You'll find that you want to talk it over with someone. I'd book a room.
+? What was the meeting about the button really useful for? | It let people learn about one another's feelings and plans, for instance that the director is leaving. | people/colleagues/each other/one another/human/social/relationships ; feelings/director/leaving/gareth/joke/learn/learned/find/found/honest
+? What does the speaker warn may happen if a company cancels its meetings? | It will be productive but silent, and people may be unhappy and leave before anybody notices. | quiet/silent/productive/silence/nobody/notice/know/knows ; unhappy/leave/leaving/leaves/resign/lonely/surprised/astonished
+Q tone 1 | What does the comparison with damp tell us about the speaker?
++ She knows that she's defending something unloved | Nadie está a favor, y aun así se cuela.
+c She has nothing good to say about meetings | Acabará defendiéndolos.
+r She works in a building that needs repairs | Es una comparación.
+o She's annoyed at having been asked to speak | Lo toma con humor.
+> Nobody's in favour of it, and yet it gets in everywhere.
+Q tone 2 | "I want to be scrupulously fair here." What makes this ironic?
++ The achievement she's being fair about is worthless | Solo acordaron otra reunión.
+c She'd been the only one who voted against the button | No se votó, que sepamos.
+r The lawyer had asked her to be careful with her words | La abogada no tenía opinión.
+o She's forgotten what the meeting was supposed to decide | Lo recuerda muy bien.
+> that there should be another meeting
+Q implication 3 | What did the director give away by saying "you"?
++ She no longer counted herself in the company's plans | Hablaba del futuro sin incluirse.
+r She expected the speaker to take over her job | «You» era para todos.
+c She meant to be more closely involved from now on | Se iba antes de Navidad.
+o She had forgotten the names of her colleagues | No es lo que se deduce.
+> our director wouldn't be here by Christmas
+Q inference 3 | What was important about nobody looking at the floor?
++ Gareth's disappointment had lost its awkwardness | Pudo hablar sin que nadie se incomodara.
+c The team was embarrassed on Gareth's behalf | Habrían bajado la vista.
+o Everyone was looking at the slide of the button | No es el sentido del gesto.
+r Gareth had been given the big job after all | Se lo dieron a otra persona.
+> Gareth, who'd been passed over for the big job in the spring
+Q inference 5 | What does she believe about honesty at work?
++ It tends to slip out when attention is elsewhere | Con un botón de excusa, sale todo.
+c It appears as soon as a manager asks for it openly | Entonces miramos los zapatos.
+e It's impossible, because people are liars by nature | Dice que son tímidos.
+r It's easier to express in an email than out loud | El correo solo sirve para decidir.
+> Give us a button, and out it all comes.
+Q implication 7 | What is behind the final advice, "I'd book a room"?
++ When it matters, you'll need the very thing you've got rid of | Para hablarlo hará falta reunirse.
+r You should make sure that the unhappy employee has an office | Ya se va.
+c You'd be wise to deal with the matter by email instead | El correo fue el síntoma.
+r You should circulate the minutes before anybody else leaves | Las actas no recogen lo importante.
+> You'll find that you want to talk it over with someone.
+Q synthesis 0 | Which statement best synthesises her argument?
++ Meetings are poor at what they claim to do and good at what they never admit to | Mal para decidir, bien para conocerse.
+c Meetings would be worth having if only the minutes were more complete | Lo valioso nunca va en el acta.
+e A company that cancels any of its meetings will lose all of its best people | Acepta cancelar la mitad.
+r Emails are so badly written that most decisions have to be made in person | El correo está perfectamente presentado.
+> It was an extremely efficient way of doing something else.
+
+## nothing-worry | Nothing to Worry About | Work | dialogue | guion M=bm_lewis F=bf_emma v=1.02
+M: Anita, come in, come in. Do shut the door. It's nothing to worry about.
+F: You've bought biscuits.
+M: Have I? Oh, those. Yes. Do have one.
+F: The last time there were biscuits, Piers, we lost the Cardiff office.
+M: Ha. Well. No, I just thought it'd be useful to have a, a conversation, really, about where you see yourself. As we go forward. As a team.
+F: Where I see myself.
+M: Because you've been here, what, fourteen years? Which is remarkable. And there's a feeling, higher up, that it might be time to give you the chance to explore some, er, some new horizons.
+F: Horizons. Would these be horizons inside the building?
+M: I wouldn't want to pin it down at this stage.
+F: No, I can see that you wouldn't. May I ask whose feeling it is? Only, you said "there's a feeling" as though it had drifted in through the window.
+M: It's a, it's a collective view. And I should say that I've argued very strongly for you.
+F: Against whom?
+M: Sorry?
+F: If it's an opportunity, I was wondering who you'd had to argue against.
+M: You're not making this terribly easy, Anita.
+F: Aren't I? I thought I was being rather helpful. I've shut the door, I've admired the biscuits. I trained you on this floor, if you remember, and you were hopeless with bad news then. You once told a supplier that we'd "paused" him. He rang every week for a year to ask when we'd be pressing play.
+M: God, I'd forgotten that. All right. All right. They're closing the department. End of June. I only heard on Thursday, and I've been, well, I've been a coward about it ever since.
+F: Thank you.
+M: I'm so sorry. I really am. If there's anything I can do, a reference, or, I don't know, introductions.
+F: There's one thing, actually. The others have got mortgages, and Dev's got a baby on the way. I'd like you to say it to them just as you've said it now. The second time, I mean. Not the one with the horizons.
+M: Of course. Of course I will. And you? What will you do?
+F: Oh, I shall be perfectly all right. I signed with another firm last Monday. I'd been wondering all week how on earth to break it to you.
+M: You let me go through all that?
+F: You'd bought biscuits. It seemed a shame to interrupt.
+? How does Anita make Piers tell the truth? | She questions his vague words with humour and reminds him that he was never good at giving bad news. | question/questions/asks/asking/words/vague/humour/irony/jokes ; remind/reminds/supplier/paused/trained/bad news/honest/truth
+? What favour does she ask for, and what does it say about her? | She asks him to tell the others plainly, which shows that she cares about her colleagues more than about herself. | others/colleagues/team/them/dev ; clear/clearly/plain/plainly/honest/honestly/directly/truth/same/care/cares
+Q inference 4 | Why does Anita mention the Cardiff office?
++ She takes the biscuits as a sign of bad news | La última vez anunciaban un cierre.
+r She thinks that the biscuits came from Cardiff | Relaciona galletas y malas noticias.
+c She remembers how generous Piers was on that occasion | Aquello acabó en cierre.
+o She'd rather be transferred there than stay here | Esa oficina ya no existe.
+> we lost the Cardiff office
+Q tone 8 | "Would these be horizons inside the building?" What is the point of her question?
++ To make him admit what the phrase is hiding | «New horizons» quiere decir despido.
+c To find out which floor she'll be moving to | Ya sospecha que se va fuera.
+r To show how eager she is to explore new roles | Es ironía.
+o To complain that her office has no windows | La ventana sale después, como broma.
+> Horizons.
+Q implication 14 | What does "who you'd had to argue against" expose?
++ His story contradicts itself, since nobody opposes a gift | Si fuera bueno, no habría que defenderla.
+c He has gone out of his way to protect her job | Ella pone en duda esa versión.
+r She suspects that he's been arguing with her team | Pregunta por los de arriba.
+o She'd like to thank whoever took her side | No es gratitud.
+> If it's an opportunity
+Q inference 16 | What is the story of the supplier meant to show?
++ Soft words can do more harm than plain ones | Esperó un año por no oír la verdad.
+c Piers has always been kind to those he dismisses | Su suavidad fue cruel.
+r The supplier was too stubborn to accept the truth | Nadie se la había dicho.
+r Suppliers call too often when they're short of work | Llamaba porque nadie le habló claro.
+> He rang every week for a year to ask when we'd be pressing play.
+Q reference 20 | "The second time, I mean." The second time that Piers did what?
++ Gave the news, this time without disguise | La primera fue la de los horizontes.
+r Offered her a biscuit and a seat | No habla de las galletas aquí.
+r Apologised for having waited since Thursday | Pide que repita la noticia, no la disculpa.
+r Closed one of the company's offices | Cardiff fue la primera, pero no es eso.
+> Not the one with the horizons.
+Q implication 24 | What do Anita's last words reveal?
++ She'd been enjoying his discomfort from a position of safety | Ya tenía otro trabajo y lo dejó seguir.
+c She'd been too upset to tell him that he was mistaken | Estuvo tranquila todo el tiempo.
+r She hadn't wanted to speak while he was eating | Las galletas son un pretexto irónico.
+e She'd decided that she could never forgive him | Lo trata con humor.
+> It seemed a shame to interrupt.
+Q synthesis 0 | Which statement best synthesises the scene?
++ The person delivering the bad news proves weaker than the person hearing it | Ella dirige la conversación de principio a fin.
+c A loyal employee is crushed by a decision that she never saw coming | Lo sospechó al ver las galletas.
+e A ruthless manager takes pleasure in getting rid of a respected colleague | Lo pasa mal y se disculpa.
+r Two old friends work out a plan to save the department before the summer | El cierre está decidido.
+> You're not making this terribly easy, Anita.

@@ -16,8 +16,8 @@ The trouble is that from the outside the two are not easily told apart, and that
 Pressed far enough, this leaves the field to the shameless. They alone can never be caught out, for they have promised nothing; and an electorate which has been taught that all professions of principle are a fraud may come to find something almost refreshing in a candidate who professes none. It is a high price to pay for the pleasure of not being fooled.
 
 I would not, then, have us stop noticing when people fail to practise what they preach. I should merely like the discovery to be the beginning of a conversation and not, as it so commonly is, the end of one. In that spirit I ought to add that this essay in favour of keeping one's promises was due on the first of the month. Today is the ninth, and I told the editor that I had been ill.
-? What is the main argument of the text? | Hypocrisy is bad, but it at least recognises standards; attacking it lazily can leave us with shamelessness, which is worse. | hypocrisy/hypocrite/hypocrites ; standard/standards/virtue/ideals/principles/recognises/admits ; worse/shameless/shamelessness/cynicism/cynical/better
-? How does the writer limit the defence of hypocrisy? Give evidence. | The writer separates people who fail their ideals and mind from those for whom the ideal is only scenery; the latter get no cheers. | scenery/no cheers/distinguish/distinguishes/difference/two kinds/separates/limits ; fail/fails/fall short/minds/ideals/doctor/pretend/genuine
+? What is the main argument of the text? | Hypocrisy is bad, but it at least recognises standards; attacking it lazily can leave us with shamelessness, which is worse. | standard/virtue/ideal/principle/values/morality/moral/recognise/recognises/admits/acknowledge/homage/respect ; worse/shameless/shamelessness/cynic/cynicism/cynical/better/preferable/abandon/abolish/abolishing
+? How does the writer limit the defence of hypocrisy? Give evidence. | The writer separates people who fail their ideals and mind from those for whom the ideal is only scenery; the latter get no cheers. | scenery/no cheers/distinguish/distinguishes/difference/different/two kinds/two types/separates/separate/limits ; fail/fall short/falls short/minds/ideal/ideals/doctor/pretend/genuine/believe/believed
 Q tone 1 | "Though not without a glance over my shoulder." What does this phrase convey?
 + Awareness that the view will be unpopular | Mira por si alguien protesta.
 c Complete confidence that readers will agree | La mirada delata inquietud.
@@ -49,7 +49,7 @@ c the feeling of gratitude | Es el inquilino, no la casa.
 o the power of the parents | No es lo que se «ocupa».
 > Parents compel small children to say thank you long before they feel any gratitude
 Q inference 6 | Why is the smoking doctor mentioned?
-+ To separate the quality of advice from the conduct of the adviser | Su consejo sigue siendo válido.
++ To separate the advice from the conduct of the adviser | Su consejo sigue siendo válido.
 c To give an example of somebody whose ideals are mere scenery | Es el caso contrario.
 o To argue that doctors should be made to give up tobacco | No se propone.
 e To prove that nobody ever follows their own advice | Es un solo ejemplo.
@@ -58,38 +58,38 @@ Q implication 7 | What does the writer imply about those who are quickest to cry
 + They would often like the rule itself to disappear | No quieren que se cumpla, sino quitarla.
 c They are usually the strictest defenders of the standard | «Seldom... eager to see the standard met».
 o They tend to own more possessions than the people they accuse | No se compara.
-r They have themselves been exposed as hypocrites | No se afirma.
+o They have themselves been exposed as hypocrites | No se afirma.
 > the quickest way to be rid of a rule is to demonstrate that nobody keeps it
 Q reference 8 | "It is a high price to pay for the pleasure of not being fooled." What is the "price"?
 + Ending up with leaders who have no scruples | El campo queda para los desvergonzados.
-r Having to read the promises of every candidate | No se menciona.
+o Having to read the promises of every candidate | No se menciona.
 r Being caught out by the electorate | A los cínicos no los pillan.
 c Continuing to believe in professions of principle | Es justo lo que se pierde.
 > this leaves the field to the shameless
 Q tone 9 | What is the effect of the last two sentences?
-+ The writer comes under the essay's own definition, to comic effect | Mintió al editor.
++ The writer turns out, comically, to be a hypocrite too | Mintió al editor.
 c The writer withdraws everything that has been argued so far | Lo ilustra, no lo retira.
 o The writer asks for sympathy because of poor health | La enfermedad era una excusa.
 e The writer admits to being incapable of telling the truth | Es una falta pequeña.
 > I told the editor that I had been ill
 Q synthesis 0 | Which statement best synthesises the argument?
-+ Falling short of a standard is regrettable, but abolishing the standard so that nobody can fall short is worse | Es el núcleo del ensayo.
++ Failing to meet a standard is regrettable, but abolishing the standard would be worse | Es el núcleo del ensayo.
 e Hypocrisy is the foundation of civilisation and ought to be taught to children from the earliest age | El ejemplo no llega tan lejos.
 c Since everyone is a hypocrite, we should admire those who are frank about their lack of principles | Eso es lo que teme.
 r La Rochefoucauld was wrong to sneer at hypocrisy, which does no real harm to anybody | El segundo párrafo enumera daños.
 > One does not pay homage to a power that one has ceased to recognise.
 T The writer believes that polite behaviour can eventually become sincere. | Por la fuerza de la costumbre.
-F The writer regards all hypocrites as morally equal. | Distingue dos tipos.
 N The editor discovered that the excuse was false. | No se dice.
+F The writer regards all hypocrites as morally equal. | Distingue dos tipos.
 
 ## unread-books | The Consolations of the Unread | Culture
 Visitors to a house with a great many books in it can be relied upon to ask, sooner or later, whether the owner has read them all. The question is put innocently enough, but it lands like an audit. The honest reply is no; the crushing reply, variously attributed, is that one does not ask a cook whether he has eaten everything in the larder; and the usual reply is a sort of cough. I have about eleven hundred volumes that I have never opened. For a long time I thought of them as a debt.
 
-The Japanese, who have a gift for naming what the rest of us merely do, call the habit tsundoku: acquiring reading matter and letting it pile up. The word is not especially severe. It lacks the clinical chill of "bibliomania", a term coined at a time when gentlemen were ruining themselves at auctions for the sake of an uncut page, and it carries, I am told, a hint of self-mockery that English would need a whole sentence to supply. Even so, a name is not an excuse. In a century that has taught us to discard whatever fails to give us joy, a wall of unread paper looks like evidence for the prosecution.
+The Japanese, who have a gift for naming what the rest of us merely do, call the habit tsundoku: acquiring reading matter and letting it pile up. The word is not especially severe. It lacks the clinical chill of "bibliomania", a term that came into fashion when gentlemen were ruining themselves at auctions for the sake of an uncut page, and it carries, I am told, a hint of self-mockery that English would need a whole sentence to supply. Even so, a name is not an excuse. In a century that has taught us to discard whatever fails to give us joy, a wall of unread paper looks like evidence for the prosecution.
 
 What precisely is the charge? Waste, in the first place; and here the defence must tread with care, for books do cost money, trees and shelf space, and it is only those with a spare room who can afford to be whimsical about them. Vanity, in the second. There is a species of bookcase that is really a costume, and we have all, during some video call or other, tilted our heads to read the spines behind a speaker and wondered for whose benefit the Proust had been placed at eye level. I do not claim to be innocent on this count. I merely observe that if I had wished to impress, I should hardly have bought four histories of the Hanseatic League.
 
-The more serious accusation is one of self-deception. To buy a book, the argument runs, is to purchase the agreeable sensation of having already become the person who will read it. One leaves the shop with a grammar of Icelandic under one's arm, feeling faintly Nordic, and since the feeling is what was wanted, the grammar may be safely left in its bag. There is a good deal in this. Schopenhauer remarked, with his customary sunniness, that it would be a fine thing to buy books if one could also buy the time in which to read them, and that we commonly mistake the first purchase for the second.
+The more serious accusation is one of self-deception. To buy a book, the argument runs, is to purchase the agreeable sensation of having already become the person who will read it. One leaves the shop with a grammar of Icelandic under one's arm, feeling faintly Nordic, and since the feeling is what was wanted, the grammar may be safely left in its bag. There is a good deal in this. Schopenhauer remarked, with his customary sunniness, that it would be a fine thing to buy books if one could also buy the time in which to read them, and that we commonly mistake the purchase for the possession of what is inside.
 
 And yet I have come to think that he was looking at the matter from the wrong end. He took it for granted that an unread book is a failed read one, much as one might regard a seed as a disappointing tree. But the volumes we have finished are, in one respect, spent. They confirm us. They stand there like photographs of places to which we have been, and the most that they can do is to remind us how little of the trip we have retained. It is the others that keep the room from closing in. The essayist Nassim Nicholas Taleb, taking his cue from Umberto Eco's enormous library, has argued that what we have not read is worth more than what we have, since it is the only part of the collection capable of telling us that we are ignorant. A shelf that contained nothing but what its owner already knew would be less a library than a mirror, and mirrors, as anyone past forty will confirm, are poor company.
 
@@ -100,10 +100,10 @@ It will be pointed out that the entire argument has been overtaken, since practi
 I am, I realise, in danger of turning a weakness into a philosophy, a manoeuvre for which the bookish have always shown a certain aptitude. So let me concede what can be conceded. A few hundred of my eleven hundred will never be opened, by me or probably by anybody. Someone will one day have to carry them down two flights of stairs, and I doubt whether the word tsundoku will be the one that rises to her lips. But when I look along the shelves these days, I no longer see a debt. I see something more like a garden wall with a great many doors in it, all of them shut, and none of them, as far as I have been able to discover, locked.
 
 I bought two more on Tuesday. One is about locks.
-? What is the main argument of the text? | Unread books are not simply a waste or a failure: they remind us of our ignorance and wait for the right moment. | unread/books/book/library ; ignorance/ignorant/possibility/possibilities/future/know/unknown/potential ; waste/failure/debt/guilt/value/valuable/timing/moment/waiting
-? How does the writer treat the opposing arguments? Give evidence. | They are taken seriously and with humour: waste, vanity and self-deception are partly admitted. | admits/concedes/accepts/seriously/fair/acknowledges/humour ; waste/vanity/self-deception/schopenhauer/stairs/money/weakness
+? What is the main argument of the text? | Unread books are not simply a waste or a failure: they remind us of our ignorance and wait for the right moment. | ignorance/ignorant/possibility/possibilities/future/unknown/potential/curiosity/curious/remind/learn/humble/mirror/know ; waste/failure/debt/guilt/guilty/value/valuable/timing/moment/waiting/wait/useful/worth
+? How does the writer treat the opposing arguments? Give evidence. | They are taken seriously and with humour: waste, vanity and self-deception are partly admitted. | admits/admit/concede/concedes/accept/seriously/fair/acknowledge/acknowledges/humour/humor/recognise ; waste/vanity/deception/deceive/schopenhauer/stairs/money/weakness
 Q tone 1 | "It lands like an audit." What does this comparison suggest?
-+ The question makes the owner feel called to account | Parece una inspección.
++ The owner is made to feel under inspection | Parece una inspección.
 r The visitor works in a financial profession | Es una comparación.
 c The question is asked with deliberate cruelty | «Put innocently enough».
 o The owner has not paid for some of the books | «Debt» es otra metáfora.
@@ -139,14 +139,14 @@ o It dealt with moving house, which the writer knew well | No se dice de qué tr
 r It was found by chance in a charity shop | Habría acabado allí.
 > It had been waiting, apparently, for me to acquire the necessary damage.
 Q implication 7 | What does the writer imply about the millions of titles online?
-+ What is not physically there makes no demand on us | No le inquietan en absoluto.
++ What is not in the room makes no demand on us | No le inquietan en absoluto.
 c They produce more guilt than any bookcase | «They trouble me not at all».
 o They are of a lower quality than printed books | No habla de calidad.
 e They will soon make printed books disappear | No lo sostiene.
 > Availability is not the same as presence.
 Q reference 8 | "I doubt whether the word tsundoku will be the one that rises to her lips." Who is "her"?
 + The person left to clear the books away | «Someone will one day have to carry them».
-r A Japanese friend of the writer | No aparece.
+o A Japanese friend of the writer | No aparece.
 r The visitor who asks about the books | Es del primer párrafo.
 r The author of a book about locks | No se identifica.
 > Someone will one day have to carry them down two flights of stairs
@@ -162,8 +162,8 @@ e Reading books is less rewarding than owning them, and should be avoided | Exag
 c Collecting books is a harmless vanity with nothing to be said against it | Admite varias objeciones.
 r Digital libraries have solved the problem that Schopenhauer described | El tiempo sigue faltando.
 > It is the others that keep the room from closing in.
-T The writer admits that buying books is a privilege of those with space. | «Those with a spare room».
 F The writer gave the novel away in 1998. | Lo conservó por inercia.
+T The writer admits that buying books is a privilege of those with space. | «Those with a spare room».
 N The writer has learned Icelandic. | Solo menciona una gramática como ejemplo.
 
 ## weeds | A Plant in the Wrong Place | Nature
@@ -182,10 +182,10 @@ That silence deserves more attention than it receives. We have become so profici
 Perhaps the fairest thing to be said of weeds is that they are the part of nature which has not agreed to the arrangement. Everything else in the garden is there by permission. The roses perform; the lawn, poor thing, has been sedated. The bindweed alone has intentions of its own, and there are mornings when I can only look at it as a tired teacher looks at the one pupil who will certainly come to nothing or be famous.
 
 I ought, for the sake of consistency, to let mine be. I have read the literature; I have, God help me, contributed to it. And yet every April I find myself on my knees with a small fork, muttering, exactly as my grandmother did, and tearing up by the roots what I had been defending in print all winter. It is not hatred. It is more in the nature of a correspondence. I make my point, at some length, and by the middle of June I have generally had a reply.
-? What is the main argument of the text? | "Weed" is a human category; our idea of what belongs is partly prejudice, and too much order has damaged nature. | weed/weeds/plant/plants ; human/category/judgement/language/metaphor/subjective/construct/decide ; order/nature/damage/silence/insects/belong/belongs/prejudice
-? Does the writer ignore the harm done by weeds? Give evidence. | No: the writer mentions farmers and hunger, knotweed and islands, and pulls up weeds personally. | no/admits/recognises/balanced/fair ; farmers/hunger/knotweed/islands/wheat/fork/pulls
+? What is the main argument of the text? | "Weed" is a human category; our idea of what belongs is partly prejudice, and too much order has damaged nature. | human/category/judgement/judgment/language/metaphor/subjective/construct/decide/label/culture/cultural/arbitrary/prejudice/opinion ; order/nature/damage/damaging/silence/insects/belong/biodiversity/control/tidy/wildlife/ecosystem
+? Does the writer ignore the harm done by weeds? Give evidence. | No: the writer mentions farmers and hunger, knotweed and islands, and pulls up weeds personally. | no/not/doesn/admits/recognises/balanced/fair ; farmer/hunger/knotweed/islands/wheat/fork/pulls/crops
 Q vocabulary 1 | "Who has been drawing up the seating plan?" What is the writer really asking?
-+ On whose authority is a place judged to be wrong? | Alguien decide qué lugar es «incorrecto».
++ Who decides that a place is the wrong one? | Alguien decide qué lugar es «incorrecto».
 r Who arranges the tables in the restaurant? | Es una metáfora.
 c Why do plants grow only where they should? | Crecen donde quieren.
 o Which botanist first defined the word "weed"? | No pregunta por el autor.
@@ -215,10 +215,10 @@ o Scientific articles about plants are often unreliable | «Papers» son documen
 e Introduced plants never cause any damage | El ejemplo de las islas lo desmiente.
 > ecologists have grown wary of the assumption that what is native is therefore good and what is foreign therefore guilty
 Q inference 6 | What is "piquant" about the present position?
-+ Money is now spent on restoring what money once destroyed | Se siembra lo que se exterminó.
++ Money is now spent restoring what money once destroyed | Se siembra lo que se exterminó.
 c Farmers have refused to change the edges of their fields | Reciben dinero por hacerlo.
 o The flowers are used to give flavour to food | «Piquant» no es del sabor aquí.
-r Bees are able to survive in fields of wheat | Para ellas es un desierto.
+c Bees are able to survive in fields of wheat | Para ellas es un desierto.
 > a number of the flowers that their fathers were paid to exterminate
 Q inference 6 | Why does the "silence" matter?
 + It is the sign of a landscape emptied of life | No se oye nada en una noche de verano.
@@ -244,9 +244,9 @@ e Weeds are superior to cultivated plants, and gardens should be abandoned to th
 c Scientific research has shown that the traditional hostility to weeds was entirely justified | Ha complicado ambas posturas.
 r Because the word "weed" has been misused by politicians, it should be removed from the language | No lo pide.
 > We have become so proficient at deciding what belongs that we have, over great stretches of land, very nearly achieved it.
-T Some weeds depend on human activity in order to flourish. | Les costaría vivir sin nosotros.
-F Car parks support fewer insects than well-kept farmland. | A veces más.
 N The writer's grandmother was a professional gardener. | Solo se cuenta que arrancaba hierbas.
+F Car parks support fewer insects than well-kept farmland. | A veces más.
+T Some weeds depend on human activity in order to flourish. | Les costaría vivir sin nosotros.
 
 ## obituary-desk | The Dead, Slightly Improved | Journalism
 For nine years I wrote about the dead for a living, and I can report that they were less trouble than any other class of person with whom I have dealt. They did not ring up to complain. They were never unavailable for comment, there being, by definition, nothing further to be said on their side; and though their relatives could be exacting, one had always the melancholy advantage of knowing how the story ended. It was the living who presented the difficulty. Most of the obituaries in a newspaper are composed in advance, and it was my habit to telephone eminent people of a certain age in order to "check a few facts". They invariably knew. The better sort were charming about it, and one retired general asked if he might see the adjectives.
@@ -257,13 +257,13 @@ The British tradition has developed, in addition, a private code. Since the dead
 
 For it cannot be denied that there was cowardice in it as well as tact. The code flattered those who could read it, and left everyone else with the impression that the country had been run for a century by a succession of colourful characters. Whom, exactly, were we protecting? It is one thing to spare a grieving family the full catalogue of a man's infidelities. It is another to murmur that a headmaster "held firm views on discipline" and trust that those who had been on the receiving end would know how to read it. They did know. Some of them wrote to me too, and there was no laughter in those letters. I have kept one. It says merely, in a careful, rather old-fashioned hand, "You had the space."
 
-And then there was the question of who got in. Anyone leafing through the files would infer that until quite recently death had been an overwhelmingly male activity, confined for the most part to persons who had attended about a dozen schools. We had, of course, an explanation. The page reflected those who had been in a position to do notable things, and if they were not a representative sample, the fault lay with history and not with us. It is a respectable argument, and I employed it often, generally over lunch. What it leaves out is that notability is not a natural property, like height. It accumulates around whatever has been noticed, and the noticing had been done by us. In recent years, several newspapers have begun to publish belated notices of those whom they overlooked: a photographer, a mathematician, a woman who had engineered half of a famous bridge while her husband received the congratulations. They make excellent reading. They are also, if one has the wit to see it, corrections.
+And then there was the question of who got in. Anyone leafing through the files would infer that until quite recently death had been an overwhelmingly male activity, confined for the most part to persons who had attended about a dozen schools. We had, of course, an explanation. The page reflected those who had been in a position to do notable things, and if they were not a representative sample, the fault lay with history and not with us. It is a respectable argument, and I employed it often, generally over lunch. What it leaves out is that notability is not a natural property, like height. It accumulates around whatever has been noticed, and the noticing had been done by us. In recent years, at least one great newspaper has begun to publish belated notices of those whom it had overlooked: a photographer, a mathematician, a woman who had seen a famous bridge through to completion while her husband received the congratulations. They make excellent reading. They are also, if one has the wit to see it, corrections.
 
 What I came to value, in the end, was not the eminent but the edges of them. Every life, however thoroughly documented, turns out to contain some small, unaccountable thing that will not fit the narrative, and the temptation is to leave it out for the sake of the shape. A judge, feared by two generations of barristers, had once a week for thirty years taken the bus to the end of the line and back. No one knew why, his daughter least of all. My editor wanted it cut, on the ground that it did not lead anywhere. I said that this was rather what I liked about it. We had words, and it stayed; and I still think it the truest sentence I ever published, because it was the only one in which I had not pretended to understand him.
 
 I have been retired for some time now, and I have reached the age at which people ring up to check a few facts. The young man was very civil. He wanted the date of a prize and the spelling of a village, and I gave him both. There was a pause, in which I could hear him wondering how to end the call, and I thought of the general. I told him that he need not trouble about the adjectives. But if he had the space, I said, I should be obliged to him for a bus.
-? What is the main argument of the text? | Obituaries, for all their wit, have hidden wrongs and overlooked people; their real value is in admitting what we do not understand about a life. | obituary/obituaries/dead/lives/life ; hidden/hide/code/tact/cowardice/overlooked/ignored/excluded/truth ; understand/mystery/detail/details/human/honest/small
-? How does the writer judge the "code" now? Give evidence. | With shame: it was funny, but also cowardly; a letter said "You had the space". | shame/ashamed/regret/cowardice/cowardly/critical/guilt/mixed ; letter/space/headmaster/victims/widow/laughter
+? What is the main argument of the text? | Obituaries, for all their wit, have hidden wrongs and overlooked people; their real value is in admitting what we do not understand about a life. | hidden/hide/hid/hiding/code/tact/cowardice/overlooked/overlook/ignored/excluded/truth/lie/euphemism/unfair/omit/left out/women ; understand/mystery/mysterious/detail/human/honest/honesty/small/unexplained/unknown/unusual
+? How does the writer judge the "code" now? Give evidence. | With shame: it was funny, but also cowardly; a letter said "You had the space". | shame/ashamed/regret/cowardice/cowardly/critical/guilt/guilty/mixed/negative/wrong/dishonest ; letter/space/headmaster/victims/widow/laughter/pupils
 Q inference 1 | "They invariably knew." What did the eminent people know?
 + That their obituary was being prepared | «Check a few facts» era una excusa.
 c That the writer had made mistakes | No se trata de errores.
@@ -283,7 +283,7 @@ c never touched alcohol | Es lo contrario.
 o told the same stories repeatedly | Eso es «a vivid raconteur».
 > "Convivial" meant drunk, and "tirelessly convivial" meant drunk by eleven.
 Q tone 3 | Why did the widow's letter cause "pride and shame"?
-+ The phrase had worked, but at the expense of someone who trusted it | Ella no captó la burla.
++ The code had worked, but on someone who trusted it | Ella no captó la burla.
 c She had understood the joke and was offended by it | Escribió para dar las gracias.
 o The financier had been a close friend of the writer | No se menciona.
 r The partners had complained to the newspaper | Se rieron.
@@ -305,7 +305,7 @@ Q reference 5 | "They are also ... corrections." What does "They" refer to?
 r The files of the newspaper | Es lo que se corrige.
 r The photographer and the mathematician | Son personas mencionadas en ellos.
 r The congratulations received by the husband | Es un detalle del ejemplo.
-> several newspapers have begun to publish belated notices of those whom they overlooked
+> at least one great newspaper has begun to publish belated notices of those whom it had overlooked
 Q inference 6 | Why did the writer fight for the detail about the bus?
 + It respected the mystery of another person | «The only one in which I had not pretended».
 c It explained the judge's severity in court | Nadie sabía el motivo.
@@ -344,8 +344,8 @@ What makes this more than a comedy is that predictions do not merely describe th
 Should we give the whole thing up, then, and meet each morning like an unopened letter? Hardly. A bridge must be built for a flood that has not arrived, and somebody has to decide in May how much vaccine will be wanted in November. The alternative to a good forecast is not the absence of a forecast but a bad one that nobody has written down. What we might do is to treat predictions as we would an acquaintance who drinks: with affection, with interest, and without handing over the keys. A forecast that comes with its reasons, its margin of error and its author's previous record is a tool. One that comes with none of these is weather of another sort altogether.
 
 My father, a cautious man, used to keep in his desk an envelope on which he had written "Not to be opened until 2000". As a boy I supposed that it contained some tremendous insight. When the day arrived we opened it with ceremony, he by then being rather deaf and very pleased with himself. Inside was a sheet of paper on which he had set down, in 1961, his prediction for the end of the century. "Things will be different," it said, "and people will say that they saw it coming."
-? What is the main argument of the text? | Confident predictions are often wrong and even used as power; we should value forecasts that state uncertainty, reasons and record. | prediction/predictions/forecast/forecasts/forecasters/future ; wrong/uncertain/uncertainty/certainty/confident/confidence ; reasons/probability/probabilities/record/careful/power/margin/critical
-? Why are the most famous experts often worse? Give evidence. | The media and the public reward certainty: a producer has no use for a guest who says "it depends". | certainty/confident/sure/media/television/famous ; producer/depends/minutes/hesitation/chimpanzee/simple
+? What is the main argument of the text? | Confident predictions are often wrong and even used as power; we should value forecasts that state uncertainty, reasons and record. | wrong/uncertain/uncertainty/certainty/certain/confident/confidence/unreliable/mistaken/mistake/fail/overconfident/limits ; reasons/probability/probabilities/record/careful/carefully/power/margin/critical/critically/doubt/caution/cautious/useful/tool/trust/sceptical/evidence
+? Why are the most famous experts often worse? Give evidence. | The media and the public reward certainty: a producer has no use for a guest who says "it depends". | certainty/certain/confident/confidence/sure/media/television/famous/fame/attention ; producer/depends/minutes/hesitation/hesitate/simple/public/audience
 Q inference 1 | Why is the case of Fisher described as "alarming"?
 + Even brilliant people can be badly mistaken | No era ningún tonto.
 c Fisher had no training in economics | Era de los mejores.
@@ -365,7 +365,7 @@ r are often insulted by people whose picnics are ruined | La gente solo recuerda
 o take pleasure in the mistakes of economists | No se dice.
 > A meteorologist is proved right or wrong by teatime
 Q inference 3 | What point is made by "clouds ... do not read the forecast"?
-+ People alter their behaviour when they hear predictions | De ahí la cola en la gasolinera.
++ People react to the predictions that they hear | De ahí la cola en la gasolinera.
 r Weather forecasts are written in difficult language | No habla del estilo.
 c Markets are easier to predict than the weather | Son más difíciles.
 o Petrol shortages are generally caused by storms | No tiene relación.
@@ -383,7 +383,7 @@ o He had calculated the percentage carelessly | No se dice.
 r He was thinking about his mortgage | Explica por qué exagerará después.
 > although he has said nothing of the kind
 Q implication 6 | What does the writer imply about people who call something "inevitable"?
-+ They may be trying to close a debate to their own benefit | «I should prefer you not to discuss it».
++ They may be ending a debate to suit themselves | «I should prefer you not to discuss it».
 c They are generous in sharing their knowledge | Describen lo que les conviene.
 e They have never been right about anything | A veces la profecía se cumple sola.
 o They have usually read the relevant research | No se menciona.
@@ -395,27 +395,27 @@ e Total rejection | «Hardly», responde el autor.
 o Cold hostility | «With affection».
 > What we might do is to treat predictions as we would an acquaintance who drinks
 Q inference 8 | Why is the father's prediction amusing?
-+ It is safe because it says almost nothing about events | Solo acierta sobre las personas.
++ It is safe because it says almost nothing | Solo acierta sobre las personas.
 c It turned out to be entirely mistaken | Es imposible que falle.
 o It had been secretly written after the event | Es de 1961.
 r It described a crash like the one in 1929 | No predice nada concreto.
 > "Things will be different," it said, "and people will say that they saw it coming."
 Q synthesis 0 | Which statement best synthesises the argument?
-+ Forecasts deserve our attention when they show their doubts, and our suspicion when they hide them | Es el criterio final.
++ Forecasts deserve attention when they show their doubts, and suspicion when they hide them | Es el criterio final.
 e Since the future cannot be known, governments and engineers should stop planning for it | Hay que construir puentes.
 c Experts who appear regularly on television are the most reliable guides to what will happen | Suelen acertar menos.
 r The Romans had a better method of prediction than any that has been developed since | Es una ironía.
 > A forecast that comes with its reasons, its margin of error and its author's previous record is a tool.
-T Weather forecasting has improved considerably since the 1980s. | Cinco días hoy valen como uno entonces.
 F Tetlock found that no expert was better than the others. | Algunos lo eran de forma constante.
-N Fisher lost his own money in the crash. | El texto no lo cuenta.
+N Fisher lost his own money in the crash. | Ocurrió de verdad, pero el texto no lo cuenta.
+T Weather forecasting has improved considerably since the 1980s. | Cinco días hoy valen como uno entonces.
 
 ## silence-please | The Uses of Silence | Language
 It is a curious property of silence that one can scarcely mention it without putting an end to it. Perhaps for that reason it has had a poor press. Dictionaries define it by what it lacks; grammars pass over it; and in the transcripts of public inquiries it is recorded, if at all, as "(pause)", as though the witness had popped out for a moment and nothing of consequence had happened until he returned. Anyone who has ever waited for a reply to the sentence "I love you" will know better.
 
-Let us begin with the vulgar error, which is to suppose that silence is a single thing. There is the silence of a library and the silence of a dinner table at which somebody has just mentioned the will. There is the kind that falls between old friends in a car, which asks for nothing, and the kind that a policeman leaves lying about in an interview room, which asks for a great deal. The policeman's is worth studying. Most of us find an unfilled gap in conversation all but unendurable; experiments suggest that English speakers grow uneasy after something like four seconds; and a trained interviewer has merely to decline to rescue us for us to rush in with whatever we have to hand, which is not infrequently the truth. More has been confessed to an expression of polite interest than was ever extracted by a raised voice.
+Let us begin with the vulgar error, which is to suppose that silence is a single thing. There is the silence of a library and the silence of a dinner table at which somebody has just mentioned the will. There is the kind that falls between old friends in a car, which asks for nothing, and the kind that a policeman leaves lying about in an interview room, which asks for a great deal. The policeman's is worth studying. Most of us find an unfilled gap in conversation all but unendurable; one experiment, conducted in the Netherlands, suggests that some four seconds are enough to make us uneasy; and a trained interviewer has merely to decline to rescue us for us to rush in with whatever we have to hand, which is not infrequently the truth. More has been confessed to an expression of polite interest than was ever extracted by a raised voice.
 
-That tolerance varies from place to place. Researchers have found that in Japan, business meetings accommodate pauses about twice as long as those with which Americans are comfortable, and there is no shortage of cautionary tales in which a visiting negotiator, faced with eight seconds of what he takes for displeasure, hastily improves his offer to a party that was only thinking it over. One should be careful with such stories, which have a way of hardening into the belief that whole nations are inscrutable. Finns, whose taciturnity is legendary, tell jokes about it at considerable length. But the general point survives: what is heard in a silence depends upon what one was expecting, and we tend to fill other people's with our own anxieties.
+That tolerance varies from place to place. In one much-quoted comparison of business meetings, the longest pause in the Japanese one lasted about twice as long as its American counterpart, and there is no shortage of cautionary tales in which a visiting negotiator, faced with eight seconds of what he takes for displeasure, hastily improves his offer to a party that was only thinking it over. One should be careful with such stories, which have a way of hardening into the belief that whole nations are inscrutable. Finns, whose taciturnity is legendary, tell jokes about it at considerable length. But the general point survives: what is heard in a silence depends upon what one was expecting, and we tend to fill other people's with our own anxieties.
 
 If silence can be a courtesy or a tactic, it can equally be a sentence. Families have been known to operate for decades around a subject that is never raised, steering past it with such expertise that the children learn the shape of the thing long before they learn what it is. Institutions do the same, only with stationery. When it emerges that some abuse was "an open secret", we are being told, in effect, that a large number of people had each separately arrived at the conclusion that it was not for them to say. No one lied. It is among the more chilling discoveries of adult life how much harm can be accomplished by persons of whom that can be truthfully affirmed.
 
@@ -426,14 +426,14 @@ The distinction, I would suggest, lies less in the silence than in who is paying
 Musicians have understood this for longer than the rest of us. A rest in a score is not a hole in the music but a part of it, to be counted as strictly as any note; the conductor who hurries through one has made a mistake just as surely as if he had struck a wrong chord. What gives it its force is everything that has gone before and the sense that something is about to. Actors speak of "earning" a pause. I know a teacher who asks a question of her class and then, as an act of will, counts slowly to ten before accepting an answer. The first hand, she says, goes up at two. The best one goes up at about eight, and it belongs as a rule to a child whom everyone had supposed to be not very quick.
 
 In his last months my old tutor, who had been the most eloquent man I ever knew, lost almost all his words. I used to dread the visits. I would arrive with a store of anecdotes and lay them out one after another like a man feeding a meter, until, one afternoon in March, I simply ran out. We sat and looked at a blackbird. I suppose that it was a quarter of an hour. Then he laid his hand on my sleeve and, with immense labour, produced a complete sentence, which was the last that I had from him. "You see," he said, "you can do it."
-? What is the main argument of the text? | Silence has many meanings; it can be generous or harmful, and what matters is who pays for it. | silence/silent/pause/quiet ; meanings/meaning/kinds/different/types/many/courtesy/tactic ; expense/pays/paying/harm/generous/generosity/cost/complicity
-? What does the writer think of the slogan "silence is violence"? Give evidence. | It is sometimes true, but too simple: a silent person may be listening, grieving or aware of not knowing enough. | sometimes/partly/too simple/simplistic/exaggerated/not always ; listening/grieving/know/coward/think/pause/evidence
+? What is the main argument of the text? | Silence has many meanings; it can be generous or harmful, and what matters is who pays for it. | meaning/kinds/different/type/many/courtesy/tactic/communicate/communicates/message/speak/powerful ; expense/pays/paying/harm/harmful/generous/generosity/cost/complicity/depend/context/situation
+? What does the writer think of the slogan "silence is violence"? Give evidence. | It is sometimes true, but too simple: a silent person may be listening, grieving or aware of not knowing enough. | sometimes/partly/too simple/simplistic/oversimplified/exaggerated/exaggeration/not always/disagree/disagrees/generalisation ; listening/listen/grieving/grief/know/coward/think/thinking/pause/evidence
 Q tone 1 | What is the point of the reference to "I love you"?
 + It shows wittily that a pause can be full of meaning | Quien ha esperado respuesta lo sabe.
 c It proves that silence is an absence of communication | Es lo que refuta.
 o It introduces the story of the writer's marriage | No aparece.
 r It criticises witnesses who leave the room | «Popped out» es una imagen.
-> as though the witness had popped out for a moment and nothing of consequence had happened until he returned
+> Anyone who has ever waited for a reply to the sentence "I love you" will know better.
 Q inference 2 | Why is the policeman's silence effective?
 + Most people cannot bear to leave a gap unfilled | Corremos a llenarlo, a menudo con la verdad.
 c It frightens suspects more than shouting would | Es una expresión de interés cortés.
@@ -444,7 +444,7 @@ Q implication 3 | What does the story of the negotiator illustrate?
 + We read our own fears into the silence of others | Tomó por disgusto lo que era reflexión.
 c Japanese companies use silence in order to deceive | Solo lo estaban pensando.
 o Longer meetings result in better agreements | No se dice.
-e Every culture gives silence the same meaning | Es lo contrario de lo que cuenta.
+c Every culture gives silence the same meaning | Es lo contrario de lo que cuenta.
 > we tend to fill other people's with our own anxieties
 Q tone 3 | "Finns, whose taciturnity is legendary, tell jokes about it at considerable length." This remark...
 + gently undermines a national stereotype | Si hacen chistes largos, no callan tanto.
@@ -477,20 +477,20 @@ o Questions should be put in writing | No se propone.
 e No child can answer in less than eight seconds | La primera mano sube en el dos.
 > it belongs as a rule to a child whom everyone had supposed to be not very quick
 Q inference 8 | What did the tutor mean by "you can do it"?
-+ The writer had finally managed to be silent with him | Por fin dejó de llenar el silencio.
++ The writer had finally managed to sit in silence | Por fin dejó de llenar el silencio.
 r The writer would soon recover the power of speech | Quien la perdió fue el tutor.
 o The writer was capable of identifying a bird | El mirlo es solo la escena.
 c The writer had at last found the right anecdote | Se le habían acabado.
 > until, one afternoon in March, I simply ran out
 Q synthesis 0 | Which statement best synthesises the argument?
-+ Silence speaks, and its worth depends on whose needs it serves | «Who is paying for it».
++ Silence speaks, and its worth depends on who bears its cost | «Who is paying for it».
 e Speech has done more harm than silence, and wise people avoid it | No llega a esa conclusión.
 c Because silence is empty, it should be filled as soon as possible | Todo el texto lo niega.
 r Musicians and actors are the only people who are able to remain silent | Son ejemplos.
 > The distinction, I would suggest, lies less in the silence than in who is paying for it.
+N The tutor had taught music. | No se dice qué enseñaba.
 T The writer believes that silence can sometimes be generous. | Cuando uno paga el precio.
 F In music, a rest is less strictly counted than a note. | Se cuenta igual de estrictamente.
-N The tutor had taught music. | No se dice qué enseñaba.
 
 ## wild-documentary | The Lion and the Violins | Media
 The gazelle is limping. We have known her for almost four minutes, in the course of which we have learned that she is a first-time mother and that the rains are late. Now the strings have dropped to a murmur, and something tawny has detached itself from the grass. All over the country, people who have a chicken in the oven are begging a lion to leave her alone.
@@ -508,13 +508,13 @@ There is a further omission, and until lately it was all but total. The camera p
 What would a wholly honest wildlife film look like? It would be extremely long, and for much of it nothing would occur. Lions sleep for some twenty hours in the day. The gazelle would eat grass, then other grass. There would be no music, and we should not be told whom to support. I am not sure that I should last to the first advertisement; and yet I did once, in Botswana, spend an entire morning beside a waterhole with a guide who disapproved of commentary, and in the course of five hours a warthog came, drank and went away again. It was, I suppose, the least eventful thing that I have ever watched with my whole attention. Not once did it look at us. I had not realised, until then, how accustomed I had become to being the person for whom it was all being done.
 
 But the oven is ready, and the strings are rising. The gazelle has seen her; the lioness has launched herself; there is dust, a swerve, an impossible turn. She gets away. We breathe out, reach for the potatoes, and feel obscurely that justice has been done. The camera does not linger on the other party, who can be glimpsed for a moment at the edge of the frame, sides heaving, looking back towards a patch of long grass in which, if this were her episode, we should by now have been introduced to the cubs.
-? What is the main argument of the text? | Wildlife films shape nature into human stories; this can help conservation but misleads us about animals and the state of nature. | film/films/documentary/documentaries/wildlife ; story/stories/drama/plot/emotion/feelings/human ; mislead/misleading/distort/distortion/false/conservation/protect/honest/reality
-? Does the writer condemn these films? Give evidence. | No: the writer admires the makers and accepts that emotion helps protection, but wants honesty. | no/not/admires/admiration/balanced/respects ; conservation/ivory/elephant/sympathy/mud/protect/watch/law
+? What is the main argument of the text? | Wildlife films shape nature into human stories; this can help conservation but misleads us about animals and the state of nature. | story/stories/drama/dramatic/plot/emotion/human/manipulate/manipulated/edited/editing/invented/music/characters ; mislead/misleading/distort/distortion/false/conservation/protect/protection/honest/reality/truth/real/artificial/ourselves
+? Does the writer condemn these films? Give evidence. | No: the writer admires the makers and accepts that emotion helps protection, but wants honesty. | no/not/doesn/admires/admire/admiration/balanced/respect/both ; conservation/ivory/elephant/sympathy/mud/protect/watch/law/honest/honesty
 Q tone 1 | What is the effect of mentioning the chicken in the oven?
 + It exposes a comic inconsistency in the viewers | Lloran por la gacela y cenan pollo.
 c It shows that the viewers are vegetarians | Tienen un pollo en el horno.
 o It gives the reader a useful cooking tip | Es una ironía.
-r It suggests that lions also eat chickens | No tiene relación.
+o It suggests that lions also eat chickens | No tiene relación.
 > people who have a chicken in the oven are begging a lion to leave her alone
 Q vocabulary 2 | "For which nature has supplied, without being consulted, the cast." This suggests that the animals...
 + have been made to play roles in our story | «Cast» es el reparto de actores.
@@ -553,10 +553,10 @@ o That car parks were common in the wilderness | Estaban fuera de plano.
 e That nature could never recover | No lo dice.
 > audiences who had been shown paradise every Sunday evening could be forgiven for concluding that there was plenty of it left
 Q inference 7 | What did the writer discover at the waterhole?
-+ Nature does not exist for the benefit of an audience | El jabalí ni los miró.
++ Nature does not exist for our entertainment | El facóquero ni los miró.
 c Real wildlife is more dramatic than any film | «The least eventful thing».
 o Guides in Botswana dislike foreign visitors | Solo le disgustaban los comentarios.
-r Warthogs are afraid of being watched | Los ignoró.
+c Warthogs are afraid of being watched | Los ignoró.
 > how accustomed I had become to being the person for whom it was all being done
 Q tone 8 | How does the final sentence affect the reader?
 + It turns our relief into something more uneasy | También hay cachorros esperando.
@@ -571,8 +571,8 @@ c Audiences lose interest as soon as they are told the truth about the environme
 r The makers of wildlife films care more about lions than about gazelles | Depende del episodio.
 > We are being shown our own reflection, with whiskers.
 T Some sounds in wildlife films are created in a studio. | Los pasos de la araña, por ejemplo.
-F Recent series still avoid showing any human presence. | Han empezado a mostrarla.
 N The writer has worked as a wildlife cameraman. | No se dice.
+F Recent series still avoid showing any human presence. | Han empezado a mostrarla.
 
 ## politeness-wars | With the Greatest Respect | Manners
 "With the greatest respect" is a phrase which, in British English, signifies that none is about to be shown. It belongs to a family of expressions that lead double lives. "I hear what you say" means that the matter is closed. "That's a brave proposal" is what one tells a colleague who has lost his mind, and "I'm sure it's my fault" is spoken only by those who are sure that it is not. Tables of such translations circulate on the internet for the guidance of bewildered foreigners, and are read, one suspects, chiefly by the natives, who find in them the gratifying news that they are subtle.
@@ -590,8 +590,8 @@ One might be tempted to conclude from this that manners are nothing but a velvet
 If there is a case for courtesy, then, it rests not on its being sincere but on its being a wager. When I hold a door for someone whom I have no reason to like, I am not claiming to esteem him. I am behaving as though he might turn out to be worth the trouble, and inviting him to entertain the same improbable hypothesis about me. Most of the time, neither of us will ever find out. It is a small fiction, jointly maintained, and I can think of larger ones that have done less good. But it holds only so long as both parties may put it down when something serious has to be said, and I have come to suspect that the mark of real manners is not knowing how to be polite. It is knowing when one has been polite for long enough.
 
 My Dutch friend came to supper last week. He ate everything, laid down his fork and considered the matter for a time. "It was not without interest," he said. I looked at him in something like horror. He had been practising.
-? What is the main argument of the text? | Politeness is a useful social fiction, but it can hide danger or protect power, so real manners include knowing when to stop. | polite/politeness/courtesy/manners ; useful/useful fiction/fiction/social/protect/harmless/value/wager ; danger/power/powerful/hide/limits/stop/enough/honest/direct
-? What examples show that politeness can be harmful? | Junior pilots or a surgeon's assistant who were too considerate, and calls for a "civil tone" by the powerful. | pilot/pilots/captain/air/surgeon/crew/officers/accident/accidents ; power/powerful/civil/tone/women/cleaner/rude/emergency/stop
+? What is the main argument of the text? | Politeness is a useful social fiction, but it can hide danger or protect power, so real manners include knowing when to stop. | useful/fiction/social/harmless/value/valuable/wager/kind/respect/necessary/important/good/positive ; danger/dangerous/power/powerful/hide/hiding/limit/stop/enough/honest/honesty/direct/urgent/serious/truth/emergency/drop
+? What examples show that politeness can be harmful? | Junior pilots or a surgeon's assistant who were too considerate, and calls for a "civil tone" by the powerful. | pilot/captain/air/aviation/surgeon/crew/officers/accident/plane/planes ; power/powerful/civil/tone/women/cleaner/rude/emergency/stop/indirect/unclear/warn/warning/danger
 Q inference 1 | According to the writer, why do the British enjoy the lists of translations?
 + The lists flatter their idea of themselves | Descubren que son sutiles.
 c The lists teach them phrases that they have never heard | Son suyas.
@@ -599,7 +599,7 @@ o The lists help them to make friends with foreigners | No se dice.
 r The lists show them how to be more direct | No es su función.
 > who find in them the gratifying news that they are subtle
 Q tone 2 | "I did tell him so, twice, and ... he thanked me." What is the joke?
-+ The criticism had been too indirect to be recognised | La tomó por un cumplido.
++ The criticism had been too indirect to be noticed | La tomó por un cumplido.
 c The friend had been grateful for an honest opinion | No la entendió.
 o The friend had forgotten the earlier conversations | No es por la memoria.
 r The writer had really enjoyed the cooking | Le parecía sosa.
@@ -611,25 +611,25 @@ o ability to hide emotions | No se refiere a eso.
 c willingness to accept criticism | Las críticas la amenazan.
 > the claim that each of us makes to be thought well of and not to be pushed about
 Q implication 4 | What does the evidence from aviation imply?
-+ Tact can be dangerous when a message must not be missed | El capitán no se enteró.
++ Tact can be dangerous when a message is urgent | El capitán no se enteró.
 c Junior officers had failed to notice what was wrong | Lo notaron y lo dijeron.
 e Politeness should be banned from every workplace | Solo en emergencias, por fases.
 o Captains prefer to work with rude colleagues | No se menciona.
 > in terms so considerate that the captain did not realise that anything had been said
 Q vocabulary 5 | "Politeness flows, as a rule, uphill." The writer means that...
-+ those with less power are expected to show more of it | Al poderoso se le perdona ser brusco.
++ it is expected mainly of those with less power | Al poderoso se le perdona ser brusco.
 r it demands a great deal of physical effort | Es una metáfora.
 c powerful people are generally the most courteous | Es lo contrario.
 o it becomes more common as people grow older | No se habla de edad.
 > The powerful may be curt, and it is put down to pressure of work
 Q implication 5 | What is suggested about the people "outside in the rain"?
-+ They had asked quietly before and had been ignored | «They had begun by knocking».
++ They had asked politely before, in vain | «They had begun by knocking».
 c They enjoy making a noise for its own sake | Empezaron llamando a la puerta.
 r They wanted to buy the house | «The house» es el poder.
 o They are treated kindly by those inside | Se los acusa de gritar.
 > it has frequently been discovered, once they had been let in, that they had begun by knocking
 Q inference 6 | What does the example of the internet show?
-+ Removing courtesy does not necessarily produce honesty | No ha florecido la verdad.
++ Removing courtesy does not guarantee honesty | No ha florecido la verdad.
 c People are kinder when they cannot be identified | Dicen cosas impublicables.
 o Lamp-posts should be made easier to see | Es una broma.
 e Everybody online is cruel at all times | «Those regions», no toda la red.
@@ -647,13 +647,13 @@ o He has refused to eat what was served | Comió todo.
 e He has destroyed the friendship for ever | Es una broma cariñosa.
 > He had been practising.
 Q synthesis 0 | Which statement best synthesises the argument?
-+ Courtesy is a valuable pretence, provided that it can be dropped when the truth is urgent | Apuesta útil con límites.
++ Courtesy is a valuable pretence that we must drop when the truth is urgent | Apuesta útil con límites.
 e Only those cultures that value frankness can be described as truly civilised | No lo sostiene.
 c Politeness is a weapon of the powerful and has no other purpose | Le reconoce valor.
 r Politeness consists in saying as many words as possible to a stranger | Es un ejemplo cómico.
 > It is knowing when one has been polite for long enough.
-T Airline staff are now taught when and how to be direct. | Por fases y con un guion.
 F The writer judges courtesy by whether it is sincere. | «Not on its being sincere».
+T Airline staff are now taught when and how to be direct. | Por fases y con un guion.
 N The Dutch friend is a professional cook. | No se dice.
 
 ## memory-of-water | The Village Under the Lake | Memory
@@ -672,8 +672,8 @@ It is a modest enough demand, and it is remarkable how seldom it is met. We are 
 I went to the last of my seven in the drought of 2022. The level had gone down by some thirty metres, and there it was: a stump of tower, a grid of low walls the colour of elephants, and a bridge, quite perfect, crossing a stream that had come back for the summer to look for it. Several hundred people had turned up to walk about. There was an ice-cream van. I saw a woman of perhaps thirty pacing out a rectangle of cracked mud with a photograph in her hand, turning it one way and then the other, until she had found what must have been the kitchen. Her little boy asked her whose house it was. She started to say one thing, and stopped. "Ours," she said.
 
 He put his ear to the ground, as children will. I asked him if he could hear anything. He listened for some time, with his eyes tight shut, and I have seldom been so anxious for an answer. "Bells," he said.
-? What is the main argument of the text? | The drowned villages live on in memory; what their descendants want is not return but recognition of the sacrifice. | village/villages/valley/drowned/reservoir/dam ; memory/remember/remembered/loss/lost ; recognition/recognise/acknowledged/noticed/sacrifice/sacrificed/justice
-? Is the writer simply against the reservoirs? Give evidence. | No: the cities needed water, typhoid declined and some villagers wanted electric light. | no/balanced/not simply/both/nuanced ; typhoid/water/needed/electric/light/children/feuds
+? What is the main argument of the text? | The drowned villages live on in memory; what their descendants want is not return but recognition of the sacrifice. | memory/memories/remember/loss/lost/nostalgia/idealise/forget/forgotten/legend/bells/past ; recognition/recognise/recognize/acknowledged/acknowledge/noticed/sacrifice/sacrificed/justice/suffered/necessary/needed/honour/named/price
+? Is the writer simply against the reservoirs? Give evidence. | No: the cities needed water, typhoid declined and some villagers wanted electric light. | no/not simply/balanced/both/nuanced/doesn ; typhoid/water/needed/electric/light/children/feuds/health/city/cities
 Q implication 1 | "What is being passed on is not information." What does the writer imply about the bells?
 + The story expresses an attachment, not a fact | Se cuenta como quien habla de un primo.
 c The story is a reliable account of what can be heard | «It is never true».
@@ -693,7 +693,7 @@ o It was required by the law on compensation | No se menciona.
 r It prevented the water from entering | No podía impedirlo.
 > there could hardly have been a building in less danger of burglary
 Q implication 3 | What is the point of the remark about the plaque?
-+ The benefits of the reservoirs go unremarked because they are invisible | Nadie homenajea a quienes no murieron.
++ Lives saved are invisible, so nobody commemorates them | Nadie homenajea a quienes no murieron.
 c The cities have been ungrateful to their engineers only | Habla de los niños salvados.
 o More monuments to disease should be built | No lo propone.
 e Reservoirs have never caused any harm at all | El texto entero lo discute.
@@ -711,7 +711,7 @@ r Retain its hold on people | Lo retiene con fuerza.
 r Be preserved in memory | Se conserva demasiado bien.
 > The place that one has merely left goes on changing, gets a roundabout and a new priest, and in time forgives one for having gone.
 Q inference 5 | What do the people at the August dinner want?
-+ An acknowledgement of who paid for the city's water | «That it should have been noticed».
++ An acknowledgement of what the water cost them | «That it should have been noticed».
 c The return of the valley to its former owners | Nadie lo pedía.
 r A larger sum of money as compensation | «Ledger» es figurado.
 o A new village built within sight of the dam | No se menciona.
@@ -729,7 +729,7 @@ c is a frank and accurate description | Se burla de él.
 o refers to the price of the feasibility study | No es el sentido.
 > the people in the valley are to be found, if they are to be found at all, under the heading of "social costs"
 Q tone 8 | What makes the ending moving?
-+ The legend passes to a new generation, and we want it to be true | El autor espera ansioso la respuesta.
++ The legend passes to a child, and we want to believe it | El autor espera ansioso la respuesta.
 c The child proves that the engineers left the bells behind | Es la leyenda, no un hecho.
 o The mother decides to live in the village again | No se dice.
 r The boy is mocking the stories told by his family | Escucha con los ojos cerrados.
@@ -740,14 +740,14 @@ e No benefit to a city can ever excuse the destruction of a village | Reconoce q
 c Those who mourn drowned villages are deceiving themselves about a place that hardly existed | Los toma en serio.
 r Droughts are welcome, since they allow families to recover their former homes | Solo dejan pasear entre ruinas.
 > What they wanted was that it should have been noticed
-T Some villagers were glad to leave the valley. | Pensaban en la luz eléctrica.
-F The August dinners are organised mainly by former residents. | Por gente nacida en los suburbios.
 N The reservoir in the last visit was later closed. | No se dice.
+F The August dinners are organised mainly by former residents. | Por gente nacida en los suburbios.
+T Some villagers were glad to leave the valley. | Pensaban en la luz eléctrica.
 
 ## museum-of-mistakes | On Being Wrong in Public | Ideas
 Being wrong feels like nothing at all. It is a point to which the writer Kathryn Schulz has drawn attention, and which, once it has been grasped, is apt to spoil one's afternoon. Discovering that one was wrong is another matter: that has a temperature and a colour, and generally a staircase on which one thinks of it again at three in the morning. But the condition itself, for as long as it lasts, is indistinguishable from being right. The man who is striding confidently in the wrong direction enjoys the walk every bit as much as his neighbour, and it may well be that he is setting the faster pace.
 
-One might have thought that a species thus handicapped would have equipped itself with some humility. What we have equipped ourselves with is a theory of other people. Those who disagree with us, we assume to begin with, have not been given the facts. When it turns out that they have, we suppose that they have been unable to follow them; and when they prove to be quite as intelligent as ourselves, there is nothing left but to regret that they should be wicked. Ignorant, stupid, evil: it is a descent that can be accomplished in the course of a single dinner, and at no stage does it occur to us that the staircase may have a door marked with our own name.
+One might have thought that a species thus handicapped would have equipped itself with some humility. What we have equipped ourselves with is a theory of other people. Those who disagree with us, we assume at first (the stages are Schulz's), have not been given the facts. When it turns out that they have, we suppose that they have been unable to follow them; and when they prove to be quite as intelligent as ourselves, there is nothing left but to regret that they should be wicked. Ignorant, stupid, evil: it is a descent that can be accomplished in the course of a single dinner, and at no stage does it occur to us that the staircase may have a door marked with our own name.
 
 The history of science is often offered as the shining exception, and in a sense it is one, though not in the sense that is popularly supposed. Scientists are not conspicuously fonder of being contradicted than are dentists or poets. Max Planck observed, with the weariness of one who had been through it, that a new truth does not triumph by converting its opponents but because the opponents eventually die. What is exceptional is not the people but the plumbing. An idea is published along with the means of demolishing it; ambitious strangers are rewarded for making the attempt; and an error, though it may sit undisturbed for thirty years, is at any rate sitting in a place where somebody may trip over it. The arrangement is slow, vain and quarrelsome. It has the solitary merit that it does not depend on anybody's being nice.
 
@@ -760,10 +760,10 @@ I should be sorry to be taken for one of those who go about recommending failure
 What I have in mind is less exhilarating. It is simply the habit of leaving a little daylight between what one thinks and what one is; of holding an opinion, as it were, by the handle. People who can do so are not, in my experience, any less firm than others. They argue as hotly as anyone, and they are infuriating at cards. But every so often, in the thick of it, one may see them stop, look slightly to one side, and say "Oh". It is the smallest word in the language of thought and the most expensive, and I have known dinner parties, marriages and at least one treaty that might have been saved by it.
 
 Some years ago I published, in a magazine since defunct, a severe review of a book on this very subject. I called it glib. It was put to me the other day by a student, who had gone to the trouble of looking it up, that the argument which I had there dismissed was the one that I had just spent forty minutes recommending to her class. I explained that the contexts were entirely different. She had not, I suggested, been given all the facts. It was not until I had reached the staircase that I heard what I had said.
-? What is the main argument of the text? | We cannot feel our own errors, so we blame others; we need systems and habits that make it safe to admit mistakes. | wrong/error/errors/mistake/mistakes ; admit/admitting/recognise/accept/feel/notice/aware ; systems/system/habit/science/pilots/aviation/humility/safe/blame
-? Does the writer celebrate failure? Give evidence. | No: praising failure is a privilege of those who recovered; for poor people one mistake can be a disaster. | no/not/critical/rejects ; privilege/rich/entrepreneurs/bankrupt/rent/medicine/afford/poor
+? What is the main argument of the text? | We cannot feel our own errors, so we blame others; we need systems and habits that make it safe to admit mistakes. | admit/admitting/recognise/recognize/accept/accepting/feel/notice/aware/realise/realize/blame/others/know ; system/habit/science/pilots/aviation/humility/humble/safe/institution/culture/learn/learning/correct/correcting/punish/punished/separate
+? Does the writer celebrate failure? Give evidence. | No: praising failure is a privilege of those who recovered; for poor people one mistake can be a disaster. | no/not/critical/rejects/doesn ; privilege/rich/entrepreneurs/bankrupt/rent/medicine/afford/poor
 Q inference 1 | What is unsettling about "being wrong feels like nothing at all"?
-+ Our sense of certainty tells us nothing about whether we are right | Se siente igual que acertar.
++ Feeling sure does not mean that we are right | Se siente igual que acertar.
 c We always suffer as soon as we make a mistake | Solo al descubrirlo.
 o We are unable to remember our own errors | Las recordamos a las tres de la mañana.
 r We walk more slowly when we have lost our way | Quizá incluso más rápido.
@@ -811,13 +811,13 @@ r use it as a weapon against other people | No es la imagen.
 o have no firm opinions of any kind | «Not any less firm than others».
 > leaving a little daylight between what one thinks and what one is
 Q reference 8 | "It was not until I had reached the staircase that I heard what I had said." What had the writer done?
-+ Repeated the very reaction described at the start of the essay | «Not been given all the facts».
++ Repeated the reaction that the essay had mocked | «Not been given all the facts».
 c Convinced the student that the contexts were different | Se da cuenta de su error.
 o Fallen on the stairs while talking to the student | No es literal.
 r Admitted to the class that the review was unfair | No lo admitió.
 > She had not, I suggested, been given all the facts.
 Q synthesis 0 | Which statement best synthesises the argument?
-+ Since we cannot feel our errors, we need customs and institutions that let them be found without ruin | Une psicología, ciencia y justicia.
++ We cannot feel our errors, so we need habits and systems that let them come to light | Une psicología, ciencia y justicia.
 e Everyone should fail as often as possible, because disaster is the best of teachers | Lo rechaza.
 c Intelligent people can rely on their confidence to tell them when they are right | Es lo que niega el inicio.
 r Politicians are more stubborn than scientists because they are less intelligent | Es cuestión de sistemas.

@@ -1,0 +1,338 @@
+## cafe | At the Café | Ordering food | dialogue | content/audio/ls/en/A1_0
+F: Good morning! What would you like?
+M: Good morning. A coffee with milk, please.
+F: Small or large?
+M: Large, please. And a cheese sandwich.
+F: Anything else?
+M: No, thank you. How much is it?
+F: That is six dollars and fifty cents.
+M: Here you are. Thank you!
+F: Thank you. Enjoy your breakfast!
+? What does the man buy? (Puedes responder en español.) | He buys a large coffee with milk and a cheese sandwich. | coffee/café ; sandwich/sándwich/bocadillo/sanduche/queso/cheese
+Q detail 4 | What does the man want?
++ A large coffee and a sandwich | Pide el café grande y un sándwich de queso.
+r A small coffee and a sandwich | Ella pregunta «small or large?», y él elige grande.
+o A large coffee and a cake | No pide ningún pastel.
+> Large, please. And a cheese sandwich.
+Q vocabulary 5 | "Anything else?" The woman asks if the man wants...
++ more things | «Anything else?» es «¿algo más?».
+r a bigger coffee | El tamaño ya lo preguntó antes.
+o a different table | Nadie habla de mesas.
+> Anything else?
+Q detail 7 | How much is it?
++ $6.50 | «Six dollars and fifty cents».
+r $6.15 | «Fifty» es 50; «fifteen» es 15.
+r $16.50 | Dice «six», no «sixteen».
+> That is six dollars and fifty cents.
+Q inference 8 | "Here you are." What does the man do?
++ He gives the money | Lo dice al pagar, después de oír el precio.
+r He takes the sandwich | «Here you are» se dice al dar algo, no al tomarlo.
+o He sits down | No se habla de sentarse.
+> Here you are. Thank you!
+Q inference 9 | When does he go to the café?
++ In the morning | Ella dice «good morning» y «breakfast».
+o In the afternoon | El desayuno es por la mañana.
+o At night | Nadie dice «good evening».
+> Enjoy your breakfast!
+
+## lucy-message | A Message from Lucy | Phone message | monologue | content/audio/ls2/en/a1-lucy-message
+F: Hi Tom, it's Lucy. I'm at the park with my dog. The weather is great today. It is sunny and warm. Do you want to come? We can have a picnic. I have sandwiches and juice. Please bring a ball. Call me back at five o'clock. Bye!
+? What is Lucy's idea for today? (Puedes responder en español.) | She wants to have a picnic in the park with Tom. | park/parque ; picnic/pícnic/eat/comer/sandwiches/food/comida
+Q detail 1 | Who is with Lucy now?
++ Her dog | Está en el parque con su perro.
+r Tom | Tom no está: ella le deja un mensaje.
+o Her sister | No habla de ninguna hermana.
+> I'm at the park with my dog.
+Q main_idea 1 | Why does Lucy call Tom?
++ To invite him | Le pregunta si quiere ir con ella.
+o To say sorry | No se disculpa por nada.
+r To ask about the weather | Ella le cuenta el tiempo; no lo pregunta.
+> Do you want to come?
+Q reference 1 | "Do you want to come?" Where does Lucy want Tom to go?
++ To the park | Es donde está ella ahora.
+o To her house | No habla de su casa.
+o To a restaurant | La comida es un pícnic.
+> I'm at the park with my dog.
+Q detail 1 | What does Tom need to bring?
++ A ball | «Please bring a ball».
+r Some juice | El jugo ya lo tiene Lucy.
+r Some sandwiches | Los sándwiches también los tiene ella.
+> Please bring a ball.
+Q detail 1 | What does Tom need to do at five o'clock?
++ Phone Lucy | «Call me back» es «llámame».
+r Start the picnic | A las cinco es la llamada, no el pícnic.
+o Go home | Lucy no habla de volver a casa.
+> Call me back at five o'clock.
+
+## train-announcement | Train Announcement | Travel | announcement | content/audio/ls/en/A1_2
+N: Attention, please. The train to Manchester leaves from platform four. It leaves at ten forty-five. This train stops in Leeds and York. Please do not leave your bags alone. The next train to Manchester is at eleven thirty. Thank you.
+? What information can you hear about the train? Write two things. (Puedes responder en español.) | It goes to Manchester from platform four at ten forty-five. | manchester ; four/4/cuatro/10:45/10.45/ten/diez/leeds/york
+Q main_idea 1 | Where can you hear this?
++ At a train station | Habla de un tren y de un andén.
+o At an airport | No se habla de aviones.
+r On a bus to Manchester | A Manchester va el tren, no un bus.
+> The train to Manchester leaves from platform four.
+Q detail 1 | What time does the first train leave?
++ 10:45 | «Ten forty-five».
+r 10:15 | «Forty-five» es 45, no 15.
+r 11:30 | Esa es la hora del tren siguiente.
+> It leaves at ten forty-five.
+Q detail 1 | Where does the train stop?
++ In two cities | Para en Leeds y en York.
+e Only in Manchester | Antes para en otras dos ciudades.
+r In four cities | «Four» es el número del andén.
+> This train stops in Leeds and York.
+Q vocabulary 1 | "Do not leave your bags alone." What do you need to do?
++ Stay with your bags | No hay que dejarlas solas.
+c Leave your bags at the station | Es justo lo que no hay que hacer.
+o Buy a new bag | Nadie habla de comprar.
+> Please do not leave your bags alone.
+Q inference 1 | It is eleven o'clock now. When can you go to Manchester?
++ At 11:30 | El de las 10:45 ya se fue; queda el siguiente.
+r At 10:45 | Esa hora ya pasó.
+e Tomorrow | Todavía hay otro tren hoy.
+> The next train to Manchester is at eleven thirty.
+
+## new-classmate | A New Classmate | Meeting people | dialogue | content/audio/ls/en/A1_3
+F: Hello! I'm Anna. Are you new here?
+M: Yes, I am. My name is Carlos. I'm from Spain.
+F: Nice to meet you, Carlos. How old are you?
+M: I'm fifteen. And you?
+F: I'm fifteen too! Do you like music?
+M: Yes, I love music. I play the guitar.
+F: Great! We have a music club on Fridays. Do you want to come?
+M: Yes, please! What time is it?
+F: At four o'clock, in room twelve.
+? What do you know about Carlos? Write two things. (Puedes responder en español.) | He is from Spain and he plays the guitar. | spain/españa/spanish/español ; guitar/guitarra/music/música/fifteen/15/quince/new/nuevo
+Q inference 2 | Who is Carlos?
++ A new student | Anna le pregunta si es nuevo y él dice que sí.
+c An old friend of Anna | Se conocen en este momento.
+r A music teacher | Toca la guitarra, pero tiene quince años.
+> Yes, I am. My name is Carlos.
+Q detail 5 | What is true about Anna and Carlos?
++ They are the same age | Los dos tienen quince años.
+r They are from the same country | Solo sabemos que Carlos es de España.
+c Anna is older than Carlos | Ella dice «I'm fifteen too».
+> I'm fifteen too!
+Q detail 6 | What does Carlos do?
++ He plays the guitar | «I play the guitar».
+o He sings in a club | El club es de la escuela, y no habla de cantar.
+r He teaches music | Le encanta la música, pero no da clases.
+> I play the guitar.
+Q reference 8 | Carlos asks, "What time is it?" What does he want to know?
++ When the club starts | Pregunta la hora del club, no la hora actual.
+r What time it is now | Anna responde con la hora del club.
+o When the school closes | Nadie habla del cierre.
+> Yes, please! What time is it?
+Q detail 9 | When is the music club?
++ On Friday at four | «On Fridays» y «at four o'clock».
+r On Friday at twelve | «Twelve» es el número de la sala.
+o On Monday at four | Anna dice «on Fridays».
+> At four o'clock, in room twelve.
+
+## weather | Today's Weather | Weather | monologue | content/audio/ls2/en/a1-weather
+F: Good evening. Here is the weather for tomorrow. In the north, it will be cold and cloudy. There will be rain in the afternoon. In the south, it will be warm and sunny. The temperature will be twenty-four degrees. On the west coast, it will be very windy. Remember your umbrella if you are in the north. Have a nice evening!
+? Where is the good weather tomorrow? Why is it good? (Puedes responder en español.) | In the south, because it will be warm and sunny. | south/sur ; warm/sunny/sun/sol/soleado/cálido/calor/twenty-four/24
+Q detail 1 | What day is the woman talking about?
++ Tomorrow | «Here is the weather for tomorrow».
+r Today | Habla hoy, pero del tiempo de mañana.
+o Saturday | No dice ningún día de la semana.
+> Here is the weather for tomorrow.
+Q detail 1 | Where will it be 24 degrees?
++ In the south | La temperatura va justo después del sur.
+r In the north | En el norte hará frío.
+r On the west coast | De la costa solo dice que hará viento.
+> In the south, it will be warm and sunny. The temperature will be twenty-four degrees.
+Q detail 1 | What will the weather be like on the west coast?
++ Windy | «Very windy».
+r Rainy | La lluvia es en el norte.
+r Sunny | El sol es en el sur.
+> On the west coast, it will be very windy.
+Q inference 1 | Who needs an umbrella?
++ People in the north | Allí va a llover por la tarde.
+c People in the south | En el sur hará sol.
+e Everyone | Solo lo dice para el norte.
+> Remember your umbrella if you are in the north.
+Q inference 1 | When do people hear this?
++ In the evening | Saluda con «good evening».
+r In the afternoon | La tarde es cuando lloverá mañana.
+o In the morning | No dice «good morning».
+> Have a nice evening!
+
+## blue-bag | The Blue Bag | Lost things | dialogue | guion F=bf_emma M=bm_daniel v=0.8
+F: Good morning. Can I help you?
+M: Yes, please. I can't find my bag. I think it's on the number nine bus.
+F: OK. What colour is it?
+M: It's red. No, sorry! My sister's bag is red. My bag is blue.
+F: And what's in it?
+M: My lunch, a book and my phone.
+F: Is your phone on?
+M: Yes, it is. Why?
+F: What's your number? I can call it now.
+M: It's oh seven seven, double four, six one two.
+F: Listen! Can you hear that?
+M: Yes! That's my phone!
+F: It's here, under my table!
+? How does the woman find the bag? (Puedes responder en español.) | She calls the man's phone and it rings under her table. | phone/call/number/teléfono/celular/móvil/llama/llamar/número ; table/hear/listen/ring/mesa/oye/escucha/suena/sonar/oír
+Q main_idea 2 | What is the man's problem?
++ He can't find his bag | Cree que la dejó en el autobús.
+r He can't find his sister | Solo habla de la bolsa de su hermana.
+r He can't find his bus | El autobús es donde cree que está la bolsa.
+> I can't find my bag.
+Q detail 4 | What colour is the man's bag?
++ Blue | Primero dice rojo, pero se corrige.
+r Red | Roja es la bolsa de su hermana.
+o Black | Nadie dice ese color.
+> My bag is blue.
+Q detail 6 | What is in the bag?
++ Food, a book and a phone | «Lunch» es la comida del mediodía.
+o A phone, a book and money | No habla de dinero.
+r A book and nine tickets | «Nine» es el número del autobús.
+> My lunch, a book and my phone.
+Q inference 9 | Why does the woman want the man's number?
++ To hear his phone | Si el teléfono suena, encuentran la bolsa.
+r To call him tomorrow | Quiere llamar ahora mismo.
+o To write it in her book | No dice que lo vaya a escribir.
+> I can call it now.
+Q detail 13 | Where is the bag?
++ Near the woman | Está debajo de su mesa.
+r On the bus | Eso creía él al principio.
+r With his sister | Su hermana tiene otra bolsa.
+> It's here, under my table!
+
+## dads-message | A Message from Dad | Family | monologue | guion M=bm_george v=0.78
+M: Hi Ben, it's Dad. I'm still at work, and I'm late today, sorry. I'm home at eight.
+M: Your dinner is in the kitchen. There's some chicken soup on the cooker. It's hot, so be careful.
+M: There's a big chocolate cake in the fridge, too. Please don't eat it! It's for your sister. It's her birthday tomorrow.
+M: Can you take the dog for a walk before dinner? Thank you.
+M: Oh, and Ben? There are eight pieces of cake. I know, because I counted them. See you later!
+? What does Dad want Ben to do? Write two things. (Puedes responder en español.) | He wants Ben to walk the dog and not to eat the cake. | dog/walk/perro/pasear ; cake/pastel/torta/tarta/soup/sopa/dinner/cena
+Q detail 1 | Where is Dad now?
++ At work | Dice que todavía está en el trabajo.
+c At home | Llega a casa a las ocho.
+r In the kitchen | En la cocina está la cena.
+> I'm still at work, and I'm late today, sorry.
+Q detail 2 | What is Ben's dinner?
++ Soup | Hay sopa de pollo en la cocina.
+r Cake | El pastel es para su hermana.
+o Pizza | Papá no habla de pizza.
+> There's some chicken soup on the cooker.
+Q reference 3 | "Please don't eat it!" What is "it"?
++ The cake | Acaba de hablar del pastel de chocolate.
+r The soup | La sopa sí es para Ben.
+o The fish | No se habla de pescado.
+> There's a big chocolate cake in the fridge, too. Please don't eat it!
+Q detail 4 | What does Ben need to do first?
++ Go out with the dog | El paseo es antes de la cena.
+r Have dinner | La cena va después del paseo.
+o Call his sister | Papá no le pide que la llame.
+> Can you take the dog for a walk before dinner?
+Q inference 5 | Why does Dad count the pieces of cake?
++ Because Ben likes cake | Cree que Ben puede comerse un trozo.
+r Because eight people are coming | Ocho son los trozos y la hora, no las personas.
+r Because Ben is eight tomorrow | El cumpleaños es de su hermana.
+> There are eight pieces of cake. I know, because I counted them.
+
+## pool-closing | The Pool Is Closing | Sport | announcement | guion N=bf_isabella v=0.76
+N: Good evening, everyone. The swimming pool closes in fifteen minutes. Please leave the water now.
+N: You can use the showers until nine o'clock. The café is closed this evening, but there is a drinks machine next to the door.
+N: Tomorrow is Sunday, so the pool opens at ten, not at eight. There are no children's classes tomorrow.
+N: And one more thing. We have a small green towel here, with yellow ducks on it. Is it yours? Please come and get it. It looks very sad. Good night!
+? What do the people at the pool need to do now? Why? (Puedes responder en español.) | They need to leave the water because the pool closes in fifteen minutes. | leave/water/go/salir/agua/irse ; close/closes/closing/fifteen/15/cierra/cerrar/quince
+Q detail 1 | When does the pool close?
++ In 15 minutes | «In fifteen minutes».
+r In 50 minutes | «Fifteen» es 15; «fifty» es 50.
+r At ten o'clock | A las diez abre mañana.
+> The swimming pool closes in fifteen minutes.
+Q detail 2 | You want a drink now. Where can you go?
++ To the machine | Está al lado de la puerta.
+c To the café | El café está cerrado esta noche.
+r To the showers | Las duchas son para lavarse.
+> The café is closed this evening, but there is a drinks machine next to the door.
+Q detail 3 | What is different on Sunday?
++ The pool opens later | Abre a las diez y no a las ocho.
+r The pool opens at eight | A las ocho abre otros días.
+c There are more classes for children | El domingo no hay clases de niños.
+> Tomorrow is Sunday, so the pool opens at ten, not at eight.
+Q reference 4 | "Is it yours?" What is "it"?
++ A towel | La toalla verde con patos amarillos.
+r A duck | Los patos son el dibujo de la toalla.
+o A bag | No se habla de ninguna bolsa.
+> We have a small green towel here, with yellow ducks on it. Is it yours?
+Q tone 4 | "It looks very sad." The woman is...
++ making a joke | Una toalla no puede estar triste.
+r crying | «Sad» habla de la toalla, y es una broma.
+o angry with the children | Habla con humor, no con enfado.
+> It looks very sad.
+
+## night-baker | The Baker's Day | Work | interview | guion M=bm_lewis F=bf_emma v=0.77
+M: Today I'm with Maria. She's a baker. Maria, what time do you start work?
+F: I start at three.
+M: In the afternoon?
+F: No! At three in the morning. People want hot bread at seven.
+M: Wow! So when do you go to bed?
+F: At seven in the evening. My children go to bed after me!
+M: And do you eat your bread for breakfast?
+F: No, I don't. I have eggs.
+M: Really? Why?
+F: I see bread all night! But on Sundays I don't work, and my husband makes bread for me.
+M: Is it good?
+F: Er, no. But please don't tell him!
+? What is different about Maria's day? (Puedes responder en español.) | She starts work at three in the morning and goes to bed at seven in the evening. | three/3/night/tres/noche/madrugada/work/trabaja ; bed/sleep/seven/7/dormir/duerme/acuesta/siete/cama
+Q detail 4 | When does Maria start work?
++ At night | Empieza a las tres de la madrugada.
+c In the afternoon | Él lo pregunta y ella dice que no.
+r At seven in the morning | A las siete la gente quiere el pan.
+> At three in the morning.
+Q detail 6 | Who goes to bed first?
++ Maria | Los niños se acuestan después de ella.
+c Her children | Ella dice que ellos van después.
+o Her husband | No se dice a qué hora se acuesta.
+> My children go to bed after me!
+Q detail 8 | What does Maria have for breakfast?
++ Eggs | «I have eggs».
+r Bread | Ve pan toda la noche y no lo desayuna.
+o Fruit | Nadie habla de fruta.
+> No, I don't. I have eggs.
+Q detail 10 | What happens on Sundays?
++ Her husband makes bread | Ella descansa y el pan lo hace él.
+c Maria works all day | Los domingos no trabaja.
+r Maria makes bread for her husband | Es al revés.
+> But on Sundays I don't work, and my husband makes bread for me.
+Q inference 12 | What does Maria think about her husband's bread?
++ It isn't very good | Lo admite, pero no quiere que él lo sepa.
+c It is better than her bread | Dice que no es bueno.
+r It is always too hot | El pan caliente es el que quiere la gente.
+> Er, no. But please don't tell him!
+
+## clever-dog | My Clever Dog | Animals | monologue | guion F=bf_lily v=0.76
+F: I have a small brown dog. His name is Biscuit, and he's very clever. He can open doors!
+F: Every morning he opens my bedroom door at six o'clock. Then he sits on my bed and looks at me. He does it on Saturdays, too!
+F: He can also open the fridge. He loves cheese. So now there is a chair in front of the fridge.
+F: My friends say, "Your dog is amazing!" And yes, he is. But there's one small problem. Biscuit can open doors, but he can't close them. And it's very cold in my house!
+? What can Biscuit do? What is the problem? (Puedes responder en español.) | He can open doors, but he can't close them, so the house is cold. | open/abrir/abre ; close/cold/cerrar/cierra/frío
+Q main_idea 0 | What is this story about?
++ A dog that opens doors | Es lo que lo hace especial.
+r A dog that has a small house | «Small» es el perro, no la casa.
+o A dog that is lost | El perro está en casa.
+> He can open doors!
+Q detail 2 | What happens at six o'clock?
++ The dog comes into the bedroom | Abre la puerta y se sienta en la cama.
+r The dog eats cheese | El queso está en otra parte de la historia.
+o The dog goes to the park | No se habla del parque.
+> Every morning he opens my bedroom door at six o'clock.
+Q inference 3 | Why is there a chair in front of the fridge?
++ Because the dog takes the cheese | Con la silla ya no puede abrir la nevera.
+r Because the dog sleeps there | El perro se sienta en la cama; la silla cierra la nevera.
+o Because the kitchen is small | Nadie habla del tamaño de la cocina.
+> So now there is a chair in front of the fridge.
+Q detail 4 | What can't Biscuit do?
++ Close doors | Las abre, pero no las cierra.
+c Open doors | Eso lo hace muy bien.
+r Sit on a bed | Se sienta en la cama cada mañana.
+> Biscuit can open doors, but he can't close them.
+Q inference 4 | Why is the house cold?
++ The doors are open | El perro las abre y no las cierra.
+r The fridge is open | Ahora la silla lo impide.
+o There are no windows | Nadie habla de ventanas.
+> And it's very cold in my house!

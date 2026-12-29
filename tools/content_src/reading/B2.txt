@@ -14,28 +14,28 @@ There has been some opposition, too. Drivers complain that the new lights hold t
 Other councils have been in touch, and most of them want to know about the yellow passage, which photographs well. Hart would rather they borrowed the stopwatches. The passage solved a problem in Selby Haven, she points out, and it would be useless in a town that had a different one. She keeps a box of them in her office, and she lends them out on one condition: whoever takes them must go out and use one personally, in the rain, with a pushchair or a heavy bag.
 
 So far eleven councils have asked for the box. Four have sent it back unopened.
-? What is the main idea of the text? | By timing pedestrians, a town discovered that badly planned streets, not prices, were driving people away, and it fixed them cheaply. | time/timing/stopwatch/stopwatches/measure ; pedestrian/pedestrians/walk/walking/foot ; cheap/small/simple/changes/benches/lights
-? What is the writer's attitude to other councils? Give evidence. | Slightly critical: they like the photogenic passage, and four returned the box unopened. | critical/ironic/sceptical/doubt/negative ; unopened/passage/photograph/photographs/box/four
+? What is the main idea of the text? | By timing pedestrians, a town discovered that badly planned streets, not prices, were driving people away, and it fixed them cheaply. | pedestrian/walk/walking/walker/foot/stopwatch/stopwatches/timing/timed/measure/measuring/observe/observing/everyday ; cheap/small/simple/modest/easy/car/cars/driver/traffic/improve/improving/fix/fixed/solve/solution/bench/benches/lights
+? What is the writer's attitude to other councils? Give evidence. | Slightly critical: they like the photogenic passage, and four returned the box unopened. | critical/ironic/sceptical/skeptical/doubt/negative/disappointed/unconvinced/unimpressed/superficial/mocking ; unopened/passage/photo/photograph/box/four/stopwatches/copy
 Q inference 1 | What does the first paragraph suggest about the results?
-+ They embarrassed those in charge | Fueron más incómodos de lo esperado.
++ They were uncomfortable reading for the town's leaders | Fueron más incómodos de lo esperado.
 c They confirmed what the councillors had always suspected | Mostraron algo distinto.
 o They were kept secret from residents until the election | Se colgaron en la biblioteca.
 e They proved that nothing could be done for the town | Se hicieron cambios enseguida.
 > more awkward than anybody had bargained for
 Q detail 2 | What had really discouraged people from using the centre?
-+ Streets designed around drivers | Los semáforos y el estacionamiento favorecían a los coches.
++ Streets designed for drivers rather than walkers | Los semáforos y el estacionamiento favorecían a los coches.
 c Prices that were higher than those of online shops | Eso se suponía, pero no era la causa.
 o A lack of shops selling everyday goods | No se menciona.
 r The nineteen crossings between the port and the library | Diecinueve son minutos, no cruces.
 > waiting at crossings whose lights favoured cars
 Q inference 4 | "That, according to Hart, is rather the point." What is her view?
-+ Modest changes are more likely to happen | Un banco se coloca antes de comer.
++ Modest changes are far more likely to become reality | Un banco se coloca antes de comer.
 o Architecture prizes are usually given to the wrong people | No opina sobre eso.
 c The town should have commissioned a more ambitious scheme | Desconfía de los grandes planes.
 e Small towns must never spend money on new buildings | No llega a afirmarlo.
 > Grand schemes tend to be announced and then quietly dropped
 Q tone 5 | How does the writer present the evidence of success?
-+ Cautiously, pointing out its limits | Son ocho meses, y uno tuvo un festival.
++ Cautiously, pointing out the limits of the figures | Son ocho meses, y uno tuvo un festival.
 e Enthusiastically, as proof that the plan works everywhere | Señala varias dudas.
 c Dismissively, as a mistake made by the council | Reconoce mejoras.
 o Angrily, on behalf of the local shopkeepers | No hay enfado.
@@ -53,7 +53,7 @@ c abandoned | Reunió casi mil firmas.
 o rewritten | No se dice.
 > A petition was got up against the changes
 Q inference 7 | Why would Hart rather lend stopwatches than discuss the passage?
-+ Each town must discover its own problem | El pasaje no serviría en otro lugar.
++ Each town must first find out what its own problem is | El pasaje no serviría en otro lugar.
 o The passage has become too crowded with photographers | No se dice.
 c The passage has been a failure in Selby Haven | Allí funcionó.
 r The councils have asked to borrow only the stopwatches | Preguntan sobre todo por el pasaje.
@@ -64,9 +64,9 @@ e Towns can only survive if cars are banned from their centres | Los coches sigu
 c Volunteers wasted a fortnight collecting figures that nobody used | Las cifras cambiaron las calles.
 r Other councils have successfully copied what Selby Haven did | Cuatro ni abrieron la caja.
 > It had never occurred to anyone to measure pedestrians.
-T Drivers now need more time to cross the centre. | Noventa segundos más de media.
 F The passage behind the bank had always been open. | Se cerró tras un robo en 1998.
 N The car park will be demolished next year. | El texto solo dice que está casi vacío.
+T Drivers now need more time to cross the centre. | Noventa segundos más de media.
 
 ## sleeper-train | The Slow Return of the Night Train | Travel
 At 21.47 on a wet Tuesday, a small crowd gathers on platform eleven to look at a train. Several of them are not even travelling. The last sleeper service from this station was withdrawn in 2009, when it was losing money on every passenger, and hardly anybody turned up to see it off. Its replacement has been sold out since it was announced.
@@ -84,8 +84,8 @@ Supporters reply that flying is hardly a fair comparison, because in most of Eur
 In the meantime, demand has run ahead of supply. The operator could fill twice as many beds if it had them, and there is already a black market in tickets for the summer. The danger, one manager told me, is not that the trend will fade. It is that people will come once, sleep badly in a forty-year-old carriage and go back to flying.
 
 We pulled in twenty-six minutes late. The cellist had slept with one arm round her instrument. On the platform the salesman straightened his tie, looked at his watch and announced that he had never been so late and so well rested. Then he asked me, rather quietly, whether I knew how to book the bunk by the window.
-? What is the main idea of the text? | Night trains are popular again for many different reasons, but they are still uncomfortable and financially uncertain. | night train/night trains/sleeper/train/trains ; popular/return/demand/back/again ; money/economics/uncertain/expensive/problems/uncomfortable
-? What is the writer's opinion of travelling this way? Give evidence. | Positive in spite of its faults: small, late and noisy, but the writer would do it again tomorrow. | positive/likes/enjoyed/good/favourable ; again/tomorrow/mountains/coffee/faults/uncomfortable
+? What is the main idea of the text? | Night trains are popular again for many different reasons, but they are still uncomfortable and financially uncertain. | popular/return/returning/back/demand/revival/comeback/customers/passengers/fashion/fashionable ; money/economic/economics/uncertain/expensive/cost/profit/profitable/problem/uncomfortable/risk/difficult/difficulties/future/secure/unstable
+? What is the writer's opinion of travelling this way? Give evidence. | Positive in spite of its faults: small, late and noisy, but the writer would do it again tomorrow. | positive/like/enjoy/enjoyed/good/favourable/love/pleasant/recommend/worth/happy ; again/tomorrow/mountains/coffee/faults/uncomfortable/small/late/shower/snored/noisy
 Q inference 1 | What is the writer suggesting about 2009?
 + Few people cared when the service ended | Casi nadie fue a despedirlo.
 c Crowds protested when the service was withdrawn | Hardly anybody turned up.
@@ -93,7 +93,7 @@ o The station was closed for safety reasons | No se dice.
 r The new train had already been planned by then | El reemplazo es reciente.
 > hardly anybody turned up to see it off
 Q tone 2 | What is the effect of the comment about hotels "staying still"?
-+ It makes a dry joke about old carriages | Ironía suave sobre su nuevo uso.
++ It makes a dry joke about what became of the carriages | Ironía suave sobre su nuevo uso.
 e It argues that all trains should be turned into hotels | No propone nada.
 o It complains about the price of modern hotels | No habla de precios.
 c It praises the comfort of the old night trains | Se burla un poco de ellos.
@@ -117,13 +117,13 @@ r They carry three times as many people as other trains | Llevan un tercio.
 o They need more drivers than daytime services do | No se menciona.
 > a service that crosses four borders has to pay four times
 Q inference 6 | What does the writer think about a tax on aviation fuel?
-+ It is unlikely to be introduced soon | Sería muy impopular.
++ It is unlikely to be introduced in the near future | Sería muy impopular.
 e It would certainly destroy the airlines | No dice eso.
 c It would make no difference to the figures | «That may well be true».
 r It has already been introduced in most of Europe | No se cobra en la mayor parte.
 > given how unpopular a tax on holidays would be
 Q reference 7 | "The danger ... is not that the trend will fade." What does the manager fear instead?
-+ Disappointed customers who don't return | Vendrán una vez y dormirán mal.
++ Disappointed customers who never book a second trip | Vendrán una vez y dormirán mal.
 r Illegal sellers who offer tickets at high prices | Se mencionan, pero no son su temor.
 o Competition from other railway companies | No se dice.
 c A sudden fall in the number of people who want beds | La demanda supera a la oferta.
@@ -134,9 +134,9 @@ e Night trains will soon replace flights all over Europe | El texto es prudente.
 c Night trains have returned because they are now comfortable | Siguen siendo incómodos.
 r Night trains survive only because of the salesmen who use them | Los viajeros son variados.
 > The economics remain shaky.
+N The cellist was on her way to a concert. | Solo se dice que viaja con su instrumento.
 T Some old sleeping cars were given a new use. | Acabaron como hoteles.
 F The writer's train arrived on time. | Llegó veintiséis minutos tarde.
-N The cellist was on her way to a concert. | Solo se dice que viaja con su instrumento.
 
 ## apology-industry | We Are Sorry If You Were Offended | Communication
 Last year a well-known bakery chain apologised for a sandwich. The bread had been cut the wrong way, a customer had put up a photograph, and by the evening the company had expressed its "deep regret". Within hours, people were making fun of the apology rather than the sandwich. The company then apologised for the apology.
@@ -152,8 +152,8 @@ The words matter, then, but the order may matter even more. In everyday life, ps
 None of this means that every complaint deserves an apology. There is a case for saying less. When a company grovels over a badly cut sandwich, it has no stronger words left for the day when it does something serious. Overuse wears the word out, in much the same way that shouting all the time makes it impossible to raise your voice. Some of the statements I looked at for this article would have been more convincing if they had simply said: "That was silly. We've fixed it."
 
 I put this theory to a woman who had spent eleven years answering letters for a railway company. She had written, by her own estimate, some forty thousand apologies. Which of them had worked? She did not have to think for long. A man had written to say that because of a late train he had missed the last hour of his sister's life. There was a standard letter for delays, and she had not been able to bring herself to use it. She had written two lines by hand, and she had got into trouble for it, because they contained no reference number. He had written back to thank her. She would not tell me what the two lines had said. "It wouldn't be his any more," she explained.
-? What is the main idea of the text? | Public apologies have become empty formulas; good ones take responsibility, are honest and are used only when needed. | apology/apologies/sorry ; empty/false/insincere/formula/trick/tricks/pattern ; responsibility/honest/honesty/truth/sincere/real
-? What does the story of the railway letter show? Give evidence. | A personal, sincere apology works better than a standard one: he wrote back to thank her. | personal/sincere/human/honest/handwritten/hand ; standard/thank/thanked/lines/reference
+? What is the main idea of the text? | Public apologies have become empty formulas; good ones take responsibility, are honest and are used only when needed. | empty/false/insincere/fake/formula/trick/pattern/excuse/meaningless/advertisement/overused/overuse/often/bad/badly ; responsibility/honest/honesty/truth/sincere/real/genuine/specific/personal/explain/explaining/direct/simple
+? What does the story of the railway letter show? Give evidence. | A personal, sincere apology works better than a standard one: he wrote back to thank her. | personal/sincere/human/honest/handwritten/hand/genuine/real/feeling/feelings/own words ; standard/thank/thanked/lines/reference/formula/template/number/trouble
 Q inference 1 | Why does the writer begin with the sandwich?
 + It shows how ridiculous public apologies can become | La empresa acabó disculpándose por la disculpa.
 o It shows that bakeries have the most difficult customers | No se compara con otros.
@@ -161,13 +161,13 @@ c It is an example of an apology that satisfied everybody | Se burlaron de ella.
 e It proves that companies should never apologise | El texto no llega a eso.
 > The company then apologised for the apology.
 Q inference 3 | What is wrong with "I am sorry if anyone was hurt"?
-+ It casts doubt on the harm | Insinúa que quizá nadie sufrió.
++ It casts doubt on whether there was any harm at all | Insinúa que quizá nadie sufrió.
 c It accepts too much responsibility for what happened | Hace lo contrario.
 r It hides the name of the company by using the passive | Eso es «Mistakes were made».
 o It is grammatically incorrect in formal English | No es un problema gramatical.
 > It suggests that perhaps nobody was
 Q detail 4 | Why had many patients taken hospitals to court?
-+ They wanted to know what had happened | No podían averiguar la verdad de otro modo.
++ They wanted an explanation of what had happened | No podían averiguar la verdad de otro modo.
 o They needed money to pay for further treatment | No se menciona.
 r Their lawyers had advised them not to accept an apology | Los abogados aconsejaban a los médicos.
 c The hospitals had admitted their mistakes too openly | Al admitirlos bajaron las demandas.
@@ -185,13 +185,13 @@ c grows more powerful each time | Es lo contrario.
 o is hard to pronounce | No tiene relación.
 > Overuse wears the word out
 Q tone 6 | What does the writer think of the sentence "That was silly. We've fixed it"?
-+ It is refreshingly direct | Habría convencido más.
++ It is refreshingly direct and free of excuses | Habría convencido más.
 c It is too informal to be acceptable | La recomienda.
 o It was the best apology made by the railway | No viene del ferrocarril.
 e It would be suitable for every possible mistake | Vale para faltas pequeñas.
 > would have been more convincing if they had simply said
 Q inference 7 | Why did the woman refuse to say what she had written?
-+ The message belonged to the man alone | «It wouldn't be his any more».
++ The message now belonged to the man who received it | «It wouldn't be his any more».
 c She was ashamed of having broken the rules | No muestra vergüenza.
 o She had forgotten the exact words after so many years | No es la razón que da.
 r The company had forbidden her to speak to journalists | Solo la regañó por el número.
@@ -203,8 +203,8 @@ c Companies have become better at apologising through practice | El patrón sigu
 r Lawyers write better apologies than ordinary people do | Aconsejaban callar.
 > There is a case for saying less.
 T The railway worker was criticised for her handwritten letter. | «She had got into trouble for it».
-F All the hospitals that apologised faced more claims. | En varios casos bajaron.
 N The bakery lost customers after its apology. | Solo se dice que se burlaron.
+F All the hospitals that apologised faced more claims. | En varios casos bajaron.
 
 ## bee-thieves | The Case of the Missing Bees | Crime
 Some thieves take cars, and others take phones. The ones who visited Harriet Doyle's farm in Lincolnshire on the night of the third of March took about two million bees. They came with a lorry, they knew which hives were the strongest, and they were gone within the hour. What upset her most, she says, was that they had closed the gate behind them.
@@ -220,13 +220,13 @@ Not everybody accepts that the problem is as large as the newspapers make out. T
 There is a wider question behind all this, and it is one that the industry does not always care to discuss. If so much of our food depends on boxes of insects being driven round the country at night, something has gone wrong with the countryside itself. Fields that were once edged with flowers are now cultivated right up to the road. Bring back the flowers, some ecologists argue, and the wild insects would do much of the work free of charge. Farmers answer that they would be only too glad to, provided that somebody made up for the land they lost.
 
 Doyle has got some of her bees back. They were found two hundred miles away, at the edge of an orchard, by a farmer who had paid for them in good faith and was mortified. He insisted on driving them home himself. She asked him, naturally, who had rented them to him. He gave her the name. She has passed it on to the police, and she will not repeat it to me, but she did say that he used to bring the lemon cake.
-? What is the main idea of the text? | Bee theft has become a profitable crime because farmers need hives, and the thieves are probably beekeepers themselves. | bee/bees/hive/hives ; theft/steal/stolen/thieves/crime ; farmers/pollen/price/valuable/beekeeper/beekeepers/money
-? What larger problem does the writer see? Give evidence. | The countryside has lost its wild insects and flowers, so farming depends on transported hives. | wild/insects/nature/countryside/flowers ; depend/depends/lost/decline/declined/fields/food
+? What is the main idea of the text? | Bee theft has become a profitable crime because farmers need hives, and the thieves are probably beekeepers themselves. | theft/steal/stealing/stolen/stole/thief/thieves/crime/rob/robbed ; farmer/pollen/pollinate/pollination/price/value/valuable/money/profitable/demand/business/beekeeper/insects/countryside/nature
+? What larger problem does the writer see? Give evidence. | The countryside has lost its wild insects and flowers, so farming depends on transported hives. | wild/insects/nature/countryside/flowers/environment ; depend/lost/loss/decline/declining/disappear/disappeared/fields/food/fewer/gone wrong
 Q inference 1 | What does the closed gate suggest about the thieves?
-+ They understood life on a farm | Quien trabaja en el campo cierra la puerta.
++ They were familiar with the way a farm is run | Quien trabaja en el campo cierra la puerta.
 c They left in a panic when Doyle woke up | Actuaron con calma.
 o They planned to return a few days later | No se dice.
-e They felt terribly guilty about what they had done | No hay ninguna señal de culpa.
+o They felt terribly guilty about what they had done | No hay ninguna señal de culpa.
 > they had closed the gate behind them
 Q detail 2 | Why has the value of hives increased?
 + There are fewer wild insects to do the job | Al bajar los silvestres, se alquilan colmenas.
@@ -270,8 +270,8 @@ e Beekeepers can no longer trust anyone in the world | Exagera la desconfianza.
 c Newspapers have invented a crime that doesn't exist | Hay casos reales.
 r Farmers steal bees because they can't afford to rent them | El agricultor pagó.
 > If so much of our food depends on boxes of insects being driven round the country at night, something has gone wrong with the countryside itself.
-T The orchard farmer didn't know that the hives were stolen. | Pagó de buena fe.
 F There are precise national figures on bee theft. | No hay cifras fiables.
+T The orchard farmer didn't know that the hives were stolen. | Pagó de buena fe.
 N The thief has already been arrested. | Solo se sabe que la policía tiene el nombre.
 
 ## second-hand-cook | The Restaurant with No Menu | Food
@@ -290,16 +290,16 @@ Does it make any real difference? Petrie's kitchen rescues about nine tonnes of 
 Meanwhile there is a waiting list of seven weeks, and he has been approached by investors who would like to open Leftovers in Glasgow, Leeds and London. He has turned them down so far. The problem, as he sees it, is arithmetic. One restaurant can live on what a city happens to throw away, while a chain would need a steady supply. Sooner or later somebody would be growing carrots with two legs on purpose.
 
 As I was leaving, he asked whether I had enjoyed the stew. I hesitated, and he laughed. It had been going to be a pie, he said, until somebody dropped it. Then he offered me the rest in a box.
-? What is the main idea of the text? | A chef runs a restaurant with food that would be thrown away; it is popular but its effect is limited, and he knows it. | restaurant/chef/food ; waste/wasted/thrown/leftover/leftovers/rejected ; limited/small/popular/difference/problem/success
-? Why has Petrie refused the investors? Give evidence. | A chain would need a steady supply and might end up creating waste on purpose. | supply/chain/steady/regular ; purpose/waste/carrots/growing/create
+? What is the main idea of the text? | A chef runs a restaurant with food that would be thrown away; it is popular but its effect is limited, and he knows it. | waste/wasted/thrown/leftover/rejected/unwanted/surplus/throw/unsold/nobody wants/not want ; limited/limit/small/popular/success/successful/difference/problem/solve/solution/alone/enough
+? Why has Petrie refused the investors? Give evidence. | A chain would need a steady supply and might end up creating waste on purpose. | supply/chain/steady/regular/constant/enough ; purpose/waste/carrots/growing/grow/create/creating/produce/producing/deliberately
 Q inference 2 | Why does the writer say that "a potato" drove Petrie out?
 + It stood for all the food he was made to waste | El cubo perfecto dejaba el resto en la basura.
-o He was dismissed for cutting it badly | Fue él quien renunció.
-r He had discovered a new recipe for it | No se dice.
+c He was dismissed for cutting it badly | Fue él quien renunció.
+o He had discovered a new recipe for it | No se dice.
 e He could never eat potatoes again | No se afirma.
 > "It was better food than I had at home," he says.
 Q detail 4 | What happened when Petrie stopped the talks?
-+ The restaurant became more popular | Las reservas se dispararon.
++ The restaurant became much more popular | Las reservas se dispararon.
 c Guests began to eat faster than before | Comían rápido cuando había charlas.
 o Guests asked for the talks to be brought back | No se menciona.
 r Suppliers lost interest in helping him | Es otro tema.
@@ -340,9 +340,9 @@ e Restaurants are the main cause of food waste in Britain | La mayor parte se ti
 c Food that has been rejected can never be enjoyable | Un plato fue de lo mejor del año.
 r A chef has become rich by opening restaurants in four cities | Solo tiene uno.
 > Set against the millions that are thrown away in Britain over the same period, this is barely a crumb
-T Guests are not told in advance what they will eat. | Se enteran cuando llega el plato.
-F Petrie planned the restaurant carefully before he resigned. | Se fue sin ningún plan.
 N The restaurant is open seven days a week. | No se dice qué días abre.
+F Petrie planned the restaurant carefully before he resigned. | Se fue sin ningún plan.
+T Guests are not told in advance what they will eat. | Se enteran cuando llega el plato.
 
 ## lost-voices | The Woman Who Records Accents | Languages
 Nerys Vaughan carries a microphone, a folding chair and a tin of ginger biscuits. The biscuits, she explains, are the most important piece of equipment. "Put a microphone in front of someone and they start talking like the news," she says. "Give them something that makes crumbs and they forget."
@@ -358,10 +358,10 @@ She has been trying to make up for it ever since. Her collection is open to ever
 Some academics are uneasy about her methods. A proper sample, they point out, would be balanced by age, sex and income, whereas hers has been put together by following buses, rumours and invitations to tea. She cheerfully admits that there are far too many farmers. Nor does she always know what to do about the things people say when they have forgotten the microphone. If a speaker lets out a family secret, she wipes it, however wonderful the vowels may be. She regrets three of these cases, and she will not say why.
 
 I had been with her for most of an afternoon when I realised that the red light on the machine was on. It had been on, she confessed, since the first biscuit. She asked if I minded. I said that I had no accent to speak of, and that I would be of no use to her. She smiled in the way that a doctor smiles at a patient who feels perfectly well, and wrote something down.
-? What is the main idea of the text? | Vaughan records British accents, and her work shows that some disappear while new ones appear, and that accents affect how we judge people. | accent/accents/voices/speak/speech ; disappear/dying/lost/new/change/changing ; judge/judged/record/recording/recordings/identity
-? How does Vaughan feel about having changed her own accent? Give evidence. | She regrets it: her father did not recognise her, and she has been trying to make up for it. | regret/regrets/sorry/guilty/sad/ashamed ; father/make up/lady/recognise/professor
+? What is the main idea of the text? | Vaughan records British accents, and her work shows that some disappear while new ones appear, and that accents affect how we judge people. | disappear/disappearing/dying/lost/new/change/changing/appear/evolve/evolving/alive/living/vanish ; judge/judging/prejudice/identity/record/recording/collect/collecting/collection/preserve/culture/history
+? How does Vaughan feel about having changed her own accent? Give evidence. | She regrets it: her father did not recognise her, and she has been trying to make up for it. | regret/sorry/guilt/guilty/sad/ashamed/unhappy/bad/wrong/mistake ; father/make up/making up/lady/recognise/recognize/professor/compensate/identity
 Q inference 1 | What are the biscuits really for?
-+ Making speakers relax | Así olvidan el micrófono.
++ Making the speakers feel at ease | Así olvidan el micrófono.
 r Paying people for their time | No es un pago.
 o Testing how people pronounce certain foods | No se menciona.
 c Helping people to speak more clearly | Quiere que hablen con naturalidad.
@@ -379,7 +379,7 @@ r They are spoken only by the oldest inhabitants | Eso ocurre con algunos rurale
 o They are harder to record than those of the countryside | No se dice.
 > Children in Liverpool sound more, not less, distinctive than their grandparents.
 Q inference 4 | What does the survey evidence suggest about listeners?
-+ They are biased without realising it | Se escandalizarían de que los llamaran prejuiciosos.
++ They are prejudiced but do not realise that they are | Se escandalizarían de que los llamaran prejuiciosos.
 c They judge speakers only after a long conversation | Lo hacen en segundos.
 e They always prefer accents that are similar to their own | No se afirma.
 o They have been trained to recognise regional speech | No se menciona.
@@ -426,8 +426,8 @@ Rowe is the first to say so. She was furious when a senior official visited, lis
 There are now choirs in twenty-three stations, and once a year they meet. I went along to the most recent of these gatherings, in a sports hall in Swindon, expecting to be moved. For the first hour I was mainly deafened. Three hundred people who spend their working lives staying calm were not calm at all. They missed entrances, they laughed, and a whole row of tenors had to leave in the middle of a verse when their pagers went off. Nobody turned round. The rest of the hall simply sang their line for them until they had gone, and it struck me that they had probably had a good deal of practice at that.
 
 Staff are still leaving, and nobody at Bay Two pretends otherwise. But of the original five, four are still there. The fifth moved away to be near her grandchildren. She rings up on Wednesdays, and somebody puts the phone on a chair.
-? What is the main idea of the text? | A choir helps ambulance staff cope with stress by being together, but it cannot replace better working conditions. | choir/sing/singing ; stress/ambulance/staff/paramedics/exhaustion/together/support ; not a solution/conditions/pay/shifts/replace/limits
-? What does Rowe think of the official's comment? Give evidence. | She was angry, because it used the choir as a cheap answer instead of improving conditions. | angry/furious/annoyed/disagree/critical ; shifts/solution/cheap/low-cost/conditions/high notes
+? What is the main idea of the text? | A choir helps ambulance staff cope with stress by being together, but it cannot replace better working conditions. | stress/together/support/company/cope/coping/relax/calm/exhaustion/help/better ; solution/conditions/pay/shifts/replace/limit/enough/solve/instead/substitute/excuse/cure
+? What does Rowe think of the official's comment? Give evidence. | She was angry, because it used the choir as a cheap answer instead of improving conditions. | angry/anger/furious/annoyed/disagree/critical/upset/hate/wrong/offended/against ; shifts/solution/cheap/cost/conditions/high notes/staff/excuse
 Q tone 2 | "Management did what managements do." What is the writer's attitude?
 + Ironic about a predictable response | Un folleto y un bol de fruta.
 c Impressed by how quickly managers acted | Es una burla suave.
@@ -435,7 +435,7 @@ o Worried about the quality of the food in the kitchen | La fruta es solo un eje
 e Convinced that all managers are cruel | No llega a tanto.
 > it sent round a leaflet about well-being, and it put a bowl of fruit in the kitchen
 Q inference 2 | What had Rowe understood from the car park?
-+ People needed company more than guidance | Querían estar con alguien que supiera.
++ People needed company rather than any guidance | Querían estar con alguien que supiera.
 r People were too tired to drive home safely | No es lo que ella notó.
 c People wanted to discuss their cases in detail | Hablaban de nada en particular.
 o People were unhappy about where they had to park | No tiene relación.
@@ -444,18 +444,18 @@ Q detail 3 | Why do some staff prefer the choir to counselling?
 + They don't have to put their experiences into words | No pueden contarlo a un extraño.
 o It takes place at a more convenient time | No se menciona.
 c Counselling has never helped any of them | A algunos les ha servido.
-r The conductor is trained to give medical advice | No se dice.
+o The conductor is trained to give medical advice | No se dice.
 > others could not face describing the worst day of their year to a stranger with a notepad
 Q reference 3 | "Is rather annoyed that it sounds as if she had." As if she had what?
 + Known about the calming effect of breathing | «She did not know this at the time».
 r Offered counselling to the staff | Fue otra gente quien la ofreció.
-r Sung in a choir before | No se menciona.
+o Sung in a choir before | No se menciona.
 r Been taught how to calm down | Se refiere a saberlo entonces.
 > though Rowe says she did not know this at the time
 Q inference 4 | Why should the research be read with care?
 + Those who took part may not have been typical | Quizá ya eran más sociables.
 c It has shown that singing increases stress | Los resultados animan.
-e It was carried out by choirs in order to get money | No se dice.
+o It was carried out by choirs in order to get money | No se dice.
 r It compared singers with paramedics | Los comparó con otros grupos.
 > people who join choirs may well have been more sociable to begin with
 Q inference 5 | What was Rowe's point about "the high notes"?
@@ -468,7 +468,7 @@ Q inference 6 | What does the moment with the tenors show?
 + Colleagues cover for one another without fuss | «A good deal of practice at that».
 c The singers were offended by the interruption | Nadie se volvió.
 o The concert had been badly organised | No es la idea.
-e The event had to be stopped at once | La sala siguió cantando.
+c The event had to be stopped at once | La sala siguió cantando.
 > The rest of the hall simply sang their line for them until they had gone
 Q synthesis 0 | Which statement best captures the text as a whole?
 + Singing brings real support, but it shouldn't be an excuse for inaction | Une el valor del coro y sus límites.
@@ -476,9 +476,9 @@ e Singing is the best treatment for exhaustion | El texto pide cautela.
 c The choir has solved the staff shortage at the station | La gente aún se marcha.
 r Paramedics are leaving their jobs in order to join choirs | Cantan en su propio trabajo.
 > No one is suggesting that a chorus can take the place of enough staff, decent pay or proper medical care.
-T There is no test for people who want to join the choir. | Nadie hace audición.
 F All five original members have left the station. | Cuatro siguen allí.
 N The choir has made a recording of its songs. | No se menciona ninguna grabación.
+T There is no test for people who want to join the choir. | Nadie hace audición.
 
 ## empty-office | What Do You Do with a Dead Office? | Cities
 On the fourteenth floor of a tower in the centre of Birmingham, somebody has left a mug that says "World's Okayest Boss". Next to it is a calendar that stopped in March 2020. The company that used to work here has never formally moved out. It has just never come back.
@@ -496,14 +496,14 @@ Other conversions have been less happy. For several years, developers in England
 This is why Aziz now begins somewhere else. Before he measures a building, he spends a day walking round it, looking for a school, a doctor, a tree, somewhere to buy milk. If he cannot find them, he will advise the owner to think of another use, and there are plenty. Empty offices have been turned into laboratories, colleges, indoor farms and, in one case, a climbing centre that starts in the car park and ends in the boardroom.
 
 And the tower with the mug? He has been asked to give his opinion next month. The windows are poor, he admits, and the pipes are worse. But there is a primary school round the corner and a bakery on the ground floor, and he has been back three times. When I asked what he was going to recommend, he said that it was too early to tell. Then he picked up the mug, blew off the dust and put it in his bag.
-? What is the main idea of the text? | Turning empty offices into homes sounds simple, but it is difficult and depends on light, pipes and surroundings. | office/offices/building/buildings ; homes/flats/convert/converted/conversion ; difficult/problem/problems/windows/light/pipes/expensive/complicated
-? What does Aziz look for before he accepts a building? Give evidence. | The surroundings: a school, a doctor, a tree and shops, because a home is more than walls. | surroundings/area/neighbourhood/around/nearby ; school/doctor/shop/shops/milk/tree/walls
+? What is the main idea of the text? | Turning empty offices into homes sounds simple, but it is difficult and depends on light, pipes and surroundings. | home/homes/flat/flats/housing/apartment/convert/converting/conversion/turn/turning/transform/transforming ; difficult/difficulties/hard/easy/simple/problem/windows/light/pipes/expensive/complicated/location/surroundings/depend
+? What does Aziz look for before he accepts a building? Give evidence. | The surroundings: a school, a doctor, a tree and shops, because a home is more than walls. | surroundings/area/neighbourhood/neighborhood/around/nearby/location/services/near ; school/doctor/shop/milk/tree/walls/bakery
 Q inference 1 | What impression do the mug and the calendar create?
-+ Work there stopped suddenly | El calendario quedó en marzo de 2020.
++ Work there stopped suddenly and never started again | El calendario quedó en marzo de 2020.
 c The staff left after months of careful planning | Nunca se mudaron formalmente.
 o The boss was disliked by the people who worked there | No se sabe.
-r The office is still used for part of the week | Nadie ha vuelto.
-> It has just never come back.
+c The office is still used for part of the week | Nadie ha vuelto.
+> a calendar that stopped in March 2020
 Q reference 2 | "Turn the one into the other." What do "the one" and "the other" refer to?
 + Empty offices and homes | Sobran oficinas y faltan viviendas.
 r Large firms and smaller ones | Las empresas solo se mudan.
@@ -529,7 +529,7 @@ o The flats were cheaper than others in the city | No se menciona.
 r A large safe was removed to make room | No se pudo mover.
 > This left a courtyard open to the sky, and the rooms around it filled up with light.
 Q tone 6 | "They were." What is the effect of this short sentence?
-+ It prepares the reader for a "but" | Se crearon rápido, aunque muy malas.
++ It prepares the reader for the problems to come | Se crearon rápido, aunque muy malas.
 c It celebrates the success of the policy | Enseguida la critica.
 o It shows that the writer is short of information | Da muchos detalles.
 e It suggests that no good homes were ever built | Habla de «some of them».
@@ -546,9 +546,9 @@ e Empty offices should always be demolished | Muchos ingenieros opinan lo contra
 c Converting offices is quicker and cheaper than building | A veces cuesta más.
 r Working from home has solved the housing crisis | Solo dejó oficinas vacías.
 > A home, it turns out, consists of rather more than walls.
+N The tower in Birmingham belongs to a bank. | No se dice de quién es.
 T Aziz has refused more projects than he has accepted. | Once aceptados y más de cincuenta rechazados.
 F The old filing room in Leeds has large windows. | No tiene ninguna.
-N The tower in Birmingham belongs to a bank. | No se dice de quién es.
 
 ## museum-guards | The People Nobody Looks At | Culture
 Ask visitors to the Halden Gallery what they remember, and they will mention the Dutch portraits, the staircase or the price of the soup. Hardly anyone mentions the people in grey jackets who stand in the corner of each room. This spring, for eleven weeks, the guards chose the pictures.
@@ -564,8 +564,8 @@ Attendance went up by a third, and the average visitor, who normally spends abou
 There is a practical side to the story as well. The guards earn little more than the minimum wage, and in the autumn there had been talk of replacing some of them with cameras. It is hard to dismiss someone whose words are printed on the wall. Osei does not deny that this had crossed her mind. Since the exhibition closed, two guards have been promoted to the education department, and the rest have been given a small rise and, at their own request, chairs. The cameras have been put off until next year, which, as several of them observed, is not the same as being cancelled.
 
 I went back on an ordinary Tuesday in June, when the Dutch portraits were on the walls again. In the third room a man in a grey jacket was standing in his corner. I asked him which picture he would save in a fire. It was clear that he had been waiting some time for somebody to put that question. We were still there when they rang the bell for closing, and I have no idea what the soup cost.
-? What is the main idea of the text? | An exhibition chosen by museum guards showed that people who are usually ignored have knowledge and something to say. | guards/guard ; exhibition/chose/choose/pictures/art ; ignored/invisible/knowledge/voice/value/noticed/say
-? How does Fatima Noor feel about the praise? Give evidence. | She is annoyed: "surprising" assumes that guards have nothing to say. | annoyed/critical/offended/angry/irritated ; surprising/charming/quiet/contract/degree/say
+? What is the main idea of the text? | An exhibition chosen by museum guards showed that people who are usually ignored have knowledge and something to say. | chose/choose/chosen/choosing/choice/select/selected/exhibition/labels ; ignored/invisible/knowledge/voice/value/valuable/noticed/unnoticed/overlooked/opinion/say/know
+? How does Fatima Noor feel about the praise? Give evidence. | She is annoyed: "surprising" assumes that guards have nothing to say. | annoyed/critical/offended/angry/anger/irritated/unhappy/upset/insulted/dislike/negative/condescending/patronising ; surprising/surprised/charming/quiet/contract/degree/say
 Q inference 2 | What does Osei's comment about the microphone show?
 + Knowledge isn't the same as a qualification | Todos miraron al guardia.
 o The equipment in the gallery was out of date | No habla de eso.
@@ -581,7 +581,7 @@ r Choosing art as a profession | Es la opinión del primer experto.
 Q inference 4 | Why were the labels so popular?
 + They were personal and easy to relate to | Sin fechas ni palabras extranjeras.
 c They gave detailed information about the artists | No contenían datos de ese tipo.
-o They had been written by a famous author | Eran palabras de los guardias.
+c They had been written by a famous author | Eran palabras de los guardias.
 e They were the only thing worth seeing in the gallery | No se afirma.
 > They contain no dates and no foreign words.
 Q vocabulary 5 | "Some of the praise made the guards wince." The guards...
@@ -615,8 +615,8 @@ c The exhibition had no effect on the guards' working lives | Hubo ascensos, aum
 r Guards were replaced by cameras after a popular exhibition | Las cámaras se aplazaron.
 > Hardly anyone mentions the people in grey jackets who stand in the corner of each room.
 T Most of the gallery's works are not on display. | Nueve décimas partes están en el depósito.
-F The plan to install cameras has been cancelled. | Solo se ha aplazado.
 N Len Pollitt is one of the guards who were promoted. | No se dice quiénes fueron.
+F The plan to install cameras has been cancelled. | Solo se ha aplazado.
 
 ## rain-makers | Betting on the Rain | Science
 In the hills above the town of Carrick, a retired physics teacher called Donal Keane has been writing down the weather every morning since 1971. He has done it on his wedding day, with a broken arm and, once, from a hospital window with the help of a nurse and a plastic cup. He has missed four days in all, and he can still tell you which.
@@ -634,10 +634,10 @@ It is too soon to declare a victory. The scheme came through two storms last win
 Keane himself is wary of the attention. He has been called a hero in two newspapers and a prophet in a third, and he objects particularly to the last. A prophet tells you what is going to happen, he says. All he has done is to write down what did. He has been given an electronic gauge that sends its readings to the university every five minutes and needs no help from anyone. He has set it up beside the old one, and each morning he checks that it is right.
 
 His granddaughter, who is nine, has recently begun to come with him. On the morning I visited, she read out the number and he wrote it in the notebook. It had not rained at all, and I asked whether they bothered to record that. They both looked at me with something like pity. "Nought," she said, "is a number."
-? What is the main idea of the text? | One man's patient rainfall records revealed that rain now falls in heavier bursts, which changed how a town protects itself from floods. | record/records/notebook/notebooks/data/writing ; rain/weather ; flood/floods/town/protect/change/changed
-? What do the statisticians complain about? Give evidence. | That "once in a century" is misunderstood and that nobody listened to them. | misunderstood/century/phrase/odds/chance/percent/per cent ; listened/listen/slogans/past/ignored/warned
+? What is the main idea of the text? | One man's patient rainfall records revealed that rain now falls in heavier bursts, which changed how a town protects itself from floods. | record/recording/notebook/data/writing/wrote/written/observation/observing/measure/measuring ; flood/flooding/pattern/heavier/heavy/concentrated/protect/protection/change/changing/climate/prevent
+? What do the statisticians complain about? Give evidence. | That "once in a century" is misunderstood and that nobody listened to them. | misunderstood/misleading/century/phrase/odds/chance/percent/per cent ; listen/listening/slogans/past/ignore/ignored/warned/attention
 Q inference 1 | What does the first paragraph tell us about Keane?
-+ He is extraordinarily dedicated | Lo hizo hasta desde el hospital.
++ He is extraordinarily dedicated to his records | Lo hizo hasta desde el hospital.
 c He often forgets to check his equipment | Faltó cuatro días en total.
 o He gave up teaching in order to study the weather | No se dice.
 e He has never missed a single morning since 1971 | Faltó cuatro.
@@ -649,7 +649,7 @@ r Measured the rain correctly | Sus datos eran válidos.
 o Been noticed by the neighbours | Es otra idea.
 > the official weather station had been moved twice and shut down for most of the eighties
 Q detail 2 | What did the notebooks reveal?
-+ Rain had become more concentrated | Lo de una semana cae en una tarde.
++ Rain had become concentrated into shorter periods | Lo de una semana cae en una tarde.
 c The valley received much more rain than fifty years ago | El total casi no cambió.
 c Light drizzle had become more common than before | Es cada vez más rara.
 o The river had changed its course during the eighties | No se menciona.
@@ -663,12 +663,12 @@ o Explaining how old her house is | No se dice.
 Q inference 4 | Why are the usual odds no longer reliable?
 + They are based on conditions that have changed | Se calculan con el pasado.
 o They were worked out by people who are bad at mathematics | Es una broma del estadístico.
-c They were invented to help sell slogans | Al contrario, les faltaban eslóganes.
+r They were invented to help sell slogans | Al contrario, les faltaban eslóganes.
 e They are always wrong, whatever the climate does | Depende de que cambie el pasado.
 > If the past is no longer a reliable guide, neither are the odds.
 Q inference 6 | What does the debate about the cherry tree suggest?
 + People may react more strongly to small losses | Duró más que el debate del muro.
-r The council has decided to remove the beavers | No se dice.
+o The council has decided to remove the beavers | No se dice.
 o The tree had been protecting the town from floods | No se menciona.
 c The council spent months discussing the wall | El del muro fue más corto.
 > this led to a longer debate in the council than the wall had done
@@ -684,6 +684,6 @@ e Beavers are the only real answer to floods | Aún hará falta un muro.
 c The town ignored the records and built a higher wall | Eligió otro camino.
 r Scientists can now forecast floods for the next century | El texto cuestiona esas cifras.
 > Until recently, his forty-odd notebooks were regarded as a harmless hobby.
-T The town still plans to build a wall. | Será más bajo, pero hará falta.
 F The recent storms were as severe as the one in 2020. | Ninguna fue de esa escala.
+T Engineers believe that a wall will still be necessary. | Será más bajo, pero hará falta.
 N The university has offered Keane a job. | Solo le dieron un medidor.

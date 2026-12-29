@@ -12,28 +12,28 @@ It would be easy to describe the project as a way of saving money, and for many 
 There are limits, of course. A library of this kind depends on volunteers, and Ines admits that they are getting tired. It also needs space, which is expensive. If the community centre were sold, as has been suggested, the project would probably have to close. A local shop that sells tools has complained that it is losing customers, although its owner, I was told, borrowed a ladder in March.
 
 Ines is not worried about having enough objects. Her problem now is saying no. Last month she was offered a piano, a canoe and, by a very serious boy of six, his little sister.
-? What is the main idea of the text? | Neighbours created a library where people borrow tools and other objects, which saves money and also brings people together. | library/share/shared/borrow ; tools/things/objects ; people/neighbours/community/together/meet
-? What does the writer think is the real value of the project? Give evidence. | It connects people, more than saving money: the man went home with two dinner invitations. | people/connect/community/friends/social/relationships ; money/invitation/invitations/dinner/table/stay
+? What is the main idea of the text? | Neighbours created a library where people borrow tools and other objects, which saves money and also brings people together. | library/share/shared/sharing/borrow/lend/lending ; tool/thing/object/drill ; people/neighbour/neighbor/community/together/meet/friends/money
+? What does the writer think is the real value of the project? Give evidence. | It connects people, more than saving money: the man went home with two dinner invitations. | people/connect/connection/community/friend/friends/friendship/social/relationships/neighbour/neighbor/together/meet/meeting/contact ; money/invitation/invited/dinner/table/stay/learn/repair/talk/moved
 Q inference 1 | Why does the writer mention the tent and the ice cream machine?
-+ To show how many things people own but rarely use | Son más ejemplos de objetos guardados.
++ To show what we own but rarely use | Son más ejemplos de objetos guardados.
 o To explain what the library lends most often | El texto no da esa lista.
 c To say that such objects are worth buying | La idea es justo la contraria.
 r To describe what is in Ines's cupboard | Habla de la gente en general.
-> The rest of the time it sits in a cupboard
+> it sits in a cupboard, next to a tent that has been used twice and a machine for making ice cream
 Q detail 2 | Why are there no fines?
-+ The organisers wanted a friendly relationship with members | Prefieren vecinos a clientes.
++ The group wanted to be friendly | Prefieren vecinos a clientes.
 c Nobody had thought about them | Lo discutieron durante horas.
 e Objects are always returned on time, so fines aren't needed | Si se retrasan, se envía un mensaje.
 o Fines are not allowed by the town | No se menciona ninguna ley.
 > they wanted people to feel like neighbours rather than customers
 Q vocabulary 3 | "The list had reached the floor." What does this suggest?
-+ A lot of people had written on it | La lista se hizo larguísima.
++ Many people had added to it | La lista se hizo larguísima.
 r Somebody had dropped it | No es literal que se cayera.
 c Nobody was interested in it | Significa lo contrario.
 o It was hanging in the wrong place | No se dice.
 > Within a week, the list had reached the floor.
 Q inference 4 | What was the result of checking objects together?
-+ Borrowers became more skilled and more responsible | Preguntan, aprenden y reparan.
++ Borrowers learned and took more care | Preguntan, aprenden y reparan.
 c More arguments were caused | Las discusiones eran de antes.
 o Volunteers had much less work to do | No se dice; al final están cansados.
 r Rules had to be made stricter | Ines evitó justamente eso.
@@ -41,17 +41,17 @@ r Rules had to be made stricter | Ines evitó justamente eso.
 Q reference 6 | "Although its owner, I was told, borrowed a ladder in March." Whose owner?
 + The owner of the tool shop | Es quien se quejaba.
 r The owner of the community centre | El centro aparece en la frase anterior.
-r The owner of the ladder | El dueño pidió prestada la escalera.
+r The owner of the ladder | La escalera era de la biblioteca de cosas.
 o The owner of the piano | El piano aparece después.
 > A local shop that sells tools has complained that it is losing customers
 Q tone 6 | What is the effect of mentioning that ladder?
-+ It gently laughs at the shop owner's complaint | Se queja del servicio que él mismo usa.
++ It makes the complaint look funny | Se queja del servicio que él mismo usa.
 e It proves that the shop will close | No se afirma eso.
 o It shows that ladders are too expensive | No habla de precios.
 c It supports the shop owner's opinion | Le quita fuerza a su queja.
 > its owner, I was told, borrowed a ladder in March
 Q synthesis 0 | Which sentence best summarises the text?
-+ Sharing objects has turned out to be a way of building a community | El ahorro importa, pero lo humano pesa más.
++ Sharing objects has brought neighbours together | El ahorro importa, pero lo humano pesa más.
 e Nobody will need to buy tools in the future | El texto reconoce límites.
 c A good project failed because too many objects were returned broken | Encontraron una solución.
 r A retired engineer became rich by lending her tools | Nadie gana dinero con esto.
@@ -64,17 +64,17 @@ The idea was not to please lazy students. During the teenage years, the body's c
 
 What finally convinced him was a simple test. Teachers were asked to write down how many students had fallen asleep or put their heads on the desk during the first lesson. The number was so high that he thought there had been a mistake. The test was repeated, and the result was even worse.
 
-Changing the time was harder than it sounds. Parents who started work at eight asked who would look after younger teenagers in the morning. The bus company said that it could not change its routes for one school. Some teachers were worried that they would get home later, and the football team complained that it would be training in the dark. For a while, Mr Abara told me, he regretted ever opening his mouth.
+Changing the time was harder than it sounds. Parents who started work at eight asked who would make sure that their children got to school. The bus company said that it could not change its routes for one school. Some teachers were worried that they would get home later, and the football team complained that it would be training in the dark. For a while, Mr Abara told me, he regretted ever opening his mouth.
 
-In the end, a compromise was reached. The building is opened at half past seven, and breakfast is served in the dining hall. Students can read, finish homework or simply sit there quietly. Lessons are five minutes shorter, so the day ends only forty minutes later than before. Football has been moved to lunchtime, which nobody had suggested earlier because, it seems, everybody thought that somebody else would refuse.
+In the end, a compromise was reached. The building is opened at half past seven, and breakfast is served in the dining hall. Students can read, finish homework or simply sit there quietly. Each of the five lessons is ten minutes shorter, so the day ends only forty minutes later than before. Football has been moved to lunchtime, which nobody had suggested earlier because, it seems, everybody thought that somebody else would refuse.
 
 Have the results improved? Slightly, but Mr Abara is careful. Exam marks go up and down for many reasons, and two years is a short time. He is more certain about other things. Fewer students arrive late, and the school nurse is visited less often. Several teachers have mentioned that the first lesson, which they used to hate, is now their favourite.
 
 Not everyone has been convinced. One mother told me that her son now went to bed even later, so nothing had been gained. A student in her final year had a different complaint. If the school really cared about sleep, she said, it would give less homework.
 
 Mr Abara laughed when I repeated this to him. Then he took out a notebook and wrote it down. "That's how the last one started," he said.
-? What is the main idea of the text? | A school starts lessons later because teenagers need more sleep; it was hard to organise but has brought benefits. | later/ten/start ; sleep/tired/teenagers/clock ; better/improved/benefits/results/late/nurse
-? How sure is Mr Abara about the results? Give evidence. | He is careful: marks improved only slightly and two years is a short time, but he is surer that fewer students are late. | careful/cautious/not sure/not completely ; two years/slightly/many reasons/fewer/late/nurse
+? What is the main idea of the text? | A school starts lessons later because teenagers need more sleep; it was hard to organise but has brought benefits. | later/ten/start/starting/timetable/schedule ; sleep/sleepy/tired/teenager/clock/rest/brain ; better/improve/improved/benefit/results/nurse/compromise/changes
+? How sure is Mr Abara about the results? Give evidence. | He is careful: marks improved only slightly and two years is a short time, but he is surer that fewer students are late. | careful/cautious/not sure/not very sure/not completely/not totally/not certain/not really/isn't sure/isn't completely/partly/doubt/modest ; two years/2 years/short time/slightly/many reasons/exam/marks/fewer/late/nurse/punctual/first lesson
 Q detail 2 | Why do many teenagers go to sleep late?
 + Their bodies change at that age | El reloj interno se mueve.
 o They have too much homework | Es la queja de una alumna, no la explicación.
@@ -82,19 +82,19 @@ c They are simply lazy | El texto lo niega.
 o They watch screens until midnight | No se menciona.
 > During the teenage years, the body's clock moves
 Q inference 2 | What does the headteacher's comment about the training day show?
-+ Knowing something doesn't always lead to action | Estaban de acuerdo y no cambiaron nada.
++ Agreeing is easier than acting | Estaban de acuerdo y no cambiaron nada.
 c The teachers hadn't believed the explanation at all | Todos estaban de acuerdo.
 o The training day was badly organised | No se dice.
 e Teachers never listen to new ideas | Al final sí cambiaron.
 > "and then we all went back to starting at half past eight."
 Q reference 3 | "The result was even worse." What was the result about?
-+ Tired students in the first lesson | Contaron a los que se dormían.
++ Tired students in class | Contaron a los que se dormían.
 r Students' exam marks | Las notas aparecen más adelante.
 r Mistakes made by teachers | Él pensó en un error, pero no lo había.
-o Students who arrived late | Eso se menciona después.
+r Students who arrived late | Eso se menciona después.
 > how many students had fallen asleep or put their heads on the desk during the first lesson
 Q inference 5 | Why had nobody suggested lunchtime football before?
-+ They expected other people to say no | Cada uno suponía que otro se negaría.
++ They expected a refusal | Cada uno suponía que otro se negaría.
 o It would be too cold at midday | No se menciona.
 c The team had already refused | Nadie se lo había preguntado.
 r There was no time for breakfast | El desayuno es otro asunto.
@@ -106,13 +106,13 @@ e That every teacher supports the change | Menciona a varios, no a todos.
 o That other schools will do the same | No opina sobre eso.
 > Fewer students arrive late, and the school nurse is visited less often.
 Q tone 8 | "That's how the last one started." What does this suggest?
-+ He may take the student's idea seriously | Lo anotó, igual que la idea anterior.
++ He may act on her suggestion | Lo anotó, igual que la idea anterior.
 c He thinks that the complaint is foolish | La escribe en su cuaderno.
 o He is tired of complaints | Se ríe y toma nota.
 r He started the last lesson late | «The last one» es el último cambio.
 > Then he took out a notebook and wrote it down.
 Q synthesis 0 | Which sentence best summarises the text?
-+ A sensible change needed compromise and has brought modest benefits | Difícil de organizar y con mejoras prudentes.
++ A difficult change has brought modest benefits | Difícil de organizar y con mejoras prudentes.
 e Starting later solves all the problems of teenagers | El texto evita esa conclusión.
 c The experiment was stopped because parents complained | Sigue en marcha.
 r Students managed to change the timetable by refusing to do their homework | La decisión fue del director.
@@ -132,16 +132,16 @@ Running a cinema turned out to be less romantic than saving one. In the first wi
 The Regal does not try to compete with the nine screens outside the town. It shows new films several weeks late, and it charges less. On Monday mornings there are showings for parents with babies, when the lights are left on and nobody minds the noise. Once a month the audience chooses the film, and the voting is said to be more dramatic than most of the films.
 
 I asked Moira if she would do it again. She said that she would, but that she would check the roof first. Then she had to go. It was nearly half past eight, the interval was about to begin, and she was in charge of the ice cream.
-? What is the main idea of the text? | Residents bought their old cinema to save it, and now they run it together. | cinema ; bought/save/saved/shares/residents ; together/volunteers/community/people/run
-? What is the writer's attitude to the Regal? Give evidence. | Warm and humorous: it is uncomfortable but always full and loved by the town. | positive/warm/affection/likes/humour/humorous/funny/love ; full/uncomfortable/friday/penguins/ice cream
+? What is the main idea of the text? | Residents bought their old cinema to save it, and now they run it together. | cinema/regal/theatre ; buy/bought/save/saved/saving/share/shares/residents/owners/rescue/rescued ; together/volunteers/community/people/run/town/neighbours/neighbors/work
+? What is the writer's attitude to the Regal? Give evidence. | Warm and humorous: it is uncomfortable but always full and loved by the town. | positive/warm/affection/affectionate/like/likes/love/loves/fond/admire/admires/admiration/humour/humorous/funny/friendly/good ; full/uncomfortable/friday/penguin/ice cream/seats/heating/pipe/roof/evening
 Q inference 1 | What is the writer's point in the first paragraph?
-+ People love the cinema in spite of its faults | Es incómodo, pero se llena cada viernes.
++ People love it in spite of its faults | Es incómodo, pero se llena cada viernes.
 c People avoid the cinema because it is uncomfortable | Está lleno.
 e The cinema is too dangerous to visit | Solo es viejo e incómodo.
 o The ice cream is better than the films | No se comparan.
 > Every Friday it is full.
 Q detail 2 | Why did the owner want to sell?
-+ Business was bad and he had lost energy | Estaba cansado y tenía deudas.
++ He was exhausted and owed money | Estaba cansado y tenía deudas.
 o The building was too big for him | No se dice.
 r He wanted to build flats | Eso lo quería la empresa.
 r He had bought the new cinema outside the town | No era suyo.
@@ -156,10 +156,10 @@ Q detail 4 | What do people get from their shares?
 + No personal profit | Todo el dinero se gasta en el edificio.
 c A little money every year | El acuerdo lo impide.
 o Free tickets for life | No se menciona.
-o A flat in the building | No se construyeron pisos.
+o A flat in the building | No se construyeron departamentos.
 > The agreement says that all profits must be spent on the building.
 Q inference 5 | Why does the writer mention the penguin film?
-+ To show that mistakes became part of the fun | Algunos la recuerdan como la mejor noche.
++ To show that mistakes can be fun | Algunos la recuerdan como la mejor noche.
 e To show that the volunteers can't do anything well | El tono es cariñoso.
 c To explain why people stopped coming | La gente la disfrutó.
 o To recommend a good film | No es una reseña.
@@ -168,10 +168,10 @@ Q vocabulary 7 | Moira "was in charge of the ice cream". This means that she...
 + was responsible for selling it | «In charge of» es «a cargo de».
 r had to pay for it | Confunde «charge» con cobrar.
 o wanted to eat some | No se dice.
-r had forgotten to order it | Nada indica un olvido.
+o had forgotten to order it | Nada indica un olvido.
 > the interval was about to begin, and she was in charge of the ice cream
 Q synthesis 0 | Which sentence best summarises the text?
-+ A town discovered that saving a cinema was only the start of the work | Lo compraron y ahora lo mantienen entre todos.
++ Saving the cinema was only the beginning | Lo compraron y ahora lo mantienen entre todos.
 c A town's only cinema closed because a much larger one was built outside it | Estuvo a punto, pero sigue abierto.
 e Old cinemas are always better than modern ones | El texto no compara así.
 r A company saved a cinema by turning it into flats | Lo salvaron los vecinos.
@@ -186,30 +186,30 @@ On his next trip he took a bag. He told nobody, because he thought that people w
 
 There are now thirty-one volunteers and six boats, and the group has been given a small room by the canal company. Since the beginning, more than eleven tonnes of rubbish have been removed. Each piece is counted before it is thrown away, which visitors often find strange. It is slow and rather unpleasant work, but Tunde insists on it. If nobody counted, he argues, nobody would know where the rubbish was coming from.
 
-The numbers have been useful. They showed that almost a third of the plastic came from a single place: a row of takeaway restaurants near the bridge, where the bins were too small. Tunde could have written an angry letter. Instead, he visited the restaurants one by one, with a photograph and a box of cakes that he had baked himself. Four of the five owners agreed to pay for larger bins. The fifth said that it was not his problem. Two weeks later, his daughter joined the group.
+The numbers have been useful. They showed that almost a third of the plastic came from a single place: a row of takeaway restaurants near the bridge, where the bins were too small. Tunde could have written an angry letter. Instead, he visited the restaurants one by one, with a photograph and a box of cakes that he had baked himself. Four of the five owners agreed to pay for larger bins. The fifth said that it was not his problem. Two weeks later, that man's own daughter joined the group.
 
 Some people have told Tunde that he is wasting his time. The plastic comes back every week, they say, and the government should deal with it. He does not disagree with the second part. But he points out that a canal is easier to protect when somebody is looking at it. Since the volunteers started, less rubbish has been dropped in the first place, perhaps because it is embarrassing to throw a bottle at a man who is collecting them.
 
 He has a job again now, in a school kitchen, and he could sleep late on Sundays. He says that he has tried it once. He did not enjoy it, and the heron, he was told, looked disappointed.
-? What is the main idea of the text? | A man started cleaning a canal alone, and it grew into a group that removes rubbish and stops it at the source. | canal/rubbish/plastic/clean ; alone/one man/tunde/volunteers/group ; stop/source/reduce/bins/restaurants/less
-? Does the writer think Tunde is wasting his time? Give evidence. | No: less rubbish is dropped now, restaurants bought larger bins, and many people joined. | no/not/useful/positive ; less/bins/volunteers/restaurants/tonnes/joined
+? What is the main idea of the text? | A man started cleaning a canal alone, and it grew into a group that removes rubbish and stops it at the source. | canal/rubbish/plastic/clean/trash/garbage/litter ; alone/one man/tunde/volunteer/group/people/person ; stop/source/reduce/bins/restaurants/less/change/changed/bigger/grew
+? Does the writer think Tunde is wasting his time? Give evidence. | No: less rubbish is dropped now, restaurants bought larger bins, and many people joined. | no/not/doesn/useful/positive/disagrees/worth/important/good ; less/bins/volunteers/restaurants/tonnes/joined/cleaner/group/changed/dropped/thirty
 Q vocabulary 2 | "Then I got bored with my own voice." What does Tunde mean?
-+ He was tired of complaining without acting | Se cansó de quejarse y tomó una bolsa.
++ He was tired of just complaining | Se cansó de quejarse y tomó una bolsa.
 r He was tired of singing on the boat | No se habla de cantar.
 o He had nobody to talk to | No es el sentido de la frase.
 c He decided to complain more loudly | Dejó de quejarse.
 > "I went home and complained about it for a week," he says.
 Q inference 3 | What does "the only witness was a heron" tell us?
-+ He was working completely unnoticed | Solo lo veía un pájaro.
++ Nobody else had noticed him | Solo lo veía un pájaro.
 o Herons are dangerous for rowers | No se dice.
 r A bird helped him to find rubbish | Solo estaba allí.
 c Many people were watching him | Es lo contrario.
 > He told nobody, because he thought that people would laugh
 Q detail 4 | Why does Tunde want every piece to be counted?
-+ It helps to find the origin of the problem | Así descubrieron los restaurantes.
++ It shows where the problem starts | Así descubrieron los restaurantes.
 o It is required by the canal company | La empresa solo les dio una sala.
 o It makes the work more enjoyable | Es lento y desagradable.
-r It allows volunteers to win prizes | No se menciona.
+o It allows volunteers to win prizes | No se menciona.
 > If nobody counted, he argues, nobody would know where the rubbish was coming from.
 Q inference 5 | What does the visit to the restaurants show about Tunde?
 + He prefers persuasion to conflict | Llevó una foto y pasteles, no una carta furiosa.
@@ -230,14 +230,14 @@ e Extremely serious | Hay una broma clara.
 o Suspicious | No hay sospecha.
 > the heron, he was told, looked disappointed
 Q synthesis 0 | Which sentence best summarises the text?
-+ One person's small habit grew into something that changed a place | De una bolsa a treinta y un voluntarios.
++ One person's small habit changed a place | De una bolsa a treinta y un voluntarios.
 e Volunteers can replace the work of any government | Él mismo dice que el gobierno debe actuar.
 c Cleaning the canal has made no difference | Ahora se tira menos basura.
 r A chef lost his job because he spent too much of his time rowing a boat | Primero perdió el trabajo.
 > There are now thirty-one volunteers and six boats
 
 ## handwriting | A Letter from a Stranger | Communication
-When did you last receive a letter that was not a bill? If you live in the area around Kettleby, the answer may be "last week". For the past four years, handwritten letters have been appearing in people's homes, hospital rooms and even in library books. They are signed "from a neighbour", and most of the people who receive them have never met the writer.
+When did you last receive a letter that was not a bill? If you live in the area around Kettleby, the answer may be "last week". For the past four years, handwritten letters have been appearing in people's homes, in hospital rooms and even in library books. They are signed "from a neighbour", and most of the people who receive them have never met the writer.
 
 The project is run by Agnes Orme, who used to deliver post. In her thirty years in the job she had watched the letters disappear. By the end, she says, her bag was full of advertisements, and she could tell which people had been waiting for something else. After she retired, she was asked to visit a man who had not left his house for months. She did not know what to say to him, so she wrote it down instead. He answered. It was only two lines, and the second one said, "Please write again."
 
@@ -250,29 +250,29 @@ A psychologist who visited the group last year asked whether a phone call would 
 There have been problems, too. Some letters get no reply, and volunteers can be hurt by this, although they are warned at the beginning. Two years ago a newspaper wrote about the group, and they were sent more names than they could manage. For a time, people had to wait for months. If they had more money, Agnes says, they would not hire more people. They would buy better pens.
 
 The man who received the first letter is now a member of the group. He comes every Thursday, sits near the window and writes slowly. He has asked Agnes not to tell the others who he is. She has told them nothing, but his letters, she admits, are the ones that are answered most often.
-? What is the main idea of the text? | Volunteers write simple handwritten letters to lonely or isolated people, and it helps them feel connected. | letter/letters/write ; lonely/alone/isolated/strangers/neighbours/people ; help/connect/company/feel/contact
-? Why might a letter be better than a phone call? Give evidence. | It does not demand an immediate answer and can be read again, even at three in the morning. | wait/waits/answer/tired/time ; again/night/three in the morning/reread
+? What is the main idea of the text? | Volunteers write simple handwritten letters to lonely or isolated people, and it helps them feel connected. | letter/write/writes/writing/written ; lonely/alone/isolated/strangers/neighbours/neighbors/people ; help/connect/company/feel/contact/comfort/support
+? Why might a letter be better than a phone call? Give evidence. | It does not demand an immediate answer and can be read again, even at three in the morning. | wait/answer/reply/respond/tired/time/immediately/at once/pressure/ready/hurry ; again/night/reread/re-read/three in the morning/keep/kept/many times/whenever/twice
 Q inference 2 | What had Agnes noticed at the end of her career?
-+ Some people were hoping for personal post | Veía quién esperaba otra cosa.
++ Some people wanted real letters | Veía quién esperaba otra cosa.
 o People no longer wanted any post | Algunos seguían esperando cartas.
 c People enjoyed the advertisements | Esperaban algo distinto.
-r Her bag had become too light | Estaba llena de publicidad.
+c Her bag had become too light | Estaba llena de publicidad.
 > she could tell which people had been waiting for something else
 Q detail 3 | How does the group protect the people who receive letters?
-+ Very little private information is given to writers | Solo un nombre y uno o dos datos.
++ Writers are told very little | Solo un nombre y uno o dos datos.
 o Volunteers must show their passports | No se menciona.
 c Volunteers can send their letters without any control | Agnes las lee todas.
-r Only elderly people can take part | También hay adolescentes.
+c Only elderly people can take part | También hay adolescentes.
 > No surnames or addresses are shared
 Q inference 4 | Why does Agnes prefer letters about ordinary things?
-+ They make it easier for the other person to reply | Si cuentas de tu perro, te contarán del suyo.
++ They are easier to reply to | Si cuentas de tu perro, te contarán del suyo.
 e She thinks that brilliant people are always cruel | No dice eso.
 o Volunteers don't know how to write well | No critica cómo escriben.
 c She wants readers to admire the writers | Quiere evitar justo eso.
 > "If I tell you about my dog, you might tell me about yours."
 Q vocabulary 5 | "A letter waits." In this context, it means that a letter...
-+ can be read and answered when you are ready | No exige respuesta inmediata.
-r often arrives late | Habla de quien la recibe.
++ can be answered at any time | No exige respuesta inmediata.
+r often arrives late | «Waits» no quiere decir que se retrase.
 c needs a quick reply | Es la ventaja frente a la llamada.
 o is less personal than a call | No se afirma eso.
 > a call has to be answered at once, when you may be tired or have nothing to say
@@ -290,7 +290,7 @@ r Agnes writes them for him | Ella solo las lee.
 > The man who received the first letter is now a member of the group.
 Q synthesis 0 | Which sentence best summarises the text?
 + Simple words on paper can reach people who feel alone | Lo cotidiano basta para acompañar.
-e Letters are better than phone calls in every situation | Se dice que la pregunta es justa.
+e Letters are better than phone calls in every situation | El texto admite que la duda de la psicóloga es razonable.
 c The project ended because too many people wrote | Sigue cada jueves.
 r A retired worker is trying to bring back the old post office | Su objetivo es acompañar a la gente.
 > It was only two lines, and the second one said, "Please write again."
@@ -309,22 +309,22 @@ Musicians have been divided. Some think that pianos in public places are a wonde
 There is a small sign on it with his name and the dates of his life. He had told his children that in forty years of work he had made thousands of people listen to him, and that none of them had looked happy about it. At the station, he said, it was different.
 
 The boy who knew half a song is seventeen now. He plays the whole of it, and several others, but if you listen carefully you will notice something. He still stops for a second at the old place, as if he were giving somebody time to sit down.
-? What is the main idea of the text? | An abandoned piano at a station changed the atmosphere and brought strangers together. | piano ; station ; people/strangers/together/atmosphere/happy/changed
-? Did Lorna change her mind? Give evidence. | Yes: at first she wanted to remove it, but later she accepted new pianos and saw its good effects. | yes/changed/first/against/remove ; later/now/thanked/effect/offered/good/rules
+? What is the main idea of the text? | An abandoned piano at a station changed the atmosphere and brought strangers together. | piano ; station/platform/public ; people/strangers/together/atmosphere/happy/happier/changed/community/connect/connected/meet/talk
+? Did Lorna change her mind? Give evidence. | Yes: at first she wanted to remove it, but later she accepted new pianos and saw its good effects. | yes/changed/first/against/remove/before/beginning/negative/worried/take it away ; later/now/thanked/effect/offered/accept/accepted/positive/like/likes/liked/keep/kept/good/better/finally/rules/end
 Q inference 1 | Why is the removal company important in the story?
 + Its delay gave the piano a chance | Si hubiera ido enseguida, no habría historia.
 o It owned the piano | Nadie sabe de quién era.
 c It refused to touch the piano | Estaba ocupada, no se negó.
-r It put the note on the piano | No se sabe quién la escribió.
+o It put the note on the piano | No se sabe quién la escribió.
 > If the removal company had not been busy that week, this story would have ended there.
 Q detail 2 | What did the woman in the business suit do?
-+ She taught the boy the part he didn't know | Le enseñó el resto de la canción.
++ She taught the boy the end | Le enseñó el resto de la canción.
 c She asked the boy to stop playing | Se sentó a ayudarle.
 r She missed her train | Eso les pasó a otros viajeros.
 o She bought the piano for him | No se dice.
 > sat next to him and showed him the rest
 Q reference 3 | "There were some." Some what?
-+ Problems of the kind that Lorna had expected | Ruido, multitudes y quejas.
++ Problems that Lorna had expected | Ruido, multitudes y quejas.
 r Travellers who missed the train | Son del párrafo anterior.
 r Sensible reasons for the piano | Sus razones eran en contra.
 r Rules about playing | Vinieron después, como resultado.
@@ -336,7 +336,7 @@ c People were angry about the piano | Se lo agradecieron.
 e The piano has solved every one of the station's old problems | Ella no lo afirma.
 > "I just know that nobody ever thanked me for the ticket machine," she says.
 Q inference 6 | What does the judge's comment tell us about him?
-+ He found more joy in music than in his work | Allí la gente lo escuchaba contenta.
++ He enjoyed music more than work | Allí la gente lo escuchaba contenta.
 c He had always been a popular judge | Nadie parecía contento en su trabajo.
 o He wanted to be a professional musician | No se menciona.
 r He was forced to play at the station | Lo hacía por gusto.
@@ -348,7 +348,7 @@ c With a criticism of the boy | El gesto es bonito, no un error.
 o With a warning to travellers | No avisa de nada.
 > as if he were giving somebody time to sit down
 Q synthesis 0 | Which sentence best summarises the text?
-+ An unwanted object gave strangers a reason to notice each other | La gente dejó de mirar al suelo.
++ A piano made strangers notice each other | La gente dejó de mirar al suelo.
 c A station had to remove its piano because of complaints from workers | Sigue allí.
 e Every public place should have a musical instrument | Se reconocen los problemas.
 r A judge taught a boy to play at a railway station | Le ayudó una mujer.
@@ -368,8 +368,8 @@ The question of jobs is more difficult. The supermarket says that nobody has bee
 The company has listened to this kind of comment. It is testing a button on the robots that customers could press if they wanted a person to phone them. Sunil had not heard about the plan when we spoke. He thought about it for a while, and then he asked who would press the button on a bad day.
 
 On my way back to the station I passed another robot, standing alone at a corner with its flag moving in the wind. I knew perfectly well that it was only waiting for a signal. All the same, I looked both ways and told it that the road was clear.
-? What is the main idea of the text? | Delivery robots are now normal in a town; they are useful and even liked, but they cannot replace human care. | robot/robots/delivery ; useful/like/liked/kind/fond ; human/people/jobs/notice/care/replace
-? What does Sunil think is missing when a robot does his job? Give evidence. | Human attention: it does not notice if you have not opened your curtains. | human/attention/care/notice/contact ; curtains/ill/button/elderly/son
+? What is the main idea of the text? | Delivery robots are now normal in a town; they are useful and even liked, but they cannot replace human care. | robot/machine ; useful/help/helpful/like/liked/kind/fond/accepted/friendly/deliver/delivery/deliveries ; human/people/jobs/job/workers/drivers/notice/care/replace/contact
+? What does Sunil think is missing when a robot does his job? Give evidence. | Human attention: it does not notice if you have not opened your curtains. | human/attention/care/cares/caring/notice/contact/personal/relationship/interest/empathy/feelings/concern/social ; curtain/ill/sick/button/elderly/old/son/customers/lonely/problem/health
 Q tone 2 | "Which sounds like something that a company would say." What does the writer feel?
 + Slight doubt about the company | Es ironía suave.
 c Complete trust in the company | Marca distancia.
@@ -377,19 +377,19 @@ e Hatred of all technology | Al final hasta le habla a un robot.
 o Admiration for the company's design | No es el sentido.
 > It has also said that the robots are "part of the community"
 Q inference 3 | What was the wheelchair user's main criticism?
-+ The company should have thought about people like her earlier | Preguntaron después, no antes.
++ The company asked too late | Preguntaron después, no antes.
 c The company refused to answer her | Le respondió y lo arregló.
 o The robots go too fast on narrow paths | El robot se había parado.
 e The robots should be removed completely | Quedó contenta con la solución.
 > the question should have been asked before the robots were sent out, not after
 Q detail 4 | According to the researcher, why are people kind to the robots?
-+ They look small and helpless | Las tratamos mejor si parecen necesitar ayuda.
++ They look small and helpless | Tratamos mejor a las máquinas que parecen necesitar ayuda.
 o They are expensive to repair | No se menciona.
 c They are fast and elegant | Así recibirían patadas.
 r They are kind to children | Son los niños quienes las saludan.
 > we treat a machine more kindly if it seems to need help
 Q inference 5 | How are the robots affecting jobs?
-+ Slowly, because some workers are not replaced | Nadie es despedido, pero hay menos puestos.
++ Jobs are slowly disappearing | Nadie es despedido, pero hay menos puestos.
 c Many drivers were dismissed at once | No se despidió a nadie por eso.
 e There is no effect at all | «Yet» introduce un efecto real.
 r Drivers now control the robots from an office | No se dice que sean los mismos.
@@ -401,7 +401,7 @@ o He would like to work for the company again | No se dice.
 c He thinks that the idea is perfect | Le encuentra un problema.
 > he asked who would press the button on a bad day
 Q reference 7 | "I told it that the road was clear." What is "it"?
-+ The robot on the corner | Le habla aunque sabe que es una máquina.
++ The robot | Le habla aunque sabe que es una máquina.
 r The flag | La bandera es solo un detalle.
 r The signal | El robot esperaba la señal.
 o The station | Es adonde va el autor.
@@ -422,15 +422,15 @@ She thought that there must be other people with the same problem, and she was r
 
 There are no lessons. A topic is written on a board, but it is usually forgotten within minutes. People sit in groups of four or five, and every twenty minutes a bell is rung and everybody moves. If you asked a teacher, you would probably be told that this is chaos. In fact, a teacher does come, in secret, she says, to find out what her students really talk about.
 
-The visitors say that they have learned things that no book had mentioned. One man discovered that "we must have dinner sometime" is not an invitation. A young woman was told that "not bad" can mean "excellent" and that "interesting" can mean the opposite. The British visitors learn too. Ted admitted that he had never thought about how fast he spoke. If he had not come, he said, he would still be shouting at foreigners in order to be understood.
+The visitors say that they have learned things that no book had mentioned. One man discovered that "we must have dinner sometime" is not an invitation. A young woman was told that "not bad" can mean "excellent" and that "interesting" can mean the opposite. The British visitors learn too. Ted admitted that he had never thought about how fast he spoke. Without the café, he said, he would still be shouting at foreigners in order to be understood.
 
 It is not a solution for everything. Some people come once, feel shy and are not seen again, and Wen worries about them. Others need certificates for work, and conversation will not give them one. She tells them honestly that they should take a course as well. The council once offered the café money, on condition that progress was measured with tests. The offer was discussed for five minutes and politely refused.
 
 At nine o'clock the chairs are put away, and this takes a long time because nobody stops talking. By the door I met a man who had arrived from Eritrea three weeks earlier. I asked him what he had learned that evening. He thought carefully, looked at the empty plate in Ted's hand and gave me a perfect sentence. "I was going to have the last one," he said, "but somebody got there first."
-? What is the main idea of the text? | A free, informal café helps people practise real English and lets locals and newcomers meet. | café/cafe/conversation/speak/talk ; english/language ; real/everyday/people/meet/foreigners/informal
-? Why did they refuse the council's money? Give evidence. | They did not want tests: the café is informal, without lessons, corrections or payment. | test/tests/measure/measured/exams ; informal/rules/lessons/freedom/relaxed/corrected
+? What is the main idea of the text? | A free, informal café helps people practise real English and lets locals and newcomers meet. | café/conversation/speak/speaking/talk/practise/practice/chat ; english/language/expressions ; real/everyday/natural/people/meet/foreigners/informal/free/relaxed/books
+? Why did they refuse the council's money? Give evidence. | They did not want tests: the café is informal, without lessons, corrections or payment. | test/exam/measure/measured/progress/condition/marks ; informal/rules/lesson/freedom/free/relaxed/corrected/pressure/conversation/talk/enjoy/school/shy/spirit/comfortable/fun
 Q inference 2 | "Without sounding like a letter from a bank." What was Wen's problem?
-+ Her English was correct but too formal | Hablaba como un documento.
++ She sounded too formal | Hablaba como un documento.
 o She worked in a bank | Era enfermera.
 c Her exam marks were low | Eran excelentes.
 r She couldn't write good letters | Su problema era hablar.
@@ -439,7 +439,7 @@ Q detail 3 | Why did Ted first go into the hall?
 + It was cold outside | Quería calentarse.
 o He wanted to learn a language | No era su intención.
 r He had been invited to teach grammar | Le preguntaron cuando ya estaba allí.
-r He wanted the biscuits | No se dice que fuera por eso.
+o He wanted the biscuits | No se dice que fuera por eso.
 > he had seen the lights and wanted to get warm
 Q reference 3 | "This was not planned." What was not planned?
 + The presence of British people | Una cuarta parte son británicos.
@@ -454,13 +454,13 @@ o Words for technical jobs | No se menciona.
 e Only impolite expressions | Son frases corrientes.
 > "not bad" can mean "excellent" and that "interesting" can mean the opposite
 Q detail 6 | What does Wen say to people who need a certificate?
-+ The café alone is not enough for them | Deben hacer también un curso.
++ The café is not enough | Deben hacer también un curso.
 c Certificates are useless | Les recomienda un curso.
-r The café will soon offer exams | Rechazaron los exámenes.
+c The café will soon offer exams | Rechazaron los exámenes.
 o They should ask the council for money | No lo dice.
 > She tells them honestly that they should take a course as well.
 Q inference 7 | Why is the man's sentence "perfect"?
-+ It is natural English and it suits the moment | Usa «was going to» y hace una broma.
++ It is natural and suits the moment | Usa «was going to» y hace una broma.
 e It contains no mistakes, unlike everyone else's | No se compara con nadie.
 o He had practised it for three weeks | Llegó hace tres semanas; no dice que la ensayara.
 r Ted had written it for him | Ted solo tiene el plato.
@@ -481,27 +481,27 @@ It was finally answered by Kezia Boateng, who was twenty-four and had spent thre
 
 Edmund was not enthusiastic. He said that he would give her a month, and that he expected her to leave after two weeks. For the first ten days she was not allowed to touch a clock. She was asked to listen. Every clock has its own sound, he explained, and if you could hear when it was unhappy, you would know where to look. She thought that he was joking. By the tenth day she could tell with her eyes closed which of the forty had stopped.
 
-That was four years ago. The two of them do not always agree. Kezia has photographed every part of every clock and has put the drawings on a computer, so that a broken wheel can be copied by a machine in an hour. Edmund says that this is cheating. He has also been seen using it, she adds, on days when he thinks that she has gone to lunch.
+That was four years ago. The two of them do not always agree. Kezia has photographed and measured every part of every clock and has put the drawings on a computer, so that a broken wheel can be copied by a machine in an hour. Edmund says that this is cheating. He has also been seen using it, she adds, on days when he thinks that she has gone to lunch.
 
 The business is not large, but it is no longer dying. Short films of the repairs, in which nobody speaks and only the clocks can be heard, have been watched by people all over the world. Many of them write to say that the films help them to sleep. A few have asked for lessons. Edmund, who does not own a television, was told that he had two hundred thousand followers and asked where they were all going to sit.
 
 If she wanted to, Kezia could go back to her old job tomorrow, and she would earn three times as much. She says that she thinks about it every winter, when the workshop is cold and the bills arrive. Then a customer comes in to collect a clock that has been silent since a grandfather died. It is wound up, it starts, and there is always the same short silence before anybody says anything. "Nobody ever cried because of my games," she says. She thinks about this for a moment. "Well, not in a good way."
-? What is the main idea of the text? | A young game designer became an apprentice to an old clockmaker, and together they keep the craft alive. | clock/clocks/clockmaker ; apprentice/young/learn/kezia ; skill/alive/craft/tradition/save/continue
-? Why did Kezia leave her old job? Give evidence. | She wanted to do something lasting: her game was deleted within a week. | last/lasting/meaning/longer/permanent ; deleted/week/game/games
+? What is the main idea of the text? | A young game designer became an apprentice to an old clockmaker, and together they keep the craft alive. | clock/clocks/clockmaker/watchmaker/edmund ; apprentice/young/learn/kezia/generation/technology/teach/teaches/woman ; skill/alive/craft/tradition/traditional/save/saved/continue/survive/survived/disappear
+? Why did Kezia leave her old job? Give evidence. | She wanted to do something lasting: her game was deleted within a week. | last/lasting/longer/meaning/meaningful/permanent/strange/satisfied/purpose/useful/remain/real/empty ; deleted/delete/week/game/eight months/users
 Q inference 2 | What does the yellow paper tell us?
 + Nobody had been interested for years | Llevaba mucho tiempo en la ventana.
 o Edmund liked bright colours | El papel envejeció.
 c The advertisement was new | Es lo contrario.
-r The sons had written it for him long ago | No se dice quién lo escribió.
+o The sons had written it for him long ago | No se dice quién lo escribió.
 > An advertisement for an apprentice had been in the window for so long that the paper had turned yellow.
 Q vocabulary 3 | "Something that would last longer than her attention" is something that...
-+ would still matter after some time | Quería un trabajo duradero.
++ would still matter later | Quería un trabajo duradero.
 r would need less concentration | «Last» aquí es «durar».
 o would be finished quickly | Buscaba lo contrario.
 o would pay her more money | Ya ganaba bien.
 > a game that had taken eight months to make was deleted by most users within a week
 Q detail 4 | What did Kezia do in her first days?
-+ She learned to recognise the clocks by their sound | Edmund le pidió escuchar.
++ She learned the sound of each clock | Edmund le pidió escuchar.
 c She repaired simple clocks | No podía tocarlos.
 r She took photographs of every part | Eso lo hizo después.
 o She cleaned the workshop | No se menciona.
@@ -525,14 +525,14 @@ r Her old salary | Lo piensa cada invierno.
 r The cold workshop | Es otro asunto.
 > "Nobody ever cried because of my games," she says. She thinks about this for a moment.
 Q synthesis 0 | Which sentence best summarises the text?
-+ An old skill survived because two generations learned from each other | Ella aprende el oficio y él, la tecnología.
++ Two generations kept an old skill alive | Ella aprende el oficio y él, la tecnología.
 c A young woman regrets that she left a good job | Lo piensa, pero se queda.
-e Handmade objects are always better than those that are made with computers | Usan también un ordenador.
+e Handmade objects are always better than those that are made with computers | También usan una computadora.
 r An old man learned to design mobile games | La diseñadora era ella.
 > The business is not large, but it is no longer dying.
 
 ## island-doctor | Wanted: A Doctor Who Can Swim | Health
-The advertisement was only four lines long. "Island of Fara. Population 212. We need a doctor. It would help if you could swim." It was written by a farmer, and within a month it had been read by more than a million people.
+The advertisement was only five lines long. "Island of Fara. Population 212. It rains a lot. We need a doctor. It would help if you could swim." It was written by a farmer, and within a month it had been read by more than a million people.
 
 Fara had been without a doctor for almost three years. The last one had retired, and the job had been advertised in the usual medical magazines without success. The salary was reasonable and a house was included, but young doctors were afraid of being alone with a serious problem. In good weather a hospital can be reached by boat in fifty minutes. In bad weather it cannot be reached at all.
 
@@ -545,12 +545,12 @@ The job was given to two of them. Marta Ruiz and Olly Finch had not known each o
 The arrangement has not removed the danger. Last winter a fisherman was badly injured during a storm, and no boat or helicopter could leave for eleven hours. Marta kept him alive with the help of a specialist on a video call, a teacher who held the lamp and Ailsa, who, it was discovered, does not faint. He is fishing again. Marta told me that she had been terrified, and that she would have been more terrified if she had been on her own.
 
 Other islands have copied the advertisement, usually with less success. Ailsa thinks that she knows why. They have made the sky bluer, she says, and they have taken out the rain. When I visited, it had been raining for six days. She had offered to lend me a coat, and she watched with interest as I tried to close it. "You see," she said, "that is the interview."
-? What is the main idea of the text? | A small island found doctors by describing honestly how hard life there was. | island/fara ; doctor/doctors ; honest/honestly/truth/advertisement/real/bad
-? Why did Ailsa's advertisement work, according to the text? Give evidence. | It was honest: it included the bad parts, and other islands failed when they took out the rain. | honest/honesty/true/truth/real ; bad parts/storm/rain/photograph/sky/money
+? What is the main idea of the text? | A small island found doctors by describing honestly how hard life there was. | island/fara ; doctor/doctors ; honest/honestly/honesty/truth/true/advertisement/advert/ad/real/bad/share/shared/sincere
+? Why did Ailsa's advertisement work, according to the text? Give evidence. | It was honest: it included the bad parts, and other islands failed when they took out the rain. | honest/honestly/honesty/true/truth/truthful/real/realistic/reality/sincere ; bad/storm/rain/rains/weather/photograph/photo/picture/sky/money/difficult/hard/problem
 Q detail 2 | Why had young doctors not wanted the job?
-+ They were worried about facing emergencies without help | Temían estar solos ante algo grave.
++ They feared emergencies without help | Temían estar solos ante algo grave.
 c The pay was extremely low | El sueldo era razonable.
-o There was nowhere for them to live | Incluía una casa.
+c There was nowhere for them to live | Incluía una casa.
 o They couldn't swim | No se da ese motivo.
 > young doctors were afraid of being alone with a serious problem
 Q inference 3 | Why didn't Ailsa want to offer more money?
@@ -559,7 +559,7 @@ o The island had no money left | No se dice.
 e She thought that doctors earned too much | No critica los sueldos.
 c Her neighbours were against it | Algunos lo propusieron.
 > If someone came for the money, she argued, they would leave for more money.
-Q reference 4 | "They were interviewed in the school, in kitchens." Who were interviewed?
+Q reference 4 | "They were interviewed in the school, in kitchens..." Who was interviewed?
 + The eleven doctors | Pasaron un fin de semana en la isla.
 r All the people who applied | Solo invitaron a once.
 r The islanders | Ellos hacían las entrevistas.
@@ -568,11 +568,11 @@ r The singer and the police officer | No eran médicos.
 Q inference 5 | "The islanders had not thought of that." What does this show?
 + The best solution came from the candidates | Compartir el puesto fue idea de ellos.
 c The islanders refused the suggestion | La aceptaron.
-r Marta and Olly had planned everything together | Lo dijeron por separado.
+c Marta and Olly had planned everything together | Lo dijeron por separado.
 e The islanders were not intelligent | El texto no los critica.
 > Each of them had said separately that the work was too much for one person
 Q inference 6 | What do we learn from the story about the fisherman?
-+ On Fara, people depend on each other | Ayudaron la maestra y la granjera.
++ People on Fara help each other | Ayudaron la maestra y la granjera.
 c A helicopter arrived just in time | No pudo salir en once horas.
 o Marta wants to leave the island | No se dice.
 e The island is safe now that it has doctors | El peligro no ha desaparecido.
@@ -584,7 +584,7 @@ o The conversation is finished | No es el sentido.
 c The interview should really take place indoors | Ocurre bajo la lluvia.
 > When I visited, it had been raining for six days.
 Q synthesis 0 | Which sentence best summarises the text?
-+ Honesty attracted the right people when money and silence had not | Describir lo malo también funcionó.
++ An honest advert found the right doctors | Describir lo malo también funcionó.
 e Any small place can find a good doctor quickly if it uses the internet | Otras islas tuvieron menos éxito.
 c The island finally offered a higher salary | Rechazaron esa idea.
 r A farmer became a doctor to save her island | Ailsa solo ayudó.

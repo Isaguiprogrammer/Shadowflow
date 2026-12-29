@@ -1,0 +1,566 @@
+## four-day-week | The Four-Day Week Experiment | Work | interview | content/audio/ls/en/B2_0
+M: With me is Professor Helen Marsh, who has been studying the four-day working week. Professor, what did you actually find?
+F: We followed sixty companies for six months. Employees worked four days instead of five, with no loss of pay. The results surprised even us. Productivity stayed broadly the same, and in several firms it rose.
+M: That seems counterintuitive. Surely if people work less, they achieve less?
+F: That is the assumption, but it doesn't always hold. When people know they have a long weekend ahead, they waste less time in meetings and are less easily distracted. Sick leave also fell by almost a third.
+M: So it's all good news?
+F: Not quite. Some workers found the four days more intense, and a few said they felt more stressed, not less. And in sectors like healthcare, where somebody must always be on duty, it is far harder to organise.
+M: Yet nine out of ten of the companies decided to continue.
+M: Is there a risk that employers might simply expect the same work in fewer hours?
+F: That is a real danger, and some of the firms reported exactly that. If the four-day week turns into five days of work compressed into four, then you have not given anyone a benefit, you have merely made the week more tiring. The companies that did best were those that rethought how work was organised. They cut pointless meetings, banned long email chains and trusted people to manage their own time.
+F: Which tells you something. Although I'd be careful about reading too much into it. These were firms that volunteered, so they were probably more open to change than average. We can't assume the same results would appear in, say, a factory.
+M: Is this the future of work, then?
+F: I'd say it's one possible future. What I'm more confident of is that the five-day week will no longer be taken for granted. Once people have seen an alternative that works, it becomes difficult to go back to the old assumptions.
+? What made some companies more successful than others in the experiment? | They changed how the work was organised: they cut pointless meetings and long email chains, and they trusted their staff. | meeting/meetings/email/emails/trust/trusted/time ; cut/organised/reorganised/rethought/changed/organisation/banned/manage/fewer
+? Is the professor sure that the four-day week would work everywhere? Give evidence. | No: the firms had volunteered, so they were more open to change, and it is harder in places like hospitals or factories. | no/not/careful/cautious/unsure ; volunteered/volunteer/volunteers/open/healthcare/hospital/hospitals/factory/factories/typical
+Q detail 2 | How did output change during the trial?
++ It held steady, and in places it improved | Se mantuvo y en varias empresas subió.
+c It dropped at first and then slowly recovered | No habla de ninguna caída.
+r It fell by nearly a third in most companies | Lo que bajó un tercio fueron las bajas médicas.
+e It went up in every firm that took part | Solo subió en algunas.
+> Productivity stayed broadly the same, and in several firms it rose.
+Q inference 4 | According to the professor, how can people get as much done in four days?
++ The prospect of extra rest keeps them focused | Saber que viene un descanso largo evita distracciones.
+r They make up the missing hours at the weekend | El fin de semana largo es para descansar.
+o They are paid a bonus if they finish early | Cobran lo mismo; no hay primas.
+c They hold longer meetings to plan the week | Pierden menos tiempo en reuniones.
+> When people know they have a long weekend ahead, they waste less time in meetings
+Q detail 6 | Where is the shorter week hardest to introduce?
++ In services that can never close | En sanidad siempre tiene que haber alguien.
+r In offices that depend on long email chains | Es algo que las mejores empresas eliminaron.
+r In firms where people feel stressed | El estrés es otra desventaja, no un sector.
+o In companies with very few employees | No habla del tamaño de las empresas.
+> where somebody must always be on duty
+Q reference 9 | "Some of the firms reported exactly that." What had those firms noticed?
++ The same workload being squeezed into less time | Cinco días de trabajo metidos en cuatro.
+c A clear benefit for every member of staff | Es justo lo contrario del peligro que describe.
+r A sharp rise in the days lost to illness | Las bajas médicas disminuyeron.
+r Too much freedom in the way people planned their day | Esa confianza dio buenos resultados.
+> If the four-day week turns into five days of work compressed into four
+Q inference 10 | Why does she warn against drawing firm conclusions?
++ The companies had chosen to join, so they weren't typical | Eran voluntarias y más abiertas al cambio.
+o Six months was too short a time to measure anything | No critica la duración.
+c The results from factories had been disappointing | Solo imagina qué pasaría en una fábrica.
+r The workers were afraid to admit that they felt tired | Algunos sí lo dijeron.
+> These were firms that volunteered, so they were probably more open to change than average.
+Q tone 12 | How does the professor sound at the end?
++ Hopeful, but careful not to promise too much | Lo llama un futuro posible, no el único.
+e Certain that every country will soon adopt the idea | Habla de una posibilidad.
+c Resigned to seeing the old system return | Cree que será difícil volver atrás.
+o Annoyed that the interviewer doubts her figures | No hay enfado en ningún momento.
+> I'd say it's one possible future.
+Q synthesis 0 | Which statement best sums up what she believes?
++ A shorter week works when the work itself is redesigned | Las mejores replantearon cómo se trabajaba.
+e Cutting one day makes all employees happier and healthier | Algunos se sintieron más estresados.
+c Working five days is still the only realistic way to run a business | Dice que ya no se dará por hecho.
+r Companies do well when they push their staff to hurry more | Eso solo hace la semana más cansada.
+> The companies that did best were those that rethought how work was organised.
+
+## noise-city | Noise in the City | Environment | monologue | content/audio/ls/en/B2_1
+F: When we talk about health in cities, we usually think about air pollution. Yet noise may be just as harmful, and far less discussed.
+F: According to a recent European study, roughly one in five city dwellers is exposed to noise levels that the World Health Organization considers damaging. Over time, constant noise has been linked to sleep disturbance, stress, and even heart disease.
+F: One reason it receives so little attention is that we adapt. After a few weeks beside a busy road, we simply stop noticing the traffic. Our conscious minds adjust, but our bodies, it seems, do not. Studies show that people's heart rates still rise in response to sounds they claim not to hear.
+F: Some cities have begun to act. In Paris, for example, sensors have been installed that measure the noise of passing motorbikes, and drivers who exceed a limit receive a fine. Elsewhere, planners are resurfacing roads with quieter materials and planting trees, which can reduce noise by several decibels.
+F: Critics argue that these measures are modest, and they are right. A hedge will not silence an airport. But noise is rarely the result of one big source. It is the accumulation of many small ones, and so it may be that many small remedies are exactly what is needed.
+F: There is a further complication, which is fairness. The people who suffer most from noise are not evenly spread. Studies in several countries show that poorer neighbourhoods, which tend to be closer to motorways, railways and industrial areas, experience far higher levels. So the question of noise is not only about health, it is also about who gets to live in peace. Any serious policy has to address that, and so far most have not.
+F: The harder question is whether we are willing to accept the trade-offs. Quieter cities might mean slower traffic, stricter rules for building sites, and less live music at night. Not everybody will welcome that, and it will take a real conversation to decide what kind of city we want to live in.
+? Why does noise receive so little attention, according to the speaker? | Because we get used to it and stop noticing it, although our bodies still react. | adapt/used/adjust/notice/noticing/ignore ; body/bodies/heart/still/stop/react/traffic/conscious
+? Why does the speaker say that noise is a question of fairness? | Because poorer areas are nearer to motorways, railways and industry, so the people there suffer more noise. | poor/poorer/money/income ; motorway/motorways/railway/railways/industrial/closer/near/nearer/more/higher
+Q inference 1 | What does the speaker suggest about noise at the beginning?
++ It deserves as much attention as dirty air | Puede dañar igual y se habla menos.
+e It has become the main danger to health in cities | Dice que puede ser igual de dañino, no peor.
+o It is easier to measure than other kinds of pollution | No compara cómo se miden.
+c People already talk about it more than they should | Al contrario, se comenta muy poco.
+> Yet noise may be just as harmful, and far less discussed.
+Q detail 3 | What do the studies of heart rates show?
++ We react to sounds even when we've stopped noticing them | El corazón se acelera aunque no los oigamos.
+c The body gets used to traffic after a few weeks | Se acostumbra la mente, no el cuerpo.
+o People who live beside busy roads take less exercise | No se menciona el ejercicio.
+r People pretend not to hear the noise that annoys them | De verdad creen que no lo oyen.
+> people's heart rates still rise in response to sounds they claim not to hear
+Q detail 4 | What is Paris doing about the problem?
++ Charging riders who are too loud | Los sensores detectan el exceso y hay multa.
+r Covering roads with a quieter surface | Eso se hace en otros lugares.
+e Keeping motorbikes out of the centre | Hay multas, no una prohibición.
+r Planting trees beside the noisiest streets | Es una medida de otras ciudades.
+> drivers who exceed a limit receive a fine
+Q inference 5 | "A hedge will not silence an airport." Why does she say this?
++ To admit that the critics have a point | Reconoce que son medidas modestas.
+c To show that planting trees is a waste of money | Defiende sumar muchos remedios pequeños.
+r To complain that airports are never punished | Las multas eran para las motos.
+o To propose moving airports away from cities | Nadie propone eso.
+> Critics argue that these measures are modest, and they are right.
+Q reference 6 | "So far most have not." Most of what have not done something?
++ Policies that deal with noise | No han tenido en cuenta la desigualdad.
+r Poorer neighbourhoods | Son quienes sufren el ruido.
+r Motorways and railways | Son las fuentes del ruido.
+r Studies in several countries | Los estudios sí muestran la desigualdad.
+> Any serious policy has to address that, and so far most have not.
+Q tone 7 | How does the speaker present quieter cities at the end?
++ As a choice with a price that has to be discussed | Habría tráfico más lento y menos música.
+e As a dream that will never come true | No dice que sea imposible.
+c As something that everyone would be delighted with | No a todos les gustará.
+r As a task for builders and musicians to solve | Ellos solo se verían afectados.
+> Not everybody will welcome that
+Q synthesis 0 | Which sentence best sums up the talk?
++ Noise does real harm, and tackling it calls for many small, fair measures | Une el daño, los remedios y la justicia.
+e Unless traffic is banned at once, everybody who lives in a city will fall ill | Nunca propone prohibir el tráfico.
+c Since we soon get used to noise, there is little need for new rules or fines | El cuerpo no se acostumbra.
+r Cities have solved the problem by measuring motorbikes and planting hedges | Solo son primeros pasos.
+> so it may be that many small remedies are exactly what is needed
+
+## museum-returns | Should Museums Return Artefacts? | Culture | dialogue | content/audio/ls/en/B2_2
+F: The debate about returning artefacts to their countries of origin is becoming harder to avoid. Where do you stand, Tom?
+M: I'm sympathetic, but I think the picture is more complicated than campaigners suggest. Many of these objects were acquired in the nineteenth century, under conditions that we would now find unacceptable. But some were bought legitimately, and it's often difficult to tell which is which.
+F: Surely that's a reason to examine each case, rather than defend the status quo?
+M: I agree, and some museums have started to do that. What worries me is the idea that everything should simply be sent back. A museum like the British Museum lets millions of people see work from every continent in one place. If you disperse it, you lose that.
+F: But that argument assumes that people from the countries concerned can't visit, or that they don't matter. And in many cases, the issue is not access, but dignity. These are sacred objects, taken in war.
+F: Do you think public opinion is shifting?
+M: Certainly, and quite quickly. A decade ago, the idea of giving things back was seen as eccentric. Now, several major institutions have returned items, and visitors increasingly ask about how objects got here. I think museums which refuse to engage will find themselves looking out of date, and not just ethically, but in terms of attracting visitors.
+M: That's a fair point, and I'd concede it for items like that. Perhaps the answer is a mixed one: returns in the clearest cases, long-term loans in others, and shared curation so that the stories are told by those who know them best.
+F: I'd like to see museums go further. Offering a loan to a country of an object that was taken from it still treats the museum as the owner.
+M: True, though a compromise that is actually achieved may be better than a principle that is never put into practice.
+? What solution does Tom suggest? | A mixture: return the clearest cases, lend other objects for a long time and share the work of telling their stories. | return/returns/returned/back/clear/clearest ; loan/loans/lend/share/shared/curation/mixed/mixture
+? Why does the woman object to loans? | Because lending an object back still treats the museum as the owner of something that was taken. | owner/own/owns/belong/belongs/ownership ; museum/museums/taken/stolen/country/loan
+Q detail 2 | Why does Tom find the question complicated?
++ The history of each object isn't always clear | Cuesta distinguir lo comprado de lo robado.
+c Nearly all the objects were bought honestly | Dice que solo algunos.
+o Nobody knows which countries they came from | La duda es cómo se adquirieron.
+r Campaigners can't agree on what they want | Dice que simplifican, no que discutan entre ellos.
+> it's often difficult to tell which is which
+Q vocabulary 3 | "Rather than defend the status quo." To defend the status quo is to...
++ argue for leaving things as they are | Es mantener la situación actual.
+r guard the objects against thieves | «Defend» aquí es defender una postura.
+c change the rules as quickly as possible | Es justo lo opuesto.
+o speak on behalf of poorer countries | No tiene ese sentido.
+> rather than defend the status quo
+Q inference 4 | What is Tom afraid of losing if everything is sent back?
++ A chance to see many cultures under one roof | Valora reunir obras de todos los continentes.
+r The right to examine each case separately | Está de acuerdo con hacerlo.
+o The money that visitors spend on tickets | No habla de dinero.
+e The existence of every museum in Britain | No llega a decir eso.
+> A museum like the British Museum lets millions of people see work from every continent in one place.
+Q inference 5 | What does the woman think that Tom's argument ignores?
++ The respect owed to those who lost the objects | Para ella es cuestión de dignidad.
+o The cost of keeping old objects in good condition | No menciona la conservación.
+c The number of people who enjoy large museums | Eso es lo que él destaca.
+r The soldiers who gave their lives in those wars | La guerra es cómo se tomaron los objetos.
+> in many cases, the issue is not access, but dignity
+Q detail 7 | How have attitudes changed, according to Tom?
++ A view that once seemed odd is now taken seriously | Hace diez años parecía excéntrico.
+c Visitors have lost interest in the origin of objects | Preguntan cada vez más.
+r Museums refuse to talk because they fear for their visitors | Los que callan quedarán anticuados.
+e All the major institutions have emptied their rooms | Varias han devuelto algunas piezas.
+> A decade ago, the idea of giving things back was seen as eccentric.
+Q inference 9 | What bothers the woman about loans?
++ They suggest that the museum is still in charge | La trata como dueña de lo que tomó.
+o They cost the borrowing country far too much | No habla del precio.
+r They last too long to be useful to anyone | «Long-term» es la idea de Tom, no su queja.
+c They have been turned down by most countries | No dice que las rechacen.
+> still treats the museum as the owner
+Q synthesis 0 | How do the two positions compare at the end?
++ Both want change, but he puts the possible before the ideal | Él prefiere un acuerdo real a un principio.
+c They agree that lending objects is the fairest answer | A ella los préstamos no le bastan.
+r She would accept a compromise, while he insists on principle | Es al revés.
+e Neither of them has given way on a single point | Él le da la razón en algunos casos.
+> a compromise that is actually achieved may be better than a principle that is never put into practice
+
+## no-smartphone | Why I Gave Up My Smartphone | Technology | monologue | content/audio/ls/en/B2_3
+M: Eighteen months ago, I did something that my friends considered either brave or ridiculous. I replaced my smartphone with a basic phone that can do little more than make calls and send texts.
+M: It wasn't a sudden decision. For a while I'd noticed that I was reaching for the phone without thinking, sometimes dozens of times an hour, and rarely for anything useful. One evening, I realised I had spent forty minutes scrolling and couldn't remember a single thing I'd seen.
+M: The first few weeks were awkward. I couldn't pay for parking, find my way around without a paper map, or check the weather. At one point I missed a train because I hadn't been able to look up the timetable. I seriously wondered whether I'd made a mistake.
+M: But gradually, something changed. I started reading again. I noticed the people on the bus rather than ignoring them. Conversations lasted longer because nobody was checking anything. My sleep improved, which I hadn't expected, though I suppose I should have.
+M: I don't want to exaggerate. There are real costs. I rely on friends for directions, and some services are almost impossible to use without an app. And it would be dishonest to pretend I never feel the pull of what I'm missing.
+M: There is also something I did not expect, which is boredom. For years I had thought of boredom as an enemy, something to be filled at once with a screen. Without the phone, I started to have the odd quiet minute, waiting for a bus or standing in a queue, and my mind wandered. I had some of my best ideas in those moments. I'm not claiming it is a cure for anything, but I think we underestimate how much we need empty time.
+M: But I wouldn't go back. I now think of attention as something precious that I'd been giving away for free. Whether that matters to you is for you to decide. I only know that I'd rather spend it deliberately.
+? What problems did the speaker have without a smartphone? | He couldn't pay for parking, find his way or check timetables, and he missed a train. | parking/map/weather/train/timetable/directions/app/services ; couldn't/could/missed/difficult/lost/hard/without/impossible/problem
+? What good things happened to him? | He read more, slept better, talked to people for longer and had good ideas in quiet moments. | read/reading/sleep/slept/conversations/people ; ideas/better/longer/improved/notice/noticed/more/attention
+Q inference 2 | What worried him about the way he used his phone?
++ It was a habit that gave him almost nothing | Lo miraba sin pensar y sin utilidad.
+r He kept forgetting where he had put it | Olvidaba lo que había visto, no el teléfono.
+c He spent whole evenings on useful messages | Casi nunca era algo útil.
+o His friends complained that he never answered | No menciona quejas.
+> reaching for the phone without thinking, sometimes dozens of times an hour, and rarely for anything useful
+Q detail 3 | What was hard during the first few weeks?
++ Everyday tasks that usually depend on an app | Aparcar, orientarse, ver el tiempo.
+r Explaining the decision to friends who laughed at him | Su opinión fue al principio, no una dificultad.
+o Learning to write messages on a tiny keyboard | No habla del teclado.
+e Every single journey, as he kept missing trains | Perdió uno solo.
+> I couldn't pay for parking, find my way around without a paper map, or check the weather.
+Q inference 4 | "Which I hadn't expected, though I suppose I should have." What does he mean?
++ Better sleep was a predictable result | Era lógico, pero no lo pensó.
+r He ought to have gone to bed earlier | «Should have» se refiere a preverlo.
+c He regrets getting rid of his old phone | No volvería atrás.
+o He needed a doctor's advice about resting | No menciona a ningún médico.
+> My sleep improved, which I hadn't expected
+Q tone 5 | Why does he talk about "real costs"?
++ To be fair about the disadvantages | No quiere exagerar los beneficios.
+c To persuade listeners to keep their phones | Solo reconoce los inconvenientes.
+r To explain what he paid for the new phone | «Costs» no es dinero aquí.
+e To prove that nobody can live without apps | Él lo está haciendo.
+> it would be dishonest to pretend I never feel the pull of what I'm missing
+Q inference 6 | What has he discovered about boredom?
++ It leaves space in which ideas can appear | Se le ocurrieron cosas en la espera.
+c It is an enemy that must be kept away | Eso pensaba antes.
+e It can cure most of the problems of modern life | Dice que no es una cura.
+r It goes away after a minute or two in a queue | La cola es donde aparece, y lo agradece.
+> I had some of my best ideas in those moments.
+Q reference 7 | "Something precious that I'd been giving away for free." What was he giving away?
++ His attention | Ahora prefiere gastarla a propósito.
+r His old phone | Lo cambió, pero no habla de eso.
+o His private data | No menciona la privacidad.
+r His best ideas | Son de la parte anterior.
+> I now think of attention as something precious
+Q synthesis 0 | Which statement best sums up his experience?
++ It has been inconvenient, but he feels that he gained more than he lost | Hay costes, pero no volvería.
+e Anybody who still owns a smartphone is throwing their life away every day | Deja que cada uno decida.
+c The experiment failed because too many services now require an app | Sigue adelante, pese a todo.
+r He bought a basic phone in order to sleep better and start reading again | Fueron consecuencias, no el motivo.
+> But I wouldn't go back.
+
+## bakery-pressure | A Small Business Under Pressure | Business | interview | content/audio/ls/en/B2_4
+F: I'm talking to Priya Shah, who runs a bakery in Leeds. Priya, how has the last year been?
+W: Frankly, exhausting. Our costs for flour, butter and energy have risen so much that on some days we are working for almost nothing. I've had to put prices up twice, and I can see customers hesitating.
+F: Have you lost many?
+W: Fewer than I feared. People are loyal when they feel you're honest with them. I put a note on the counter explaining why prices had changed, and several people told me they appreciated it.
+F: What about staff?
+W: That's the part that keeps me awake. I can't offer big pay rises, but I don't want to lose my team, because training someone takes months. So instead I've tried to make things flexible. If someone needs to leave early to collect a child, that's fine.
+F: Do you ever think of giving up?
+F: How do you find the paperwork side of running a business?
+W: Dreadful, to be honest. I spend almost every Sunday evening on invoices, tax and orders, when I should be resting. I considered hiring someone, but that is another cost I can't afford. So I do it myself, usually with a cup of tea and a good deal of grumbling. It is the part nobody tells you about when you decide to open a shop.
+W: Of course, on bad days. But then somebody comes in and says that my bread has made their morning, and it reminds me why I started. The difficulty is that a good feeling doesn't pay the electricity bill.
+F: What would help you most?
+W: Honestly, not grants, which come with a lot of paperwork. Something simple, like lower business rates, would make a real difference. I'm not asking for charity, just a fair chance to survive.
+? How has Priya tried to keep her customers and her staff? | She explained the new prices honestly on a note, and she lets her staff have flexible hours. | honest/note/explain/explained/explaining/open ; flexible/flexibility/early/child/hours/leave
+? Why doesn't Priya give up? | Because customers tell her that her bread makes them happy, and that reminds her why she started. | bread/customer/customers/somebody/people ; morning/remind/reminds/happy/started/love/loves/enjoy
+Q inference 2 | What has Priya noticed since she put her prices up?
++ Customers think twice before they buy | Los ve dudar en la tienda.
+e Most of her customers have disappeared | Perdió menos de los que temía.
+o People have started to bake at home | No lo menciona.
+r Butter and flour have become harder to find | Son más caros, no más escasos.
+> I can see customers hesitating
+Q detail 4 | How did she keep people's loyalty?
++ By being open about her reasons | Explicó la subida en una nota.
+c By bringing the prices down again | Las subió dos veces y no las bajó.
+r By offering them bread every morning | Lo de la mañana es un elogio.
+o By learning everybody's name | No lo dice.
+> I put a note on the counter explaining why prices had changed
+Q detail 6 | What does she offer her staff in place of more money?
++ A timetable that fits around family life | Pueden salir antes a buscar a un hijo.
+r Several months of extra training | Formar a alguien lleva meses; no es una ventaja.
+c A generous increase later in the year | No puede ofrecer grandes subidas.
+o A share of what the shop earns | Nadie menciona repartir ganancias.
+> If someone needs to leave early to collect a child, that's fine.
+Q tone 9 | How does she talk about the paperwork?
++ With humour, although it wears her out | Té y quejas cada domingo.
+e With fury at the people who invented it | Refunfuña, pero sin furia.
+c With pride at how well she now does it | Lo llama espantoso.
+o With fear of making an expensive mistake | No habla de errores.
+> usually with a cup of tea and a good deal of grumbling
+Q inference 10 | "A good feeling doesn't pay the electricity bill." What does she mean?
++ Loving the job isn't enough to keep the shop open | La ilusión no cubre los gastos.
+c Praise from customers no longer matters to her | Le recuerda por qué empezó.
+r Her customers ought to help with the energy costs | Es una forma de hablar.
+o She forgot to pay for the electricity last month | No se dice nada de eso.
+> it reminds me why I started
+Q inference 12 | Why wouldn't grants be much help to her?
++ Applying for them would eat up more of her time | Traen mucho papeleo, y ya le sobra.
+o They have to be paid back within a year | No lo menciona.
+c She believes that the business is doing well | Pide poder sobrevivir.
+r They would make her business rates go up | Los impuestos son otra petición.
+> Honestly, not grants, which come with a lot of paperwork.
+Q synthesis 0 | Which statement best describes Priya's situation?
++ She loves her work and her team, but staying open is a constant struggle | Une el cariño y las dificultades.
+c Thanks to her loyal customers, her worries about money are finally over | Sigue sin poder con los gastos.
+e She has made up her mind to close the bakery unless somebody helps her | Lo piensa solo en días malos.
+r She is sorry that she opened a shop, because nobody values her bread | Un cliente le agradece el pan.
+> just a fair chance to survive
+
+## launch-date | Can We Launch in March? | Work | dialogue | guion F=bf_emma M=bm_george
+F: Owen, have you got two minutes? I've just seen the plan for the new booking system, and it says we're going live on the third of March. Please tell me that's a typing mistake.
+M: Ah. No, that's, er, that's the date I gave the directors on Monday. I was going to mention it.
+F: Right. Because the last time we spoke, we'd agreed on April. We haven't even started testing it with real customers.
+M: I know, I know. But hear me out. Easter's our busiest time by miles. If we wait until April, we'll be switching systems in the middle of it, and that's asking for trouble. March is quiet. If something goes wrong, hardly anybody will notice.
+F: I can't argue with that. What I'm not comfortable with is rushing the testing to get there. My team will be the ones on the phone, explaining to angry customers why their booking has vanished.
+M: Nobody's rushing anything. We'd just be doing it a bit, well, faster.
+F: Owen, that's what you said about the website.
+M: OK, that's fair. The website was a mess, and I should've listened to you.
+F: I'm not bringing it up to win the argument. I'd just rather not live through that August again.
+M: So what would make you happy? And please don't say April.
+F: What if we did it in two stages? We open the new system in March, but only for the Bristol office. They're small, they're patient, and they owe me a favour. If it holds up for three weeks, everybody else moves over after Easter.
+M: Hmm. I'd have to go back to the directors and tell them it's only half a launch.
+F: Or you could tell them it's a launch with a safety net. It's all in how you put it.
+M: You've had that line ready since you walked in, haven't you?
+F: Since about eight o'clock this morning, actually. Shall I draft the email, or do you want to pretend it was your idea?
+M: You write it. I'll, er, I'll make the coffee.
+? Why is the woman's team so important in this discussion? | Her team answers the phone, so they would have to deal with angry customers if the system failed. | phone/phones/call/calls/answer/explain/explaining ; angry/customer/customers/booking/bookings/complaints
+? What compromise do they reach? | They will open the system in March for the Bristol office only, and the others will join after Easter. | bristol/small/one office/stages/two ; march/easter/after/later/three weeks
+Q tone 2 | "I was going to mention it." How does Owen feel at this moment?
++ Uncomfortable, because he's been caught out | Cambió la fecha sin avisar.
+c Proud, because the directors liked his plan | No cuenta su reacción; suena incómodo.
+o Hurt, because she reads his private papers | Era un plan de trabajo.
+e Furious, because she never trusts him | No está enfadado.
+> that's the date I gave the directors on Monday
+Q detail 4 | Why does Owen want to launch in March?
++ Any problem would affect fewer people | Es un mes tranquilo.
+r The directors refused to wait any longer | Fue él quien les dio la fecha.
+c It's when the company is at its busiest | La temporada fuerte es Semana Santa.
+o The old system is about to stop working | Nadie lo dice.
+> If something goes wrong, hardly anybody will notice.
+Q inference 5 | What worries the woman most?
++ Her own staff will have to face the complaints | Su equipo atiende el teléfono.
+c Owen's reason for choosing March makes no sense | Reconoce que tiene razón en eso.
+r The customers will be away on holiday at Easter | Es cuando más reservan.
+o The company's telephones are old and unreliable | No habla de los aparatos.
+> My team will be the ones on the phone
+Q inference 8 | Why does she bring up the website?
++ Going too fast has caused them trouble before | Aquel lanzamiento fue un desastre.
+r The new system can only be opened on the website | Es un proyecto anterior.
+c It was a success that Owen would like to repeat | Él admite que fue un desastre.
+e Owen has never finished a project properly | Solo recuerda un caso.
+> The website was a mess
+Q detail 11 | What does she suggest?
++ Trying the system in one place first | Solo la oficina de Bristol en marzo.
+r Moving the Bristol office after Easter | Bristol va primero; los demás, después.
+c Delaying the launch by three weeks | Tres semanas es la prueba.
+o Asking Bristol to answer the phones | Le deben un favor, pero no es ese.
+> We open the new system in March, but only for the Bristol office.
+Q inference 14 | What has Owen just realised?
++ She arrived with a solution already prepared | Tenía la frase lista.
+c She has been making it all up as she spoke | Lo pensaba desde las ocho.
+r She has been to see the directors without him | Es él quien tiene que ir.
+o She is hoping to take over his job one day | No hay ninguna señal de eso.
+> You've had that line ready since you walked in, haven't you?
+Q synthesis 0 | How is the disagreement settled?
++ Both give a little, helped by tact and good humour | Marzo para uno, prudencia para la otra.
+c Owen uses his position to bring the argument to an end | Acepta la idea de ella.
+r They leave it to the directors to pick one of two dates | Solo les comunicarán el plan.
+e She wins completely, and the date in March is dropped | Marzo se mantiene para una oficina.
+> Or you could tell them it's a launch with a safety net.
+
+## lost-property | The Trombone on the Shelf | Travel | interview | guion M=bm_lewis F=bf_isabella
+M: I'm in a basement underneath a very large railway station, and I'm surrounded by umbrellas. With me is Carol Finch, who's run the lost property office here for nineteen years. Carol, be honest. Do people ever come back for these?
+F: For an umbrella? Hardly ever. They assume it's gone, or they can't face the queue. The odd thing is, the cheaper something is, the more upset people can be. I've seen a grown man cry over a woolly hat.
+M: A woolly hat?
+F: His wife had knitted it. She'd died that spring. So, you see, you learn not to look at an object and decide what it's worth. That's the first thing I teach anybody who starts here.
+M: And the valuable stuff? Laptops, jewellery?
+F: Laptops go home within a day or two. People ring before the train's even reached the next station. Jewellery's trickier, because we can't just hand it over. I'll ask them to describe it, and if somebody says, "Oh, you know, it's a gold ring, sort of round", well, that tells me quite a lot about them.
+M: So you do get people trying it on.
+F: Now and then. Not as often as you'd think, though. Most people are honest. They're just hopeless with details. Ask someone what colour their suitcase is, and they'll look at you as if you'd asked for their blood type.
+M: What's the strangest thing you've ever had in?
+F: Everybody asks me that, and everybody wants me to say false teeth. We do get teeth, for what it's worth. But the one I still think about is a trombone. It sat on that shelf for eleven months, and then a girl of about fifteen turned up and said, very quietly, that she'd left it behind on purpose.
+M: On purpose? Why?
+F: She'd had enough of lessons. And then, she said, she'd started to miss it. I didn't ask any questions. I just blew the dust off and gave it back.
+M: Do you ever lose things yourself?
+F: Constantly. I left my lunch on the number twelve bus this morning. I haven't rung them. I know exactly what those places are like.
+? Why did the man cry over a woolly hat? | Because his wife, who had died, had made it for him. | wife/she ; knitted/made/died/dead/death/knit
+? What happened with the trombone? | A girl left it on purpose because she was tired of lessons, but later she missed it and went back for it. | purpose/lessons/lesson/tired/enough/deliberately ; miss/missed/back/returned/return/collected/again
+Q inference 2 | Why do most of the umbrellas stay in the office?
++ Their owners don't even try to get them back | Creen que se perdió o les da pereza la cola.
+r Their owners can't describe them well enough | Eso lo cuenta de anillos y maletas.
+c Carol is not allowed to give them away | No pone obstáculos con los paraguas.
+o Most of them are broken when they arrive | No habla de su estado.
+> They assume it's gone, or they can't face the queue.
+Q inference 4 | What does the story of the hat teach new members of staff?
++ What something costs says little about what it means | Un gorro barato podía serlo todo para él.
+c They should work out the value of each object carefully | Es justo lo que no hay que hacer.
+o Clothes made by hand ought to be kept for longer | No menciona plazos.
+r Men are more careless than women with their things | Solo cuenta un caso.
+> you learn not to look at an object and decide what it's worth
+Q inference 6 | "It's a gold ring, sort of round." What does Carol conclude about someone who says this?
++ The ring may well belong to somebody else | Quien lo describe así quizá miente.
+c The person has owned the ring for many years | Lo describiría mucho mejor.
+r The ring has been damaged on the train | «Sort of round» es una descripción vaga.
+o The person is too rich to care about it | No habla de dinero.
+> well, that tells me quite a lot about them
+Q vocabulary 7 | "So you do get people trying it on." Here, "trying it on" means...
++ attempting to cheat | Fingen que el objeto es suyo.
+r checking the size | Es el sentido de probarse ropa.
+c telling the truth | Es lo contrario.
+o losing their temper | No tiene ese significado.
+> So you do get people trying it on.
+Q detail 12 | Why had the girl left her trombone behind?
++ She wanted to escape from her music classes | Estaba harta de las clases.
+r She had been too shy to ask for help with it | Habló bajito al volver, nada más.
+o Her family could no longer pay for the instrument | No se menciona.
+c She had forgotten it when she changed trains | Lo dejó a propósito.
+> She'd had enough of lessons.
+Q tone 14 | What is funny about the end of the interview?
++ Carol gives up on her lunch as quickly as others do on umbrellas | Ella tampoco llama para reclamar.
+c Carol boasts that she never leaves anything on a bus | Pierde cosas todo el tiempo.
+r Carol finds her own lunch on a shelf in the office | Se quedó en el autobús.
+o Carol is so hungry that she wants to finish the conversation | No dice que tenga hambre.
+> I haven't rung them.
+Q synthesis 0 | What kind of person does Carol seem to be?
++ Someone who treats both people and their belongings with tact | Devolvió el trombón sin preguntar.
+e Someone who suspects that nearly every traveller is a thief | Cree que la mayoría es honrada.
+c Someone who has grown tired of listening to other people's stories | Aún piensa en ellas.
+r Someone who keeps her best service for the most valuable objects | No juzga por el precio.
+> I didn't ask any questions.
+
+## phone-calls | Why Didn't You Just Text? | Communication | dialogue | guion M=bm_fable F=bf_alice
+M: Welcome back to Mixed Signals. I'm Rob, and I'm in trouble with my co-host, because on Sunday I did something unforgivable. Jess, tell the listeners.
+F: He phoned me. No message first, no warning. My phone just started ringing, like it was 1995.
+M: I wanted to ask you a question!
+F: I thought somebody had died, Rob. I ran in from the garden with one shoe on. And the question was, "What was the name of that Greek restaurant?"
+M: Which took you four seconds to answer. If I'd texted, we'd have been going backwards and forwards all afternoon.
+F: Or I'd have replied when it suited me, which is the whole point. When you ring, you're basically saying that whatever I'm doing can wait.
+M: See, I'd never looked at it like that. To me, a call's a compliment. It says, I'd rather hear your voice than look at a screen.
+F: And that's lovely, in theory. But not everyone's good on the phone. I can't see your face, I talk over you, and then there's that awful bit at the end where nobody knows how to say goodbye.
+M: OK, I'll give you the goodbye bit. "Right then. Anyway. Well." It goes on for ever. But can I put the other side? My mum's eighty-one. If I send her a message, I get a thumbs-up, and that could mean anything. When I ring, I know within about three words whether she's all right.
+F: No, that's true. My dad's the same. He'll type "All fine here", and it turns out the kitchen's flooded.
+M: So you do ring your dad?
+F: Every Thursday. But he knows it's coming. That's my rule, really. I'm not against calls, I'm against surprises.
+M: So if I'd texted, "Can I ring you in five minutes?"
+F: I'd have said yes, and I'd have had both shoes on.
+M: Right, that's our question for this week, then. Does a phone call need an appointment? Get in touch and let us know. And, er, please don't ring. Jess is the one who answers.
+? Why does Jess dislike unexpected calls? | They frighten her and interrupt her, as if what she is doing were not important. | interrupt/interrupts/wait/busy/suited/suits/surprise/surprises/warning ; frighten/frightened/scared/panic/worried/died/doing/important/time
+? Why does Rob think that calling his mother is better than writing to her? | Because her voice tells him how she really is, while a thumbs-up could mean anything. | voice/hear/sound/sounds/words/ring ; all right/okay/how she is/feels/feeling/anything/thumbs-up/thumbs/really
+Q inference 4 | Why does Jess mention that she had only one shoe on?
++ To show how much the call alarmed her | Creyó que había muerto alguien.
+r To explain that she had lost the other one | Salió corriendo; no la perdió.
+c To show how keen she was to chat with Rob | La llamada la asustó.
+o To complain about the state of her garden | No habla del jardín.
+> I thought somebody had died, Rob.
+Q detail 5 | What practical advantage of calling does Rob point out?
++ It settles small questions faster | Cuatro segundos frente a toda la tarde.
+o It costs less than sending messages | No menciona el precio.
+r It gives people the afternoon to think | La tarde se perdería escribiendo.
+c It lets people answer when they like | Esa ventaja es de los mensajes.
+> we'd have been going backwards and forwards all afternoon
+Q inference 6 | What does an unexpected call say to Jess?
++ That the caller's needs come before hers | Lo que ella hace puede esperar.
+c That the caller enjoys the sound of her voice | Así lo ve Rob.
+r That the caller is willing to wait for her | Es ella quien debe dejarlo todo.
+e That the caller has no manners at all | No llega a decir eso.
+> you're basically saying that whatever I'm doing can wait
+Q detail 8 | What does Jess find awkward about talking on the phone?
++ Bringing the conversation to an end | Nadie sabe cómo despedirse.
+r Seeing her own face on the screen | No puede ver la cara del otro.
+o Speaking when other people can hear her | No lo menciona.
+c Waiting while the other person talks | Ella habla encima del otro.
+> that awful bit at the end where nobody knows how to say goodbye
+Q inference 10 | What does the story about Jess's father show?
++ Rob has a point about written messages | Escribe que todo va bien y no es así.
+c Short messages usually tell the whole truth | Ocultó una inundación.
+o Her father needs help with his new phone | Sabe escribir mensajes.
+e Older people always lie to their children | Es un ejemplo, no una regla.
+> it turns out the kitchen's flooded
+Q reference 12 | "But he knows it's coming." What is "it"?
++ His daughter's weekly call | Lo llama cada jueves.
+r A message from Rob | Rob no escribe a su padre.
+r The water in the kitchen | Es la anécdota anterior.
+r A visit from the family | No habla de visitas.
+> Every Thursday. But he knows it's coming.
+Q synthesis 0 | What do the two of them more or less agree on in the end?
++ Calling is fine as long as the other person expects it | Un aviso antes resolvería el problema.
+e Nobody should ever phone unless there's an emergency | Ella llama a su padre cada semana.
+c Written messages are better than calls in every situation | Ambos ven sus límites.
+r Older people ought to learn how to write clearer messages | Son solo ejemplos.
+> I'm not against calls, I'm against surprises.
+
+## theatre-notice | A Change to Tonight's Performance | Culture | announcement | guion N=bf_emma
+N: Good evening, ladies and gentlemen, and welcome to the Corn Exchange Theatre. Before you take your seats, could we have your attention for a few minutes? There are some changes to tonight's performance, and one or two of them may affect your journey home.
+N: First, the start time. Owing to a problem with the lighting, the play will now begin at eight o'clock, and not at half past seven, as printed on your tickets. The bars on both floors will stay open until then. We'd rather not call it a free drink, but if you show your ticket upstairs, you may find that the coffee costs you nothing.
+N: Secondly, the cast. We're sorry to say that Miriam Cole has lost her voice and won't be appearing tonight. Her part will be played by Tessa Boyd, who stepped in at very short notice last month, and who received, as some of you may remember, the longest applause of the season.
+N: If you'd prefer to wait for Miss Cole, you can exchange your ticket for any performance next week, provided that you do so before the play begins. Once the doors have closed, we won't be able to help. Refunds, I'm afraid, are only available to those who booked directly with us, and not through an agency.
+N: Now, the interval. Because of the late start, it's been cut from twenty-five minutes to fifteen. If you'd like something to drink, do order it now, and it'll be waiting for you with your name on it. The queue in the interval, as our regulars will tell you, is a drama in itself.
+N: Finally, getting home. We expect to finish at about ten to eleven. The last train to Ashby leaves at five past, and the station's a good ten-minute walk away, so anyone who's relying on it may wish to sit near the back. The staff at the doors will be happy to move you, if there's room.
+N: And please remember to switch off your phones. Not to silent. Off. The second act contains a very long pause, and last night somebody's sister rang in the middle of it. Thank you for your patience, and enjoy the play.
+? What can people do if they don't want to see the play without Miriam Cole? | They can change their ticket for another day next week before the play starts, or ask for a refund if they booked directly. | change/exchange/swap/another/different/refund/money ; next week/before/starts/begins/directly/agency
+? Why might some people prefer to sit near the back? | Because the play finishes only fifteen minutes before the last train, and they need to leave quickly. | train/station/ashby ; quickly/quick/leave/late/last/fast/early/time/miss
+Q detail 2 | Why is the play starting later than planned?
++ There has been a technical fault | Fallan las luces.
+r The leading actress is on her way | No actúa esta noche.
+o Many people haven't arrived yet | No lo dice.
+r The bars are still full of people | Abren más tiempo por el retraso.
+> Owing to a problem with the lighting
+Q inference 2 | What does the announcer hint about the upstairs bar?
++ Ticket holders won't be charged for coffee | «Costs you nothing»: invita la casa.
+e Everything there is free until eight o'clock | Solo habla del café.
+c It'll be closing earlier than the other bar | Las dos siguen abiertas.
+o It's more expensive than the one downstairs | No compara precios.
+> you may find that the coffee costs you nothing
+Q inference 3 | What are we meant to understand about Tessa Boyd?
++ The audience is in good hands | Ya triunfó sustituyendo el mes pasado.
+c She has never played this part in public | Lo hizo el mes pasado.
+r She's still recovering from a lost voice | Es Miriam quien está afónica.
+o She's better known than Miriam Cole | No compara su fama.
+> the longest applause of the season
+Q detail 4 | You booked through an agency and want to see Miriam Cole. What can you do?
++ Choose another date before tonight's play starts | El cambio vale para todos, hasta que empiece.
+c Get your money back from the theatre | Solo si compraste directamente.
+r Decide during the interval whether to stay | Después de cerrar ya no hay cambios.
+o Pay a little extra for a seat next week | No menciona pagos extra.
+> you can exchange your ticket for any performance next week, provided that you do so before the play begins
+Q inference 5 | The queue is "a drama in itself". What does the announcer mean?
++ Getting served can take a very long time | Por eso conviene pedir antes.
+r A short show is put on for those who wait | «Drama» es una broma.
+c Drinks are served quickly in the interval | Aconseja evitar la cola.
+o Regular customers are always served first | Ellos solo conocen el problema.
+> If you'd like something to drink, do order it now
+Q inference 6 | Why might people going to Ashby choose the back rows?
++ To be able to get out quickly | Hay solo quince minutos hasta el tren.
+r To be closer to the station | La distancia es la misma.
+c To make room for latecomers | Se mueven ellos si hay sitio.
+o To hear the actors more clearly | No habla del sonido.
+> The last train to Ashby leaves at five past
+Q synthesis 0 | What is the announcer mainly trying to do?
++ Keep the audience happy by dealing with problems openly and lightly | Avisa, ofrece opciones y bromea.
+e Persuade as many people as possible to come back on a different night | Solo da la opción.
+c Hide the fact that the evening has been very badly affected by problems | Los explica uno por uno.
+r Make sure that everybody spends money at the bars before the play starts | Hasta regala el café.
+> Thank you for your patience, and enjoy the play.
+
+## kitchen-rules | Welcome to My Kitchen | Work | monologue | guion M=bm_daniel
+M: Morning, everyone. Find a bit of wall to lean on, because there aren't any chairs, and there won't be any for the next ten hours either. I'm Declan, I run this kitchen, and for those of you who've watched a lot of cooking programmes, no, I don't throw plates. They're expensive.
+M: Let me start with the thing that nobody believes. Your main job today isn't cooking. It's saying where you are. If you're behind someone with a hot pan, you say "behind". If you're coming round the corner, you say "corner". You'll feel like an idiot. By Friday you'll be doing it in the supermarket.
+M: Second thing. When you make a mistake, and you will, tell me straight away. In my first week, years ago, I burnt a whole tray of lamb, and I hid it in the bin. The chef found it, of course. And he wasn't angry about the lamb. He was angry because he'd just told a table of twelve that it was on its way.
+M: Now, you'll hear people say that you've got to be tough to survive in here. I used to say it myself. I worked under a man who shouted all day long, and I thought, well, that's what a great chef sounds like. It took me far too long to notice that the good cooks kept leaving, and that the ones who stayed had simply stopped asking questions.
+M: So, ask. Ask me the same thing three times if you have to. The only question I can't stand is the one I get on a Saturday night, when it's too late: "Was I supposed to do that?"
+M: Last thing, and then you can have a coffee. The staff meal's at five. You sit down, you eat, and nobody looks at a phone. I don't care how busy we are. You can't look after strangers all evening if nobody's looked after you.
+M: Right. Aprons are on the left, knives are on the right, and the man pretending not to listen is Paolo. He's been here longer than the oven. If he and I ever tell you different things, do what he says. Just, er, don't tell him I said so.
+? Why does Declan want people to admit their mistakes at once? | Because hiding them makes things worse, as when he hid the burnt lamb and the chef had already promised it to customers. | hide/hid/hiding/hidden/tell/know/knew ; lamb/chef/customers/table/worse/late/angry
+? What did Declan learn from the chef who shouted? | That shouting makes good cooks leave and makes the others afraid to ask. | shout/shouted/shouting/angry/tough ; leave/leaving/left/ask/asking/questions/afraid/quiet
+Q tone 1 | "I don't throw plates. They're expensive." What is Declan doing?
++ Joking about the image of the angry chef | Se burla de los programas de cocina.
+c Warning them that he often loses his temper | Dice que no lo hace.
+r Complaining that the restaurant is short of money | El precio es parte de la broma.
+o Inviting them to appear in a television programme | Solo menciona que las habrán visto.
+> no, I don't throw plates
+Q inference 2 | What will have happened by Friday, according to Declan?
++ The habit will have become automatic | Lo dirán hasta en el supermercado.
+r They'll have been sent out to buy food | El supermercado es una broma.
+c They'll have stopped because they feel silly | Se sentirán raros, pero seguirán.
+o They'll be allowed to do some real cooking | No promete eso.
+> By Friday you'll be doing it in the supermarket.
+Q inference 3 | Why was the chef angry about the lamb?
++ He'd made a promise without knowing the facts | Ya lo había anunciado a la mesa.
+r The meat had cost him a great deal of money | No le enfadó la carne en sí.
+c Declan had told him about it in front of customers | Declan lo escondió.
+o Twelve guests had left without paying | Doce es el tamaño de la mesa.
+> he'd just told a table of twelve that it was on its way
+Q inference 4 | What did Declan slowly understand about his old boss?
++ Fear drove talent away and kept the others silent | Los buenos se iban y los demás callaban.
+c Shouting was what turned ordinary cooks into great ones | Eso creyó al principio.
+r The best cooks were the ones who decided to stay | Los buenos se marchaban.
+o He shouted because he was unhappy at home | No explica sus motivos.
+> It took me far too long to notice that the good cooks kept leaving
+Q inference 5 | What's wrong with the question "Was I supposed to do that?"
++ It comes when nothing can be done | Llega cuando ya es tarde.
+r It's something he's asked three times a day | Repetir preguntas no le molesta.
+o It's a polite way of refusing to work | No dice que sea una excusa.
+c It shows that somebody has been listening | Muestra que nadie preguntó antes.
+> The only question I can't stand is the one I get on a Saturday night, when it's too late
+Q detail 6 | What does he say about the staff meal?
++ It goes ahead however full the restaurant is | No le importa cuánto trabajo haya.
+c It's skipped when there are too many customers | Nunca es negociable.
+r It's a chance to check messages and have a coffee | Nadie mira el teléfono.
+o It's prepared every day by a different person | No dice quién cocina.
+> I don't care how busy we are.
+Q synthesis 0 | What impression does Declan give as a boss?
++ Firm about honesty and care, and able to laugh at himself | Reglas claras, humor y cuidado.
+e Convinced that only the toughest people deserve to work for him | Ya no piensa así.
+c Certain that he knows better than anybody else in the kitchen | Manda hacer caso a Paolo.
+r So nervous about his new staff that he leaves everything to Paolo | Lo de Paolo es respeto y broma.
+> You can't look after strangers all evening if nobody's looked after you.
