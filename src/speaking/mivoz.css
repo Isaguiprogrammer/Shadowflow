@@ -1,0 +1,10 @@
+.sf-mv{box-sizing:border-box;max-width:640px;margin:14px 16px;padding:16px;border-radius:16px;border:1px solid var(--line,#2b3a4d);background:var(--card,#18222e);overflow-wrap:anywhere}
+.sf-mv h3{margin:0 0 4px;font-size:18px}
+.sf-mv .msg{margin:0}
+.sf-mv .sf-q{font-weight:700;margin:10px 0}
+.sf-mv .sf-b{display:flex;flex-wrap:wrap;gap:8px}
+.sf-mv .sf-b button,.sf-share{min-height:44px;padding:0 14px}
+.sf-mv button.rec{outline:2px solid #e5484d}
+.sf-rt{border-color:var(--a)}
+.sf-share{width:100%;margin-top:10px}
+@media (min-width:801px){.sf-mv{margin:16px auto}}

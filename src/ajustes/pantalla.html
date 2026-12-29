@@ -10,7 +10,7 @@
     <div class="st-row"><span class="st-ic">🎓</span><div class="grow"><b>Idioma que estudias</b><small>Cada idioma guarda su propio progreso</small></div><button id="s-tl" class="st-tlbtn" onclick="tlPicker()">🇬🇧 Inglés</button></div>
     <div class="st-row nat-pick"><span class="st-ic">🌍</span><div class="grow"><b>Idioma de las traducciones</b><small>Tu idioma nativo</small></div><select id="s-nat" class="st-sel"></select></div>
     <div class="st-row"><span class="st-ic">🔤</span><div class="grow"><b>Tamaño del texto</b></div><div class="seg" id="s-fsseg"></div><select id="s-fs" hidden><option value="0.9">Pequeño</option><option value="1">Normal</option><option value="1.1">Grande</option><option value="1.2">Muy grande</option></select></div>
-    <div class="st-row"><span class="st-ic">🔈</span><div class="grow"><b>Volumen</b><small id="s-volv"></small></div><input id="s-vol" class="st-range" type="range" min="0" max="100" step="5" oninput="S.vol=this.value/100;$('s-volv').textContent=this.value+'%'"></div>
+    <div class="st-row"><span class="st-ic">🔈</span><div class="grow"><b>Volumen</b><small id="s-volv"></small></div><input id="s-vol" aria-label="Volumen" class="st-range" type="range" min="0" max="100" step="5" oninput="S.vol=this.value/100;$('s-volv').textContent=this.value+'%'"></div>
     <div class="st-row"><span class="st-ic">✨</span><div class="grow"><b>Animación de entrada</b><small>Una onda de voz corta, una vez al día</small></div><label class="sw"><input type="checkbox" id="s-intro" onchange="try{localStorage.setItem('sf_intro',this.checked?'on':'off')}catch(e){}"><i></i></label></div>
     <div class="st-row"><span class="st-ic">🎉</span><div class="grow"><b>Sonidos y celebraciones</b><small>Efectos al acertar y confeti</small></div><label class="sw"><input type="checkbox" id="s-sfx"><i></i></label></div>
   </div>
@@ -80,7 +80,7 @@
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">Replay Me Beta 40</span></div>
+  <div class="st-foot"><span class="msg">Replay Me Beta 41</span><p class="msg"><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a></p></div>
  </div>
 </section>
 

@@ -1,3 +1,7 @@
 /* Ajustes: solo celular. Lo que se escriba aquí no afecta al otro */
 @media(max-width:800px){
 }
+/* nombres de color completos y botones para el dedo */
+#v-settings button{min-height:44px}
+#v-settings .th-g button{min-width:0;padding-inline:2px;font-size:12px}
+#v-settings .th-g button *{max-width:100%;overflow:visible}

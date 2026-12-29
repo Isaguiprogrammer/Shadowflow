@@ -35,6 +35,7 @@ inicio/cel.css
 inicio/pc.css
 bienvenida/cel.css
 bienvenida/pc.css
+speaking/mivoz.css
 aprender/cel.css
 aprender/pc.css
 vocabulario/cel.css
@@ -139,4 +140,5 @@ listening/listening-en.js
 gramatica/limpieza.js
 aprender/desde-cero.js
 avance/avance.js
+speaking/mivoz.js
 base/fin.html

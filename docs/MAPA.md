@@ -3,9 +3,9 @@
 Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/funciones.txt`.
 
 ## ajustes
-- `src/ajustes/cel.css` · 3 líneas, 1 KB
+- `src/ajustes/cel.css` · 7 líneas, 1 KB
 - `src/ajustes/pc.css` · 3 líneas, 1 KB
-- `src/ajustes/pantalla.html` · 86 líneas, 10 KB
+- `src/ajustes/pantalla.html` · 86 líneas, 11 KB
 - `src/ajustes/ajustes.js` · 80 líneas, 9 KB · 12. AJUSTES Y COPIAS
 
 ## aprender
@@ -28,7 +28,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/avance/avance.js` · 89 líneas, 14 KB · MI AVANCE: botón «Guardar», Guardados y «Mi progreso» por habilidad ===================== 
 
 ## base
-- `src/base/cabeza.html` · 18 líneas, 2 KB
+- `src/base/cabeza.html` · 20 líneas, 2 KB
 - `src/base/estilos-1-base.css` · 285 líneas, 30 KB
 - `src/base/estilos-2-movil.css` · 31 líneas, 3 KB
 - `src/base/estilos-3-v32-v33.css` · 113 líneas, 16 KB
@@ -71,7 +71,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/bienvenida/estilos.css` · 84 líneas, 14 KB
 - `src/bienvenida/cel.css` · 3 líneas, 1 KB
 - `src/bienvenida/pc.css` · 3 líneas, 1 KB
-- `src/bienvenida/bienvenida.js` · 290 líneas, 59 KB · 39. PRESENTACIÓN INICIAL (v28)
+- `src/bienvenida/bienvenida.js` · 291 líneas, 59 KB · 39. PRESENTACIÓN INICIAL (v28)
 
 ## contenido
 - `src/contenido/clases-1.js` · 2025 líneas, 355 KB · 41b. CURSO COMPLETO A1→C2 (clases nuevas)
@@ -139,11 +139,13 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/seguimiento/seguimiento.js` · 139 líneas, 23 KB · módulo:seguimiento
 
 ## speaking
+- `src/speaking/mivoz.css` · 10 líneas, 1 KB
 - `src/speaking/estilos.css` · 20 líneas, 2 KB
 - `src/speaking/cel.css` · 3 líneas, 1 KB
 - `src/speaking/pc.css` · 3 líneas, 1 KB
 - `src/speaking/speaking.js` · 858 líneas, 214 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
 - `src/speaking/frases.js` · 41 líneas, 8 KB · SPEAKING · REPETIR FRASES: escucha, dilas y mira qué se entendió
+- `src/speaking/mivoz.js` · 41 líneas, 6 KB · MI VOZ (antes y hoy) y RETO A UN AMIGO
 
 ## video
 - `src/video/estilos.css` · 21 líneas, 3 KB

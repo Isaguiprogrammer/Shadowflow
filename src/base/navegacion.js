@@ -14,7 +14,7 @@ const MNU={output:{writing:[['free','✍','Escribir libre','Tu propio tema, con 
  english:{use:[['use','✏','Práctica por temas','Cada tipo de pregunta de tu nivel'],['err','🔧','Mis errores','Practica con tus propias frases']],test:[['test','🧭','Test de nivel','Mide tus habilidades una por una']],
   learn:[['lv','🎓','Clases por nivel','Todas las clases y sus exámenes'],['rev','🔁','Repaso','Lo que fallaste vuelve aquí'],['cal','📈','Progreso','Tu calendario y tus temas']],
   vocab:[['cls','📒','Mis clases','Lo que ves con tu profesor','en'],['words','📚','Palabras','Las que guardaste'],['phrases','💬','Frases','Las que guardaste'],['review','🔁','Repasar','Las que toca repasar hoy'],['games','🎮','Juegos','Practica jugando'],['tutor','🤖','Tutor','Pregúntale a la IA']]}};
-const MN_T={output:'Output',input:'Input',english:'Use of English'},mnT=g=>g==='english'&&TL()!=='en'?'Aprender':MN_T[g];
+const MN_T={output:'Hablar y escribir',input:'Escuchar y leer',english:'Gramática y palabras'},mnT=g=>g==='english'&&TL()!=='en'?'Aprender':MN_T[g];
 function mnGo(m,k){const en=window._mg;if((k==='saved'||k==='prog')&&MIO_SK[m])return mioOpen(MIO_SK[m],k);if(m==='writing'){if(k==='saved0')k='saved';S.wrv=k;if(k==='path')WT='';show('writing');wrView(k)}else if(m==='speak'){SP.v='home';SP.so=0;spS().tab=k;show('speak')}
   else if(m==='study'){if(k==='search'||k==='path'){S.lsview=k;show('search');lsView(k)}else show(k)}else if(m==='reading'){S.rdview=k;show('reading');if(k==='main')rdLector();else rdView(k)}
   else if(m==='use'){UE.back=0;UE.v=k==='err'?'err':'home';UE.r=null;if(k==='err'){ER.v='home';ER.r=null}show('use')}else if(m==='test')show('test');else if(m==='learn'){const g=lxS();g.tab=k;g.fold=null;LX=null;CR=null;show('learn')}else if(m==='vocab'){vtab=k;show('vocab');setVtab(k)}window._mg=en}
@@ -28,7 +28,7 @@ function mnBlocks(card,L,en){return '<div class="mn-bk">'+MN_B.map(C=>{const h=C
 /* de qué apartado es cada opción: de ahí sale su color */
 function mnSk(m,k){return m==='speak'?'speaking':m==='study'?'listening':m==='use'?'practice':m==='learn'?'grammar':m==='vocab'?{cls:'clases',games:'games',tutor:'tutor'}[k]||'vocab':m}
 function grpTo(v){if(v==='hub')v='english';if(v==='pt')return 'test';if(!NAVG[v])return v;window._mg=v;return 'menu'}
-function navSub(v){if(navMod(v)!=='speak')document.body.classList.remove('sprun');const t=document.querySelector('.tab[data-v="english"] .nvl');if(t)t.textContent=TL()==='en'?'Use of English':'Aprender'}
+function navSub(v){if(navMod(v)!=='speak')document.body.classList.remove('sprun');const t=document.querySelector('.tab[data-v="english"] .nvl');if(t)t.textContent=TL()==='en'?'Gramática':'Aprender'}
 function show(v){sNorm();if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
   if(v==='study'&&!cur)v='search';
   const sec=v==='listening'?'reading':v==='test'?'pt':v,grp=v==='menu'?window._mg:navGrp(v),lis=navMod(v)==='study';
