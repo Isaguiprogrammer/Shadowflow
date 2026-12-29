@@ -47,9 +47,10 @@
   </div>
   <div id="ex-listen" class="hide">
     <div class="vbar"></div>
-    <div class="al-head"><div class="grow"><h2>Audios locales</h2><p class="msg">Sube un audio o video, o crea uno con IA: se transcribe solo y te hace preguntas tipo Cambridge.</p></div>
+    <div class="al-head"><div class="grow"><h2>Audios locales</h2><p class="msg">Sube un audio o crea uno con IA. Se transcribe solo y te hace preguntas.</p></div>
       <div class="seg al-tabs"><button id="exs-cur" class="on" onclick="exlSub('cur')">🎯 Practicar</button><button id="exs-sav" onclick="exlSub('sav')">💾 Guardados (<span id="exs-n">0</span>)</button></div></div>
     <div id="exl-cur">
+      <div class="al-lab">1 · Elige o crea un audio</div>
       <div class="al-src">
         <button class="al-sb" onclick="$('l-file').click()"><span class="al-si">📁</span><div><b>Subir audio o video</b><small>mp3, mp4, m4a, wav, mov</small></div></button>
         <label class="al-sb"><span class="al-si">🎵</span><div class="grow"><b>Mis audios</b><select id="ex-pick" onchange="exPickGo(this.value);this.value=''"></select></div></label>
@@ -71,16 +72,14 @@
             <button onclick="exGen()">✨ Nuevas preguntas</button>
             <button onclick="exTranscribe()">🤖 Transcribir de nuevo</button>
             <button id="l-mount" class="hide" onclick="$('l-file2').click()">📎 Elegir el archivo de este audio</button>
+            <label class="al-mi">📂 Abrir con subtítulos, sin preguntas<input type="file" id="file" class="hide" multiple accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,video/*,audio/*" onchange="openLocalMany(this.files);this.value=''"></label>
             <details><summary>📋 Pegar transcripción</summary><textarea id="l-raw" style="height:90px" placeholder="[00:05] texto..."></textarea><button onclick="exApplyRaw()">Aplicar</button></details>
           </div></div>
         <input type="file" id="l-file2" class="hide" accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,audio/*,video/*" onchange="exMount(this.files[0])">
       </div>
       <p id="l-msg" class="msg"></p>
-  <details style="margin-top:14px"><summary>📁 Abrir con subtítulos, sin preguntas</summary>
-    <input type="file" id="file" multiple accept=".mp3,.mp4,.webm,.mov,.m4a,.wav,video/*,audio/*" onchange="openLocalMany(this.files);this.value=''">
-    <p class="msg">Luego carga sus subtítulos en "Fuente de subtítulos". La transcripción se guarda; el archivo hay que elegirlo otra vez.</p>
-  </details>
       <div id="al-prog" class="al-prog hide"></div>
+      <div class="al-lab">2 · Escucha y responde</div>
       <div class="al-grid">
         <div class="al-media">
           <div class="sfp-host" id="l-player"><video id="l-media" playsinline></video></div>

@@ -96,7 +96,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/inicio/inicio.js` · 283 líneas, 55 KB · módulo:inicio
 
 ## listening
-- `src/listening/estilos.css` · 46 líneas, 6 KB
+- `src/listening/estilos.css` · 48 líneas, 6 KB
 - `src/listening/cel.css` · 3 líneas, 1 KB
 - `src/listening/pc.css` · 3 líneas, 1 KB
 - `src/listening/barra-e-historial.js` · 69 líneas, 12 KB · 3b. LISTENING: barra, archivos e historial
@@ -118,7 +118,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 ## reading
 - `src/reading/cel.css` · 3 líneas, 1 KB
 - `src/reading/pc.css` · 3 líneas, 1 KB
-- `src/reading/pantalla.html` · 118 líneas, 14 KB
+- `src/reading/pantalla.html` · 117 líneas, 14 KB
 - `src/reading/reading.js` · 123 líneas, 17 KB · 15. READING
 - `src/reading/guardados-y-ruta.js` · 91 líneas, 10 KB · 23. READING: TEXTOS GUARDADOS
 - `src/reading/libros.js` · 137 líneas, 15 KB · 24. LIBROS (Project Gutenberg / Gutendex)
