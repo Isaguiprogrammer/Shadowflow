@@ -1485,6 +1485,9 @@ body.lwbody{overflow:hidden}
 .cr-sec{min-height:46px}
 .cr-home{grid-column:1/-1;display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;text-align:left;padding:16px;margin:0 0 36px;border-radius:18px;border:2px solid var(--a)}
 .cr-home b{font-size:1.2rem}.cr-home small{color:var(--m)}.cr-ar{flex:none;font-size:1.5rem;font-weight:800}
+.cr-pic{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-size:2.2rem;line-height:1.15;flex:none}
+.cr-w .cr-pic{font-size:3rem}.cr-q{align-items:center;text-align:center}.cr-q .cr-pic{font-size:4.5rem}
+.cr-ops button{display:flex;align-items:center;justify-content:center;gap:12px}
 /* =====================================================================
    DISEÑO «SUBTÍTULO» — tinta, un solo amarillo y texto que se ilumina
    Amarillo sólido = la acción principal de la pantalla. Nada más.
@@ -2388,7 +2391,7 @@ body.cine .nvtop{display:none}
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 30</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 31</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
@@ -2511,7 +2514,7 @@ body.cine .nvtop{display:none}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 30</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 31</span></div>
  </div>
 </section>
 
@@ -11846,7 +11849,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta30';
+const LIBCV='beta31';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -16022,64 +16025,110 @@ function renderGamesMenu(){
 
 nvMark();
 /* ===================== APRENDER · DESDE CERO: lecciones para quien no sabe nada ===================== */
-/* w: [inglés, cómo suena (para un hispanohablante), español] · f: [inglés, español] · g: [frase con ___, español, correcta, otra, otra] */
+/* Un solo tema por lección y ninguna palabra en inglés que no se haya enseñado antes (tools/pruebas/cero.js lo comprueba).
+   w: [inglés, cómo suena, español, dibujo] · f: [inglés, español] · g: [frase con ___, español, correcta, otra, otra]. El id guarda el progreso: no cambiarlo. */
 const CERO=[
-{id:'c1',ic:'🔤',t:'Sonidos y primeras palabras',d:'En inglés no se lee como se escribe. Escucha.',
- tip:'La «h» suena como una j suave. La «w» suena como una u.',
- w:[['apple','ápol','manzana'],['egg','eg','huevo'],['ice','áis','hielo'],['orange','órench','naranja'],['house','jáus','casa'],['water','uóter','agua'],['yes','ies','sí'],['no','nóu','no']],
- f:[['Yes, water.','Sí, agua.'],['No, orange.','No, naranja.'],['An apple and an egg.','Una manzana y un huevo.']],
- g:[['___, water.','Sí, agua.','Yes','No','Egg'],['An ___.','Una manzana.','apple','ice','house'],['A ___.','Una casa.','house','water','egg']]},
-{id:'c2',ic:'👋',t:'Saludos',d:'Lo primero que se dice al ver a alguien.',
- tip:'«Please» es por favor y «thank you» es gracias. Se usan muchísimo.',
- w:[['hello','jelóu','hola'],['bye','bái','chau'],['good morning','gud mórnin','buenos días'],['good night','gud náit','buenas noches'],['please','plis','por favor'],['thank you','zenk iu','gracias'],['sorry','sóri','perdón'],['friend','frend','amigo']],
- f:[['Hello, friend.','Hola, amigo.'],['Good morning!','¡Buenos días!'],['Water, please.','Agua, por favor.'],['Thank you. Bye!','Gracias. ¡Chau!']],
- g:[['Good ___!','¡Buenas noches!','night','morning','friend'],['Water, ___.','Agua, por favor.','please','sorry','bye'],['___, friend.','Hola, amigo.','Hello','Bye','Please']]},
-{id:'c3',ic:'🙂',t:'Yo soy, tú eres',d:'Para decir quién eres y cómo estás.',
- tip:'Con «I» (yo) va «am». Con «you» (tú) va «are». Con un nombre va «is».',
- w:[['I','ái','yo'],['you','iu','tú'],['my','mái','mi'],['name','néim','nombre'],['from','from','de (un lugar)'],['happy','jápi','feliz'],['tired','táierd','cansado'],['Peru','perú','Perú']],
- f:[['I am Ana.','Yo soy Ana.'],['My name is Luis.','Mi nombre es Luis.'],['I am from Peru.','Soy de Perú.'],['You are happy.','Tú estás feliz.'],['I am tired.','Estoy cansado.']],
- g:[['I ___ happy.','Estoy feliz.','am','are','is'],['You ___ tired.','Tú estás cansado.','are','am','is'],['My name ___ Ana.','Mi nombre es Ana.','is','am','are'],['I am ___ Peru.','Soy de Perú.','from','my','you']]},
-{id:'c4',ic:'❤️',t:'Tengo y me gusta',d:'Para hablar de tus cosas.',
- tip:'«I have» es yo tengo. «I like» es me gusta. «a» significa un o una.',
- w:[['have','jav','tener'],['like','láik','gustar'],['a','a','un, una'],['dog','dog','perro'],['cat','cat','gato'],['book','buk','libro'],['bread','bred','pan'],['this','dis','esto']],
- f:[['I have a dog.','Tengo un perro.'],['I like bread.','Me gusta el pan.'],['This is a book.','Esto es un libro.'],['I like my cat.','Me gusta mi gato.']],
- g:[['I ___ a dog.','Tengo un perro.','have','like','is'],['I ___ bread.','Me gusta el pan.','like','have','am'],['___ is a book.','Esto es un libro.','This','Have','You'],['I have ___ cat.','Tengo un gato.','a','is','am']]},
-{id:'c5',ic:'🧩',t:'Las palabras pequeñas',d:'with, and, than… Unen todo lo demás.',
- tip:'«than» sirve para comparar: «bigger than» es más grande que.',
- w:[['and','and','y'],['with','uid','con'],['but','bat','pero'],['in','in','en, dentro de'],['the','de','el, la'],['bigger','bíguer','más grande'],['than','dan','que (al comparar)'],['where','uér','dónde']],
- f:[['A dog and a cat.','Un perro y un gato.'],['Bread with egg.','Pan con huevo.'],['The cat is in the house.','El gato está en la casa.'],['A house is bigger than a dog.','Una casa es más grande que un perro.'],['Where is the cat?','¿Dónde está el gato?']],
- g:[['Bread ___ egg.','Pan con huevo.','with','than','but'],['The cat is ___ the house.','El gato está en la casa.','in','and','than'],['A house is bigger ___ a dog.','Una casa es más grande que un perro.','than','with','and'],['___ is the cat?','¿Dónde está el gato?','Where','But','The']],
- txt:{en:'My name is Ana. I am from Peru. I have a dog and a cat. I like water and bread. I am happy with my dog.',
-  es:'Mi nombre es Ana. Soy de Perú. Tengo un perro y un gato. Me gustan el agua y el pan. Estoy feliz con mi perro.',
-  q:[['¿De dónde es Ana?','De Perú','De un libro','De la casa'],['¿Qué animales tiene?','Un perro y un gato','Solo un gato','Dos perros']]}},
-{id:'c6',ic:'🔢',t:'Números y edad',d:'Para contar y decir cuántos años tienes.',
- tip:'En inglés la edad se dice con «am»: I am twenty, no «I have».',
- w:[['one','uán','uno'],['two','tu','dos'],['three','zri','tres'],['four','for','cuatro'],['five','fáiv','cinco'],['ten','ten','diez'],['twenty','tuéni','veinte'],['years old','íars óuld','años de edad']],
- f:[['One, two, three.','Uno, dos, tres.'],['I have two dogs.','Tengo dos perros.'],['I am twenty years old.','Tengo veinte años.'],['Four apples, please.','Cuatro manzanas, por favor.']],
- g:[['One, two, ___.','Uno, dos, tres.','three','ten','five'],['I ___ ten years old.','Tengo diez años.','am','have','is'],['I have ___ cats.','Tengo cinco gatos.','five','four','one']]},
-{id:'c7',ic:'👪',t:'La familia',d:'Para hablar de tu gente.',
- tip:'«He» es él y «she» es ella. Los dos van con «is».',
- w:[['mom','mom','mamá'],['dad','dad','papá'],['brother','bróder','hermano'],['sister','síster','hermana'],['son','san','hijo'],['daughter','dóter','hija'],['he','ji','él'],['she','shi','ella']],
- f:[['This is my mom.','Ella es mi mamá.'],['He is my brother.','Él es mi hermano.'],['She is my sister.','Ella es mi hermana.'],['My dad is happy.','Mi papá está feliz.']],
- g:[['___ is my mom.','Ella es mi mamá.','She','He','I'],['He ___ my dad.','Él es mi papá.','is','am','are'],['This is my ___.','Este es mi hermano.','brother','sister','daughter']]},
-{id:'c8',ic:'🍽️',t:'Comida y pedir',d:'Para pedir algo de comer o tomar.',
- tip:'«I want» es quiero. Para sonar amable: «Can I have…, please?».',
- w:[['coffee','cófi','café'],['milk','milk','leche'],['rice','ráis','arroz'],['chicken','chíken','pollo'],['juice','yus','jugo'],['want','uant','querer'],['can','can','poder'],['menu','méniu','la carta']],
- f:[['I want coffee.','Quiero café.'],['Coffee with milk, please.','Café con leche, por favor.'],['I like rice and chicken.','Me gusta el arroz con pollo.'],['Can I have the menu, please?','¿Me da la carta, por favor?']],
- g:[['I ___ juice.','Quiero jugo.','want','am','can'],['Coffee ___ milk.','Café con leche.','with','than','but'],['___ I have the menu?','¿Me da la carta?','Can','Want','Is']]},
-{id:'c9',ic:'⏰',t:'Mi día',d:'Lo que haces todos los días.',
- tip:'Para lo que haces siempre usa la palabra sola: I work, I study.',
- w:[['every day','évri déi','todos los días'],['work','uérk','trabajar'],['study','stádi','estudiar'],['eat','it','comer'],['sleep','slip','dormir'],['live','liv','vivir'],['morning','mórnin','mañana'],['night','náit','noche']],
- f:[['I work every day.','Trabajo todos los días.'],['I study in the morning.','Estudio en la mañana.'],['I eat with my family.','Como con mi familia.'],['I live in Lima.','Vivo en Lima.'],['I sleep at night.','Duermo en la noche.']],
- g:[['I ___ in Lima.','Vivo en Lima.','live','eat','am'],['I study ___ day.','Estudio todos los días.','every','the','with'],['I ___ at night.','Duermo en la noche.','sleep','work','live']]},
-{id:'c10',ic:'❓',t:'Preguntas',d:'Para preguntar y responder.',
- tip:'Muchas preguntas empiezan con «Do you…?»: Do you like coffee?',
- w:[['what','uat','qué'],['who','ju','quién'],['how','jáu','cómo'],['when','uen','cuándo'],['old','óuld','edad, viejo'],['do','du','(sirve para preguntar)'],['fine','fáin','bien'],['family','fámili','familia']],
- f:[['How are you?','¿Cómo estás?'],['I am fine, thank you.','Estoy bien, gracias.'],['What is your name?','¿Cómo te llamas?'],['How old are you?','¿Cuántos años tienes?'],['Do you like coffee?','¿Te gusta el café?']],
- g:[['___ are you?','¿Cómo estás?','How','Who','When'],['___ you like coffee?','¿Te gusta el café?','Do','Are','Is'],['___ is your name?','¿Cómo te llamas?','What','Who','Old']],
- txt:{en:'Hello! My name is Tom. I am twenty years old. I live in Lima with my mom. Every day I work and I study. I like coffee with milk.',
-  es:'¡Hola! Mi nombre es Tom. Tengo veinte años. Vivo en Lima con mi mamá. Todos los días trabajo y estudio. Me gusta el café con leche.',
-  q:[['¿Con quién vive Tom?','Con su mamá','Con su hermano','Con su perro'],['¿Cuántos años tiene?','Veinte','Diez','Cinco']]}}
+{id:'hola',t:'Saludos',ic:'👋',tip:'Así se saluda a la gente.',
+ w:[['hello','jelóu','hola','👋'],['bye','bái','chau','🚶'],['good morning','gud mórnin','buenos días','🌅'],['good night','gud náit','buenas noches','🌙']],
+ f:[['Hello!','¡Hola!'],['Good morning!','¡Buenos días!'],['Good night!','¡Buenas noches!'],['Bye!','¡Chau!']]},
+{id:'amable',t:'Ser amable',ic:'🙏',tip:'Palabras para portarte bien con los demás.',
+ w:[['please','plis','por favor','🤲'],['thank you','zenk iu','gracias','🙏'],['sorry','sóri','perdón','😔']],
+ f:[['Please.','Por favor.'],['Thank you!','¡Gracias!'],['Sorry!','¡Perdón!']]},
+{id:'num1',t:'Números del 1 al 5',ic:'🖐️',tip:'Cuenta con tus dedos mientras escuchas.',
+ w:[['one','uán','uno','1️⃣'],['two','tu','dos','2️⃣'],['three','zri','tres','3️⃣'],['four','for','cuatro','4️⃣'],['five','fáiv','cinco','5️⃣']],
+ f:[['One, two, three.','Uno, dos, tres.'],['Four, five.','Cuatro, cinco.']]},
+{id:'num2',t:'Números del 6 al 10',ic:'🔟',tip:'Sigue contando con la otra mano.',
+ w:[['six','six','seis','6️⃣'],['seven','séven','siete','7️⃣'],['eight','éit','ocho','8️⃣'],['nine','náin','nueve','9️⃣'],['ten','ten','diez','🔟']],
+ f:[['Six, seven, eight.','Seis, siete, ocho.'],['Nine, ten.','Nueve, diez.']]},
+{id:'color',t:'Colores',ic:'🎨',tip:'Mira el color y di su nombre.',
+ w:[['red','red','rojo','🔴'],['blue','blu','azul','🔵'],['green','grin','verde','🟢'],['yellow','iélou','amarillo','🟡'],['black','blak','negro','⚫'],['white','uáit','blanco','⚪']],
+ f:[['Red, blue.','Rojo, azul.'],['Green, yellow.','Verde, amarillo.'],['Black, white.','Negro, blanco.']]},
+{id:'animal',t:'Animales',ic:'🐶',tip:'El color va antes: black dog es perro negro.',
+ w:[['dog','dog','perro','🐶'],['cat','cat','gato','🐱'],['bird','berd','pájaro','🐦'],['fish','fish','pez','🐟'],['cow','cáu','vaca','🐮'],['horse','jors','caballo','🐴']],
+ f:[['Black dog.','Perro negro.'],['White cat.','Gato blanco.'],['Blue bird.','Pájaro azul.']]},
+{id:'fruta',t:'Frutas',ic:'🍎',tip:'Frutas que comes todos los días.',
+ w:[['apple','ápol','manzana','🍎'],['banana','banána','plátano','🍌'],['orange','órench','naranja','🍊'],['grapes','gréips','uvas','🍇']],
+ f:[['Red apple.','Manzana roja.'],['Yellow banana.','Plátano amarillo.'],['Green grapes.','Uvas verdes.']]},
+{id:'comida',t:'Comida',ic:'🍞',tip:'Cosas ricas para comer.',
+ w:[['bread','bred','pan','🍞'],['egg','eg','huevo','🥚'],['rice','ráis','arroz','🍚'],['chicken','chíken','pollo','🍗']],
+ f:[['Bread, please.','Pan, por favor.'],['Two eggs.','Dos huevos.'],['Rice, thank you.','Arroz, gracias.']]},
+{id:'bebida',t:'Bebidas',ic:'🥛',tip:'Cosas para tomar.',
+ w:[['water','uóter','agua','💧'],['milk','milk','leche','🥛'],['juice','yus','jugo','🧃']],
+ f:[['Water, please.','Agua, por favor.'],['White milk.','Leche blanca.'],['Orange juice.','Jugo de naranja.']]},
+{id:'familia',t:'Familia',ic:'👪',tip:'Las personas de tu casa.',
+ w:[['mom','mom','mamá','👩'],['dad','dad','papá','👨'],['brother','bróder','hermano','👦'],['sister','síster','hermana','👧'],['baby','béibi','bebé','👶']],
+ f:[['Hello, mom!','¡Hola, mamá!'],['Good night, dad.','Buenas noches, papá.'],['Bye, baby!','¡Chau, bebé!']]},
+{id:'cuerpo',t:'El cuerpo',ic:'✋',tip:'Tócate esa parte cuando la escuches.',
+ w:[['head','jed','cabeza','🙂'],['eye','ái','ojo','👁️'],['ear','íar','oreja','👂'],['nose','nóus','nariz','👃'],['mouth','máuz','boca','👄'],['hand','jand','mano','✋']],
+ f:[['Two eyes.','Dos ojos.'],['One nose.','Una nariz.'],['Two hands.','Dos manos.']]},
+{id:'casa',t:'La casa',ic:'🏠',tip:'Cosas que hay en tu casa.',
+ w:[['house','jáus','casa','🏠'],['door','dor','puerta','🚪'],['table','téibol','mesa','🍽️'],['chair','cher','silla','🪑'],['bed','bed','cama','🛏️']],
+ f:[['White house.','Casa blanca.'],['Blue door.','Puerta azul.'],['Four chairs.','Cuatro sillas.']]},
+{id:'escuela',t:'La escuela',ic:'✏️',tip:'Cosas que llevas a la escuela.',
+ w:[['school','skul','escuela','🏫'],['book','buk','libro','📕'],['pencil','pénsil','lápiz','✏️'],['bag','bag','mochila','🎒']],
+ f:[['Red book.','Libro rojo.'],['Yellow pencil.','Lápiz amarillo.'],['Green bag.','Mochila verde.']]},
+{id:'esto',t:'Esto es',ic:'👉',tip:'Di «a» antes de una cosa. Si empieza con a o e, di «an»: an apple.',
+ w:[['this','dis','esto','👇'],['is','is','es','🟰'],['a','a','un, una','☝️'],['an','an','un, una (antes de a, e)','🍏']],
+ f:[['This is a dog.','Esto es un perro.'],['This is a book.','Esto es un libro.'],['This is an apple.','Esto es una manzana.']],
+ g:[['This is ___ cat.','Esto es un gato.','a','an','is'],['This is ___ egg.','Esto es un huevo.','an','a','this'],['This ___ a house.','Esto es una casa.','is','a','an']]},
+{id:'sino',t:'Decir sí o no',ic:'👍',tip:'Para preguntar, «is» va primero.',
+ w:[['yes','ies','sí','👍'],['no','nóu','no','👎']],
+ f:[['Is this a dog? Yes.','¿Esto es un perro? Sí.'],['Is this a cat? No.','¿Esto es un gato? No.']],
+ g:[['Is this a fish? ___.','Sí.','Yes','No','Bye'],['Is this a cow? ___.','No.','No','Yes','Hello']]},
+{id:'nombre',t:'Mi nombre',ic:'🏷️',tip:'Para decir cómo te llamas.',
+ w:[['my','mái','mi','🙋'],['name','néim','nombre','🏷️'],['I','ái','yo','🧒'],['am','am','soy, estoy','🟰']],
+ f:[['My name is Ana.','Mi nombre es Ana.'],['I am Tom.','Yo soy Tom.'],['Hello! My name is Tom.','¡Hola! Mi nombre es Tom.']],
+ g:[['My ___ is Ana.','Mi nombre es Ana.','name','am','my'],['I ___ Tom.','Yo soy Tom.','am','is','my'],['___ name is Ana.','Mi nombre es Ana.','My','I','Am']]},
+{id:'siento',t:'Cómo me siento',ic:'😊',tip:'Primero di «I am» y luego cómo estás.',
+ w:[['happy','jápi','feliz','😊'],['sad','sad','triste','😢'],['tired','táierd','cansado','🥱'],['hungry','jángri','con hambre','😋']],
+ f:[['I am happy.','Estoy feliz.'],['I am sad.','Estoy triste.'],['I am hungry.','Tengo hambre.']],
+ g:[['I am ___.','Estoy feliz.','happy','sad','tired'],['I am ___.','Tengo hambre.','hungry','happy','sad'],['I ___ tired.','Estoy cansado.','am','is','my']]},
+{id:'edad',t:'Mi edad',ic:'🎂',tip:'En inglés se dice «I am» y el número: soy seis años.',
+ w:[['years','íars','años','📅'],['old','óuld','de edad, viejo','🎂']],
+ f:[['I am six years old.','Tengo seis años.'],['I am ten years old.','Tengo diez años.']],
+ g:[['I am seven ___ old.','Tengo siete años.','years','yes','my'],['I am eight years ___.','Tengo ocho años.','old','am','is'],['I ___ nine years old.','Tengo nueve años.','am','is','old']]},
+{id:'tengo',t:'Decir lo que tengo',ic:'🎒',tip:'«I have» es «yo tengo».',
+ w:[['have','jav','tener','🤲']],
+ f:[['I have a dog.','Tengo un perro.'],['I have a red bag.','Tengo una mochila roja.'],['I have two sisters.','Tengo dos hermanas.']],
+ g:[['I ___ a cat.','Tengo un gato.','have','am','is'],['I have ___ brother.','Tengo un hermano.','a','an','is'],['___ have a book.','Tengo un libro.','I','My','Am']]},
+{id:'gusta',t:'Decir lo que me gusta',ic:'❤️',tip:'«I like» es «me gusta».',
+ w:[['like','láik','gustar','❤️']],
+ f:[['I like milk.','Me gusta la leche.'],['I like my school.','Me gusta mi escuela.'],['I like dogs.','Me gustan los perros.']],
+ g:[['I ___ bread.','Me gusta el pan.','like','am','is'],['I like ___ mom.','Quiero a mi mamá.','my','I','am'],['___ like rice.','Me gusta el arroz.','I','My','Is']]},
+{id:'quiero',t:'Pedir lo que quiero',ic:'🙋',tip:'«I want» es «quiero». Di «please» al final.',
+ w:[['want','uant','querer','🙋']],
+ f:[['I want water, please.','Quiero agua, por favor.'],['I want an apple.','Quiero una manzana.'],['I want juice, please.','Quiero jugo, por favor.']],
+ g:[['I ___ milk, please.','Quiero leche, por favor.','want','am','is'],['I want bread, ___.','Quiero pan, por favor.','please','sorry','bye'],['I want ___ egg.','Quiero un huevo.','an','a','is']]},
+{id:'otros',t:'Hablar de otras personas',ic:'🧑‍🤝‍🧑',tip:'«He» es él. «She» es ella.',
+ w:[['he','ji','él','👦'],['she','shi','ella','👧']],
+ f:[['She is my mom.','Ella es mi mamá.'],['He is my dad.','Él es mi papá.'],['She is happy.','Ella está feliz.']],
+ g:[['___ is my sister.','Ella es mi hermana.','She','He','I'],['___ is my brother.','Él es mi hermano.','He','She','My'],['He ___ tired.','Él está cansado.','is','am','have']]},
+{id:'tamano',t:'Tamaños',ic:'🐘',tip:'El tamaño va antes de la cosa, igual que el color.',
+ w:[['big','big','grande','🐘'],['small','smol','pequeño','🐜']],
+ f:[['A big dog.','Un perro grande.'],['A small cat.','Un gato pequeño.'],['My house is big.','Mi casa es grande.']],
+ g:[['A horse is ___.','Un caballo es grande.','big','small','sad'],['A baby is ___.','Un bebé es pequeño.','small','big','old'],['I have a ___ bed.','Tengo una cama grande.','big','is','am']]},
+{id:'comparar',t:'Comparar',ic:'⚖️',tip:'«bigger than» es «más grande que».',
+ w:[['bigger','bíguer','más grande','🐘'],['smaller','smóler','más pequeño','🐜'],['than','dan','que','⚖️']],
+ f:[['A horse is bigger than a dog.','Un caballo es más grande que un perro.'],['A cat is smaller than a cow.','Un gato es más pequeño que una vaca.']],
+ g:[['A cow is bigger ___ a bird.','Una vaca es más grande que un pájaro.','than','is','a'],['A fish is ___ than a horse.','Un pez es más pequeño que un caballo.','smaller','bigger','big'],['A house is ___ than a chair.','Una casa es más grande que una silla.','bigger','smaller','small']]},
+{id:'donde',t:'Dónde está',ic:'📍',tip:'«the» es «el» o «la».',
+ w:[['where','uér','dónde','❓'],['in','in','dentro de','📥'],['on','on','encima de','🔼'],['under','ánder','debajo de','🔽'],['the','de','el, la','👉']],
+ f:[['Where is the cat?','¿Dónde está el gato?'],['The cat is under the table.','El gato está debajo de la mesa.'],['The book is on the bed.','El libro está encima de la cama.'],['The pencil is in the bag.','El lápiz está dentro de la mochila.']],
+ g:[['___ is the dog?','¿Dónde está el perro?','Where','Yes','The'],['The book is ___ the bag.','El libro está dentro de la mochila.','in','on','under'],['The cat is ___ the chair.','El gato está debajo de la silla.','under','in','on']]},
+{id:'juntar',t:'Juntar palabras',ic:'➕',tip:'«and» es «y». «with» es «con».',
+ w:[['and','and','y','➕'],['with','uid','con','🤝']],
+ f:[['A dog and a cat.','Un perro y un gato.'],['Bread with egg.','Pan con huevo.'],['I am with my dad.','Estoy con mi papá.']],
+ g:[['Mom ___ dad.','Mamá y papá.','and','with','than'],['Rice ___ chicken.','Arroz con pollo.','with','under','than'],['I have a pencil ___ a book.','Tengo un lápiz y un libro.','and','in','is']]},
+{id:'pregunta',t:'Hacer preguntas',ic:'💬',tip:'Así preguntas cosas a otra persona.',
+ w:[['what','uat','qué','❔'],['who','ju','quién','🕵️'],['how','jáu','cómo','🤔'],['you','iu','tú','👉'],['your','ior','tu (de ti)','🎁'],['are','ar','eres, estás','🟰'],['fine','fáin','bien','👌']],
+ f:[['How are you? I am fine.','¿Cómo estás? Estoy bien.'],['What is your name?','¿Cómo te llamas?'],['How old are you?','¿Cuántos años tienes?'],['Who is she? She is my mom.','¿Quién es ella? Es mi mamá.']],
+ g:[['___ are you?','¿Cómo estás?','How','Who','Where'],['What is ___ name?','¿Cómo te llamas?','your','you','my'],['___ is this?','¿Qué es esto?','What','How','You'],['How old ___ you?','¿Cuántos años tienes?','are','am','is']]},
+{id:'cuento',t:'Mi primer cuento',ic:'📖',tip:'Aquí no hay palabras nuevas. Mira cuánto sabes ya.',
+ w:[['dog','dog','perro','🐶'],['house','jáus','casa','🏠'],['mom','mom','mamá','👩'],['happy','jápi','feliz','😊'],['milk','milk','leche','🥛']],
+ f:[['I have a small dog.','Tengo un perro pequeño.'],['I like my house.','Me gusta mi casa.']],
+ txt:{en:'Hello! My name is Ana. I am seven years old. I have a small dog. The dog is black and white. He is under my bed. I like my dog.',
+  es:'¡Hola! Me llamo Ana. Tengo siete años. Tengo un perro pequeño. El perro es negro y blanco. Está debajo de mi cama. Quiero a mi perro.',
+  q:[['¿Cuántos años tiene Ana?','Siete','Diez','Cinco'],['¿Dónde está el perro?','Debajo de la cama','Encima de la mesa','Dentro de la mochila'],['¿De qué color es el perro?','Negro y blanco','Rojo','Azul y verde']]}}
 ];
 let CR=null; /* lección abierta: {i, step, k, q, ok, sel} (no se guarda) */
 const ceroP=id=>(S.cero||{})[id]||{};
@@ -16088,37 +16137,45 @@ function ceroSay(t){say(t,.85)}
 const ceroBtn=(t,cls)=>'<button class="cr-say'+(cls||'')+'" data-s="'+esc(t)+'" onclick="ceroSay(this.dataset.s)" aria-label="Escuchar '+esc(t)+'">🔊</button>';
 function ceroOpen(i){stopSay();CR={i,step:'ver',k:0};ceroRender();window.scrollTo({top:0})}
 function ceroExit(){stopSay();CR=null;ceroRender();window.scrollTo({top:0})}
+const ceroPic=p=>'<span class="cr-pic" aria-hidden="true">'+p+'</span>';
+/* opciones: las de la lección y, si son pocas, de las anteriores (nunca algo que no se haya visto) */
+function ceroOps(w){const L=CERO[CR.i],seen=CERO.slice(0,CR.i).flatMap(x=>x.w),near=ceroMix(L.w.filter(x=>x[0]!==w[0])),far=ceroMix(seen.filter(x=>x[0]!==w[0]&&x[2]!==w[2]&&!near.some(y=>y[0]===x[0])));return ceroMix([w].concat(near.concat(far).slice(0,2)))}
+const ceroHear=w=>({say:w[0],ans:w[0],op:ceroOps(w).map(x=>x[0]),pic:Object.fromEntries(CERO.flatMap(x=>x.w).map(x=>[x[0],[x[3],x[2]]]))});
 function ceroGo(step){const L=CERO[CR.i];stopSay();Object.assign(CR,{step,k:0,ok:0,sel:null});
-  if(step==='rec')CR.q=ceroMix(L.w).slice(0,6).map(w=>({say:w[0],ans:w[2],op:ceroMix([w[2]].concat(ceroMix(L.w.filter(x=>x!==w)).slice(0,2).map(x=>x[2])))}));
-  if(step==='pru'){const g=ceroMix(L.g).slice(0,3).map(x=>({t:x[0],sub:x[1],ans:x[2],say:x[0].replace('___',x[2]),op:ceroMix(x.slice(2))})),
-     w=ceroMix(L.w).slice(0,5-g.length).map(x=>({t:'¿Cómo se dice «'+x[2]+'»?',ans:x[0],say:x[0],op:ceroMix([x[0]].concat(ceroMix(L.w.filter(y=>y!==x)).slice(0,2).map(y=>y[0])))}));CR.q=g.concat(w)}
+  if(step==='rec')CR.q=ceroMix(L.w).slice(0,5).map(ceroHear);
+  if(step==='pru'){const g=ceroMix(L.g||[]).slice(0,3).map(x=>({t:x[0],sub:x[1],ans:x[2],say:x[0].replace('___',x[2]),op:ceroMix(x.slice(2))}));
+    const ws=ceroMix(L.w),q=[];for(let n=0;q.length<5-g.length;n++){const w=ws[n%ws.length];
+      q.push((n+Math.floor(n/ws.length))%2?ceroHear(w):{t:'¿Cómo se dice «'+w[2]+'»?',big:w[3],ans:w[0],say:w[0],op:ceroOps(w).map(x=>x[0])})}
+    CR.q=ceroMix(g.concat(q))}
   if(step==='txt')CR.q=L.txt.q.map(x=>({t:x[0],ans:x[1],op:ceroMix(x.slice(1))}));
   ceroRender();window.scrollTo({top:0});
-  if(step==='rec')ceroSay(CR.q[0].say);if(step==='rep')ceroSay(L.f[0][0])}
-function ceroPick(n){if(CR.sel!=null)return;const q=CR.q[CR.k];CR.sel=n;const ok=q.op[n]===q.ans;if(ok)CR.ok++;try{sfx(ok?'ok':'bad')}catch(e){}ceroRender();if(q.say&&CR.step==='pru')ceroSay(q.say)}
+  if(step==='rep')ceroSay(L.f[0][0]);else ceroAsk()}
+/* las preguntas de oído suenan solas */
+const ceroAsk=()=>{const q=CR.q&&CR.q[CR.k];if(q&&q.pic&&(CR.step==='rec'||CR.step==='pru'))ceroSay(q.say)};
+function ceroPick(n){if(CR.sel!=null)return;const q=CR.q[CR.k];CR.sel=n;const ok=q.op[n]===q.ans;if(ok)CR.ok++;try{sfx(ok?'ok':'bad')}catch(e){}ceroRender();if(q.say&&CR.step==='pru'&&!q.pic)ceroSay(q.say)}
 function ceroNext(){const L=CERO[CR.i];stopSay();
   if(CR.step==='rep'){if(++CR.k>=L.f.length)return ceroGo('rec');ceroRender();return ceroSay(L.f[CR.k][0])}
-  CR.sel=null;if(++CR.k<CR.q.length){ceroRender();if(CR.step==='rec')ceroSay(CR.q[CR.k].say);return}
+  CR.sel=null;if(++CR.k<CR.q.length){ceroRender();return ceroAsk()}
   if(CR.step==='rec')return ceroGo('pru');
   if(CR.step==='pru'){const n=CR.ok,pass=n>=4,p=ceroP(L.id);S.cero=S.cero||{};S.cero[L.id]={ok:!!(p.ok||pass),best:Math.max(p.best||0,n),ts:Date.now()};save();CR.score=n;
     if(pass&&L.txt)return ceroGo('txt');CR.step='fin';ceroRender();return window.scrollTo({top:0})}
   CR.tok=CR.ok;CR.step='fin';ceroRender();window.scrollTo({top:0})}
 function ceroKeep(){const L=CERO[CR.i];let n=0;L.w.forEach(w=>{if(!w[0].includes(' ')&&w[0].length>1){const k=clean(w[0]);if(gSaveOne({w:k,lv:'A1',es:w[2],ex:''}))n++}});save();toast(n?'✓ '+n+' palabras guardadas en Vocabulario':'Ya las tenías guardadas')}
 function ceroList(){const nx=CERO.findIndex(L=>!ceroP(L.id).ok),done=CERO.filter(L=>ceroP(L.id).ok).length;
-  return '<div class="cr"><h2>Desde cero</h2><p class="msg">No necesitas saber nada. Haz una lección por día, en orden. '+done+' de '+CERO.length+' hechas.</p><div class="cr-list">'+
-   CERO.map((L,i)=>'<button class="cr-it'+(i===nx?' next':'')+'" onclick="ceroOpen('+i+')"><span class="cr-n">'+(ceroP(L.id).ok?'✓':i+1)+'</span><span class="cr-tx"><b>'+L.t+'</b><small>'+L.d+'</small></span>'+(i===nx?'<span class="cr-go">Empieza</span>':'')+'</button>').join('')+'</div></div>'}
-function ceroLesson(){const L=CERO[CR.i],st=CR.step,names={ver:'1 · Escucha',rep:'2 · Repite',rec:'3 · Reconoce',pru:'4 · Prueba',txt:'Lee un texto',fin:'Resultado'};
+  return '<div class="cr"><h2>Desde cero</h2><p class="msg">Una lección corta cada vez. Llevas '+done+' de '+CERO.length+'.</p>'+(nx>=0?'<button class="og-cta" onclick="ceroOpen('+nx+')">'+(done?'Seguir':'Empezar')+': '+CERO[nx].t+' →</button>':'')+'<div class="cr-list">'+
+   CERO.map((L,i)=>'<button class="cr-it'+(i===nx?' next':'')+'" onclick="ceroOpen('+i+')">'+ceroPic(L.ic)+'<span class="cr-tx"><b>'+L.t+'</b><small>Lección '+(i+1)+'</small></span>'+(ceroP(L.id).ok?'<span class="cr-go">✓ Hecha</span>':'')+'</button>').join('')+'</div></div>'}
+function ceroLesson(){const L=CERO[CR.i],st=CR.step,names={ver:'Escucha',rep:'Repite',rec:'Juega',pru:'Prueba',txt:'Lee',fin:'Fin'};
   let h='<div class="cr"><div class="cr-top"><button onclick="ceroExit()">← Lecciones</button><span class="msg">Lección '+(CR.i+1)+' · '+names[st]+'</span></div>';
-  if(st==='ver'){h+='<h2>'+L.t+'</h2><p class="msg">'+L.tip+' Toca cada palabra para oírla.</p><div class="cr-words">'+L.w.map(w=>'<button class="cr-w" data-s="'+esc(w[0])+'" onclick="ceroSay(this.dataset.s)"><b>'+esc(w[0])+'</b><i>suena «'+esc(w[1])+'»</i><span>'+esc(w[2])+'</span></button>').join('')+'</div><button class="og-cta" onclick="ceroGo(\'rep\')">Siguiente: repetir →</button>'}
-  else if(st==='rep'){const f=L.f[CR.k];h+='<p class="msg">Frase '+(CR.k+1)+' de '+L.f.length+'. Escucha y dila en voz alta.</p><div class="cr-card"><div class="cr-big">'+esc(f[0])+'</div><div class="msg">'+esc(f[1])+'</div>'+ceroBtn(f[0],' big')+'</div><button class="og-cta" onclick="ceroNext()">Ya la repetí →</button>'}
+  if(st==='ver'){h+='<h2>'+L.t+'</h2><p class="msg">'+L.tip+'</p><p><b>Toca cada dibujo para oírlo.</b></p><div class="cr-words">'+L.w.map(w=>'<button class="cr-w" data-s="'+esc(w[0])+'" onclick="ceroSay(this.dataset.s)">'+ceroPic(w[3])+'<b>'+esc(w[0])+'</b><i>suena «'+esc(w[1])+'»</i><span>'+esc(w[2])+'</span></button>').join('')+'</div><button class="og-cta" onclick="ceroGo(\'rep\')">Seguir →</button>'}
+  else if(st==='rep'){const f=L.f[CR.k];h+='<p><b>Escucha y dilo fuerte.</b></p><p class="msg">'+(CR.k+1)+' de '+L.f.length+'</p><div class="cr-card"><div class="cr-big">'+esc(f[0])+'</div><div class="msg">'+esc(f[1])+'</div>'+ceroBtn(f[0],' big')+'</div><button class="og-cta" onclick="ceroNext()">Ya lo dije →</button>'}
   else if(st==='rec'||st==='pru'||st==='txt'){const q=CR.q[CR.k],done=CR.sel!=null;
     if(st==='txt')h+='<div class="cr-card"><p class="cr-read">'+esc(L.txt.en)+'</p>'+ceroBtn(L.txt.en)+'<details><summary>Ver en español</summary><p class="msg">'+esc(L.txt.es)+'</p></details></div>';
-    h+='<p class="msg">'+(st==='rec'?'Escucha. ¿Qué significa?':'Pregunta '+(CR.k+1)+' de '+CR.q.length)+'</p>';
-    if(st==='rec')h+='<div class="cr-card">'+ceroBtn(q.say,' big')+(done?'<div class="cr-big">'+esc(q.say)+'</div>':'')+'</div>';
-    else h+='<div class="cr-q"><b>'+esc(q.t)+'</b>'+(q.sub?'<span class="msg">'+esc(q.sub)+'</span>':'')+'</div>';
-    h+='<div class="cr-ops">'+q.op.map((o,n)=>'<button class="'+(done&&o===q.ans?'ok':done&&n===CR.sel?'no':'')+'" onclick="ceroPick('+n+')">'+esc(o)+(done&&o===q.ans?' ✓':done&&n===CR.sel?' ✗':'')+'</button>').join('')+'</div>';
-    if(done)h+='<button class="og-cta" onclick="ceroNext()">Continuar →</button>'}
-  else{const pass=CR.score>=4,last=CR.i===CERO.length-1;h+='<div class="cr-card"><div class="cr-big">'+CR.score+' de 5</div><p>'+(pass?(last?'¡Terminaste las '+CERO.length+' lecciones! Ya puedes probar las clases A1.':'¡Muy bien! Lección completada.'):'Casi. Necesitas 4 de 5. Escucha otra vez y vuelve a probar.')+'</p></div>'+
+    h+='<p class="msg">'+(CR.k+1)+' de '+CR.q.length+'</p>';
+    if(q.pic)h+='<p><b>Escucha y toca lo que oíste.</b></p><div class="cr-card">'+ceroBtn(q.say,' big')+'</div>';
+    else h+='<div class="cr-q">'+(q.big?ceroPic(q.big):'')+'<b>'+esc(q.t.replace('___','_____'))+'</b>'+(q.sub?'<span class="msg">'+esc(q.sub)+'</span>':'')+'</div>';
+    h+='<div class="cr-ops">'+q.op.map((o,n)=>'<button class="'+(done&&o===q.ans?'ok':done&&n===CR.sel?'no':'')+'" onclick="ceroPick('+n+')">'+(q.pic?ceroPic(q.pic[o][0])+'<span>'+esc(q.pic[o][1])+(done?' · <b>'+esc(o)+'</b>':'')+'</span>':esc(o))+(done&&o===q.ans?' ✓':done&&n===CR.sel?' ✗':'')+'</button>').join('')+'</div>';
+    if(done)h+='<button class="og-cta" onclick="ceroNext()">Seguir →</button>'}
+  else{const pass=CR.score>=4,last=CR.i===CERO.length-1;h+='<div class="cr-card">'+ceroPic(pass?'🎉':'💪')+'<div class="cr-big">'+CR.score+' de 5</div><p>'+(pass?(last?'¡Terminaste todo! Ya puedes empezar las clases A1.':'¡Muy bien!'):'Casi. Escucha otra vez y vuelve a probar.')+'</p></div>'+
      (pass?(last?'<button class="og-cta" onclick="ceroExit()">Ver mis lecciones</button>':'<button class="og-cta" onclick="ceroOpen('+(CR.i+1)+')">Siguiente lección →</button>')+'<button class="cr-sec" onclick="ceroKeep()">Guardar las palabras en Vocabulario</button>':'<button class="og-cta" onclick="ceroGo(\'ver\')">Escuchar otra vez</button><button class="cr-sec" onclick="ceroGo(\'pru\')">Repetir la prueba</button>')}
   return h+'</div>'}
 function ceroRender(){const el=$('learn');if(el)el.innerHTML=CR?ceroLesson():ceroList()}
