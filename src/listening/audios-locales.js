@@ -99,7 +99,7 @@ function alPractice(){if(!exFile){toast('Primero sube o elige un audio');return}
 
 
 function rdPanel(w){const ai=$('rd-ai'),own=$('r-own');const showAi=w==='ai'&&ai.classList.contains('hide'),showOwn=w==='own'&&own.classList.contains('hide');ai.classList.toggle('hide',!showAi);own.classList.toggle('hide',!showOwn);$('rd-aib').classList.toggle('on',showAi);$('rd-ownb').classList.toggle('on',showOwn);document.querySelectorAll('.rd-lv').forEach(e=>e.textContent=S.level)}
-setInterval(()=>{document.querySelectorAll('.rd-lv').forEach(e=>{if(e.textContent!==S.level)e.textContent=S.level});wrLvFix()},1500);
+setInterval(()=>{document.querySelectorAll('.rd-lv').forEach(e=>{if(e.textContent!==S.level)e.textContent=S.level});wrLvFix();lvPickSync()},1500);
 /* el largo recomendado sale siempre del nivel que se muestra (antes podía quedarse el de una tarea anterior) */
 function wrLvFix(){const e=$('w-level');if(!e||S.wr.path||(e.value===S.level&&S.wr.level===S.level&&wrLvFix.l===S.level))return;wrLvFix.l=S.wr.level=e.value=S.level;wrLenOpts();wrCount();renderWrGuide();save()}
 

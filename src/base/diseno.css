@@ -302,3 +302,11 @@ main details.rz-m{padding:0}.rz-m>summary{border:0;background:none;padding:13px 
 .rz-r::after,.mc-l .ue-it.mc-it::after{border-color:var(--at)}.rz .rs-l button:not(.on):not(.ok):not(:disabled){border-color:var(--tap)}
 .mc-id,.mc-nx{border-color:transparent}.mc-l .ue-it.mc-it{box-shadow:none}
 
+
+/* el nivel se elige dentro de cada pantalla (A1–C2), no en la barra de arriba */
+#h-level{display:none!important}
+.lvpick{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;max-width:420px;margin:0 0 6px}
+.lvpick button{padding:10px 0;min-width:0;justify-content:center;font-weight:700}
+html body .lvpick button.sel{background:var(--sel);border:2px solid var(--a)!important;color:var(--at)}
+.lvm-ax button{justify-self:center;min-width:40px;min-height:36px;padding:4px 6px;border-radius:8px;font:700 .875rem/1.4 var(--fd);background:var(--btn);border:1px solid var(--tap);box-shadow:0 2px 0 var(--edge);color:var(--t)}
+html body .lvm-ax button.me{background:var(--sel);border:2px solid var(--a);color:var(--at)}

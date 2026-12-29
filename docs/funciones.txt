@@ -339,7 +339,7 @@ erOps errores/errores.js:91
 erPick errores/errores.js:47
 erQ errores/errores.js:92
 erRow errores/errores.js:63
-errText base/gemini.js:34
+errText base/gemini.js:35
 erS errores/errores.js:7
 erSend errores/errores.js:95
 erSent errores/errores.js:22
@@ -498,7 +498,7 @@ gemNote base/ia.js:11
 gemPrefetch base/voz-ia.js:57
 gemRequest base/ia.js:13
 gemSay base/voz-ia.js:58
-gemText base/gemini.js:35
+gemText base/gemini.js:36
 gemTTS base/voz-ia.js:27
 gEnd vocabulario/juegos.js:281
 gEnsureSent vocabulario/juegos.js:88
@@ -820,6 +820,7 @@ lvmParty perfil/nivel.js:87
 lvmSet perfil/nivel.js:77
 lvmSum perfil/nivel.js:63
 lvmTog perfil/nivel.js:75
+lvPickSync base/gemini.js:19
 LVQ inicio/viejo.js:3
 LVQL base/idiomas.js:45
 lvReady perfil/nivel.js:60
@@ -945,7 +946,7 @@ MAXDUR video/buscar-y-guardados.js:7
 mcIt speaking/speaking.js:335
 mcNx speaking/speaking.js:337
 mcSt speaking/speaking.js:334
-mdLite base/gemini.js:48
+mdLite base/gemini.js:49
 memHtml vocabulario/juegos.js:211
 mergeData base/cuenta.js:107
 metaPend base/niveles.js:21
@@ -982,7 +983,7 @@ mioSp avance/avance.js:58
 mioTab avance/avance.js:84
 mioTrend avance/avance.js:41
 mioWr avance/avance.js:54
-mmss base/gemini.js:33
+mmss base/gemini.js:34
 MN_B base/navegacion.js:26
 MN_T base/navegacion.js:17
 mnBlocks base/navegacion.js:27
@@ -1141,7 +1142,7 @@ nvPlace base/volver.js:5
 nvUp base/volver.js:2
 nvUrl base/volver.js:20
 nw base/almacen.js:64
-nwords base/gemini.js:32
+nwords base/gemini.js:33
 o ajustes/ajustes.js:26
 OB_GOAL bienvenida/bienvenida.js:24
 OB_TT base/premium-examen.js:7
@@ -1600,7 +1601,7 @@ searchVideos video/buscar-y-guardados.js:29
 seek video/reproductor.js:14
 selfGrade video/practica.js:90
 setCy speaking/speaking.js:209
-setLevel base/gemini.js:20
+setLevel base/gemini.js:21
 setMode video/practica.js:18
 setOff video/subtitulos.js:14
 setScale base/voz-ia.js:10
@@ -1642,7 +1643,7 @@ showOnboarding bienvenida/bienvenida.js:73
 shuffle base/almacen.js:72
 skip video/subtitulos.js:113
 skl inicio/viejo.js:5
-sleep base/gemini.js:31
+sleep base/gemini.js:32
 sNorm base/almacen.js:14
 sNormFill base/almacen.js:10
 soundsNow video/subtitulos.js:18
@@ -1785,7 +1786,7 @@ SYL_X base/biblioteca.js:28
 sylN video/subtitulos.js:30
 SYNC_SKIP base/cuenta.js:14
 syncLang base/cuenta.js:120
-syncLevels base/gemini.js:19
+syncLevels base/gemini.js:20
 syncLive base/cuenta.js:122
 syncNow base/cuenta.js:125
 syncPaint base/cuenta.js:124
@@ -1943,15 +1944,15 @@ ttsToggle base/voz-lectura.js:41
 ttsUpdBtn base/voz-lectura.js:6
 ttsWords base/voz-lectura.js:5
 TUT base/biblioteca.js:126
-tutAt base/biblioteca.js:133
-tutDraw base/biblioteca.js:135
-tutEnd base/biblioteca.js:139
+tutAt base/biblioteca.js:132
+tutDraw base/biblioteca.js:134
+tutEnd base/biblioteca.js:138
 TUTOR_SYS base/tutor.js:2
 tutorAsk base/tutor.js:15
-tutReset base/biblioteca.js:140
-TUTS base/biblioteca.js:131
-tutStart base/biblioteca.js:134
-tutVis base/biblioteca.js:132
+tutReset base/biblioteca.js:139
+TUTS base/biblioteca.js:130
+tutStart base/biblioteca.js:133
+tutVis base/biblioteca.js:131
 TY_X speaking/speaking.js:214
 tyAll speaking/speaking.js:199
 tyAsk speaking/speaking.js:232

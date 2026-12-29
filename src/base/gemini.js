@@ -16,7 +16,8 @@ setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getIt
 setTimeout(()=>{try{if(!S.gkey)wPing()}catch(e){}},1200);
 setInterval(()=>{try{if(!S.gkey&&!document.hidden)wPing()}catch(e){}},30*60000);
 /* ===================== 16. NIVEL GLOBAL (B1/B2/C1) ===================== */
-function syncLevels(){['w-level','r-level','l-level','p-level','h-level'].forEach(id=>{const e=$(id);if(e){e.value=S.level;if(e.classList.contains('lvsel'))lvColor(e)}})}
+function lvPickSync(){document.querySelectorAll('.lvpick button').forEach(b=>{const on=b.textContent===S.level;b.classList.toggle('sel',on);b.setAttribute('aria-pressed',on)})}
+function syncLevels(){lvPickSync();['w-level','r-level','l-level','p-level','h-level'].forEach(id=>{const e=$(id);if(e){e.value=S.level;if(e.classList.contains('lvsel'))lvColor(e)}})}
 function setLevel(l){
   if(['A1','A2','B1','B2','C1','C2'].includes(l)&&TL()==='en'&&SP.d&&!NV.lk&&!lvIs(l,tyCy())){const s=spS(),b=GL_B[l][0],id=(s.cyb||{})[b]||pfCy()[GL_B[l][1]].id;s.tcy=s.cy0=id;s.lv=l;delete s.xs;SP.xs=null;SP.pfs=null;setTimeout(()=>{if(NV.v==='speak'&&SP.v==='home')renderSpeak()},0)}
   if(!['A1','A2','B1','B2','C1','C2'].includes(l))return;

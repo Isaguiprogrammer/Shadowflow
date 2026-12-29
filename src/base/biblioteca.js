@@ -42,7 +42,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta35';
+const LIBCV='beta36';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -123,8 +123,7 @@ function vwApply(){const own=ownerRaw(),v=vwMode();document.body.classList.toggl
 
 /* ---------- bienvenida: una pista de una línea la primera vez que entras a cada sección. No bloquea nada: se cierra sola o con un toque ---------- */
 /* clave: [dónde apunta, texto o función, solo para quien estrena la app] */
-const TUT={home:['#h-level',()=>S.onb&&S.onb.sk?'Empiezas en '+S.level+'. Cámbialo aquí.':'Este es tu nivel. Cámbialo aquí.'],
- menu_output:['.tab[data-v="output"]','Output: aquí escribes y hablas.',1],menu_input:['.tab[data-v="input"]','Input: aquí escuchas y lees.',1],menu_english:['.tab[data-v="english"]',()=>TL()==='en'?'Gramática, vocabulario y examen.':'Gramática y vocabulario.',1],
+const TUT={menu_output:['.tab[data-v="output"]','Output: aquí escribes y hablas.',1],menu_input:['.tab[data-v="input"]','Input: aquí escuchas y lees.',1],menu_english:['.tab[data-v="english"]',()=>TL()==='en'?'Gramática, vocabulario y examen.':'Gramática y vocabulario.',1],
  search:['#q','Toca los subtítulos para traducir.',1],listening:['.al-src','La app escribe lo que dice tu audio.'],
  reading:['#v-reading h2','Toca una palabra y se traduce.'],writing:['#w-types','También puedes escribir sin tarea.'],
  learn:['#learn h2,#learn .lx-hero','Si sales a mitad, sigues ahí mismo.'],vocab:['#vtabs,#vhead','Aquí se guardan tus palabras.']};

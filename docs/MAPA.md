@@ -35,7 +35,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/estilos-4-v34-v39.css` · 173 líneas, 34 KB
 - `src/base/tema-claro.css` · 28 líneas, 3 KB
 - `src/base/estilos-5-v38.css` · 35 líneas, 5 KB
-- `src/base/diseno.css` · 304 líneas, 37 KB
+- `src/base/diseno.css` · 312 líneas, 38 KB
 - `src/base/diseno-2.css` · 131 líneas, 18 KB
 - `src/base/tactil.css` · 17 líneas, 2 KB
 - `src/base/paletas.css` · 26 líneas, 7 KB
@@ -52,7 +52,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/navegacion.js` · 62 líneas, 9 KB · 3. NAVEGACIÓN
 - `src/base/diccionario.js` · 88 líneas, 8 KB · 7. PRONUNCIACIÓN, TRADUCCIÓN, DICCIONARIO
 - `src/base/ia.js` · 79 líneas, 8 KB · 13. IA (JSON)
-- `src/base/gemini.js` · 59 líneas, 5 KB · v45.48: recordar la pestaña, seguir sonando en segundo plano
+- `src/base/gemini.js` · 60 líneas, 5 KB · v45.48: recordar la pestaña, seguir sonando en segundo plano
 - `src/base/tutor.js` · 50 líneas, 5 KB · 20. TUTOR IA (Aprender + Vocabulario)
 - `src/base/voz-lectura.js` · 119 líneas, 9 KB · 21. LECTURA EN VOZ ALTA (Examen → Reading)
 - `src/base/niveles.js` · 87 líneas, 8 KB · 22. NIVELES CEFR (palabras, frases, videos)
@@ -63,7 +63,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/premium-examen.js` · 123 líneas, 21 KB · v32: marca, entrada, prueba de 5, límites y examen
 - `src/base/idiomas.js` · 63 líneas, 9 KB · v36: idiomas, intro con pose, rapidez y “qué se puede tocar”
 - `src/base/idiomas-2.js` · 142 líneas, 34 KB · v38: 5 idiomas más (español, coreano, italiano, hindi, árabe)
-- `src/base/biblioteca.js` · 167 líneas, 35 KB · v39: biblioteca compartida, material ×3, niveles por idioma, vistas, tutoriales
+- `src/base/biblioteca.js` · 166 líneas, 35 KB · v39: biblioteca compartida, material ×3, niveles por idioma, vistas, tutoriales
 - `src/base/volver.js` · 32 líneas, 7 KB · RETROCEDER: un solo comportamiento en toda la app (botón, y atrás del celular)
 - `src/base/fin.html` · 3 líneas, 1 KB
 
@@ -127,7 +127,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 ## reading
 - `src/reading/cel.css` · 3 líneas, 1 KB
 - `src/reading/pc.css` · 3 líneas, 1 KB
-- `src/reading/pantalla.html` · 117 líneas, 14 KB
+- `src/reading/pantalla.html` · 119 líneas, 15 KB
 - `src/reading/reading.js` · 123 líneas, 17 KB · 15. READING
 - `src/reading/guardados-y-ruta.js` · 91 líneas, 10 KB · 23. READING: TEXTOS GUARDADOS
 - `src/reading/libros.js` · 137 líneas, 15 KB · 24. LIBROS (Project Gutenberg / Gutendex)

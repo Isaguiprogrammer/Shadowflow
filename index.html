@@ -1793,6 +1793,14 @@ main details.rz-m{padding:0}.rz-m>summary{border:0;background:none;padding:13px 
 .rz-r::after,.mc-l .ue-it.mc-it::after{border-color:var(--at)}.rz .rs-l button:not(.on):not(.ok):not(:disabled){border-color:var(--tap)}
 .mc-id,.mc-nx{border-color:transparent}.mc-l .ue-it.mc-it{box-shadow:none}
 
+
+/* el nivel se elige dentro de cada pantalla (A1–C2), no en la barra de arriba */
+#h-level{display:none!important}
+.lvpick{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;max-width:420px;margin:0 0 6px}
+.lvpick button{padding:10px 0;min-width:0;justify-content:center;font-weight:700}
+html body .lvpick button.sel{background:var(--sel);border:2px solid var(--a)!important;color:var(--at)}
+.lvm-ax button{justify-self:center;min-width:40px;min-height:36px;padding:4px 6px;border-radius:8px;font:700 .875rem/1.4 var(--fd);background:var(--btn);border:1px solid var(--tap);box-shadow:0 2px 0 var(--edge);color:var(--t)}
+html body .lvm-ax button.me{background:var(--sel);border:2px solid var(--a);color:var(--at)}
 /* =====================================================================
    «LA VOZ Y SU SOMBRA» (Beta 10)
    Pizarra azul muy oscura, un azul apagado para lo que se toca y
@@ -2493,7 +2501,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 35</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 36</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
@@ -2616,7 +2624,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 35</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 36</span></div>
  </div>
 </section>
 
@@ -2634,6 +2642,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   <div id="rd-main">
   <select id="r-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
   <div class="al-head" style="margin-top:2px"><div class="grow"><h2>Crear o traer un texto</h2><p class="msg">Lecturas a tu nivel con audio, palabras que puedes tocar y preguntas tipo examen.</p></div></div>
+  <div class="lvpick" role="group" aria-label="Tu nivel"><button type="button" onclick="setLevel('A1')">A1</button><button type="button" onclick="setLevel('A2')">A2</button><button type="button" onclick="setLevel('B1')">B1</button><button type="button" onclick="setLevel('B2')">B2</button><button type="button" onclick="setLevel('C1')">C1</button><button type="button" onclick="setLevel('C2')">C2</button></div>
   <div class="al-src rd-src">
     <button class="al-sb ai" id="rd-aib" onclick="rdPanel('ai')"><span class="al-si">✨</span><div><b>Crear lectura con IA</b><small>Una historia a tu nivel, con tus palabras</small></div></button>
     <button class="al-sb" id="rd-ownb" onclick="rdPanel('own')"><span class="al-si">📝</span><div><b>Usar mi propio texto</b><small>Artículo, noticia o capítulo</small></div></button>
@@ -2726,7 +2735,8 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
             <label>Cantidad <select id="l-n" onchange="S.exn=+this.value;save();alCfgLbl()"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5" selected>5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></label>
             <label>Tipo <select id="l-type" onchange="S.extype=this.value;save();alCfgLbl()"><option value="mcq">Opción múltiple / Inferencia</option><option value="gap">Completar (_____)</option><option value="mix">Mixto</option></select></label>
             <select id="l-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
-            <small class="msg">El nivel es el de tu perfil (arriba). Los cambios se aplican al crear preguntas nuevas.</small>
+            <div class="lvpick" role="group" aria-label="Tu nivel"><button type="button" onclick="setLevel('A1')">A1</button><button type="button" onclick="setLevel('A2')">A2</button><button type="button" onclick="setLevel('B1')">B1</button><button type="button" onclick="setLevel('B2')">B2</button><button type="button" onclick="setLevel('C1')">C1</button><button type="button" onclick="setLevel('C2')">C2</button></div>
+            <small class="msg">Los cambios de nivel se aplican al crear preguntas nuevas.</small>
           </div>
           <div class="exqs" id="l-qs"></div>
           <button class="og-cta al-check" onclick="exCheck()">✔ Revisar respuestas</button>
@@ -2748,7 +2758,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
     <div class="wrgrid">
       <div class="wrf"><span class="wrl">1 · Tipo de texto</span><div id="w-types" class="wrseg"></div>
         <select id="w-type" class="hide"><option>Essay</option><option>Email</option><option>Review</option><option>Story</option></select></div>
-      <div class="wrf"><span class="wrl">2 · Nivel</span><div class="wr-lvchip">Tu nivel: <b class="rd-lv"></b> <small class="msg">(cámbialo arriba)</small></div><select id="w-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select></div>
+      <div class="wrf"><span class="wrl">2 · Nivel</span><div class="lvpick" role="group" aria-label="Tu nivel"><button type="button" onclick="setLevel('A1')">A1</button><button type="button" onclick="setLevel('A2')">A2</button><button type="button" onclick="setLevel('B1')">B1</button><button type="button" onclick="setLevel('B2')">B2</button><button type="button" onclick="setLevel('C1')">C1</button><button type="button" onclick="setLevel('C2')">C2</button></div><select id="w-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select></div>
       <div class="wrf"><span class="wrl">3 · Extensión</span><select id="w-len" title="Extensión del boceto modelo" onchange="S.wr.len=this.value;save();wrCount();renderWrGuide()"></select></div>
     </div>
     <div class="wrf" style="margin-top:10px"><span class="wrl">4 · Palabras que quieres usar (opcional)</span>
@@ -5873,7 +5883,8 @@ setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getIt
 setTimeout(()=>{try{if(!S.gkey)wPing()}catch(e){}},1200);
 setInterval(()=>{try{if(!S.gkey&&!document.hidden)wPing()}catch(e){}},30*60000);
 /* ===================== 16. NIVEL GLOBAL (B1/B2/C1) ===================== */
-function syncLevels(){['w-level','r-level','l-level','p-level','h-level'].forEach(id=>{const e=$(id);if(e){e.value=S.level;if(e.classList.contains('lvsel'))lvColor(e)}})}
+function lvPickSync(){document.querySelectorAll('.lvpick button').forEach(b=>{const on=b.textContent===S.level;b.classList.toggle('sel',on);b.setAttribute('aria-pressed',on)})}
+function syncLevels(){lvPickSync();['w-level','r-level','l-level','p-level','h-level'].forEach(id=>{const e=$(id);if(e){e.value=S.level;if(e.classList.contains('lvsel'))lvColor(e)}})}
 function setLevel(l){
   if(['A1','A2','B1','B2','C1','C2'].includes(l)&&TL()==='en'&&SP.d&&!NV.lk&&!lvIs(l,tyCy())){const s=spS(),b=GL_B[l][0],id=(s.cyb||{})[b]||pfCy()[GL_B[l][1]].id;s.tcy=s.cy0=id;s.lv=l;delete s.xs;SP.xs=null;SP.pfs=null;setTimeout(()=>{if(NV.v==='speak'&&SP.v==='home')renderSpeak()},0)}
   if(!['A1','A2','B1','B2','C1','C2'].includes(l))return;
@@ -11319,7 +11330,7 @@ function alPractice(){if(!exFile){toast('Primero sube o elige un audio');return}
 
 
 function rdPanel(w){const ai=$('rd-ai'),own=$('r-own');const showAi=w==='ai'&&ai.classList.contains('hide'),showOwn=w==='own'&&own.classList.contains('hide');ai.classList.toggle('hide',!showAi);own.classList.toggle('hide',!showOwn);$('rd-aib').classList.toggle('on',showAi);$('rd-ownb').classList.toggle('on',showOwn);document.querySelectorAll('.rd-lv').forEach(e=>e.textContent=S.level)}
-setInterval(()=>{document.querySelectorAll('.rd-lv').forEach(e=>{if(e.textContent!==S.level)e.textContent=S.level});wrLvFix()},1500);
+setInterval(()=>{document.querySelectorAll('.rd-lv').forEach(e=>{if(e.textContent!==S.level)e.textContent=S.level});wrLvFix();lvPickSync()},1500);
 /* el largo recomendado sale siempre del nivel que se muestra (antes podía quedarse el de una tarea anterior) */
 function wrLvFix(){const e=$('w-level');if(!e||S.wr.path||(e.value===S.level&&S.wr.level===S.level&&wrLvFix.l===S.level))return;wrLvFix.l=S.wr.level=e.value=S.level;wrLenOpts();wrCount();renderWrGuide();save()}
 
@@ -11945,7 +11956,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta35';
+const LIBCV='beta36';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -12026,8 +12037,7 @@ function vwApply(){const own=ownerRaw(),v=vwMode();document.body.classList.toggl
 
 /* ---------- bienvenida: una pista de una línea la primera vez que entras a cada sección. No bloquea nada: se cierra sola o con un toque ---------- */
 /* clave: [dónde apunta, texto o función, solo para quien estrena la app] */
-const TUT={home:['#h-level',()=>S.onb&&S.onb.sk?'Empiezas en '+S.level+'. Cámbialo aquí.':'Este es tu nivel. Cámbialo aquí.'],
- menu_output:['.tab[data-v="output"]','Output: aquí escribes y hablas.',1],menu_input:['.tab[data-v="input"]','Input: aquí escuchas y lees.',1],menu_english:['.tab[data-v="english"]',()=>TL()==='en'?'Gramática, vocabulario y examen.':'Gramática y vocabulario.',1],
+const TUT={menu_output:['.tab[data-v="output"]','Output: aquí escribes y hablas.',1],menu_input:['.tab[data-v="input"]','Input: aquí escuchas y lees.',1],menu_english:['.tab[data-v="english"]',()=>TL()==='en'?'Gramática, vocabulario y examen.':'Gramática y vocabulario.',1],
  search:['#q','Toca los subtítulos para traducir.',1],listening:['.al-src','La app escribe lo que dice tu audio.'],
  reading:['#v-reading h2','Toca una palabra y se traduce.'],writing:['#w-types','También puedes escribir sin tarea.'],
  learn:['#learn h2,#learn .lx-hero','Si sales a mitad, sigues ahí mismo.'],vocab:['#vtabs,#vhead','Aquí se guardan tus palabras.']};
@@ -15717,7 +15727,7 @@ function lvmSum(A){const M=A.filter(a=>a.r.lv),N=A.filter(a=>!a.r.lv),nm=L=>L.ma
 /* ¿el nivel elegido va con los datos? Hacen falta dos habilidades comprobadas; se compara con la de en medio (la más baja de las dos, si son pares) */
 function lvmFit(A){const X=A.filter(a=>a.r.lv).map(a=>lvmI(a.r.lv)).sort((a,b)=>a-b),me=lvmI(S.level);if(X.length<2||me<0)return null;const m=X[Math.floor((X.length-1)/2)],to=me<m?m:me>m+1?m+1:-1;if(to<0)return null;const k=S.level+'>'+LVM_L[to];return lvmO(lvmO(S.lvm).no)[k]?null:{k,to:LVM_L[to],m:LVM_L[m],up:me<m}}
 function lvmDraw(){const el=$('lvm');if(!el)return;if(TL()!=='en'){el.innerHTML='';return}const A=LVM.sk.map(x=>({k:x[0],i:x[1],n:x[2],r:lvSkill(x[0])})),F=lvmFit(A);
-  el.innerHTML='<h2>Tu nivel por habilidad</h2><p class="lvm-s">'+lvmSum(A)+'</p><div class="lvm-ax" aria-hidden="true"><span>'+LVM_L.map(l=>'<b class="'+(l===S.level?'me':'')+'">'+l+'</b>').join('')+'</span></div><div class="lvm-l">'+A.map(a=>{const r=a.r,o=LVM.open===a.k,t=r.lv||(r.any?'Sin nivel aún':'Sin medir aún');
+  el.innerHTML='<h2>Tu nivel por habilidad</h2><p class="lvm-s">'+lvmSum(A)+'</p><div class="lvm-ax" role="group" aria-label="Tu nivel: toca para cambiarlo"><span>'+LVM_L.map(l=>'<button type="button" class="'+(l===S.level?'me':'')+'" aria-pressed="'+(l===S.level)+'" onclick="lvmSet(\''+l+'\')">'+l+'</button>').join('')+'</span></div><div class="lvm-l">'+A.map(a=>{const r=a.r,o=LVM.open===a.k,t=r.lv||(r.any?'Sin nivel aún':'Sin medir aún');
     return '<div class="lvm-r'+(o?' op':'')+'" data-sk="'+a.k+'"><button aria-expanded="'+o+'" aria-controls="lvm-d-'+a.k+'" onclick="lvmTog(\''+a.k+'\')"><span class="lvm-n"><span class="ue-ic">'+a.i+'</span><b>'+a.n+'</b></span>'+lvmCells(r,a.k)+'<span class="lvm-v'+(r.lv?'':' no')+'">'+t+'</span><span class="lvm-w">'+(r.next&&r.pct?'<b>'+r.pct+' % de '+r.next+'.</b> ':'')+esc(r.why)+'</span></button><div id="lvm-d-'+a.k+'" class="lvm-d'+(o?'':' hide')+'">'+(o?lvmDet(a):'')+'</div></div>'}).join('')+'</div>'+
     '<p class="lvm-k"><span><i class="f"></i>Superado</span><span><i class="h"></i>En camino</span><span><i class="m"></i>Tu nivel elegido</span></p>'+
     (F?'<div class="lvm-f"><p>'+(F.up?'Tienes elegido <b>'+S.level+'</b>, y tus resultados ya muestran <b>'+F.m+'</b> en la mayoría de lo que has comprobado.':'Tienes elegido <b>'+S.level+'</b>. Por ahora tus resultados muestran <b>'+F.m+'</b>, así que <b>'+F.to+'</b> puede ayudarte más.')+' Si cambias, cambia en toda la app, también tu ciclo de Speaking.</p><div class="row"><button class="on" onclick="lvmSet(\''+F.to+'\')">Cambiar a '+F.to+'</button><button onclick="lvmNo(\''+F.k+'\')">Seguir en '+S.level+'</button></div></div>':'')}

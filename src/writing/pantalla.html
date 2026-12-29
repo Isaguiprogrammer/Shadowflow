@@ -9,7 +9,7 @@
     <div class="wrgrid">
       <div class="wrf"><span class="wrl">1 · Tipo de texto</span><div id="w-types" class="wrseg"></div>
         <select id="w-type" class="hide"><option>Essay</option><option>Email</option><option>Review</option><option>Story</option></select></div>
-      <div class="wrf"><span class="wrl">2 · Nivel</span><div class="wr-lvchip">Tu nivel: <b class="rd-lv"></b> <small class="msg">(cámbialo arriba)</small></div><select id="w-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select></div>
+      <div class="wrf"><span class="wrl">2 · Nivel</span><div class="lvpick" role="group" aria-label="Tu nivel"><button type="button" onclick="setLevel('A1')">A1</button><button type="button" onclick="setLevel('A2')">A2</button><button type="button" onclick="setLevel('B1')">B1</button><button type="button" onclick="setLevel('B2')">B2</button><button type="button" onclick="setLevel('C1')">C1</button><button type="button" onclick="setLevel('C2')">C2</button></div><select id="w-level" class="hide" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select></div>
       <div class="wrf"><span class="wrl">3 · Extensión</span><select id="w-len" title="Extensión del boceto modelo" onchange="S.wr.len=this.value;save();wrCount();renderWrGuide()"></select></div>
     </div>
     <div class="wrf" style="margin-top:10px"><span class="wrl">4 · Palabras que quieres usar (opcional)</span>
