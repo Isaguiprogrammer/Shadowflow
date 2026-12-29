@@ -57,6 +57,7 @@ avance/cel.css
 avance/pc.css
 ajustes/cel.css
 ajustes/pc.css
+base/colores.css
 base/cuerpo.html
 inicio/pantalla.html
 video/buscar-y-guardados.html

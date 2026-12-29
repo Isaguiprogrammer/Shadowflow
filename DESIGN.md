@@ -44,3 +44,8 @@ Una voz habla y otra la repite un instante después: eso es hacer *shadowing*. L
 - **Celular y PC:** cada pantalla tiene `cel.css` (hasta 800 px) y `pc.css` (desde 801 px) en `src/<pantalla>/`; ahí van los ajustes de cada aparato.
 - **Guardar y Mi progreso (`src/avance`):** toda actividad de Speaking, Writing, Reading y Listening tiene «☆ Guardar». Cada habilidad abre «Guardados» y «Mi progreso» desde su menú. El progreso usa solo datos reales: compara las últimas notas con las anteriores (mínimo 4; menos de 5 puntos es «igual»). Lo guardado nunca se recorta de las listas (`kTrim`).
 - **Desde cero** se abre desde Inicio (grande en A1, una línea en los demás niveles), no desde Gramática. «Clase de hoy» se quitó.
+
+## Color por apartado (fijo)
+- `src/base/colores.css` da a cada apartado su color propio (`--k-*`, versión oscura y clara). **No cambia con la paleta**: la paleta manda en el fondo y en el botón principal (`--a`).
+- Una pantalla o tarjeta nueva usa `data-sk` (writing, speaking, listening, reading, practice, test, grammar, vocab, clases, games, tutor) y `var(--c)`.
+- Verde y rojo sueltos siguen siendo solo «bien» y «mal».

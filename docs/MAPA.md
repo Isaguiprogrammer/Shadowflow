@@ -42,13 +42,14 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/navegacion.css` · 33 líneas, 5 KB
 - `src/base/cel.css` · 3 líneas, 1 KB
 - `src/base/pc.css` · 8 líneas, 1 KB
+- `src/base/colores.css` · 72 líneas, 7 KB
 - `src/base/cuerpo.html` · 29 líneas, 4 KB
 - `src/base/pantallas-vacias.html` · 10 líneas, 1 KB
 - `src/base/pie.html` · 10 líneas, 1 KB
 - `src/base/almacen.js` · 98 líneas, 11 KB · puntos de unión entre módulos: tareas para «Para hoy», aviso de actividad terminada y unió
 - `src/base/audio-palabras.js` · 100 líneas, 10 KB · Audio integrado: ~30.000 palabras + todo el curso, en audio/*.bin (se guarda en el disposi
 - `src/base/datos-niveles.js` · 13 líneas, 361 KB · 2b. NIVELES CEFR INTEGRADOS (instantáneo, sin IA)
-- `src/base/navegacion.js` · 60 líneas, 9 KB · 3. NAVEGACIÓN
+- `src/base/navegacion.js` · 62 líneas, 9 KB · 3. NAVEGACIÓN
 - `src/base/diccionario.js` · 88 líneas, 8 KB · 7. PRONUNCIACIÓN, TRADUCCIÓN, DICCIONARIO
 - `src/base/ia.js` · 79 líneas, 8 KB · 13. IA (JSON)
 - `src/base/gemini.js` · 59 líneas, 5 KB · v45.48: recordar la pestaña, seguir sonando en segundo plano

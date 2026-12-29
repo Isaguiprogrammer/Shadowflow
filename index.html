@@ -2409,6 +2409,78 @@ body.cine .nvtop{display:none}
 /* Ajustes: solo PC. Lo que se escriba aquí no afecta al otro */
 @media(min-width:801px){
 }
+/* Color propio de cada apartado. Fijo: no cambia con la paleta. data-sk o la pantalla dicen cuál toca. */
+html{--ci:#10141a;--k-writing:#ff9f5a;--k-speaking:#f778b0;--k-listening:#52b4ff;--k-reading:#2fd0bd;--k-practice:#ff8a70;--k-test:#9db2ff;--k-grammar:#f5c04a;--k-vocab:#8ed36b;--k-clases:#57d3ee;--k-games:#f38be0;--k-tutor:#c3cf5a}
+html.light{--ci:#fff;--k-writing:#b0480e;--k-speaking:#b12763;--k-listening:#1463ad;--k-reading:#08756b;--k-practice:#bb3b23;--k-test:#3d55b0;--k-grammar:#855800;--k-vocab:#39741b;--k-clases:#08708a;--k-games:#9c2a89;--k-tutor:#5f6a0c}
+[data-sk=writing],#v-writing{--c:var(--k-writing)}
+[data-sk=speaking],#v-speak{--c:var(--k-speaking)}
+[data-sk=listening],#v-study,#v-search,#v-favs,#v-vhist,#lm{--c:var(--k-listening)}
+[data-sk=reading],#v-reading,#rm{--c:var(--k-reading)}
+[data-sk=practice],#v-use{--c:var(--k-practice)}
+[data-sk=test],#v-pt{--c:var(--k-test)}
+[data-sk=grammar],#v-learn{--c:var(--k-grammar)}
+[data-sk=vocab],#v-vocab{--c:var(--k-vocab)}
+[data-sk=clases]{--c:var(--k-clases)}
+[data-sk=games]{--c:var(--k-games)}
+[data-sk=tutor]{--c:var(--k-tutor)}
+
+/* tarjetas: fondo teñido, borde y canto de su color, ícono en una ficha maciza */
+html body main .ue-it[data-sk],html body :is(#v-writing,#v-speak,#v-study,#v-search,#v-reading,#v-use,#v-learn,#v-vocab,#v-pt,#mio[data-sk]) :is(.ue-it:not(.mc-it),.rp-card,.ls-card){background:color-mix(in srgb,var(--c) 13%,var(--bg));border:1px solid color-mix(in srgb,var(--c) 48%,var(--bg));box-shadow:0 3px 0 color-mix(in srgb,var(--c) 55%,var(--bg))}
+html body main .ue-it[data-sk]:hover,html body :is(#v-writing,#v-speak,#v-study,#v-search,#v-reading,#v-use,#v-learn,#v-vocab,#v-pt,#mio[data-sk]) :is(.ue-it:not(.mc-it),.rp-card,.ls-card):hover{background:color-mix(in srgb,var(--c) 22%,var(--bg));border-color:var(--c)}
+html body main .ue-it[data-sk]::after,html body :is(#v-writing,#v-speak,#v-reading,#v-use,#v-learn,#v-vocab,#mio[data-sk]) :is(.ue-it,.rp-card,.ls-card)::after{border-color:var(--c)}
+html body main .ue-it[data-sk] .ue-ic,html body :is(#v-writing,#v-speak,#v-reading,#v-use,#v-vocab,#mio[data-sk]) .ue-it:not(.lz-g,.mc-it)>.ue-ic{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--c);color:var(--ci);font-size:1.45rem}
+
+/* títulos de bloque y de pantalla */
+html body main section[data-sk]>.ue-h,html body :is(#v-writing,#v-speak,#v-reading,#v-use,#v-learn,#v-vocab,#v-pt) .ue-h{color:var(--c)}
+html body main section[data-sk]>.ue-h::before{content:'';display:inline-block;width:12px;height:12px;margin-right:9px;border-radius:4px;background:var(--c)}
+html body :is(#v-writing,#v-speak,#v-use,#v-vocab,#v-pt) h2::after,#mio[data-sk]>h2::after{content:'';display:block;width:44px;height:5px;margin-top:6px;border-radius:3px;background:var(--c)}
+
+/* barras de avance */
+html body :is(#v-writing,#v-speak,#v-reading,#v-use,#v-learn,#v-vocab,#mio[data-sk]) .ue-bar i,#mio[data-sk] :is(.mio-g i,.mio-b u){background:var(--c)}
+
+/* pestañas principales */
+.tab[data-v=home] .nvi{color:var(--k-grammar)}.tab[data-v=output] .nvi{color:var(--k-writing)}.tab[data-v=input] .nvi{color:var(--k-listening)}.tab[data-v=english] .nvi{color:var(--k-vocab)}
+
+/* Inicio: la misión toma el color de la habilidad que toca; la racha, ámbar */
+html body .ms-now[data-sk]{background:color-mix(in srgb,var(--c) 11%,var(--bg));border-bottom:2px solid color-mix(in srgb,var(--c) 55%,var(--bg))}
+.ms-now[data-sk] .ms-mt{color:var(--c)}
+html body .ms-l button[data-sk]{background:color-mix(in srgb,var(--c) 13%,var(--bg));border-color:color-mix(in srgb,var(--c) 48%,var(--bg));box-shadow:0 3px 0 color-mix(in srgb,var(--c) 55%,var(--bg))}
+.ms-l button[data-sk]>.ic{color:var(--c)}
+html body .ms-dy li.y>span{background:var(--k-grammar);border-color:var(--k-grammar);color:var(--ci)}
+html body .ms-sk b{color:var(--k-grammar)}
+
+/* Perfil: cada habilidad con su color */
+.lvm-r[data-sk]{border-color:color-mix(in srgb,var(--c) 48%,var(--bg))}
+.lvm-r[data-sk] .ue-ic{color:var(--c)}
+html body .lvm-r[data-sk] .lvm-t :is(i.f,i b){background:var(--c)}
+
+/* pasos plegables, tareas y ondas */
+html body :is(#v-speak,#v-writing,#v-use,#v-learn) :is(.cl-head,.sp-crs){background:color-mix(in srgb,var(--c) 12%,var(--bg));border-color:color-mix(in srgb,var(--c) 40%,var(--bg))}
+html body :is(#v-speak,#v-writing,#v-use,#v-learn) .cl-head :is(.cl-n,.ue-n,.pf-n){background:var(--c);color:var(--ci);border-color:var(--c)}
+.ms-now[data-sk] .ms-wv .now i{background:color-mix(in srgb,var(--c) 55%,var(--p3))}
+.ms-now[data-sk] .ms-wv .ok i::after{background:var(--c)}
+
+/* carpetas de nivel: una por color */
+.lf-grid .lf-card:nth-child(6n+1){--c:var(--k-vocab)}.lf-grid .lf-card:nth-child(6n+2){--c:var(--k-reading)}.lf-grid .lf-card:nth-child(6n+3){--c:var(--k-listening)}.lf-grid .lf-card:nth-child(6n+4){--c:var(--k-test)}.lf-grid .lf-card:nth-child(6n+5){--c:var(--k-writing)}.lf-grid .lf-card:nth-child(6n){--c:var(--k-speaking)}
+html body .lf-grid .lf-card,html body .lf-grid .lf-card .lf-tab{background:color-mix(in srgb,var(--c) 13%,var(--bg));border-color:color-mix(in srgb,var(--c) 48%,var(--bg))}
+html body .lf-grid .lf-card.me,html body .lf-grid .lf-card.me .lf-tab{border-color:var(--c)}
+html body .lf-grid .lf-card.me{box-shadow:0 0 0 2px var(--c)}
+html body .lf-grid .lf-card .lf-code{color:var(--c);background:none;-webkit-text-fill-color:currentColor}
+html.light body main .ue-p.ok{color:#146c34}
+html body .lf-grid .lf-card .lf-ring .f{stroke:var(--c)}
+
+/* test de nivel y tipos de texto */
+html body #ptv .sheet[data-sk]{background:color-mix(in srgb,var(--c) 11%,var(--bg));border-color:color-mix(in srgb,var(--c) 45%,var(--bg))}
+#ptv .sheet[data-sk] b .ic{color:var(--c)}
+#w-types button:nth-child(1){--c:var(--k-writing)}#w-types button:nth-child(2){--c:var(--k-listening)}#w-types button:nth-child(3){--c:var(--k-grammar)}#w-types button:nth-child(4){--c:var(--k-speaking)}
+html body #w-types button{border-color:color-mix(in srgb,var(--c) 50%,var(--bg));background:color-mix(in srgb,var(--c) 13%,var(--bg))}
+html body #w-types button i,#w-types button .ic{color:var(--c)}
+html body #w-types button.on{border:2px solid var(--c);background:color-mix(in srgb,var(--c) 28%,var(--bg))}
+
+/* etiquetas dentro de una tarjeta teñida: fondo liso para que se lean */
+html body :is(#v-speak,#v-writing,#v-use,#v-learn,#v-vocab,#v-reading,#v-study) :is(.ue-it,.rp-card) .ue-p{background:var(--bg)}
+/* racha: ámbar vivo también en claro */
+html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#10141a}
 </style>
 </head>
 <body>
@@ -2421,7 +2493,7 @@ body.cine .nvtop{display:none}
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 34</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 35</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
@@ -2544,7 +2616,7 @@ body.cine .nvtop{display:none}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 34</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 35</span></div>
  </div>
 </section>
 
@@ -2998,12 +3070,14 @@ function mnGo(m,k){const en=window._mg;if((k==='saved'||k==='prog')&&MIO_SK[m])r
   else if(m==='study'){if(k==='search'||k==='path'){S.lsview=k;show('search');lsView(k)}else show(k)}else if(m==='reading'){S.rdview=k;show('reading');if(k==='main')rdLector();else rdView(k)}
   else if(m==='use'){UE.back=0;UE.v=k==='err'?'err':'home';UE.r=null;if(k==='err'){ER.v='home';ER.r=null}show('use')}else if(m==='test')show('test');else if(m==='learn'){const g=lxS();g.tab=k;g.fold=null;LX=null;CR=null;show('learn')}else if(m==='vocab'){vtab=k;show('vocab');setVtab(k)}window._mg=en}
 function mnDraw(){const g=window._mg||'output',e=$('mnv'),en=TL()==='en',L=navL(g),card=(m,x)=>{const n=x[0]==='saved'&&MIO_SK[m]?mioN(MIO_SK[m]):m==='vocab'?{words:Object.keys(S.vocab||{}).length,phrases:(S.phrases||[]).length}[x[0]]:0;
-    return '<button class="ue-it" onclick="mnGo(\''+m+'\',\''+x[0]+'\')"><span class="ue-ic">'+x[1]+'</span><span class="ue-tx"><b>'+x[2]+'</b><small>'+(!en&&x[5]||x[3])+'</small></span>'+(n?'<span class="ue-p">'+n+'</span>':'')+'</button>'};
-  const grp=(t,H)=>H?'<h3 class="ue-h">'+t+'</h3><div class="ue-list es-m">'+H+'</div>':'',cards=m=>(L.includes(m)?MNU[g][m]:[]).filter(x=>x[4]!=='en'||en).map(x=>card(m,x)).join('');
-  e.innerHTML='<h2>'+mnT(g)+'</h2>'+(g==='english'?mnBlocks(card,L,en):Object.keys(MNU[g]).map(m=>grp(NAVG[g][m][1],(m==='study'&&cur?'<button class="ue-it" onclick="show(\'study\')"><span class="ue-ic">▶</span><span class="ue-tx"><b>Volver al video</b><small>'+esc(cur.title||'')+'</small></span></button>':'')+cards(m))).join(''))}
+    return '<button class="ue-it" data-sk="'+mnSk(m,x[0])+'" onclick="mnGo(\''+m+'\',\''+x[0]+'\')"><span class="ue-ic">'+x[1]+'</span><span class="ue-tx"><b>'+x[2]+'</b><small>'+(!en&&x[5]||x[3])+'</small></span>'+(n?'<span class="ue-p">'+n+'</span>':'')+'</button>'};
+  const grp=(t,H,k)=>H?'<section data-sk="'+k+'"><h3 class="ue-h">'+t+'</h3><div class="ue-list es-m">'+H+'</div></section>':'',cards=m=>(L.includes(m)?MNU[g][m]:[]).filter(x=>x[4]!=='en'||en).map(x=>card(m,x)).join('');
+  e.innerHTML='<h2>'+mnT(g)+'</h2>'+(g==='english'?mnBlocks(card,L,en):Object.keys(MNU[g]).map(m=>grp(NAVG[g][m][1],(m==='study'&&cur?'<button class="ue-it" onclick="show(\'study\')"><span class="ue-ic">▶</span><span class="ue-tx"><b>Volver al video</b><small>'+esc(cur.title||'')+'</small></span></button>':'')+cards(m),mnSk(m))).join(''))}
 /* Use of English: un bloque con título por cada cosa. En la PC van en 4 columnas verticales; cada lista interior es una columna */
 const MN_B=[[['Práctica','use',['use','err']],['Test','test',['test']]],[['Gramática','learn',['lv','rev','cal']]],[['Vocabulario','vocab',['words','phrases','review']]],[['Mis clases','vocab',['cls']],['Juegos','vocab',['games']],['Tutor','vocab',['tutor']]]];
-function mnBlocks(card,L,en){return '<div class="mn-bk">'+MN_B.map(C=>{const h=C.map(([t,m,K])=>{const H=(L.includes(m)?MNU.english[m]:[]).filter(x=>K.includes(x[0])&&(x[4]!=='en'||en)).map(x=>card(m,x)).join('');return H?'<section><h3 class="ue-h">'+t+'</h3><div class="ue-list es-m">'+H+'</div></section>':''}).join('');return h?'<div class="mn-col">'+h+'</div>':''}).join('')+'</div>'}
+function mnBlocks(card,L,en){return '<div class="mn-bk">'+MN_B.map(C=>{const h=C.map(([t,m,K])=>{const H=(L.includes(m)?MNU.english[m]:[]).filter(x=>K.includes(x[0])&&(x[4]!=='en'||en)).map(x=>card(m,x)).join('');return H?'<section data-sk="'+mnSk(m,K[0])+'"><h3 class="ue-h">'+t+'</h3><div class="ue-list es-m">'+H+'</div></section>':''}).join('');return h?'<div class="mn-col">'+h+'</div>':''}).join('')+'</div>'}
+/* de qué apartado es cada opción: de ahí sale su color */
+function mnSk(m,k){return m==='speak'?'speaking':m==='study'?'listening':m==='use'?'practice':m==='learn'?'grammar':m==='vocab'?{cls:'clases',games:'games',tutor:'tutor'}[k]||'vocab':m}
 function grpTo(v){if(v==='hub')v='english';if(v==='pt')return 'test';if(!NAVG[v])return v;window._mg=v;return 'menu'}
 function navSub(v){if(navMod(v)!=='speak')document.body.classList.remove('sprun');const t=document.querySelector('.tab[data-v="english"] .nvl');if(t)t.textContent=TL()==='en'?'Use of English':'Aprender'}
 function show(v){sNorm();if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
@@ -3016,7 +3090,7 @@ function show(v){sNorm();if(v==='files'){show('listening');try{exlSub('cur')}cat
   if(v==='vhist')renderVHist();
   if(v==='favs')renderFavs();
   {const _wp=S.wr.path?S.wr.level:null,_rp=S.rd.story&&S.rd.story.path?S.rd.level:null;S.wr.level=S.rd.level=S.level;syncLevels();if(_wp){S.wr.level=_wp;try{$('w-level').value=_wp}catch(e){}}if(_rp)S.rd.level=_rp}
-  window._sec=sec;window._v=v;
+  window._sec=sec;window._v=v;$('v-reading').dataset.sk=v==='listening'?'listening':'reading';
   if(sec==='reading'){renderReading();exSub(v==='listening'?'listen':'read');if(v==='reading')rdView(S.rdview||'main')}
   if(v==='progress'){renderProfile();renderProgress();pTab(window._ptab||'res')}
   if(v==='home')renderHome();
@@ -11871,7 +11945,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta34';
+const LIBCV='beta35';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -14810,7 +14884,7 @@ function ptRender(){const el=$('ptv');if(!el)return;
 async function renderTestTab(){const el=$('ptv');if(!el)return;if(TL()!=='en'){el.innerHTML='<div class="sheet"><div class="sh">🎯 Test de nivel</div><p class="msg">Por ahora el test de nivel es solo para inglés.</p><div class="row"><button class="on" onclick="tlSwitch(\'en\');renderTestTab()">Cambiar a inglés</button></div></div>';return}
   el.innerHTML=skl(5,1);const D=await ptLoad();if(!D){el.innerHTML='<div class="sheet"><p class="msg">No se pudo cargar el test. Revisa tu conexión.</p></div>';return}PT.on=true;if(!PT.view||(PT.view==='prev'))PT.view='menu';ptRender()}
 function ptMenu(){const r=ptRes();let h='<div class="al-head"><div class="grow"><h2>Test de nivel</h2><p class="msg">Elige una parte. Cada nivel es corto; si no lo superas, esa parte termina y se calcula tu nivel. No hay respuestas hasta el final. Hazlo sin ayuda: el resultado solo sirve si es real.</p></div></div>';
-  Object.keys(PT_SK).forEach(k=>{h+='<div class="sheet" style="margin-top:10px"><div class="row"><b class="grow">'+PT_SK[k]+'</b>'+(r[k]?'<span class="badge" style="background:var(--a);color:var(--on)">Nivel '+r[k].lv+'</span>':'')+'</div><p class="msg">'+({reading:'Dos textos por nivel, 6 preguntas cada uno (opción múltiple y True / False / Not mentioned). Apruebas con 8/12.',use:'12 preguntas por nivel: elegir la opción, completar con una palabra, formar palabras y reescribir con una palabra clave. Apruebas con 8/12.',listening:'Dos audios por nivel y 12 preguntas. Máximo 2 reproducciones por audio. Apruebas con 8/12.',writing:'Una tarea (A1–A2) o dos (B1–C2), calificadas con rúbrica: Content, Organisation, Vocabulary y Grammar. Apruebas con 7/10 (o 14/20).'})[k]+'</p><div class="row"><button class="on" onclick="ptStart(\''+k+'\')">'+(r[k]?'↺ Repetir':'▶ Empezar')+'</button></div>'+''+'</div>'});
+  Object.keys(PT_SK).forEach(k=>{h+='<div class="sheet" data-sk="'+(k==='use'?'practice':k)+'" style="margin-top:10px"><div class="row"><b class="grow">'+PT_SK[k]+'</b>'+(r[k]?'<span class="badge" style="background:var(--a);color:var(--on)">Nivel '+r[k].lv+'</span>':'')+'</div><p class="msg">'+({reading:'Dos textos por nivel, 6 preguntas cada uno (opción múltiple y True / False / Not mentioned). Apruebas con 8/12.',use:'12 preguntas por nivel: elegir la opción, completar con una palabra, formar palabras y reescribir con una palabra clave. Apruebas con 8/12.',listening:'Dos audios por nivel y 12 preguntas. Máximo 2 reproducciones por audio. Apruebas con 8/12.',writing:'Una tarea (A1–A2) o dos (B1–C2), calificadas con rúbrica: Content, Organisation, Vocabulary y Grammar. Apruebas con 7/10 (o 14/20).'})[k]+'</p><div class="row"><button class="on" onclick="ptStart(\''+k+'\')">'+(r[k]?'↺ Repetir':'▶ Empezar')+'</button></div>'+''+'</div>'});
   if(Object.keys(r).length)h+='<div class="row" style="margin-top:12px"><button class="on" onclick="PT.view=\'res\';ptRender()">📊 Estadísticas del test</button></div>';return h}
 function ptStart(sk,at){PT.skill=sk;PT.li=at||0;PT.blocks={};PT.preview=at!=null;PT.view='run';ptBlock()}
 function ptJump(j){if(!isOwner())return;PT.preview=true;PT.li=j;ptBlock()}
@@ -15460,9 +15534,9 @@ const msIc=(k,n)=>ic(MS_SK[k][0],n||20),msDoing=x=>MS_SK[x.sk][1]+' · unos '+x.
 function msNow(M){const n=M.st.filter(x=>x.dn).length,T=M.st.length,cu=M.st.findIndex(x=>!x.dn),d=S.daily[dayKey()]||{},g=S.goal||10,mi=Math.floor((d.sec||0)/60),left=M.st.filter(x=>!x.dn).reduce((a,x)=>a+x.m,0),nw=msNew()&&!n,xp=d.xp||0;
   if(cu<0)return msDoneHtml(M,xp);
   const x=M.st[cu],o=M.st.map((y,i)=>[y,i]).filter(z=>z[1]!==cu),gd=msDays()<5&&(MS_G[x.k.split(':')[0]]||MS_G[x.sk]);
-  return '<div class="ms-now"><div class="ms-a"><div class="ms-hd"><div><h2>'+(nw?'Empieza por aquí':n?'Llevas '+n+' de '+T:'Para hoy, '+T+(T>1?' pasos':' paso'))+'</h2><p>'+(mi>=g?'Tu meta de '+g+' min ya está cumplida. Lo que queda es opcional.':nw?T+' pasos, unos '+left+' min':'Unos '+left+' min'+(n?' más':' en total'))+'</p></div>'+msRkBtn()+'</div>'+msWave(M)+
+  return '<div class="ms-now" data-sk="'+x.sk+'"><div class="ms-a"><div class="ms-hd"><div><h2>'+(nw?'Empieza por aquí':n?'Llevas '+n+' de '+T:'Para hoy, '+T+(T>1?' pasos':' paso'))+'</h2><p>'+(mi>=g?'Tu meta de '+g+' min ya está cumplida. Lo que queda es opcional.':nw?T+' pasos, unos '+left+' min':'Unos '+left+' min'+(n?' más':' en total'))+'</p></div>'+msRkBtn()+'</div>'+msWave(M)+
    '<div class="ms-st"><h3>'+esc(x.t)+'</h3><p class="ms-mt">'+msIc(x.sk,20)+'<span>'+msDoing(x)+'</span>'+(nw?'':'<button class="ms-sw" onclick="msSwap('+cu+')" aria-label="Cambiar este paso por otro">Cambiar</button>')+'</p><p class="ms-y">'+esc(x.y||x.s)+'</p><button class="on ms-go" onclick="msGo('+cu+')">'+(x.h?'Continuar':n?'Siguiente paso':'Empezar')+'</button>'+(gd?'<p class="ms-gd">'+esc(gd)+'</p>':'')+'</div></div>'+
-   '<div class="ms-b">'+msRkBtn(1)+'<ol class="ms-l">'+o.map(([y,i])=>'<li'+(y.dn?' class="ok"':'')+'>'+(y.dn?'<div>'+ic('check',20)+'<span><b>'+esc(y.t)+'</b></span><em>+'+(y.xp||10)+' XP</em></div>':'<button onclick="msGo('+i+')">'+msIc(y.sk,20)+'<span><b>'+esc(y.t)+'</b><small>'+msDoing(y)+'</small></span></button>')+'</li>').join('')+'</ol>'+'</div></div>'}
+   '<div class="ms-b">'+msRkBtn(1)+'<ol class="ms-l">'+o.map(([y,i])=>'<li'+(y.dn?' class="ok"':'')+'>'+(y.dn?'<div>'+ic('check',20)+'<span><b>'+esc(y.t)+'</b></span><em>+'+(y.xp||10)+' XP</em></div>':'<button data-sk="'+y.sk+'" onclick="msGo('+i+')">'+msIc(y.sk,20)+'<span><b>'+esc(y.t)+'</b><small>'+msDoing(y)+'</small></span></button>')+'</li>').join('')+'</ol>'+'</div></div>'}
 function msDoneHtml(M,xp){const T=M.st.length,s=msS(),c=M.card&&MS.C&&MS.C.cards.find(x=>x.id===M.card),used=M.st.map(x=>x.k),ex=msPick(msCand(),[],1,used)[0];
   return '<div class="ms-now fin"><div class="ms-a"><div class="ms-hd"><div><h2>Listo por hoy</h2><p>'+T+' de '+T+(T>1?' pasos':' paso')+' · +'+xp+' XP</p></div>'+msRkBtn()+'</div>'+msWave(M)+(c?msCardHtml(c,!M.cf):M.card||TL()!=='en'?'':'<p class="msg">Tu carta de hoy aparecerá cuando haya conexión.</p>')+'</div>'+
    '<div class="ms-b">'+msRkBtn(1)+(ex?'<p class="ms-ex">Si quieres seguir (es opcional):</p><ol class="ms-l"><li><button onclick="msMore(\''+esc(ex.k).replace(/\\/g,'\\\\').replace(/&#39;|'/g,"\\'")+'\')">'+msIc(ex.sk,20)+'<span><b>'+esc(ex.t)+'</b><small>'+msDoing(ex)+'</small></span></button></li></ol>':'')+'</div></div>'}
@@ -15644,7 +15718,7 @@ function lvmSum(A){const M=A.filter(a=>a.r.lv),N=A.filter(a=>!a.r.lv),nm=L=>L.ma
 function lvmFit(A){const X=A.filter(a=>a.r.lv).map(a=>lvmI(a.r.lv)).sort((a,b)=>a-b),me=lvmI(S.level);if(X.length<2||me<0)return null;const m=X[Math.floor((X.length-1)/2)],to=me<m?m:me>m+1?m+1:-1;if(to<0)return null;const k=S.level+'>'+LVM_L[to];return lvmO(lvmO(S.lvm).no)[k]?null:{k,to:LVM_L[to],m:LVM_L[m],up:me<m}}
 function lvmDraw(){const el=$('lvm');if(!el)return;if(TL()!=='en'){el.innerHTML='';return}const A=LVM.sk.map(x=>({k:x[0],i:x[1],n:x[2],r:lvSkill(x[0])})),F=lvmFit(A);
   el.innerHTML='<h2>Tu nivel por habilidad</h2><p class="lvm-s">'+lvmSum(A)+'</p><div class="lvm-ax" aria-hidden="true"><span>'+LVM_L.map(l=>'<b class="'+(l===S.level?'me':'')+'">'+l+'</b>').join('')+'</span></div><div class="lvm-l">'+A.map(a=>{const r=a.r,o=LVM.open===a.k,t=r.lv||(r.any?'Sin nivel aún':'Sin medir aún');
-    return '<div class="lvm-r'+(o?' op':'')+'"><button aria-expanded="'+o+'" aria-controls="lvm-d-'+a.k+'" onclick="lvmTog(\''+a.k+'\')"><span class="lvm-n"><span class="ue-ic">'+a.i+'</span><b>'+a.n+'</b></span>'+lvmCells(r,a.k)+'<span class="lvm-v'+(r.lv?'':' no')+'">'+t+'</span><span class="lvm-w">'+(r.next&&r.pct?'<b>'+r.pct+' % de '+r.next+'.</b> ':'')+esc(r.why)+'</span></button><div id="lvm-d-'+a.k+'" class="lvm-d'+(o?'':' hide')+'">'+(o?lvmDet(a):'')+'</div></div>'}).join('')+'</div>'+
+    return '<div class="lvm-r'+(o?' op':'')+'" data-sk="'+a.k+'"><button aria-expanded="'+o+'" aria-controls="lvm-d-'+a.k+'" onclick="lvmTog(\''+a.k+'\')"><span class="lvm-n"><span class="ue-ic">'+a.i+'</span><b>'+a.n+'</b></span>'+lvmCells(r,a.k)+'<span class="lvm-v'+(r.lv?'':' no')+'">'+t+'</span><span class="lvm-w">'+(r.next&&r.pct?'<b>'+r.pct+' % de '+r.next+'.</b> ':'')+esc(r.why)+'</span></button><div id="lvm-d-'+a.k+'" class="lvm-d'+(o?'':' hide')+'">'+(o?lvmDet(a):'')+'</div></div>'}).join('')+'</div>'+
     '<p class="lvm-k"><span><i class="f"></i>Superado</span><span><i class="h"></i>En camino</span><span><i class="m"></i>Tu nivel elegido</span></p>'+
     (F?'<div class="lvm-f"><p>'+(F.up?'Tienes elegido <b>'+S.level+'</b>, y tus resultados ya muestran <b>'+F.m+'</b> en la mayoría de lo que has comprobado.':'Tienes elegido <b>'+S.level+'</b>. Por ahora tus resultados muestran <b>'+F.m+'</b>, así que <b>'+F.to+'</b> puede ayudarte más.')+' Si cambias, cambia en toda la app, también tu ciclo de Speaking.</p><div class="row"><button class="on" onclick="lvmSet(\''+F.to+'\')">Cambiar a '+F.to+'</button><button onclick="lvmNo(\''+F.k+'\')">Seguir en '+S.level+'</button></div></div>':'')}
 function lvmDet(a){const r=a.r,E=r.ev;return '<h4>Lo que se tuvo en cuenta</h4>'+(E.length?'<ul>'+E.map(e=>'<li class="'+(e[0]?'ok':'')+'"><span aria-hidden="true">'+(e[0]?'✓':'·')+'</span>'+esc(e[1])+'</li>').join('')+'</ul>':'<p>Todavía nada. '+(a.k==='speaking'||a.k==='writing'?'Practicar ayuda, pero el nivel solo lo da una prueba aprobada.':'El Test de nivel es la forma más rápida de saberlo.')+'</p>')+(r.next?'<h4>'+(r.alt?'Cómo medirlo':'Qué falta para '+r.next)+'</h4><p>'+(r.alt?'Con una parte del Test de nivel. Otra forma: '+esc(r.alt.charAt(0).toLowerCase()+r.alt.slice(1)):esc(r.why))+'</p>':'')+(a.k==='speaking'?'<p class="msg">Speaking se mide hasta C1. La opinión de la IA en tus conversaciones no cuenta para el nivel.</p>':'')+(r.go?'<button class="on ue-go" onclick="lvmGo(\''+a.k+'\')">'+r.go[0]+'</button>':'')}
@@ -16293,7 +16367,7 @@ function mioSaved(sk){const L=kList(sk);let h=L.length?'<div class="mio-s">'+L.m
 const mioN=sk=>kList(sk).length;
 function mioOpen(sk,tab){MIO.sk=sk;MIO.tab=tab;window._mg=MIO_M[sk][0];show('mio')}
 function mioTab(t){MIO.tab=t;mioDraw()}
-async function mioDraw(){const el=$('mio');if(!el)return;const sk=MIO.sk,g=MIO_M[sk][0];document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v===g));
+async function mioDraw(){const el=$('mio');if(!el)return;const sk=MIO.sk,g=MIO_M[sk][0];el.dataset.sk=sk;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v===g));
   const head='<h2>'+MIO_M[sk][1]+'</h2><div class="row seg mio-t">'+[['prog','Mi progreso'],['saved','Guardados']].map(x=>'<button class="'+(MIO.tab===x[0]?'on':'')+'" aria-pressed="'+(MIO.tab===x[0])+'" onclick="mioTab(\''+x[0]+'\')">'+x[1]+'</button>').join('')+'</div>';
   el.innerHTML=head+skl(3);
   try{if(sk==='reading')await rmLoad();else if(sk==='listening')await lmLoad();else await spLoad();await lvReady()}catch(e){}

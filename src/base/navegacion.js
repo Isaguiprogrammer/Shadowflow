@@ -19,12 +19,14 @@ function mnGo(m,k){const en=window._mg;if((k==='saved'||k==='prog')&&MIO_SK[m])r
   else if(m==='study'){if(k==='search'||k==='path'){S.lsview=k;show('search');lsView(k)}else show(k)}else if(m==='reading'){S.rdview=k;show('reading');if(k==='main')rdLector();else rdView(k)}
   else if(m==='use'){UE.back=0;UE.v=k==='err'?'err':'home';UE.r=null;if(k==='err'){ER.v='home';ER.r=null}show('use')}else if(m==='test')show('test');else if(m==='learn'){const g=lxS();g.tab=k;g.fold=null;LX=null;CR=null;show('learn')}else if(m==='vocab'){vtab=k;show('vocab');setVtab(k)}window._mg=en}
 function mnDraw(){const g=window._mg||'output',e=$('mnv'),en=TL()==='en',L=navL(g),card=(m,x)=>{const n=x[0]==='saved'&&MIO_SK[m]?mioN(MIO_SK[m]):m==='vocab'?{words:Object.keys(S.vocab||{}).length,phrases:(S.phrases||[]).length}[x[0]]:0;
-    return '<button class="ue-it" onclick="mnGo(\''+m+'\',\''+x[0]+'\')"><span class="ue-ic">'+x[1]+'</span><span class="ue-tx"><b>'+x[2]+'</b><small>'+(!en&&x[5]||x[3])+'</small></span>'+(n?'<span class="ue-p">'+n+'</span>':'')+'</button>'};
-  const grp=(t,H)=>H?'<h3 class="ue-h">'+t+'</h3><div class="ue-list es-m">'+H+'</div>':'',cards=m=>(L.includes(m)?MNU[g][m]:[]).filter(x=>x[4]!=='en'||en).map(x=>card(m,x)).join('');
-  e.innerHTML='<h2>'+mnT(g)+'</h2>'+(g==='english'?mnBlocks(card,L,en):Object.keys(MNU[g]).map(m=>grp(NAVG[g][m][1],(m==='study'&&cur?'<button class="ue-it" onclick="show(\'study\')"><span class="ue-ic">▶</span><span class="ue-tx"><b>Volver al video</b><small>'+esc(cur.title||'')+'</small></span></button>':'')+cards(m))).join(''))}
+    return '<button class="ue-it" data-sk="'+mnSk(m,x[0])+'" onclick="mnGo(\''+m+'\',\''+x[0]+'\')"><span class="ue-ic">'+x[1]+'</span><span class="ue-tx"><b>'+x[2]+'</b><small>'+(!en&&x[5]||x[3])+'</small></span>'+(n?'<span class="ue-p">'+n+'</span>':'')+'</button>'};
+  const grp=(t,H,k)=>H?'<section data-sk="'+k+'"><h3 class="ue-h">'+t+'</h3><div class="ue-list es-m">'+H+'</div></section>':'',cards=m=>(L.includes(m)?MNU[g][m]:[]).filter(x=>x[4]!=='en'||en).map(x=>card(m,x)).join('');
+  e.innerHTML='<h2>'+mnT(g)+'</h2>'+(g==='english'?mnBlocks(card,L,en):Object.keys(MNU[g]).map(m=>grp(NAVG[g][m][1],(m==='study'&&cur?'<button class="ue-it" onclick="show(\'study\')"><span class="ue-ic">▶</span><span class="ue-tx"><b>Volver al video</b><small>'+esc(cur.title||'')+'</small></span></button>':'')+cards(m),mnSk(m))).join(''))}
 /* Use of English: un bloque con título por cada cosa. En la PC van en 4 columnas verticales; cada lista interior es una columna */
 const MN_B=[[['Práctica','use',['use','err']],['Test','test',['test']]],[['Gramática','learn',['lv','rev','cal']]],[['Vocabulario','vocab',['words','phrases','review']]],[['Mis clases','vocab',['cls']],['Juegos','vocab',['games']],['Tutor','vocab',['tutor']]]];
-function mnBlocks(card,L,en){return '<div class="mn-bk">'+MN_B.map(C=>{const h=C.map(([t,m,K])=>{const H=(L.includes(m)?MNU.english[m]:[]).filter(x=>K.includes(x[0])&&(x[4]!=='en'||en)).map(x=>card(m,x)).join('');return H?'<section><h3 class="ue-h">'+t+'</h3><div class="ue-list es-m">'+H+'</div></section>':''}).join('');return h?'<div class="mn-col">'+h+'</div>':''}).join('')+'</div>'}
+function mnBlocks(card,L,en){return '<div class="mn-bk">'+MN_B.map(C=>{const h=C.map(([t,m,K])=>{const H=(L.includes(m)?MNU.english[m]:[]).filter(x=>K.includes(x[0])&&(x[4]!=='en'||en)).map(x=>card(m,x)).join('');return H?'<section data-sk="'+mnSk(m,K[0])+'"><h3 class="ue-h">'+t+'</h3><div class="ue-list es-m">'+H+'</div></section>':''}).join('');return h?'<div class="mn-col">'+h+'</div>':''}).join('')+'</div>'}
+/* de qué apartado es cada opción: de ahí sale su color */
+function mnSk(m,k){return m==='speak'?'speaking':m==='study'?'listening':m==='use'?'practice':m==='learn'?'grammar':m==='vocab'?{cls:'clases',games:'games',tutor:'tutor'}[k]||'vocab':m}
 function grpTo(v){if(v==='hub')v='english';if(v==='pt')return 'test';if(!NAVG[v])return v;window._mg=v;return 'menu'}
 function navSub(v){if(navMod(v)!=='speak')document.body.classList.remove('sprun');const t=document.querySelector('.tab[data-v="english"] .nvl');if(t)t.textContent=TL()==='en'?'Use of English':'Aprender'}
 function show(v){sNorm();if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
@@ -37,7 +39,7 @@ function show(v){sNorm();if(v==='files'){show('listening');try{exlSub('cur')}cat
   if(v==='vhist')renderVHist();
   if(v==='favs')renderFavs();
   {const _wp=S.wr.path?S.wr.level:null,_rp=S.rd.story&&S.rd.story.path?S.rd.level:null;S.wr.level=S.rd.level=S.level;syncLevels();if(_wp){S.wr.level=_wp;try{$('w-level').value=_wp}catch(e){}}if(_rp)S.rd.level=_rp}
-  window._sec=sec;window._v=v;
+  window._sec=sec;window._v=v;$('v-reading').dataset.sk=v==='listening'?'listening':'reading';
   if(sec==='reading'){renderReading();exSub(v==='listening'?'listen':'read');if(v==='reading')rdView(S.rdview||'main')}
   if(v==='progress'){renderProfile();renderProgress();pTab(window._ptab||'res')}
   if(v==='home')renderHome();

@@ -1,0 +1,72 @@
+/* Color propio de cada apartado. Fijo: no cambia con la paleta. data-sk o la pantalla dicen cuál toca. */
+html{--ci:#10141a;--k-writing:#ff9f5a;--k-speaking:#f778b0;--k-listening:#52b4ff;--k-reading:#2fd0bd;--k-practice:#ff8a70;--k-test:#9db2ff;--k-grammar:#f5c04a;--k-vocab:#8ed36b;--k-clases:#57d3ee;--k-games:#f38be0;--k-tutor:#c3cf5a}
+html.light{--ci:#fff;--k-writing:#b0480e;--k-speaking:#b12763;--k-listening:#1463ad;--k-reading:#08756b;--k-practice:#bb3b23;--k-test:#3d55b0;--k-grammar:#855800;--k-vocab:#39741b;--k-clases:#08708a;--k-games:#9c2a89;--k-tutor:#5f6a0c}
+[data-sk=writing],#v-writing{--c:var(--k-writing)}
+[data-sk=speaking],#v-speak{--c:var(--k-speaking)}
+[data-sk=listening],#v-study,#v-search,#v-favs,#v-vhist,#lm{--c:var(--k-listening)}
+[data-sk=reading],#v-reading,#rm{--c:var(--k-reading)}
+[data-sk=practice],#v-use{--c:var(--k-practice)}
+[data-sk=test],#v-pt{--c:var(--k-test)}
+[data-sk=grammar],#v-learn{--c:var(--k-grammar)}
+[data-sk=vocab],#v-vocab{--c:var(--k-vocab)}
+[data-sk=clases]{--c:var(--k-clases)}
+[data-sk=games]{--c:var(--k-games)}
+[data-sk=tutor]{--c:var(--k-tutor)}
+
+/* tarjetas: fondo teñido, borde y canto de su color, ícono en una ficha maciza */
+html body main .ue-it[data-sk],html body :is(#v-writing,#v-speak,#v-study,#v-search,#v-reading,#v-use,#v-learn,#v-vocab,#v-pt,#mio[data-sk]) :is(.ue-it:not(.mc-it),.rp-card,.ls-card){background:color-mix(in srgb,var(--c) 13%,var(--bg));border:1px solid color-mix(in srgb,var(--c) 48%,var(--bg));box-shadow:0 3px 0 color-mix(in srgb,var(--c) 55%,var(--bg))}
+html body main .ue-it[data-sk]:hover,html body :is(#v-writing,#v-speak,#v-study,#v-search,#v-reading,#v-use,#v-learn,#v-vocab,#v-pt,#mio[data-sk]) :is(.ue-it:not(.mc-it),.rp-card,.ls-card):hover{background:color-mix(in srgb,var(--c) 22%,var(--bg));border-color:var(--c)}
+html body main .ue-it[data-sk]::after,html body :is(#v-writing,#v-speak,#v-reading,#v-use,#v-learn,#v-vocab,#mio[data-sk]) :is(.ue-it,.rp-card,.ls-card)::after{border-color:var(--c)}
+html body main .ue-it[data-sk] .ue-ic,html body :is(#v-writing,#v-speak,#v-reading,#v-use,#v-vocab,#mio[data-sk]) .ue-it:not(.lz-g,.mc-it)>.ue-ic{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--c);color:var(--ci);font-size:1.45rem}
+
+/* títulos de bloque y de pantalla */
+html body main section[data-sk]>.ue-h,html body :is(#v-writing,#v-speak,#v-reading,#v-use,#v-learn,#v-vocab,#v-pt) .ue-h{color:var(--c)}
+html body main section[data-sk]>.ue-h::before{content:'';display:inline-block;width:12px;height:12px;margin-right:9px;border-radius:4px;background:var(--c)}
+html body :is(#v-writing,#v-speak,#v-use,#v-vocab,#v-pt) h2::after,#mio[data-sk]>h2::after{content:'';display:block;width:44px;height:5px;margin-top:6px;border-radius:3px;background:var(--c)}
+
+/* barras de avance */
+html body :is(#v-writing,#v-speak,#v-reading,#v-use,#v-learn,#v-vocab,#mio[data-sk]) .ue-bar i,#mio[data-sk] :is(.mio-g i,.mio-b u){background:var(--c)}
+
+/* pestañas principales */
+.tab[data-v=home] .nvi{color:var(--k-grammar)}.tab[data-v=output] .nvi{color:var(--k-writing)}.tab[data-v=input] .nvi{color:var(--k-listening)}.tab[data-v=english] .nvi{color:var(--k-vocab)}
+
+/* Inicio: la misión toma el color de la habilidad que toca; la racha, ámbar */
+html body .ms-now[data-sk]{background:color-mix(in srgb,var(--c) 11%,var(--bg));border-bottom:2px solid color-mix(in srgb,var(--c) 55%,var(--bg))}
+.ms-now[data-sk] .ms-mt{color:var(--c)}
+html body .ms-l button[data-sk]{background:color-mix(in srgb,var(--c) 13%,var(--bg));border-color:color-mix(in srgb,var(--c) 48%,var(--bg));box-shadow:0 3px 0 color-mix(in srgb,var(--c) 55%,var(--bg))}
+.ms-l button[data-sk]>.ic{color:var(--c)}
+html body .ms-dy li.y>span{background:var(--k-grammar);border-color:var(--k-grammar);color:var(--ci)}
+html body .ms-sk b{color:var(--k-grammar)}
+
+/* Perfil: cada habilidad con su color */
+.lvm-r[data-sk]{border-color:color-mix(in srgb,var(--c) 48%,var(--bg))}
+.lvm-r[data-sk] .ue-ic{color:var(--c)}
+html body .lvm-r[data-sk] .lvm-t :is(i.f,i b){background:var(--c)}
+
+/* pasos plegables, tareas y ondas */
+html body :is(#v-speak,#v-writing,#v-use,#v-learn) :is(.cl-head,.sp-crs){background:color-mix(in srgb,var(--c) 12%,var(--bg));border-color:color-mix(in srgb,var(--c) 40%,var(--bg))}
+html body :is(#v-speak,#v-writing,#v-use,#v-learn) .cl-head :is(.cl-n,.ue-n,.pf-n){background:var(--c);color:var(--ci);border-color:var(--c)}
+.ms-now[data-sk] .ms-wv .now i{background:color-mix(in srgb,var(--c) 55%,var(--p3))}
+.ms-now[data-sk] .ms-wv .ok i::after{background:var(--c)}
+
+/* carpetas de nivel: una por color */
+.lf-grid .lf-card:nth-child(6n+1){--c:var(--k-vocab)}.lf-grid .lf-card:nth-child(6n+2){--c:var(--k-reading)}.lf-grid .lf-card:nth-child(6n+3){--c:var(--k-listening)}.lf-grid .lf-card:nth-child(6n+4){--c:var(--k-test)}.lf-grid .lf-card:nth-child(6n+5){--c:var(--k-writing)}.lf-grid .lf-card:nth-child(6n){--c:var(--k-speaking)}
+html body .lf-grid .lf-card,html body .lf-grid .lf-card .lf-tab{background:color-mix(in srgb,var(--c) 13%,var(--bg));border-color:color-mix(in srgb,var(--c) 48%,var(--bg))}
+html body .lf-grid .lf-card.me,html body .lf-grid .lf-card.me .lf-tab{border-color:var(--c)}
+html body .lf-grid .lf-card.me{box-shadow:0 0 0 2px var(--c)}
+html body .lf-grid .lf-card .lf-code{color:var(--c);background:none;-webkit-text-fill-color:currentColor}
+html.light body main .ue-p.ok{color:#146c34}
+html body .lf-grid .lf-card .lf-ring .f{stroke:var(--c)}
+
+/* test de nivel y tipos de texto */
+html body #ptv .sheet[data-sk]{background:color-mix(in srgb,var(--c) 11%,var(--bg));border-color:color-mix(in srgb,var(--c) 45%,var(--bg))}
+#ptv .sheet[data-sk] b .ic{color:var(--c)}
+#w-types button:nth-child(1){--c:var(--k-writing)}#w-types button:nth-child(2){--c:var(--k-listening)}#w-types button:nth-child(3){--c:var(--k-grammar)}#w-types button:nth-child(4){--c:var(--k-speaking)}
+html body #w-types button{border-color:color-mix(in srgb,var(--c) 50%,var(--bg));background:color-mix(in srgb,var(--c) 13%,var(--bg))}
+html body #w-types button i,#w-types button .ic{color:var(--c)}
+html body #w-types button.on{border:2px solid var(--c);background:color-mix(in srgb,var(--c) 28%,var(--bg))}
+
+/* etiquetas dentro de una tarjeta teñida: fondo liso para que se lean */
+html body :is(#v-speak,#v-writing,#v-use,#v-learn,#v-vocab,#v-reading,#v-study) :is(.ue-it,.rp-card) .ue-p{background:var(--bg)}
+/* racha: ámbar vivo también en claro */
+html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#10141a}

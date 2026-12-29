@@ -82,7 +82,7 @@ function mioSaved(sk){const L=kList(sk);let h=L.length?'<div class="mio-s">'+L.m
 const mioN=sk=>kList(sk).length;
 function mioOpen(sk,tab){MIO.sk=sk;MIO.tab=tab;window._mg=MIO_M[sk][0];show('mio')}
 function mioTab(t){MIO.tab=t;mioDraw()}
-async function mioDraw(){const el=$('mio');if(!el)return;const sk=MIO.sk,g=MIO_M[sk][0];document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v===g));
+async function mioDraw(){const el=$('mio');if(!el)return;const sk=MIO.sk,g=MIO_M[sk][0];el.dataset.sk=sk;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v===g));
   const head='<h2>'+MIO_M[sk][1]+'</h2><div class="row seg mio-t">'+[['prog','Mi progreso'],['saved','Guardados']].map(x=>'<button class="'+(MIO.tab===x[0]?'on':'')+'" aria-pressed="'+(MIO.tab===x[0])+'" onclick="mioTab(\''+x[0]+'\')">'+x[1]+'</button>').join('')+'</div>';
   el.innerHTML=head+skl(3);
   try{if(sk==='reading')await rmLoad();else if(sk==='listening')await lmLoad();else await spLoad();await lvReady()}catch(e){}
