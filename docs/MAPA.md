@@ -12,14 +12,14 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/aprender/estilos-juegos-curso.css` · 217 líneas, 29 KB
 - `src/aprender/estilos.css` · 163 líneas, 22 KB
 - `src/aprender/estilos-clase.css` · 170 líneas, 21 KB
-- `src/aprender/desde-cero.css` · 21 líneas, 2 KB
+- `src/aprender/desde-cero.css` · 23 líneas, 2 KB
 - `src/aprender/cel.css` · 3 líneas, 1 KB
 - `src/aprender/pc.css` · 3 líneas, 1 KB
 - `src/aprender/curso.js` · 148 líneas, 75 KB · 38. APRENDER · CURSO A1–C2 (progresivo, estilo Cambridge)
 - `src/aprender/aprender.js` · 330 líneas, 49 KB · 41c. APRENDER v30: niveles, pizarra, progreso y Premium
 - `src/aprender/temario.js` · 141 líneas, 37 KB · ---------- temario completo por idioma: las clases que faltan se crean solas con IA al abr
 - `src/aprender/clase-y-meses.js` · 217 líneas, 34 KB · v44: niveles por meses (M1–M6), clase en blanco y examen final de cada mes
-- `src/aprender/desde-cero.js` · 76 líneas, 11 KB · APRENDER · DESDE CERO: lecciones para quien no sabe nada
+- `src/aprender/desde-cero.js` · 109 líneas, 16 KB · APRENDER · DESDE CERO: lecciones para quien no sabe nada
 
 ## base
 - `src/base/cabeza.html` · 18 líneas, 2 KB

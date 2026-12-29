@@ -19,3 +19,5 @@
 .cr-ops button.ok{border:2px solid #22a06b;background:rgba(34,160,107,.18)}
 .cr-ops button.no{border:2px solid #e5484d;background:rgba(229,72,77,.16)}
 .cr-sec{min-height:46px}
+.cr-home{grid-column:1/-1;display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;text-align:left;padding:16px;margin:0 0 36px;border-radius:18px;border:2px solid var(--a)}
+.cr-home b{font-size:1.2rem}.cr-home small{color:var(--m)}.cr-ar{flex:none;font-size:1.5rem;font-weight:800}

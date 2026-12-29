@@ -28,7 +28,35 @@ const CERO=[
  g:[['Bread ___ egg.','Pan con huevo.','with','than','but'],['The cat is ___ the house.','El gato está en la casa.','in','and','than'],['A house is bigger ___ a dog.','Una casa es más grande que un perro.','than','with','and'],['___ is the cat?','¿Dónde está el gato?','Where','But','The']],
  txt:{en:'My name is Ana. I am from Peru. I have a dog and a cat. I like water and bread. I am happy with my dog.',
   es:'Mi nombre es Ana. Soy de Perú. Tengo un perro y un gato. Me gustan el agua y el pan. Estoy feliz con mi perro.',
-  q:[['¿De dónde es Ana?','De Perú','De un libro','De la casa'],['¿Qué animales tiene?','Un perro y un gato','Solo un gato','Dos perros']]}}
+  q:[['¿De dónde es Ana?','De Perú','De un libro','De la casa'],['¿Qué animales tiene?','Un perro y un gato','Solo un gato','Dos perros']]}},
+{id:'c6',ic:'🔢',t:'Números y edad',d:'Para contar y decir cuántos años tienes.',
+ tip:'En inglés la edad se dice con «am»: I am twenty, no «I have».',
+ w:[['one','uán','uno'],['two','tu','dos'],['three','zri','tres'],['four','for','cuatro'],['five','fáiv','cinco'],['ten','ten','diez'],['twenty','tuéni','veinte'],['years old','íars óuld','años de edad']],
+ f:[['One, two, three.','Uno, dos, tres.'],['I have two dogs.','Tengo dos perros.'],['I am twenty years old.','Tengo veinte años.'],['Four apples, please.','Cuatro manzanas, por favor.']],
+ g:[['One, two, ___.','Uno, dos, tres.','three','ten','five'],['I ___ ten years old.','Tengo diez años.','am','have','is'],['I have ___ cats.','Tengo cinco gatos.','five','four','one']]},
+{id:'c7',ic:'👪',t:'La familia',d:'Para hablar de tu gente.',
+ tip:'«He» es él y «she» es ella. Los dos van con «is».',
+ w:[['mom','mom','mamá'],['dad','dad','papá'],['brother','bróder','hermano'],['sister','síster','hermana'],['son','san','hijo'],['daughter','dóter','hija'],['he','ji','él'],['she','shi','ella']],
+ f:[['This is my mom.','Ella es mi mamá.'],['He is my brother.','Él es mi hermano.'],['She is my sister.','Ella es mi hermana.'],['My dad is happy.','Mi papá está feliz.']],
+ g:[['___ is my mom.','Ella es mi mamá.','She','He','I'],['He ___ my dad.','Él es mi papá.','is','am','are'],['This is my ___.','Este es mi hermano.','brother','sister','daughter']]},
+{id:'c8',ic:'🍽️',t:'Comida y pedir',d:'Para pedir algo de comer o tomar.',
+ tip:'«I want» es quiero. Para sonar amable: «Can I have…, please?».',
+ w:[['coffee','cófi','café'],['milk','milk','leche'],['rice','ráis','arroz'],['chicken','chíken','pollo'],['juice','yus','jugo'],['want','uant','querer'],['can','can','poder'],['menu','méniu','la carta']],
+ f:[['I want coffee.','Quiero café.'],['Coffee with milk, please.','Café con leche, por favor.'],['I like rice and chicken.','Me gusta el arroz con pollo.'],['Can I have the menu, please?','¿Me da la carta, por favor?']],
+ g:[['I ___ juice.','Quiero jugo.','want','am','can'],['Coffee ___ milk.','Café con leche.','with','than','but'],['___ I have the menu?','¿Me da la carta?','Can','Want','Is']]},
+{id:'c9',ic:'⏰',t:'Mi día',d:'Lo que haces todos los días.',
+ tip:'Para lo que haces siempre usa la palabra sola: I work, I study.',
+ w:[['every day','évri déi','todos los días'],['work','uérk','trabajar'],['study','stádi','estudiar'],['eat','it','comer'],['sleep','slip','dormir'],['live','liv','vivir'],['morning','mórnin','mañana'],['night','náit','noche']],
+ f:[['I work every day.','Trabajo todos los días.'],['I study in the morning.','Estudio en la mañana.'],['I eat with my family.','Como con mi familia.'],['I live in Lima.','Vivo en Lima.'],['I sleep at night.','Duermo en la noche.']],
+ g:[['I ___ in Lima.','Vivo en Lima.','live','eat','am'],['I study ___ day.','Estudio todos los días.','every','the','with'],['I ___ at night.','Duermo en la noche.','sleep','work','live']]},
+{id:'c10',ic:'❓',t:'Preguntas',d:'Para preguntar y responder.',
+ tip:'Muchas preguntas empiezan con «Do you…?»: Do you like coffee?',
+ w:[['what','uat','qué'],['who','ju','quién'],['how','jáu','cómo'],['when','uen','cuándo'],['old','óuld','edad, viejo'],['do','du','(sirve para preguntar)'],['fine','fáin','bien'],['family','fámili','familia']],
+ f:[['How are you?','¿Cómo estás?'],['I am fine, thank you.','Estoy bien, gracias.'],['What is your name?','¿Cómo te llamas?'],['How old are you?','¿Cuántos años tienes?'],['Do you like coffee?','¿Te gusta el café?']],
+ g:[['___ are you?','¿Cómo estás?','How','Who','When'],['___ you like coffee?','¿Te gusta el café?','Do','Are','Is'],['___ is your name?','¿Cómo te llamas?','What','Who','Old']],
+ txt:{en:'Hello! My name is Tom. I am twenty years old. I live in Lima with my mom. Every day I work and I study. I like coffee with milk.',
+  es:'¡Hola! Mi nombre es Tom. Tengo veinte años. Vivo en Lima con mi mamá. Todos los días trabajo y estudio. Me gusta el café con leche.',
+  q:[['¿Con quién vive Tom?','Con su mamá','Con su hermano','Con su perro'],['¿Cuántos años tiene?','Veinte','Diez','Cinco']]}}
 ];
 let CR=null; /* lección abierta: {i, step, k, q, ok, sel} (no se guarda) */
 const ceroP=id=>(S.cero||{})[id]||{};
@@ -56,7 +84,7 @@ function ceroKeep(){const L=CERO[CR.i];let n=0;L.w.forEach(w=>{if(!w[0].includes
 function ceroList(){const nx=CERO.findIndex(L=>!ceroP(L.id).ok),done=CERO.filter(L=>ceroP(L.id).ok).length;
   return '<div class="cr"><h2>Desde cero</h2><p class="msg">No necesitas saber nada. Haz una lección por día, en orden. '+done+' de '+CERO.length+' hechas.</p><div class="cr-list">'+
    CERO.map((L,i)=>'<button class="cr-it'+(i===nx?' next':'')+'" onclick="ceroOpen('+i+')"><span class="cr-n">'+(ceroP(L.id).ok?'✓':i+1)+'</span><span class="cr-tx"><b>'+L.t+'</b><small>'+L.d+'</small></span>'+(i===nx?'<span class="cr-go">Empieza</span>':'')+'</button>').join('')+'</div></div>'}
-function ceroLesson(){const L=CERO[CR.i],st=CR.step,names={ver:'1 · Escucha',rep:'2 · Repite',rec:'3 · Reconoce',pru:'4 · Prueba',txt:'Tu primer texto',fin:'Resultado'};
+function ceroLesson(){const L=CERO[CR.i],st=CR.step,names={ver:'1 · Escucha',rep:'2 · Repite',rec:'3 · Reconoce',pru:'4 · Prueba',txt:'Lee un texto',fin:'Resultado'};
   let h='<div class="cr"><div class="cr-top"><button onclick="ceroExit()">← Lecciones</button><span class="msg">Lección '+(CR.i+1)+' · '+names[st]+'</span></div>';
   if(st==='ver'){h+='<h2>'+L.t+'</h2><p class="msg">'+L.tip+' Toca cada palabra para oírla.</p><div class="cr-words">'+L.w.map(w=>'<button class="cr-w" data-s="'+esc(w[0])+'" onclick="ceroSay(this.dataset.s)"><b>'+esc(w[0])+'</b><i>suena «'+esc(w[1])+'»</i><span>'+esc(w[2])+'</span></button>').join('')+'</div><button class="og-cta" onclick="ceroGo(\'rep\')">Siguiente: repetir →</button>'}
   else if(st==='rep'){const f=L.f[CR.k];h+='<p class="msg">Frase '+(CR.k+1)+' de '+L.f.length+'. Escucha y dila en voz alta.</p><div class="cr-card"><div class="cr-big">'+esc(f[0])+'</div><div class="msg">'+esc(f[1])+'</div>'+ceroBtn(f[0],' big')+'</div><button class="og-cta" onclick="ceroNext()">Ya la repetí →</button>'}
@@ -74,3 +102,8 @@ function ceroRender(){const el=$('learn');if(el)el.innerHTML=CR?ceroLesson():cer
 {const _rl=renderLearn;renderLearn=function(){const g=lxS();if(g.tab==='cero'&&!window._tlx&&!LX){const nav=$('lnav');if(nav){nav.innerHTML='';nav.classList.add('hide')}return ceroRender()}{const nav=$('lnav');if(nav&&!LX)nav.classList.remove('hide')}return _rl.apply(this,arguments)}}
 /* progreso de Desde cero al unir nube y dispositivo: gana lo más avanzado */
 SF_MERGE.push((m,nube,local)=>{const a=(nube||{}).cero||{},b=(local||{}).cero||{};if(!(nube||{}).cero&&!(local||{}).cero)return;const o={};Object.keys(Object.assign({},a,b)).forEach(k=>{const x=a[k]||{},y=b[k]||{};o[k]={ok:!!(x.ok||y.ok),best:Math.max(x.best||0,y.best||0),ts:Math.max(x.ts||0,y.ts||0)}});m.cero=o});
+/* botón en Inicio para quien empieza de cero (nivel A1, en inglés, con lecciones pendientes) */
+function ceroHome(){const el=$('home');if(!el)return;const old=$('cr-home');if(old)old.remove();if(TL()!=='en'||S.level!=='A1')return;
+  const done=CERO.filter(L=>ceroP(L.id).ok).length;if(done===CERO.length)return;
+  el.insertAdjacentHTML('afterbegin','<button id="cr-home" class="cr-home" onclick="mnGo(\'learn\',\'cero\')"><span class="cr-tx"><b>'+(done?'Sigue desde cero':'Empieza desde cero')+'</b><small>'+(done?'Llevas '+done+' de '+CERO.length+' lecciones':'¿No sabes nada de inglés? Empieza aquí')+'</small></span><span class="cr-ar">→</span></button>')}
+{const _rh=renderHome;renderHome=function(){const r=_rh.apply(this,arguments);ceroHome();return r}}
