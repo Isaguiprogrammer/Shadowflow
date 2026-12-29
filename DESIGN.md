@@ -38,3 +38,5 @@ Una voz habla y otra la repite un instante después: eso es hacer *shadowing*. L
 - **Voz cortada:** la conversación queda en «Mis conversaciones» como «Sin terminar». El borrador es solo texto.
 - **Tacto:** 44 px de alto en pantallas táctiles.
 - **Datos nuevos en `S`:** se unen con `SF_MERGE.push((m,nube,local)=>…)`.
+- **Pantalla de video (`vs-*`):** título y nivel arriba (nunca encima del video), una fila para moverse (−10 s, línea anterior, reproducir, línea siguiente, +10 s) y otra con modo, velocidad y «Opciones». Lo demás va en ese panel (`#drawer`, fuera de la sección). En práctica, la primera fila mueve frases. Desde 1000 px, los subtítulos van al lado.
+- **Subtítulos:** YouTube, luego la letra si es una canción (`isSong`) y, si no hay, la IA empieza sola con un estado visible (`STV`). Nunca se muestra solo «no hay»: siempre queda un botón para seguir. Lo mismo en la ficha de palabra (`S.wai`).

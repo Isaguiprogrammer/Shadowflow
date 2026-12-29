@@ -2150,6 +2150,29 @@ body.lmon #toast{bottom:calc(128px + env(safe-area-inset-bottom))}
 @media(min-width:600px) and (max-width:899px){#lm .rm-ti{flex:1 1 0}#lm .rm-mo{flex:none}#lm .rm-mo button{flex:none;white-space:nowrap;padding:8px 14px}#lm .rm-x{order:5}}
 /* fin css:listening */
 
+/* video: controles en dos filas y panel de opciones */
+body:has(#v-study:not(.hide) #studywrap:not(.hide)) .nvtop{display:none}body:has(#v-study:not(.hide) #studywrap:not(.hide)) main{padding-bottom:0}
+#studywrap{height:calc(100dvh - 92px)}#studymain{gap:10px}.vs-l{flex:none;min-width:0}
+.vs-h{display:flex;align-items:center;gap:10px;margin:0 0 10px}.vs-h>button{flex:none;width:44px;height:44px;padding:0;display:inline-flex;align-items:center;justify-content:center}
+#vtitle{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:1.02rem;line-height:1.25;overflow-wrap:anywhere}
+.vs-m{display:flex;align-items:center;gap:8px;margin-top:3px;color:var(--m);font-size:.84rem;min-width:0}.vs-m .ell{min-width:0}.vs-m select.lvsel{flex:none;min-height:0;height:28px;padding:0 4px 0 8px;font-size:.8rem;width:96px;min-width:0}
+#studymain .vidw{width:min(100%,calc(46dvh*16/9));margin:0 auto}#studymain .vidw .vid{margin:0}
+#verr:empty{display:none}#verr{margin:8px 0 0}html.light #verr{color:#7a4d00}
+.vs-c,.vs-o{display:flex;gap:8px;max-width:560px;margin:10px auto 0}.vs-c button,.vs-o>*{min-height:46px;margin:0;padding:0 8px;font-size:.92rem}.vs-c button{flex:1;min-width:0;white-space:nowrap}.vs-c #ppbtn{flex:1.35;font-size:1.15rem}.vs-o #mode{flex:1.5}.vs-o #speed{flex:1}.vs-o #drbtn{flex:1.3}.vs-o>*{min-width:0}.vs-o select{padding-left:12px}
+.pr .vs-sk{display:none}
+#practice>.row:first-child{flex-wrap:nowrap}#practice>.row:first-child>.grow{min-width:0}
+#stage{min-height:150px}
+#drawer,#drawer.open{position:fixed;z-index:70;background:var(--bg2,var(--p));border:1px solid var(--b);padding:16px;overflow-y:auto;overscroll-behavior:contain;box-shadow:0 0 0 100vmax #0009}
+#drawer{display:none;top:0;right:0;bottom:0;width:min(420px,92vw);border-radius:0}#drawer.open{display:block}
+#drawer h3{margin:0}#drawer h4{margin:20px 0 6px}#drawer .row{flex-wrap:wrap;gap:8px}#drawer .row>button{min-height:44px}.vs-dh{margin:0 0 12px}#drawer details{margin-top:10px}#drawer summary{min-height:32px;display:flex;align-items:center;gap:6px}
+.vs-sw,.vs-sw.on,html.light .vs-sw,html.light .vs-sw.on{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:50px;margin:0 0 8px;padding:0 14px;text-align:left;background:var(--btn);color:var(--t)}
+.vs-sw::after{content:"";flex:none;width:44px;height:26px;border-radius:13px;background:radial-gradient(circle at 13px 50%,var(--t) 0 9px,transparent 9.5px),color-mix(in srgb,var(--t) 22%,transparent)}.vs-sw.on::after{background:radial-gradient(circle at 31px 50%,var(--p) 0 9px,transparent 9.5px),var(--a)}
+.vs-w{padding:14px 8px;font-size:1rem}.vs-w p{color:var(--m);margin:6px 0 12px}.vs-w .row{margin-top:14px;flex-wrap:wrap}
+body.cine .vs-h,body.cine .vs-c,body.cine .vs-o{display:none}body.cine #studymain{display:flex}body.cine #studymain .vidw{width:min(100%,calc(78vh*16/9))}
+@media(max-width:800px){body:has(#v-study:not(.hide) #studywrap:not(.hide)) main{padding-top:10px;padding-bottom:0}#studywrap{height:calc(100dvh - 146px - env(safe-area-inset-bottom))}.vs-pc{display:none}#studymain .vidw{width:min(100%,calc(38dvh*16/9))}
+ #drawer{top:auto;left:0;right:0;width:auto;max-height:82dvh;border-radius:18px 18px 0 0;padding-bottom:calc(20px + env(safe-area-inset-bottom))}}
+@media(min-width:1000px),(orientation:landscape) and (max-height:520px){#studymain{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(300px,1fr);gap:20px}.vs-l{overflow-y:auto}#studymain .vidw{width:100%}#stage{min-height:0}}
+@media(min-width:1000px){#studymain .vidw{width:min(100%,calc((100dvh - 300px)*16/9))}}
 /* css:limpieza */
 .lz-gs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:0 0 14px}.ue-it.lz-g{align-items:flex-start;gap:12px}.ue-it.lz-g::after{display:none}.lz-g .lz-b{color:var(--at);margin-top:2px}.lz-no .ue-ic,.lz-no b{color:var(--m)}
 .lz-a>summary small{font-size:.875rem;font-weight:400}.lz-i{margin:0 0 12px}.lz-l{margin:4px 0 8px;font-weight:600}.lz-a .row{margin-bottom:10px}.lz-v{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:4px 0 14px}
@@ -2238,7 +2261,7 @@ body.cine .nvtop{display:none}
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 23</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 24</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
@@ -2362,7 +2385,7 @@ body.cine .nvtop{display:none}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 23</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 24</span></div>
  </div>
 </section>
 
@@ -2533,53 +2556,47 @@ body.cine .nvtop{display:none}
   <div id="nostudy"><p class="msg">Elige un video de YouTube (🔎) o abre un audio/video de tu dispositivo.</p><button class="on" onclick="document.getElementById('file3').click()">📁 Abrir audio o video local (mp3, mp4, webm, mov, m4a, wav)</button></div>
   <div id="studywrap" class="hide">
     <div id="studymain">
-      <div class="row vtrow" style="margin-bottom:2px"><b id="vtitle" class="grow ell"></b></div>
-      <div class="vidw"><div class="vbadge" title="Nivel estimado del video (toca para cambiarlo)"><small id="vlv-src"></small><select id="vlv" class="lvsel" onchange="setVidLv(this.value)"></select></div><div class="vid"><div id="ytbox"><div id="ytp"></div></div><video id="locvid" class="hide" controls playsinline></video></div></div>
-      <p id="verr" class="msg err"></p>
-      <div id="resbar" class="resbar hide"></div>
-      <div class="mini">
-        <button id="drbtn" onclick="toggleDrawer()" title="Opciones">☰</button>
-        <select id="mode" onchange="setMode(this.value)">
-          <option value="read">📖 Leer</option><option value="speak">🎤 Hablar</option>
-          <option value="dict">✍ Dictado</option><option value="order">🔀 Ordenar</option><option value="cloze">🧩 Huecos (_____)</option>
-        </select>
-        <button onclick="step(-1)" title="Línea anterior">⏮</button><button onclick="step(1)" title="Línea siguiente">⏭</button>
-        <button id="loopbtn" onclick="toggleLoop()" title="Repite la línea actual sin parar">🔂 Bucle</button><button id="vidloopbtn" onclick="vidLoopToggle()" title="Cuando termine el video, vuelve a empezar">🔁 Video en bucle</button>
-        <button id="apbtn" onclick="toggleAP()" title="El video se pausa al terminar cada línea para que la repitas">⏸ Pausa por línea</button>
-        <select id="speed" onchange="setSpeed(this.value)" title="Velocidad"><option value="0.5">🐢 0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
-        <button id="prebtn" class="hide" onclick="preStart(true)" title="Marca cada palabra justo cuando se dice">🎯 Sincronía precisa</button>
-        <button id="favbtn" onclick="toggleFav()" title="Guardar video">☆</button>
-        <button id="cinebtn" onclick="cineToggle()" title="Ampliar el video">⛶ Ampliar</button>
+      <div class="vs-l">
+        <div class="vs-h"><button class="vs-bk" onclick="nvBack()" aria-label="Atrás"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="grow"><b id="vtitle"></b><div class="vs-m"><span id="vch" class="ell"></span><select id="vlv" class="lvsel" aria-label="Nivel del video" onchange="setVidLv(this.value)"></select></div></div>
+          <button id="favbtn" onclick="toggleFav()" title="Guardar video" aria-label="Guardar video">☆</button></div>
+        <div class="vidw"><div class="vid"><div id="ytbox"><div id="ytp"></div></div><video id="locvid" class="hide" controls playsinline></video></div></div>
+        <p id="verr" class="msg err"></p>
+        <div id="resbar" class="resbar hide"></div>
+        <div class="vs-c" role="group" aria-label="Controles del video">
+          <button class="vs-sk" onclick="skip(-10)" aria-label="Retroceder 10 segundos">−10 s</button>
+          <button onclick="step(-1)" title="Línea anterior" aria-label="Línea anterior">⏮</button>
+          <button id="ppbtn" class="on" onclick="ppTap()" aria-label="Reproducir">▶</button>
+          <button onclick="step(1)" title="Línea siguiente" aria-label="Línea siguiente">⏭</button>
+          <button class="vs-sk" onclick="skip(10)" aria-label="Avanzar 10 segundos">+10 s</button>
+        </div>
+        <div class="vs-o">
+          <select id="mode" onchange="setMode(this.value)" aria-label="Qué hacer con el video"><option value="read">Leer</option><option value="speak">Hablar</option><option value="dict">Dictado</option><option value="order">Ordenar</option><option value="cloze">Huecos</option></select>
+          <select id="speed" onchange="setSpeed(this.value)" aria-label="Velocidad"><option value="0.5">0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
+          <button id="drbtn" onclick="toggleDrawer()" aria-expanded="false">Opciones</button>
+        </div>
       </div>
       <div id="stage"><div id="subs" class="subs"></div><div id="practice" class="hide"></div></div>
     </div>
-    <aside id="drawer">
-      <div class="row"><b class="grow">Opciones</b><button onclick="toggleDrawer()">✕</button></div>
-      <details id="dsrc" open><summary>📑 Fuente de subtítulos: <span id="srclabel">—</span></summary>
-        <div class="row"><button onclick="autoYT()">🔄 Auto (YouTube → letras)</button><input type="file" id="subfile" accept=".srt,.vtt,.lrc,.txt,text/*" onchange="loadSubFile(this.files[0])"></div>
-        <div class="row"><input id="lq" class="grow" placeholder="Artista - Canción"><button onclick="lyricsSearch()">🎵 Letra sincronizada</button></div>
+    <aside id="drawer" role="dialog" aria-label="Opciones del video">
+      <div class="row vs-dh"><h3 class="grow">Opciones del video</h3><button onclick="toggleDrawer()" aria-label="Cerrar">✕</button></div>
+      <button class="vs-sw" id="loopbtn" aria-pressed="false" onclick="toggleLoop()">Repetir la línea actual</button>
+      <button class="vs-sw" id="apbtn" aria-pressed="false" onclick="toggleAP()">Pausar al final de cada línea</button>
+      <button class="vs-sw" id="vidloopbtn" aria-pressed="false" onclick="vidLoopToggle()">Repetir el video al terminar</button>
+      <button class="vs-sw vs-pc" id="cinebtn" aria-pressed="false" onclick="toggleDrawer();cineToggle()">Ampliar el video</button>
+      <h4>Subtítulos</h4>
+      <p class="msg">Ahora: <span id="srclabel">—</span></p>
+      <div class="row"><button onclick="toggleDrawer();aiTranscribeStudy()">Hacerlos de nuevo con IA</button><button id="prebtn" class="hide" onclick="preStart(true)">Marcar cada palabra a tiempo</button></div>
+      <details id="dsync"><summary>Van adelantados o atrasados: <span id="offlabel">+0.0s</span></summary>
+        <div class="row"><button onclick="nudge(-.5)">Adelantar</button><button onclick="nudge(.5)">Retrasar</button><button onclick="setOff(0);setScale(1)">Restablecer</button></div>
+        <p class="msg">También puedes mantener pulsada la línea que estás oyendo.</p>
+      </details>
+      <details id="dsrc"><summary>Usar otro texto o la letra de una canción</summary>
+        <div class="row"><input id="lq" class="grow" placeholder="Artista - Canción" aria-label="Artista y canción"><button onclick="lyricsSearch()">Buscar letra</button></div>
         <div id="lres"></div>
-        <textarea id="raw" placeholder="O pega aquí: SRT, VTT, LRC, texto copiado de YouTube (0:05 texto) o texto plano"></textarea>
-        <div class="row"><button class="on" onclick="applyManual()">Aplicar pegado</button><button onclick="pasteClip()">📋 Portapapeles</button></div>
+        <textarea id="raw" placeholder="Pega aquí el texto o los subtítulos" aria-label="Texto o subtítulos"></textarea>
+        <div class="row"><button class="on" onclick="applyManual()">Usar este texto</button><button onclick="document.getElementById('subfile').click()">Subir un archivo</button><input type="file" id="subfile" class="hide" accept=".srt,.vtt,.lrc,.txt,text/*" onchange="loadSubFile(this.files[0])"></div>
         <p id="srcmsg" class="msg"></p>
-      </details>
-      <details id="dsync"><summary>⏱ Sincronía: <span id="offlabel">+0.0s</span></summary>
-        <p class="msg">La palabra que suena se marca sola. Si la letra va desfasada, <b>mantén presionada la línea que estás oyendo</b> y se alinea en ese momento.</p>
-        <div class="row"><button onclick="setOff(0);setScale(1)">↺ Restablecer sincronía</button></div>
-      </details>
-      <details id="dai" open><summary>🤖 Transcribir con IA [MM:SS]</summary>
-        <p class="msg">Para videos de YouTube sin subtítulos (TED Talks, podcasts) y para audios/videos locales. En YouTube, Gemini recibe el título, el videoId y el enlace y lee el audio desde YouTube; en archivos locales el audio se envía a Google. Las líneas se guardan por videoId / archivo.</p>
-        <div class="row"><button class="on" onclick="aiTranscribeStudy()">🤖 Transcribir con IA ([MM:SS])</button><button onclick="trStop()">⏹ Cancelar</button></div>
-        <p id="trstat" class="msg"></p>
-      </details>
-      <details open><summary>🎚 Nivel de práctica</summary>
-        <select id="p-level" onchange="setLevel(this.value)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
-        <p class="msg">A1–A2: frases cortas y pocos huecos · B1–B2: frases medias · C1–C2: frases largas y más huecos. El nivel es el mismo en toda la app.</p>
-        <label class="msg"><input type="checkbox" id="p-key" onchange="S.clozeKey=this.checked;save();if(mode==='cloze')setMode('cloze')"> 🔑 Huecos en palabras clave (tus palabras guardadas y palabras de contenido)</label>
-        <div class="row" style="margin-top:6px"><button onclick="setMode('cloze')">🧩 Modo huecos</button><button onclick="setMode('dict')">✍ Modo dictado</button></div>
-      </details>
-      <details><summary>📁 Archivo local (.mp3 .mp4 .m4a .webm .mov .wav)</summary>
-        <button onclick="document.getElementById('file2').click()">Elegir archivo (mantiene la letra actual)</button>
       </details>
     </aside>
   </div>
@@ -2958,7 +2975,7 @@ function openYT(v,at=0){
   $('locvid').pause();$('locvid').classList.add('hide');$('ytbox').classList.remove('hide');
   $('verr').textContent='';
   loadAPI(()=>{
-    if(ytp&&ytp.loadVideoById){ytp.loadVideoById({videoId:v.id,startSeconds:at});setTimeout(()=>{try{ytp.playVideo()}catch(e){}},400);$('vidloopbtn').classList.toggle('on',!!S.vidLoop);return}
+    if(ytp&&ytp.loadVideoById){ytp.loadVideoById({videoId:v.id,startSeconds:at});setTimeout(()=>{try{ytp.playVideo()}catch(e){}},400);vsSw();return}
     ytp=new YT.Player('ytp',{videoId:v.id,width:'100%',height:'100%',
       playerVars:{rel:0,modestbranding:1,playsinline:1,autoplay:1,iv_load_policy:3,hl:'en',start:Math.floor(at),origin:location.protocol.startsWith('http')?location.origin:undefined},
       events:{
@@ -3008,9 +3025,9 @@ function openLocal(f,keep){
   startStudy();
   if(ytp&&ytp.pauseVideo)try{ytp.pauseVideo()}catch(e){}
   $('ytbox').classList.add('hide');
-  const v=$('locvid');v.classList.remove('hide');v.src=URL.createObjectURL(f);v.play().catch(()=>{});$('vidloopbtn').classList.toggle('on',!!S.vidLoop);v.onended=()=>{if(S.vidLoop){v.currentTime=0;v.play().catch(()=>{})}};
+  const v=$('locvid');v.classList.remove('hide');v.src=URL.createObjectURL(f);v.play().catch(()=>{});vsSw();v.onended=()=>{if(S.vidLoop){v.currentTime=0;v.play().catch(()=>{})}};
   v.onloadedmetadata=()=>{dur=v.duration;relayoutPlain();const r=S.resume[cur.id];if(r&&r.t>8&&r.t<v.duration-15){v.currentTime=Math.max(0,r.t-2);resumeBar(r.t-2)}else $('resbar').classList.add('hide')};
-  if(!hasSource()){if(hasG()&&!trBusy)setTimeout(()=>aiTranscribeStudy(),150)}
+  if(!hasSource())setTimeout(async()=>{const id=cur&&cur.id;if(!hasG()){try{await wPing()}catch(e){}}if(cur&&cur.id===id&&!hasSource()&&hasG())aiTranscribeStudy()},150)
 }
 function openLocalMany(fl){
   const a=[...(fl||[])].filter(f=>/^(audio|video)\//.test(f.type)||/\.(mp3|mp4|webm|mov|m4a|wav|ogg)$/i.test(f.name));
@@ -3143,30 +3160,24 @@ function fetchAuto(id){
   jobs.push(chk(()=>viaProxy(id)));
   return Promise.any(jobs);
 }
+/* estado visible mientras no hay subtítulos: {w:texto,c:se puede cancelar} o {f:motivo} */
+const STV={};
+function stMsg(id,o){STV[id]=o;if(cur&&cur.id===id&&!subs.length)$('subs').innerHTML=noSubsHtml()}
+const isSong=(t,ch)=>/\bofficial\b|lyrics?\b|music video|\bm\/?v\b|karaoke|\bcover\b|remix|\b(ft|feat)\b\.?|slowed|sped up|nightcore|\(audio\)/i.test(t||'')||/vevo$| - topic$/i.test(ch||'')||/^[^-–—|:?]{2,45}\s[-–—]\s[^-–—|:?]{2,50}$/.test(t||'')&&!/english|podcast|learn|lesson|episode|\bted\b|\bbbc\b|news|story|interview|grammar|vocabulary|how to|\bday\b/i.test((t||'')+' '+(ch||''));
+/* primero los de YouTube, luego la letra si es una canción y, si no hay nada, la IA los hace sin preguntar */
 async function autoYT(){
   if(!cur||cur.type!=='yt')return;
-  const id=cur.id;
-  $('srcmsg').textContent='⏳ 1/2 Subtítulos de YouTube (varias fuentes, máx. 18 s)...';
-  if(!subs.length)$('subs').innerHTML='<p class="msg">⏳ Buscando subtítulos...</p>';
+  const id=cur.id,live=()=>cur&&cur.id===id&&!hasSource();
+  stMsg(id,{w:'Buscando los subtítulos'});
   try{
-    const a=await Promise.race([fetchAuto(id),new Promise((_,rej)=>setTimeout(()=>rej(new Error('tiempo agotado')),18000))]);
+    const a=await Promise.race([fetchAuto(id),new Promise((_,rej)=>setTimeout(()=>rej(new Error('tiempo agotado')),12000))]);
     if(!cur||cur.id!==id)return;
-    setSource(a,'YouTube (auto)');$('srcmsg').textContent='';return;
-  }catch(e){
-    if(!cur||cur.id!==id)return;
-    const errs=[...new Set((e.errors||[e]).map(x=>(x.name==='AbortError'||/abort/i.test(x.message))?'tiempo agotado':x.message))].slice(0,4).join(' · ');
-    $('srcmsg').innerHTML='<span class="err">YouTube no devolvió subtítulos ('+esc(errs)+').</span> ↪ 2/2 Probando letras sincronizadas...';
-    if(!subs.length)$('subs').innerHTML='<p class="msg">Buscando letra sincronizada...</p>';
-  }
-  try{
-    await waitDur(3500);if(!cur||cur.id!==id||hasSource())return;
-    const ok=await lyricsSearch(true);
-    if(!ok&&cur&&cur.id===id&&!hasSource()){
-      $('srcmsg').innerHTML+='<br>No hubo una letra segura. Elige una opción de la lista, carga un .srt/.vtt/.lrc, pega el texto o usa la IA: <button onclick="aiTranscribeStudy()">🤖 Transcribir con IA [MM:SS]</button>';
-      if(!subs.length)$('subs').innerHTML=noSubsHtml();
-      openDrawer();
-    }
-  }catch(e){if(!subs.length)$('subs').innerHTML=noSubsHtml();openDrawer()}
+    setSource(a,'los de YouTube');$('srcmsg').textContent='';return;
+  }catch(e){}
+  if(!live())return;
+  if(isSong(cur.title,cur.ch)){stMsg(id,{w:'Buscando la letra de la canción'});try{await waitDur(3500);if(!live())return;if(await lyricsSearch(true))return}catch(e){}if(!live())return}
+  if(!hasG()){stMsg(id,{w:'Preparando la IA'});try{await wPing()}catch(e){}if(!live())return}
+  aiTranscribeStudy();
 }
 async function waitDur(ms){const t0=Date.now();while(!getDur()&&Date.now()-t0<ms)await new Promise(r=>setTimeout(r,250))}
 /* letras de canciones (LRCLIB → lyrics.ovh) */
@@ -3359,14 +3370,24 @@ setInterval(()=>{
 },50);
 function toastUndo(msg,fn){const e=$('toast');toast(msg+' · toca para deshacer');clearTimeout(_tt);_tt=setTimeout(()=>e.classList.add('hide'),4500);e.style.pointerEvents='auto';e.style.cursor='pointer';
   const h=()=>{e.onclick=null;fn();toast('Deshecho')};e.onclick=h;setTimeout(()=>{if(e.onclick===h){e.onclick=null;e.style.pointerEvents='';e.style.cursor=''}},4600)}
-function step(d){if(!subs.length||subs[0].s==null)return;const n=Math.max(0,Math.min(subs.length-1,(act<0?0:act)+d));seek(subs[n].s)}
+function skip(d){if(!cur)return;const D=getDur();let t=now()+d;if(D)t=Math.min(t,D-1);seek(t)}
+function vPlaying(){try{return cur.type==='yt'?!!(ytp&&ytp.getPlayerState&&[1,3].includes(ytp.getPlayerState())):!$('locvid').paused}catch(e){return false}}
+function ppTap(){if(!cur)return;if(mode!=='read'&&chunks.length)return listen();if(vPlaying())pauseP();else try{cur.type==='yt'?ytp&&ytp.playVideo&&ytp.playVideo():$('locvid').play().catch(()=>{})}catch(e){}setTimeout(ppUp,150)}
+function ppUp(){const b=$('ppbtn');if(!b||!cur||window._sec!=='study')return;const pr=mode!=='read',on=!pr&&vPlaying(),t=on?'⏸':'▶',l=pr?'Escuchar la frase':on?'Pausar':'Reproducir';if(b.textContent!==t)b.textContent=t;if(b.getAttribute('aria-label')!==l)b.setAttribute('aria-label',l)}
+setInterval(()=>{if(cur&&!document.hidden)ppUp()},400);
+function step(d){if(mode!=='read'&&chunks.length)return nextChunk(d);if(!subs.length||subs[0].s==null)return;const n=Math.max(0,Math.min(subs.length-1,(act<0?0:act)+d));seek(subs[n].s)}
 function replay(){if(act>=0&&subs[act].s!=null)seek(subs[act].s)}
-function vidLoopToggle(){S.vidLoop=!S.vidLoop;save();$('vidloopbtn').classList.toggle('on',!!S.vidLoop);toast(S.vidLoop?'🔁 El video se repetirá al terminar':'Video en bucle desactivado')}
-function toggleLoop(){loop=!loop;$('loopbtn').classList.toggle('on',loop);toast(loop?'🔂 Bucle activado: la línea actual se repite sin parar':'Bucle desactivado')}
-function toggleAP(){autoPause=!autoPause;apLine=-1;$('apbtn').classList.toggle('on',autoPause);toast(autoPause?'⏸ El video se pausará al final de cada línea para que la repitas. Pulsa play para seguir.':'Pausa por línea desactivada')}
-function toggleSyncBar(){}
-function toggleDrawer(){const o=$('drawer').classList.toggle('open');$('drbtn').classList.toggle('on',o)}
-function openDrawer(){$('drawer').classList.add('open');$('drbtn').classList.add('on')}
+function vidLoopToggle(){S.vidLoop=!S.vidLoop;save();vsSw()}
+function toggleLoop(){loop=!loop;vsSw()}
+function toggleAP(){autoPause=!autoPause;apLine=-1;vsSw()}
+function vsSw(){[['loopbtn',loop],['apbtn',autoPause],['vidloopbtn',S.vidLoop]].forEach(([i,v])=>{$(i).classList.toggle('on',!!v);$(i).setAttribute('aria-pressed',!!v)});const n=(loop?1:0)+(autoPause?1:0)+(S.vidLoop?1:0);$('drbtn').textContent='Opciones'+(n?' · '+n:'')}
+/* el panel vive fuera de la sección para que quede fijo sobre la pantalla */
+document.body.appendChild($('drawer'));
+function drSet(o){const d=$('drawer'),w=d.classList.contains('open');if(w===o)return;d.classList.toggle('open',o);$('drbtn').setAttribute('aria-expanded',o);if(o){vsSw();d.scrollTop=0;d.querySelector('.vs-dh button').focus({preventScroll:true})}else $('drbtn').focus({preventScroll:true})}
+function toggleDrawer(){drSet(!$('drawer').classList.contains('open'))}
+function openDrawer(){drSet(true)}
+document.addEventListener('pointerdown',e=>{if($('drawer').classList.contains('open')&&!e.target.closest('#drawer,#drbtn'))drSet(false)},true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')drSet(false)});
 
 /* ===================== 7. PRONUNCIACIÓN, TRADUCCIÓN, DICCIONARIO ===================== */
 const MAPI={"i'm":'aɪm',"it's":'ɪts',"don't":'doʊnt',"can't":'kænt',"you're":'jʊr',"that's":'ðæts',"i'll":'aɪl',"i've":'aɪv',"we're":'wɪr',"they're":'ðɛr',"isn't":'ˈɪzənt',"wasn't":'ˈwʌzənt',"won't":'woʊnt',"didn't":'ˈdɪdənt',"let's":'lɛts',"what's":'wʌts',"there's":'ðɛrz',"he's":'hiz',"she's":'ʃiz',"i'd":'aɪd',"you'll":'jul',"you've":'juv',"doesn't":'ˈdʌzənt',"wouldn't":'ˈwʊdənt',"couldn't":'ˈkʊdənt',"we'll":'wil',"we've":'wiv',"they'll":'ðeɪl',"aren't":'ɑrnt',"haven't":'ˈhævənt'};
@@ -3434,14 +3455,15 @@ async function openWord(k,ctx,time,src){
   if(PW.ipa)h+='<div class="pi">/'+esc(PW.ipa)+'/</div>';
   h+='<div class="es" id="pes">…</div>';
   if(d&&d.meanings.length)d.meanings.forEach(m=>{h+='<div class="pos">'+esc(m.p)+'</div>';m.d.forEach(x=>{h+='<div>• '+esc(x.d)+'</div>';if(x.e)h+='<div class="ex">“'+esc(x.e)+'”</div>'})});
-  else h+='<p class="msg">Sin definición en el diccionario.</p>';
+  const nd=!(d&&d.meanings.length);if(nd)h+='<div id="pw-nd">'+(S.wai&&S.wai[dk(k)]?'<div class="xout">'+esc(S.wai[dk(k)])+'</div>':hasG()?'<p class="msg" role="status">Buscando el significado con IA…</p>':'<p class="msg">Esta palabra no está en el diccionario.</p>')+'</div>';
   h+='<div class="pos">Sinónimos</div><div id="pw-syn" class="syn"><span class="msg">…</span></div>';
-  h+='<div class="row" style="margin-top:12px"><button class="on" id="pw-save">⭐ Guardar en vocabulario</button><button id="pw-ai">💬 Explicar</button><button onclick="closePop()">Cerrar</button></div><div class="xout" id="pw-out"></div>';
+  h+='<div class="row" style="margin-top:12px"><button class="on" id="pw-save">⭐ Guardar en vocabulario</button>'+(nd&&hasG()?'':'<button id="pw-ai">💬 Explicar</button>')+'<button onclick="closePop()">Cerrar</button></div><div class="xout" id="pw-out"></div>';
   pc.innerHTML=h;
   $('pw-say').onclick=()=>sayWord(k,d&&d.audio);
   $('pw-save').onclick=addWordFromPop;
   $('pw-lv').onchange=e=>setWordLv(k,e.target.value,true);
-  $('pw-ai').onclick=async()=>{$('pw-out').textContent='...';$('pw-out').textContent=await explainText('word',k,PW.ctx)};
+  if($('pw-ai'))$('pw-ai').onclick=async()=>{$('pw-out').textContent='Preparando la explicación…';const t=await explainText('word',k,PW.ctx);if(PW&&PW.k===k&&$('pw-out'))$('pw-out').textContent=t};
+  if(nd&&hasG()&&!(S.wai&&S.wai[dk(k)]))setTimeout(async()=>{if(!PW||PW.k!==k||!$('pw-nd'))return;const t=await explainText('word',k,PW.ctx),ok=t&&!/^⚠/.test(t);if(ok){const A=S.wai=S.wai||{};A[dk(k)]=t;const K=Object.keys(A);if(K.length>200)delete A[K[0]];save()}const e=$('pw-nd');if(PW&&PW.k===k&&e){e.innerHTML='<div class="xout">'+esc(ok?t:'La IA no pudo responder ahora. Cierra y toca la palabra otra vez.')+'</div>'}},S.dict[dk(k)]===undefined?1500:0);
   $('pw-syn').onclick=e=>{const b=e.target.closest('button[data-w]');if(b)openWord(b.dataset.w,'',0,PW.src)};
   gtc(k).then(t=>{PW.es=t;const e=$('pes');if(e)e.innerHTML='<small class="pw-trl">Traducción</small> '+esc(t)}).catch(()=>{const e=$('pes');if(e)e.textContent=''});
   const _wm=wordMeta(k);renderSyn(k);_wm.then(()=>{if(PW&&PW.k===k){renderSyn(k);const s=$('pw-lv');if(s){s.value=wLevel(k)||'';lvColor(s)}}});
@@ -4657,14 +4679,14 @@ function chunkAt(t){for(let k=0;k<chunks.length;k++)if(ce(k)>t)return k;return M
 function setMode(m){
   mode=m;$('mode').value=m;stopSpeech();
   const pr=m!=='read';
-  $('subs').classList.toggle('hide',pr);$('practice').classList.toggle('hide',!pr);
+  $('subs').classList.toggle('hide',pr);$('practice').classList.toggle('hide',!pr);$('studywrap').classList.toggle('pr',pr);ppUp();
   P.phase='idle';
   if(!pr)return;
   pauseP();
-  if(!chunks.length){$('practice').innerHTML='<p class="msg">Para practicar se necesitan subtítulos con tiempos. Abre "Fuente de subtítulos".</p>';return}
+  if(!chunks.length){$('practice').innerHTML='<p class="msg">Los subtítulos de este video todavía no están listos. Cuando aparezcan en «Leer», podrás practicar aquí.</p>';return}
   startChunk(Math.min(chunks.length-1,chunkAt(now())));
 }
-function head(){return'<div class="row"><b>Frase '+(P.k+1)+'/'+chunks.length+'</b> <span class="badge">'+S.level+'</span><span class="grow"></span><button onclick="listen()">🔁 Escuchar</button><button onclick="saveChunk()">💾</button><button onclick="nextChunk(-1)">⏮</button><button onclick="nextChunk(1)">⏭</button></div>'}
+function head(){return'<div class="row"><b>Frase '+(P.k+1)+'/'+chunks.length+'</b> <span class="badge">'+S.level+'</span><span class="grow"></span><button onclick="saveChunk()" aria-label="Guardar esta frase">☆</button></div>'}
 function foot(){return'<div id="score"></div><div id="es" class="msg"></div><div class="row"><button class="on" onclick="nextChunk(1)">Siguiente ▶</button></div>'}
 function nextChunk(d){startChunk(Math.max(0,Math.min(chunks.length-1,P.k+d)))}
 function startChunk(k){
@@ -4682,10 +4704,10 @@ function renderEx(){
   try{if(chunks.length>=2&&P.k>=chunks.length-1)vlogMark()}catch(e){}
   const c=chunks[P.k],words=c.t.split(/\s+/);let h=head();
   if(mode==='speak'){
-    h+='<div class="tgt" id="tgt">'+words.map(esc).join(' ')+'</div><div class="row"><button class="on" id="micbtn" onclick="micToggle()">🎤 Hablar</button><button id="recbtn" onclick="recToggle()">⏺ Grabar mi voz</button></div><div id="heard" class="msg"></div><div class="row"><button onclick="selfGrade(100)">✔ Lo dije bien</button><button onclick="selfGrade(40)">↻ Me costó</button></div>';
+    h+='<div class="tgt" id="tgt">'+words.map(esc).join(' ')+'</div><div class="row"><button class="on" id="micbtn" onclick="micToggle()">🎤 Hablar</button><button id="recbtn" onclick="recToggle()">⏺ Grabar mi voz</button></div><div id="heard" class="msg"></div>'+(SR?'':'<div class="row"><button onclick="selfGrade(100)">✔ Lo dije bien</button><button onclick="selfGrade(40)">↻ Me costó</button></div>');
     gtc(c.t).then(t=>{const x=$('es');if(x)x.textContent='🇪🇸 '+t}).catch(()=>{});
   }else if(mode==='dict'){
-    h+='<div class="msg">Escribe lo que oyes (usa 🔁 Escuchar las veces que quieras)</div><textarea id="dict" rows="2" autocapitalize="off" autocomplete="off"></textarea><div class="row"><button class="on" onclick="checkDict()">Comprobar</button></div><div id="res" class="tgt"></div>';
+    h+='<div class="msg">Escribe lo que oyes (pulsa ▶ para oírlo otra vez)</div><textarea id="dict" rows="2" autocapitalize="off" autocomplete="off"></textarea><div class="row"><button class="on" onclick="checkDict()">Comprobar</button></div><div id="res" class="tgt"></div>';
   }else if(mode==='order'){
     P.words=words;P.bank=shuffle(words.map((_,i)=>i));P.ans=[];
     h+='<div class="msg">Ordena las palabras tal como las oyes</div><div id="ans" class="chips"></div><div id="bank" class="chips"></div><div class="row"><button class="on" onclick="checkOrder()">Comprobar</button></div><div id="res" class="tgt"></div>';
@@ -5740,12 +5762,12 @@ async function transcribeYT(id,title,onProg,onPart){
   if(!hasG())throw new Error('NOKEY');
   const uri='https://www.youtube.com/watch?v='+id;
   if(!TRY||TRY.id!==id){
-    onProg('⏱ Leyendo la duración del video...');
+    onProg('Creando los subtítulos con IA');
     await waitDur(4000);
     const dur=getDur()||0;
     if(dur>7200)throw new Error('YT_LONG');
     const segs=[];
-    if(!dur||dur<=1200)segs.push([0,0]);else for(let a=0;a<dur;a+=600)segs.push([a,Math.min(dur,a+600)]);
+    if(!dur||dur<=720)segs.push([0,0]);else for(let a=0;a<dur;a+=600)segs.push([a,Math.min(dur,a+600)]);
     TRY={id,dur,segs,next:0,arr:[]};
   }
   const T=TRY;trCancel=false;
@@ -5753,7 +5775,7 @@ async function transcribeYT(id,title,onProg,onPart){
   while(T.next<T.segs.length){
     if(trCancel)throw new Error('CANCEL');
     const i=T.next,a=T.segs[i][0],b=T.segs[i][1];
-    onProg('🤖 Gemini transcribiendo el video'+(T.segs.length>1?' · parte '+(i+1)+'/'+T.segs.length+' ('+mmss(a)+'–'+mmss(b)+')':'')+'...');
+    onProg('Creando los subtítulos con IA'+(T.segs.length>1?', parte '+(i+1)+' de '+T.segs.length:''));
     const vp={fileData:{fileUri:uri}};
     if(b)vp.videoMetadata={startOffset:Math.floor(a)+'s',endOffset:Math.ceil(b)+'s'};
     const txt=await gemText(YT_SYS,[{role:'user',parts:[vp,{text:ytPrompt(id,title,a,b)}]}],{maxTok:8000,ms:300000,temp:0});
@@ -5770,37 +5792,35 @@ async function transcribeYT(id,title,onProg,onPart){
   if(!arr.length)throw new Error('YT_EMPTY');
   return arr;
 }
+const TRB=new Set();
 async function aiTranscribeStudy(){
-  const st=$('trstat');
-  if(trBusy){toast('Ya hay una transcripción en curso');return}
-  if(!cur){st.className='msg err';st.textContent='Abre primero un video de YouTube (🔎) o un archivo de audio/video (mp3, mp4, webm, mov, m4a, wav).';openDrawer();return}
-  if(!hasG()){st.className='msg err';st.textContent='Agrega tu API Key de Google Gemini en ⚙.';openDrawer();return}
-  if(cur.type==='file'&&!curFile){st.className='msg err';st.textContent='Vuelve a elegir el archivo «'+cur.title+'» con 📁 para transcribirlo.';openDrawer();toast('Vuelve a elegir el archivo para transcribirlo');return}
-  const id=cur.id,isYT=cur.type==='yt',f=curFile,title=cur.title;
-  trBusy=true;st.className='msg';openDrawer();
-  const prog=t=>{st.textContent=t;if(cur&&cur.id===id&&!subs.length)$('subs').innerHTML='<p class="msg">'+esc(t)+'</p>'};
-  const part=p=>{if(cur&&cur.id===id)setSubs(p)};
+  if(!cur){toast('Abre primero un video o un archivo');return}
+  const id=cur.id,isYT=cur.type==='yt',f=curFile,title=cur.title,had=subs.length;
+  if(TRB.has(id)){toast('Ya se están creando los subtítulos');return}
+  if(!hasG()){stMsg(id,{f:isYT?'YouTube no trae subtítulos para este video y ahora no hay conexión con la IA.':'Este archivo no tiene subtítulos y ahora no hay conexión con la IA.'});if(had)toast('Ahora no hay conexión con la IA');return}
+  if(!isYT&&!f){stMsg(id,{f:'Vuelve a elegir el archivo para crear sus subtítulos.',file:1});if(had)toast('Vuelve a elegir el archivo «'+title+'»');return}
+  TRB.add(id);trBusy=true;if(had)toast('Creando subtítulos nuevos con IA');
+  stMsg(id,{w:'Creando los subtítulos con IA',c:1});
+  let r;
   try{
-    const arr=isYT?await transcribeYT(id,title,prog,part):await transcribeFile(f,prog,part);
-    saveTranscript(id,arr,'IA Gemini [MM:SS] · '+(isYT?'YouTube':f.name));
-    if(cur&&cur.id===id){S.off[id]=0;save();setSubs(arr);$('srclabel').textContent=S.src[id];$('raw').value=tsText(arr);vidLevelEnsure(id,true)}
-    st.className='msg good';st.textContent='✔ Listo: '+arr.length+' líneas guardadas para '+(isYT?'este video (videoId '+id+')':'este archivo')+'.'+(isYT?' Revisa que coincidan con el audio y ajusta con −.5 / +.5 o ⚡ Suena ahora.':'');
+    const arr=isYT?await transcribeYT(id,title,t=>stMsg(id,{w:t,c:1}),p=>{if(cur&&cur.id===id&&(!had||!isYT))setSubs(p)}):await transcribeFile(f,t=>stMsg(id,{w:t.replace(/^[^\p{L}]+/u,''),c:1}),p=>{if(cur&&cur.id===id&&!had)setSubs(p)});
+    saveTranscript(id,arr,'hechos con IA');S.off[id]=0;save();delete STV[id];
+    if(cur&&cur.id===id){setSubs(arr);$('srclabel').textContent=S.src[id];$('raw').value=tsText(arr);vidLevelEnsure(id,true);toast('Subtítulos listos')}
   }catch(e){
     const m=e&&e.message;
-    if(m==='CANCEL'){st.className='msg err';st.textContent='Cancelado. Lo ya transcrito se conserva; pulsa de nuevo para continuar donde quedó.'}
-    else if(isYT&&(m==='YT_NOACCESS'||m==='YT_EMPTY'||m==='YT_LONG'||/^Gemini:/.test(m))){
-      st.className='msg err';
-      st.innerHTML='⚠ '+(m==='YT_NOACCESS'?'Gemini no pudo acceder al audio de este video desde YouTube (puede ser privado, con restricción de edad o región, o no compatible).':m==='YT_EMPTY'?'Gemini no devolvió líneas [MM:SS] para este video.':m==='YT_LONG'?'El video dura más de 2 horas.':esc(m))+'<br>El video y el reproductor siguen disponibles. Puedes pulsar de nuevo, o generar las líneas [MM:SS] en otra herramienta y pegarlas en el cuadro de abajo (Aplicar pegado).';
-      $('dsrc').open=true;try{$('raw').focus()}catch(_){}
-    }else{st.className='msg err';st.textContent=errText(e)}
-    if(cur&&cur.id===id&&!subs.length)$('subs').innerHTML=noSubsHtml();
+    r=m==='CANCEL'?'Cancelaste la creación de los subtítulos. Lo que ya estaba hecho se conserva.':m==='YT_NOACCESS'?'YouTube no trae subtítulos y la IA no pudo escuchar este video. Suele pasar si es privado o tiene límite de edad o de país.':m==='YT_EMPTY'?'YouTube no trae subtítulos y la IA no encontró voz en este video.':m==='YT_LONG'?'El video dura más de 2 horas y es demasiado largo para la IA. Prueba con uno más corto.':'La IA no pudo crear los subtítulos. '+errText(e);
+    if(cur&&cur.id===id&&subs.length&&!hasSource()&&!isYT)r='';
+    stMsg(id,{f:r||'La IA no pudo terminar los subtítulos.'});if(cur&&cur.id===id&&subs.length)toast(r||'La IA no terminó todos los subtítulos');
   }
-  trBusy=false;
+  TRB.delete(id);trBusy=TRB.size>0;
 }
+function stPaste(){openDrawer();$('dsrc').open=true;setTimeout(()=>{$('raw').focus();$('raw').scrollIntoView({block:'center'})},60)}
 function noSubsHtml(){
-  if(cur&&cur.type==='file')return (trBusy?'<p class="msg">🤖 Transcribiendo automáticamente…</p>':hasG()?'<p class="msg">Este archivo aún no tiene subtítulos.</p><button class="on" onclick="aiTranscribeStudy()">🤖 Transcribir con IA</button>':'<p class="msg">Este archivo aún no tiene subtítulos.</p><button class="on" onclick="try{preStart(1)}catch(e){openDrawer()}">🎯 Transcribir en este dispositivo (gratis)</button>')+'<p class="msg">También puedes cargar un .srt/.vtt/.lrc o pegar texto en ☰ Opciones.</p>';
-  if(cur&&cur.type==='yt')return '<p class="msg">Sin subtítulos para este video.</p><button class="on" onclick="aiTranscribeStudy()">🤖 Transcribir con IA ([MM:SS])</button><p class="msg">Gemini intentará leer el audio desde YouTube; si no puede, te lo diré y podrás pegar las líneas [MM:SS] en ☰ → Fuente.</p>';
-  return '<p class="msg">Sin subtítulos.</p>';
+  const o=cur&&STV[cur.id];
+  if(o&&o.f)return '<div class="vs-w"><b>Todavía sin subtítulos</b><p>'+esc(o.f)+'</p><div class="row"><button class="on" onclick="'+(o.file?"document.getElementById('file2').click()":'aiTranscribeStudy()')+'">'+(o.file?'Elegir el archivo':'Intentar otra vez')+'</button><button onclick="stPaste()">Pegar el texto</button>'+(cur.type==='file'&&!o.file&&!hasG()?'<button onclick="preStart(1)">Hacerlos en este dispositivo</button>':'')+'</div></div>';
+  if(o&&o.w)return '<div class="vs-w" role="status"><b>'+esc(o.w)+'…</b>'+(o.c?'<p>Puede tardar uno o dos minutos. Mientras tanto puedes ver el video.</p>':'')+skl(3)+(o.c?'<div class="row"><button onclick="trStop();this.disabled=true;this.textContent=\'Cancelando…\'">Cancelar</button></div>':'')+'</div>';
+  if(cur&&cur.type==='file'&&!hasG())return '<div class="vs-w"><b>Este archivo no tiene subtítulos</b><div class="row"><button class="on" onclick="preStart(1)">Hacerlos en este dispositivo</button><button onclick="stPaste()">Pegar el texto</button></div></div>';
+  return '<div class="vs-w">'+skl(3)+'</div>';
 }
 
 /* ===================== 19. EXAMEN · LISTENING (estilo Navigate) ===================== */
@@ -6300,11 +6320,10 @@ async function classifyMissing(){
 /* Nivel del video / audio */
 const vlvPend={};
 function renderVidLv(){
-  const sel=$('vlv'),src=$('vlv-src');if(!sel||!cur)return;
+  const sel=$('vlv');if(!sel||!cur)return;$('vch').textContent=cur.ch||'';
   const v=S.vlv[cur.id];
-  sel.innerHTML='<option value="">'+(vlvPend[cur.id]?'…':'Nivel ?')+'</option>'+LEVELS.map(l=>'<option'+(v&&v.lv===l?' selected':'')+'>'+l+'</option>').join('')+'<option value="auto">↻ Re-estimar</option>';
+  sel.classList.toggle('hide',!(v&&v.lv));sel.innerHTML=LEVELS.map(l=>'<option value="'+l+'"'+(v&&v.lv===l?' selected':'')+'>Nivel '+l+'</option>').join('')+'<option value="auto">Calcular otra vez</option>';
   sel.value=v&&v.lv||'';lvColor(sel);
-  src.textContent=vlvPend[cur.id]?'estimando…':v?(v.src==='manual'?'manual':v.src==='ai'?'IA':'aprox.'):'';
 }
 function setVidLv(l){
   if(!cur)return;
@@ -6335,7 +6354,6 @@ async function vidLevelEnsure(id,haveSubs,force){
   delete vlvPend[id];
   if(cur&&cur.id===id)renderVidLv();
 }
-$('p-key').checked=!!S.clozeKey;
 
 /* ===================== 34. INICIO (dashboard) ===================== */
 const LVINFO={A1:['Principiante','Te presentas, entiendes frases muy básicas y palabras del día a día.'],A2:['Elemental','Hablas de tu rutina, compras y tu entorno con frases sencillas.'],B1:['Intermedio','Te defiendes viajando, das opiniones y sigues series con subtítulos.'],B2:['Intermedio alto','Sigues noticias, podcasts y debates con hablantes nativos.'],C1:['Avanzado','Entiendes charlas TED, textos largos y matices implícitos.'],C2:['Maestría','Lo entiendes prácticamente todo: humor, ironía y jerga.']};
@@ -10561,9 +10579,9 @@ function preApply(res,label){
 }
 const preOn=()=>subs.length&&subs.some(x=>x.a);
 function preUI(){
-  const b=$('prebtn');if(!b)return;b.classList.toggle('hide',!cur);
+  const b=$('prebtn');if(!b)return;b.classList.toggle('hide',!cur||cur.type==='yt');
   if(PRE.busy&&PRE.id===(cur&&cur.id)){b.textContent='⏳ '+(PRE.msg||'Sincronizando…');b.classList.remove('on');b.disabled=false;return}
-  b.textContent=preOn()?'🎯 Precisa ✓':'🎯 Sincronía precisa';b.classList.toggle('on',!!preOn());
+  b.textContent=preOn()?'Palabras a tiempo ✓':'Marcar cada palabra a tiempo';b.classList.toggle('on',!!preOn());
 }
 function evWords(ev){const out=[];(ev||[]).forEach(e=>{if(!e.segs)return;e.segs.forEach(g=>{const t=(e.tStartMs+(g.tOffsetMs||0))/1000;String(g.utf8||'').split(/\s+/).filter(Boolean).forEach((w,k)=>out.push({t:t+k*0.12,w}))})});return out}
 async function asrWords(id){
@@ -11694,7 +11712,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta23';
+const LIBCV='beta24';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
