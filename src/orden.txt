@@ -11,6 +11,7 @@ base/estilos-4-v34-v39.css
 base/tema-claro.css
 base/estilos-5-v38.css
 aprender/estilos-clase.css
+aprender/desde-cero.css
 base/diseno.css
 base/diseno-2.css
 seguimiento/estilos.css
@@ -114,6 +115,7 @@ aprender/temario.js
 base/idiomas-2.js
 base/biblioteca.js
 aprender/clase-y-meses.js
+aprender/desde-cero.js
 contenido/meses-en.js
 contenido/meses-pt.js
 contenido/meses-zh.js

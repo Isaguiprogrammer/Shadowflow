@@ -1,0 +1,21 @@
+/* Aprender · Desde cero */
+.cr{max-width:620px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.cr h2,.cr p{margin:0}
+.cr-list,.cr-ops{display:flex;flex-direction:column;gap:10px}
+.cr-it{display:flex;align-items:center;gap:14px;text-align:left;padding:14px;border-radius:16px;min-height:76px}
+.cr-it.next{border-color:var(--a)}
+.cr-n{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--b2);font-weight:800}
+.cr-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}.cr-tx small,.cr-w i,.cr-w span{color:var(--m)}
+.cr-go{flex:none;font-size:.8rem;font-weight:800;color:var(--t)}
+.cr-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.cr-top button{min-height:44px}
+.cr-words{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cr-w{display:flex;flex-direction:column;align-items:center;gap:3px;padding:14px 8px;border-radius:16px}.cr-w b{font-size:1.3rem}.cr-w i{font-size:.82rem}
+.cr-card{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:22px 16px;border-radius:18px;background:var(--p);border:1px solid var(--b)}
+.cr-big{font-size:1.6rem;font-weight:800}
+.cr-say{min-width:44px;min-height:44px;border-radius:50%}.cr-say.big{width:72px;height:72px;font-size:1.6rem}
+.cr-read{font-size:1.2rem;line-height:1.7}
+.cr-q{display:flex;flex-direction:column;gap:4px;font-size:1.15rem}
+.cr-ops button{min-height:52px;font-size:1.05rem;border-radius:14px}
+.cr-ops button.ok{border:2px solid #22a06b;background:rgba(34,160,107,.18)}
+.cr-ops button.no{border:2px solid #e5484d;background:rgba(229,72,77,.16)}
+.cr-sec{min-height:46px}
