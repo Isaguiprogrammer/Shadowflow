@@ -19,6 +19,7 @@ inicio/estilos.css
 bienvenida/estilos.css
 perfil/estilos-nivel.css
 errores/estilos.css
+avance/estilos.css
 listening/estilos.css
 video/estilos.css
 video/listas-cel.css
@@ -52,6 +53,8 @@ perfil/cel.css
 perfil/pc.css
 errores/cel.css
 errores/pc.css
+avance/cel.css
+avance/pc.css
 ajustes/cel.css
 ajustes/pc.css
 base/cuerpo.html
@@ -132,4 +135,5 @@ errores/errores.js
 listening/listening-en.js
 gramatica/limpieza.js
 aprender/desde-cero.js
+avance/avance.js
 base/fin.html

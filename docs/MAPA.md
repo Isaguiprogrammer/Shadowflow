@@ -12,14 +12,20 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/aprender/estilos-juegos-curso.css` · 217 líneas, 29 KB
 - `src/aprender/estilos.css` · 163 líneas, 22 KB
 - `src/aprender/estilos-clase.css` · 170 líneas, 21 KB
-- `src/aprender/desde-cero.css` · 26 líneas, 3 KB
+- `src/aprender/desde-cero.css` · 27 líneas, 3 KB
 - `src/aprender/cel.css` · 3 líneas, 1 KB
 - `src/aprender/pc.css` · 3 líneas, 1 KB
 - `src/aprender/curso.js` · 148 líneas, 75 KB · 38. APRENDER · CURSO A1–C2 (progresivo, estilo Cambridge)
-- `src/aprender/aprender.js` · 330 líneas, 49 KB · 41c. APRENDER v30: niveles, pizarra, progreso y Premium
+- `src/aprender/aprender.js` · 317 líneas, 47 KB · 41c. APRENDER v30: niveles, pizarra, progreso y Premium
 - `src/aprender/temario.js` · 141 líneas, 37 KB · ---------- temario completo por idioma: las clases que faltan se crean solas con IA al abr
 - `src/aprender/clase-y-meses.js` · 217 líneas, 34 KB · v44: niveles por meses (M1–M6), clase en blanco y examen final de cada mes
 - `src/aprender/desde-cero.js` · 163 líneas, 21 KB · APRENDER · DESDE CERO: lecciones para quien no sabe nada
+
+## avance
+- `src/avance/estilos.css` · 13 líneas, 2 KB
+- `src/avance/cel.css` · 8 líneas, 1 KB
+- `src/avance/pc.css` · 3 líneas, 1 KB
+- `src/avance/avance.js` · 89 líneas, 14 KB · MI AVANCE: botón «Guardar», Guardados y «Mi progreso» por habilidad ===================== 
 
 ## base
 - `src/base/cabeza.html` · 18 líneas, 2 KB
@@ -37,12 +43,12 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/cel.css` · 3 líneas, 1 KB
 - `src/base/pc.css` · 3 líneas, 1 KB
 - `src/base/cuerpo.html` · 29 líneas, 4 KB
-- `src/base/pantallas-vacias.html` · 9 líneas, 1 KB
+- `src/base/pantallas-vacias.html` · 10 líneas, 1 KB
 - `src/base/pie.html` · 10 líneas, 1 KB
 - `src/base/almacen.js` · 98 líneas, 11 KB · puntos de unión entre módulos: tareas para «Para hoy», aviso de actividad terminada y unió
 - `src/base/audio-palabras.js` · 100 líneas, 10 KB · Audio integrado: ~30.000 palabras + todo el curso, en audio/*.bin (se guarda en el disposi
 - `src/base/datos-niveles.js` · 13 líneas, 361 KB · 2b. NIVELES CEFR INTEGRADOS (instantáneo, sin IA)
-- `src/base/navegacion.js` · 56 líneas, 8 KB · 3. NAVEGACIÓN
+- `src/base/navegacion.js` · 57 líneas, 8 KB · 3. NAVEGACIÓN
 - `src/base/diccionario.js` · 88 líneas, 8 KB · 7. PRONUNCIACIÓN, TRADUCCIÓN, DICCIONARIO
 - `src/base/ia.js` · 79 líneas, 8 KB · 13. IA (JSON)
 - `src/base/gemini.js` · 59 líneas, 5 KB · v45.48: recordar la pestaña, seguir sonando en segundo plano

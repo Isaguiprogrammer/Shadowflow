@@ -1488,6 +1488,7 @@ body.lwbody{overflow:hidden}
 .cr-pic{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-size:2.2rem;line-height:1.15;flex:none}
 .cr-w .cr-pic{font-size:3rem}.cr-q{align-items:center;text-align:center}.cr-q .cr-pic{font-size:4.5rem}
 .cr-ops button{display:flex;align-items:center;justify-content:center;gap:12px}
+.cr-home.min{margin:28px 0 0;padding:12px 16px;border-width:1px;border-color:var(--bd,#8884)}.cr-home.min b{font-size:1rem}
 /* =====================================================================
    DISEÑO «SUBTÍTULO» — tinta, un solo amarillo y texto que se ilumina
    Amarillo sólido = la acción principal de la pantalla. Nada más.
@@ -2130,6 +2131,19 @@ main details.er-g:not(.xm-v){max-width:900px;padding:0 14px}.er-g>summary{displa
 @media(max-width:420px){.er-q .ue-in{flex-direction:column}.er-q .ue-in button{min-height:48px}}
 /* fin css:errores */
 
+.kp{flex:none;white-space:nowrap;min-height:44px;padding:0 12px;font-weight:700}.kp.on{border-color:var(--a)}.kp i{font-style:normal}
+#w-analysis>.kp,#l-qs>.kp{margin:0 0 12px}
+#mio{max-width:720px;margin:0 auto}
+#mio h2{margin:0 0 12px}#mio .mio-t{flex-wrap:nowrap;width:100%;margin:0 0 16px}#mio .mio-t button{flex:1;min-height:44px}
+.mio-v,.mio-c{border:1px solid var(--bd,#8884);border-radius:16px;padding:16px;margin:0 0 12px}
+.mio-v{border-width:2px}.mio-v.up{border-color:var(--g)}.mio-v.dn{border-color:var(--r)}.mio-v h3{font-size:1.35rem;margin:0 0 6px}.mio-v p,.mio-c p{margin:6px 0}
+.mio-v button{margin-top:8px}
+.mio-g{display:flex;align-items:flex-end;gap:6px;margin:0 0 12px}.mio-g>div{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px}.mio-g i{display:block;width:100%;max-width:34px;border-radius:4px 4px 0 0;background:var(--a)}.mio-g b{font-size:.8rem}.mio-g small{font-size:.65rem;color:var(--m)}
+.mio-lv{display:flex;align-items:baseline;gap:10px}.mio-lv b{font-size:1.8rem}.mio-lv span{color:var(--m)}
+.mio-r{display:grid;grid-template-columns:1fr auto 72px;gap:10px;align-items:baseline;padding:7px 0}.mio-r span{min-width:0}.mio-r em{font-style:normal;font-size:.8rem;color:var(--m);text-align:right}.mio-r em.up{color:var(--g)}.mio-r em.dn{color:var(--r)}
+.mio-b{display:grid;grid-template-columns:minmax(0,1.3fr) 1fr auto;gap:10px;align-items:center;padding:6px 0;font-size:.9rem}.mio-b i{height:8px;border-radius:6px;background:var(--p2);overflow:hidden}.mio-b u{display:block;height:100%;background:var(--a)}
+.mio-s>div{display:flex;gap:8px;margin:0 0 8px}.mio-s .mio-o{flex:1;min-width:0;text-align:left;display:block;padding:12px 14px}.mio-o b,.mio-o small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mio-o small{color:var(--m);font-weight:400}.mio-x{width:48px;flex:none}
+.mio-l{display:block;width:100%;text-align:left;min-height:48px;margin:8px 0}
 /* css:listening */
 #v-search.lsp>#lm:not(.hide){display:flex!important}
 #lm{position:fixed;inset:0;z-index:36;background:var(--bg);flex-direction:column;animation:fadeIn .16s}
@@ -2373,6 +2387,17 @@ body.cine .nvtop{display:none}
 /* Mis errores: solo PC. Lo que se escriba aquí no afecta al otro */
 @media(min-width:801px){
 }
+@media (max-width:800px){
+  #rm .rm-top .kp,#lm .rm-top .kp{order:1;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;width:62px;height:44px;min-height:44px;padding:0;line-height:1.1}
+  #rm .rm-top .kp i,#lm .rm-top .kp i{font-size:1.05rem}
+  #rm .rm-top .kp span,#lm .rm-top .kp span{font-size:.66rem}
+  #lm .rm-ti,#rm .rm-ti{flex:1 1 calc(100% - 130px)}
+  #lm .rm-x{order:2}
+  .cl-head{flex-wrap:wrap}.cl-head .kp{margin-left:auto}
+}
+@media (min-width:801px){
+  .cl-head .kp{align-self:center}
+}
 /* Ajustes: solo celular. Lo que se escriba aquí no afecta al otro */
 @media(max-width:800px){
 }
@@ -2391,7 +2416,7 @@ body.cine .nvtop{display:none}
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 31</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 32</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
@@ -2514,7 +2539,7 @@ body.cine .nvtop{display:none}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 31</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 32</span></div>
  </div>
 </section>
 
@@ -2675,6 +2700,7 @@ body.cine .nvtop{display:none}
 <section id="v-progress" class="hide"><div id="pnav" class="ue-list es-m"></div><div id="ptab-res"><div id="pf"></div><div id="acct"></div></div><div id="ptab-plan" class="hide"><div id="plan"></div></div><div id="ptab-st" class="hide"><div id="pwk"></div><div id="pg"></div></div></section>
 <section id="v-pt" class="hide"><div id="ptv"></div></section>
 <section id="v-speak" class="hide"><div id="spv"></div></section>
+<section id="v-mio" class="hide"><div id="mio"></div></section>
 <section id="v-use" class="hide"><div id="usev"></div></section>
 
 <section id="v-files" class="hide"><div class="vbar"></div><div id="files" class="hide"></div><div id="exl-files" class="hide"></div><button id="exs-files" class="hide"></button></section>
@@ -2955,18 +2981,18 @@ const NAV_EN=['speak','use','test'];
 const navMod=v=>({search:'study',files:'study',vhist:'study',listening:'study',favs:'study',pt:'test'})[v]||v,navGrp=v=>Object.keys(NAVG).find(g=>NAVG[g][navMod(v)])||v;
 const navL=g=>Object.keys(NAVG[g]).filter(m=>TL()==='en'||!NAV_EN.includes(m));
 /* cada grupo abre un menú con todas sus opciones; dentro de una opción solo queda «Volver» */
-const MNU={output:{writing:[['free','✍','Escribir libre','Tu propio tema, con corrección'],['path','🎯','Textos por nivel','Patrones, tareas y examen final'],['esq','💬','Conversaciones','Chatea con la IA en una situación real','en'],['saved','⭐','Guardados','Tus textos y sus notas']],
-  speak:[['esq','🎙','Mi ciclo','Los 4 pasos de tu ciclo'],['rst','⏱','Resistencia','Habla cada vez más tiempo sin parar'],['lib','💬','Conversación libre','Habla de lo que quieras'],['ret','🏆','Reto','Comprueba si puedes pasar de nivel'],['exa','🎓','Examen','Prepara tu examen del Británico'],['pro','📈','Progreso','Tu avance y tus conversaciones']]},
- input:{study:[['search','🔎','YouTube','Videos con subtítulos y traducción'],['path','🎯','Ruta de Listening','Audios y preguntas por nivel'],['listening','🎧','Audios locales','Sube un audio o crea uno con IA'],['favs','⭐','Videos guardados','Tus favoritos'],['vhist','🕘','Historial','Lo último que viste']],
-  reading:[['path','🎯','Ruta de lectura','10 textos por nivel y Level Check','','10 textos por nivel con preguntas'],['main','✨','Crear o traer un texto','Con IA o pegando el tuyo'],['saved','⭐','Guardados','Los textos que guardaste']]},
+const MNU={output:{writing:[['free','✍','Escribir libre','Tu propio tema, con corrección'],['path','🎯','Textos por nivel','Patrones, tareas y examen final'],['esq','💬','Conversaciones','Chatea con la IA en una situación real','en'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']],
+  speak:[['esq','🎙','Mi ciclo','Los 4 pasos de tu ciclo'],['rst','⏱','Resistencia','Habla cada vez más tiempo sin parar'],['lib','💬','Conversación libre','Habla de lo que quieras'],['ret','🏆','Reto','Comprueba si puedes pasar de nivel'],['exa','🎓','Examen','Prepara tu examen del Británico'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']]},
+ input:{study:[['search','🔎','YouTube','Videos con subtítulos y traducción'],['path','🎯','Ruta de Listening','Audios y preguntas por nivel'],['listening','🎧','Audios locales','Sube un audio o crea uno con IA'],['vhist','🕘','Historial','Lo último que viste'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']],
+  reading:[['path','🎯','Ruta de lectura','10 textos por nivel y Level Check','','10 textos por nivel con preguntas'],['main','✨','Crear o traer un texto','Con IA o pegando el tuyo'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']]},
  english:{use:[['use','✏','Práctica por temas','Cada tipo de pregunta de tu nivel'],['err','🔧','Mis errores','Practica con tus propias frases']],test:[['test','🧭','Test de nivel','Mide tus habilidades una por una']],
-  learn:[['cero','🌱','Desde cero','¿No sabes nada de inglés? Empieza aquí','en'],['home','📘','Clase de hoy','La clase que te toca ahora'],['lv','🎓','Clases por nivel','Todas las clases y sus exámenes'],['rev','🔁','Repaso','Lo que fallaste vuelve aquí'],['cal','📈','Progreso','Tu calendario y tus temas']],
+  learn:[['lv','🎓','Clases por nivel','Todas las clases y sus exámenes'],['rev','🔁','Repaso','Lo que fallaste vuelve aquí'],['cal','📈','Progreso','Tu calendario y tus temas']],
   vocab:[['cls','📒','Mis clases','Lo que ves con tu profesor','en'],['words','📚','Palabras','Las que guardaste'],['phrases','💬','Frases','Las que guardaste'],['review','🔁','Repasar','Las que toca repasar hoy'],['games','🎮','Juegos','Practica jugando'],['tutor','🤖','Tutor','Pregúntale a la IA']]}};
 const MN_T={output:'Output',input:'Input',english:'Use of English'},mnT=g=>g==='english'&&TL()!=='en'?'Aprender':MN_T[g];
-function mnGo(m,k){const en=window._mg;if(m==='writing'){S.wrv=k;if(k==='path')WT='';show('writing');wrView(k)}else if(m==='speak'){SP.v='home';SP.so=0;spS().tab=k;show('speak')}
+function mnGo(m,k){const en=window._mg;if((k==='saved'||k==='prog')&&MIO_SK[m])return mioOpen(MIO_SK[m],k);if(m==='writing'){if(k==='saved0')k='saved';S.wrv=k;if(k==='path')WT='';show('writing');wrView(k)}else if(m==='speak'){SP.v='home';SP.so=0;spS().tab=k;show('speak')}
   else if(m==='study'){if(k==='search'||k==='path'){S.lsview=k;show('search');lsView(k)}else show(k)}else if(m==='reading'){S.rdview=k;show('reading');if(k==='main')rdLector();else rdView(k)}
   else if(m==='use'){UE.back=0;UE.v=k==='err'?'err':'home';UE.r=null;if(k==='err'){ER.v='home';ER.r=null}show('use')}else if(m==='test')show('test');else if(m==='learn'){const g=lxS();g.tab=k;g.fold=null;LX=null;CR=null;show('learn')}else if(m==='vocab'){vtab=k;show('vocab');setVtab(k)}window._mg=en}
-function mnDraw(){const g=window._mg||'output',e=$('mnv'),en=TL()==='en',L=navL(g),card=(m,x)=>{const n=m==='vocab'?{words:Object.keys(S.vocab||{}).length,phrases:(S.phrases||[]).length}[x[0]]:m==='writing'&&x[0]==='saved'?(S.wrhist||[]).length:m==='reading'&&x[0]==='saved'?(S.rdsaved||[]).length:m==='study'&&x[0]==='favs'?(S.favs||[]).length:0;
+function mnDraw(){const g=window._mg||'output',e=$('mnv'),en=TL()==='en',L=navL(g),card=(m,x)=>{const n=x[0]==='saved'&&MIO_SK[m]?mioN(MIO_SK[m]):m==='vocab'?{words:Object.keys(S.vocab||{}).length,phrases:(S.phrases||[]).length}[x[0]]:0;
     return '<button class="ue-it" onclick="mnGo(\''+m+'\',\''+x[0]+'\')"><span class="ue-ic">'+x[1]+'</span><span class="ue-tx"><b>'+x[2]+'</b><small>'+(!en&&x[5]||x[3])+'</small></span>'+(n?'<span class="ue-p">'+n+'</span>':'')+'</button>'};
   const grp=(t,H)=>H?'<h3 class="ue-h">'+t+'</h3><div class="ue-list es-m">'+H+'</div>':'',cards=m=>(L.includes(m)?MNU[g][m]:[]).filter(x=>x[4]!=='en'||en).map(x=>card(m,x)).join('');
   e.innerHTML='<h2>'+mnT(g)+'</h2>'+(g==='english'?grp(en?'Práctica y test':'',cards('use')+cards('test'))+grp('Gramática',cards('learn'))+grp('Vocabulario',cards('vocab')):Object.keys(MNU[g]).map(m=>grp(NAVG[g][m][1],(m==='study'&&cur?'<button class="ue-it" onclick="show(\'study\')"><span class="ue-ic">▶</span><span class="ue-tx"><b>Volver al video</b><small>'+esc(cur.title||'')+'</small></span></button>':'')+cards(m))).join(''))}
@@ -2975,7 +3001,7 @@ function navSub(v){if(navMod(v)!=='speak')document.body.classList.remove('sprun'
 function show(v){sNorm();if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
   if(v==='study'&&!cur)v='search';
   const sec=v==='listening'?'reading':v==='test'?'pt':v,grp=v==='menu'?window._mg:navGrp(v),lis=navMod(v)==='study';
-  ['menu','home','search','study','reading','writing','learn','progress','favs','vocab','settings','files','vhist','pt','use','speak'].forEach(x=>$('v-'+x).classList.toggle('hide',x!==sec));
+  ['menu','home','search','study','reading','writing','learn','progress','favs','vocab','settings','files','vhist','pt','use','speak','mio'].forEach(x=>$('v-'+x).classList.toggle('hide',x!==sec));
   document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v===grp));navSub(v);
   if(lis)renderVbar(v);
   if(v==='files')renderFiles();
@@ -2986,6 +3012,7 @@ function show(v){sNorm();if(v==='files'){show('listening');try{exlSub('cur')}cat
   if(sec==='reading'){renderReading();exSub(v==='listening'?'listen':'read');if(v==='reading')rdView(S.rdview||'main')}
   if(v==='progress'){renderProfile();renderProgress();pTab(window._ptab||'res')}
   if(v==='home')renderHome();
+  if(v==='mio')mioDraw();
   if(v==='menu')mnDraw();
   if(v==='use')renderUse();
   if(v==='speak')renderSpeak();else if(typeof SP!=='undefined'&&SP.x)spQuit();
@@ -4216,7 +4243,7 @@ const weLv=b=>LVX[b]?b:'B1',weWhen=t=>clDate(t,{day:'numeric',month:'short',hour
 const fxList=F=>F.length?'<h3 class="ue-h">Tus correcciones ('+F.length+')</h3><div class="fx-l">'+F.map(f=>'<div><p><s>'+esc(f.s)+'</s> <span aria-hidden="true">→</span> <b>'+esc(f.b)+'</b></p>'+(f.w?'<small>'+esc(f.w)+'</small>':'')+'</div>').join('')+'</div>':'';
 /* ---- Conversaciones escritas: se guardan solas, con sus correcciones y la nota de cada papel ---- */
 const weH=()=>{const w=weS();if(!Array.isArray(w.h))w.h=[];return w.h.filter(x=>!x.del)},weK=T=>T.em.cy+T.em.id;
-function weKeep(T){if(!T||!T.L.some(m=>m.r==='u')&&!T.dr)return;const H=(weH(),weS().h),i=H.findIndex(x=>x.id===T.id),r={id:T.id,ts:T.ts,cy:T.em.cy,k:T.em.id,ro:T.em.ro,sup:T.em.sup,ti:T.ti,lv:T.lv,n:T.n,L:T.L,up:Date.now()};if(T.dr)r.dr=T.dr;if(T.res)r.res=T.res;if(i>=0)H[i]=r;else H.unshift(r);if(H.length>120)H.length=120;save()}
+function weKeep(T){if(!T||!T.L.some(m=>m.r==='u')&&!T.dr)return;const H=(weH(),weS().h),i=H.findIndex(x=>x.id===T.id),r={id:T.id,ts:T.ts,cy:T.em.cy,k:T.em.id,ro:T.em.ro,sup:T.em.sup,ti:T.ti,lv:T.lv,n:T.n,L:T.L,up:Date.now()};if(T.dr)r.dr=T.dr;if(T.res)r.res=T.res;if(i>=0)H[i]=r;else H.unshift(r);kTrim(H,120,'we:');save()}
 function weRo(cy,k){const o=Object.assign({},(weS().ro||{})[cy+k]);weH().forEach(h=>{if(h.cy===cy&&h.k===k&&!h.sup&&h.res)o[h.ro]=Math.max(o[h.ro]||0,h.res.n)});return o}
 const roPill=n=>n==null?'<span class="ue-p">Sin hacer</span>':'<span class="ue-p '+(n>=OK_N?'ok':'mid')+'">'+(n>=OK_N?'✓ ':'')+n+'/100</span>';
 const roHtml=(o,go,old)=>'<div class="ro-l">'+['A','B'].map(p=>'<div><b>Papel '+p+'</b>'+roPill(o[p])+'<button onclick="SP.pr=\''+p+'\';'+go+'">'+(o[p]==null?'Hacer el papel '+p:'Volver a intentarlo')+'</button></div>').join('')+'</div>'+(old&&o.A==null&&o.B==null?'<p class="msg">Tu mejor nota de antes: '+old+'/100. Desde ahora se guarda por papel.</p>':'');
@@ -4702,7 +4729,7 @@ function spKill(X){clearTimeout(X.mp);try{X.mr&&X.mr.state!=='inactive'&&X.mr.st
 function spQuit(){const X=SP.x;if(!X)return spGo('home');spKill(X);const r=spStore(X);SP.x=null;if(r)toast('Conversación guardada en «Mis conversaciones»');spGo('home')}
 function spStore(X){if(X.rs)rsClose(X);const tr=X.tr.map(t=>Object.assign({r:t.r,t:t.t.replace(/\s+/g,' ').trim()},t.fx?{fx:t.fx}:{})).filter(t=>t.t),U=tr.filter(t=>t.r==='u');if(!U.length)return null;const w=U.map(t=>clN(t.t)).join(' ').split(' ').filter(Boolean);
   const r={id:X.id,ts:X.t0,ty:X.ty,ic:X.ic,t:X.t,lv:X.lv,dur:Math.round((Date.now()-X.t0)/1000),tr,st:{w:w.length,u:new Set(w).size,n:U.length,wpm:X.sec>5?Math.round(w.length/(X.sec/60)):0,ok:X.words.filter(x=>x.ok).map(x=>x.w),no:X.words.filter(x=>!x.ok).map(x=>x.w)}};
-  if(X.ex)r.ex=Object.assign({},X.ex,{ks:X.ks,full:!!(X.ks&&X.ks.length===3&&X.pi===2&&X.fin),cut:X.an>=X.amax});if(X.em)r.em=X.em;if(X.pf)pfStore(X,r);if(X.em&&X.gl){r.em.tg=X.gl.tg;r.em.eff=Math.round(pfEff(X))}if(X.lg)r.lg=X.lg;if(X.rmax>=1)r.st.run=Math.round(X.rmax);if(X.rs)rsStore(X,r);if(X.gl&&!X.em){const q=X.ss?X.ss.T.en+'. '+X.ss.T.c[1]:X.q||X.t;r.gl={cy:X.gl.cy,band:X.gl.band,qid:'tema',q,tg:X.gl.tg,eff:Math.round(pfEff(X)),est:X.mode!=='live',cut:X.an>=X.amax}}const s=spS();if(X.ss){const Z=X.ss,ob=tkGoals(X),k=Z.lv+Z.ti,p=(s.tp=s.tp||{})[k]||{};r.tk={lv:Z.lv,i:Z.ti,m:Z.m,ro:Z.role||0,ob,done:ob.every(o=>o[1])};s.tp[k]={n:(p.n||0)+1,ok:p.ok||(r.tk.done?Date.now():0),ts:Date.now()}}if(!s.h.some(h=>h.id===r.id))s.h.unshift(r);if(s.h.length>200)s.h.length=200;if(X.mr&&X.an>8000&&IDB.ok)X.mk=X.id;else if(X.an>16000&&IDB.ok)try{idbPut('blob','sp:'+X.id,spWav(X.aud)).then(spTrim).catch(()=>{})}catch(e){}save();return r}
+  if(X.ex)r.ex=Object.assign({},X.ex,{ks:X.ks,full:!!(X.ks&&X.ks.length===3&&X.pi===2&&X.fin),cut:X.an>=X.amax});if(X.em)r.em=X.em;if(X.pf)pfStore(X,r);if(X.em&&X.gl){r.em.tg=X.gl.tg;r.em.eff=Math.round(pfEff(X))}if(X.lg)r.lg=X.lg;if(X.rmax>=1)r.st.run=Math.round(X.rmax);if(X.rs)rsStore(X,r);if(X.gl&&!X.em){const q=X.ss?X.ss.T.en+'. '+X.ss.T.c[1]:X.q||X.t;r.gl={cy:X.gl.cy,band:X.gl.band,qid:'tema',q,tg:X.gl.tg,eff:Math.round(pfEff(X)),est:X.mode!=='live',cut:X.an>=X.amax}}const s=spS();if(X.ss){const Z=X.ss,ob=tkGoals(X),k=Z.lv+Z.ti,p=(s.tp=s.tp||{})[k]||{};r.tk={lv:Z.lv,i:Z.ti,m:Z.m,ro:Z.role||0,ob,done:ob.every(o=>o[1])};s.tp[k]={n:(p.n||0)+1,ok:p.ok||(r.tk.done?Date.now():0),ts:Date.now()}}if(!s.h.some(h=>h.id===r.id))s.h.unshift(r);kTrim(s.h,200,'sp:');if(X.mr&&X.an>8000&&IDB.ok)X.mk=X.id;else if(X.an>16000&&IDB.ok)try{idbPut('blob','sp:'+X.id,spWav(X.aud)).then(spTrim).catch(()=>{})}catch(e){}save();return r}
 function spTrim(){if(window.MediaRecorder)return;spS().h.slice(12).forEach(h=>{try{idbDel&&idbDel('blob','sp:'+h.id)}catch(e){}})}
 function spWav(L){const n=L.reduce((a,x)=>a+x.length,0),b=new ArrayBuffer(44+n*2),v=new DataView(b),s=(o,t)=>{for(let i=0;i<t.length;i++)v.setUint8(o+i,t.charCodeAt(i))};s(0,'RIFF');v.setUint32(4,36+n*2,true);s(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,16000,true);v.setUint32(28,32000,true);v.setUint16(32,2,true);v.setUint16(34,16,true);s(36,'data');v.setUint32(40,n*2,true);const a=new Int16Array(b,44);let k=0;L.forEach(x=>{a.set(x,k);k+=x.length});return new Blob([b],{type:'audio/wav'})}
 function spFinish(){const X=SP.x;if(!X)return;if(X.act)X.sec+=(X.lv0-X.us)/1000;spKill(X);const r=spStore(X);SP.x=null;if(!r){toast('No alcanzaste a hablar');return spGo('home')}SP.sid=r.id;const wav=X.an>16000?spWav(X.aud):null;spGo('res');spEval(r.id,wav);bumpStats(Math.min(100,40+r.st.n*5))}
@@ -5357,7 +5384,7 @@ function wrSaveAnalysis(A,text,lv){
   {
     S.wr.analysis=A;S.wr.checked=text;S.wr.view=true;
     S.hist.wr.push({d:Date.now(),level:lv,type:S.wr.type,total:A.total});S.hist.wr=S.hist.wr.slice(-30);
-    S.wrhist.unshift({id:'w'+Date.now(),d:Date.now(),level:lv,type:S.wr.type,task:S.wr.task||'',words:S.wr.words.slice(),text,analysis:A});S.wrhist=S.wrhist.slice(0,60);{const hn=$('w-hn');if(hn)hn.textContent=S.wrhist.length}
+    S.wrhist.unshift({id:'w'+Date.now(),d:Date.now(),level:lv,type:S.wr.type,task:S.wr.task||'',words:S.wr.words.slice(),text,analysis:A});kTrim(S.wrhist,60,'wr:');{const hn=$('w-hn');if(hn)hn.textContent=S.wrhist.length}
     save();bumpStats(Math.round(A.total/20*100));renderWrAnalysis();try{wpAfter(A)}catch(e){}
   }
 }
@@ -10353,8 +10380,7 @@ function renderLearn(){
   if(LX)return lxRender();
   const el=$('learn');
   if(g.tab==='lv'&&g.fold&&g.sub==='voc'&&g.fold!=='Habla'){S.course.lv=g.fold;return renderCourse()}
-  if(g.tab==='home')el.innerHTML=lxHome2();
-  else if(g.tab==='lv')el.innerHTML=g.fold?(g.sub==='exam'&&g.fold!=='Habla'?lxFoldExam(g.fold):lxFoldCls(g.fold)):lxFolders();
+  if(g.tab==='lv')el.innerHTML=g.fold?(g.sub==='exam'&&g.fold!=='Habla'?lxFoldExam(g.fold):lxFoldCls(g.fold)):lxFolders();
   else if(g.tab==='rev')el.innerHTML=lxRevHome();
   else if(g.tab==='cal')el.innerHTML=lxCal();
 }
@@ -10376,18 +10402,6 @@ function lxFoldCls(l){
   h+='</div>';
   if(l!=='Habla')h+='<button class="lf-exam" onclick="lxSub(\'exam\')"><span class="hm-ti" style="--c:#fbbf24">'+ic('spark',20)+'</span><div class="grow"><b>Examen final '+l+'</b><small>≈40 preguntas · '+EX_MIN+' minutos · tipo Cambridge</small></div>'+ic('back',18).replace('class="ic"','class="ic flip"')+'</button>';
   return h}
-/* ---------- Hoy ---------- */
-function lxHome2(){
-  const nx=lxNext(),np=lxP(nx.id),due=lxDue(),g=lxS(),today=new Date();
-  const dstr=today.toLocaleDateString('es',{weekday:'long',day:'numeric',month:'long'});
-  const days=[];for(let i=-3;i<=3;i++){const t=Date.now()+i*864e5,k=dayKey(t),dd=S.daily[k];days.push({d:new Date(t),k,on:!!(dd&&((dd.sec||0)>=60||(dd.xp||0)>0)),i})}
-  const todayLog=(g.log||[]).filter(x=>x.d===dayKey());
-  let h='<div class="lh-date"><span>'+ic('spark',16)+' Hoy</span><b>'+dstr.charAt(0).toUpperCase()+dstr.slice(1)+'</b></div>';
-  h+='<div class="lh-week">'+days.map(x=>'<div class="'+(x.i===0?'t ':'')+(x.on?'on ':'')+(x.i>0?'fut':'')+'"><small>'+['D','L','M','X','J','V','S'][x.d.getDay()]+'</small><b>'+x.d.getDate()+'</b><i></i></div>').join('')+'</div>';
-  h+='<div class="lx-hero lh-next"><div class="lx-hi">'+nx.ic+'</div><div class="grow"><div class="hm-k">Tu clase de hoy · '+nx.lv+' · Clase '+lxCls(nx)+'</div><h2>'+esc(nx.t)+'</h2><div class="lx-f">'+esc(nx.f)+'</div><div class="msg">'+esc(nx.why)+'</div></div><button class="og-cta hm-go" onclick="lxOpen(\''+nx.id+'\')">'+ic('play',18)+' '+(np.seen?'Continuar':'Empezar')+'</button></div>';
-  h+='<div class="lx-how"><div><b>🧑‍🏫 Clase en pizarra</b><span>La regla paso a paso, ejemplos con audio y retos rápidos con tiempo.</span></div><div><b>✍ Practica</b><span>6 tipos de ejercicio. Lo que fallas se repite hasta que lo dominas.</span></div><div><b>🏁 Prueba</b><span>Sin pistas, como en el examen. Consigue ★★★.</span></div><div><b>🔁 Repasa</b><span>Tus errores vuelven a los 1, 3, 7 y 16 días.</span></div></div>';
-  return h}
-
 /* ---------- Progreso: calendario y estadísticas ---------- */
 function lxAct(k){const d=S.daily[k];return !!(d&&((d.sec||0)>=60||(d.xp||0)>0))}
 function lxCal(){
@@ -10497,7 +10511,7 @@ document.addEventListener('keydown',e=>{if(!LX||LX.kind!=='lesson'||LX.step!=='l
 
 /* ===================== APRENDER 2.0: gramática, habla nativa, exámenes y repaso ===================== */
 const LX_LV=['A1','A2','B1','B2','C1','C2'],LX_IV=[1,3,7,16,35];
-function lxS(){S.gram=S.gram||{};const g=S.gram;g.p=g.p||{};g.rev=g.rev||{};g.ex=g.ex||[];g.tab=g.tab||'home';return g}
+function lxS(){S.gram=S.gram||{};const g=S.gram;g.p=g.p||{};g.rev=g.rev||{};g.ex=g.ex||[];if(!g.tab||g.tab==='home')g.tab='lv';return g}
 const lxT=id=>GRAM.find(t=>t.id===id);
 const lxP=id=>{const g=lxS();return g.p[id]||(g.p[id]={seen:0,prac:0,test:0,stars:0})};
 const lxNorm=s=>String(s||'').toLowerCase().replace(/[’‘]/g,"'").replace(/[.!?,;:。！？、]+$/,'').replace(/\s+/g,' ').trim();
@@ -11849,7 +11863,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta31';
+const LIBCV='beta32';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -14954,7 +14968,7 @@ function weAfter(){const a=$('w-analysis'),A=S.wr.analysis;if(!a||!A||TL()!=='en
 
 /* ===================== RETROCEDER: un solo comportamiento en toda la app (botón, y atrás del celular) ===================== */
 const nvUp=()=>NV.v!=='menu'&&NAVG[navGrp(NV.v)]?{v:'menu',s:navGrp(NV.v)}:{v:'home',s:''};
-const NV={v:'home',st:[],d:0,cur:null},NV_N={home:'Inicio',search:'YouTube',favs:'Videos guardados',listening:'Audios locales',vhist:'Historial',files:'Archivos',study:'Video',reading:'Reading',writing:'Writing',learn:'Gramática',vocab:'Vocabulario',test:'Test de nivel',progress:'Perfil',settings:'Ajustes',use:'Práctica',speak:'Speaking'};
+const NV={v:'home',st:[],d:0,cur:null},NV_N={home:'Inicio',search:'YouTube',favs:'Videos guardados',listening:'Audios locales',vhist:'Historial',files:'Archivos',mio:'Mi avance',study:'Video',reading:'Reading',writing:'Writing',learn:'Gramática',vocab:'Vocabulario',test:'Test de nivel',progress:'Perfil',settings:'Ajustes',use:'Práctica',speak:'Speaking'};
 const NV_S={reading:{main:'Lector',path:'Ruta de lectura',saved:'Guardados',books:'Libros'},writing:{free:'Writing libre',path:'Textos por nivel',esq:'Conversaciones',task:'Tarea',saved:'Guardados'},search:{search:'YouTube',path:'Ruta de Listening'},progress:{res:'Perfil',plan:'Plan',st:'Estadísticas'},vocab:{cls:'Mis clases',words:'Palabras',phrases:'Frases',review:'Repasar',today:'Hoy',games:'Juegos',tutor:'Tutor'}};
 function nvPlace(){const v=NV.v;let s='';try{s=v==='menu'?window._mg||'output':v==='reading'?S.rdview||'main':v==='writing'?S.wrv||'free':v==='search'?S.lsview||'search':v==='progress'?window._ptab||'res':v==='vocab'?vtab||'':v==='speak'&&SP.v==='home'?spS().tab||'esq':v==='speak'?(NV.cur&&NV.cur.v==='speak'?NV.cur.s:'esq'):''}catch(e){}return {v,s}}
 const nvEq=(a,b)=>!!a&&!!b&&a.v===b.v&&a.s===b.s;
@@ -15252,12 +15266,12 @@ HOY_SRC.push(()=>{const r=TL()==='en'&&spdLast();return r?{k:'sg-voz',sk:'speaki
 
 /* ---- Perfil → Estadísticas ---- */
 /* últimas notas de una habilidad, en %: lo registrado al terminar y, antes de eso, lo que ya estaba guardado */
-function sgNotes(sk){const N=(Array.isArray(S.nts)?S.nts:[]).filter(x=>x.sk===sk),d0=N.length?N[0].d:Infinity,rd=l=>S.hist.rd.filter(x=>(x.kind==='listening')===l).map(x=>({d:x.d,p:x.ok/(x.n||5)*100}));let O=[];
+function sgNotes(sk,full){const N=(Array.isArray(S.nts)?S.nts:[]).filter(x=>x.sk===sk),d0=N.length?N[0].d:Infinity,rd=l=>S.hist.rd.filter(x=>(x.kind==='listening')===l).map(x=>({d:x.d,p:x.ok/(x.n||5)*100}));let O=[];
   if(sk==='writing')O=S.hist.wr.map(x=>({d:x.d,p:x.total*5})).concat(weH().filter(h=>h.res).map(h=>({d:h.up||h.ts,p:h.res.n})));
   if(sk==='reading')O=rd(false);if(sk==='listening')O=rd(true).concat(Object.values(S.lsp||{}).flatMap(L=>Object.values(L||{}).map(x=>({d:x.d,p:x.last}))));
   if(sk==='speaking')O=spH().filter(r=>!r.sfd).map(r=>{let n=null;try{n=sgSpN(r)}catch(e){}return n&&{d:r.ts,p:n.p}}).filter(Boolean);
   if(sk==='grammar')O=(lxS().ex||[]).map(x=>({d:x.d,p:x.score}));if(sk==='vocab')O=(S.ghist||[]).map(x=>({d:x.ts,p:x.pct}));
-  return O.filter(x=>x.d&&x.d<d0-5000&&x.p!=null&&!isNaN(x.p)).sort((a,b)=>a.d-b.d).concat(N).slice(-6).map(x=>Math.round(x.p))}
+  const A=O.filter(x=>x.d&&x.d<d0-5000&&x.p!=null&&!isNaN(x.p)).sort((a,b)=>a.d-b.d).concat(N);return full?A:A.slice(-6).map(x=>Math.round(x.p))}
 function sgTime(n){const o={sec:0};SG_SK.forEach(k=>o[k]=0);for(let i=0;i<n;i++){const d=S.daily[dayKey(Date.now()-i*864e5)]||{};o.sec+=d.sec||0;SG_SK.forEach(k=>o[k]+=((d.sk||{})[k]||0))}return o}
 function sgActs(by){const o={};Object.keys(by).forEach(k=>{const s=SG_BY[k];if(s)o[s]=(o[s]||0)+by[k]});return o}
 const sgMin=s=>s>0&&s<60?'<1 min':Math.round(s/60)+' min';
@@ -16179,14 +16193,103 @@ function ceroLesson(){const L=CERO[CR.i],st=CR.step,names={ver:'Escucha',rep:'Re
      (pass?(last?'<button class="og-cta" onclick="ceroExit()">Ver mis lecciones</button>':'<button class="og-cta" onclick="ceroOpen('+(CR.i+1)+')">Siguiente lección →</button>')+'<button class="cr-sec" onclick="ceroKeep()">Guardar las palabras en Vocabulario</button>':'<button class="og-cta" onclick="ceroGo(\'ver\')">Escuchar otra vez</button><button class="cr-sec" onclick="ceroGo(\'pru\')">Repetir la prueba</button>')}
   return h+'</div>'}
 function ceroRender(){const el=$('learn');if(el)el.innerHTML=CR?ceroLesson():ceroList()}
-{const _rl=renderLearn;renderLearn=function(){const g=lxS();if(g.tab==='cero'&&!window._tlx&&!LX){const nav=$('lnav');if(nav){nav.innerHTML='';nav.classList.add('hide')}return ceroRender()}{const nav=$('lnav');if(nav&&!LX)nav.classList.remove('hide')}return _rl.apply(this,arguments)}}
+{const _rl=renderLearn;renderLearn=function(){const g=lxS();if(g.tab==='cero'&&!window._tlx&&!LX){const nav=$('lnav');if(nav){nav.innerHTML='';nav.classList.add('hide')}ceroRender();document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v==='home'));return}{const nav=$('lnav');if(nav&&!LX)nav.classList.remove('hide')}return _rl.apply(this,arguments)}}
 /* progreso de Desde cero al unir nube y dispositivo: gana lo más avanzado */
 SF_MERGE.push((m,nube,local)=>{const a=(nube||{}).cero||{},b=(local||{}).cero||{};if(!(nube||{}).cero&&!(local||{}).cero)return;const o={};Object.keys(Object.assign({},a,b)).forEach(k=>{const x=a[k]||{},y=b[k]||{};o[k]={ok:!!(x.ok||y.ok),best:Math.max(x.best||0,y.best||0),ts:Math.max(x.ts||0,y.ts||0)}});m.cero=o});
-/* botón en Inicio para quien empieza de cero (nivel A1, en inglés, con lecciones pendientes) */
-function ceroHome(){const el=$('home');if(!el)return;const old=$('cr-home');if(old)old.remove();if(TL()!=='en'||S.level!=='A1')return;
-  const done=CERO.filter(L=>ceroP(L.id).ok).length;if(done===CERO.length)return;
-  el.insertAdjacentHTML('afterbegin','<button id="cr-home" class="cr-home" onclick="mnGo(\'learn\',\'cero\')"><span class="cr-tx"><b>'+(done?'Sigue desde cero':'Empieza desde cero')+'</b><small>'+(done?'Llevas '+done+' de '+CERO.length+' lecciones':'¿No sabes nada de inglés? Empieza aquí')+'</small></span><span class="cr-ar">→</span></button>')}
+/* Desde cero vive en Inicio: arriba y grande en A1; en los demás niveles, una línea al final */
+function ceroHome(){const el=$('home');if(!el)return;const old=$('cr-home');if(old)old.remove();if(TL()!=='en')return;
+  const a1=S.level==='A1',done=CERO.filter(L=>ceroP(L.id).ok).length,t=done===CERO.length?'Repasar desde cero':done?'Sigue desde cero':'Empieza desde cero';
+  el.insertAdjacentHTML(a1?'afterbegin':'beforeend','<button id="cr-home" class="cr-home'+(a1?'':' min')+'" onclick="mnGo(\'learn\',\'cero\')"><span class="cr-tx"><b>'+t+'</b><small>'+(done?'Llevas '+done+' de '+CERO.length+' lecciones':'¿No sabes nada de inglés? Lecciones con dibujos')+'</small></span><span class="cr-ar">→</span></button>')}
 {const _rh=renderHome;renderHome=function(){const r=_rh.apply(this,arguments);ceroHome();return r}}
+/* ===================== MI AVANCE: botón «Guardar», Guardados y «Mi progreso» por habilidad =====================
+   S.kept = {clave:{sk,t,s,ts,del,x}}  clave = tipo:id (rm texto, lm audio, sp/we conversación, wr texto, pa patrón, au audio propio) */
+const MIO={sk:'reading',tab:'prog'},MIO_SK={writing:'writing',speak:'speaking',study:'listening',reading:'reading'},MIO_M={writing:['output','Writing'],speaking:['output','Speaking'],listening:['input','Listening'],reading:['input','Reading']},KM={};
+function kS(){const s=S.kept&&typeof S.kept==='object'&&!Array.isArray(S.kept)?S.kept:(S.kept={});return s}
+const kHas=k=>!!(kS()[k]&&!kS()[k].del),kList=sk=>Object.entries(kS()).filter(([k,v])=>v&&!v.del&&v.sk===sk).sort((a,b)=>b[1].ts-a[1].ts);
+/* al recortar listas largas se quita lo más viejo que no esté guardado */
+function kTrim(L,max,pre){for(let i=L.length-1;i>=0&&L.length>max;i--)if(!kHas(pre+L[i].id))L.splice(i,1)}
+SF_MERGE.push((m,nube,local)=>{const a=(nube||{}).kept,b=(local||{}).kept;if(!a&&!b)return;const o=Object.assign({},a);Object.entries(b||{}).forEach(([k,v])=>{if(!o[k]||(v.ts||0)>=(o[k].ts||0))o[k]=v});m.kept=o});
+function kBtn(k,meta){KM[k]=meta;const on=kHas(k);return '<button type="button" class="kp'+(on?' on':'')+'" data-k="'+esc(k)+'" aria-pressed="'+on+'" onclick="event.stopPropagation();kTog(this.dataset.k)">'+kLbl(on)+'</button>'}
+const kLbl=on=>'<i aria-hidden="true">'+(on?'★':'☆')+'</i> <span>'+(on?'Guardado':'Guardar')+'</span>';
+function kTog(k){const s=kS(),on=!kHas(k);if(on){const m=KM[k]&&KM[k]();if(!m)return;s[k]=Object.assign(m,{ts:Date.now()})}else s[k]=Object.assign({},s[k],{del:1,ts:Date.now(),x:null});save();
+  document.querySelectorAll('.kp').forEach(b=>{if(b.dataset.k!==k)return;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);b.innerHTML=kLbl(on)});
+  toast(on?'Guardado. Lo encuentras en '+MIO_M[s[k].sk][1]+' → Guardados':'Quitado de Guardados')}
+
+/* ---- dónde sale el botón ---- */
+const kPut=(el,k,meta,where)=>{if(!el||el.querySelector('.kp'))return;el.insertAdjacentHTML(where||'beforeend',kBtn(k,meta))};
+{const _f=rmDraw;rmDraw=function(){const r=_f.apply(this,arguments),t=rmGet(RM.id),b=document.querySelector('#rm .rm-x');if(t&&b){KM['rm:'+t.id]=()=>({sk:'reading',t:t.title,s:t.lv+' · '+(t.ai?'Creado con IA':'Ruta de lectura'),x:t.ai?t:null});b.insertAdjacentHTML('beforebegin',kBtn('rm:'+t.id,KM['rm:'+t.id]))}return r}}
+/* un texto de IA guardado sigue abriéndose aunque ya no esté entre los 12 últimos */
+{const _f=rmGet;rmGet=function(id){return _f.apply(this,arguments)||((kS()['rm:'+id]||{}).x||null)}}
+{const _f=lmDraw;lmDraw=function(){const r=_f.apply(this,arguments),t=lmT(),b=document.querySelector('#lm .rm-x');if(t&&b){const m=()=>({sk:'listening',t:t.title,s:t.lv+' · Ruta de Listening'});KM['lm:'+t.id]=m;b.insertAdjacentHTML('beforebegin',kBtn('lm:'+t.id,m))}return r}}
+{const _f=renderExQs;renderExQs=function(){const r=_f.apply(this,arguments),n=S.ex&&S.ex.name,e=$('l-qs');if(n&&e&&(S.ex.qs||[]).length){const lv=S.ex.level||S.level,ai=!!S.ex.ai,m=()=>{try{exSave(true)}catch(x){}return{sk:'listening',t:String((S.ex.ai&&S.ex.ai.topic)||n),s:lv+' · '+(ai?'Audio creado con IA':'Tu audio')}};kPut(e,'au:'+n,m,'afterbegin')}return r}}
+{const _f=spRes;spRes=function(){const r=_f.apply(this,arguments),x=spS().h.find(h=>h.id===SP.sid);if(x)kPut(document.querySelector('#spv .cl-head'),'sp:'+x.id,()=>({sk:'speaking',t:x.t,s:(x.lv||'')+' · '+clDate(x.ts,{day:'numeric',month:'short'})}));return r}}
+{const _f=esText;esText=function(){const r=_f.apply(this,arguments),T=SP.tx;if(T&&WE.v==='etx')kPut(document.querySelector('#w-esq .cl-head'),'we:'+T.id,()=>{if(!T.L.some(m=>m.r==='u')){toast('Escribe tu primer mensaje y luego guárdala');return null}weKeep(T);return{sk:'writing',t:T.ti,s:T.lv+' · Conversación escrita'}});return r}}
+{const _f=paView;paView=function(){const r=_f.apply(this,arguments),p=PA.id&&paP(),lv=paLv();if(p)kPut(document.querySelector('#w-path .cl-head'),'pa:'+lv+':'+p.id,()=>({sk:'writing',t:p.t,s:lv+' · Textos por nivel'}));return r}}
+{const _f=renderWrAnalysis;renderWrAnalysis=function(){const r=_f.apply(this,arguments),w=(S.wrhist||[]).find(x=>x.text===S.wr.checked),e=$('w-analysis');if(w&&e)kPut(e,'wr:'+w.id,()=>({sk:'writing',t:(w.task||w.text).replace(/\s+/g,' ').slice(0,60),s:w.level+' · Texto corregido · '+(w.analysis?w.analysis.total+'/20':'')}),'afterbegin');return r}}
+
+/* ---- abrir un guardado ---- */
+async function kOpen(k){const i=k.indexOf(':'),ty=k.slice(0,i),id=k.slice(i+1),no=()=>toast('No se pudo abrir. Revisa tu conexión');
+  try{if(ty==='rm'){mnGo('reading','path');await rmOpen(id,'p')}
+  else if(ty==='lm'){mnGo('study','path');await lmLoad();lmOpen(id)}
+  else if(ty==='sp'){if(!spS().h.some(h=>h.id===id&&!h.del))return toast('Esa conversación se eliminó');await spLoad();SP.sid=id;SP.v='res';show('speak')}
+  else if(ty==='we'){await spLoad();mnGo('writing','esq');weOpen(id)}
+  else if(ty==='pa'){const [lv,p]=id.split(':');await spLoad();S.wpLv=lv;mnGo('writing','path');wtGo('pat');await new Promise(r=>setTimeout(r,200));paGo(p)}
+  else if(ty==='wr'){const w=S.wrhist.find(x=>x.id===id);if(!w)return toast('Ese texto se borró');mnGo('writing','free');S.wr.text=w.text;S.wr.checked=w.analysis?w.text:'';S.wr.analysis=w.analysis||null;S.wr.view=!!w.analysis;S.wr.type=w.type;S.wr.task=w.task||'';S.wr.words=w.words||[];S.wr.path=null;save();renderWr()}
+  else if(ty==='au'){const sv=S.exsaved[id];if(!sv)return toast('Ese audio se borró');mnGo('study','listening');exRestore(sv);show('listening')}}catch(e){console.warn(e);no()}}
+
+/* ---- «Mi progreso»: solo cuentas sobre lo que de verdad hiciste ---- */
+const mioAvg=a=>a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length):null;
+const mioNotes=sk=>sgNotes(sk,true).map(x=>({d:x.d,p:Math.round(x.p),t:x.t||'',ok:x.ok}));
+/* compara las últimas con las anteriores: hacen falta 4 notas */
+function mioTrend(N){const k=Math.min(5,Math.floor(N.length/2));if(k<2)return{need:4-N.length};const b=mioAvg(N.slice(-k).map(x=>x.p)),a=mioAvg(N.slice(-2*k,-k).map(x=>x.p));return{k,a,b,d:b-a,st:b-a>=5?'up':a-b>=5?'dn':'eq'}}
+const mioSec=(sk,from,to)=>{let s=0;for(let i=from;i<to;i++)s+=(((S.daily[dayKey(Date.now()-i*864e5)]||{}).sk||{})[sk]||0);return Math.round(s/60)};
+/* antes → ahora de cualquier medida: primeras 3 contra últimas 3 */
+function mioBA(L){const V=L.filter(v=>v!=null&&!isNaN(v));if(V.length<2)return null;const k=Math.min(3,Math.floor(V.length/2));return[mioAvg(V.slice(0,k)),mioAvg(V.slice(-k))]}
+function mioRow(lab,ba,u,less){if(!ba)return'';const[a,b]=ba,good=less?b<a:b>a;return '<div class="mio-r"><span>'+lab+'</span><b>'+a+(u||'')+' → '+b+(u||'')+'</b><em class="'+(a===b?'':good?'up':'dn')+'">'+(a===b?'igual':good?'mejor':'peor')+'</em></div>'}
+/* aciertos por tipo de pregunta y la trampa en la que más caes (lectura y listening) */
+function mioQ(sk){const rd=sk==='reading',A=(rd?rmS():lmS()).at,get=rd?rmGet:lmGet,NM=rd?RM_SK:LM_SK,TY={};
+  Object.keys(A).forEach(k=>{const at=A[k],t=at&&at.s===3&&get(k.split('|')[0]);if(!t)return;t.q.forEach(q=>{const o=q.o.find(o=>o.id===at.a[q.id]),z=TY[q.skill]=TY[q.skill]||[0,0];z[1]++;if(o&&o.ok)z[0]++})});
+  const L=Object.entries(TY).filter(([k,z])=>z[1]>=3&&NM[k]).map(([k,z])=>({k,n:NM[k][0],tip:NM[k][1],ok:z[0],all:z[1],p:Math.round(100*z[0]/z[1])})).sort((a,b)=>a.p-b.p);
+  const tr=Object.entries((rd?rmS():lmS()).tr).sort((a,b)=>b[1]-a[1])[0],TP=rd?RM_TP:LM_TP;let h='';
+  if(L.length){h+='<h3 class="ue-h">Tus aciertos por tipo de pregunta</h3><div class="mio-c">'+L.map(x=>'<div class="mio-b"><span>'+esc(x.n)+'</span><i><u style="width:'+x.p+'%"></u></i><b>'+x.ok+' de '+x.all+'</b></div>').join('')+(L[0].p<80?'<p><b>Practica esto: '+esc(L[0].n)+'.</b> '+esc(L[0].tip)+'</p>':'')+'</div>'}
+  if(tr&&TP[tr[0]]&&tr[1]>1)h+='<p class="mio-c">La trampa en la que más caes: <b>'+esc(TP[tr[0]][0])+'</b> ('+tr[1]+' veces).</p>';
+  return h}
+function mioWr(){const W=(S.wrhist||[]).filter(w=>w.text).slice().sort((a,b)=>a.d-b.d),wc=w=>(String(w.text).match(/\S+/g)||[]).length,IA=W.filter(w=>w.analysis&&!w.analysis.local&&wc(w)>=15);
+  let h=mioRow('Palabras por texto',mioBA(W.map(wc)))+mioRow('Errores por cada 100 palabras',mioBA(IA.map(w=>100*(w.analysis.errors||[]).length/wc(w))),'',1);
+  h=h?'<h3 class="ue-h">Antes y ahora en tus textos</h3><div class="mio-c">'+h+'</div>':'';
+  return h+mioRep(IA.slice(-10).flatMap(w=>(w.analysis.errors||[]).map(e=>[e.text,e.fix])))}
+function mioSp(){const H=spH().filter(r=>r.st&&!r.few).sort((a,b)=>a.ts-b.ts);
+  let h=mioRow('Palabras por minuto',mioBA(H.map(r=>r.st.wpm||null)))+mioRow('Palabras por respuesta',mioBA(H.map(r=>r.st.n?r.st.w/r.st.n:null)))+mioRow('Palabras distintas por conversación',mioBA(H.map(r=>r.st.u||null)));
+  h=h?'<h3 class="ue-h">Antes y ahora al hablar</h3><div class="mio-c">'+h+'</div>':'';
+  return h+mioRep(H.slice(-10).flatMap(r=>(r.tr||[]).flatMap(t=>(t.fx||[]).map(f=>[f.s,f.b])).concat(((r.ev||{}).fix||[]).map(f=>[f.s,f.b]))))}
+function mioRep(E){const m={};E.forEach(([s,b])=>{if(!s||!b)return;const k=clN(s);(m[k]=m[k]||{s,b,n:0}).n++});const L=Object.values(m).filter(x=>x.n>1).sort((a,b)=>b.n-a.n).slice(0,3);
+  return L.length?'<h3 class="ue-h">Errores que repites</h3><div class="mio-c">'+L.map(x=>'<p><s>'+esc(x.s)+'</s> → <b>'+esc(x.b)+'</b> <small>'+x.n+' veces</small></p>').join('')+'</div>':''}
+const MIO_GO={reading:['Hacer una lectura','reading','path'],listening:['Hacer un audio','study','path'],speaking:['Empezar a hablar','speak','esq'],writing:['Escribir un texto','writing','path']};
+function mioProg(sk){const N=mioNotes(sk),T=mioTrend(N),nm=MIO_M[sk][1],go=MIO_GO[sk];let h='';
+  if(T.need!=null)h+='<div class="mio-v"><h3>Todavía no se puede saber</h3><p>'+(N.length?'Tienes '+N.length+' con nota. ':'Aún no tienes ninguna actividad con nota en '+nm+'. ')+'Con '+T.need+' más te digo si estás mejorando.</p><button class="on" onclick="mnGo(\''+go[1]+'\',\''+go[2]+'\')">'+go[0]+'</button></div>';
+  else h+='<div class="mio-v '+T.st+'"><h3>'+{up:'Estás mejorando',eq:'Sigues igual',dn:'Has bajado'}[T.st]+'</h3><p>Tus últimas '+T.k+' notas promedian <b>'+T.b+' %</b>. Las '+T.k+' anteriores, <b>'+T.a+' %</b> ('+(T.d>0?'+':'')+T.d+').</p>'+(T.st==='dn'?'<p>Si acabas de subir de nivel, es normal al principio.</p>':T.st==='eq'?'<p>Un cambio menor de 5 puntos no cuenta como avance.</p>':'')+'</div>';
+  if(N.length>1){const L=N.slice(-10);h+='<h3 class="ue-h">Tus últimas notas</h3><div class="mio-g" role="img" aria-label="Notas de la más antigua a la más reciente: '+L.map(x=>x.p).join(', ')+'">'+L.map(x=>'<div><b>'+x.p+'</b><i style="height:'+Math.max(3,x.p)+'px"></i><small>'+esc(clDate(x.d,{day:'numeric',month:'numeric'}))+'</small></div>').join('')+'</div>'}
+  if(TL()==='en'){const r=lvSkill(sk);h+='<h3 class="ue-h">Tu nivel comprobado</h3><div class="mio-c"><p class="mio-lv"><b>'+(r.lv||'Sin medir')+'</b>'+(r.next&&r.pct?'<span>'+r.pct+' % de '+r.next+'</span>':'')+'</p><p>'+esc(r.why)+'</p>'+(r.go?'<button onclick="lvSkill(\''+sk+'\').go[1]();save()">'+esc(r.go[0])+'</button>':'')+'</div>'}
+  h+=sk==='writing'?mioWr():sk==='speaking'?mioSp():mioQ(sk);
+  const a=mioSec(sk,0,7),b=mioSec(sk,7,14),wk=N.filter(x=>Date.now()-x.d<7*864e5),ok=wk.filter(x=>x.ok||x.ok===undefined&&x.p>=70).length;
+  h+='<h3 class="ue-h">Esta semana</h3><div class="mio-c"><div class="mio-r"><span>Tiempo en '+nm+'</span><b>'+a+' min</b><em>antes '+b+' min</em></div><div class="mio-r"><span>Actividades con nota</span><b>'+wk.length+'</b><em>'+(wk.length?ok+' aprobadas':'')+'</em></div>'+(N.length?'<div class="mio-r"><span>Tu mejor nota</span><b>'+Math.max(...N.map(x=>x.p))+' %</b><em></em></div>':'')+'</div>';
+  if(sk==='speaking'&&spH().length)h+='<button class="mio-l" onclick="SP.v=\'home\';spS().tab=\'pro\';show(\'speak\')">Ver conversación por conversación →</button>';
+  return h}
+function mioSaved(sk){const L=kList(sk);let h=L.length?'<div class="mio-s">'+L.map(([k,v])=>'<div><button class="mio-o" onclick="kOpen(this.dataset.k)" data-k="'+esc(k)+'"><b>'+esc(v.t)+'</b><small>'+esc(v.s||'')+'</small></button><button class="mio-x" data-k="'+esc(k)+'" aria-label="Quitar de Guardados" title="Quitar" onclick="kTog(this.dataset.k);mioDraw()">✕</button></div>').join('')+'</div>':'<div class="mio-v"><h3>Aún no guardaste nada</h3><p>Dentro de una actividad toca <b>☆ Guardar</b> y aparecerá aquí.</p></div>';
+  const lk=(t,f)=>'<button class="mio-l" onclick="'+f+'">'+t+' →</button>';
+  if(sk==='writing'&&(S.wrhist||[]).length)h+=lk('Todos tus textos corregidos ('+S.wrhist.length+')',"mnGo('writing','saved0')");
+  if(sk==='reading'&&(S.rdsaved||[]).length)h+=lk('Textos guardados del lector ('+S.rdsaved.length+')',"S.rdview='saved';show('reading');rdView('saved')");
+  if(sk==='listening'&&(S.favs||[]).length)h+=lk('Videos guardados ('+S.favs.length+')',"show('favs')");
+  if(sk==='speaking'&&spH().length)h+=lk('Todas tus conversaciones ('+spH().length+')',"SP.v='home';spS().tab='pro';show('speak')");
+  return h}
+const mioN=sk=>kList(sk).length;
+function mioOpen(sk,tab){MIO.sk=sk;MIO.tab=tab;window._mg=MIO_M[sk][0];show('mio')}
+function mioTab(t){MIO.tab=t;mioDraw()}
+async function mioDraw(){const el=$('mio');if(!el)return;const sk=MIO.sk,g=MIO_M[sk][0];document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v===g));
+  const head='<h2>'+MIO_M[sk][1]+'</h2><div class="row seg mio-t">'+[['prog','Mi progreso'],['saved','Guardados']].map(x=>'<button class="'+(MIO.tab===x[0]?'on':'')+'" aria-pressed="'+(MIO.tab===x[0])+'" onclick="mioTab(\''+x[0]+'\')">'+x[1]+'</button>').join('')+'</div>';
+  el.innerHTML=head+skl(3);
+  try{if(sk==='reading')await rmLoad();else if(sk==='listening')await lmLoad();else await spLoad();await lvReady()}catch(e){}
+  if(MIO.sk!==sk)return;try{el.innerHTML=head+(MIO.tab==='saved'?mioSaved(sk):mioProg(sk))}catch(e){console.warn(e);el.innerHTML=head+'<p class="msg">No se pudo calcular. Vuelve a intentarlo.</p>'}}
 </script>
 </body>
 </html>

@@ -144,7 +144,7 @@ function wrSaveAnalysis(A,text,lv){
   {
     S.wr.analysis=A;S.wr.checked=text;S.wr.view=true;
     S.hist.wr.push({d:Date.now(),level:lv,type:S.wr.type,total:A.total});S.hist.wr=S.hist.wr.slice(-30);
-    S.wrhist.unshift({id:'w'+Date.now(),d:Date.now(),level:lv,type:S.wr.type,task:S.wr.task||'',words:S.wr.words.slice(),text,analysis:A});S.wrhist=S.wrhist.slice(0,60);{const hn=$('w-hn');if(hn)hn.textContent=S.wrhist.length}
+    S.wrhist.unshift({id:'w'+Date.now(),d:Date.now(),level:lv,type:S.wr.type,task:S.wr.task||'',words:S.wr.words.slice(),text,analysis:A});kTrim(S.wrhist,60,'wr:');{const hn=$('w-hn');if(hn)hn.textContent=S.wrhist.length}
     save();bumpStats(Math.round(A.total/20*100));renderWrAnalysis();try{wpAfter(A)}catch(e){}
   }
 }

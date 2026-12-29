@@ -120,12 +120,12 @@ HOY_SRC.push(()=>{const r=TL()==='en'&&spdLast();return r?{k:'sg-voz',sk:'speaki
 
 /* ---- Perfil → Estadísticas ---- */
 /* últimas notas de una habilidad, en %: lo registrado al terminar y, antes de eso, lo que ya estaba guardado */
-function sgNotes(sk){const N=(Array.isArray(S.nts)?S.nts:[]).filter(x=>x.sk===sk),d0=N.length?N[0].d:Infinity,rd=l=>S.hist.rd.filter(x=>(x.kind==='listening')===l).map(x=>({d:x.d,p:x.ok/(x.n||5)*100}));let O=[];
+function sgNotes(sk,full){const N=(Array.isArray(S.nts)?S.nts:[]).filter(x=>x.sk===sk),d0=N.length?N[0].d:Infinity,rd=l=>S.hist.rd.filter(x=>(x.kind==='listening')===l).map(x=>({d:x.d,p:x.ok/(x.n||5)*100}));let O=[];
   if(sk==='writing')O=S.hist.wr.map(x=>({d:x.d,p:x.total*5})).concat(weH().filter(h=>h.res).map(h=>({d:h.up||h.ts,p:h.res.n})));
   if(sk==='reading')O=rd(false);if(sk==='listening')O=rd(true).concat(Object.values(S.lsp||{}).flatMap(L=>Object.values(L||{}).map(x=>({d:x.d,p:x.last}))));
   if(sk==='speaking')O=spH().filter(r=>!r.sfd).map(r=>{let n=null;try{n=sgSpN(r)}catch(e){}return n&&{d:r.ts,p:n.p}}).filter(Boolean);
   if(sk==='grammar')O=(lxS().ex||[]).map(x=>({d:x.d,p:x.score}));if(sk==='vocab')O=(S.ghist||[]).map(x=>({d:x.ts,p:x.pct}));
-  return O.filter(x=>x.d&&x.d<d0-5000&&x.p!=null&&!isNaN(x.p)).sort((a,b)=>a.d-b.d).concat(N).slice(-6).map(x=>Math.round(x.p))}
+  const A=O.filter(x=>x.d&&x.d<d0-5000&&x.p!=null&&!isNaN(x.p)).sort((a,b)=>a.d-b.d).concat(N);return full?A:A.slice(-6).map(x=>Math.round(x.p))}
 function sgTime(n){const o={sec:0};SG_SK.forEach(k=>o[k]=0);for(let i=0;i<n;i++){const d=S.daily[dayKey(Date.now()-i*864e5)]||{};o.sec+=d.sec||0;SG_SK.forEach(k=>o[k]+=((d.sk||{})[k]||0))}return o}
 function sgActs(by){const o={};Object.keys(by).forEach(k=>{const s=SG_BY[k];if(s)o[s]=(o[s]||0)+by[k]});return o}
 const sgMin=s=>s>0&&s<60?'<1 min':Math.round(s/60)+' min';

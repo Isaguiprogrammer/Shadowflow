@@ -42,3 +42,5 @@ Una voz habla y otra la repite un instante después: eso es hacer *shadowing*. L
 - **Listas de videos:** en el celular, filas con miniatura de 136 px. ★ = guardado. Guardar abre la lista de carpetas con «Nueva carpeta» ahí mismo.
 - **Subtítulos:** YouTube, luego la letra si es una canción (`isSong`) y, si no hay, la IA empieza sola con un estado visible (`STV`). Nunca se muestra solo «no hay»: siempre queda un botón para seguir. Lo mismo en la ficha de palabra (`S.wai`).
 - **Celular y PC:** cada pantalla tiene `cel.css` (hasta 800 px) y `pc.css` (desde 801 px) en `src/<pantalla>/`; ahí van los ajustes de cada aparato.
+- **Guardar y Mi progreso (`src/avance`):** toda actividad de Speaking, Writing, Reading y Listening tiene «☆ Guardar». Cada habilidad abre «Guardados» y «Mi progreso» desde su menú. El progreso usa solo datos reales: compara las últimas notas con las anteriores (mínimo 4; menos de 5 puntos es «igual»). Lo guardado nunca se recorta de las listas (`kTrim`).
+- **Desde cero** se abre desde Inicio (grande en A1, una línea en los demás niveles), no desde Gramática. «Clase de hoy» se quitó.

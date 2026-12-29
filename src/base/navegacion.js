@@ -7,18 +7,18 @@ const NAV_EN=['speak','use','test'];
 const navMod=v=>({search:'study',files:'study',vhist:'study',listening:'study',favs:'study',pt:'test'})[v]||v,navGrp=v=>Object.keys(NAVG).find(g=>NAVG[g][navMod(v)])||v;
 const navL=g=>Object.keys(NAVG[g]).filter(m=>TL()==='en'||!NAV_EN.includes(m));
 /* cada grupo abre un menú con todas sus opciones; dentro de una opción solo queda «Volver» */
-const MNU={output:{writing:[['free','✍','Escribir libre','Tu propio tema, con corrección'],['path','🎯','Textos por nivel','Patrones, tareas y examen final'],['esq','💬','Conversaciones','Chatea con la IA en una situación real','en'],['saved','⭐','Guardados','Tus textos y sus notas']],
-  speak:[['esq','🎙','Mi ciclo','Los 4 pasos de tu ciclo'],['rst','⏱','Resistencia','Habla cada vez más tiempo sin parar'],['lib','💬','Conversación libre','Habla de lo que quieras'],['ret','🏆','Reto','Comprueba si puedes pasar de nivel'],['exa','🎓','Examen','Prepara tu examen del Británico'],['pro','📈','Progreso','Tu avance y tus conversaciones']]},
- input:{study:[['search','🔎','YouTube','Videos con subtítulos y traducción'],['path','🎯','Ruta de Listening','Audios y preguntas por nivel'],['listening','🎧','Audios locales','Sube un audio o crea uno con IA'],['favs','⭐','Videos guardados','Tus favoritos'],['vhist','🕘','Historial','Lo último que viste']],
-  reading:[['path','🎯','Ruta de lectura','10 textos por nivel y Level Check','','10 textos por nivel con preguntas'],['main','✨','Crear o traer un texto','Con IA o pegando el tuyo'],['saved','⭐','Guardados','Los textos que guardaste']]},
+const MNU={output:{writing:[['free','✍','Escribir libre','Tu propio tema, con corrección'],['path','🎯','Textos por nivel','Patrones, tareas y examen final'],['esq','💬','Conversaciones','Chatea con la IA en una situación real','en'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']],
+  speak:[['esq','🎙','Mi ciclo','Los 4 pasos de tu ciclo'],['rst','⏱','Resistencia','Habla cada vez más tiempo sin parar'],['lib','💬','Conversación libre','Habla de lo que quieras'],['ret','🏆','Reto','Comprueba si puedes pasar de nivel'],['exa','🎓','Examen','Prepara tu examen del Británico'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']]},
+ input:{study:[['search','🔎','YouTube','Videos con subtítulos y traducción'],['path','🎯','Ruta de Listening','Audios y preguntas por nivel'],['listening','🎧','Audios locales','Sube un audio o crea uno con IA'],['vhist','🕘','Historial','Lo último que viste'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']],
+  reading:[['path','🎯','Ruta de lectura','10 textos por nivel y Level Check','','10 textos por nivel con preguntas'],['main','✨','Crear o traer un texto','Con IA o pegando el tuyo'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']]},
  english:{use:[['use','✏','Práctica por temas','Cada tipo de pregunta de tu nivel'],['err','🔧','Mis errores','Practica con tus propias frases']],test:[['test','🧭','Test de nivel','Mide tus habilidades una por una']],
-  learn:[['cero','🌱','Desde cero','¿No sabes nada de inglés? Empieza aquí','en'],['home','📘','Clase de hoy','La clase que te toca ahora'],['lv','🎓','Clases por nivel','Todas las clases y sus exámenes'],['rev','🔁','Repaso','Lo que fallaste vuelve aquí'],['cal','📈','Progreso','Tu calendario y tus temas']],
+  learn:[['lv','🎓','Clases por nivel','Todas las clases y sus exámenes'],['rev','🔁','Repaso','Lo que fallaste vuelve aquí'],['cal','📈','Progreso','Tu calendario y tus temas']],
   vocab:[['cls','📒','Mis clases','Lo que ves con tu profesor','en'],['words','📚','Palabras','Las que guardaste'],['phrases','💬','Frases','Las que guardaste'],['review','🔁','Repasar','Las que toca repasar hoy'],['games','🎮','Juegos','Practica jugando'],['tutor','🤖','Tutor','Pregúntale a la IA']]}};
 const MN_T={output:'Output',input:'Input',english:'Use of English'},mnT=g=>g==='english'&&TL()!=='en'?'Aprender':MN_T[g];
-function mnGo(m,k){const en=window._mg;if(m==='writing'){S.wrv=k;if(k==='path')WT='';show('writing');wrView(k)}else if(m==='speak'){SP.v='home';SP.so=0;spS().tab=k;show('speak')}
+function mnGo(m,k){const en=window._mg;if((k==='saved'||k==='prog')&&MIO_SK[m])return mioOpen(MIO_SK[m],k);if(m==='writing'){if(k==='saved0')k='saved';S.wrv=k;if(k==='path')WT='';show('writing');wrView(k)}else if(m==='speak'){SP.v='home';SP.so=0;spS().tab=k;show('speak')}
   else if(m==='study'){if(k==='search'||k==='path'){S.lsview=k;show('search');lsView(k)}else show(k)}else if(m==='reading'){S.rdview=k;show('reading');if(k==='main')rdLector();else rdView(k)}
   else if(m==='use'){UE.back=0;UE.v=k==='err'?'err':'home';UE.r=null;if(k==='err'){ER.v='home';ER.r=null}show('use')}else if(m==='test')show('test');else if(m==='learn'){const g=lxS();g.tab=k;g.fold=null;LX=null;CR=null;show('learn')}else if(m==='vocab'){vtab=k;show('vocab');setVtab(k)}window._mg=en}
-function mnDraw(){const g=window._mg||'output',e=$('mnv'),en=TL()==='en',L=navL(g),card=(m,x)=>{const n=m==='vocab'?{words:Object.keys(S.vocab||{}).length,phrases:(S.phrases||[]).length}[x[0]]:m==='writing'&&x[0]==='saved'?(S.wrhist||[]).length:m==='reading'&&x[0]==='saved'?(S.rdsaved||[]).length:m==='study'&&x[0]==='favs'?(S.favs||[]).length:0;
+function mnDraw(){const g=window._mg||'output',e=$('mnv'),en=TL()==='en',L=navL(g),card=(m,x)=>{const n=x[0]==='saved'&&MIO_SK[m]?mioN(MIO_SK[m]):m==='vocab'?{words:Object.keys(S.vocab||{}).length,phrases:(S.phrases||[]).length}[x[0]]:0;
     return '<button class="ue-it" onclick="mnGo(\''+m+'\',\''+x[0]+'\')"><span class="ue-ic">'+x[1]+'</span><span class="ue-tx"><b>'+x[2]+'</b><small>'+(!en&&x[5]||x[3])+'</small></span>'+(n?'<span class="ue-p">'+n+'</span>':'')+'</button>'};
   const grp=(t,H)=>H?'<h3 class="ue-h">'+t+'</h3><div class="ue-list es-m">'+H+'</div>':'',cards=m=>(L.includes(m)?MNU[g][m]:[]).filter(x=>x[4]!=='en'||en).map(x=>card(m,x)).join('');
   e.innerHTML='<h2>'+mnT(g)+'</h2>'+(g==='english'?grp(en?'Práctica y test':'',cards('use')+cards('test'))+grp('Gramática',cards('learn'))+grp('Vocabulario',cards('vocab')):Object.keys(MNU[g]).map(m=>grp(NAVG[g][m][1],(m==='study'&&cur?'<button class="ue-it" onclick="show(\'study\')"><span class="ue-ic">▶</span><span class="ue-tx"><b>Volver al video</b><small>'+esc(cur.title||'')+'</small></span></button>':'')+cards(m))).join(''))}
@@ -27,7 +27,7 @@ function navSub(v){if(navMod(v)!=='speak')document.body.classList.remove('sprun'
 function show(v){sNorm();if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
   if(v==='study'&&!cur)v='search';
   const sec=v==='listening'?'reading':v==='test'?'pt':v,grp=v==='menu'?window._mg:navGrp(v),lis=navMod(v)==='study';
-  ['menu','home','search','study','reading','writing','learn','progress','favs','vocab','settings','files','vhist','pt','use','speak'].forEach(x=>$('v-'+x).classList.toggle('hide',x!==sec));
+  ['menu','home','search','study','reading','writing','learn','progress','favs','vocab','settings','files','vhist','pt','use','speak','mio'].forEach(x=>$('v-'+x).classList.toggle('hide',x!==sec));
   document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v===grp));navSub(v);
   if(lis)renderVbar(v);
   if(v==='files')renderFiles();
@@ -38,6 +38,7 @@ function show(v){sNorm();if(v==='files'){show('listening');try{exlSub('cur')}cat
   if(sec==='reading'){renderReading();exSub(v==='listening'?'listen':'read');if(v==='reading')rdView(S.rdview||'main')}
   if(v==='progress'){renderProfile();renderProgress();pTab(window._ptab||'res')}
   if(v==='home')renderHome();
+  if(v==='mio')mioDraw();
   if(v==='menu')mnDraw();
   if(v==='use')renderUse();
   if(v==='speak')renderSpeak();else if(typeof SP!=='undefined'&&SP.x)spQuit();

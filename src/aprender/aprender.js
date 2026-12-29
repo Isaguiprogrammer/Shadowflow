@@ -24,8 +24,7 @@ function renderLearn(){
   if(LX)return lxRender();
   const el=$('learn');
   if(g.tab==='lv'&&g.fold&&g.sub==='voc'&&g.fold!=='Habla'){S.course.lv=g.fold;return renderCourse()}
-  if(g.tab==='home')el.innerHTML=lxHome2();
-  else if(g.tab==='lv')el.innerHTML=g.fold?(g.sub==='exam'&&g.fold!=='Habla'?lxFoldExam(g.fold):lxFoldCls(g.fold)):lxFolders();
+  if(g.tab==='lv')el.innerHTML=g.fold?(g.sub==='exam'&&g.fold!=='Habla'?lxFoldExam(g.fold):lxFoldCls(g.fold)):lxFolders();
   else if(g.tab==='rev')el.innerHTML=lxRevHome();
   else if(g.tab==='cal')el.innerHTML=lxCal();
 }
@@ -47,18 +46,6 @@ function lxFoldCls(l){
   h+='</div>';
   if(l!=='Habla')h+='<button class="lf-exam" onclick="lxSub(\'exam\')"><span class="hm-ti" style="--c:#fbbf24">'+ic('spark',20)+'</span><div class="grow"><b>Examen final '+l+'</b><small>≈40 preguntas · '+EX_MIN+' minutos · tipo Cambridge</small></div>'+ic('back',18).replace('class="ic"','class="ic flip"')+'</button>';
   return h}
-/* ---------- Hoy ---------- */
-function lxHome2(){
-  const nx=lxNext(),np=lxP(nx.id),due=lxDue(),g=lxS(),today=new Date();
-  const dstr=today.toLocaleDateString('es',{weekday:'long',day:'numeric',month:'long'});
-  const days=[];for(let i=-3;i<=3;i++){const t=Date.now()+i*864e5,k=dayKey(t),dd=S.daily[k];days.push({d:new Date(t),k,on:!!(dd&&((dd.sec||0)>=60||(dd.xp||0)>0)),i})}
-  const todayLog=(g.log||[]).filter(x=>x.d===dayKey());
-  let h='<div class="lh-date"><span>'+ic('spark',16)+' Hoy</span><b>'+dstr.charAt(0).toUpperCase()+dstr.slice(1)+'</b></div>';
-  h+='<div class="lh-week">'+days.map(x=>'<div class="'+(x.i===0?'t ':'')+(x.on?'on ':'')+(x.i>0?'fut':'')+'"><small>'+['D','L','M','X','J','V','S'][x.d.getDay()]+'</small><b>'+x.d.getDate()+'</b><i></i></div>').join('')+'</div>';
-  h+='<div class="lx-hero lh-next"><div class="lx-hi">'+nx.ic+'</div><div class="grow"><div class="hm-k">Tu clase de hoy · '+nx.lv+' · Clase '+lxCls(nx)+'</div><h2>'+esc(nx.t)+'</h2><div class="lx-f">'+esc(nx.f)+'</div><div class="msg">'+esc(nx.why)+'</div></div><button class="og-cta hm-go" onclick="lxOpen(\''+nx.id+'\')">'+ic('play',18)+' '+(np.seen?'Continuar':'Empezar')+'</button></div>';
-  h+='<div class="lx-how"><div><b>🧑‍🏫 Clase en pizarra</b><span>La regla paso a paso, ejemplos con audio y retos rápidos con tiempo.</span></div><div><b>✍ Practica</b><span>6 tipos de ejercicio. Lo que fallas se repite hasta que lo dominas.</span></div><div><b>🏁 Prueba</b><span>Sin pistas, como en el examen. Consigue ★★★.</span></div><div><b>🔁 Repasa</b><span>Tus errores vuelven a los 1, 3, 7 y 16 días.</span></div></div>';
-  return h}
-
 /* ---------- Progreso: calendario y estadísticas ---------- */
 function lxAct(k){const d=S.daily[k];return !!(d&&((d.sec||0)>=60||(d.xp||0)>0))}
 function lxCal(){
@@ -168,7 +155,7 @@ document.addEventListener('keydown',e=>{if(!LX||LX.kind!=='lesson'||LX.step!=='l
 
 /* ===================== APRENDER 2.0: gramática, habla nativa, exámenes y repaso ===================== */
 const LX_LV=['A1','A2','B1','B2','C1','C2'],LX_IV=[1,3,7,16,35];
-function lxS(){S.gram=S.gram||{};const g=S.gram;g.p=g.p||{};g.rev=g.rev||{};g.ex=g.ex||[];g.tab=g.tab||'home';return g}
+function lxS(){S.gram=S.gram||{};const g=S.gram;g.p=g.p||{};g.rev=g.rev||{};g.ex=g.ex||[];if(!g.tab||g.tab==='home')g.tab='lv';return g}
 const lxT=id=>GRAM.find(t=>t.id===id);
 const lxP=id=>{const g=lxS();return g.p[id]||(g.p[id]={seen:0,prac:0,test:0,stars:0})};
 const lxNorm=s=>String(s||'').toLowerCase().replace(/[’‘]/g,"'").replace(/[.!?,;:。！？、]+$/,'').replace(/\s+/g,' ').trim();

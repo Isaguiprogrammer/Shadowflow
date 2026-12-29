@@ -153,11 +153,11 @@ function ceroLesson(){const L=CERO[CR.i],st=CR.step,names={ver:'Escucha',rep:'Re
      (pass?(last?'<button class="og-cta" onclick="ceroExit()">Ver mis lecciones</button>':'<button class="og-cta" onclick="ceroOpen('+(CR.i+1)+')">Siguiente lección →</button>')+'<button class="cr-sec" onclick="ceroKeep()">Guardar las palabras en Vocabulario</button>':'<button class="og-cta" onclick="ceroGo(\'ver\')">Escuchar otra vez</button><button class="cr-sec" onclick="ceroGo(\'pru\')">Repetir la prueba</button>')}
   return h+'</div>'}
 function ceroRender(){const el=$('learn');if(el)el.innerHTML=CR?ceroLesson():ceroList()}
-{const _rl=renderLearn;renderLearn=function(){const g=lxS();if(g.tab==='cero'&&!window._tlx&&!LX){const nav=$('lnav');if(nav){nav.innerHTML='';nav.classList.add('hide')}return ceroRender()}{const nav=$('lnav');if(nav&&!LX)nav.classList.remove('hide')}return _rl.apply(this,arguments)}}
+{const _rl=renderLearn;renderLearn=function(){const g=lxS();if(g.tab==='cero'&&!window._tlx&&!LX){const nav=$('lnav');if(nav){nav.innerHTML='';nav.classList.add('hide')}ceroRender();document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v==='home'));return}{const nav=$('lnav');if(nav&&!LX)nav.classList.remove('hide')}return _rl.apply(this,arguments)}}
 /* progreso de Desde cero al unir nube y dispositivo: gana lo más avanzado */
 SF_MERGE.push((m,nube,local)=>{const a=(nube||{}).cero||{},b=(local||{}).cero||{};if(!(nube||{}).cero&&!(local||{}).cero)return;const o={};Object.keys(Object.assign({},a,b)).forEach(k=>{const x=a[k]||{},y=b[k]||{};o[k]={ok:!!(x.ok||y.ok),best:Math.max(x.best||0,y.best||0),ts:Math.max(x.ts||0,y.ts||0)}});m.cero=o});
-/* botón en Inicio para quien empieza de cero (nivel A1, en inglés, con lecciones pendientes) */
-function ceroHome(){const el=$('home');if(!el)return;const old=$('cr-home');if(old)old.remove();if(TL()!=='en'||S.level!=='A1')return;
-  const done=CERO.filter(L=>ceroP(L.id).ok).length;if(done===CERO.length)return;
-  el.insertAdjacentHTML('afterbegin','<button id="cr-home" class="cr-home" onclick="mnGo(\'learn\',\'cero\')"><span class="cr-tx"><b>'+(done?'Sigue desde cero':'Empieza desde cero')+'</b><small>'+(done?'Llevas '+done+' de '+CERO.length+' lecciones':'¿No sabes nada de inglés? Empieza aquí')+'</small></span><span class="cr-ar">→</span></button>')}
+/* Desde cero vive en Inicio: arriba y grande en A1; en los demás niveles, una línea al final */
+function ceroHome(){const el=$('home');if(!el)return;const old=$('cr-home');if(old)old.remove();if(TL()!=='en')return;
+  const a1=S.level==='A1',done=CERO.filter(L=>ceroP(L.id).ok).length,t=done===CERO.length?'Repasar desde cero':done?'Sigue desde cero':'Empieza desde cero';
+  el.insertAdjacentHTML(a1?'afterbegin':'beforeend','<button id="cr-home" class="cr-home'+(a1?'':' min')+'" onclick="mnGo(\'learn\',\'cero\')"><span class="cr-tx"><b>'+t+'</b><small>'+(done?'Llevas '+done+' de '+CERO.length+' lecciones':'¿No sabes nada de inglés? Lecciones con dibujos')+'</small></span><span class="cr-ar">→</span></button>')}
 {const _rh=renderHome;renderHome=function(){const r=_rh.apply(this,arguments);ceroHome();return r}}

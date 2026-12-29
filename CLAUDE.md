@@ -17,6 +17,7 @@ App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin frame
 | Writing, conversaciones escritas | `src/writing` |
 | Práctica por temas, Test de nivel | `src/gramatica` |
 | Mis errores | `src/errores` |
+| Guardar, Guardados, Mi progreso | `src/avance` |
 | Clases | `src/aprender` |
 | Palabras, frases, Juegos, Mis clases | `src/vocabulario` |
 | Perfil, nivel, estadísticas, plan | `src/perfil`, `src/seguimiento` |

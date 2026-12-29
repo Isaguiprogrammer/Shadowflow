@@ -1,0 +1,8 @@
+@media (max-width:800px){
+  #rm .rm-top .kp,#lm .rm-top .kp{order:1;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;width:62px;height:44px;min-height:44px;padding:0;line-height:1.1}
+  #rm .rm-top .kp i,#lm .rm-top .kp i{font-size:1.05rem}
+  #rm .rm-top .kp span,#lm .rm-top .kp span{font-size:.66rem}
+  #lm .rm-ti,#rm .rm-ti{flex:1 1 calc(100% - 130px)}
+  #lm .rm-x{order:2}
+  .cl-head{flex-wrap:wrap}.cl-head .kp{margin-left:auto}
+}
