@@ -139,9 +139,11 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/seguimiento/seguimiento.js` · 139 líneas, 23 KB · módulo:seguimiento
 
 ## speaking
+- `src/speaking/estilos.css` · 20 líneas, 2 KB
 - `src/speaking/cel.css` · 3 líneas, 1 KB
 - `src/speaking/pc.css` · 3 líneas, 1 KB
-- `src/speaking/speaking.js` · 857 líneas, 214 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
+- `src/speaking/speaking.js` · 858 líneas, 214 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
+- `src/speaking/frases.js` · 41 líneas, 8 KB · SPEAKING · REPETIR FRASES: escucha, dilas y mira qué se entendió
 
 ## video
 - `src/video/estilos.css` · 21 líneas, 3 KB

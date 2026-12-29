@@ -2373,6 +2373,26 @@ body.cine .nvtop{display:none}
 /* Práctica por temas y Test de nivel: solo PC. Lo que se escriba aquí no afecta al otro */
 @media(min-width:801px){
 }
+
+/* repetir frases: niveles, lista y ejercicio */
+.frs{display:grid;gap:12px;max-width:760px}
+.frs-lv{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.frs-lv button{padding:10px 0;font-weight:700;min-width:0}
+.frs-lv button.on{background:var(--sel);border:2px solid var(--k-speaking);color:var(--t)}
+.frs-l{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.frs-it{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--k-speaking) 10%,var(--bg));border:1px solid color-mix(in srgb,var(--k-speaking) 42%,var(--bg));box-shadow:0 2px 0 color-mix(in srgb,var(--k-speaking) 50%,var(--bg));color:var(--t)}
+.frs-it.ok{border-color:var(--g)}
+.frs-n{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--k-speaking);color:var(--ci);font-weight:800}
+.frs-tx{flex:1;display:grid;gap:2px;min-width:0}.frs-tx b{font-size:1rem;font-weight:700}.frs-tx small{color:var(--m)}
+.frs-p{flex:none;font-size:.85rem;color:var(--m);font-weight:700}
+.frs-it.ok .frs-p{color:var(--g)}
+.frs-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.frs-card{display:grid;gap:10px;justify-items:center;text-align:center;padding:22px 16px;border-radius:14px;background:color-mix(in srgb,var(--k-speaking) 10%,var(--bg));border:1px solid color-mix(in srgb,var(--k-speaking) 42%,var(--bg))}
+.frs-q{margin:0;font-size:1.3rem;font-weight:700;line-height:1.35}
+.frs-h{margin:0;color:var(--m)}
+.frs-b{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.frs-b button{min-height:50px}.frs-b .frs-big{grid-column:1/-1}
+.frs-b button.rec{border-color:var(--k-speaking)}
 /* Speaking: solo celular. Lo que se escriba aquí no afecta al otro */
 @media(max-width:800px){
 }
@@ -2510,7 +2530,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 38</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 39</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
@@ -2633,7 +2653,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 38</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 39</span></div>
  </div>
 </section>
 
@@ -3091,7 +3111,7 @@ const navMod=v=>({search:'study',files:'study',vhist:'study',listening:'study',f
 const navL=g=>Object.keys(NAVG[g]).filter(m=>TL()==='en'||!NAV_EN.includes(m));
 /* cada grupo abre un menú con todas sus opciones; dentro de una opción solo queda «Volver» */
 const MNU={output:{writing:[['free','✍','Escribir libre','Tu propio tema, con corrección'],['path','🎯','Textos por nivel','Patrones, tareas y examen final'],['esq','💬','Conversaciones','Chatea con la IA en una situación real','en'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']],
-  speak:[['esq','🎙','Mi ciclo','Los 4 pasos de tu ciclo'],['rst','⏱','Resistencia','Habla cada vez más tiempo sin parar'],['lib','💬','Conversación libre','Habla de lo que quieras'],['ret','🏆','Reto','Comprueba si puedes pasar de nivel'],['exa','🎓','Examen','Prepara tu examen del Británico'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']]},
+  speak:[['esq','🎙','Mi ciclo','Los 4 pasos de tu ciclo'],['rst','⏱','Resistencia','Habla cada vez más tiempo sin parar'],['frs','🗣','Repetir frases','Escucha, dila y mira qué se entendió. De fácil a difícil','en'],['lib','💬','Conversación libre','Habla de lo que quieras'],['ret','🏆','Reto','Comprueba si puedes pasar de nivel'],['exa','🎓','Examen','Prepara tu examen del Británico'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']]},
  input:{study:[['search','🔎','YouTube','Videos con subtítulos y traducción'],['path','🎯','Ruta de Listening','Audios y preguntas por nivel'],['listening','🎧','Audios locales','Sube un audio o crea uno con IA'],['vhist','🕘','Historial','Lo último que viste'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']],
   reading:[['path','🎯','Ruta de lectura','10 textos por nivel y Level Check','','10 textos por nivel con preguntas'],['main','✨','Crear o traer un texto','Con IA o pegando el tuyo'],['saved','⭐','Guardados','Lo que marcaste para volver'],['prog','📊','Mi progreso','Si vas mejorando y en qué fallas']]},
  english:{use:[['use','✏','Práctica por temas','Cada tipo de pregunta de tu nivel'],['err','🔧','Mis errores','Practica con tus propias frases']],test:[['test','🧭','Test de nivel','Mide tus habilidades una por una']],
@@ -4092,16 +4112,17 @@ async function renderSpeak(){const el=$('spv');if(!el)return;if(TL()!=='en'){el.
   try{hasG()}catch(e){}cySync();document.body.classList.toggle('sprun',SP.v==='run'&&!!SP.x);$('v-speak').classList.toggle('in',SP.v!=='home');if(SP.v==='run'&&SP.x)return spDraw();if(SP.v==='res')return spRes();if(SP.v==='kit')return spKit(SP.ki);if(SP.v==='tipo')return tyView();if(SP.v==='esq')return esTalk();if(SP.v==='largo')return lgView();if(SP.v==='estr')return stView();if(SP.v==='cuento')return rsStory();if(SP.v==='pod')return rsPod();if(SP.v==='tema')return spTema();SP.v='home';$('v-speak').classList.remove('in');el.innerHTML=spHome()}
 function spIn(){const e=$('spv');if(e){e.classList.remove('spsw');void e.offsetWidth;e.classList.add('spsw');clearTimeout(spIn.t);spIn.t=setTimeout(()=>e.classList.remove('spsw'),500)}}
 function spGo(v){if(RS.say){RS.say=0;stopSay()}SP.v=v;renderSpeak();if(v!=='run')spIn();try{window.scrollTo({top:0})}catch(e){}}
-const SP_TB=[['esq','🎙','Mi ciclo','Estructuras, temas guiados, respuestas largas y conversaciones de tu ciclo. Todo hablando.'],['rst','⏱','Resistencia','Para hablar cada vez más tiempo sin parar: de 10 segundos a un podcast.'],['lib','💬','Conversación libre','Para soltarte: hablas de lo que quieras y la IA te corrige.'],['ret','🏆','Reto','Para comprobar si ya puedes pasar de nivel.'],['exa','🎓','Examen','Para preparar y rendir tu examen del Británico.'],['pro','📈','Progreso','Para saber si estás mejorando.']];
+const SP_TB=[['esq','🎙','Mi ciclo','Estructuras, temas guiados, respuestas largas y conversaciones de tu ciclo. Todo hablando.'],['rst','⏱','Resistencia','Para hablar cada vez más tiempo sin parar: de 10 segundos a un podcast.'],['frs','🗣','Repetir frases','Escucha una frase, dila y mira qué se entendió. De fácil a difícil.'],['lib','💬','Conversación libre','Para soltarte: hablas de lo que quieras y la IA te corrige.'],['ret','🏆','Reto','Para comprobar si ya puedes pasar de nivel.'],['exa','🎓','Examen','Para preparar y rendir tu examen del Británico.'],['pro','📈','Progreso','Para saber si estás mejorando.']];
 function spTab(t){spS().tab=t;save();renderSpeak();spIn()}
 function spSetHtml(){const s=spS(),c=spCm(),C={now:['Al momento','Después de cada respuesta ves tus errores'],imp:['Solo lo importante','Errores que confunden o que repites'],end:['Al final','Hablas sin pausas; todo sale en los resultados']};return '<div class="sheet sp-set" id="sp-set"><p class="tk-f">¿Cuándo quieres que te corrija?</p><div class="tk-mo">'+Object.keys(C).map(k=>'<button class="'+(k===c?'on':'')+'" onclick="spSet(\'cm\',\''+k+'\')"><b>'+C[k][0]+'</b><small>'+C[k][1]+'</small></button>').join('')+'</div><div class="sp-opt"><label><input type="checkbox" '+(s.hp?'checked':'')+' onchange="spSet(\'hp\',this.checked)"> 🎧 Uso audífonos (puedo interrumpir a la IA)</label><label><input type="checkbox" '+(s.hd?'checked':'')+' onchange="spSet(\'hd\',this.checked)"> Ocultar lo que dice la IA (entrena el oído)</label></div></div>'}
 function spSet(k,v){const s=spS();s[k]=v;if(k==='cm')s.co=v==='now';save();const e=$('sp-set');if(e)e.outerHTML=spSetHtml()}
 const spFinP=(x,s)=>x.sus&&!x.few&&!sgSpN(x)?'<span class="ue-p mid">Sin terminar</span>':x.rs?rsBadge(x):x.em&&x.em.res?'<span class="ue-p '+(x.em.res.n>=OK_N?'ok':'mid')+'">'+x.em.res.n+'/100</span>':x.ex&&x.ex.res?'<span class="ue-p '+xmWord(x.ex.res.total)[0]+'">'+x.ex.res.total+'/100</span>':x.pf?(x.pf.res?'<span class="ue-p '+PF_EST[x.pf.res.state][0]+'">'+x.pf.res.total+'/100</span>':'<span class="ue-p">Sin nota</span>'):x.tk?(x.tk.done?'<span class="ue-p ok">✓ '+(x.ev?esc(x.ev.level||''):'Hecho')+'</span>':'<span class="ue-p">'+(x.ev?esc(x.ev.level||''):x.few?'Muy corta':'Sin nota')+'</span>'):x.ev?'<span class="ue-p ok">'+esc(x.ev.level||'')+'</span>':'<span class="ue-p">'+(x.few?'Muy corta':'Sin nota')+'</span>';
 function spHist(H){return '<h3 class="ue-h">Mis conversaciones</h3>'+(H.length?'<div class="ue-list">'+H.slice(0,SP.all?200:15).map(x=>'<button class="ue-it" onclick="SP.sid=\''+x.id+'\';spGo(\'res\')"><span class="ue-ic">'+(x.ic||'💬')+'</span><span class="ue-tx"><b>'+esc(x.t)+'</b><small>'+esc(clDate(x.ts,{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}))+' · '+Math.max(1,Math.round((x.dur||0)/60))+' min</small></span>'+spFinP(x)+'</button>').join('')+'</div>'+(H.length>15&&!SP.all?'<button class="ue-go2" onclick="SP.all=1;renderSpeak()">Ver las '+H.length+' conversaciones</button>':''):'<p class="msg">Aquí se guardan tus conversaciones, tu nivel y tus correcciones.</p>')}
-function spHome(){const s=spS(),H=spH(),le=H.find(x=>x.ev&&x.ev.level),D=SP.d,TB=SP_TB.filter(x=>x[0]!=='ret'||TL()==='en'),tb=TB.some(x=>x[0]===s.tab)?s.tab:'esq',lv=s.lv;
+function spHome(){const s=spS(),H=spH(),le=H.find(x=>x.ev&&x.ev.level),D=SP.d,TB=SP_TB.filter(x=>(x[0]!=='ret'&&x[0]!=='frs')||TL()==='en'),tb=TB.some(x=>x[0]===s.tab)?s.tab:'esq',lv=s.lv;
   let h='<div class="sp-top"><h2>'+TB.find(x=>x[0]===tb)[2]+'</h2><div class="sp-tr2">'+tySel()+(['esq','lib','ret','exa'].includes(tb)?'<button class="'+(SP.so?'on':'')+' sp-gr" aria-expanded="'+!!SP.so+'" onclick="SP.so=!SP.so;renderSpeak()">⚙ Correcciones</button>':'')+'</div></div>'+(SP.so&&['esq','lib','ret','exa'].includes(tb)?spSetHtml():'')+'<p class="tk-ds">'+TB.find(x=>x[0]===tb)[3]+'</p>';
   if(tb==='ret')return h+pfHome();
   if(tb==='rst')return h+rsHome();
+  if(tb==='frs')return FRS_RUN.on?frsRun():h+frsHome();
   if(tb==='lib'){const fm=[5,10,15].includes(s.fm)?s.fm:5;h+='<div class="sp-ex"><b>💬 Conversación libre</b><p class="msg">Habla de lo que quieras y usa tus palabras nuevas. La IA cierra y te da un consejo al cumplir el tiempo.</p><div class="row seg ue-seg" style="margin:8px 0">'+[5,10,15].map(m=>'<button class="'+(m===fm?'on':'')+'" onclick="spS().fm='+m+';save();renderSpeak()">'+m+' min</button>').join('')+'</div><button class="on ue-go" onclick="spFree()">🎙 Conversar '+fm+' minutos</button></div><h3 class="ue-h">Situaciones de la vida real</h3><div class="ue-list">'+(D.sit[lv]||[]).map((x,i)=>'<button class="ue-it" onclick="spSit('+i+')"><span class="ue-ic">'+x[0]+'</span><span class="ue-tx"><b>'+esc(x[1])+'</b><small>Situación '+lv+' · unos 8 turnos</small></span></button>').join('')+'</div>';return h}
   if(tb==='exa')return h+xmHome();
   if(tb==='esq')return h+esHome();
@@ -4935,6 +4956,47 @@ async function aiCall(content){
   catch(e){return '⚠ '+errText(e)}
 }
 
+/* ===================== SPEAKING · REPETIR FRASES: escucha, dilas y mira qué se entendió ===================== */
+/* 6 frases por nivel, de fácil a difícil. Son fijas: no cambian ni gastan IA. */
+const FRS_LV=['A1','A2','B1','B2','C1','C2'];
+const FRS={
+A1:[['Hello, my name is Ana.','Hola, me llamo Ana.'],['I am from Peru.','Soy de Perú.'],['I like dogs.','Me gustan los perros.'],['This is my house.','Esta es mi casa.'],['I have two cats.','Tengo dos gatos.'],['Thank you very much.','Muchas gracias.']],
+A2:[['I usually get up at seven.','Normalmente me levanto a las siete.'],['Can you help me, please?','¿Me ayudas, por favor?'],['We went to the park yesterday.','Ayer fuimos al parque.'],['It is raining, so I am staying home.','Llueve, así que me quedo en casa.'],['I have never been to London.','Nunca he estado en Londres.'],['She is taller than her brother.','Ella es más alta que su hermano.']],
+B1:[['I have been learning English for two years.','Llevo dos años aprendiendo inglés.'],['If I had more time, I would travel more.','Si tuviera más tiempo, viajaría más.'],['The meeting was moved to next week.','La reunión se pasó para la próxima semana.'],['I am used to waking up early.','Estoy acostumbrado a levantarme temprano.'],['She asked me where I had bought my bag.','Me preguntó dónde había comprado mi bolso.'],['Despite the rain, we enjoyed the trip.','A pesar de la lluvia, disfrutamos el viaje.']],
+B2:[['Had I known about the delay, I would have left earlier.','Si lo hubiera sabido del retraso, habría salido antes.'],['The results, which surprised everyone, came out yesterday.','Los resultados, que sorprendieron a todos, salieron ayer.'],['I would rather you did not mention it to her.','Preferiría que no se lo mencionaras.'],['They are said to have finished the project early.','Dicen que terminaron el proyecto antes de tiempo.'],['Not only did he apologise, but he also offered to help.','No solo se disculpó, sino que también ofreció ayudar.'],['Unless we act now, the problem will get worse.','A menos que actuemos ya, el problema empeorará.']],
+C1:[['The more I think about it, the less convinced I become.','Cuanto más lo pienso, menos convencido estoy.'],['It is high time we rethought our whole approach.','Ya es hora de que repensemos todo nuestro enfoque.'],['Scarcely had she sat down when the phone rang.','Apenas se había sentado cuando sonó el teléfono.'],['Her argument hinges on a few questionable assumptions.','Su argumento depende de unas pocas suposiciones cuestionables.'],['Far from being a setback, the failure proved instructive.','Lejos de ser un revés, el fracaso resultó instructivo.'],['Whichever option we choose, someone is bound to object.','Elijamos la opción que elijamos, alguien va a protestar.']],
+C2:[['Notwithstanding the mounting evidence, the committee remained unpersuaded.','Pese a las pruebas crecientes, el comité siguió sin convencerse.'],['The ramifications of that decision are only now becoming apparent.','Las consecuencias de esa decisión apenas ahora se hacen visibles.'],['He has a propensity for overcomplicating even the simplest matters.','Tiene la tendencia a complicar incluso los asuntos más sencillos.'],['Had the government acted sooner, the crisis might have been averted.','Si el gobierno hubiera actuado antes, la crisis quizá se habría evitado.'],['Such is the ubiquity of the technology that few people question it.','Tan omnipresente es la tecnología que pocos la cuestionan.'],['Her reticence betrayed profound anxiety rather than indifference.','Su reserva delataba una profunda ansiedad, no indiferencia.']]
+};
+const FRS_ST=()=>{const s=spS();s.frs=s.frs&&typeof s.frs==='object'?s.frs:{};s.frs.lv=FRS_LV.includes(s.frs.lv)?s.frs.lv:(FRS_LV.includes(S.level)?S.level:'A1');s.frs.best=s.frs.best||{};return s.frs};
+const FRS_K=(lv,i)=>lv+':'+i;
+const FRS_RUN={on:null,i:0,f:null};
+function frsHome(){const F=FRS_ST(),lv=F.lv,L=FRS[lv];
+  const done=L.filter((_,i)=>F.best[FRS_K(lv,i)]>=60).length;
+  let h='<div class="frs"><div class="frs-lv" role="group" aria-label="Nivel">'+FRS_LV.map(l=>'<button class="'+(l===lv?'on':'')+'" aria-pressed="'+(l===lv)+'" onclick="frsLv(\''+l+'\')">'+l+'</button>').join('')+'</div>'
+   +'<p class="msg">Nivel '+lv+': '+done+' de '+L.length+' frases bien dichas (60 % o más). Empieza por la 1.</p><ol class="frs-l">';
+  L.forEach((x,i)=>{const b=F.best[FRS_K(lv,i)];h+='<li><button class="frs-it'+(b>=60?' ok':'')+'" onclick="frsOpen('+i+')"><span class="frs-n">'+(i+1)+'</span><span class="frs-tx"><b lang="en-GB">'+esc(x[0])+'</b><small>'+esc(x[1])+'</small></span><span class="frs-p">'+(b==null?'—':b+' %')+'</span></button></li>'});
+  return h+'</ol></div>'}
+function frsLv(l){FRS_ST().lv=l;save();renderSpeak()}
+function frsOpen(i){const F=FRS_ST();FRS_RUN.on=F.lv;FRS_RUN.i=i;FRS_RUN.f=null;renderSpeak();setTimeout(()=>{try{say(FRS[F.lv][i][0])}catch(e){}},200)}
+function frsExit(){try{stopSay()}catch(e){}frsStop();FRS_RUN.on=null;renderSpeak()}
+function frsStop(){if(FRS_RUN.rc){const r=FRS_RUN.rc;FRS_RUN.rc=null;try{r.abort()}catch(e){}}}
+function frsRun(){const lv=FRS_RUN.on,i=FRS_RUN.i,L=FRS[lv],q=L[i],f=FRS_RUN.f,last=i===L.length-1;
+  let h='<div class="frs"><div class="frs-top"><button onclick="frsExit()">← Frases</button><span class="msg">Nivel '+lv+' · '+(i+1)+' de '+L.length+'</span></div>'
+   +'<div class="frs-card"><p class="frs-q" lang="en-GB">'+(f&&f.html?f.html:esc(q[0]))+'</p><p class="msg">'+esc(q[1])+'</p>'
+   +'<p class="frs-h" id="frs-h" aria-live="polite">'+(f?(f.pct>=85?'Se entendió todo.':f.pct>=60?'Se entendió casi todo. En rojo, lo que no se oyó claro.':'En rojo, lo que no se oyó claro. Escúchala y prueba otra vez.'):(SR?'Escucha, toca el micrófono y repítela.':'Escucha y repítela en voz alta.'))+'</p></div>'
+   +'<div class="frs-b"><button onclick="say(FRS[FRS_RUN.on][FRS_RUN.i][0])">🔊 Escuchar</button><button onclick="say(FRS[FRS_RUN.on][FRS_RUN.i][0],.6)">🐢 Lento</button>';
+  if(f) h+=(SR?'<button onclick="frsMic()" id="frs-mc">🎙 Otra vez</button>':'')+'<button class="on frs-big" onclick="frsNext()">'+(last?'Terminar':'Siguiente frase')+'</button>';
+  else h+=(SR?'<button class="on frs-big" onclick="frsMic()" id="frs-mc">🎙 Repetir la frase</button>':'')+'<button class="'+(SR?'':'on frs-big ')+'" onclick="frsSaid()">Ya la dije'+(SR?' sin micrófono':'')+'</button>';
+  return h+'</div></div>'}
+function frsSaid(){frsStop();FRS_RUN.f={pct:null,html:null};sfx('ok');renderSpeak()}
+function frsMic(){if(FRS_RUN.rc){frsStop();return}
+  const q=FRS[FRS_RUN.on][FRS_RUN.i][0];try{stopSay()}catch(e){}let t='';const r=FRS_RUN.rc=new SR();r.lang='en-GB';r.interimResults=true;
+  r.onresult=e=>{t=[...e.results].map(z=>z[0].transcript).join(' ').trim();const h=$('frs-h');if(h)h.textContent=t};
+  r.onerror=e=>{const h=$('frs-h');if(h&&h.isConnected)h.textContent=e.error==='not-allowed'?'El micrófono está bloqueado. Permítelo en el navegador o sigue sin él.':e.error==='no-speech'?'No se oyó nada. Acércate un poco y prueba otra vez.':'La voz no está disponible ahora. Puedes seguir sin micrófono.'};
+  r.onend=()=>{if(FRS_RUN.rc!==r)return;FRS_RUN.rc=null;if(!FRS_RUN.on)return;if(!t){renderSpeak();return}
+    const c=cmp(q.split(/\s+/),t.split(/\s+/));FRS_RUN.f=c;const F=FRS_ST(),k=FRS_K(FRS_RUN.on,FRS_RUN.i);F.best[k]=Math.max(F.best[k]||0,c.pct);save();sfx(c.pct>=60?'ok':'tap');renderSpeak()};
+  try{r.start();const b=$('frs-mc');if(b){b.classList.add('rec');b.textContent='Te escucho…'}}catch(e){FRS_RUN.rc=null}}
+function frsNext(){frsStop();try{stopSay()}catch(e){}const L=FRS[FRS_RUN.on];if(FRS_RUN.i>=L.length-1){FRS_RUN.on=null;FRS_RUN.f=null;renderSpeak();return}FRS_RUN.i++;FRS_RUN.f=null;renderSpeak();setTimeout(()=>{try{say(L[FRS_RUN.i][0])}catch(e){}},200)}
 /* ===================== 10. MODOS DE PRÁCTICA ===================== */
 let mode='read';
 const P={k:0,phase:'idle',t0:0};
@@ -11978,7 +12040,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta38';
+const LIBCV='beta39';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
