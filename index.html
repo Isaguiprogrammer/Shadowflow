@@ -2321,6 +2321,12 @@ body.cine .nvtop{display:none}
 /* encabezado, menús y ventanas: solo PC. Lo que se escriba aquí no afecta al otro */
 @media(min-width:801px){
 }
+@media (min-width:801px){
+  .mn-bk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:16px;align-items:stretch}
+  .mn-bk>section{display:flex;flex-direction:column;min-width:0}.mn-s2{grid-column:span 2}.mn-s3{grid-column:span 3}
+  .mn-bk .ue-list{flex:1;grid-template-columns:repeat(auto-fit,minmax(0,1fr));margin:0}
+  .mn-bk .mn-s2 .ue-list{grid-template-columns:repeat(2,minmax(0,1fr))}.mn-bk .mn-s3 .ue-list{grid-template-columns:repeat(3,minmax(0,1fr))}.mn-bk .mn-s1 .ue-list{grid-template-columns:minmax(0,1fr)}
+}
 /* Inicio: solo celular. Lo que se escriba aquí no afecta al otro */
 @media(max-width:800px){
 }
@@ -2416,7 +2422,7 @@ body.cine .nvtop{display:none}
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 32</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 33</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
@@ -2539,7 +2545,7 @@ body.cine .nvtop{display:none}
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 32</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 33</span></div>
  </div>
 </section>
 
@@ -2995,7 +3001,10 @@ function mnGo(m,k){const en=window._mg;if((k==='saved'||k==='prog')&&MIO_SK[m])r
 function mnDraw(){const g=window._mg||'output',e=$('mnv'),en=TL()==='en',L=navL(g),card=(m,x)=>{const n=x[0]==='saved'&&MIO_SK[m]?mioN(MIO_SK[m]):m==='vocab'?{words:Object.keys(S.vocab||{}).length,phrases:(S.phrases||[]).length}[x[0]]:0;
     return '<button class="ue-it" onclick="mnGo(\''+m+'\',\''+x[0]+'\')"><span class="ue-ic">'+x[1]+'</span><span class="ue-tx"><b>'+x[2]+'</b><small>'+(!en&&x[5]||x[3])+'</small></span>'+(n?'<span class="ue-p">'+n+'</span>':'')+'</button>'};
   const grp=(t,H)=>H?'<h3 class="ue-h">'+t+'</h3><div class="ue-list es-m">'+H+'</div>':'',cards=m=>(L.includes(m)?MNU[g][m]:[]).filter(x=>x[4]!=='en'||en).map(x=>card(m,x)).join('');
-  e.innerHTML='<h2>'+mnT(g)+'</h2>'+(g==='english'?grp(en?'Práctica y test':'',cards('use')+cards('test'))+grp('Gramática',cards('learn'))+grp('Vocabulario',cards('vocab')):Object.keys(MNU[g]).map(m=>grp(NAVG[g][m][1],(m==='study'&&cur?'<button class="ue-it" onclick="show(\'study\')"><span class="ue-ic">▶</span><span class="ue-tx"><b>Volver al video</b><small>'+esc(cur.title||'')+'</small></span></button>':'')+cards(m))).join(''))}
+  e.innerHTML='<h2>'+mnT(g)+'</h2>'+(g==='english'?mnBlocks(card,L,en):Object.keys(MNU[g]).map(m=>grp(NAVG[g][m][1],(m==='study'&&cur?'<button class="ue-it" onclick="show(\'study\')"><span class="ue-ic">▶</span><span class="ue-tx"><b>Volver al video</b><small>'+esc(cur.title||'')+'</small></span></button>':'')+cards(m))).join(''))}
+/* Use of English: un bloque con título por cada cosa. n = columnas que ocupa en la PC */
+const MN_B=[['Práctica','use',['use','err'],2],['Test','test',['test'],1],['Gramática','learn',['lv','rev','cal'],3],['Vocabulario','vocab',['words','phrases','review'],3],['Mis clases','vocab',['cls'],1],['Juegos','vocab',['games'],1],['Tutor','vocab',['tutor'],1]];
+function mnBlocks(card,L,en){return '<div class="mn-bk">'+MN_B.map(([t,m,K,n])=>{const H=(L.includes(m)?MNU.english[m]:[]).filter(x=>K.includes(x[0])&&(x[4]!=='en'||en)).map(x=>card(m,x)).join('');return H?'<section class="mn-s'+n+'"><h3 class="ue-h">'+t+'</h3><div class="ue-list es-m">'+H+'</div></section>':''}).join('')+'</div>'}
 function grpTo(v){if(v==='hub')v='english';if(v==='pt')return 'test';if(!NAVG[v])return v;window._mg=v;return 'menu'}
 function navSub(v){if(navMod(v)!=='speak')document.body.classList.remove('sprun');const t=document.querySelector('.tab[data-v="english"] .nvl');if(t)t.textContent=TL()==='en'?'Use of English':'Aprender'}
 function show(v){sNorm();if(v==='files'){show('listening');try{exlSub('cur')}catch(e){}return}if(document.body.classList.contains('cine')&&v!=='study')document.body.classList.remove('cine');
@@ -11863,7 +11872,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta32';
+const LIBCV='beta33';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();

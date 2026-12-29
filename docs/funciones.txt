@@ -539,7 +539,7 @@ GRAM listening/audio-ia.js:106
 GRAM_EN base/idiomas.js:20
 gResult vocabulario/juegos.js:168
 gReveal vocabulario/juegos.js:182
-grpTo base/navegacion.js:25
+grpTo base/navegacion.js:28
 gRush vocabulario/juegos.js:195
 gSaveAllNew vocabulario/juegos.js:55
 gSaveErr vocabulario/juegos.js:303
@@ -983,7 +983,9 @@ mioTab avance/avance.js:84
 mioTrend avance/avance.js:41
 mioWr avance/avance.js:54
 mmss base/gemini.js:33
+MN_B base/navegacion.js:26
 MN_T base/navegacion.js:17
+mnBlocks base/navegacion.js:27
 mnDraw base/navegacion.js:21
 mnGo base/navegacion.js:18
 MNU base/navegacion.js:10
@@ -1110,7 +1112,7 @@ NAV_EN base/navegacion.js:6
 NAVG base/navegacion.js:5
 navL base/navegacion.js:8
 navMod base/navegacion.js:7
-navSub base/navegacion.js:26
+navSub base/navegacion.js:29
 need base/diccionario.js:5
 nextChunk video/practica.js:30
 nextTr base/diccionario.js:42
@@ -1634,7 +1636,7 @@ sgTick seguimiento/seguimiento.js:32
 sgTime seguimiento/seguimiento.js:129
 sgUe seguimiento/seguimiento.js:14
 sgWeek seguimiento/seguimiento.js:132
-show base/navegacion.js:27
+show base/navegacion.js:30
 showOnboarding bienvenida/bienvenida.js:73
 shuffle base/almacen.js:72
 skip video/subtitulos.js:113
@@ -2011,7 +2013,7 @@ unpick video/practica.js:97
 updChips ajustes/ajustes.js:41
 updExN listening/examen.js:46
 updFav video/buscar-y-guardados.js:125
-updHdr base/navegacion.js:56
+updHdr base/navegacion.js:59
 updVlvBadges video/buscar-y-guardados.js:71
 useLyric video/fuentes-subtitulos.js:174
 versionTags video/reproductor.js:61
