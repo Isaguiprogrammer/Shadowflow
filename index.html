@@ -2028,6 +2028,12 @@ body.ms-lk #ms-sh.min{bottom:0}body.ms-pad main{padding-bottom:190px}body.ms-pad
 @media(prefers-reduced-motion:reduce){.ms *,#ms-sh *,#ms-ov,#ms-ov *{animation:none!important}.ms-cr,.ms-al summary::after{transition:none}.ms-ow.ev .a{display:none}}
 /* fin css:inicio */
 
+
+/* acceso fijo a repetir en voz alta */
+#rp-home{display:flex;align-items:center;gap:12px;width:100%;margin:18px 0 0;padding:14px 16px;text-align:left;border-radius:14px;background:color-mix(in srgb,var(--k-speaking) 13%,var(--bg));border:1px solid color-mix(in srgb,var(--k-speaking) 50%,var(--bg));box-shadow:0 3px 0 color-mix(in srgb,var(--k-speaking) 55%,var(--bg));color:var(--t)}
+#rp-home .rp-ic{flex:none;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--k-speaking);color:var(--ci);font-size:1.35rem}
+#rp-home .rp-tx{flex:1;display:grid;gap:2px;min-width:0}#rp-home .rp-tx b{font-size:1.02rem}#rp-home .rp-tx small{color:var(--m);font-size:.86rem}
+#rp-home .cr-ar{color:var(--k-speaking);font-size:1.3rem;font-weight:700}
 /* css:bienvenida */
 #onb{background:var(--bg);overflow:hidden;color:var(--t)}#bv{height:100%}
 .bv-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -2504,7 +2510,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 37</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 38</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
@@ -2627,7 +2633,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 37</span></div>
+  <div class="st-foot"><span class="msg">ShadowFlow Beta 38</span></div>
  </div>
 </section>
 
@@ -11972,7 +11978,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta37';
+const LIBCV='beta38';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -15674,6 +15680,11 @@ SF_MERGE.push((m,cl,lo)=>{cl=cl||{};lo=lo||{};m.mis=msMerge(cl.mis,lo.mis);if(!m
 delete TUT.home;
 /* ==== fin módulo:inicio ==== */
 
+
+/* acceso fijo a «Repite en voz alta» en Inicio (antes solo salía si la misión de hoy lo elegía) */
+function msRepHome(){const el=$('home');if(!el)return;const old=$('rp-home');if(old)old.remove();if(TL()!=='en')return;
+  el.insertAdjacentHTML('beforeend','<button id="rp-home" class="rp-home" onclick="msRep()"><span class="rp-ic" aria-hidden="true">🎙</span><span class="rp-tx"><b>Repite una frase en voz alta</b><small>Escuchas, la dices y te digo qué se entendió</small></span><span class="cr-ar" aria-hidden="true">→</span></button>')}
+{const _rh=renderHome;renderHome=function(){const r=_rh.apply(this,arguments);try{msRepHome()}catch(e){}return r}}
 /* ==== módulo:bienvenida ==== */
 
 /* ==== fin módulo:bienvenida ==== */

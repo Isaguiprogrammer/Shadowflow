@@ -97,12 +97,12 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 ## inicio
 - `src/inicio/estilos-viejos.css` · 39 líneas, 5 KB
 - `src/inicio/estilos-v28.css` · 192 líneas, 23 KB
-- `src/inicio/estilos.css` · 83 líneas, 17 KB
+- `src/inicio/estilos.css` · 89 líneas, 18 KB
 - `src/inicio/cel.css` · 3 líneas, 1 KB
 - `src/inicio/pc.css` · 3 líneas, 1 KB
 - `src/inicio/pantalla.html` · 3 líneas, 1 KB
 - `src/inicio/viejo.js` · 22 líneas, 3 KB · 34. INICIO (dashboard)
-- `src/inicio/inicio.js` · 283 líneas, 55 KB · módulo:inicio
+- `src/inicio/inicio.js` · 288 líneas, 56 KB · módulo:inicio
 
 ## listening
 - `src/listening/estilos.css` · 48 líneas, 6 KB

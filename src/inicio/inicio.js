@@ -281,3 +281,8 @@ SF_MERGE.push((m,cl,lo)=>{cl=cl||{};lo=lo||{};m.mis=msMerge(cl.mis,lo.mis);if(!m
 delete TUT.home;
 /* ==== fin módulo:inicio ==== */
 
+
+/* acceso fijo a «Repite en voz alta» en Inicio (antes solo salía si la misión de hoy lo elegía) */
+function msRepHome(){const el=$('home');if(!el)return;const old=$('rp-home');if(old)old.remove();if(TL()!=='en')return;
+  el.insertAdjacentHTML('beforeend','<button id="rp-home" class="rp-home" onclick="msRep()"><span class="rp-ic" aria-hidden="true">🎙</span><span class="rp-tx"><b>Repite una frase en voz alta</b><small>Escuchas, la dices y te digo qué se entendió</small></span><span class="cr-ar" aria-hidden="true">→</span></button>')}
+{const _rh=renderHome;renderHome=function(){const r=_rh.apply(this,arguments);try{msRepHome()}catch(e){}return r}}

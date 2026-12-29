@@ -1078,6 +1078,7 @@ msRecNew inicio/inicio.js:67
 msRecs inicio/inicio.js:62
 msRep inicio/inicio.js:244
 msRepDraw inicio/inicio.js:246
+msRepHome inicio/inicio.js:286
 msRepNx inicio/inicio.js:253
 msRkBtn inicio/inicio.js:193
 msRoll inicio/inicio.js:50
