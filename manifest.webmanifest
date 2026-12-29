@@ -1,6 +1,6 @@
 {
- "name": "ShadowFlow",
- "short_name": "ShadowFlow",
+ "name": "Replay Me",
+ "short_name": "Replay Me",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",

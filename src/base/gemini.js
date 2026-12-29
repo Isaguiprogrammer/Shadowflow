@@ -10,7 +10,7 @@ setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getIt
     if(document.hidden){was=m.p()?Date.now():null;if(was)[300,1200,3000].forEach(t=>setTimeout(()=>{if(document.hidden&&was&&!m.p())try{m.play()}catch(e){}},t))}
     else{was=null}}catch(e){}});
   try{if('mediaSession' in navigator){const m=()=>med();navigator.mediaSession.setActionHandler('play',()=>{const x=m();x&&x.play()});navigator.mediaSession.setActionHandler('pause',()=>{const x=m();x&&x.pause()});
-    setInterval(()=>{try{const x=m();if(x&&x.p()&&cur&&cur.title){navigator.mediaSession.metadata=new MediaMetadata({title:cleanTitle?cleanTitle(cur.title):cur.title,artist:'ShadowFlow'});navigator.mediaSession.playbackState='playing'}}catch(e){}},4000)}}catch(e){}
+    setInterval(()=>{try{const x=m();if(x&&x.p()&&cur&&cur.title){navigator.mediaSession.metadata=new MediaMetadata({title:cleanTitle?cleanTitle(cur.title):cur.title,artist:'Replay Me'});navigator.mediaSession.playbackState='playing'}}catch(e){}},4000)}}catch(e){}
 })();
 
 setTimeout(()=>{try{if(!S.gkey)wPing()}catch(e){}},1200);

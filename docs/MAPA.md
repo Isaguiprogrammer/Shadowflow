@@ -42,7 +42,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/navegacion.css` · 33 líneas, 5 KB
 - `src/base/cel.css` · 3 líneas, 1 KB
 - `src/base/pc.css` · 8 líneas, 1 KB
-- `src/base/colores.css` · 72 líneas, 7 KB
+- `src/base/colores.css` · 79 líneas, 7 KB
 - `src/base/cuerpo.html` · 29 líneas, 4 KB
 - `src/base/pantallas-vacias.html` · 10 líneas, 1 KB
 - `src/base/pie.html` · 10 líneas, 1 KB
@@ -111,7 +111,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/listening/barra-e-historial.js` · 69 líneas, 12 KB · 3b. LISTENING: barra, archivos e historial
 - `src/listening/examen.js` · 276 líneas, 22 KB · 19. EXAMEN · LISTENING (estilo Navigate)
 - `src/listening/audio-ia.js` · 588 líneas, 83 KB · 25. LISTENING: AUDIO GENERADO CON IA (speechSynthesis o Gemini TTS)
-- `src/listening/audios-locales.js` · 105 líneas, 20 KB · v33: Echo (mascota), reproductor propio y Audios locales
+- `src/listening/audios-locales.js` · 107 líneas, 21 KB · v33: Echo (mascota), reproductor propio y Audios locales
 - `src/listening/ruta-vieja.js` · 115 líneas, 16 KB · RUTA DE LISTENING
 - `src/listening/listening-en.js` · 232 líneas, 47 KB · módulo:listening
 

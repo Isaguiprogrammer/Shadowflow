@@ -70,9 +70,9 @@ function importData(f){
     try{
       const j=JSON.parse(r.result),d=j&&j.app==='ShadowFlow'&&j.data?j.data:j;
       if(!d||typeof d!=='object'||Array.isArray(d)||!('vocab' in d||'favs' in d||'cache' in d))throw new Error('bad');
-      if(!confirm('¿Importar este respaldo? Reemplazará los datos actuales de ShadowFlow ('+Object.keys(d.vocab||{}).length+' palabras, '+(d.phrases||[]).length+' frases).'))return;
+      if(!confirm('¿Importar este respaldo? Reemplazará los datos actuales de Replay Me ('+Object.keys(d.vocab||{}).length+' palabras, '+(d.phrases||[]).length+' frases).'))return;
       ['gkey','apikey','aikey','owner','wcap'].forEach(k=>{try{delete d[k]}catch(e){}});Object.assign(S,d);sNorm();(async()=>{await idbReady;IDB.last={};await persistNow(true);toast('Respaldo importado');setTimeout(()=>location.reload(),400)})();
-    }catch(e){toast('Archivo inválido: no es un respaldo de ShadowFlow')}
+    }catch(e){toast('Archivo inválido: no es un respaldo de Replay Me')}
   };
   r.readAsText(f);
 }

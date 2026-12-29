@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ShadowFlow</title>
+<title>Replay Me</title>
 <meta name="theme-color" content="#10161e">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -2518,6 +2518,13 @@ html body #w-types button.on{border:2px solid var(--c);background:color-mix(in s
 html body :is(#v-speak,#v-writing,#v-use,#v-learn,#v-vocab,#v-reading,#v-study) :is(.ue-it,.rp-card) .ue-p{background:var(--bg)}
 /* racha: ámbar vivo también en claro */
 html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#10141a}
+
+/* el logo se mueve cuando la app habla o reproduce */
+.sfwave rect{transform-box:fill-box;transform-origin:center}
+.sfwave.talk rect,.sfp-ov.playing .sfwave rect{animation:sfwv .9s ease-in-out infinite}
+.sfwave .b1{animation-delay:-.2s!important}.sfwave .b2{animation-delay:-.45s!important}.sfwave .b3{animation-delay:-.65s!important}.sfwave .b4{animation-delay:-.8s!important}
+@keyframes sfwv{50%{transform:scaleY(.55)}}
+@media(prefers-reduced-motion:reduce){.sfwave rect{animation:none!important}}
 </style>
 </head>
 <body>
@@ -2530,7 +2537,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">ShadowFlow <small>Beta 39</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">Replay Me <small>Beta 40</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Output</span></button>
@@ -2653,7 +2660,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">ShadowFlow Beta 39</span></div>
+  <div class="st-foot"><span class="msg">Replay Me Beta 40</span></div>
  </div>
 </section>
 
@@ -4294,7 +4301,7 @@ function xmResHtml(r){const e=r.ex,x=e.res;if(!x)return '';
   h+='<div class="sp-crs">'+XM_CR.map(c=>{const v=x.sc[c[0]];return '<div><span>'+c[1]+'</span><b>'+(v==null?'—':v+'/'+c[2])+'</b><div class="ue-bar"><i style="width:'+(v||0)/c[2]*100+'%"></i></div></div>'}).join('')+'</div>'+(x.sc.pro==null?'<p class="msg">Sin audio disponible: la pronunciación no cuenta en esta nota.</p>':'')+(e.cut?'<p class="msg">Hablaste mucho: la IA escuchó los primeros 5 minutos y medio, y leyó el resto.</p>':'');
   if(x.qs.length)h+='<h3 class="ue-h">Pregunta por pregunta</h3><div class="xm-q">'+x.qs.map(q=>'<div><span>'+({good:'✅ Bien',fair:'🟡 Regular',poor:'🔴 Mal',none:'⬜ Sin respuesta'})[q.ok]+'</span><b>'+esc(q.q)+'</b><small>'+esc(q.c)+'</small></div>').join('')+'</div>';
   if(x.miss.length)h+='<h3 class="ue-h">Qué te falta</h3>'+x.miss.map((t,i)=>'<div class="ue-b g"><small>'+(i+1)+'</small>'+esc(t)+'</div>').join('');
-  return h+'<p class="msg">Nota estimada por la IA con criterios de ShadowFlow; no es la nota oficial del Británico.</p>'}
+  return h+'<p class="msg">Nota estimada por la IA con criterios de Replay Me; no es la nota oficial del Británico.</p>'}
 
 /* ---- Esquemas: tipos de respuesta ---- */
 const tyAll=()=>[...XM.d.tipos,...(spS().mt||[])];
@@ -5327,9 +5334,9 @@ function importData(f){
     try{
       const j=JSON.parse(r.result),d=j&&j.app==='ShadowFlow'&&j.data?j.data:j;
       if(!d||typeof d!=='object'||Array.isArray(d)||!('vocab' in d||'favs' in d||'cache' in d))throw new Error('bad');
-      if(!confirm('¿Importar este respaldo? Reemplazará los datos actuales de ShadowFlow ('+Object.keys(d.vocab||{}).length+' palabras, '+(d.phrases||[]).length+' frases).'))return;
+      if(!confirm('¿Importar este respaldo? Reemplazará los datos actuales de Replay Me ('+Object.keys(d.vocab||{}).length+' palabras, '+(d.phrases||[]).length+' frases).'))return;
       ['gkey','apikey','aikey','owner','wcap'].forEach(k=>{try{delete d[k]}catch(e){}});Object.assign(S,d);sNorm();(async()=>{await idbReady;IDB.last={};await persistNow(true);toast('Respaldo importado');setTimeout(()=>location.reload(),400)})();
-    }catch(e){toast('Archivo inválido: no es un respaldo de ShadowFlow')}
+    }catch(e){toast('Archivo inválido: no es un respaldo de Replay Me')}
   };
   r.readAsText(f);
 }
@@ -5939,11 +5946,11 @@ function renderPlan(){
 function plRem(){const P=plS();P.rem.on=$('pl-rem').checked;P.rem.time=$('pl-rt').value||'20:00';save();if(P.rem.on)plPerm(true);toast(P.rem.on?'🔔 Aviso diario a las '+P.rem.time:'Aviso desactivado')}
 async function plPerm(silent){try{if(!('Notification' in window))return;if(Notification.permission==='default')await Notification.requestPermission();if(!silent)renderPlan()}catch(e){}}
 function plIcs(){const P=plS(),[hh,mm]=(P.rem.time||'20:00').split(':'),pad=n=>String(n).padStart(2,'0'),d=new Date(),dt=d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate());
-  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//ShadowFlow//ES','BEGIN:VEVENT','UID:shadowflow-daily@shadowflow','DTSTAMP:'+dt+'T000000Z','DTSTART:'+dt+'T'+hh+mm+'00','DURATION:PT15M','RRULE:FREQ=DAILY','SUMMARY:ShadowFlow: tu práctica de hoy','DESCRIPTION:Abre ShadowFlow y haz tu plan del día (10 minutos bastan).','BEGIN:VALARM','TRIGGER:PT0M','ACTION:DISPLAY','DESCRIPTION:ShadowFlow: tu práctica de hoy','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//ShadowFlow//ES','BEGIN:VEVENT','UID:shadowflow-daily@shadowflow','DTSTAMP:'+dt+'T000000Z','DTSTART:'+dt+'T'+hh+mm+'00','DURATION:PT15M','RRULE:FREQ=DAILY','SUMMARY:Replay Me: tu práctica de hoy','DESCRIPTION:Abre ShadowFlow y haz tu plan del día (10 minutos bastan).','BEGIN:VALARM','TRIGGER:PT0M','ACTION:DISPLAY','DESCRIPTION:Replay Me: tu práctica de hoy','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='shadowflow-recordatorio.ics';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);toast('Abre el archivo para añadirlo a tu calendario')}
 function plNotify(title,body){try{if('Notification' in window&&Notification.permission==='granted'){if(navigator.serviceWorker&&navigator.serviceWorker.ready)navigator.serviceWorker.ready.then(r=>r.showNotification(title,{body,icon:'icon-192.png',tag:'sf-'+title})).catch(()=>new Notification(title,{body}));else new Notification(title,{body})}else toast('🔔 '+title+' — '+body)}catch(e){}}
 function plNotifTick(){try{const P=plS(),now=new Date(),k=dayKey(),hm=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');
-  if(P.rem.on&&hm>=P.rem.time&&P.nt['d'+k]!==1){P.nt['d'+k]=1;const au=plAuto(k).filter(x=>!x.done),us=plTasks(k).filter(x=>!plIsDone(x,k));const n=au.length+us.length;if(n)plNotify('ShadowFlow · tu práctica de hoy','Te quedan '+n+' cosas: '+(us[0]?us[0].txt:au[0].t));else plNotify('ShadowFlow','¡Hoy ya cumpliste tu plan! 🎉');save()}
+  if(P.rem.on&&hm>=P.rem.time&&P.nt['d'+k]!==1){P.nt['d'+k]=1;const au=plAuto(k).filter(x=>!x.done),us=plTasks(k).filter(x=>!plIsDone(x,k));const n=au.length+us.length;if(n)plNotify('Replay Me · tu práctica de hoy','Te quedan '+n+' cosas: '+(us[0]?us[0].txt:au[0].t));else plNotify('Replay Me','¡Hoy ya cumpliste tu plan! 🎉');save()}
   plTasks(k).forEach(x=>{if(x.t&&!plIsDone(x,k)&&hm>=x.t&&P.nt[x.id+k]!==1){P.nt[x.id+k]=1;plNotify('📅 '+x.t,x.txt);save()}});
   const ks=Object.keys(P.nt);if(ks.length>200){ks.slice(0,100).forEach(q=>delete P.nt[q])}}catch(e){}}
 setInterval(plNotifTick,30000);setTimeout(()=>{plNotifTick();try{const P=plS(),k=dayKey();if(!P.nt['o'+k]&&S.onboarded){P.nt['o'+k]=1;const n=plAuto(k).filter(x=>!x.done).length+plTasks(k).filter(x=>!plIsDone(x,k)).length;if(n&&plTasks(k).length)toast('📅 Hoy tienes '+plTasks(k).length+(plTasks(k).length>1?' tareas tuyas':' tarea tuya')+' en el plan');save()}}catch(e){}},9000);
@@ -5961,7 +5968,7 @@ setTimeout(()=>{try{if(!S.onboarded)return;const j=JSON.parse(localStorage.getIt
     if(document.hidden){was=m.p()?Date.now():null;if(was)[300,1200,3000].forEach(t=>setTimeout(()=>{if(document.hidden&&was&&!m.p())try{m.play()}catch(e){}},t))}
     else{was=null}}catch(e){}});
   try{if('mediaSession' in navigator){const m=()=>med();navigator.mediaSession.setActionHandler('play',()=>{const x=m();x&&x.play()});navigator.mediaSession.setActionHandler('pause',()=>{const x=m();x&&x.pause()});
-    setInterval(()=>{try{const x=m();if(x&&x.p()&&cur&&cur.title){navigator.mediaSession.metadata=new MediaMetadata({title:cleanTitle?cleanTitle(cur.title):cur.title,artist:'ShadowFlow'});navigator.mediaSession.playbackState='playing'}}catch(e){}},4000)}}catch(e){}
+    setInterval(()=>{try{const x=m();if(x&&x.p()&&cur&&cur.title){navigator.mediaSession.metadata=new MediaMetadata({title:cleanTitle?cleanTitle(cur.title):cur.title,artist:'Replay Me'});navigator.mediaSession.playbackState='playing'}}catch(e){}},4000)}}catch(e){}
 })();
 
 setTimeout(()=>{try{if(!S.gkey)wPing()}catch(e){}},1200);
@@ -7319,7 +7326,7 @@ const BV_S={
  lesson(){return obLHtml()},
  done(){const n=OBL.words.length;return '<div class="bv-win">'+SF_MARK(84,true)+bvH('Práctica terminada','Acertaste '+OBL.ok+' de '+OBL.n+'. '+(OBL.ok<OBL.n?'Lo que falló ya lo repetiste.':'Sin fallos.'))+'<ul class="bv-ws">'+OBL.words.map(w=>'<li><b lang="'+bvCode()+'">'+esc(w[0])+'</b><span>'+esc(w[1])+'</span></li>').join('')+'</ul><p class="bv-n">Estas '+n+' palabras ya están en Vocabulario.</p></div>'+bvFoot(bvCta('Continuar','obNext()'))},
  goal(){const g=S.onb.g||0;return bvH('¿Cuánto tiempo tienes al día?','Elige algo que también puedas cumplir en un día complicado.')+'<div class="bv-list">'+OB_GOAL.map((x,i)=>bvOpt(i+1,'<span class="bv-mn"><b>'+x[0]+'</b> min</span><span class="bv-tx"><span>'+x[1]+'</span></span>'+(g===x[0]?ic('check',20):''),'bvGoal('+x[0]+')',g===x[0]?'on':'')).join('')+'</div><p class="bv-n">Puedes cambiarlo en Inicio.</p>'},
- rem(){const t=BV.rt||(BV.rt=plS().rem.time||'20:00'),H=[['08:00','Por la mañana'],['13:00','A mediodía'],['20:00','Por la noche']];return bvH('¿A qué hora te aviso?','Un aviso al día para tus '+(S.goal||10)+' minutos. El navegador te pedirá permiso.')+'<div class="bv-list">'+H.map((x,i)=>bvOpt(i+1,'<span class="bv-mn"><b>'+x[0].replace(/^0/,'')+'</b></span><span class="bv-tx"><span>'+x[1]+'</span></span>'+(t===x[0]?ic('check',20):''),"BV.rt='"+x[0]+"';renderOb()",t===x[0]?'on':'')).join('')+'</div><label class="bv-lb row">Otra hora<input id="bv-t" class="bv-in" type="time" value="'+t+'" onchange="if(this.value){BV.rt=this.value;renderOb()}"></label>'+bvMsg()+'<p class="bv-n">Suena mientras ShadowFlow está abierta. Para que suene siempre, <button class="bv-in-lk" onclick="bvIcs()">añádelo a tu calendario</button>.</p>'+bvFoot(bvCta('Avisarme a las '+t.replace(/^0/,''),'bvRem()')+'<button class="bv-lk" onclick="obNext()">Sin avisos</button>')},
+ rem(){const t=BV.rt||(BV.rt=plS().rem.time||'20:00'),H=[['08:00','Por la mañana'],['13:00','A mediodía'],['20:00','Por la noche']];return bvH('¿A qué hora te aviso?','Un aviso al día para tus '+(S.goal||10)+' minutos. El navegador te pedirá permiso.')+'<div class="bv-list">'+H.map((x,i)=>bvOpt(i+1,'<span class="bv-mn"><b>'+x[0].replace(/^0/,'')+'</b></span><span class="bv-tx"><span>'+x[1]+'</span></span>'+(t===x[0]?ic('check',20):''),"BV.rt='"+x[0]+"';renderOb()",t===x[0]?'on':'')).join('')+'</div><label class="bv-lb row">Otra hora<input id="bv-t" class="bv-in" type="time" value="'+t+'" onchange="if(this.value){BV.rt=this.value;renderOb()}"></label>'+bvMsg()+'<p class="bv-n">Suena mientras Replay Me está abierta. Para que suene siempre, <button class="bv-in-lk" onclick="bvIcs()">añádelo a tu calendario</button>.</p>'+bvFoot(bvCta('Avisarme a las '+t.replace(/^0/,''),'bvRem()')+'<button class="bv-lk" onclick="obNext()">Sin avisos</button>')},
  save(){const p=bvPh();return bvH('Para no perder lo que hiciste','Tu frase, tus palabras y tu avance están solo en este aparato. Con tu cuenta los tienes también en los demás.')+'<div class="bv-ac">'+bvGoogle()+bvMsg()+'</div>'+bvFoot('<button class="bv-2" onclick="obEnd()">Ahora no, ir a Inicio</button>')}
 };
 const bvGoogle=()=>'<div id="gis-ob"></div><button class="gfb bv-gg" onclick="obGoogle()">'+GSVG+'<span>Continuar con Google</span></button>';
@@ -11243,7 +11250,7 @@ function vidGate(id){if(isPrem())return true;S.vidU=S.vidU||[];if(S.vidU.include
 function pwShow(lv){let el=$('pw');if(!el){el=document.createElement('div');el.id='pw';document.body.appendChild(el)}
   const why=lv==='videos'?'Ya usaste tus '+FREE_VID+' videos gratis.':lv==='exam'?'Este examen es parte de Premium.':lv&&lv!=='Habla'?'Las clases de '+esc(lv)+' que siguen son parte de Premium.':'Esta clase es parte de Premium.';
   const F=[['cap','Las '+GRAM.length+' clases de A1 a C2','Pizarra, práctica, prueba y casos reales'],['spark','B1, B2, C1 y C2 completos','Lo que piden Cambridge, IELTS y las empresas'],['check','Exámenes de todos los niveles','Con lectura, audio y revisión de errores'],['head','Videos y audios sin límite','Con subtítulos que siguen la voz'],['pen','Writing y Reading con IA','Corrección y textos nuevos cuando quieras'],['cards','Sin anuncios','Solo tú y el inglés']];
-  el.innerHTML='<div class="pw-bg" onclick="pwHide()"></div><div class="pw-card"><button class="og-ico pw-x" onclick="pwHide()">'+ic('x')+'</button><div class="pw-top">'+SF_MARK(64,true)+'<div><span class="pw-badge">PREMIUM</span><h2>Desbloquea todo ShadowFlow</h2><p class="msg">'+why+' Gratis tienes: 5 clases de A1, 5 de A2, 3 de B1, los exámenes A1–A2 y '+FREE_VID+' videos.</p></div></div>'
+  el.innerHTML='<div class="pw-bg" onclick="pwHide()"></div><div class="pw-card"><button class="og-ico pw-x" onclick="pwHide()">'+ic('x')+'</button><div class="pw-top">'+SF_MARK(64,true)+'<div><span class="pw-badge">PREMIUM</span><h2>Desbloquea todo Replay Me</h2><p class="msg">'+why+' Gratis tienes: 5 clases de A1, 5 de A2, 3 de B1, los exámenes A1–A2 y '+FREE_VID+' videos.</p></div></div>'
    +'<div class="pw-feat">'+F.map(f=>'<div><span class="hm-ti" style="--c:var(--a)">'+ic(f[0],18)+'</span><div><b>'+f[1]+'</b><small>'+f[2]+'</small></div></div>').join('')+'</div>'
    +'<div class="pw-plans"><button class="pw-plan" onclick="pwPick(this)"><b>Mensual</b><span class="pw-pr">US$ 4.99</span><small>al mes</small></button><button class="pw-plan on" onclick="pwPick(this)"><i class="pw-best">Ahorra 33%</i><b>Anual</b><span class="pw-pr">US$ 39.99</span><small>US$ 3.33 al mes</small></button></div>'
    +'<button class="og-cta" disabled>Muy pronto</button><p class="msg pw-note">Vista previa: los pagos todavía no están activos. Precios de ejemplo.</p><button class="og-sec" onclick="pwHide()">Seguir con el plan gratis</button></div>';
@@ -11361,7 +11368,9 @@ function pandaSVG(o){o=o||{};const u=o.uid||'pm',bg=o.bg!==false;
   +'<defs><linearGradient id="'+u+'bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--d4)"/><stop offset=".55" style="stop-color:var(--d3)"/><stop offset="1" style="stop-color:var(--d2)"/></linearGradient><radialGradient id="'+u+'gl" cx=".5" cy=".42" r=".6"><stop offset="0" style="stop-color:var(--a)" stop-opacity=".45"/><stop offset="1" style="stop-color:var(--a)" stop-opacity="0"/></radialGradient><linearGradient id="'+u+'hp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--a2)"/><stop offset="1" style="stop-color:var(--a3)"/></linearGradient><linearGradient id="'+u+'cp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--a)"/><stop offset="1" style="stop-color:var(--a3)"/></linearGradient><radialGradient id="'+u+'fc" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#c8944f"/><stop offset=".5" stop-color="#8a5a2b"/><stop offset="1" stop-color="#3f2711"/></radialGradient><radialGradient id="'+u+'mz" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#fff7e4"/><stop offset=".65" stop-color="#ecd7ac"/><stop offset="1" stop-color="#c39a61"/></radialGradient><radialGradient id="'+u+'ey" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#fde68a"/><stop offset=".55" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><linearGradient id="'+u+'bk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcd34d"/><stop offset="1" stop-color="#c2670a"/></linearGradient><radialGradient id="'+u+'sh" cx=".5" cy=".5" r=".55"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#1c0e04" stop-opacity=".55"/></radialGradient></defs>'
   +(bg?'<rect width="512" height="512" rx="120" fill="url(#'+u+'bg)"/><rect width="512" height="512" rx="120" fill="url(#'+u+'gl)"/>':'')
   +'<g class="pd-head"><g class="pd-ears"><path class="dr" style="--d:.05s" d="M112 196 C92 150 96 108 112 84 C150 98 188 124 206 156 Z" fill="#5a3818" stroke="#1c0e04" stroke-width="7" stroke-linejoin="round"/><path class="dr" style="--d:.1s" d="M400 196 C420 150 416 108 400 84 C362 98 324 124 306 156 Z" fill="#5a3818" stroke="#1c0e04" stroke-width="7" stroke-linejoin="round"/><path class="fi" d="M118 176 C108 148 110 122 118 104 C146 118 168 134 182 152 Z" fill="#c8944f" opacity=".55"/><path class="fi" d="M394 176 C404 148 402 122 394 104 C366 118 344 134 330 152 Z" fill="#c8944f" opacity=".55"/></g><path class="dr" style="--d:.15s" d="M256 122 C350 122 432 190 432 292 C432 388 362 452 256 452 C150 452 80 388 80 292 C80 190 162 122 256 122 Z" fill="url(#'+u+'fc)" stroke="#1c0e04" stroke-width="4" stroke-linejoin="round"/><path class="fi" d="M256 122 C350 122 432 190 432 292 C432 388 362 452 256 452 C150 452 80 388 80 292 C80 190 162 122 256 122 Z" fill="url(#'+u+'sh)"/><g class="fi" stroke="#2a1608" stroke-width="3" stroke-linecap="round" fill="none" opacity=".5"><path d="M118 300 q10 -14 22 -2"/><path d="M104 336 q10 -14 22 -2"/><path d="M130 372 q10 -14 22 -2"/><path d="M394 300 q-10 -14 -22 -2"/><path d="M408 336 q-10 -14 -22 -2"/><path d="M382 372 q-10 -14 -22 -2"/><path d="M168 410 q10 -14 22 -2"/><path d="M344 410 q-10 -14 -22 -2"/><path d="M256 424 q10 -14 22 -2"/><path d="M226 424 q-10 -14 -22 -2"/></g><g class="fi" stroke="#e7c58d" stroke-width="2.6" stroke-linecap="round" fill="none" opacity=".35"><path d="M150 190 L168 214"/><path d="M178 160 L190 192"/><path d="M362 190 L344 214"/><path d="M334 160 L322 192"/><path d="M256 140 L256 172"/></g><path class="dr" style="--d:.35s" d="M256 246 C270 214 314 198 350 214 C392 232 410 290 386 336 C364 376 308 388 272 360 L256 346 L240 360 C204 388 148 376 126 336 C102 290 120 232 162 214 C198 198 242 214 256 246 Z" fill="url(#'+u+'mz)" stroke="#8a5f2b" stroke-width="4" stroke-linejoin="round"/><g class="fi" stroke="#b68a52" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".55"><path d="M256 250 L256 300"/><path d="M206 214 C190 232 176 252 170 276"/><path d="M306 214 C322 232 336 252 342 276"/><path d="M148 300 C160 330 184 350 212 356"/><path d="M364 300 C352 330 328 350 300 356"/></g><g class="pd-eyes"><circle cx="190" cy="274" r="56" fill="#1c0e04"/><circle cx="190" cy="274" r="50" fill="url(#'+u+'ey)"/><circle cx="190" cy="274" r="23" fill="#050201"/><circle cx="178" cy="262" r="8" fill="#fff" opacity=".9"/><circle cx="200" cy="288" r="3.5" fill="#fff" opacity=".6"/><circle cx="322" cy="274" r="56" fill="#1c0e04"/><circle cx="322" cy="274" r="50" fill="url(#'+u+'ey)"/><circle cx="322" cy="274" r="23" fill="#050201"/><circle cx="310" cy="262" r="8" fill="#fff" opacity=".9"/><circle cx="332" cy="288" r="3.5" fill="#fff" opacity=".6"/></g><path class="fi" d="M124 232 C150 206 206 202 244 236 C214 228 170 232 124 232 Z" fill="#2a1608"/><path class="fi" d="M388 232 C362 206 306 202 268 236 C298 228 342 232 388 232 Z" fill="#2a1608"/><path class="dr" style="--d:.5s" d="M256 262 C276 274 280 308 256 352 C232 308 236 274 256 262 Z" fill="url(#'+u+'bk)" stroke="#3a1c05" stroke-width="4" stroke-linejoin="round"/><path class="fi" d="M256 272 C264 282 266 300 256 322" stroke="#fff3c4" stroke-width="4" fill="none" stroke-linecap="round" opacity=".6"/><g class="pd-mouth"><path class="ln" style="--d:.55s" d="M256 322 L256 352" stroke="#3a1c05" stroke-width="5" fill="none" stroke-linecap="round"/><path class="fi" d="M244 330 C246 344 250 352 256 356 C262 352 266 344 268 330 C262 336 250 336 244 330 Z" fill="#92400e" stroke="#3a1c05" stroke-width="3" stroke-linejoin="round"/></g></g><g class="pd-hp"><path class="ln" style="--d:.7s" d="M92 262 C92 92 420 92 420 262" stroke="url(#'+u+'hp)" stroke-width="26" fill="none" stroke-linecap="round"/><g class="pd-cup l"><rect x="58" y="222" width="62" height="112" rx="28" fill="url(#'+u+'cp)"/><rect x="72" y="244" width="20" height="68" rx="10" fill="#fff" opacity=".35"/></g><g class="pd-cup r"><rect x="392" y="222" width="62" height="112" rx="28" fill="url(#'+u+'cp)"/></g></g><path class="pd-w l" d="M36 250 q-16 28 0 56" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" opacity=".8"/><path class="pd-w r" d="M476 250 q16 28 0 56" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" opacity=".8"/></svg>'}
-function SF_MARK(s,talk){return pandaSVG({size:s,talk,uid:'pm'+(s|0)})}
+/* logo: la voz (amarillo) y su sombra (azul). El búho sigue solo en los rangos del Inicio. */
+function SF_MARK(s,talk){const B=[[112,196,120],[184,116,208],[256,166,180],[328,188,208],[400,196,120]],r=(d,dy,c)=>B.map((b,i)=>'<rect class="b'+i+'" x="'+(b[0]+d-24)+'" y="'+(b[1]+dy)+'" width="48" height="'+b[2]+'" rx="24" fill="'+c+'"/>').join('');
+  return '<svg class="sfmark sfwave'+(talk?' talk':'')+'" viewBox="0 0 512 512" width="'+s+'" height="'+s+'" aria-hidden="true"><rect x="8" y="8" width="496" height="496" rx="112" fill="#111528" stroke="#3b4574" stroke-width="16"/>'+r(18,18,'#5b6cff')+r(-8,-8,'#ffd23f')+'</svg>'}
 
 try{const h=$('hlogo');if(h)h.innerHTML=SF_MARK(34)}catch(e){}
 
@@ -12040,7 +12049,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta39';
+const LIBCV='beta40';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();

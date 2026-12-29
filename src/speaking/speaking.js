@@ -194,7 +194,7 @@ function xmResHtml(r){const e=r.ex,x=e.res;if(!x)return '';
   h+='<div class="sp-crs">'+XM_CR.map(c=>{const v=x.sc[c[0]];return '<div><span>'+c[1]+'</span><b>'+(v==null?'—':v+'/'+c[2])+'</b><div class="ue-bar"><i style="width:'+(v||0)/c[2]*100+'%"></i></div></div>'}).join('')+'</div>'+(x.sc.pro==null?'<p class="msg">Sin audio disponible: la pronunciación no cuenta en esta nota.</p>':'')+(e.cut?'<p class="msg">Hablaste mucho: la IA escuchó los primeros 5 minutos y medio, y leyó el resto.</p>':'');
   if(x.qs.length)h+='<h3 class="ue-h">Pregunta por pregunta</h3><div class="xm-q">'+x.qs.map(q=>'<div><span>'+({good:'✅ Bien',fair:'🟡 Regular',poor:'🔴 Mal',none:'⬜ Sin respuesta'})[q.ok]+'</span><b>'+esc(q.q)+'</b><small>'+esc(q.c)+'</small></div>').join('')+'</div>';
   if(x.miss.length)h+='<h3 class="ue-h">Qué te falta</h3>'+x.miss.map((t,i)=>'<div class="ue-b g"><small>'+(i+1)+'</small>'+esc(t)+'</div>').join('');
-  return h+'<p class="msg">Nota estimada por la IA con criterios de ShadowFlow; no es la nota oficial del Británico.</p>'}
+  return h+'<p class="msg">Nota estimada por la IA con criterios de Replay Me; no es la nota oficial del Británico.</p>'}
 
 /* ---- Esquemas: tipos de respuesta ---- */
 const tyAll=()=>[...XM.d.tipos,...(spS().mt||[])];

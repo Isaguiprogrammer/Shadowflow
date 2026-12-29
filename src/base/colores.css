@@ -70,3 +70,10 @@ html body #w-types button.on{border:2px solid var(--c);background:color-mix(in s
 html body :is(#v-speak,#v-writing,#v-use,#v-learn,#v-vocab,#v-reading,#v-study) :is(.ue-it,.rp-card) .ue-p{background:var(--bg)}
 /* racha: ámbar vivo también en claro */
 html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#10141a}
+
+/* el logo se mueve cuando la app habla o reproduce */
+.sfwave rect{transform-box:fill-box;transform-origin:center}
+.sfwave.talk rect,.sfp-ov.playing .sfwave rect{animation:sfwv .9s ease-in-out infinite}
+.sfwave .b1{animation-delay:-.2s!important}.sfwave .b2{animation-delay:-.45s!important}.sfwave .b3{animation-delay:-.65s!important}.sfwave .b4{animation-delay:-.8s!important}
+@keyframes sfwv{50%{transform:scaleY(.55)}}
+@media(prefers-reduced-motion:reduce){.sfwave rect{animation:none!important}}
