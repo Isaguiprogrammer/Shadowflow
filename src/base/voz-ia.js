@@ -54,7 +54,7 @@ async function gemAudioUrl(t,style){
   })().finally(()=>ttsPend.delete(key));
   ttsPend.set(key,pr);return pr;
 }
-function gemPrefetch(t,style){if(isWord(t))return;if(S.ttsEng==='gemini'&&hasG()&&t)gemAudioUrl(String(t).trim().slice(0,400),style).catch(()=>{})}
+function gemPrefetch(t,style){if(isWord(t))return;if(S.ttsChosen&&S.ttsEng==='gemini'&&hasG()&&t)gemAudioUrl(String(t).trim().slice(0,400),style).catch(()=>{})}
 async function gemSay(t,rate){
   t=String(t||'').trim().slice(0,400);if(!t)return;
   stopSay();const tok=sayTok;

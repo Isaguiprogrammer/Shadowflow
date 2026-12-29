@@ -29,19 +29,6 @@ async function sayChain(t,rate,tok){
   const ws=uniqWords(t).length?String(t).toLowerCase().match(/[a-z][a-z'’-]*/g):[];
   for(const w of ws){if(tok!==sayTok)return;const u=await pkUrl(clean(w));if(!u)continue;await new Promise(res=>{const a=new Audio(u);sayAudio=a;a.playbackRate=sayR(rate);a.volume=vol();a.onended=res;a.onerror=res;a.play().catch(res);setTimeout(res,2500)});await sleep(40)}
 }
-/* Nunca se espera: si la grabación ya está guardada suena al instante; si no, suena la voz del dispositivo YA y la grabación humana / voz IA se guarda para la próxima vez. */
-async function audioFor(t){
-  t=String(t||'').trim().slice(0,400);
-  {const pu=await pkUrl(isWord(t)?clean(t):t);if(pu)return pu}
-  if(isWord(t)){
-    const k=clean(t);const u=await libAudio(k);if(u)return u;
-    libQueue([k],true);
-    const a=dictAudio(k);if(a&&AWARM.has(a)&&AWARM.get(a).readyState>=3)return a;
-    return await gemCachedUrl(t);
-  }
-  if(S.ttsEng==='gemini'&&hasG()){const c=await gemCachedUrl(t);if(c)return c;gemPrefetch(t)}
-  return '';
-}
 function prefetchSay(t){t=String(t||'').trim();if(!t)return;pkWarm([t]);if(isWord(t))libQueue([t],true);else gemPrefetch(t)}
 /* v40: voz gratis de Google Translate para los demás idiomas. Suena al instante si ya se precargó; si falla, voz del dispositivo. */
 const GT={fail:0,mem:new Map()};
@@ -83,18 +70,44 @@ async function gtSay(t,rate,tok){
     GT.fail=0;await new Promise(res=>{a.onended=res;a.onerror=res;a.onpause=()=>{if(tok!==sayTok)res()};setTimeout(res,30000)});
   }
 }
+/* ---- una sola voz: lo de las clases está grabado por el mismo narrador (tools/aula_audio.py) ---- */
+const AUV='1',AULA={},AUU=new Map();
+const inAula=()=>{const e=$('v-learn');return !!e&&!e.classList.contains('hide')};
+function auLoad(b){if(AULA[b])return AULA[b];
+  AULA[b]=(async()=>{const id='au:'+AUV+':'+b;let buf=null;
+    try{await idbReady;if(IDB.ok){const x=await idbGet('blob',id);if(x)buf=x instanceof ArrayBuffer?x:await new Response(x).arrayBuffer()}}catch(e){}
+    if(!buf||buf.byteLength<8){const r=await fetch('audio/aula/'+String(b).padStart(2,'0')+'.bin?'+AUV);if(!r.ok)throw new Error('aula '+r.status);buf=await r.arrayBuffer();try{if(IDB.ok)idbPut('blob',id,new Blob([buf])).catch(()=>{})}catch(e){}}
+    return pkParse(buf)})();
+  AULA[b].catch(()=>{setTimeout(()=>{delete AULA[b]},15000)});return AULA[b]}
+async function auUrl(t){const k=pkNorm(String(t).replace(/…/g,''));if(!k)return '';if(AUU.has(k))return AUU.get(k);
+  try{const P=await auLoad(tpBucket(k)),e=P.idx[k];if(!e)return '';const u=URL.createObjectURL(new Blob([new Uint8Array(P.buf,P.off+e[0],e[1])],{type:'audio/mpeg'}));AUU.set(k,u);return u}catch(e){return ''}}
+/* Cada texto suena SIEMPRE con la misma voz: la grabación incluida o, si no la hay, la del aparato. Nada que se descargue después la reemplaza. */
+async function fixedUrl(t){
+  if(inAula()){const u=await auUrl(t);if(u)return u}
+  const w=String(t).trim().replace(/[.!?,]+$/,''),u=await pkUrl(isWord(w)?clean(w):t);if(u)return u;
+  if(S.ttsChosen&&S.ttsEng==='gemini'&&hasG()&&!isWord(t))return await Promise.race([gemAudioUrl(t.slice(0,400)),sleep(9000).then(()=>'')]).catch(()=>'');
+  return ''}
 async function say(t,rate){
   t=String(t||'').trim();if(!t)return;
   stopSay();const tok=sayTok,r=sayR(rate);if(window._tlx){gtSay(t,rate,tok);return}
   try{
-    const url=await audioFor(t);
+    const url=await fixedUrl(t);
     if(tok!==sayTok)return;
-    if(!url){if(!isWord(t)&&!hasVoices())return sayChain(t,rate,tok);if(isWord(t)&&!hasVoices()){const k=clean(t);await Promise.race([libFetchAudio(k),sleep(3000)]);const u2=await libAudio(k)||dictAudio(k);if(u2&&tok===sayTok){sayAudio=new Audio(u2);sayAudio.volume=vol();sayAudio.play().catch(()=>{});return}}sayBrowser(t,rate);return}
+    if(!url){
+      if(!hasVoices())await voicesReady();if(tok!==sayTok)return;
+      if(!hasVoices()){/* aparato sin voz en inglés: lo que haya */if(!isWord(t))return sayChain(t,rate,tok);const k=clean(t);await Promise.race([libFetchAudio(k),sleep(3000)]);const u2=await libAudio(k)||dictAudio(k);if(u2&&tok===sayTok){sayAudio=new Audio(u2);sayAudio.volume=vol();sayAudio.play().catch(()=>{});return}}
+      sayBrowser(t,rate);return}
     sayAudio=new Audio(url);sayAudio.preservesPitch=true;sayAudio.playbackRate=r;sayAudio.volume=vol();
-    const ok=await Promise.race([sayAudio.play().then(()=>true),sleep(url.startsWith('blob:')?2500:1000).then(()=>false)]);
-    if(!ok&&tok===sayTok){try{sayAudio.pause()}catch(e){}sayBrowser(t,rate)}
-  }catch(e){if(tok===sayTok)sayBrowser(t,rate)}
+    await sayAudio.play();
+  }catch(e){if(tok===sayTok&&(!e||e.name!=='AbortError'&&e.name!=='NotAllowedError'))sayBrowser(t,rate)}
 }
+/* lo que se ve en una clase se descarga antes de tocarlo */
+{const e=$('v-learn');let h;if(e)new MutationObserver(()=>{clearTimeout(h);h=setTimeout(()=>e.querySelectorAll('[data-say],[data-s]').forEach(x=>{const k=pkNorm((x.dataset.say||x.dataset.s||'').replace(/…/g,''));if(k)auLoad(tpBucket(k)).catch(()=>{})}),60)}).observe(e,{childList:true,subtree:true})}
+/* las voces del aparato tardan en cargar: se esperan, y la elegida queda fija mientras la app está abierta */
+function voicesReady(){return new Promise(ok=>{try{if(speechSynthesis.getVoices().length)return ok();speechSynthesis.addEventListener('voiceschanged',()=>ok(),{once:true})}catch(e){return ok()}setTimeout(ok,1200)})}
+try{speechSynthesis.getVoices()}catch(e){}
+const VFIX={};
 function sayBrowser(t,rate){try{try{if(sayAudio)sayAudio.pause()}catch(e){}const u=new SpeechSynthesisUtterance(t);u.lang=tlTTS();u.volume=vol();u.rate=.85*(rate||+S.vrate||1);const v=pickVoice();if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
-function pickVoice(){try{const vs=speechSynthesis.getVoices()||[],en=vs.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(tlCode())),good=/natural|neural|online|premium|enhanced|google/i;return (S.voice&&vs.find(v=>v.name===S.voice))||en.find(v=>/^en[-_]US/i.test(v.lang)&&good.test(v.name))||en.find(v=>good.test(v.name))||en.find(v=>/^en[-_]US/i.test(v.lang))||en[0]||null}catch(e){return null}}
+function pickVoice(){const c=tlCode();if(!S.voice&&VFIX[c])return VFIX[c];const v=pickVoice0();if(v)VFIX[c]=v;return v}
+function pickVoice0(){try{const vs=speechSynthesis.getVoices()||[],en=vs.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(tlCode())),good=/natural|neural|online|premium|enhanced|google/i;return (S.voice&&vs.find(v=>v.name===S.voice))||en.find(v=>/^en[-_]US/i.test(v.lang)&&good.test(v.name))||en.find(v=>good.test(v.name))||en.find(v=>/^en[-_]US/i.test(v.lang))||en[0]||null}catch(e){return null}}
 

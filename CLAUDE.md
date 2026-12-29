@@ -41,3 +41,6 @@ App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin frame
 - El orden de `src/orden.txt` importa: varias funciones se envuelven más abajo.
 - Reglas de diseño en `DESIGN.md`; lee solo la parte de la pantalla que toques.
 - `tools/inject_mon.py`, `gen_cls_js.py` y `palettes.py` son de antes de separar el código y escriben en `index.html`: no usarlos sin adaptarlos a `src/`.
+
+## Voz de las clases
+`audio/aula/` es lo que se oye en Desde cero y Aprender, con un solo narrador. Si agregas o cambias palabras o frases en inglés de una clase: `node tools/aula_audio.js && python3 tools/aula_audio.py voz.onnx` (Piper `en-us-lessac-medium`) y sube `AUV` en `src/base/audio-palabras.js`.

@@ -25,3 +25,6 @@
 .cr-w .cr-pic{font-size:3rem}.cr-q{align-items:center;text-align:center}.cr-q .cr-pic{font-size:4.5rem}
 .cr-ops button{display:flex;align-items:center;justify-content:center;gap:12px}
 .cr-home.min{margin:28px 0 0;padding:12px 16px;border-width:1px;border-color:var(--bd,#8884)}.cr-home.min b{font-size:1rem}
+
+/* números: cifras de texto, no dibujos */
+html body .cr-pic.num{font-family:var(--f);font-weight:800;letter-spacing:0;color:var(--k-grammar)}
