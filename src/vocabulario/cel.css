@@ -1,3 +1,5 @@
 /* Vocabulario y Juegos: solo celular. Lo que se escriba aquí no afecta al otro */
 @media(max-width:800px){
+/* Emparejar: palabras largas sin partirse */
+.mgrid{grid-template-columns:repeat(2,1fr)}
 }

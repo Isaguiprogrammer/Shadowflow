@@ -1,0 +1,12 @@
+a1-cinema | Un padre compra entradas para el cine. | ticket=entrada, boleto; half past eight=ocho y media; free=gratis; pound=libra (dinero); popcorn=palomitas
+a1-new-room | Una estudiante le cuenta a su abuela cómo es su cuarto nuevo. | desk=escritorio; comfortable=cómodo; river=río; wash the dishes=lavar los platos; next to=al lado de
+a2-treasure-hunt | Una guía explica un juego a las familias que visitan un museo. | treasure hunt=búsqueda del tesoro; stairs=escaleras; floor=piso, planta; hardest=la más difícil; pencil=lápiz
+a2-first-run | Dos amigos quedan para salir a correr. | trainer=zapatilla deportiva; never mind=no importa; kilometre=kilómetro; half=la mitad; carrot cake=pastel de zanahoria
+b1-repair-cafe | Una mujer habla del lugar donde ayudan a arreglar cosas rotas. | mend=arreglar; kettle=hervidor de agua; screwdriver=destornillador; throw away=tirar a la basura; run out of=quedarse sin
+b1-late-swimmer | Una mujer cuenta cómo aprendió a nadar de mayor. | excuse=excusa; waist=cintura; hold on to=agarrarse a; blow bubbles=hacer burbujas; clap=aplaudir
+b2-best-man | Dos hermanos repasan el discurso para una boda. | groom=novio; in-laws=familia política; go under=quebrar, hundirse; turn up=aparecer; get through=llegar al final de algo difícil
+b2-smell-walk | Un hombre organiza paseos para descubrir los olores de la ciudad. | sniff=olfatear; drain=alcantarilla; brewery=fábrica de cerveza; leak=fuga; pump out=soltar sin parar
+c1-restorer | Una restauradora habla de limpiar cuadros antiguos. | cotton bud=bastoncillo de algodón; altarpiece=retablo; unveil=presentar al público; crisp=claro, tajante; appalled=horrorizado
+c1-queue | Una mujer defiende algo que casi nadie soporta: hacer cola. | enrage=enfurecer; dry up=agotarse, acabarse; push in=colarse; grudgingly=a regañadientes; loaf=pan entero
+c2-hedge | Un cliente visita a su abogada por un problema con la vecina. | hedge=seto; boundary=límite del terreno; shears=tijeras de podar; solicitor=abogada; draft=redactar
+c2-forecaster | Un hombre del tiempo jubilado recuerda su oficio. | forecaster=meteorólogo; soaked=empapado; fiver=billete de cinco libras; alibi=coartada; shade=matizar, retocar

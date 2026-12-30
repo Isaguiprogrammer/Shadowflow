@@ -1,0 +1,110 @@
+## cake-for-dad | A Cake for Dad | Food
+Today is Dad's birthday. Mia is ten and her brother Leo is seven. They want to make a chocolate cake. Dad is at work, so it is a surprise.
+
+Grandma helps them in the kitchen. Mia puts the eggs and the sugar in a big bowl. Leo wants to help too, but the bowl is heavy. "You can wash the strawberries," says Grandma. Leo washes ten strawberries and eats four.
+
+The cake is in the oven for forty minutes. Then Mia looks at it. "Oh no! The cake isn't tall. It is flat!" Grandma smiles. "Don't worry," she says. "It smells very good."
+
+At six o'clock Dad comes home. He sees the cake, with six strawberries on top. He eats three big pieces. "I love it," he says. "Can we have this cake every week?"
+? Why do Mia and Leo make a cake? (Puedes responder en español.) | It is their dad's birthday and they want to give him a surprise. | birthday/birth day/surprise/party/present/gift/celebrate/cumpleaños/cumple/sorpresa/fiesta/regalo/celebrar/festejar ; dad/dad's/daddy/father/father's/him/his/papá/papa/padre/él
+Q detail 1 | Where is Dad when the children start the cake?
++ At work | Está trabajando, por eso es una sorpresa.
+o At the shops | No se habla de tiendas.
+r In the kitchen | En la cocina están los niños y la abuela.
+> Dad is at work, so it is a surprise.
+Q detail 2 | What does Leo do?
++ He washes the fruit | Lava las fresas («strawberries»).
+r He puts the eggs in the bowl | Eso lo hace Mia.
+o He turns on the oven | No se dice quién lo enciende.
+> Leo washes ten strawberries and eats four.
+Q vocabulary 3 | "It is flat!" means that the cake is...
++ not tall | «Flat» es «plano»: no subió.
+o not sweet | No habla del sabor.
+r not ready | Ya estuvo cuarenta minutos en el horno.
+> The cake isn't tall. It is flat!
+Q detail 3 | What does Grandma like about the cake?
++ The smell | Dice que huele muy bien.
+r The shape | Salió plano: eso no es lo bueno.
+o The colour | No habla del color.
+> "It smells very good."
+Q inference 4 | What does Dad think of the cake?
++ It is very good | Come tres pedazos y lo quiere cada semana.
+c It is too small | No se queja del tamaño.
+c It is not nice | Dice que le encanta.
+> "Can we have this cake every week?"
+
+## table-tennis-lunch | Table Tennis at One O'Clock | Sport
+Omar works in an office in Manchester. He is new, and he doesn't know many people. Every day he eats his lunch alone at his desk.
+
+One Monday he hears a noise from the next room. He opens the door and sees a big green table. Two women are playing table tennis! "Do you want to play?" asks Grace. "Yes, please," says Omar.
+
+He plays with Grace. She is very fast and he is slow. Grace has eleven points and Omar has two, but he laughs a lot.
+
+Now Omar plays every day at one o'clock. He eats his sandwich first, because he can't play when he is hungry. He doesn't win very often, but he isn't alone now. He has three new friends.
+? Why is Omar happy now? (Puedes responder en español.) | He plays table tennis at work and he has new friends. | friend/friends/people/colleagues/not alone/isn't alone/with grace/amigo/amigos/amiga/amigas/amistad/compañeros/gente/no está solo/ya no está solo/no come solo ; play/plays/playing/table tennis/tennis/ping pong/game/sport/new/three/fun/laugh/laughs/juega/jugar/jugando/tenis/ping-pong/juego/deporte/nuevos/tres/divierte/ríe
+Q inference 1 | Why does Omar eat alone at first?
++ He is new in the office | Es nuevo y conoce a poca gente.
+o He has no time to talk | No se dice que esté ocupado.
+o He doesn't like his job | No se habla de eso.
+> He is new, and he doesn't know many people.
+Q detail 2 | What is in the next room?
++ A table for a game | Es una mesa de ping-pong.
+r Omar's desk | Su escritorio está donde come.
+o A small kitchen | No se menciona una cocina.
+> He opens the door and sees a big green table.
+Q detail 3 | Who wins the first game?
++ Grace | Ella tiene once puntos y él, dos.
+c Omar | Omar solo tiene dos puntos.
+c Nobody | Los puntos no son iguales.
+> Grace has eleven points and Omar has two, but he laughs a lot.
+Q detail 4 | When does Omar eat now?
++ Before the game | Primero («first») se come el sándwich.
+c After the game | Es al revés: come antes.
+c During the game | Come primero y luego juega.
+> He eats his sandwich first, because he can't play when he is hungry.
+Q vocabulary 4 | "He doesn't win very often" means that he...
++ wins only sometimes | «Not very often» es «no muchas veces».
+e never wins | No dice «never»: a veces sí gana.
+c always wins | Es lo contrario.
+> He doesn't win very often, but he isn't alone now.
+
+## email-campsite | Hello from Our Tent | Travel
+Hi Ben,
+
+I'm on holiday in Wales with my sister Kate. We don't have a hotel. We sleep in a yellow tent next to a river. It's cold at night, but my sleeping bag is warm.
+
+There are a lot of sheep here, and they aren't afraid of people. One sheep comes to our tent every morning. Kate calls her Biscuit, because she eats our biscuits!
+
+There isn't a shop here. The village is three kilometres away, and we go there by bike. We buy bread, cheese and apples.
+
+It's raining now, so I'm in the tent with a good book. We're coming home on Friday. Can you meet us at the station? Our train arrives at ten past four.
+
+See you soon,
+
+Nina
+? What is Nina's holiday like? Say two things. (Puedes responder en español.) | She sleeps in a tent next to a river, and a sheep visits her every morning. | wales/gales/tent/camping/camp/campsite/river/sister/kate/no hotel/sleep/sleeps/sleeping/carpa/tienda/campamento/acampa/acampar/acampando/río/hermana/duerme/campo ; sheep/biscuit/biscuits/bike/bicycle/village/cold/rain/raining/rains/book/read/reads/reading/bread/cheese/apples/warm/river/sister/oveja/ovejas/galletas/bici/bicicleta/pueblo/frío/lluvia/llueve/lloviendo/libro/lee/pan/queso/manzanas/río/hermana
+Q detail 2 | Where do Nina and Kate sleep?
++ In a tent | Duermen en una carpa amarilla.
+c In a hotel | Dice que no tienen hotel.
+r In the village | El pueblo está a tres kilómetros.
+> We sleep in a yellow tent next to a river.
+Q reference 3 | "Kate calls her Biscuit." Who is "her"?
++ The sheep | Es la oveja que las visita.
+r Nina | Nina es quien escribe el correo.
+r Kate | Kate es quien pone el nombre.
+> One sheep comes to our tent every morning.
+Q detail 4 | How do they go to the shop?
++ By bike | Van al pueblo en bicicleta.
+o On foot | No dice que caminen.
+r By train | El tren es para volver a casa.
+> The village is three kilometres away, and we go there by bike.
+Q inference 5 | Why is Nina in the tent now?
++ The weather is bad | Está lloviendo, por eso está dentro.
+o She is ill | No dice que esté enferma.
+r It is night | Es de noche cuando hace frío, pero ahora solo llueve.
+> It's raining now, so I'm in the tent with a good book.
+Q detail 5 | What does Nina want Ben to do?
++ Meet her on Friday | Quiere que vaya a la estación ese día.
+o Send her a book | Ya tiene un libro.
+c Come to Wales | Le pide ir a la estación, no a Gales.
+> Can you meet us at the station?

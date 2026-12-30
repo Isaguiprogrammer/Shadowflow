@@ -31,7 +31,7 @@ App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin frame
 ## Probar en proporción al cambio
 - Cambio pequeño: `python3 tools/armar.py && node tools/revisar.js && node tools/pruebas/ver.js <pantalla> <cel|pc>` y mirar esa captura (`/tmp/sf/`). Nada más.
 - JS compartido (`src/base`) o varias pantallas: además `bash tools/pruebas/completas.sh`.
-- Publicar: `bash tools/publicar.sh <número> "qué cambió"` (sube a `main`; GitHub Pages tarda 1–2 min). La última versión está en `src/base/cuerpo.html`.
+- Publicar: `bash tools/publicar.sh <número> "qué cambió"` (sube a `main`; GitHub Pages tarda 1–2 min). Las versiones se llaman Omega. La última está en `src/base/cuerpo.html`.
 - Di siempre la versión y qué no se probó (celular real, micrófono, IA real).
 
 ## No romper
@@ -44,3 +44,8 @@ App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin frame
 
 ## Voz de las clases
 `audio/aula/` es lo que se oye en Desde cero y Aprender, con un solo narrador. Si agregas o cambias palabras o frases en inglés de una clase: `node tools/aula_audio.js && python3 tools/aula_audio.py voz.onnx` (Piper `en-us-lessac-medium`) y sube `AUV` en `src/base/audio-palabras.js`.
+
+## Voz y contenido sin IA (inglés)
+- Una lectura = una sola voz: `src/base/voz-lectura.js` la elige al empezar (grabación de `content/audio/rm/` o voz del aparato) y no la cambia. Si tocas un texto de lectura, vuelve a grabar: `python3 tools/content_src/reading_audio.py`. Prueba: `node tools/pruebas/voz.js`.
+- Frases fuera de las clases: `python3 tools/aula_extra.py voz.onnx` (también después de `aula_audio.py`) y sube `AUV`.
+- «Tus ideas» se califica en el aparato (`rmGrade1`). Lecturas y audios nuevos salen de `reading_extra/` y `listening_extra/`; los juegos, de `content/ejemplos_en.json`.

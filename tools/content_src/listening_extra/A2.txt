@@ -1,0 +1,72 @@
+## treasure-hunt | The Museum Treasure Hunt | Culture | announcement | guion N=bf_isabella v=0.82
+N: Good morning, and welcome to the City Museum. My name's Grace, and I've got a game for all the families here today.
+N: It's called the Treasure Hunt. Take a yellow card from the table by the stairs. There are six questions on the card, and the answers are all in the museum, so open your eyes!
+N: You can start on any floor, but please don't run, and don't touch the paintings. If you need help, ask someone in a red jacket.
+N: Here's a small secret. Question four is the hardest. Lots of people look for the gold cat next to the big statues, but it's much smaller than you think.
+N: When you finish, bring your card to me in the shop before one o'clock. Every child gets a pencil, and one lucky family wins a free lunch in our café. Good luck!
+? What do families have to do in the game? (Puedes responder en español.) | They take a card, find the answers to six questions in the museum and give the card to Grace. | question/answer/find/look/search/pregunta/respuesta/responder/contestar/buscar/encontrar/hunt ; card/museum/shop/bring/six/grace/tarjeta/museo/tienda/llevar/entregar/seis
+Q detail 2 | Where are the cards?
++ On a table near the stairs | Están en la mesa junto a la escalera.
+r In the museum shop | A la tienda se llevan al terminar.
+o Outside the café | El café es para el premio.
+> Take a yellow card from the table by the stairs.
+Q detail 3 | What can families do?
++ Start where they want | Pueden empezar en cualquier piso.
+c Touch the old paintings | Pide que no los toquen.
+r Run on any floor | Pide que no corran.
+> You can start on any floor
+Q inference 4 | Why is the gold cat difficult to find?
++ It's smaller than they expect | Es más pequeño de lo que la gente cree.
+r It's behind a statue | Ahí lo busca la gente, pero no está.
+o It's in a dark room | No habla de la luz.
+> it's much smaller than you think
+Q detail 5 | When do families have to finish?
++ Before one o'clock | Hay que entregar la tarjeta antes de la una.
+r Before four o'clock | Cuatro es el número de la pregunta difícil.
+o Before the café closes | No dice cuándo cierra.
+> bring your card to me in the shop before one o'clock
+Q detail 5 | What does every child get?
++ A new pencil | Hay un lápiz para cada niño.
+r A free lunch | La comida es solo para una familia.
+o A toy cat | El gato es parte del juego.
+> Every child gets a pencil
+
+## first-run | Running in the Rain | Sport | dialogue | guion F=bf_emma M=bm_lewis v=0.84
+F: Sam! You're late. It's ten past seven!
+M: Sorry, Nina. I couldn't find my other trainer. It was under the dog.
+F: Under the dog? OK, never mind. Are you ready? Today we're going to run three kilometres.
+M: Three? Last week we only ran one!
+F: Yes, and you walked half of it. Come on, it's good for you.
+M: It's starting to rain. Maybe we should go tomorrow.
+F: You said that on Monday. And on Wednesday it was too hot.
+M: Well, it was! Look, what about a coffee first? There's a nice café by the lake.
+F: That café's three kilometres away, Sam.
+M: Oh. So if we run there...
+F: Then I'll buy you a coffee and a big piece of carrot cake.
+M: Why didn't you say so? Come on, Nina, you're too slow!
+? How does Nina make Sam want to run? (Puedes responder en español.) | She'll buy him coffee and cake if they run to the café, which is three kilometres away. | coffee/cake/buy/café/pastel/torta/tarta/comprar/compra/invitar/invita/pagar ; run/kilometre/kilometer/away/lake/there/far/correr/corre/kilómetro/lago/lejos/llegar/hasta/if/si
+Q detail 2 | Why is Sam late?
++ He was looking for a shoe | Le faltaba una zapatilla.
+r He was taking the dog for a walk | El perro estaba encima de la zapatilla.
+o He got up after seven | No dice a qué hora se levantó.
+> I couldn't find my other trainer.
+Q detail 4 | What did they do last week?
++ They ran only one kilometre | Solo corrieron uno.
+r They ran three kilometres | Tres es el plan de hoy.
+c They stayed at home | Sí salieron, aunque poco.
+> Last week we only ran one!
+Q inference 7 | What does Nina think about Sam's reasons?
++ They're only excuses | Siempre encuentra un motivo para no correr.
+c They're good reasons | Le recuerda que siempre dice algo parecido.
+o They're funny stories | No se ríe de ellas.
+> You said that on Monday. And on Wednesday it was too hot.
+Q reference 9 | "So if we run there..." Where is "there"?
++ The café | Está a tres kilómetros, junto al lago.
+r Sam's house | Ahora no están hablando de su casa.
+o The sports centre | Nadie lo menciona.
+> That café's three kilometres away, Sam.
+Q tone 12 | How does Sam feel at the end?
++ Happy to run | Ahora él le pide a ella que se apure.
+c Angry with Nina | Está bromeando con ella.
+r Tired of running | Todavía no han empezado.
+> Come on, Nina, you're too slow!

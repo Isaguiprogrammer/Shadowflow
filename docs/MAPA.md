@@ -48,17 +48,17 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/pantallas-vacias.html` · 10 líneas, 1 KB
 - `src/base/pie.html` · 10 líneas, 1 KB
 - `src/base/almacen.js` · 98 líneas, 11 KB · puntos de unión entre módulos: tareas para «Para hoy», aviso de actividad terminada y unió
-- `src/base/audio-palabras.js` · 113 líneas, 12 KB · Audio integrado: ~30.000 palabras + todo el curso, en audio/*.bin (se guarda en el disposi
+- `src/base/audio-palabras.js` · 117 líneas, 12 KB · Audio integrado: ~30.000 palabras + todo el curso, en audio/*.bin (se guarda en el disposi
 - `src/base/datos-niveles.js` · 13 líneas, 361 KB · 2b. NIVELES CEFR INTEGRADOS (instantáneo, sin IA)
 - `src/base/navegacion.js` · 62 líneas, 9 KB · 3. NAVEGACIÓN
 - `src/base/diccionario.js` · 88 líneas, 8 KB · 7. PRONUNCIACIÓN, TRADUCCIÓN, DICCIONARIO
 - `src/base/ia.js` · 79 líneas, 8 KB · 13. IA (JSON)
 - `src/base/gemini.js` · 60 líneas, 5 KB · v45.48: recordar la pestaña, seguir sonando en segundo plano
 - `src/base/tutor.js` · 50 líneas, 5 KB · 20. TUTOR IA (Aprender + Vocabulario)
-- `src/base/voz-lectura.js` · 119 líneas, 9 KB · 21. LECTURA EN VOZ ALTA (Examen → Reading)
+- `src/base/voz-lectura.js` · 103 líneas, 9 KB · 21. LECTURA EN VOZ ALTA (Examen → Reading)
 - `src/base/niveles.js` · 87 líneas, 8 KB · 22. NIVELES CEFR (palabras, frases, videos)
 - `src/base/celebraciones.js` · 45 líneas, 4 KB · 35. CELEBRACIONES (confeti, XP, sonidos)
-- `src/base/voz-ia.js` · 104 líneas, 9 KB · 26. FRASES DESDE CADA LÍNEA
+- `src/base/voz-ia.js` · 97 líneas, 9 KB · 26. FRASES DESDE CADA LÍNEA
 - `src/base/pwa.js` · 11 líneas, 1 KB · 33. PWA (app instalable)
 - `src/base/cuenta.js` · 178 líneas, 20 KB · Cuentas y sincronización (Firebase)
 - `src/base/premium-examen.js` · 123 líneas, 21 KB · v32: marca, entrada, prueba de 5, límites y examen
@@ -106,15 +106,15 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/inicio/inicio.js` · 288 líneas, 56 KB · módulo:inicio
 
 ## listening
-- `src/listening/estilos.css` · 48 líneas, 6 KB
-- `src/listening/cel.css` · 3 líneas, 1 KB
+- `src/listening/estilos.css` · 49 líneas, 6 KB
+- `src/listening/cel.css` · 4 líneas, 1 KB
 - `src/listening/pc.css` · 3 líneas, 1 KB
 - `src/listening/barra-e-historial.js` · 69 líneas, 12 KB · 3b. LISTENING: barra, archivos e historial
-- `src/listening/examen.js` · 276 líneas, 22 KB · 19. EXAMEN · LISTENING (estilo Navigate)
-- `src/listening/audio-ia.js` · 588 líneas, 83 KB · 25. LISTENING: AUDIO GENERADO CON IA (speechSynthesis o Gemini TTS)
-- `src/listening/audios-locales.js` · 107 líneas, 21 KB · v33: Echo (mascota), reproductor propio y Audios locales
+- `src/listening/examen.js` · 277 líneas, 22 KB · 19. EXAMEN · LISTENING (estilo Navigate)
+- `src/listening/audio-ia.js` · 598 líneas, 84 KB · 25. LISTENING: AUDIO GENERADO CON IA (speechSynthesis o Gemini TTS)
+- `src/listening/audios-locales.js` · 116 líneas, 24 KB · v33: Echo (mascota), reproductor propio y Audios locales
 - `src/listening/ruta-vieja.js` · 115 líneas, 16 KB · RUTA DE LISTENING
-- `src/listening/listening-en.js` · 232 líneas, 47 KB · módulo:listening
+- `src/listening/listening-en.js` · 241 líneas, 49 KB · módulo:listening
 
 ## perfil
 - `src/perfil/estilos-nivel.css` · 17 líneas, 5 KB
@@ -128,12 +128,12 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 ## reading
 - `src/reading/cel.css` · 3 líneas, 1 KB
 - `src/reading/pc.css` · 3 líneas, 1 KB
-- `src/reading/pantalla.html` · 119 líneas, 15 KB
+- `src/reading/pantalla.html` · 120 líneas, 15 KB
 - `src/reading/reading.js` · 123 líneas, 17 KB · 15. READING
 - `src/reading/guardados-y-ruta.js` · 91 líneas, 10 KB · 23. READING: TEXTOS GUARDADOS
 - `src/reading/libros.js` · 137 líneas, 15 KB · 24. LIBROS (Project Gutenberg / Gutendex)
 - `src/reading/practica.js` · 43 líneas, 11 KB · LECTURA: por habilidad, formatos de examen, tiempo y resumen
-- `src/reading/reading-en.js` · 153 líneas, 36 KB · LECTURA EN INGLÉS: ReadingModule (A1–C2) ===================== Textos en content/read_en.j
+- `src/reading/reading-en.js` · 180 líneas, 40 KB · LECTURA EN INGLÉS: ReadingModule (A1–C2) ===================== Textos en content/read_en.j
 
 ## seguimiento
 - `src/seguimiento/estilos.css` · 10 líneas, 2 KB
@@ -165,12 +165,12 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/video/sincronia-whisper.js` · 164 líneas, 14 KB · Sincronía precisa (palabra por palabra)
 
 ## vocabulario
-- `src/vocabulario/cel.css` · 3 líneas, 1 KB
+- `src/vocabulario/cel.css` · 5 líneas, 1 KB
 - `src/vocabulario/pc.css` · 3 líneas, 1 KB
 - `src/vocabulario/pantalla.html` · 5 líneas, 1 KB
 - `src/vocabulario/palabras.js` · 111 líneas, 12 KB · 9. VOCABULARIO, FRASES Y REPASO
 - `src/vocabulario/mis-clases.js` · 118 líneas, 21 KB · MIS CLASES: carpetas por fecha + traductor español ⇄ inglés
-- `src/vocabulario/juegos.js` · 309 líneas, 39 KB · 36. APRENDER · MINIJUEGOS DE VOCABULARIO
+- `src/vocabulario/juegos.js` · 386 líneas, 47 KB · 36. APRENDER · MINIJUEGOS DE VOCABULARIO
 
 ## writing
 - `src/writing/cel.css` · 3 líneas, 1 KB

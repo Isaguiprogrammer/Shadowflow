@@ -1,0 +1,29 @@
+"""Añade a audio/aula lo que se oye FUERA de las clases (Repetir frases, cartas del día, expresiones de los juegos), con el mismo narrador. No vuelve a grabar lo que ya está.
+Uso: python3 tools/aula_extra.py voz.onnx   → si graba algo nuevo, sube AUV en src/base/audio-palabras.js. Correrlo también después de aula_audio.py (que rehace los paquetes)."""
+import sys,re,json,struct,warnings,numpy as np,lameenc
+warnings.filterwarnings('ignore')
+from piper import PiperVoice,SynthesisConfig
+norm=lambda t:re.sub(r'\s+',' ',t.lower().replace('’',"'").replace('‘',"'")).strip()
+def bucket(w):
+    h=0
+    for c in w:h=(h*31+ord(c))&0xFFFFFFFF
+    return h%32
+T=[]
+src=open('src/speaking/frases.js',encoding='utf-8').read();blk=src[src.index('const FRS={'):src.index('const FRS_ST')]
+T+=[json.loads('"'+m.replace("\\'","'").replace('"','\\"')+'"') for m in re.findall(r"\['((?:[^'\\]|\\.)*)','(?:[^'\\]|\\.)*'\]",blk)];print('frases',len(T))
+for c in json.load(open('content/cards_en.json',encoding='utf-8'))['cards']:T+=[c['en'],c['ex'],c['en']+'. '+c['ex']]
+for L in json.load(open('content/ejemplos_en.json',encoding='utf-8'))['lv'].values():T+=[x[0] for x in L if ' ' in x[0]]
+B=[]
+for x in range(32):
+    b=open(f'audio/aula/{x:02d}.bin','rb').read();n=struct.unpack('<I',b[:4])[0];B.append([json.loads(b[4:4+n]),bytearray(b[4+n:])])
+v=PiperVoice.load(sys.argv[1]);SR=v.config.sample_rate;new=0
+for t in T:
+    k=norm(t.replace('…',''));i,d=B[bucket(k)]
+    if not k or k in i:continue
+    a=np.concatenate([c.audio_int16_array for c in v.synthesize(t,SynthesisConfig(length_scale=1.1))]);z=np.where(np.abs(a)>500)[0]
+    if len(z):a=a[max(0,z[0]-int(.05*SR)):z[-1]+int(.15*SR)]
+    e=lameenc.Encoder();e.set_bit_rate(32);e.set_in_sample_rate(SR);e.set_channels(1);e.set_quality(2);m=bytes(e.encode(a.tobytes())+e.flush())
+    i[k]=[len(d),len(m)];d+=m;new+=1
+for x,(i,d) in enumerate(B):
+    j=json.dumps(i,ensure_ascii=False,separators=(',',':')).encode();open(f'audio/aula/{x:02d}.bin','wb').write(struct.pack('<I',len(j))+j+bytes(d))
+print(new,'audios nuevos')

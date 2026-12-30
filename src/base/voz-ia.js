@@ -54,7 +54,7 @@ async function gemAudioUrl(t,style){
   })().finally(()=>ttsPend.delete(key));
   ttsPend.set(key,pr);return pr;
 }
-function gemPrefetch(t,style){if(isWord(t))return;if(S.ttsChosen&&S.ttsEng==='gemini'&&hasG()&&t)gemAudioUrl(String(t).trim().slice(0,400),style).catch(()=>{})}
+function gemPrefetch(){} /* las voces ya no usan IA */
 async function gemSay(t,rate){
   t=String(t||'').trim().slice(0,400);if(!t)return;
   stopSay();const tok=sayTok;
@@ -62,21 +62,14 @@ async function gemSay(t,rate){
   sayAudio=new Audio(url);sayAudio.preservesPitch=true;sayAudio.playbackRate=sayR(rate);await sayAudio.play();
 }
 function fillVoice(){
-  $('s-eng').value=S.ttsChosen?(S.ttsEng||'browser'):'gemini';$('s-vrate').value=String(S.vrate||1);$('s-tmodel').value=S.ttsModel||'gemini-3.8-flash-tts';
+  $('s-eng').value='browser';$('s-vrate').value=String(S.vrate||1);$('s-tmodel').value=S.ttsModel||'gemini-3.8-flash-tts';
   const opt=(a,cur)=>a.map(n=>'<option'+(n===cur?' selected':'')+'>'+n+'</option>').join('');
   $('s-gvf').innerHTML=opt(GVOICES,S.gvoiceF||'Kore');$('s-gvm').innerHTML=opt(GVOICES,S.gvoiceM||'Puck');
   const fill=()=>{let vs=[];try{vs=(speechSynthesis.getVoices()||[]).filter(v=>/^en/i.test(v.lang))}catch(e){}
     $('s-voice').innerHTML='<option value="">Automática (inglés)</option>'+vs.map(v=>'<option value="'+esc(v.name)+'"'+(v.name===S.voice?' selected':'')+'>'+esc(v.name)+' · '+esc(v.lang)+'</option>').join('')};
   fill();try{speechSynthesis.onvoiceschanged=fill}catch(e){}
 }
-async function testVoice(){
-  saveSettings();const o=$('v-test');o.className='msg';o.textContent='⏳ Probando...';
-  const t='Hello! This is how I sound. Practice makes perfect.';
-  if(S.ttsEng==='gemini'){
-    try{await gemSay(t);o.className='msg good';o.textContent='✔ Gemini TTS funciona ('+(S.ttsModel)+').'}
-    catch(e){o.className='msg err';o.textContent='Gemini TTS falló: '+errText(e)+' Se usará la voz del navegador.';sayBrowser(t)}
-  }else{sayBrowser(t);o.textContent='▶ Voz del navegador'+(S.voice?': '+S.voice:'')}
-}
+async function testVoice(){saveSettings();const o=$('v-test');await voicesReady();sayBrowser('Hello! This is how I sound. Practice makes perfect.');const v=pickVoice();o.className='msg';o.textContent='▶ '+(v?v.name:'Voz del aparato')}
 
 /* ===================== 29. EVALUAR PRONUNCIACIÓN (Gemini escucha tu voz) ===================== */
 async function evalPron(){

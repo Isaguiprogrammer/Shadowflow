@@ -1,0 +1,125 @@
+## night-hedgehog | A Visitor After Dark | Nature
+Last October, Hannah heard a strange noise in the garden. It was eleven o'clock at night, and she was alone in the house. She took a torch and opened the back door very slowly. A small brown hedgehog was eating the cat's food!
+
+The next day she told her neighbour, Mr Doyle, about it. He knew a lot about animals. "Don't give it milk," he said. "Milk makes hedgehogs ill. Give it water and a little cat food. It needs to get fat before the winter, because it sleeps for months when it is cold."
+
+So Hannah put two bowls outside every evening. Her cat, Oscar, wasn't happy about this. He sat at the window and watched the hedgehog, but he never went near it.
+
+In November, Mr Doyle helped her to make a little house from an old wooden box. They put it under a tree and left some dry leaves next to it. A week later, the bowls were still full in the morning. At first Hannah was worried. Then she looked at the box. The leaves were now inside, and they covered the door.
+
+"Good night," she said quietly. "See you in spring."
+? How did Hannah help the hedgehog? (Puedes responder en español.) | She gave it food and water every evening, and she made a little house for it. | food/water/feed/fed/eat/bowl/bowls/gave/comida/agua/alimentó/alimento/alimentaba/comer/dio/daba/platos/plato/tazones ; house/home/box/wood/wooden/leaves/shelter/build/built/made/casa/casita/caja/madera/hojas/refugio/construyó/construyeron/hizo/hicieron
+Q detail 1 | What made the noise in the garden?
++ A wild animal | Era un erizo («hedgehog»).
+r Hannah's cat | El erizo se comía la comida del gato.
+r Her neighbour | El vecino aparece al día siguiente.
+> A small brown hedgehog was eating the cat's food!
+Q detail 2 | Why shouldn't you give milk to a hedgehog?
++ It is bad for its health | La leche los enferma.
+c It makes the animal too fat | Al contrario: necesita engordar antes del invierno.
+o It makes the animal sleep | Duerme por el frío, no por la leche.
+> Milk makes hedgehogs ill.
+Q reference 3 | "Oscar wasn't happy about this." What is "this"?
++ Hannah gave food to the hedgehog | Es lo que cuenta la frase anterior.
+o Hannah closed the window | Él mira por la ventana, pero nadie la cierra.
+c The hedgehog came near Oscar | El texto solo dice que él nunca se acercó.
+> So Hannah put two bowls outside every evening.
+Q detail 4 | What was the little house made from?
++ An old box | Una caja vieja de madera.
+r A tree | La pusieron debajo de un árbol.
+r Two bowls | Los platos eran para la comida y el agua.
+> Mr Doyle helped her to make a little house from an old wooden box
+Q inference 4 | Why were the bowls still full in the morning?
++ The hedgehog was asleep | Tapó la puerta con hojas y empezó a dormir.
+o Oscar was afraid of the bowls | No se dice eso del gato.
+c Hannah forgot to put food in them | Estaban llenos: sí puso comida.
+> The leaves were now inside, and they covered the door.
+Q inference 5 | What does Hannah think at the end?
++ The hedgehog will wake up in spring | Se despide hasta la primavera.
+c The hedgehog will leave tomorrow | Espera verlo en primavera.
+o The hedgehog needs a much bigger house | No habla del tamaño.
+> "See you in spring."
+
+## robot-kevin | Kevin Cleans the House | Technology
+My parents are very busy, and nobody in our family likes cleaning. So last month my mum bought a robot that cleans the floor. It is round and black, and it is as big as a dinner plate. My little brother calls it Kevin.
+
+On the first day, we all sat on the sofa and watched it. Kevin went around the table, under the chairs and into the hall. It was more interesting than television! Unfortunately, it also ate one of my earrings. My dad had to open the robot to get it back.
+
+Now we know the rules. Before Kevin starts, we have to pick up everything from the floor: socks, toys, pens and shoes. This takes about fifteen minutes. "We do half of the work," says my dad, "and everybody says thank you to Kevin."
+
+Last Tuesday we couldn't find him anywhere. We looked in every room and called his name, which was silly, because he can't hear. In the end, my grandmother found him under her bed. His battery was empty, and there were three socks next to him.
+
+My brother thinks that Kevin is lonely. He wants to buy a second one and call it Susan.
+? What problems did the family have with the robot? (Puedes responder en español.) | It ate an earring, and one day they couldn't find it because its battery was empty. | earring/earrings/ate/eat/eats/jewellery/sock/socks/pick up/tidy/floor/arete/aretes/pendiente/pendientes/zarcillo/comió/tragó/aspiró/calcetín/calcetines/medias/recoger/ordenar/piso/suelo ; lost/find/found/disappear/disappeared/under/bed/battery/stopped/open/fifteen minutes/perdió/perdieron/perdido/encontrar/encontraban/encontraron/encontró/desapareció/debajo/cama/batería/pila/abrir/abrirlo/quince minutos
+Q detail 1 | Why did the family buy the robot?
++ They don't enjoy cleaning | A nadie en la familia le gusta limpiar.
+r The little brother wanted a friend | Él solo le puso el nombre.
+o Their old machine was broken | No se habla de otra máquina.
+> nobody in our family likes cleaning
+Q reference 2 | "My dad had to open the robot to get it back." What is "it"?
++ The earring | Es lo que se «comió» el robot.
+r The table | El robot solo pasó alrededor de la mesa.
+r The television | Solo se usa para comparar.
+> Unfortunately, it also ate one of my earrings.
+Q detail 3 | What do they do before the robot starts?
++ They take things off the floor | Recogen calcetines, juguetes y más.
+o They wash the floor | No se dice que lo laven.
+r They look for the robot | Eso pasó un martes, no es una regla.
+> Before Kevin starts, we have to pick up everything from the floor
+Q inference 3 | What does the dad mean?
++ The family has to work too | Ellos hacen la mitad del trabajo.
+c The robot does everything alone | Dice que ellos hacen la mitad.
+e The robot is completely useless | Hace la otra mitad del trabajo.
+> "We do half of the work," says my dad
+Q inference 4 | Why did Kevin stay under the bed?
++ He had no more power | La batería estaba vacía.
+r He couldn't hear the family | Es verdad que no oye, pero no se detuvo por eso.
+o The grandmother put him there | Ella lo encontró; no lo puso.
+> His battery was empty
+Q reference 5 | "He wants to buy a second one." What does the brother want?
++ Another robot | «One» es otro robot, para que Kevin tenga compañía.
+o Another bed | No quiere una cama.
+o A pet | No se habla de mascotas.
+> My brother thinks that Kevin is lonely.
+
+## climbing-fear | Don't Look Down | Sport
+Daniel was afraid of high places. He didn't like bridges, and he never went out on the balcony of his sister's flat, which is on the ninth floor. So his friends were very surprised when he joined a climbing club.
+
+It was his sister's idea. "You don't have to go to the top," she told him. "Just go a little higher every week." At his first class he climbed two metres, and his legs were shaking. The teacher, Mei, held the rope. "Don't look down, and don't hurry," she said.
+
+Daniel went back every Thursday. He learned to use his legs more than his arms, because arms get tired quickly. He also learned how to fall. The first time, he shouted so loudly that everybody stopped and looked at him. But the rope held him, and after that he felt safer.
+
+After five months he got to the top of the wall, which is twelve metres high. There is a small bell there, and climbers ring it when they arrive. Daniel rang it four times!
+
+He is still a little afraid, he says, but it doesn't stop him now. Last weekend he visited his sister, and they had coffee on her balcony.
+? How did Daniel change? (Puedes responder en español.) | He was afraid of high places, but he learned to climb and now he can sit on a balcony. | afraid/fear/scared/frightened/high/height/heights/before/miedo/temor/alto/altos/altura/alturas/antes/asustaba ; climb/climbs/climbed/climbing/top/wall/bell/balcony/less/safer/brave/braver/confident/now/escalar/escaló/escala/escalada/cima/pared/muro/campana/balcón/menos/seguro/valiente/ahora/superó/confianza
+Q inference 1 | Why were Daniel's friends surprised?
++ He was afraid of heights | Le daban miedo los lugares altos.
+o He was too old to start a sport | No se dice su edad.
+o He didn't like clubs | No se habla de eso.
+> Daniel was afraid of high places.
+Q detail 2 | What did his sister tell him to do?
++ Climb a bit more each week | «A little higher every week».
+c Climb to the top in the first class | Le dijo que no tenía que llegar arriba.
+r Hold the rope for the teacher | La maestra le sujetaba la cuerda a él.
+> "Just go a little higher every week."
+Q detail 3 | Why is it better to use your legs?
++ Your arms get tired sooner | Los brazos se cansan rápido.
+c Your legs never shake | A Daniel le temblaban las piernas.
+o It is quieter | No se habla del ruido.
+> because arms get tired quickly
+Q inference 3 | Why did Daniel feel safer after his first fall?
++ He saw that the rope worked | La cuerda lo sostuvo.
+r Everybody looked at him | Lo miraron porque gritó, pero eso no lo tranquilizó.
+o The teacher caught him with her hands | Lo sostuvo la cuerda.
+> But the rope held him, and after that he felt safer.
+Q reference 4 | "Daniel rang it four times!" What is "it"?
++ The bell | «Ring a bell» es tocar una campana.
+o The phone | «Ring» también es llamar, pero aquí no hay teléfono.
+r The wall | La pared se escala, no se toca así.
+> There is a small bell there, and climbers ring it when they arrive.
+Q inference 5 | What does the coffee on the balcony show?
++ He is braver than before | Antes nunca salía a ese balcón.
+e He isn't afraid of anything now | Dice que todavía tiene un poco de miedo.
+c His sister has a new flat | Es el mismo balcón.
+> Last weekend he visited his sister, and they had coffee on her balcony.

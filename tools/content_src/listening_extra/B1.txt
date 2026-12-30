@@ -1,0 +1,99 @@
+## repair-cafe | The Repair Café | Community | interview | guion M=bm_george F=bf_lily v=0.87
+M: I'm here with Hannah Brooks, who runs a repair café in a school hall every second Saturday. Hannah, what exactly is a repair café?
+F: Well, people bring us things that are broken, and we try to mend them together. Lamps, toasters, bikes, jeans, anything you can carry through the door. And there's tea, obviously.
+M: And is it free?
+F: The repair is, yes. If we need a new part, you pay for that. Some people leave a bit of money in the teapot, but nobody has to.
+M: Why did you start it?
+F: To be honest, because of a kettle. Mine stopped working, and the shop told me it was cheaper to buy a new one. My neighbour Frank, who's eighty, fixed it in ten minutes with a screwdriver. I thought, how many kettles are we throwing away? And how many Franks are sitting at home with nothing to do?
+M: So your helpers are mostly retired?
+F: They were at first. Now we've got teenagers as well. Last month, a girl of fifteen was teaching Frank to make videos of his repairs. I think he was more excited than she was.
+M: Can you mend everything?
+F: No, about two things out of three. But we have one rule: you have to sit with us while we work. If you just leave your radio and go home, you don't learn anything.
+M: And what's the strangest thing anyone's brought in?
+F: A singing fish. You know, one of those plastic ones for the wall. The man really wanted us to repair it, but his wife was standing behind him, and she was shaking her head at me.
+M: So what did you do?
+F: I told him we'd run out of fish parts.
+? What happens at a repair café? | People bring broken things, and the helpers mend them with their owners. | broken/things/bring/objects/items/lamps/kettle/bikes/clothes/toasters ; mend/mended/repair/fix/together/help/helper/volunteer/learn
+? Why did Hannah start it? | Her neighbour fixed her kettle in ten minutes, and she realised how much people throw away. | kettle/neighbour/neighbor/frank/shop ; fixed/fix/repair/mended/mend/throw/thrown/waste/cheaper/retired/nothing to do
+Q detail 4 | What might a visitor have to pay for?
++ A part that needs replacing | La reparación es gratis, las piezas no.
+r The cup of tea they drink | La tetera es para quien quiera dejar algo.
+c The time that the helpers spend | Eso es justo lo que no se cobra.
+o The use of the school hall | No habla de alquiler.
+> If we need a new part, you pay for that.
+Q inference 6 | What did Hannah realise after Frank fixed her kettle?
++ Useful things and useful people were being wasted | Piensa en los aparatos y en los jubilados.
+r Kettles from that shop were always of poor quality | La tienda solo dijo que salía más barato.
+o Frank needed to earn a bit of extra money at home | Nadie habla de pagarle.
+e People should never buy anything new for the house | Ella no llega tan lejos.
+> And how many Franks are sitting at home with nothing to do?
+Q detail 8 | How has the group of helpers changed?
++ Younger people have joined it | Ahora también hay adolescentes.
+c The retired people have left it | Frank sigue allí, encantado.
+o It has become a lot smaller | No dice cuántos son.
+r It now makes videos for schools | Los videos son de las reparaciones de Frank.
+> Now we've got teenagers as well.
+Q inference 10 | Why do visitors have to stay while the helpers work?
++ She wants them to see how it's done | La idea es que aprendan.
+r She's afraid they'll forget their things | El problema no es el olvido.
+o She needs someone to make the tea | El té no tiene que ver con la regla.
+c She wants them to pay before they leave | La reparación es gratis.
+> If you just leave your radio and go home, you don't learn anything.
+Q inference 12 | What did the man's wife want?
++ The fish to stay broken | Decía que no con la cabeza, detrás de él.
+c The fish to sing again | Eso lo quería su marido.
+r A new fish for the wall | No quería ninguno.
+o A cheaper price for the repair | Nadie habla del precio.
+> she was shaking her head at me
+Q tone 14 | What was Hannah doing when she gave the man that answer?
++ Telling a small lie to help his wife | No existen piezas de pez: es una broma.
+r Explaining a real problem with the stock | Era solo una excusa.
+c Taking the husband's side in the argument | Hizo lo que quería la mujer.
+o Asking the couple to come back another day | No les dio otra fecha.
+> I told him we'd run out of fish parts.
+
+## late-swimmer | Learning to Swim at Fifty-Two | Learning | monologue | guion F=bf_isabella v=0.75
+F: I learned to swim when I was fifty-two. I know. Most people do it at six.
+F: The truth is, I'd always had an excuse ready. At the beach, I was the one who looked after the bags. My children thought that I just loved reading. In fact, I read the same page about twenty times, because I was watching them in the water, and I knew that I couldn't help them if something went wrong.
+F: Then my granddaughter was born, and I thought, no, not again. So I went to the pool and asked about lessons for adults. The man at the desk smiled and said, "You're number nine." And I'd been sure that I'd be the only one!
+F: The first lesson was awful. The water only came up to my waist, but I held on to the side as if I were on top of a mountain. The teacher, who was about twenty, never laughed. She just said, "Today, we're only going to blow bubbles." So there we were, nine adults in a line, blowing bubbles, and one of us was a retired police officer.
+F: It took me four months to swim one length of the pool. When I touched the wall, everybody clapped, even the man who was cleaning the windows.
+F: Last summer, I went to the beach with my family. I put my book in the bag, and I put the bag next to my son. He looked at it, he looked at me, and he said, "Mum, where are you going?" And I said, "In."
+? Why did she always stay with the bags at the beach? | She couldn't swim, and she didn't want her family to know. | swim/swimming/swam/water ; couldn/could not/not/never/unable/hide/hiding/secret/excuse/afraid/scared/fear/ashamed/embarrassed/know how
+? What made her decide to learn? | Her granddaughter was born, and she wanted to be able to help her in the water. | granddaughter/grandchild/grandmother/baby/born ; help/protect/safe/watch/water/swim/look after/care/again/beach
+Q inference 2 | Why did she read the same page so many times?
++ Her mind was on her children | Los vigilaba en el agua.
+r The book was too difficult for her | El libro era solo una excusa.
+c It was her favourite part of the story | Ni siquiera se fijaba en lo que leía.
+o The sun was shining in her eyes | No habla del sol.
+> because I was watching them in the water
+Q inference 3 | What surprised her at the pool?
++ Other people had the same problem | Ya había ocho apuntados.
+r The man at the desk laughed at her | Sonrió, pero no se burló.
+o The lessons were cheaper than she thought | No habla del precio.
+c All the other students were children | Las clases eran para adultos.
+> And I'd been sure that I'd be the only one!
+Q detail 4 | What was the teacher like?
++ Young and patient | Unos veinte años, y nunca se rio.
+c Strict and serious | Empezó con burbujas, sin presión.
+r Old and experienced | El jubilado era otro alumno.
+o Friendly but always late | No dice nada de eso.
+> The teacher, who was about twenty, never laughed.
+Q vocabulary 4 | "As if I were on top of a mountain" tells us that she was...
++ very frightened | Se agarraba al borde con miedo.
+c very proud of herself | Eso llegó meses después.
+r a long way above the water | El agua le llegaba a la cintura.
+o extremely cold | No habla de la temperatura.
+> I held on to the side
+Q inference 5 | Why did everybody clap?
++ They knew how hard it had been for her | Le costó cuatro meses.
+r She had won a race against the others | Solo tocó la pared al llegar.
+c She had learned faster than anyone else | Tardó cuatro meses en un largo.
+o It was the last lesson of the course | No lo dice.
+> It took me four months to swim one length of the pool.
+Q implication 6 | What does her answer to her son really show?
++ She's no longer the one who stays behind | Ahora es él quien cuida el bolso.
+r She's looking for something inside the bag | «In» quiere decir al agua.
+c She'd rather read than be with her family | Guardó el libro.
+o She's annoyed that he asked the question | No suena molesta, sino orgullosa.
+> I put the bag next to my son

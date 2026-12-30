@@ -1,0 +1,151 @@
+## missing-referee | Nobody Wants the Whistle | Sport
+At a quarter to ten on a wet Sunday in October, two teams of twelve-year-olds were lined up on a pitch outside Marlow Cross, waiting for somebody to start the match. The nets had been put up, the oranges had been cut, and forty parents were holding coffee. The only thing missing was a referee. After half an hour of phone calls everyone went home, and the result was recorded, rather sadly, as "not played". It was the fifth such Sunday that season.
+
+It would have been easy to blame the money, and at first the league did. A referee in the under-thirteens earned less for a morning's work than the teenager who served the coffee. The fee was therefore raised by a third, and a notice went up in every clubhouse. Eleven people signed up, which was regarded as a triumph. By Christmas, nine of them had stopped answering their phones.
+
+Farida Nolan, a retired midwife who had just become the league secretary, did something that had not been tried before: she tracked down all nine and asked them why. Not one of them mentioned the fee. They talked instead about being followed to the car park, about a father who filmed every decision, and about the long drive home afterwards, going over it all again with nobody to talk to. One of them was sixteen. "I'd spent my career staying calm around people who were shouting," Nolan says. "But they were usually in pain. These people had a flask of soup."
+
+Her first idea was a code of conduct, which all parents were required to sign. She now describes it as the most widely signed and least widely read document in the county. Her second was stranger. Every family in the league would have to provide one adult, once a season, to referee a practice game between younger children. Nobody had to be good at it. They were given a whistle, a shirt that rarely fitted and twenty minutes in which to discover how hard it is to watch a foot, a ball and a line at the same moment.
+
+The complaints began at once. Parents said that they had paid for their children to play, not for the privilege of running about themselves, and two families moved to another league. Those who stayed tended to come off the pitch quieter than they had gone on. One of the loudest, a builder called Owen Pratt, gave a penalty, changed his mind, changed it back and was then told by an eight-year-old that he was ruining the game. He has since taken the official course and referees twice a month. He maintains that he does it only because the shirt happened to fit him.
+
+It would be pleasant to report that peace has broken out beside the pitch. It has not. There were three serious incidents last season, and one man was asked to stay away until the spring. What has changed is that new referees are no longer left alone with the experience. Each is paired with an older one, who stands nearby, says very little and, above all, telephones the same evening. Of the fourteen who started under this arrangement, twelve are still refereeing. Nolan is careful not to make too much of this, since the league is small and a couple of bad Sundays could easily undo it.
+
+Other sports have begun to ask for her advice, and a hockey club recently wanted to know where it could buy the same shirts. She told them, politely, that they could use any shirt they liked. What matters, she believes, is that people who judge a job should have done it at least once, however badly. She admits that the rule has its limits, because nobody would want it applied to midwives.
+
+Last Sunday I went back to the pitch at Marlow Cross. A girl of about seventeen was in charge, and when she gave a doubtful free kick a groan went up from the parents. Then, from somewhere near the coffee, a man's voice said, "You try it." Nobody answered. The game went on, and nobody seemed to find that remarkable.
+? Why did the new referees really give up, and what did the league do about it? | They gave up because of abuse from parents and loneliness, not money, so the league made parents referee a game and gave each new referee an older partner. | abuse/abused/abusive/shout/shouted/shouting/aggressive/aggression/insult/insults/insulted/rude/behaviour/behavior/pressure/followed/filmed/threatened/intimidated/harassed/harassment/alone/lonely/loneliness/unsupported/isolated/criticism/criticised/parents ; try/tried/referee a game/referee a practice/practice/practise/take a turn/one adult/pair/paired/partner/mentor/older/experienced/support/supported/telephone/phone/call/code
+? Does the writer think the problem has been solved? Give evidence. | Not completely: things have improved, but there were still three serious incidents and the league is small. | not completely/not entirely/not fully/not totally/not really/no/partly/partially/improved/improving/improvement/better/progress/cautious/still ; incident/incidents/three/small/undo/man/stay away/twelve/bad sundays/groan/peace
+Q detail 2 | What happened after the fee was raised?
++ Most of the new recruits soon dropped out | Nueve de once dejaron de contestar.
+c No new referees could be found | Se apuntaron once.
+r Only a third of the matches were played | «Un tercio» es lo que subió el pago.
+o The coffee seller asked for a rise as well | No se menciona.
+> By Christmas, nine of them had stopped answering their phones.
+Q inference 3 | What did the nine referees' stories have in common?
++ They had felt under attack and without support | Los seguían, los filmaban y volvían solos.
+c They still considered the payment too low | Ninguno habló del dinero.
+e Every one of them had been physically injured | No se habla de golpes.
+o They would rather have been players than referees | No se dice.
+> going over it all again with nobody to talk to
+Q inference 3 | "These people had a flask of soup." What does Nolan mean?
++ The parents had no excuse for their anger | Sus pacientes sufrían; ellos estaban cómodos.
+c The parents were suffering as much as her patients | Dice justo lo contrario.
+r The referees had been well looked after | «These people» son los padres.
+o The parents should have shared their food | No va de comida.
+> But they were usually in pain.
+Q tone 4 | How does Nolan speak about the code of conduct?
++ With humour, as an idea that achieved little | Muchos lo firmaron y pocos lo leyeron.
+c With pride, as the most effective of her measures | Se burla de él.
+e With shame, as the worst mistake of her whole career | Solo bromea; no llega a tanto.
+o With anger, because the county refused to print it | No se dice.
+> the most widely signed and least widely read document in the county
+Q inference 5 | What does the last sentence about Owen Pratt suggest?
++ He is more committed than he likes to admit | Hizo el curso y arbitra, pero pone una excusa tonta.
+c He still thinks that refereeing is an easy job | Dudó mucho con un solo penalti.
+r He was forced to take the course by an eight-year-old | El niño solo criticó su arbitraje.
+o He hopes to give up his work as a builder | No se menciona.
+> He maintains that he does it only because the shirt happened to fit him.
+Q vocabulary 6 | "Nolan is careful not to make too much of this." In this context, "make too much of" means...
++ exaggerate the importance of | Sabe que la liga es pequeña.
+r earn a great deal of money from | No habla de dinero.
+r produce too many copies of | No es «fabricar».
+c complain too strongly about | Es una buena noticia, no una queja.
+> since the league is small and a couple of bad Sundays could easily undo it
+Q inference 7 | Why did Nolan tell the hockey club to use any shirt?
++ It had missed the real point of the scheme | Lo que importa es probar el trabajo, no la camiseta.
+c She thought the shirts were the secret of its success | La camiseta le da igual.
+o The company that made the shirts had closed | No se dice.
+e She believes that hockey can do without referees | No afirma nada parecido.
+> What matters, she believes, is that people who judge a job should have done it
+Q reference 8 | "Nobody seemed to find that remarkable." What does "that" refer to?
++ The match simply carrying on | Antes una protesta habría parado todo.
+r The girl being so young | Es un dato anterior, no lo que sorprende.
+r The free kick being doubtful | Eso sí provocó un murmullo.
+r The coffee being served | Solo indica dónde estaba el hombre.
+> The game went on, and nobody seemed to find that remarkable.
+Q synthesis 0 | Which statement best captures the text as a whole?
++ Critics soften once they have tried the job, and beginners stay if they are supported | Une las dos medidas que funcionaron.
+e Nobody should ever be allowed to judge a job that they have not done for many years | Basta una vez, y la regla tiene límites.
+c Paying referees properly was what finally put an end to the shortage | El dinero no era la causa.
+r Signing a document taught the parents of Marlow Cross how to behave | Casi nadie lo leyó.
+> Those who stayed tended to come off the pitch quieter than they had gone on.
+F The parents welcomed the new rule from the start. | Las quejas empezaron enseguida.
+N The hockey club has now started a similar scheme. | Solo se sabe que preguntó por las camisetas.
+T Serious incidents have not completely disappeared. | Hubo tres la última temporada.
+
+## famous-steps | The Staircase That Got Famous | Tourism
+Until four years ago, the most exciting thing about Candle Steps was the handrail. The staircase links the upper and lower parts of a fishing village called Porthallan, and for two centuries it was used mainly by people who had forgotten something at the bottom. There are eighty-eight steps, which were painted white so that they could be seen on dark nights. Then a singer with several million followers was photographed halfway up, in a red coat, at sunset.
+
+Within a month there was a queue. Visitors arrived by the coachload, many of them carrying red coats in their bags, and each one needed the staircase to look empty. This was awkward for the people who lived on it. Residents with heavy shopping were asked, usually very politely, whether they would mind waiting. Jory Tremain, who is seventy-nine and whose front door opens onto the forty-first step, worked out that he had been sent back inside his own house six times in a single afternoon.
+
+The council's first response was to ban photography between eight and ten in the morning, a rule which nobody enforced and few people noticed. Its second was to put up a sign asking visitors to respect the neighbourhood. The sign was attractive, with a drawing of the steps on it, and it quickly became the second most photographed thing in the village.
+
+You might expect the residents to have wanted the tourists gone, and some did. But the village shop, which had been about to close, was now selling four hundred ice creams a day, and the last bus had been saved because there were finally enough people to sit on it. At a public meeting, the woman who ran the shop pointed out that the same neighbours who complained about the crowds were using the bus to get away from them. The meeting, according to the official record, "became lively".
+
+It was Tremain who came up with the answer, though he insists that he was only trying to be annoying. One morning he painted his section of the staircase green. He had expected to be fined. Instead, the queue fell apart within days, because steps that were partly green did not match the picture that people had come to copy. His neighbours followed his example, each choosing a different colour, and by June there was no white left.
+
+The crowds did not disappear, as some had feared and others had hoped. They changed. The people who come now tend to stay longer, since there is no single spot where everyone has to stand, and they wander down to the harbour, where they buy lunch. They still take photographs, but of one another, of cats and of a boat that needs mending. Fewer coaches turn up, and the shop sells about half as many ice creams as it did at the height of the madness, which its owner says is plenty.
+
+Not everybody is satisfied. A local historian has complained that a handsome old staircase has been made to look like a box of crayons, and she has a point: the white paint had a purpose as well as a past. After two people stumbled in the dark, a thin white line had to be added to the edge of each step. The council, for its part, has never officially approved of the colours. It has never officially objected to them either, and last year they appeared on the cover of its tourist brochure.
+
+I asked Tremain whether he was proud of having saved the village. He looked at me as if I had asked to borrow his trousers. Nobody had saved anything, he said; he had simply wanted to bring in the milk. Then he excused himself and set off for the harbour, stepping round a young couple who were sharing a sandwich a few steps below his door. They moved their legs to let him through, and went on talking.
+? How did painting the steps change tourism in the village? | The steps no longer matched the famous photo, so the queue ended and visitors now stay longer and spread out around the village. | photo/photos/photograph/photographs/picture/pictures/image/copy/match/matched/queue/queues/crowd/crowds/coach/coaches/fewer/colour/colours/color/colors/different ; longer/stay/stayed/wander/explore/harbour/harbor/lunch/spread/walk around/calmer/quieter/relaxed/changed/behave/behaviour/behavior/disappeared/ended/stopped/fell apart/broke up
+? What is the writer's attitude to the council? Give evidence. | Gently mocking: its rule was not enforced, its sign became an attraction, and it used colours it had never approved on its brochure. | mocking/mock/mocks/ironic/irony/critical/criticises/criticizes/humorous/humour/funny/amused/negative/sceptical/skeptical/useless/ineffective/laughs/makes fun/unimpressed ; sign/rule/ban/banned/enforce/enforced/brochure/cover/approved/approve/photographed/noticed
+Q inference 1 | What does the first sentence suggest about the staircase?
++ It used to be completely ordinary | Si lo mejor era la barandilla, no era gran cosa.
+c It had always been popular with visitors | La fama llegó hace cuatro años.
+r Its handrail was a well-known work of art | Es una broma, no un elogio.
+o It was considered too dangerous to use | No se dice.
+> the most exciting thing about Candle Steps was the handrail
+Q inference 2 | Why were residents asked to wait?
++ Visitors wanted nobody else in their pictures | Todos querían la escalera vacía.
+c The council had closed the steps to local people | Lo pedían los visitantes, no el ayuntamiento.
+o The steps were too narrow for two people to pass | No se menciona.
+r They were not wearing the right kind of coat | Los abrigos los llevaban los turistas.
+> each one needed the staircase to look empty
+Q tone 3 | How does the writer present the council's sign?
++ As a comic failure | El cartel atrajo todavía más fotos.
+c As a sensible solution | No resolvió nada.
+o As a waste of public money | No se habla del costo.
+e As the cause of the whole problem | El problema ya existía.
+> it quickly became the second most photographed thing in the village
+Q inference 4 | What was the shop owner suggesting about some of her neighbours?
++ They were gaining from the visitors they criticised | El autobús existía gracias a los turistas.
+c They had never been disturbed by the crowds | Se quejaban de ellos.
+o They ought to move away from Porthallan for good | Solo dice que usan el autobús.
+r They were taking seats that visitors had paid for | Había sitio; el autobús se salvó por la gente.
+> the same neighbours who complained about the crowds were using the bus to get away from them
+Q detail 5 | Why did the green paint make the queue disappear?
++ The famous photo could no longer be repeated | Los escalones ya no se parecían a la foto.
+c Visitors were fined for standing on that section | Tremain temía una multa para él.
+o The smell of the paint kept people away | No se menciona.
+r Everyone preferred to queue on the steps next door | La cola se deshizo, no se movió.
+> did not match the picture that people had come to copy
+Q vocabulary 5 | "The queue fell apart within days." In this context, "fell apart" means...
++ broke up | La gente dejó de hacer cola.
+r tripped over | No se cayó nadie.
+c grew longer | Pasó lo contrario.
+o became angry | No se dice.
+> the queue fell apart within days
+Q inference 7 | What does the last sentence of paragraph 7 suggest about the council?
++ It is happy to profit from something it never authorised | Los usa en su folleto sin aprobarlos.
+c It has ordered the residents to paint the steps white again | Nunca se ha opuesto oficialmente.
+o It secretly paid for the paint that the neighbours used | No se dice.
+e It regards the colours as its greatest achievement | Ni siquiera los ha aprobado.
+> last year they appeared on the cover of its tourist brochure
+Q inference 8 | How does Tremain react to the writer's question?
++ He refuses to be seen as a hero | Dice que solo quería recoger la leche.
+c He is delighted to be given the credit | Lo rechaza.
+o He regrets having painted the steps | No muestra arrepentimiento.
+r He thinks the writer wants his clothes | Es solo una comparación.
+> Nobody had saved anything, he said
+Q synthesis 0 | Which statement best captures the text as a whole?
++ A small act of stubbornness did more than official rules to make visitors easier to live with | Compara el fracaso del ayuntamiento con la pintura de Tremain.
+e Once a place becomes famous online, there is nothing that its residents can do to protect their way of life | Tremain sí pudo hacer algo.
+c The villagers finally got rid of the tourists, and the shop was forced to close | Los turistas siguen y la tienda vive bien.
+r The council's patient planning turned a dangerous staircase into a successful attraction | El ayuntamiento no planeó nada.
+> It was Tremain who came up with the answer, though he insists that he was only trying to be annoying.
+T The new colours made the steps harder to see at night. | Dos personas tropezaron y se añadió una línea blanca.
+N The singer has been back to the village since the photograph. | No se dice nada de eso.
+F The shop sells more ice creams now than ever before. | Vende la mitad que en el peor momento.

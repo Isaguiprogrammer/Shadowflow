@@ -38,7 +38,47 @@ function gStatsHtml(){const plays=Object.values(S.gstats).reduce((a,x)=>a+x.n,0)
   const GN=Object.fromEntries(GAMES.map(g=>[g.id,g]));
   h+='<div class="sheet" style="margin-bottom:12px"><div class="sh">🕘 Historial de partidas</div>'+(S.ghist.length?S.ghist.slice(0,25).map(r=>{const g=GN[r.id]||{ic:'🎮',n:r.id},er=(r.log||[]).filter(x=>!x.ok);return'<details class="vi"><summary>'+g.ic+' <b>'+esc(g.n)+'</b> <span class="badge">'+(r.id==='rush'?r.ok+' pts':r.pct+'%')+'</span> <span class="kbd">'+new Date(r.ts).toLocaleString()+' · '+r.ok+'/'+r.tot+(er.length?' · '+er.length+' errores':'')+'</span></summary>'+((r.log||[]).length?(r.log.map(x=>'<div class="rrow '+(x.ok?'ok':'no')+'"><span>'+(x.ok?'✔':'✘')+'</span><div class="grow"><b>'+esc(x.w)+'</b> <small>'+esc(x.es)+'</small>'+(x.ok?'':'<div class="kbd">Tu respuesta: <s>'+esc(x.y||'—')+'</s> · Correcta: <b>'+esc(x.c||x.w)+'</b></div>')+'</div></div>').join('')):'<p class="msg">Sin detalle.</p>')+'</details>'}).join(''):'<p class="msg">Aún no juegas.</p>')+'</div>';
   return '<details class="rx-d"><summary>Mis resultados ('+plays+' partida'+(plays>1?'s':'')+')</summary>'+h+'</details>'}
+/* ---- Banco propio de palabras y frases (content/ejemplos_en.json, lo arma tools/content_src/ejemplos_build.py): en inglés los juegos no usan IA ---- */
+const GB={d:null,p:null,ws:[],s:[],ix:new Map()},GB_V='1';
+const gOwn=()=>TL()==='en',gFlat=t=>String(t||'').replace(/[’‘]/g,"'");
+function gbLoad(){if(GB.d)return Promise.resolve(GB.d);return GB.p=GB.p||fetch('content/ejemplos_en.json?'+GB_V).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  GB.ws=LEVELS.flatMap(l=>(d.lv[l]||[]).map(a=>({w:a[0],es:a[1],ipa:a[2],ex:a[3],exes:a[4],pos:a[5],lv:l,src:'b'})));
+  GB.s=GB.ws.map(x=>[x.ex,x.exes,LEVELS.indexOf(x.lv)]).concat(d.s);
+  GB.s.forEach((s,i)=>new Set(gFlat(s[0]).toLowerCase().match(/[a-z][a-z'-]*/g)||[]).forEach(k=>{const a=GB.ix.get(k);a?a.push(i):GB.ix.set(k,[i])}));
+  return GB.d=d}).catch(e=>{GB.p=null;throw e})}
+/* formas de una palabra: run → runs, running, ran */
+function gForms(w){w=w.toLowerCase();const o=[w],ir=GB.d&&Object.hasOwn(GB.d.irr,w)?GB.d.irr[w]:null;if(ir)o.push(...ir);if(w.length<3||!/^[a-z]+$/.test(w))return o;
+  const y=/[^aeiou]y$/.test(w),e=/e$/.test(w),d=w.length<5&&/^[^aeiou]*[aeiou][bdgklmnprt]$/.test(w),b=y||e?w.slice(0,-1):d?w+w.slice(-1):w;
+  o.push(y?b+'ies':/(s|x|z|ch|sh|o)$/.test(w)?w+'es':w+'s',(y?w:b)+'ing');if(!ir)o.push(y?b+'ied':b+'ed');return o}
+/* dónde sale la palabra en la frase: {i,t,x} (x = tal cual, sin cambiar de forma) */
+function gHit(w,ex){w=gFlat(w).trim().replace(/[.,!?;:]+$/,'');const s=gFlat(ex);if(!w||!s)return null;
+  const f=a=>{const m=new RegExp("(^|[^\\w'-])("+a+")(?![\\w-])",'i').exec(s);return m&&{i:m.index+m[1].length,t:String(ex).substr(m.index+m[1].length,m[2].length)}},p=w.split(/\s+/);
+  const a=f(p.map(reEsc).join('\\s+'));if(a){a.x=1;return a}return f(p.map(k=>'(?:'+gForms(k).map(reEsc).join('|')+')').join('\\s+'))}
+/* mejor frase propia para una palabra; tr = tiene que traer traducción */
+function gbFind(w,tr){if(!GB.d)return null;const own=GB.ws.find(x=>x.w.toLowerCase()===String(w).toLowerCase()&&(x.exes||!tr));if(own)return [own.ex,own.exes];
+  const k=(gFlat(w).match(/[A-Za-z][A-Za-z'-]*/g)||[]).sort((a,b)=>b.length-a.length)[0];if(!k)return null;
+  const L=Math.max(0,LEVELS.indexOf(S.level));let best=null,bs=1e9;
+  new Set(gForms(k).flatMap(f=>GB.ix.get(f)||[])).forEach(i=>{const s=GB.s[i];if(tr&&!s[1])return;const h=gHit(w,s[0]);if(!h)return;const v=(h.x?0:50)+(s[1]?0:20)+Math.abs(s[2]-L)*3+Math.abs(s[0].length-38)/8;if(v<bs){bs=v;best=s}});
+  return best}
+/* deja la palabra lista para completar frases (en una copia) o null si no hay frase. Solo rellena un ejemplo vacío del usuario */
+function gbUse(x,tr){
+  if(gHit(x.w,x.ex)&&(x.exes||!tr))return x;const n=x.w.trim().split(/\s+/).length;
+  if(n<4){const s=gbFind(x.w,tr);if(s){
+    if(!x.ex)[Object.hasOwn(S.vocab,x.w)?S.vocab[x.w]:null,S.newWords.find(y=>y.w===x.w),S.course.saved.find(y=>y.w===x.w)].forEach(v=>{if(v&&!v.ex&&!v.ctx){v.ex=s[0];if(!v.exes)v.exes=s[1]}});
+    return Object.assign({},x,{ex:s[0],exes:s[1]})}}
+  return n>=(tr?2:3)?Object.assign({},x,{ex:'',exes:''}):null}
+/* palabras del banco: primero las del nivel, luego los siguientes y al final los anteriores */
+function gbWords(skip){const L=Math.max(0,LEVELS.indexOf(S.level));return LEVELS.slice(L).concat(LEVELS.slice(0,L).reverse()).flatMap(l=>shuffle(GB.ws.filter(x=>x.lv===l&&!skip.has(x.w.toLowerCase()))))}
+async function gNewBank(){
+  const m=$('g-msg');try{await gbLoad()}catch(e){if(m)m.textContent='No pude cargar las palabras. Revisa tu conexión y vuelve a pulsar.';return}
+  const seen=new Set(Object.keys(S.vocab).concat(S.newWords.map(x=>x.w),S.phrases.map(p=>p.t),S.course.saved.map(x=>x.w),Object.keys(S.course.learned||{})).map(w=>String(w).toLowerCase()));
+  const lv=LEVELS.includes(S.level)?S.level:'A1',ws=gbWords(seen).slice(0,10).map(x=>({w:x.w,es:x.es,ipa:x.ipa||ipaOf(x.w)||'',ex:x.ex,exes:x.exes,pos:x.pos,lv:x.lv,added:Date.now()}));
+  if(!ws.length){toast('Ya viste todas las palabras que tenemos. ¡Repásalas en los juegos!');return}
+  S.newWords=ws.concat(S.newWords).slice(0,400);S.gdeck='new';save();renderGamesMenu();
+  const o=[...new Set(ws.filter(x=>x.lv!==lv).map(x=>x.lv))];toast(o.length?'Ya viste las palabras de '+lv+': ahora van de '+o.join(' y '):'✨ '+ws.length+' palabras nuevas listas para jugar');
+}
 async function gNewWords(){
+  if(gOwn())return gNewBank();
   const m=$('g-msg');if(!hasG()){toast('Agrega tu API Key de Gemini en ⚙');return}
   m.textContent='⏳ Gemini está eligiendo palabras para '+S.level+'...';
   const known=Object.keys(S.vocab).concat(S.newWords.map(x=>x.w)).slice(-200);
@@ -55,10 +95,11 @@ function gSaveOne(x){if(!x||S.vocab[x.w])return false;S.vocab[x.w]={w:x.w,lv:x.l
 function gSaveAllNew(){let n=0;S.newWords.forEach(x=>{if(gSaveOne(x))n++});save();toast(n?'⭐ '+n+' palabras guardadas en Vocabulario':'Ya estaban todas guardadas');if(!G)renderGamesMenu()}
 async function startGame(id){
   const g=GAMES.find(x=>x.id===id)||{id,ic:'✏',n:id==='cloze'?'Completa la frase':id,d:'',min:4},deck=deckOf(S.gdeck);
+  if(gOwn())return gStartOwn(g,deck);
   if(deck.length<g.min){toast('Este juego necesita al menos '+g.min+' palabras en la lista. Genera palabras nuevas con ✨');return}
   gStopAudio();
   let items=shuffle(deck);
-  if(id==='scramble')items=items.filter(x=>isPhr(x)?x.w.split(/\s+/).length<=10:(x.w.replace(/[^a-z]/gi,'').length>=3&&x.w.length<=14));
+  if(id==='scramble')items=items.filter(gScr);
   if(id==='cloze'){
     const miss=items.filter(x=>!exHas(x)&&!isPhr(x));
     if(miss.length&&hasG()){
@@ -75,7 +116,22 @@ async function startGame(id){
     items=items.filter(x=>isPhr(x)?x.w.split(/\s+/).length>=2:exHas(x));
     if(items.length<5){toast('No hay suficientes frases para este juego'+(hasG()?'':' (agrega tu clave de Gemini para crearlas)'));renderGamesMenu();return}
   }
-  const n=id==='match'||id==='memory'?6:id==='rush'?999:10;
+  gLaunch(g,deck,items);
+}
+const gScr=x=>isPhr(x)?x.w.split(/\s+/).length<=10:(x.w.replace(/[^a-z]/gi,'').length>=3&&x.w.length<=14);
+/* inglés: si la lista no alcanza, la partida se completa con palabras del banco */
+async function gStartOwn(g,deck){
+  const id=g.id,gap=id==='cloze'||id==='fill',par=id==='match'||id==='memory',n=par?6:id==='rush'?20:10;
+  gStopAudio();if(!GB.d){$('vbody').innerHTML='<div class="gwrap"><div class="gcard"><p class="msg">⏳ Preparando el juego...</p></div></div>';try{await gbLoad()}catch(e){}if(vtab!=='games')return}
+  const items=[],es=new Set(),add=(L,max)=>{let k=0;for(const x of L){if(items.length>=max)break;const y=gap?gbUse(x,id==='fill'):id!=='scramble'||gScr(x)?x:null,e=gNorm(x.es);if(!y||par&&es.has(e))continue;es.add(e);items.push(y);k++}return k};
+  add(shuffle(S.gdeck==='new'?deck.slice(0,40):deck),id==='rush'?999:n);
+  if(items.length<(gap?n:g.min)){const had=items.length,L=gbWords(new Set(deck.map(x=>x.w.toLowerCase())));add(L,n);deck=deck.concat(items.slice(had));if(had&&items.length>had)toast('Completé la partida con palabras de tu nivel')}
+  if(gap)save();
+  if(items.length<g.min){toast('No pude cargar las palabras. Revisa tu conexión y vuelve a intentarlo');renderGamesMenu();return}
+  gLaunch(g,deck,shuffle(items));
+}
+function gLaunch(g,deck,items){
+  const id=g.id,n=id==='match'||id==='memory'?6:id==='rush'?999:10;
   G={on:true,host:'vocab',id,g,deck,items:items.slice(0,Math.min(n,items.length)),i:0,ok:0,miss:[],done:false,lock:false};
   if(id==='rush'){G.items=items;G.left=60;G.ans=0}
   if(id==='match'||id==='memory')G.items=items.slice(0,6);
@@ -95,6 +151,16 @@ async function gEnsureSent(items){
       const v=S.vocab[x.w];if(v){v.ex=x.ex;v.exes=x.exes}const nw2=S.newWords.find(y=>y.w===x.w);if(nw2){nw2.ex=x.ex;nw2.exes=x.exes}const cs=S.course.saved.find(y=>y.w===x.w);if(cs&&!cs.exes){cs.ex=x.ex;cs.exes=x.exes}})});save();
   }catch(e){}
 }
+/* hueco de «Completa la frase» y «Rellenar»: frase con @@, palabra que falta y opciones */
+function gGap(x,min){
+  const own=gOwn(),h=own?gHit(x.w,x.ex):!isPhr(x)&&exHas(x)?(m=>({i:m.index,t:m[0]}))(x.ex.match(new RegExp('\\b'+reEsc(x.w)+'\\b','i'))):null,src=h?h.t:x.w;
+  let a=0,tg=src;if(!h||isPhr(x)){const ws=[...src.matchAll(/[A-Za-z'’]+/g)].filter(m=>m[0].length>=min).sort((p,q)=>q[0].length-p[0].length)[0];if(ws){tg=ws[0];a=ws.index}}
+  const full=h?x.ex:x.w,at=(h?h.i:0)+a;return{tg,sen:full.slice(0,at)+'@@'+full.slice(at+tg.length),h:!!h}}
+function gOpts(x,tg,min,n){
+  const own=gOwn(),bad=new Set((own?gForms(tg):[tg]).concat(own?gForms(x.w):[]).map(gNorm)),out=[],put=L=>{for(const w of shuffle(L)){if(out.length>=n)return;const k=w.toLowerCase();if(k.length>=min&&!bad.has(gNorm(k))&&!out.includes(k))out.push(k)}};
+  put(G.deck.filter(y=>gNorm(y.es)!==gNorm(x.es)).flatMap(y=>y.w.split(/\s+/)).map(w=>w.replace(/[^A-Za-z'-]/g,'')));
+  if(own&&out.length<n)put(GB.ws.filter(y=>y.lv===S.level&&!isPhr(y)&&gNorm(y.es)!==gNorm(x.es)).map(y=>y.w));
+  return shuffle([own&&x.w===x.w.toLowerCase()?tg.toLowerCase():tg].concat(out))}
 function exHas(x){return !!x.ex&&new RegExp('\\b'+reEsc(x.w)+'\\b','i').test(x.ex)}
 let _pl=0;
 async function gPreload(items){pkWarm((items||[]).slice(0,30).map(x=>x.w).concat((items||[]).slice(0,30).map(x=>x.ex||'').filter(Boolean)));const ws=[],ph=[];(items||[]).slice(0,24).forEach(x=>isWord(x.w)?ws.push(x.w):ph.push(x.w));libQueue(ws,true);ph.slice(0,6).forEach(p=>gemPrefetch(p))}
@@ -105,7 +171,9 @@ function gHead(){
   const p=gT()==='rush'?0:Math.round(G.i/G.total*100);
   return '<div class="ghead"><button onclick="gExit()" title="Salir">✕</button>'+(gT()==='rush'?'<div class="grow"></div><div id="g-timer" class="timer">'+G.left+'</div><div class="grow"></div>':'<div class="gbar"><i style="width:'+p+'%"></i></div>')+'<span class="gscore">⭐ '+G.ok+'</span></div>';
 }
-function gDistract(x,field,n){const pool=shuffle(G.deck.filter(y=>y.w!==x.w&&y[field]&&gNorm(y[field])!==gNorm(x[field])));const out=[];const seen=new Set([gNorm(x[field])]);for(const y of pool){const k=gNorm(y[field]);if(!seen.has(k)){seen.add(k);out.push(y[field])}if(out.length>=n)break}return out}
+function gDistract(x,field,n){const pool=shuffle(G.deck.filter(y=>y.w!==x.w&&y[field]&&gNorm(y[field])!==gNorm(x[field])));const out=[];const seen=new Set([gNorm(x[field])]);for(const y of pool){const k=gNorm(y[field]);if(!seen.has(k)){seen.add(k);out.push(y[field])}if(out.length>=n)break}
+  if(out.length<n&&gOwn())for(const y of shuffle(GB.ws.filter(y=>y.lv===S.level&&isPhr(y)===isPhr(x)))){const k=gNorm(y[field]);if(!seen.has(k)){seen.add(k);out.push(y[field])}if(out.length>=n)break}
+  return out}
 function renderGame(){
   const el=gEl();if(!G)return renderGamesMenu();
   if(G.done)return;
@@ -116,7 +184,7 @@ function renderGame(){
   if(gT()==='listen'){
     h+='<div class="gcard"><p class="gsub">'+(isPhr(x)?'Escucha y escribe la frase':'Escucha y escribe la palabra')+'</p><button class="gbig" onclick="gSayCur()">🔊</button><button onclick="gSayCur(0.65)" title="Más lento">🐢 Lento</button><input id="g-in" class="gin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Escribe aquí..."><p class="kbd">Pista: '+x.w.replace(/[a-z]/gi,'_ ').trim()+' · '+esc(x.es)+'</p><div class="row" style="justify-content:center;margin-top:10px"><button class="on" onclick="gCheckType()">Comprobar ↵</button><button onclick="gReveal()">No sé</button></div><div id="g-fb" class="gfb"></div></div>';
   }else if(gT()==='speak'){
-    h+='<div class="gcard"><p class="gsub">Dilo en voz alta</p><div class="gword">'+esc(x.w)+'</div>'+(x.ipa?'<div class="gipa">/'+esc(x.ipa)+'/</div>':'')+'<p class="gsub">'+esc(x.es)+'</p><div style="margin:12px 0"><button onclick="gSayCur()">🔊 Escuchar</button> <button onclick="gSayCur(0.65)">🐢</button></div><button id="g-rec" class="gbig" onclick="gSpeak()">🎤</button><p class="kbd" id="g-rhint">Pulsa el micrófono, habla y vuelve a pulsar para terminar</p><div id="g-heard" class="gsub" style="min-height:1.4em;margin-top:6px"></div><div id="g-fb" class="gfb"></div><div class="row" style="justify-content:center"><button onclick="gNext(true)">Saltar ⏭</button></div></div>';
+    h+='<div class="gcard"><p class="gsub">Dilo en voz alta</p><div class="gword">'+esc(x.w)+'</div>'+(x.ipa?'<div class="gipa">/'+esc(x.ipa)+'/</div>':'')+'<p class="gsub">'+esc(x.es)+'</p><div style="margin:12px 0"><button onclick="gSayCur()">🔊 Escuchar</button> <button onclick="gSayCur(0.65)">🐢</button></div><button id="g-rec" class="gbig" onclick="gSpeak()">🎤</button><p class="kbd" id="g-rhint">Pulsa el micrófono, habla y vuelve a pulsar para terminar</p><div id="g-heard" class="gsub" style="min-height:1.4em;margin-top:6px"></div><div id="g-fb" class="gfb"></div><div class="row" style="justify-content:center">'+(gOwn()&&SR&&!SRbroken?'<button onclick="gSelfBox()">Evaluarme yo</button>':'')+'<button onclick="gNext(true)">Saltar ⏭</button></div></div>';
   }else if(gT()==='mcq'){
     const opts=shuffle([x.es].concat(gDistract(x,'es',3)));G.opts=opts;G.target=x.es;
     h+='<div class="gcard"><p class="gsub">¿Qué significa?</p><div class="gword">'+esc(x.w)+' <button onclick="gSayCur()" title="Escuchar">🔊</button></div>'+(x.ipa?'<div class="gipa">/'+esc(x.ipa)+'/</div>':'')+'<div class="gopts">'+opts.map((o,k)=>'<button data-k="'+k+'" onclick="gPick('+k+')">'+esc(o)+'</button>').join('')+'</div><div id="g-fb" class="gfb"></div></div>';
@@ -134,11 +202,7 @@ function renderGame(){
     const dur={A1:11,A2:10,B1:9,B2:8,C1:7,C2:6}[S.level]||9;G.fallDur=dur;
     h+='<div class="gcard" style="padding:16px"><p class="gsub">¿Qué significa? ¡Antes de que llegue abajo! <button onclick="gSayCur()" title="Escuchar">🔊</button></p><div class="farena"><div id="g-fw" class="fword" style="animation-duration:'+dur+'s">'+esc(x.w)+'</div><div class="fline"></div></div><div class="gopts o3">'+opts.map((o,k)=>'<button data-k="'+k+'" onclick="gPick('+k+')">'+esc(o)+'</button>').join('')+'</div><div id="g-fb" class="gfb"></div></div>';
   }else if(gT()==='fill'){
-    let sen,tg,es;
-    if(!isPhr(x)&&exHas(x)){sen=x.ex.replace(new RegExp('\\b'+reEsc(x.w)+'\\b','i'),'@@');tg=x.ex.match(new RegExp('\\b'+reEsc(x.w)+'\\b','i'))[0];es=x.exes||('('+x.es+')')}
-    else{const ws=x.w.split(/\s+/),best=ws.map((w,k)=>[w.replace(/[^A-Za-z']/g,''),k]).filter(a=>a[0].length>1).sort((a,b)=>b[0].length-a[0].length)[0]||[ws[0],0];tg=best[0];sen=ws.map((w,k)=>k===best[1]?w.replace(/[A-Za-z']+/,'@@'):w).join(' ');es=x.es}
-    const pool=shuffle(G.deck.flatMap(y=>isPhr(y)?y.w.split(/\s+/):[y.w]).map(w=>w.replace(/[^A-Za-z'-]/g,'')).filter(w=>w.length>1&&gNorm(w)!==gNorm(tg)));
-    const opts=shuffle([tg].concat([...new Set(pool.map(w=>w.toLowerCase()))].slice(0,4)));G.opts=opts;G.target=tg;G.sel=null;G.fillSen=sen;
+    const {sen,tg,h:hit}=gGap(x,2),es=hit?x.exes||('('+x.es+')'):x.es,opts=gOpts(x,tg,2,4);G.opts=opts;G.target=tg;G.sel=null;G.fillSen=sen;
     h+='<div class="gcard"><p class="gsub">Completa la frase en inglés</p><div class="fes">🇪🇸 '+esc(es)+'</div><div class="gword fsen" id="g-sen">'+esc(sen).replace('@@','<span class="blank" id="g-blank">_____</span>')+'</div><div class="gopts o5">'+opts.map((o,k)=>'<button data-k="'+k+'" onclick="gFillSel('+k+')">'+esc(o)+'</button>').join('')+'</div><div class="row" style="justify-content:center;margin-top:12px"><button class="on" id="g-chk" onclick="gFillCheck()">Comprobar ↵</button><button onclick="gFillSkip()">No sé</button></div><div id="g-fb" class="gfb"></div></div>';
   }else if(gT()==='flash'){
     G.flipped=false;
@@ -151,17 +215,14 @@ function renderGame(){
     const right=Math.random()<.5,shown=right?x.es:(gDistract(x,'es',1)[0]||x.es);G.right=shown===x.es;
     h+='<div class="gcard"><p class="gsub">¿Es correcta la traducción?</p><div class="gword">'+esc(x.w)+'</div><div class="gsub" style="font-size:1.4rem;color:var(--t);margin:8px 0">= '+esc(shown)+'</div><div class="gopts"><button onclick="gRush(true)">✔ Sí <span class="kbd">→</span></button><button onclick="gRush(false)">✘ No <span class="kbd">←</span></button></div><div id="g-fb" class="gfb"></div></div>';
   }else if(gT()==='cloze'){
-    let sen,tg;
-    if(exHas(x)&&!isPhr(x)){sen=x.ex.replace(new RegExp('\\b'+reEsc(x.w)+'\\b','i'),'_____');tg=x.w}
-    else{const ws=x.w.split(/\s+/),best=ws.map((w,k)=>[w.replace(/[^A-Za-z']/g,''),k]).filter(a=>a[0].length>2).sort((a,b)=>b[0].length-a[0].length)[0]||[ws[0],0];tg=best[0];sen=ws.map((w,k)=>k===best[1]?w.replace(/[A-Za-z']+/,'_____'):w).join(' ')}
-    const pool=shuffle(G.deck.flatMap(y=>y.w.split(/\s+/)).map(w=>w.replace(/[^A-Za-z']/g,'')).filter(w=>w.length>2&&gNorm(w)!==gNorm(tg)));
-    const opts=shuffle([tg].concat([...new Set(pool.map(w=>w.toLowerCase()))].slice(0,3)));G.opts=opts;G.target=tg;G.clozeSen=sen.replace('_____',tg);
+    const {sen:s0,tg}=gGap(x,3),sen=s0.replace('@@','_____'),opts=gOpts(x,tg,3,3);G.opts=opts;G.target=tg;G.clozeSen=sen.replace('_____',tg);
     h+='<div class="gcard"><p class="gsub">Completa la frase</p><div class="gword" style="font-size:1.45rem;font-weight:700;line-height:1.45">'+esc(sen)+'</div><div class="gopts">'+opts.map((o,k)=>'<button data-k="'+k+'" onclick="gPick('+k+')">'+esc(o)+'</button>').join('')+'</div><div id="g-fb" class="gfb"></div></div>';
   }
   h+='</div>';el.innerHTML=h;
   {const nx=G.items[G.i+1];if(nx)prefetchSay(nx.w);prefetchSay(x.w)}
   if(gT()==='listen'||gT()==='letters')setTimeout(()=>{const i=$('g-in');if(i)i.focus()},300);
   if(gT()==='fall')gFallStart();
+  if(gT()==='speak'&&gOwn()&&(!SR||SRbroken))gSelfBox();
   if(gT()==='scramble')gDrawTiles();
 }
 function gFb(ok,html){const f=$('g-fb');if(f){f.className='gfb '+(ok?'ok':'no');f.innerHTML=html}sfx(ok?'ok':'bad')}
@@ -170,7 +231,7 @@ function gResult(ok){const x=gCur();if(ok)G.ok++;else G.miss.push(x.w);
   if(G.host==='course')cOnResult(x,ok);
   if(x.src==='p'){const ph=S.phrases.find(p=>p.t.replace(/[♪♫]/g,'').trim()===x.w);if(ph){ph.box=ok?(ph.box||0)+1:0;ph.due=dueIn(ph.box);save()}}
   if(x.src==='v'&&S.vocab[x.w]){const v=S.vocab[x.w];v.box=ok?(v.box||0)+1:0;v.due=dueIn(v.box);save()}}
-function gNext(skip){if(!G||G.done)return;stopSay();if(G.fallT){clearTimeout(G.fallT);G.fallT=null}G.lock=false;if(skip===true&&G.host==='course')G.total=Math.max(1,G.total-1);G.i++;if(G.host==='course')cSaveG();if(G.i>=G.items.length)return gEnd();renderGame()}
+function gNext(skip){if(!G||G.done)return;stopSay();if(gOwn()&&G.rec){const r=G.rec;G.rec=null;try{r.abort?r.abort():r.stop()}catch(e){}}if(G.fallT){clearTimeout(G.fallT);G.fallT=null}G.lock=false;if(skip===true&&G.host==='course')G.total=Math.max(1,G.total-1);G.i++;if(G.host==='course')cSaveG();if(G.i>=G.items.length)return gEnd();renderGame()}
 function gAfter(ok,html,auto){gResult(ok);G.lock=true;gFb(ok,html+(auto?'':' <button class="on" id="g-next" onclick="gNext()" style="margin-left:8px">Siguiente ↵</button>'));if(auto)setTimeout(gNext,auto);else setTimeout(()=>{const b=$('g-next');if(b)b.focus()},50)}
 function gCheckType(){
   if(G.lock)return gNext();
@@ -235,22 +296,38 @@ function gMatch(j){
   else{G.bad++;G.miss.push(G.items[a.i].w);sfx('bad');G.lock=true;const s1=document.querySelector('.mt[data-j="'+G.selM+'"]'),s2=document.querySelector('.mt[data-j="'+j+'"]');[s1,s2].forEach(e=>e&&e.classList.add('bad'));setTimeout(()=>{if(!G||G.done)return;G.lock=false;G.selM=null;renderGame()},450)}
 }
 /* Dilo en voz alta */
+/* sin reconocimiento de voz (o si prefiere): se graba, se oye y se califica solo */
+function gSelfBox(msg){const h=$('g-heard'),t=$('g-rhint');if(!h||!G||G.lock)return;if(t)t.textContent=window.MediaRecorder&&navigator.mediaDevices?'Pulsa el micrófono para grabarte y oírte':'';
+  if(G.rec&&G.rec.abort){const r=G.rec;G.rec=null;try{r.abort()}catch(e){}}G.self=gCur();
+  h.innerHTML=(msg?'<span class="err">'+esc(msg)+'</span><br>':'')+'Escucha el modelo, repítelo en voz alta y di cómo te salió.<div class="row" style="justify-content:center;margin-top:8px"><button onclick="gSelf(false)">😕 Me costó</button><button class="on" onclick="gSelf(true)">😎 Me salió bien</button></div>'}
+function gSelf(ok){if(!G||G.lock)return;if(G.rec){const r=G.rec;G.rec=null;try{r.abort?r.abort():r.stop()}catch(e){}}G._y=ok?'Me salió bien':'Me costó';G._c=gCur().w;gAfter(ok,ok?'✔ ¡Muy bien!':'✘ Escúchala otra vez con 🔊 y repítela.')}
+async function gSelfRec(){
+  const x=gCur(),btn=$('g-rec'),say2=t=>{const e=$('g-rhint');if(e)e.textContent=t};gSelfBox();
+  if(!window.MediaRecorder||!navigator.mediaDevices)return;
+  try{const st=await navigator.mediaDevices.getUserMedia({audio:true});if(!G||G.lock||gCur()!==x){st.getTracks().forEach(t=>t.stop());return}
+    const ch=[],m=new MediaRecorder(st);G.rec=m;btn.classList.add('rec');btn.textContent='⏹';say2('🎙 Grabando... pulsa ⏹ al terminar');
+    m.ondataavailable=e=>{if(e.data&&e.data.size)ch.push(e.data)};const auto=setTimeout(()=>{if(m.state==='recording')m.stop()},isPhr(x)?9000:4500);
+    m.onstop=()=>{clearTimeout(auto);st.getTracks().forEach(t=>t.stop());btn.classList.remove('rec');btn.textContent='🎤';if(!G||G.rec!==m)return;G.rec=null;say2('Esta es tu voz. Pulsa el micrófono para grabarte otra vez');
+      const u=URL.createObjectURL(new Blob(ch,{type:m.mimeType||'audio/webm'})),a=new Audio(u);a.onended=()=>URL.revokeObjectURL(u);a.play().catch(()=>{})};
+    m.start(250)}catch(e){say2('No se pudo usar el micrófono: repítela en voz alta y califícate')}
+}
 async function gSpeak(){
   const x=gCur(),btn=$('g-rec'),hint=$('g-rhint'),heardEl=$('g-heard');if(G.lock)return gNext();
   if(G.rec){try{G.rec.stop()}catch(e){}return}
+  const own=gOwn();if(own&&(!SR||SRbroken||navigator.brave||G.self===x))return gSelfRec();
   const phrase=isPhr(x),setH=t=>{if(heardEl)heardEl.innerHTML=t};
-  const canRec=!!(hasG()&&window.MediaRecorder&&navigator.mediaDevices),useSR=SR&&!SRbroken&&!navigator.brave;
+  const canRec=!!(!own&&hasG()&&window.MediaRecorder&&navigator.mediaDevices),useSR=SR&&!SRbroken&&!navigator.brave;
   if(useSR||!canRec){
     if(!SR||SRbroken){toast('Tu navegador no reconoce voz. Agrega tu clave de Gemini en ⚙ para evaluar tu pronunciación');return}
     const r=new SR();G.rec=r;r.lang=tlTTS();r.maxAlternatives=5;r.interimResults=true;btn.classList.add('rec');btn.textContent='⏹';if(hint)hint.textContent='🎙 Escuchando... habla ahora';
     let heard=[],live='';
     r.onresult=e=>{live='';heard=[];for(const res of e.results){live+=res[0].transcript+' ';if(res.isFinal)for(const alt of res)heard.push(alt.transcript)}setH('🗣 '+esc(live.trim()))};
-    r.onerror=e=>{r._err=e.error;if(e.error==='not-allowed'||e.error==='service-not-allowed'&&!canRec){setH('<span class="err">Permite el uso del micrófono en tu navegador (icono 🔒 junto a la dirección).</span>');return}if(['network','service-not-allowed','audio-capture','language-not-supported'].includes(e.error)){SRbroken=true;r._switch=canRec;setH(canRec?'🎙 Tu navegador no reconoce voz: grabando para que la IA te escuche...':'<span class="err">Tu navegador no tiene reconocimiento de voz. Agrega tu clave de Gemini en ⚙.</span>')}else if(e.error!=='no-speech'&&e.error!=='aborted')setH('<span class="err">Micrófono: '+esc(e.error)+'</span>')};
-    r.onend=()=>{G.rec=null;btn.classList.remove('rec');btn.textContent='🎤';if(r._switch){setTimeout(()=>{if(G&&!G.done)gSpeak()},60);return}if(hint)hint.textContent='Pulsa el micrófono, habla y vuelve a pulsar para terminar';
+    r.onerror=e=>{if(own&&(!G||G.rec!==r))return;r._err=e.error;if(own&&!['no-speech','aborted'].includes(e.error)){if(e.error!=='not-allowed')SRbroken=true;gSelfBox(e.error==='not-allowed'?'No tengo permiso para usar el micrófono.':'Tu navegador no reconoce la voz.');return}if(e.error==='not-allowed'||e.error==='service-not-allowed'&&!canRec){setH('<span class="err">Permite el uso del micrófono en tu navegador (icono 🔒 junto a la dirección).</span>');return}if(['network','service-not-allowed','audio-capture','language-not-supported'].includes(e.error)){SRbroken=true;r._switch=canRec;setH(canRec?'🎙 Tu navegador no reconoce voz: grabando para que la IA te escuche...':'<span class="err">Tu navegador no tiene reconocimiento de voz. Agrega tu clave de Gemini en ⚙.</span>')}else if(e.error!=='no-speech'&&e.error!=='aborted')setH('<span class="err">Micrófono: '+esc(e.error)+'</span>')};
+    r.onend=()=>{if(own&&(!G||G.rec!==r)){btn.classList.remove('rec');btn.textContent='🎤';return}G.rec=null;btn.classList.remove('rec');btn.textContent='🎤';if(r._switch){setTimeout(()=>{if(G&&!G.done)gSpeak()},60);return}if(hint)hint.textContent='Pulsa el micrófono, habla y vuelve a pulsar para terminar';
       if(!heard.length&&live)heard=[live];if(!heard.length){if(!r._err||r._err==='no-speech')setH('No te escuché. Pulsa 🎤 y habla cerca del micrófono.');return}
       const t=gNorm(x.w),ok=heard.some(h=>gNorm(h).includes(t)||t.includes(gNorm(h))&&gNorm(h).length>t.length*.7);
       setH('🗣 Te escuché: “'+esc(heard[0])+'”');G._y=heard[0];G._c=x.w;gAfter(ok,ok?'✔ ¡Te entendí!':'✘ No coincide. Escucha el modelo e inténtalo otra vez.')};
-    try{r.start()}catch(e){G.rec=null;btn.classList.remove('rec');btn.textContent='🎤';SRbroken=true;setH('No se pudo iniciar el micrófono'+(canRec?': vuelve a pulsar 🎤 para usar la IA.':'.'))}
+    try{r.start()}catch(e){G.rec=null;btn.classList.remove('rec');btn.textContent='🎤';SRbroken=true;if(own)return gSelfBox('No se pudo iniciar el micrófono.');setH('No se pudo iniciar el micrófono'+(canRec?': vuelve a pulsar 🎤 para usar la IA.':'.'))}
     return;
   }
   try{

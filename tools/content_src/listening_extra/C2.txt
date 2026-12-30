@@ -1,0 +1,138 @@
+## hedge | A Matter of Eighteen Inches | Neighbours | dialogue | guion F=bf_isabella M=bm_daniel v=0.96
+F: Mr Pargeter, do sit down. I've read your file. All of it. The photographs were, er, very thorough.
+M: I measured on four separate occasions. It's eighteen inches over the boundary. Eighteen and a quarter, in June.
+F: Hedges do tend to do that in June.
+M: She's doing it on purpose.
+F: Growing it?
+M: Letting it. There's a difference, and I should have thought that a solicitor would appreciate it.
+F: I do. I also appreciate that you've spent, what, four thousand pounds so far on a hedge that a man with a pair of shears could deal with before lunch.
+M: It's the principle.
+F: It generally is. In my experience, the principle's rarely about the hedge. How long have you and Mrs Lyle been neighbours?
+M: Thirty-one years. My wife planted that hedge with her, as it happens. The two of them. They were out there a whole weekend with a bag of sandwiches.
+F: Ah.
+M: I don't know what you mean by "ah".
+F: Nothing at all. And your wife, is she of the same mind about all this?
+M: My wife died two years ago last March.
+F: I'm so sorry. It isn't in the file.
+M: No. Well, it wouldn't be, would it? It isn't relevant.
+F: When did the letters start?
+M: You've got the dates in front of you.
+F: I have. The first one's from that April.
+M: She used to cut it, if you must know. Margaret. Both sides. And Mrs Lyle stood there at the funeral and said that if there was anything she could do. People say that. And then the thing was left to go wild, as though nobody had ever... as though it didn't matter to anyone.
+F: Did you ever ask her to cut it?
+M: I sent her nine letters.
+F: You sent her nine letters about property law. Mr Pargeter, I've a reply here that her solicitor passed on yesterday. It's handwritten. She says that she hasn't touched the hedge because it was Margaret's, and she didn't feel that she had any right to.
+M: She might have said. I'd have... well, I don't know what I'd have done, but she might have said.
+F: She might. So might you. I could draft a tenth letter, naturally. I'd be obliged to charge you for it.
+M: What would you advise?
+F: Professionally? That you've an excellent case. Otherwise, I'd advise sandwiches.
+? What is Mr Pargeter really upset about? | His wife's death. The hedge was hers, and he feels that nobody cares about it any more. | wife/margaret/death/died/dead/loss/lost/grief/grieving/widower/mourning ; hedge/neglected/wild/planted/cut/matter/care/forgotten/forget/remember/memory/neighbour/nobody
+? Why had Mrs Lyle left the hedge alone? | Out of respect. She felt that it was Margaret's, and that she had no right to cut it. | margaret/wife/friend/hers/belonged/dead/died ; right/respect/touch/cut/permission/memory/allowed/feel/felt
+Q tone 3 | What is the solicitor doing when she says this about June?
++ Gently making fun of his exactness | En junio cualquier seto crece.
+c Congratulating him on his precision | Es ironía, no un elogio.
+r Advising him to measure it in winter | No le propone otra medición.
+o Showing off her love of gardening | No habla de sus gustos.
+> Hedges do tend to do that in June.
+Q inference 9 | What does she already suspect at this point?
++ That something more personal lies behind the case | Por eso pregunta por los años de vecindad.
+r That he can no longer afford to pay for her advice | El gasto le parece absurdo, no imposible.
+c That the principle at stake is a matter of real weight | Duda de que se trate de principios.
+o That he's hoping to sell the house as soon as he can | No hay nada que lo sugiera.
+> the principle's rarely about the hedge
+Q inference 10 | What makes her say "Ah"?
++ She's begun to see where the trouble comes from | El seto lo plantó su mujer.
+r She's found a mistake in his measurements | Ya no hablan de medidas.
+c She's losing patience with a dull story | Empieza a interesarle de verdad.
+o She's just remembered meeting his wife | Ni siquiera sabe que murió.
+> My wife planted that hedge with her, as it happens.
+Q implication 16 | "It isn't relevant." Why is this remark ironic?
++ What he's left out accounts for the entire dispute | Todo empezó con esa muerte.
+r The file contains several facts that aren't true | Los datos son exactos hasta la obsesión.
+c The solicitor has just told him the same thing herself | Ella lamenta que no conste.
+o His wife had asked him to keep her illness a secret | No se habla de ninguna enfermedad.
+> It isn't relevant.
+Q implication 19 | Why does she draw attention to the date of the first letter?
++ It followed the funeral by only a few weeks | Murió en marzo, y la carta es de abril.
+r It was sent too late to have any legal force | Dice que el caso es excelente.
+o It proves that Mrs Lyle was the first to write | Las cartas son de él.
+c It shows that the quarrel is far older than he says | Empezó justo tras la muerte.
+> The first one's from that April.
+Q implication 23 | What is she pointing out about his nine letters?
++ They made demands but never said what was wrong | Hablaban de leyes, no de Margaret.
+c There were too few of them to make a difference | El problema no es la cantidad.
+r They were sent to the solicitor and not to Mrs Lyle | Ella sí las recibió.
+e They were so aggressive that nobody dared to reply | Mrs Lyle ha contestado a mano.
+> You sent her nine letters about property law.
+Q inference 27 | What does "I'd advise sandwiches" amount to?
++ Go and make your peace with her | Recuerda aquel fin de semana de las dos.
+r Have a meal before you decide | Los sandwiches son un símbolo.
+c Press on, since you're bound to win | Eso sería el consejo profesional.
+o Give up, because your case is weak | Dice que el caso es excelente.
+> Otherwise, I'd advise sandwiches.
+
+## forecaster | Seventy Per Cent | Science | interview | guion F=bf_emma M=bm_lewis v=1.02
+F: My guest spent three decades telling the nation whether to take a coat. Desmond Hale, weather forecaster, now retired and, I gather, still being blamed for a wedding in Norfolk.
+M: The bride wrote to me every year on her anniversary. I'd said that there was a ten per cent chance of rain. She took that to mean none.
+F: Whereas you meant?
+M: Ten per cent. I meant that if she got married ten times, she'd be soaked at one of them. I did put that in my first reply. It was not, on reflection, what she needed.
+F: So is the trouble that we can't count, or that you can't explain?
+M: Neither, I've come to think. People aren't stupid about probability. Put a fiver on a horse, and they're professors. The trouble is that nobody asks a forecaster for a probability. They ask him for permission.
+F: Permission to do what?
+M: To hold the barbecue. To leave the umbrella. And then, if it all goes wrong, it wasn't their decision, you see, it was mine. I was a sort of, well, a national alibi.
+F: That must have been wearing.
+M: It was rather flattering, until you noticed that the job had nothing to do with being right. In my best year, we were right eighty-seven times out of a hundred. I never once had a letter about the eighty-seven.
+F: Were you ever tempted to, shall we say, shade it? To say rain when you only half believed it?
+M: Everyone did. If you promise sun and it pours, you're a villain. If you promise rain and the sun comes out, you're a lovely surprise. So seventy became eighty, and forty became "take an umbrella". It was kind, it was popular, and it was a lie.
+F: You say that quite cheerfully.
+M: I've had time to practise. What stopped me was a farmer. He rang up, very civil, and said, "I don't need you to be nice to me, Mr Hale. I need to know when to cut the hay." He'd lost three dry days to my good manners.
+F: And your successors, with their supercomputers? Do you envy them?
+M: I envy them the computers. I don't envy them the audience. They've got a figure for every street and every hour now, and my daughter still rings me up to ask what it's going to do.
+F: And what do you tell her?
+M: I look out of the window, and I tell her to take a coat.
+F: What, every time?
+M: She's my daughter. I'm not a forecaster on Sundays.
+? What does he mean when he says that people want "permission"? | They want someone else to make the decision, so that they can blame him if it goes wrong. | decide/decision/choice/choose/responsibility/responsible/tell/allowed/approval ; blame/fault/wrong/excuse/alibi/else/him/guilty/forecaster
+? How did the farmer change his behaviour? | He showed him that exaggerating the rain, although it was kind, did real harm, so he stopped doing it. | farmer/hay/dry/days/lost/harm/damage/cost/consequences ; truth/honest/lie/lying/exaggerate/exaggerating/accurate/stopped/stop/nice/real/kind/polite/facts
+Q inference 4 | What does he admit about his first reply to the bride?
++ Being correct wasn't the same as being kind | Tenía razón, pero no la consoló.
+r His calculation contained an obvious mistake | El cálculo era exacto.
+c She'd been grateful for such a clear explanation | Siguió escribiéndole cada año.
+o He should have offered to pay for the wedding | No habla de dinero.
+> It was not, on reflection, what she needed.
+Q implication 6 | Why does he bring up horses?
++ To show that we grasp odds perfectly well when we want to | Al apostar, todos entienden las probabilidades.
+c To show that gambling turns sensible people into fools | Dice que se vuelven profesores.
+r To suggest that a forecast is no more reliable than a bet | No compara la fiabilidad.
+o To confess to a weakness that he picked up in retirement | No habla de sí mismo.
+> Put a fiver on a horse, and they're professors.
+Q vocabulary 8 | By "a national alibi", he means that he was...
++ someone to hide behind when plans went wrong | Así la culpa no era de ellos.
+r a witness whom the police could always rely on | No es un caso criminal.
+c a man whose word nobody would dare to question | Lo culpaban constantemente.
+o a celebrity who was recognised wherever he went | No habla de fama en la calle.
+> it wasn't their decision, you see, it was mine
+Q tone 10 | How does he sound when he mentions the eighty-seven?
++ Wry about how little notice success attracts | Nadie escribe cuando aciertas.
+c Proud of all the thanks that he used to receive | No recibió ni una carta.
+r Ashamed of the thirteen forecasts that went wrong | Fue su mejor año.
+e Bitter enough to regret his whole career | Lo cuenta con humor.
+> I never once had a letter about the eighty-seven.
+Q inference 12 | Why did forecasters exaggerate the risk of rain?
++ A pleasant mistake is easily forgiven | Si sale el sol, nadie se queja.
+r Their instruments couldn't measure sunshine | No era un problema técnico.
+o Their employers had ordered them to do it | No menciona ninguna orden.
+c The public preferred to hear bad news | Preferían llevarse una sorpresa buena.
+> If you promise rain and the sun comes out, you're a lovely surprise.
+Q inference 14 | What were the "good manners" that cost the farmer three days?
++ Forecasts that had been softened to please people | Anunciaba más lluvia de la que creía.
+r The polite letters that he'd been sending to the bride | Es otra historia.
+c The blunt way in which he'd spoken on the telephone | El granjero fue directo, pero cortés.
+o The help that he'd offered him with the harvest | Nadie ofreció ayuda.
+> I don't need you to be nice to me, Mr Hale.
+Q synthesis 20 | What is the irony of the ending?
++ He does for her exactly what he learned not to do for the public | Prefiere cuidarla a ser exacto.
+c He trusts the new computers more than he trusts his own judgement | Mira por la ventana, no los datos.
+r He's forgotten how to read the sky now that he's stopped working | Siempre dice lo mismo, y a propósito.
+e He believes that no forecast of any kind was ever worth making | El granjero le enseñó lo contrario.
+> I'm not a forecaster on Sundays.

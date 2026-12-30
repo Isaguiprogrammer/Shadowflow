@@ -44,5 +44,6 @@ body.lmon #toast{bottom:calc(128px + env(safe-area-inset-bottom))}
 @media(min-width:600px) and (max-width:899px){#lm .rm-ti{flex:1 1 0}#lm .rm-mo{flex:none}#lm .rm-mo button{flex:none;white-space:nowrap;padding:8px 14px}#lm .rm-x{order:5}}
 .al-menu>.al-mi{display:block;text-align:left;padding:10px 12px;border-radius:10px;cursor:pointer;font-size:.9rem}
 .al-menu>.al-mi:hover{background:rgba(255,255,255,.06)}
+#al-ai.bk>:not(#al-bank),#al-ai:not(.bk)>#al-bank{display:none!important}
+#al-bank{flex:1 1 100%;min-width:0;width:100%}#al-bank .al-bkn{margin:16px 0 12px}.al-bkn p{margin:0;line-height:1.45}.al-bkn .msg{margin-top:4px}#al-bank .rx-d{margin:18px 0 0}#al-bank .rm-ls{margin:10px 0 0}
 /* fin css:listening */
-

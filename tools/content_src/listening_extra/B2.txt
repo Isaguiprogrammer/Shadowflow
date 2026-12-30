@@ -1,0 +1,119 @@
+## best-man | The Best Man's Speech | Celebrations | dialogue | guion M=bm_daniel F=bf_emma v=0.89
+M: Right, be honest. I've got four days left, and I need somebody who won't be polite.
+F: You've come to the right sister. Go on.
+M: "Good evening. For those who don't know me, I'm Nick, and I've known the groom since we were eleven." Then I do the story about the canoe.
+F: Not the canoe.
+M: Everybody loves the canoe!
+F: Everybody who was there loves the canoe, all three of you. Tom's new in-laws will be sitting there wondering why their daughter's marrying a man who once lost his trousers in a river.
+M: That's sort of the point. It's supposed to be embarrassing.
+F: A bit embarrassing, yes. The test is whether Tom would be laughing as well. Would he?
+M: He'd be smiling.
+F: With his teeth, or with his eyes?
+M: OK, fine. The canoe's gone. Which leaves me with "good evening".
+F: What did he do when your business went under? You told me once, and you couldn't finish the sentence.
+M: He, er, he turned up with a van. He never asked what had happened. He just helped me carry the desks out, and then he drove us to the coast, and we had chips in the rain. He talked about football for two hours. He doesn't even like football.
+F: Nick, that's your speech.
+M: It isn't funny, though.
+F: "He doesn't even like football" is funny. It's also the nicest thing I've ever heard you say about anybody.
+M: What if I can't get through it? I'm not crying in front of a hundred and twenty people and a string quartet.
+F: Then look at the quartet. No, listen, write it on cards, keep it under five minutes, and stop at the chips. Don't explain what it means. They'll get it.
+M: And the joke about the honeymoon?
+F: What joke about the honeymoon?
+M: There isn't one. There was never a joke about the honeymoon.
+? Why doesn't the sister like the canoe story? | It would embarrass Tom in front of his wife's family, and only his friends would find it funny. | embarrass/embarrassing/embarrassed/trousers/laugh/laughing/funny/shame/uncomfortable/inappropriate ; tom/groom/family/laws/parents/guest/understand/there/bride/wife/friend/everybody
+? What should Nick talk about instead, and why? | The day Tom helped him after his business failed, because it shows what a good friend he is. | business/van/chips/coast/football/desks/failed/helped/help ; friend/kind/kindness/friendship/care/nice/nicest/loyal/support/good/touching/moving
+Q inference 1 | Why has Nick asked his sister to listen?
++ He wants some frank criticism | Busca a alguien que no sea amable de más.
+c He wants to hear that it's perfect | Le pide que sea sincera.
+r He'd like her to give the speech | El discurso lo da él.
+o He's forgotten what Tom is like | Lo conoce desde los once años.
+> I need somebody who won't be polite
+Q inference 8 | "With his teeth, or with his eyes?" What does she want to know?
++ Whether Tom would really be amused | Una sonrisa solo con dientes es por educación.
+r Whether Tom would be seen by the guests | No habla de dónde se sienta.
+o Whether Tom would look good in the photos | Nadie habla de fotos.
+c Whether Tom would be brave enough to reply | No espera ninguna respuesta suya.
+> The test is whether Tom would be laughing as well.
+Q detail 13 | What did Tom do when Nick was in trouble?
++ He kept him company without asking questions | Ayudó y no preguntó nada.
+c He gave him some good advice about business | No habló del negocio.
+r He lent him the money to buy a van | La furgoneta era para la mudanza.
+o He found him a new job on the coast | Fueron a la costa a comer papas fritas.
+> He never asked what had happened.
+Q implication 13 | Why did Tom talk about football for so long?
++ To take Nick's mind off things | Era una forma de distraerlo.
+c Because it's his great passion | Ni siquiera le gusta.
+r Because they were driving to a match | Iban a la costa.
+o To persuade Nick to join his team | No tiene equipo.
+> He doesn't even like football.
+Q inference 17 | What is Nick afraid of?
++ Losing control of his emotions | Teme ponerse a llorar.
+r Playing badly with the musicians | El cuarteto solo estará allí.
+c Making the guests laugh too much | Le preocupa que no sea gracioso.
+o Arriving late for the ceremony | No se dice.
+> What if I can't get through it?
+Q inference 18 | What does she tell him about the ending?
++ He should let the story speak for itself | Que pare en las papas y no lo explique.
+c He should make the message very clear | Le pide que no lo explique.
+o He should finish by thanking the parents | No lo menciona.
+r He should invite everybody to have some chips | Las papas son el final de la historia.
+> Don't explain what it means.
+Q tone 21 | What is Nick doing when he says "There isn't one"?
++ Quietly dropping an idea that she'd hate | Había un chiste, y lo retira a tiempo.
+r Correcting something that she's misheard | Ella oyó perfectamente.
+o Complaining that she has no sense of humour | No se queja de ella.
+c Defending a joke that he's proud of | Hace como si nunca hubiera existido.
+> There was never a joke about the honeymoon.
+
+## smell-walk | A City by Its Smells | Senses | monologue | guion M=bm_lewis v=0.98
+M: Close your eyes for a second and think of the street you grew up on. I'd bet that what comes back first isn't a picture. It's bread, or wet dogs, or your neighbour's terrible cigars.
+M: For the past three years, I've been leading what I call smell walks. Twelve strangers, two hours, no phones, and one instruction: follow your nose. People arrive a bit embarrassed. They sniff politely, as if they were tasting wine. After about twenty minutes, somebody's on their knees next to a drain, shouting for the rest of us to come over.
+M: I should explain that I'm not a scientist. I used to plan bus routes for the city council, and I spent years looking at maps that showed everything except what it's actually like to be there. A street can look perfect on paper and smell of old frying oil.
+M: So we make our own map. Everyone writes down what they notice, and I put it all together afterwards. What's interesting is how little people agree. There's a corner by the old brewery that half of every group finds disgusting. The other half say it reminds them of their grandfather. Same corner, same smell.
+M: The maps have also turned out to be useful, which I honestly never expected. Last spring, three different groups wrote the word "eggs" beside the same playground. I mentioned it to a former colleague, mostly as a joke. It was a gas leak. A small one, but still.
+M: The sad part is how much is disappearing. Shops keep their doors shut, everything's wrapped in plastic, and the coffee chains pump out the same sweet smell from here to Tokyo. I'm not saying that the past smelled better. It didn't. Ask anybody who remembers the river. But it smelled of somewhere.
+M: So here's my advice, and it won't cost you anything. Tomorrow morning, on your way to work, breathe in through your nose. You've been walking through half a city.
+? What happens on one of his walks? | A group of strangers walk around the city, notice the smells and write them down to make a map. | smell/smells/nose/sniff ; map/write/walk/stranger/group/notice/city/explore
+? How did the maps turn out to be useful? | Several groups noted a smell of eggs near a playground, and it was a gas leak. | gas/leak ; eggs/egg/playground/smell/group/found/find/discover/detect
+Q inference 1 | Why does he begin with the street you grew up on?
++ To show how closely smell and memory are linked | Lo primero que vuelve es un olor.
+c To prove that we remember pictures best of all | Apuesta a que no es una imagen.
+r To complain about the people who lived next door | Los puros son solo un ejemplo.
+o To find out which part of the city people come from | No pregunta por el barrio.
+> I'd bet that what comes back first isn't a picture.
+Q inference 2 | How do people change during a walk?
++ They forget to feel self-conscious | Acaban de rodillas junto a una alcantarilla.
+c They get bored and look for their phones | No hay teléfonos, y se entusiasman.
+r They learn to tell good wine from bad | El vino es solo una comparación.
+o They begin to argue about the route | No se menciona.
+> somebody's on their knees next to a drain
+Q inference 3 | What was missing from the maps that he used at work?
++ Any sense of the place itself | No decían cómo es estar allí.
+r The names of the smaller streets | Mostraban todo lo demás.
+o The most recent bus routes | Las rutas las planeaba él.
+c Enough detail to look good on paper | En papel, todo parecía perfecto.
+> everything except what it's actually like to be there
+Q inference 4 | What does the corner by the brewery show?
++ One smell can mean very different things | A unos les da asco; a otros, nostalgia.
+e Nobody can stand the smell of old factories | A la mitad le trae recuerdos.
+r Older people have a better sense of smell | El abuelo es el recuerdo, no el paseante.
+c Groups of strangers tend to agree in the end | Se sorprende de lo poco que coinciden.
+> Same corner, same smell.
+Q detail 5 | How did he react when the maps proved useful?
++ He was taken by surprise | Nunca se lo había esperado.
+c He said he'd always known it | Reconoce lo contrario.
+r He thought it was a bad joke | Lo contó en broma, pero era cierto.
+o He asked for his old job back | No se dice.
+> which I honestly never expected
+Q implication 6 | What does he regret about modern cities?
++ They're starting to smell alike | El mismo olor dulce en todas partes.
+c They smell worse than they used to | Admite que antes no olía mejor.
+r Their rivers are dirtier than ever | El río olía mal en el pasado.
+o Their coffee is far too expensive | No habla de precios.
+> the same sweet smell from here to Tokyo
+Q synthesis 0 | What is his main message?
++ We miss a great deal by ignoring one of our senses | Caminamos por «media ciudad».
+e Shops should be made to leave their doors open | Lo lamenta, pero no lo exige.
+r We ought to visit the half of town we don't know | «Media ciudad» no es un barrio.
+o Everybody should walk to work for their health | No habla de la salud.
+> You've been walking through half a city.

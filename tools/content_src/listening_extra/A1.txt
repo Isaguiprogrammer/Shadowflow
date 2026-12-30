@@ -1,0 +1,70 @@
+## cinema | Two Tickets, Please | Cinema | dialogue | guion F=bf_emma M=bm_george v=0.78
+M: Hello. Two tickets for "The Little Robot", please.
+F: Is that for six o'clock or half past eight?
+M: Six o'clock, please. My daughter goes to bed at nine.
+F: OK. One adult and one child. How old is she?
+M: She's seven today! It's her birthday.
+F: Oh, happy birthday! Then her ticket is free. Yours is nine pounds.
+M: Free? That's very kind. Thank you!
+F: You're welcome. You're in room two. It's next to the café.
+M: Great. Anna, do you want some popcorn? Anna?
+F: Er, sir? She's in room two already!
+? Why is the girl's ticket free? (Puedes responder en español.) | It's her birthday today. She's seven. | birthday/cumpleaños/cumple/cumpleaño ; seven/7/siete/today/hoy/child/girl/niña/daughter/hija/her/su
+Q detail 3 | What time is their film?
++ Six o'clock | El padre elige la primera hora.
+r Nine o'clock | A las nueve se acuesta su hija.
+r Half past eight | Es la otra hora, pero no la elige.
+> Six o'clock, please.
+Q detail 5 | How old is Anna?
++ Seven | Los cumple hoy.
+r Eight | Ocho y media es la hora de la otra película.
+r Nine | Nueve es la hora de dormir y el precio.
+> She's seven today!
+Q detail 6 | How much does the man pay?
++ Nine pounds | Solo paga su entrada.
+c Nothing | La entrada gratis es la de la niña.
+o Eighteen pounds | Nadie dice ese precio.
+> Yours is nine pounds.
+Q reference 8 | "It's next to the café." What is "it"?
++ Room two | Acaba de decir en qué sala están.
+r The film | La película no está en un lugar.
+o The bus stop | No se habla de autobuses.
+> You're in room two.
+Q inference 10 | Where is Anna at the end?
++ In the right room | Ya está en la sala dos.
+r In the café | La cafetería está al lado.
+c Next to her father | Él la llama, pero ella no está.
+> She's in room two already!
+
+## new-room | My New Room | Home | monologue | guion F=bf_lily v=0.76
+F: Hi, Grandma! It's Kate. I'm in my new room. It's small, but I love it.
+F: There's a bed, a desk and a green chair. The chair is old, but it's very comfortable.
+F: I've got a big window. I can see a park and a little river. In the morning, I can hear the birds.
+F: I live with two students, Mia and Josh. Mia cooks very well. Josh can't cook, but he washes the dishes.
+F: There's only one problem. My bed is next to the kitchen, and Josh sings when he washes the dishes. He sings every night!
+? What is the problem with Kate's room? (Puedes responder en español.) | It's next to the kitchen, and Josh sings there every night. | sing/sings/singing/song/canta/cantar/canción/noise/noisy/ruido/loud/hear/oye/escucha ; josh/kitchen/cocina/night/noche/dishes/platos/bed/cama/sleep/dormir
+Q detail 1 | What is Kate's new room like?
++ It's small | Es pequeña, pero le encanta.
+r It's big | Lo grande es la ventana.
+o It's very cold | No habla del frío.
+> It's small, but I love it.
+Q reference 2 | "It's very comfortable." What is "it"?
++ The chair | Habla de la silla vieja.
+r The bed | La cama solo está en la lista.
+r The new room | De la habitación habla antes.
+> The chair is old, but it's very comfortable.
+Q detail 3 | What can Kate see from her window?
++ A river | Ve un parque y un río pequeño.
+o The sea | No habla del mar.
+c A busy road | Ve un parque y oye pájaros.
+> I can see a park and a little river.
+Q detail 4 | What does Josh do at home?
++ He washes the dishes | Lava los platos.
+r He makes the dinner | La que cocina es Mia.
+o He cleans the windows | Nadie limpia ventanas.
+> Josh can't cook, but he washes the dishes.
+Q inference 5 | Why is the night difficult for Kate?
++ She can hear Josh | Él canta al lado de su cama.
+r She can hear the birds | Los pájaros los oye por la mañana.
+o She works at night | No habla de su trabajo.
+> He sings every night!

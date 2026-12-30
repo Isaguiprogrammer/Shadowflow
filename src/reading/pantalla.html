@@ -18,14 +18,15 @@
     <button class="al-sb" id="rd-ownb" onclick="rdPanel('own')"><span class="al-si">📝</span><div><b>Usar mi propio texto</b><small>Artículo, noticia o capítulo</small></div></button>
   </div>
   <div id="rd-ai" class="al-aip hide">
-    <div class="al-aih"><b>Crear una lectura nueva</b><span class="msg">Nivel <span id="rm-gl"><b class="rd-lv"></b></span></span></div>
-    <div class="al-lab">1 · Tema (opcional)</div><input id="r-topic" class="al-in" placeholder="Escribe un tema o elige uno — vacío = sorpresa">
+    <div class="al-aih"><b id="rm-gh">Crear una lectura nueva</b><span class="msg">Nivel <span id="rm-gl"><b class="rd-lv"></b></span></span></div>
+    <div class="rm-noen"><div class="al-lab">1 · Tema (opcional)</div><input id="r-topic" class="al-in" placeholder="Escribe un tema o elige uno — vacío = sorpresa">
     <div class="qchips" style="margin-top:8px"><button class="qchip" onclick="$('r-topic').value='a mystery in Lima'">a mystery in Lima</button><button class="qchip" onclick="$('r-topic').value='space travel'">space travel</button><button class="qchip" onclick="$('r-topic').value='a haunted hotel'">a haunted hotel</button><button class="qchip" onclick="$('r-topic').value='football final'">football final</button><button class="qchip" onclick="$('r-topic').value='first job'">first job</button><button class="qchip" onclick="$('r-topic').value='climate change'">climate change</button><button class="qchip" onclick="$('r-topic').value='a road trip'">a road trip</button><button class="qchip" onclick="$('r-topic').value='artificial intelligence'">artificial intelligence</button></div>
     <div class="al-lab">2 · Palabras para practicar</div>
     <div class="row" style="margin:0"><label class="msg" style="display:flex;align-items:center;gap:8px"><span class="sw"><input type="checkbox" id="r-saved" checked><i></i></span> 🎲 Usar mis palabras guardadas al azar</label><button onclick="pkOpen('rd')">🔎 Elegir mis palabras</button></div>
+    </div>
     <div class="al-lab">3 · Preguntas</div>
     <label class="msg" style="display:flex;align-items:center;gap:8px">Cantidad <select id="r-n" onchange="S.rd.n=+this.value;save()"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5" selected>5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></label>
-    <div class="row" style="justify-content:flex-end;margin-top:12px"><span id="rm-gi" class="msg grow"></span><button onclick="rdPanel()">Cancelar</button><button class="og-cta hm-go" onclick="rdPanel();rdGen()">✨ Crear lectura y preguntas</button></div>
+    <div class="row" style="justify-content:flex-end;margin-top:12px"><span id="rm-gi" class="msg grow"></span><button onclick="rdPanel()">Cancelar</button><button id="rm-go2" class="og-cta hm-go" onclick="rdPanel();rdGen()">✨ Crear lectura y preguntas</button></div>
   </div>
   <div id="rd-words" class="row"></div>
   <div id="rd-pick" class="hide sheet" style="margin-bottom:10px"></div>

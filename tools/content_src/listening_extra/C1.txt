@@ -1,0 +1,113 @@
+## restorer | What the Varnish Was Hiding | Art | interview | guion M=bm_george F=bf_isabella v=0.98
+M: With me today is Clara Voss, who's spent twenty-six years cleaning other people's masterpieces. Clara, I'm told that the tool you rely on most is, er, spit.
+F: It is, I'm afraid. We say "saliva" when there are donors in the room. It's warm, it's free, and it's surprisingly good at its job. A cotton bud, a bit of patience, and three hundred years of candle smoke comes off like breath from a mirror.
+M: And is that moment as thrilling as it sounds?
+F: It's thrilling for about a minute, and then it's terrifying. Dirt forgives you. You can always take off a little more tomorrow. What you can't do is put the painter back.
+M: Has that ever happened to you?
+F: Once, in my second year. A cloud, about the size of a thumbnail. I'd taken it for a later addition, and it wasn't. Nobody's ever noticed. I've been to visit it, oh, eleven or twelve times.
+M: That sounds like a guilty conscience.
+F: I'd call it an education. I have a photograph of it above my desk, and when a student tells me that they're certain, I point at it.
+M: Now, the public doesn't always thank you, does it? When that altarpiece was unveiled last year, people said you'd ruined it.
+F: They said it looked like a comic book. And I understand that. They'd grown up with a brown painting, they'd got married in front of a brown painting, and I'd handed them back a pink one. The painter wanted pink. But nobody in that town had ever met the painter. They'd only met the brown.
+M: So who does it belong to, the painter or the town?
+F: I used to have a very crisp answer to that. These days, I leave a small square uncleaned, down in one corner. Officially, it's there so that scholars can compare.
+M: And unofficially?
+F: It's an apology.
+M: Do you ever worry about what the next generation will say about you?
+F: Oh, they'll be appalled. But everything I add is designed to come off. Any touch of my paint will dissolve in an hour, so whoever comes after me can decide that I was wrong. I find that oddly restful. My husband's an architect. He finds it unbearable.
+? Why does she keep a photograph of the cloud? | It reminds her, and her students, of a mistake that she made because she was too sure. | mistake/error/wrong/removed/damage/ruined/cloud/cleaned ; student/certain/sure/careful/remind/reminder/lesson/humble/confident/confidence/learn/warn/warning
+? Why were the townspeople unhappy with the altarpiece? | They were used to the dark, brown version, so the bright original colours looked wrong to them. | brown/dark/used to/grown/grew/familiar/remember/dirty/memories/married ; pink/bright/colour/color/changed/different/original/comic/new
+Q tone 2 | Why does she say "saliva" in front of donors?
++ It sounds rather more respectable | Es la misma cosa con un nombre fino.
+r It refers to a different substance | Es exactamente lo mismo.
+o The donors have asked her to do so | Nadie se lo ha pedido.
+c She wants to make the donors laugh | Lo que busca es sonar seria.
+> We say "saliva" when there are donors in the room.
+Q inference 4 | "Dirt forgives you." What does she mean?
++ Cleaning too little can always be put right | Se puede seguir al día siguiente.
+c Cleaning too much is easily corrected later | Eso es justo lo irreparable.
+r Old paint is a good deal tougher than it looks | Habla de la suciedad, no de la pintura.
+e No mistake in her job has lasting consequences | Quitar pintura original no tiene arreglo.
+> You can always take off a little more tomorrow.
+Q inference 6 | What do her visits to the painting suggest?
++ The error still weighs on her | Ha ido a verlo once o doce veces.
+r She's hoping to replace the cloud | No habla de arreglarlo.
+c She's proud of that early work | Fue un error de principiante.
+o She lives close to the gallery | No dice dónde vive.
+> I've been to visit it, oh, eleven or twelve times.
+Q inference 8 | Why does she point at the photograph when a student is certain?
++ To warn them against overconfidence | Ella también estaba segura, y se equivocó.
+c To encourage them to trust their instincts | Su instinto le falló con la nube.
+r To show them how a cloud ought to look | La foto recuerda un error.
+o To prove that she has studied art herself | No necesita demostrarlo.
+> when a student tells me that they're certain, I point at it
+Q implication 10 | "They'd only met the brown." What is she saying about the town?
++ Its affection was for the picture as time had left it | Lo que amaban era la versión oscura.
+r It had never been told who the artist was | «Met» es haberlo conocido, no saber su nombre.
+c It had always suspected that there was pink underneath | El rosa los sorprendió.
+e It would have rejected any change to the building | Solo habla del cuadro.
+> But nobody in that town had ever met the painter.
+Q inference 14 | What does the small square really acknowledge?
++ That the town has lost something, too | Es una disculpa a quienes amaban lo marrón.
+r That she ran out of time to finish the job | La deja sin limpiar a propósito.
+c That the painter was wrong to choose pink | Respeta la elección del pintor.
+o That scholars had complained about her methods | Esa es solo la razón oficial, y sin quejas.
+> It's an apology.
+Q synthesis 16 | What is her attitude to her own work?
++ She's at ease with the idea of its being undone | Le resulta tranquilizador que se pueda quitar.
+c She's anxious to leave a mark that will last | Su pintura se disuelve en una hora.
+r She shares her husband's feelings about permanence | A él le parece insoportable.
+e She's convinced that restoration does more harm than good | No llega a decir eso.
+> I find that oddly restful.
+
+## queue | In Defence of the Queue | Everyday life | monologue | guion F=bf_emma v=0.92
+F: I'd like to say a few words in defence of the queue. Not the one at the airport at five in the morning, which is beyond defending, but the ordinary kind: eight people, a bakery, and a door that won't quite close.
+F: Consider what's going on there. No one's in charge. There's no sign, no rope, and no penalty to speak of. And yet a man in an expensive coat is standing behind a student with a skateboard, for no better reason than that she got there first. I can think of very few other places where that's still true.
+F: Of course, it only looks simple. People who study queues will tell you that what enrages us isn't the waiting at all. It's the suspicion that somebody else is waiting less. There's an old story about an airport that had endless complaints about slow luggage. Rather than speed it up, they simply moved the arrivals gate farther away. Passengers walked for six minutes instead of standing for six minutes, and the complaints dried up. Nobody had saved a second. They'd merely stopped noticing.
+F: I find that story funny on Mondays and rather sinister by Friday. Because, you see, the people who run things have drawn the obvious conclusion: if you can't shorten the queue, hide it. So now we wait alone. We're number forty-one on a telephone line, and we've only a recorded voice's word for it. Or we're invited to pay a little extra for "priority", which is a charming name for pushing in.
+F: And here's what we lose. In a line that I can see, I know where I stand, quite literally. I can see that the old man at the front is having trouble with his coins, and I can, grudgingly, forgive him. I can't forgive a progress bar.
+F: I'm not pretending that anybody's ever enjoyed it. But last Saturday, the bakery ran out of rye bread with three of us still to go. The woman in front of me turned round, looked at the last loaf in her hands, and asked if anyone had a knife. I've been to dinner parties that were less civilised.
+? What does the story about the airport show? | People don't mind the time itself. They complain when they notice that they're waiting. | notice/noticed/noticing/aware/feel/feeling/perception/realise/realize/standing/still/psychological ; time/wait/waiting/walk/walking/complain/complaint/same/minute
+? Why does she dislike hidden queues? | You wait alone, you can't see whether it's fair, and other people can pay to go first. | see/hidden/invisible/alone/know/trust/where/visible/isolated ; fair/unfair/pay/priority/forgive/people/others/pushing/human/sympathy/understand/voice
+Q implication 2 | What is the point of the man in the expensive coat?
++ Wealth buys no advantage there | Espera detrás de una estudiante.
+r He's setting the student an example | Está allí porque llegó después.
+o Rich people hardly ever buy bread | No dice nada parecido.
+c He's trying to get in front of her | Respeta su turno.
+> for no better reason than that she got there first
+Q detail 3 | According to the experts, what really makes people angry?
++ Thinking that others are getting a better deal | La sospecha de que otro espera menos.
+c The number of minutes that they have to wait | «Isn't the waiting at all».
+r Having to walk a long way with their luggage | Al caminar, dejaron de quejarse.
+o The rude way in which staff often treat them | Nadie menciona al personal.
+> It's the suspicion that somebody else is waiting less.
+Q inference 4 | Why does she find the story "rather sinister"?
++ It shows how easily we can be managed | Basta con que no notemos la espera.
+r It makes her dread flying at weekends | «Friday» es solo una forma de hablar.
+o She suspects that it was never true | No duda de la historia.
+c It proves that companies listen to us | Taparon el problema, no lo resolvieron.
+> if you can't shorten the queue, hide it
+Q tone 4 | How does she describe "priority"?
++ With irony: it's a polite word for something rude | «Pushing in» es colarse.
+c With approval: it rewards people who plan ahead | Se burla de la palabra.
+r With envy: it's a service that she can't afford | Dice que cuesta «a little extra».
+e With fury: it's a crime that ought to be punished | Usa el humor, no la rabia.
+> which is a charming name for pushing in
+Q inference 5 | Why can't she forgive a progress bar?
++ There's nobody there to sympathise with | Con el anciano sí puede ser comprensiva.
+r It takes far longer than the old man does | No compara tiempos.
+o She has never understood computers | No habla de eso.
+c She prefers not to know who's to blame | Al revés: quiere ver qué pasa.
+> I can, grudgingly, forgive him
+Q implication 6 | Why did the woman ask for a knife?
++ She meant to share what she'd got | Iba a repartir el último pan.
+r She wanted to check that it was fresh | No es una prueba del pan.
+c She was determined to keep it all | Hizo justo lo contrario.
+o She was furious with the bakery | Al contrario: la escena es muy amable.
+> looked at the last loaf in her hands
+Q synthesis 0 | Which idea holds the whole talk together?
++ A visible queue is a small lesson in fairness among strangers | Turnos claros, paciencia y un pan compartido.
+c Waiting would soon disappear if companies were better organised | No propone eliminar la espera.
+e People only ever behave well when nobody is in charge of them | No generaliza tanto.
+r Ordinary shops should copy the clever methods used by airports | Esos métodos le parecen siniestros.
+> I know where I stand, quite literally

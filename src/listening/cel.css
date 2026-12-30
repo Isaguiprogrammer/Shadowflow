@@ -1,3 +1,4 @@
 /* Listening: solo celular. Lo que se escriba aquí no afecta al otro */
 @media(max-width:800px){
+#al-bank .row.seg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}#al-bank .row.seg button{padding:0;margin:0;min-width:0;font-size:.85rem}
 }

@@ -93,6 +93,7 @@ function exOpenSaved(id){
 async function exPickGo(i){if(i==='')return;const x=S.vhist[+i];if(!x)return;const f=await vhFile(x);if(f)exLoad(f);else toast('Ese archivo no está guardado en este dispositivo: súbelo con 📁')}
 function exPickFill(){const e=$('ex-pick');if(!e)return;const L=(S.vhist||[]).map((x,i)=>[x,i]).filter(([x])=>x.type==='file');e.classList.toggle('hide',!L.length);e.innerHTML='<option value="">🎵 Mis audios ('+L.length+')…</option>'+L.map(([x,i])=>'<option value="'+i+'">'+esc(x.title.slice(0,40))+'</option>').join('')}
 function renderExL(){
+  alLbls();
   exPickFill();
   $('l-level').value=S.level;$('l-n').value=String(Math.max(1,Math.min(10,Math.round(+S.exn||5))));$('l-type').value=QTYPE_L[S.extype]?S.extype:'mcq';
   const isAI=!!S.ex.ai,un=!!S.ex.name&&!exFile&&!isAI;
@@ -233,7 +234,7 @@ function gapOk(q,a){const x=normGap(a);return !!x&&[q.answer].concat(q.alt||[]).
 const exOk=(q,a)=>q.kind==='gap'?gapOk(q,a):a===q.answer;
 function renderExQs(){
   const el=$('l-qs'),qs=S.ex.qs;
-  if(!qs.length){el.innerHTML='<p class="msg">Aún no hay preguntas. Sube o elige un audio: la transcripción y las preguntas se crean solas (o crea uno con ✨ IA).</p>';return}
+  if(!qs.length){el.innerHTML='<p class="msg">Aún no hay preguntas. Sube o elige un audio: la transcripción y las preguntas se crean solas'+(TL()==='en'?'. También puedes pulsar «Dame un audio nuevo»':' (o crea uno con ✨ IA)')+'.</p>';return}
   const chk=S.ex.checked,sol=chk||S.ex.sol,L='ABCD';
   let h='<div class="sh">Questions · '+qs.length+' · '+esc(QTYPE_L[S.ex.qtype]||'Mixto')+' · '+esc(S.ex.level||S.level)+'</div>';
   qs.forEach((q,i)=>{

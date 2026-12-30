@@ -1,0 +1,185 @@
+## egg-cups | The Gap on the Shelf | Collecting
+There is a moment, known to every collector and confessed by few, when the parcel has arrived, the wrapping is off, and the object that one has pursued for years lies at last upon the table, looking distinctly smaller than it did in the catalogue. One ought to be happy. One is, in a manner of speaking, for about as long as it takes to put the thing on its shelf; whereupon the eye, that incorrigible traitor, slides along to the gap beside it.
+
+I speak as an authority, if that is the word for a man whose spare bedroom contains four hundred and twelve egg cups. Nobody sets out to own four hundred and twelve egg cups. One sets out to own one, which is reasonable, and then another, which is a coincidence, and it is only with the third that the mischief is done, for three of anything is a collection, and a collection, unlike a mere accumulation, has a future. The man with two egg cups may eat two eggs. The man with three has begun to wonder what the Belgians were doing.
+
+The charge usually brought against us is greed, and it misses the mark by some distance. Greed wants more; the collector wants the rest. The distinction is not a trivial one. A miser is indifferent to whether his ten-thousandth coin resembles those that came before it, so long as it spends as well, whereas the collector will step over a fortune in order to reach a chipped and worthless specimen that happens to be the only one he lacks. Nor does he, as a rule, use what he has. My egg cups have never met an egg. To be collected, an object must first be excused from its duties, and there is in that dismissal something a little like honour and something a little like imprisonment.
+
+A more interesting accusation is that collecting is a way of keeping the world at arm's length. The world is large, disorderly and under no obligation to make sense; the cabinet is small, and everything in it has a label. It is no accident that so many of us took it up as children, at an age when bedtime, vegetables and the behaviour of adults were alike beyond our control, and a shoebox of bus tickets was not. I should like to report that one grows out of this. What one grows out of, I fear, is the shoebox.
+
+And yet I doubt that the desire for order can be the whole of it, since if it were, completion would be our paradise, and completion is what we dread. I once knew a retired dentist who had assembled, over three decades, every issue of an obscure gardening magazine save one. He spoke of that missing number as other men speak of a lost love, and with a good deal more eloquence than he ever spent on his wife. When a well-meaning nephew found it, at a jumble sale in Hull, and presented it to him at Christmas, he thanked the boy with tears in his eyes. By February the entire run had been sold. He had taken up barometers, concerning which, he told me, looking ten years younger, practically nothing was known.
+
+It would be easy to laugh at him, and I did, until I had driven home and counted my shelves. For the thing collected is, I suspect, very largely a pretext. It licenses one to enter strange shops in the rain, to write letters to widows in Antwerp, to know one small region of human effort better than anybody else alive, and to be greeted, in certain unheated halls, by people who would cross the road to avoid discussing anything but spouts. A passion for teapots is not, on the whole, a passion about teapots.
+
+Museums, which are collections that have acquired a staff and a roof, prefer not to dwell on this. They speak of preservation and of the public good, and quite rightly; but follow almost any great gallery back to its source and you will come upon a man who could not stop. That his appetite should have ended by educating schoolchildren is a happy result, and one for which he is thanked on a brass plate. It is seldom what he had in mind at the auction. Nor does the plate generally enlarge upon where the objects had been before he wanted them, or whether those who parted with them had been in any position to refuse. Between the magpie in the spare room and the conqueror with a fleet there lies a difference of scale, and we small collectors like to believe that it is also a difference of kind. I believe it myself, most evenings.
+
+There remains the question of what becomes of it all. Children, it is well known, do not want one's egg cups. They will be kind about it; they will each choose one, for sentiment's sake, and the remainder will travel in boxes to the sort of shop where I found them, there to be discovered singly, by strangers, as though for the first time. I used to find this prospect melancholy. Lately I have come to think of it as the most generous thing that a collection can do, which is to come apart, and so give back to someone else the pleasure of the search.
+
+I have therefore made my arrangements. There is a note in the top drawer instructing my daughter to sell the lot, separately and without regret, and I am told that it does me credit. I have not mentioned to her that there are now four hundred and thirteen.
+? What is the main argument of the text? | Collecting is driven less by greed than by the search itself; the objects are a pretext, and completing the collection destroys the pleasure. | search/searching/hunt/hunting/quest/chase/pursuit/pursue/pursuing/looking for/seek/seeking/journey/process/gap/missing/pretext/excuse/experience/experiences ; greed/greedy/object/objects/thing/things/complete/completed/completing/completion/finish/finished/finishing/end/ends/possess/possession/possessing/own/owning/having/more
+? How does the writer show that he is not free of the habit he describes? Give evidence. | He plans to break up the collection, but he secretly keeps adding to it: there are now four hundred and thirteen egg cups. | continue/continues/continued/still/keep/keeps/kept/add/adds/added/adding/buy/buys/bought/buying/another/one more/new/secret/secretly/hide/hides/admit/admits/confess/confesses/cannot stop/can't stop/laugh/laughed/counted ; thirteen/413/twelve/412/daughter/shelf/shelves/egg cup/egg cups/not mentioned/not told/tell/dentist
+Q inference 1 | What does the behaviour of the "traitor" eye reveal?
++ Possession at once gives way to fresh desire | La mirada ya busca el hueco siguiente.
+c The object has fully satisfied its new owner | La alegría dura lo que tarda en colocarlo.
+r The object is a forgery that the eye has detected | «Traitor» es la mirada, no el objeto.
+o The collector's sight has been ruined by catalogues | No se dice.
+> slides along to the gap beside it
+Q inference 2 | What does it mean to "wonder what the Belgians were doing"?
++ One's curiosity about the wider field has been awakened | Con tres ya quiere saber qué más existe.
+c One has grown tired of the pieces already on the shelf | Es el principio de la afición, no el final.
+r One suspects foreign collectors of dishonest practices | Se pregunta por sus hueveras, no los acusa.
+o One is planning to move the collection to another country | No se menciona.
+> a collection, unlike a mere accumulation, has a future
+Q inference 3 | How, in the writer's view, does a collector differ from a miser?
++ He wants what is missing, whatever its price or condition | Pasa por encima de una fortuna por una pieza rota.
+c He is more easily satisfied by large quantities of one thing | Eso describe al avaro.
+o He is more willing to lend his possessions to other people | No se dice.
+e He has no interest whatever in owning anything | Sí quiere poseer: justo lo que falta.
+> Greed wants more; the collector wants the rest.
+Q vocabulary 3 | "An object must first be excused from its duties." In this context, being "excused" means being...
++ relieved of its practical function | Sus hueveras nunca han tenido un huevo.
+r forgiven for having some defect | Es otro sentido de «excuse».
+c given a more demanding use | Deja de usarse.
+o sold without payment of tax | «Duties» no son impuestos aquí.
+> My egg cups have never met an egg.
+Q implication 4 | "What one grows out of, I fear, is the shoebox." What does this imply?
++ The need for control outlives childhood | Cambia la caja, no la necesidad.
+c Adults learn to live with disorder | Lo que se supera es la caja, no el deseo de orden.
+r Children's collections take up too much room | No habla de espacio.
+o Bus tickets are worth more than people think | No se menciona su valor.
+> I should like to report that one grows out of this.
+Q implication 5 | Why, by implication, did the dentist sell his magazines?
++ His nephew's gift had put an end to the quest | Sin hueco que llenar, buscó otra afición.
+c The final issue had turned out to be a disappointment | Lo agradeció con lágrimas; no critica el número.
+o His wife had asked him to make room in the house | No se dice.
+r He needed the money in order to buy a lost barometer | El «amor perdido» es el número; no se habla de dinero.
+> completion is what we dread
+Q inference 6 | What does the writer mean by calling the thing collected a "pretext"?
++ It gives access to experiences that matter more than itself | Tiendas, cartas, conocimiento y compañía.
+c It is the only part of the hobby that brings any real pleasure | Dice que la pasión no es por el objeto.
+e It is something that collectors secretly despise | No habla de desprecio.
+o It is used by collectors to conceal their wealth | No se menciona.
+> It licenses one to enter strange shops in the rain
+Q implication 7 | What does the writer imply about the brass plate?
++ It leaves out how some of the objects were obtained | Quizá sus dueños no pudieron negarse.
+c It gives an honest account of what the founder intended | Él no pensaba en los niños en la subasta.
+e It shows that every museum piece was taken by force | Solo sugiere que pudo ocurrir.
+o It ought to be paid for by the visiting schoolchildren | No se dice.
+> whether those who parted with them had been in any position to refuse
+Q tone 7 | "I believe it myself, most evenings." What does this convey?
++ An uneasy doubt about his own innocence | «Most evenings»: no siempre lo cree.
+c A settled confidence that he has nothing to hide | La frase deja ver que duda.
+r A preference for working on his collection at night | «Evenings» mide su fe, no su horario.
+e A conviction that he is as guilty as any conqueror | Duda, no se condena.
+> we small collectors like to believe that it is also a difference of kind
+Q inference 8 | Why has the writer stopped finding the fate of his collection sad?
++ Its dispersal will let others enjoy the hunt | Cada pieza volverá a ser descubierta.
+c His children have promised to keep it together | Ellos elegirán una cada uno.
+o The shop has offered him a very good price | No se habla de dinero.
+r Strangers will finally admire it as a whole | Se descubrirán de una en una.
+> to be discovered singly, by strangers, as though for the first time
+Q tone 9 | What is the effect of the final sentence?
++ It undercuts his show of detachment | Presume de desapego y sigue comprando.
+c It proves that he has overcome his habit | Ha comprado una más.
+e It reveals that he has no intention of letting any be sold | La nota sigue en el cajón.
+r It corrects a mistake that he made when counting | Eran 412; ha añadido otra.
+> I am told that it does me credit
+Q synthesis 0 | Which statement best synthesises the argument?
++ What collectors treasure is the pursuit, which is why a finished collection is a kind of loss | Une al dentista, el pretexto y el final.
+e Collecting is a harmless form of madness from which nobody, given sufficient patience, has ever failed to recover | Él mismo no se ha curado.
+c Collectors love order above everything, and are never happier than when the last space has been filled | Temen completar la colección.
+r Private collectors deserve our gratitude, since their true aim has always been to educate the public | Educar fue un resultado, no el propósito.
+> For the thing collected is, I suspect, very largely a pretext.
+T The dentist began a new collection after selling his magazines. | Se pasó a los barómetros.
+F The writer regularly uses his egg cups at breakfast. | Nunca han tenido un huevo.
+N The writer's daughter has a collection of her own. | No se dice.
+
+## left-unfinished | The Charm of the Unfinished | Art
+In the autumn of 1822 Franz Schubert began a symphony in B minor, completed two movements, sketched a third, and stopped. He did not stop because he had died, as those who buy tickets for the piece are often allowed to suppose. He lived for another six years, in the course of which he wrote some of the greatest music that anyone has written, and at no time, so far as we know, did he think it necessary to explain himself. The symphony was first performed long after his death, and it has hardly been off the programme since. Nor is it loved in spite of its condition. We have put the condition in the title.
+
+One would have expected otherwise. We are, by and large, severe on the incomplete. The half-built garage, the half-learned language, the novel of which a brother-in-law has been writing the opening chapter since the turn of the century: these are matters for tact, or for teasing, and never for a hushed audience in evening dress. Yet let the abandoned thing be a statue, its maker safely dead, and we shall walk round it on tiptoe, remarking that the figure seems to be struggling to free itself from the marble. It does not occur to us to say as much of the garage.
+
+The cynical explanation is that we are paying homage to a name, and there is something in it. An unfinished canvas by nobody is a canvas that someone ought to have thrown away. But the explanation will not cover everything, for we do not cherish every fragment by a master, nor, given the choice, do we invariably prefer the polished work. Put the sketch beside the painting, and it is frequently before the sketch that people linger. In the one they are being shown a conclusion. In the other they have arrived, as it were, while the discussion is still going on, and no one has yet asked them to leave.
+
+That, I think, is nearer the mark. The finished work has its back to us; however warmly it may glow, it has done what it set out to do and has no need of our assistance. The unfinished one has left a chair out for us. We supply the missing arm, the final chapter, the tune that would have returned in the third movement, and we supply them to our own taste, which is to say flawlessly. No actual ending could hope to compete. It is not, if one is candid, the artist's genius that we are admiring at such moments, or not that alone, but the excellence of our own suggestions.
+
+Hence the resentment that is provoked by anyone who takes up the pencil in earnest. When Dickens died in 1870, leaving a mystery half told and, most inconsiderately, its solution unwritten, there was no shortage of volunteers to finish the job, and there has been none since. Some of their endings are ingenious. One or two may even be right. It makes no difference; one closes these volumes with the sensation of having been told the end of a joke by the man in the next seat. The same must be said, I suspect, of the machines that can now furnish a plausible last movement before the kettle has boiled. The objection to their work is not that it is bad. It is that it has answered a question which we were enjoying.
+
+There is a temptation, at this point, to grow philosophical, and to announce that all works are unfinished, that every poem is merely given up on, and that life itself breaks off in the middle of a sentence. I distrust the temptation, chiefly because it is so agreeable to the lazy, among whom I have long been numbered. It is one thing for a work to be open, and quite another for it to be late. The poet who leaves a line trembling on the edge of silence has generally rewritten it many times in order that it should tremble there. What looks like a door left ajar has been, as often as not, hung, planed and adjusted until it would stand at precisely that angle.
+
+Besides, the romance is available only to the onlooker. We speak of the fragment's mystery; the person who left it may have known no mystery at all, only a commission withdrawn, a fever, a landlord, or the slow and unpicturesque discovery that the idea was not as good as it had seemed in the bath. Nobody sighs with pleasure over his own abandoned manuscript. He knows exactly what is missing from it, and he remembers the afternoons on which he failed to put it there. To find incompleteness beautiful, one must have been spared the trouble of trying to complete the thing.
+
+And what of Schubert? Illness has been suggested, and distraction, and a third movement that declined to rise to the level of the others. Each of these is plausible, none has been proved, and it will be noticed that we do not press the enquiry with any great urgency. I suspect that we should be sorry to have it settled. Were a letter to turn up tomorrow in some Viennese attic, explaining that he had merely mislaid the score behind a piano, the two movements would not be altered by a single note; and they would never sound quite the same again.
+
+A decent essay on this subject ought, I suppose, to practise what it admires and leave off in the middle. I did consider it. The editor, to whom I put the suggestion, replied that she too was devoted to the unfinished, that she found it full of mystery, and that she would be delighted to pay me half.
+? What is the main argument of the text? | Unfinished works charm us because they leave room for our imagination, so we take part in them and prefer the question to an answer. | imagine/imagines/imagining/imagination/participate/participation/take part/taking part/involve/involved/involves/invite/invites/invited/supply/fill/fills/filling/complete/completing/contribute/our own/ourselves/room/space/gap/gaps/mystery/question/questions/open/possibility/possibilities ; unfinished/incomplete/incompleteness/fragment/fragments/sketch/sketches/abandoned/ending/endings/answer/answers/finished
+? How does the writer limit the praise of the unfinished? Give evidence. | The writer warns that openness needs hard work and is no excuse for laziness, and that only the onlooker, not the artist, finds it romantic. | lazy/laziness/excuse/late/work/worked/hard work/effort/careful/carefully/craft/deliberate/deliberately/intentional/onlooker/onlookers/viewer/viewers/audience/public/spectator/spectators/observer/observers/outsider/outsiders/distrust/distrusts ; poet/poem/line/rewritten/rewrite/rewrites/rewrote/door/adjusted/angle/artist/artists/author/creator/maker/manuscript/fever/landlord/commission/failed/failure/romance/romantic/open
+Q detail 1 | Which common belief about the symphony does the writer correct?
++ That death prevented the composer from finishing it | Vivió seis años más.
+r That it was left without a third movement in its final form | Eso es verdad: solo la esbozó.
+o That Schubert himself was ashamed of what he had written | No se menciona esa creencia.
+c That it has been popular with concert audiences | El autor confirma que se toca mucho.
+> He did not stop because he had died
+Q tone 2 | Why does the writer bring in the half-built garage?
++ To poke fun at our double standards | Al arte se le perdona lo que al garaje no.
+c To show that we admire all incomplete things alike | Con el garaje somos severos.
+r To compare the difficulty of building and sculpture | Compara nuestra reacción, no el trabajo.
+o To complain about the laziness of modern builders | No critica a los albañiles.
+> It does not occur to us to say as much of the garage.
+Q inference 3 | Why does the writer find the cynical explanation insufficient?
++ Sketches can hold our attention for reasons other than fame | La gente se detiene ante el boceto.
+c The name of the artist plays no part in our judgement | Admite que algo influye.
+o Most people cannot tell a sketch from a finished painting | No se dice.
+e Finished paintings have lost all power to interest the public | Solo dice que a menudo miran más el boceto.
+> it is frequently before the sketch that people linger
+Q vocabulary 4 | "The unfinished one has left a chair out for us." This image suggests that the unfinished work...
++ invites us to join in | Hay un sitio para nuestra imaginación.
+r has omitted something vital | Aquí «left out» es dejar preparada la silla.
+c would rather be left alone | Es la obra acabada la que da la espalda.
+o gives us a chance to rest | No se trata de descansar.
+> We supply the missing arm, the final chapter
+Q implication 4 | What does the writer imply about our admiration for fragments?
++ It is partly a form of self-congratulation | Admiramos nuestras propias ideas.
+c It is a pure tribute to the artist's genius | «Or not that alone».
+e It has nothing whatever to do with the artist | «Or not that alone»: algo sí cuenta.
+o It depends on how much we paid for our tickets | No se dice.
+> the excellence of our own suggestions
+Q inference 5 | Why do completed versions of unfinished works annoy us?
++ They rob us of a puzzle we liked having | Contestan una pregunta que disfrutábamos.
+c They are too badly made to be convincing | La objeción no es que sean malos.
+e They are always mistaken about the ending | Alguno puede haber acertado.
+o They earn more money than the originals | No se menciona.
+> It is that it has answered a question which we were enjoying.
+Q inference 6 | What point does the image of the door make?
++ Apparent openness is often the product of painstaking work | Se ajustó hasta quedar en ese ángulo exacto.
+c A work that seems open has usually been abandoned too early | Es fruto del trabajo, no del abandono.
+r Poets would do well to learn a practical trade such as carpentry | La carpintería es una metáfora.
+e All great works are in some sense incomplete | Es la idea de la que desconfía.
+> has generally rewritten it many times in order that it should tremble there
+Q inference 7 | According to paragraph 7, who is able to find a fragment romantic?
++ Someone who did not have to struggle with it | Solo quien mira desde fuera.
+c The artist, on looking back at it years later | Nadie suspira por su propio manuscrito.
+r The patron who withdrew the commission | Es solo una causa posible del abandono.
+o Someone who has read a great deal about its history | No se dice.
+> the romance is available only to the onlooker
+Q implication 8 | What does the imagined letter from Vienna imply?
++ Not knowing is part of what we hear in the music | Las notas serían iguales; la experiencia, no.
+c The truth would have no effect on how we listen | Nunca volvería a sonar igual.
+r The missing movement is probably hidden in an attic | La carta es una hipótesis, no un hallazgo.
+o Scholars have been concealing evidence from the public | No se sugiere.
+> they would never sound quite the same again
+Q tone 9 | What is the joke in the editor's reply?
++ She uses the essay's own reasoning to reduce the fee | Medio ensayo, medio pago.
+c She fails to realise that the suggestion was about the essay | Lo entiende perfectamente.
+o She has lost half of the pages that she was sent | No se dice.
+e She confesses that she has never finished reading anything | Solo se declara admiradora de lo inacabado.
+> she would be delighted to pay me half
+Q synthesis 0 | Which statement best synthesises the argument?
++ The unfinished delights those who look on because it leaves them something to do, but it is no excuse for idleness | Une la participación del público y la advertencia.
+e Since every work of art is in the end abandoned, there is no real difference between a masterpiece and a half-built garage | Desconfía de esa filosofía fácil.
+c An unfinished work is a problem to be solved, and we should be grateful to those who have the patience to solve it | Esas soluciones nos molestan.
+r Schubert's symphony is admired only because audiences have been misled about the circumstances of his death | El error existe, pero no explica la admiración.
+> The unfinished one has left a chair out for us.
+T Schubert went on composing after he had put the symphony aside. | Escribió mucha gran música en seis años.
+F The writer accepts the view that all works are unfinished. | Desconfía de esa idea.
+N The writer has attempted an ending for Dickens's mystery. | No se dice.

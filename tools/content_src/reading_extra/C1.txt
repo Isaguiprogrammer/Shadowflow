@@ -1,0 +1,163 @@
+## star-ratings | Four Stars Out of Five | Economy
+A friend of mine who drives a taxi was once given three stars by a passenger who had, by his own account, enjoyed the journey. Asked why, the man explained that three out of five was what he considered a good, honest mark, five being reserved for the miraculous. He had meant it kindly. The system, which does not deal in kindness, regarded it as a complaint, and two more such compliments would have cost my friend his livelihood.
+
+The story illustrates something peculiar about the small gold stars by which we now judge everything from plumbers to public parks. They look like measurement. They have decimal points; they can be averaged, ranked and displayed on a map. Yet a measurement presupposes a unit, and no two of us have agreed on what a star is. To one customer, five means that nothing went wrong; to another, that something went wonderfully right. Add the two together, divide by two, and you have a number of impressive precision that corresponds to nobody's opinion at all.
+
+In practice, of course, a convention has emerged, as conventions do. Anyone who uses these services regularly soon learns that the five-point scale has, in effect, two points: five, which means "fine", and everything else, which means "beware". A restaurant with an average of 3.9 is approached with the caution once reserved for unlabelled mushrooms. The result is a curious inflation. Since anything short of perfection does damage, the considerate award perfection to all comers, and the top mark, having been handed out for adequacy, is no longer available for excellence.
+
+It would be churlish to deny what the system has achieved. Before it existed, a stranger in an unfamiliar town had little to go on beyond the look of the curtains, and traders who relied on never seeing the same customer twice could cheat with something like impunity. A dishonest garage now has reason to worry; so does a landlord who photographs his rooms from improbable angles. For those without local friends, or whose accent used to invite a higher price, the judgement of a crowd may well be preferable to the judgement of whoever happens to be behind the counter.
+
+What deserves more attention is the effect on the people being judged. A waiter has always depended on the goodwill of those he serves, but his bad evening used to evaporate when the door closed behind the last table. Now it may be set down in writing, by somebody who was hungry, and left there for years. Hence the note of faint desperation that has crept into so many ordinary transactions: the plumber who mentions, while packing up his tools, that a review would mean the world to him; the host who leaves biscuits and a handwritten plea. One hesitates to call this friendliness. It is closer to the manner of someone who has noticed that the stranger is holding a stone.
+
+Nor is the judge quite as free as he imagines. Few of us enjoy marking down a person who knows our address. We therefore write, beneath our five stars, remarks such as "lovely man, shame about the leak", trusting the next reader to decode them, and a whole dialect of tactful warning has grown up as a consequence. "Full of character" means that the heating does not work. "Ideal for heavy sleepers" requires no translation. It is in these sentences, and not in the stars above them, that most of the useful information is to be found, which is perhaps why seasoned travellers read the middling reviews first and ignore the average altogether.
+
+There is an older form of recommendation, which consists of asking someone you know. It is slow, it is partial, and its range is narrow. It does, however, come with something that no average can supply, namely a knowledge of the person speaking. When my sister tells me that a film is unbearable I book tickets at once, because I have been disagreeing with her profitably for forty years. A star from a stranger has been stripped of exactly this. It tells me that somebody was satisfied without telling me what it takes to satisfy him, or how often it happens.
+
+I would not abolish the stars, and I doubt that anyone could. But we might at least remember what they are: not verdicts, merely thousands of small remarks from which the remarks have been removed. As for my friend, he has found a solution of sorts. When he senses that a passenger is a man of high standards, he lets fall, as if by chance, that he has always thought of five stars as rather ordinary. He tells me that it works nearly every time. I gave him four for the idea, and he has not spoken to me since.
+? What is the main argument of the text? | Star ratings look precise and are sometimes useful, but they mean different things to different people and hide the context that gives an opinion its value. | precise/precision/measure/measures/measurement/objective/accurate/exact/number/numbers/average/averages/useful/helpful/rating/ratings/star/stars ; different/differently/subjective/meaning/mean/means/meaningless/context/person/unreliable/misleading/mislead/hide/hides/unclear/inflation/inflated/agree/agreed/words/remarks/comments/knowledge
+? What is the writer's stance on ratings? Give evidence. | Critical but fair: the writer would not abolish them and admits that they protect strangers from cheats, but doubts that they measure anything. | critical/balanced/fair/mixed/nuanced/ambivalent/moderate/sceptical/skeptical/doubt/doubts/both/not against/not completely against/partly/ironic ; abolish/cheat/cheats/cheating/dishonest/garage/landlord/stranger/strangers/tourist/tourists/unit/inflation/waiter/plumber/desperation/remarks/verdict/verdicts/taxi/sister
+Q reference 1 | "Two more such compliments would have cost my friend his livelihood." What are the "compliments"?
++ Marks of three stars | El pasajero los da como elogio; el sistema, como queja.
+r Kind remarks about his driving | No es literal: es una ironía sobre la nota.
+r Warnings sent by the taxi company | El sistema reacciona, pero «such» remite a la nota.
+r Further trips with the same man | Lo que cuenta es la puntuación.
+> The system, which does not deal in kindness, regarded it as a complaint
+Q inference 2 | Why does the average correspond to "nobody's opinion"?
++ It blends marks that do not mean the same thing | Cada cliente entiende el cinco a su manera.
+c Customers hide what they think when they choose a mark | Aquí cada uno puntúa según su criterio.
+o The companies alter the figures before publishing them | No se dice.
+e No number can ever tell us anything about a service | El texto no llega a afirmarlo.
+> no two of us have agreed on what a star is
+Q inference 3 | What is the effect of giving everybody five stars?
++ Outstanding work can no longer be singled out | La nota máxima ya se gastó en lo aceptable.
+c Customers have become more relaxed about lower averages | Un 3,9 inspira desconfianza.
+o Restaurants have been able to put up their prices | «Inflation» se refiere a las notas.
+e Every business now has exactly the same average | Todavía hay restaurantes con 3,9.
+> the top mark, having been handed out for adequacy, is no longer available for excellence
+Q vocabulary 4 | "It would be churlish to deny what the system has achieved." In this context, "churlish" means...
++ ungracious | Sería mezquino no reconocerlo.
+c generous | Negarlo sería lo contrario de generoso.
+o premature | No habla del momento.
+r unpopular | Se trata de ser justo, no de caer bien.
+> It would be churlish to deny what the system has achieved.
+Q detail 4 | According to paragraph 4, who may be better off with ratings?
++ Outsiders who might otherwise be overcharged | Quien no tiene amigos allí o tiene otro acento.
+c Traders who never see a customer twice | Antes podían engañar; ahora, menos.
+r Landlords with a talent for photography | Sus fotos engañosas ahora son un riesgo.
+o Shop assistants who dislike dealing with crowds | No se menciona.
+> whose accent used to invite a higher price
+Q tone 5 | What does the image of the stranger "holding a stone" suggest?
++ Politeness is being produced by fear | El cliente puede hacer daño con una reseña.
+c Workers have become sincerely fond of their customers | El autor duda en llamarlo amabilidad.
+r Customers are increasingly prone to physical violence | La piedra es una metáfora de la reseña.
+o Workers are planning to take revenge on bad customers | No se dice.
+> One hesitates to call this friendliness.
+Q inference 6 | "'Ideal for heavy sleepers' requires no translation." What are we meant to understand?
++ The place is noisy | Solo descansa quien duerme profundamente.
+c The beds are excellent | Parece un elogio, pero es una advertencia.
+r The review is in English | «Translation» significa aquí «explicación».
+o The rooms are unheated | Ese es el sentido de la otra frase.
+> a whole dialect of tactful warning has grown up as a consequence
+Q inference 7 | Why does the writer book tickets when the sister hates a film?
++ Her dislike is a reliable sign that the writer will enjoy it | Llevan cuarenta años sin coincidir.
+c The two of them have shared the same taste for forty years | Llevan cuarenta años en desacuerdo.
+o The writer wants to have an argument with her afterwards | «Disagreeing» es sobre gustos; no busca pelea.
+e The writer refuses to believe anything that she says | Al contrario: su opinión le sirve.
+> I have been disagreeing with her profitably for forty years
+Q tone 8 | What makes the final sentence humorous?
++ The writer repeats the passenger's mistake | Da cuatro estrellas como elogio, y ofende.
+c The writer has learned to give top marks to everyone | Dio cuatro, no cinco.
+o The friend never understood what the passenger meant | Hasta encontró una solución.
+e The friend has decided never to work with ratings again | Solo dejó de hablarle.
+> I gave him four for the idea, and he has not spoken to me since.
+Q synthesis 0 | Which statement best synthesises the argument?
++ Ratings have their uses, but they discard what makes an opinion worth having | Acepta su utilidad y señala lo que se pierde.
+e Ratings are worthless, and we should go back to relying entirely on our friends | No quiere abolirlas, y los amigos tienen límites.
+c Because they are precise, stars are a safer guide than the comments that go with them | Los comentarios informan más.
+r Ratings would work perfectly if everybody were as strict as the passenger in the taxi | Su severidad casi causa un despido.
+> merely thousands of small remarks from which the remarks have been removed
+T The passenger who gave three stars had not intended to criticise. | Lo hizo con buena intención.
+F The writer recommends trusting the average above the written comments. | Lo útil está en las frases.
+N The taxi driver has thought of changing his job. | No se menciona.
+
+## invisible-upkeep | Nobody Cuts a Ribbon for a Drain | Engineering
+No politician has ever been keen to be photographed in front of a pipe that did not burst. New bridges are opened with scissors and brass bands, whereas the old bridge down the road, which has been keeping lorries out of the river for the better part of a century, is mentioned in public only when it closes. We are fond of saying that we take such things for granted. It might be more accurate to say that being taken for granted is what they are for.
+
+This is the central misfortune of maintenance: when it succeeds, there is nothing to see. A surgeon can point to the patient, an architect to the building, but the woman who spent last Tuesday night tightening bolts on a railway line can point only to a train that arrived on time, and passengers do not generally applaud a thing for failing to go wrong. Her achievement consists entirely of events that did not take place. Try putting that on a budget sheet, beside a colourful drawing of a new station, and you will understand why the drawing tends to win.
+
+The preference is not simply foolish. Money spent on something new buys a visible object, a date and a grateful crowd; money spent on upkeep buys a probability. Should a council repaint a bridge this year, the benefit is that the bridge will probably not need replacing in twenty, by which time the councillors responsible will have retired, and their successors will be admired for their thrift. To ask people to pay now so that someone else may be praised later is to ask a good deal, and we should perhaps be more surprised that it happens at all than that it happens too seldom.
+
+Postponement, moreover, is deceptively cheap. Leave a gutter uncleared for one winter and in all likelihood nothing will happen, which looks very like proof that it did not need clearing. The saving is real and can be counted. The cost, meanwhile, gathers silently behind the plaster, where nobody has thought to look. By the time it announces itself, usually on a ceiling and usually at a weekend, the connection between the small economy and the large bill has long since been forgotten, and what was in truth a decision is spoken of as bad luck.
+
+I learned what little I know of the subject from a man named Aldous Finch, who for thirty years looked after the heating at the school where I taught. He was not thought of as important. He attended no meetings, and his requests for parts, typed in capitals, were passed round the staff room as a source of innocent amusement. When he retired it was decided, sensibly enough, that a contractor could be called whenever something broke. In the first winter nothing did, and the headmaster congratulated himself. In the third, we taught for a fortnight in our coats. It emerged that the boiler had been kept alive by a routine of small attentions that Finch had never written down, because it had not crossed anyone's mind to ask what he did all day.
+
+His case points to something that figures alone do not capture. Upkeep is a kind of knowledge, and a peculiarly local one. The person who has listened to the same machine for years can often hear that it is unwell before any instrument says so. Knowledge of this sort is not secret, but it is seldom recorded, and it has an unfortunate habit of leaving by the front door, after a short speech, with a carriage clock under its arm. It can be replaced, to be sure, though rarely as quickly as the person who possessed it.
+
+One should be wary, all the same, of turning this into a sermon against novelty. There are things that ought not to be maintained, and a good deal of money has been wasted on keeping alive what should have been allowed to die with dignity. A patched pipe may be a false economy, and nostalgia is no better a guide to engineering than vanity is. The point is not that old things deserve to survive. It is that the choice between mending and replacing should be made by someone who has looked at the thing in question, and not by default, because one of the two makes a better photograph.
+
+We could begin by changing what we ask. At every opening ceremony, somebody might enquire, once the ribbon has been cut, who will be looking after the thing in ten years' time, and with what. The question would spoil the mood, which is rather the case for it. I put it myself last spring, at the unveiling of my old school's splendid new sports hall, and was assured that the building had been designed to require practically no maintenance. I looked up, as one does. In the corner above the door, about the size of a saucer, there was already a faint brown stain.
+? What is the main argument of the text? | Maintenance is undervalued because its success is invisible, so new things win the money; we should decide by looking at real needs, not at appearances. | maintenance/maintain/maintaining/upkeep/repair/repairs/repairing/mending/looking after/taking care/care ; invisible/unseen/unnoticed/not visible/nothing to see/not see/ignored/ignore/undervalued/underestimated/neglected/neglect/forgotten/for granted/unappreciated/appreciate/appreciated/recognised/recognized/important/attention/noticed/notice
+? What does the story of Aldous Finch show? Give evidence. | It shows that his quiet knowledge was valuable: nobody asked what he did, and after he left the boiler failed and they taught in their coats. | knowledge/experience/skill/skills/valuable/value/valued/important/importance/essential/necessary/undervalued/underestimated/unnoticed/invisible/appreciated/unappreciated/recognised/recognized/maintenance ; boiler/heating/coat/coats/cold/winter/written/write/wrote/retired/retirement/left/nobody asked/no one asked/broke/failed/capitals/contractor
+Q inference 1 | "Being taken for granted is what they are for." What is the writer suggesting?
++ Good infrastructure is meant to go unnoticed | Si funciona bien, nadie piensa en ello.
+c Old bridges no longer serve any real purpose | El puente viejo sostiene camiones cada día.
+o Politicians should be banned from opening ceremonies | No propone eso.
+e The public has never cared about bridges of any kind | Los nuevos se celebran con música.
+> is mentioned in public only when it closes
+Q inference 2 | Why is it hard for the railway worker to demonstrate her achievement?
++ The proof of it is that nothing happened | Su éxito son accidentes que no ocurrieron.
+c Her trains seldom arrive when they should | El tren llegó puntual.
+o She works at night, when managers are asleep | La noche no es la razón que da.
+r Her drawings are less colourful than an architect's | El dibujo es el de la estación nueva.
+> Her achievement consists entirely of events that did not take place.
+Q reference 3 | "So that someone else may be praised later." Who is the "someone else"?
++ Future members of the council | Los sucesores se llevarán el mérito.
+r The workers who paint the bridge | Nadie los menciona como elogiados.
+r The residents who pay for the work | Ellos pagan ahora.
+r The designers of a new station | Es el ejemplo de otro párrafo.
+> their successors will be admired for their thrift
+Q inference 4 | Why is putting off repairs "deceptively" cheap?
++ The damage stays out of sight for some time | El gasto crece detrás del yeso.
+c The saving turns out never to have existed | El ahorro es real y se puede contar.
+o Builders charge less for work done at weekends | No se dice nada de tarifas.
+e A gutter that is not cleared floods within one winter | Lo probable es que no pase nada.
+> gathers silently behind the plaster, where nobody has thought to look
+Q tone 4 | What is the writer criticising at the end of paragraph 4?
++ Our reluctance to see that we caused the problem | Llamamos mala suerte a una decisión.
+c Our habit of taking too many decisions at once | No va de cantidad de decisiones.
+o The poor quality of the plaster used in ceilings | No opina sobre materiales.
+e Our belief that accidents can always be prevented | Critica lo contrario: culpar al azar.
+> what was in truth a decision is spoken of as bad luck
+Q inference 5 | What do the winters after Finch's retirement reveal?
++ His value became obvious only once he had gone | El fallo mostró lo que él hacía.
+c The headmaster had been right to feel satisfied | Al tercer invierno faltó la calefacción.
+o The contractor had damaged the boiler on purpose | No se dice.
+r Finch had hidden instructions from the school | Nadie le preguntó; no ocultó nada.
+> the boiler had been kept alive by a routine of small attentions
+Q vocabulary 6 | "Leaving by the front door, after a short speech, with a carriage clock under its arm." This is a humorous way of describing...
++ retirement | El discurso y el reloj son la despedida típica.
+r burglary | El reloj es un regalo, no un robo.
+c promotion | La persona se va; no asciende.
+o absent-mindedness | No se trata de un olvido.
+> It can be replaced, to be sure, though rarely as quickly as the person who possessed it.
+Q inference 7 | What is the purpose of paragraph 7?
++ To concede that replacing is sometimes the right choice | Hay cosas que no conviene mantener.
+c To argue that old things should be kept for their own sake | Lo niega expresamente.
+e To show that repairing things is nearly always a waste of money | Solo ocurre en algunos casos.
+o To advise councils on how to take better photographs | La foto es una crítica irónica.
+> There are things that ought not to be maintained
+Q tone 8 | What is the effect of the final sentence?
++ It quietly undermines what the writer has just been told | La mancha contradice el «sin mantenimiento».
+c It confirms that the sports hall was extremely well designed | El techo ya tiene una mancha.
+e It proves that the building is about to fall down | Es una mancha pequeña.
+o It suggests that someone spilt a drink at the ceremony | Está en el techo; «saucer» solo da el tamaño.
+> there was already a faint brown stain
+Q synthesis 0 | Which statement best synthesises the argument?
++ We neglect upkeep because its rewards are unseen, and we should judge need rather than show | Une la causa del problema y la propuesta.
+e Nothing new should be built until everything old has been fully repaired | Avisa contra un sermón así.
+c Neglect is mostly a matter of bad luck, for which nobody can fairly be blamed | Dice que en el fondo es una decisión.
+r Maintenance would improve if engineers like Finch attended more ceremonies | La pregunta en la ceremonia puede hacerla cualquiera.
+> when it succeeds, there is nothing to see
+F Finch left written instructions about the boiler. | Nunca apuntó su rutina.
+T The writer used to work as a teacher. | Enseñaba en la escuela de Finch.
+N The stain in the sports hall was later repaired. | El texto termina antes.

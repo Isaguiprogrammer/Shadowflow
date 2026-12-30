@@ -29,16 +29,19 @@ function ltVoices(){
   const mal=vs.filter(v=>/male|daniel|david|alex|fred|tom|guy|ryan|george|mark|google uk english male/i.test(v.name)&&!/female/i.test(v.name));
   return {vs,fem,mal};
 }
-function ltVoiceFor(sp){
-  const spk=(S.ex.ai.speakers||[]).find(x=>x.id===sp)||{},i=Math.max(0,(S.ex.ai.speakers||[]).findIndex(x=>x.id===sp));
-  const {vs,fem,mal}=ltVoices(),g=/^f/i.test(spk.gender||'')?'f':/^m/i.test(spk.gender||'')?'m':(i?'m':'f');
-  let v=(i===0&&S.voice&&vs.find(x=>x.name===S.voice))||(g==='f'?fem[0]:mal[0])||vs[i%Math.max(1,vs.length)]||null;
-  const other=(S.ex.ai.speakers||[]).filter(x=>x.id!==sp);
-  let pitch=1;
-  if(other.length){const ov=ltVoiceForRaw(other[0],1-i);if(ov&&v&&ov.name===v.name)pitch=i?0.75:1.25;else if(!v)pitch=i?0.75:1.25}
-  return {v,pitch};
+/* una voz fija por persona mientras se usa ese audio: se reparte una sola vez, con las voces ya cargadas, y no cambia al pausar, saltar de frase o cambiar de pantalla */
+const LTV={n:null,m:{},ok:0};
+function ltPin(){
+  const n=S.ex.name,{vs,fem,mal}=ltVoices();if(LTV.n===n&&(LTV.ok||!vs.length||LT.idx>0))return;
+  const P=(S.ex.ai.speakers||[]),two=P.length>1,used={},m={};
+  P.forEach((spk,i)=>{
+    const g=/^f/i.test(spk.gender||'')?'f':/^m/i.test(spk.gender||'')?'m':(i%2?'m':'f'),own=g==='f'?fem:mal,opp=g==='f'?mal:fem,pref=i===0&&S.voice&&vs.find(x=>x.name===S.voice);
+    const L=(pref&&!opp.includes(pref)?[pref]:[]).concat(own,vs.filter(x=>!opp.includes(x)),vs),v=L.find(x=>!used[x.name])||L[0]||null,k=v?v.name:'',c=used[k]||0;used[k]=c+1;
+    m[spk.id]={v,pitch:c||two&&!v?(g==='m'?.75:1.25)+(c>1?.15:0):1};
+  });
+  LTV.n=n;LTV.m=m;LTV.ok=vs.length?1:0;
 }
-function ltVoiceForRaw(spk,i){const {vs,fem,mal}=ltVoices(),g=/^f/i.test(spk.gender||'')?'f':/^m/i.test(spk.gender||'')?'m':(i?'m':'f');return (g==='f'?fem[0]:mal[0])||vs[i%Math.max(1,vs.length)]||null}
+const ltVoiceFor=sp=>LTV.m[sp]||Object.values(LTV.m)[0]||{v:null,pitch:1};
 function ltUpd(){
   if(S.ex.ai&&S.ex.ai.audio){const m=$('l-media'),b=$('lt-play');if(b)b.textContent=m.paused?'▶ Play':'⏸ Pausa';const st=$('lt-st');if(st)st.textContent='🗣 Voz natural (Gemini TTS) · '+fmt(m.currentTime||0)+(isFinite(m.duration)?' / '+fmt(m.duration):'');const nw=$('lt-now');if(nw)nw.textContent=m.paused?'Pulsa ▶ para escuchar. La transcripción está oculta hasta que pulses "Mostrar transcripción".':'🔊 Reproduciendo…';return}
   const b=$('lt-play');if(b)b.textContent=LT.playing?'⏸ Pausa':'▶ Play';
@@ -54,11 +57,17 @@ function ltSpeak(i){
   LT.tok++;const tok=LT.tok;try{speechSynthesis.cancel()}catch(e){}
   if(i>=L.length){LT.playing=false;LT.idx=0;ltUpd();exMsg('✔ Audio terminado. Responde las preguntas y pulsa Check.');return}
   LT.idx=Math.max(0,i);LT.playing=true;
-  const l=L[LT.idx],u=new SpeechSynthesisUtterance(l.t);u.lang=tlTTS();u.rate=LT.rate;
-  const {v,pitch}=ltVoiceFor(l.sp);if(v)u.voice=v;u.pitch=pitch;
-  u.onend=()=>{if(tok!==LT.tok)return;setTimeout(()=>{if(tok===LT.tok)ltSpeak(LT.idx+1)},350)};
-  u.onerror=e=>{if(tok!==LT.tok||e.error==='interrupted'||e.error==='canceled')return;LT.playing=false;ltUpd();toast('No se pudo reproducir la voz')};
-  speechSynthesis.speak(u);ltUpd();
+  ltUpd();
+  const go=()=>{
+    if(tok!==LT.tok)return;ltPin();
+    const l=L[LT.idx],u=LT.u=new SpeechSynthesisUtterance(l.t);u.lang=tlTTS();u.rate=LT.rate;
+    const {v,pitch}=ltVoiceFor(l.sp);if(v)u.voice=v;u.pitch=pitch;
+    u.onend=()=>{if(tok!==LT.tok)return;setTimeout(()=>{if(tok===LT.tok)ltSpeak(LT.idx+1)},350)};
+    u.onerror=e=>{if(tok!==LT.tok||e.error==='interrupted'||e.error==='canceled')return;LT.playing=false;ltUpd();toast('No se pudo reproducir la voz')};
+    speechSynthesis.speak(u);
+  };
+  /* la lista de voces puede tardar en llegar: se espera antes de la primera frase */
+  if(LTV.n===S.ex.name||ltVoices().vs.length)go();else voicesReady().then(go);
 }
 function ltM(){return S.ex.ai&&S.ex.ai.audio?$('l-media'):null}
 function ltToggle(){if(!S.ex.ai)return;const m=ltM();if(m){if(m.paused)m.play().catch(()=>{});else m.pause();setTimeout(ltUpd,50);return}if(LT.playing)ltPause();else ltSpeak(LT.idx)}
@@ -70,6 +79,7 @@ function ltRepeat(){if(!S.ex.ai)return;{const m=ltM();if(m){const a=exArr()||[],
 function ltRestart(){if(!S.ex.ai)return;{const m=ltM();if(m){m.currentTime=0;m.play().catch(()=>{});return}}ltSpeak(0)}
 function ltRate(v){LT.rate=parseFloat(v)||1;{const m=ltM();if(m){m.playbackRate=LT.rate;return}}if(LT.playing)ltSpeak(LT.idx)}
 async function exGenAI(){
+  if(TL()==='en')return lmXGive(S.level);
   if(exBusy){toast('Ya hay una tarea en curso');return}
   if(!hasG()){exMsg('Agrega tu API Key de Google Gemini en ⚙.',true);return}
   const n=Math.max(1,Math.min(10,Math.round(+S.exn||5))),kind=QTYPE_L[S.extype]?S.extype:'mcq',lv=S.level,dlg=['dialogue','trio','interview'].includes(S.lfmt||'dialogue');

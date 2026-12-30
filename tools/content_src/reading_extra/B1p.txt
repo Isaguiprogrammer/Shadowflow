@@ -1,0 +1,176 @@
+## swift-tower | Forty Guests in the Tower | Nature
+The church tower in the small town of Harcombe had forty guests last summer, although none of them paid. They arrived in the first weeks of May after flying from Africa, and by the middle of August they had gone. They were swifts, dark birds with long, narrow wings, which not long ago were disappearing from the town.
+
+Swifts are unusual because they do almost everything in the air. They eat, drink and even sleep while they are flying, and a young bird that has left its nest may not land again for two or three years. The one thing they cannot do in the sky is lay eggs. For that they need a small, dark hole high up in a building, and they return to the same one year after year.
+
+This loyalty is exactly what caused the trouble. As the old roofs of Harcombe were repaired, the holes under them were closed. Nobody meant any harm; in most cases, the builders had no idea that the holes were being used. But when the swifts came back the following spring, their front doors had vanished. In 1998 more than sixty pairs were counted in the town. By 2016 only nine were left.
+
+The person who noticed was not a scientist but a window cleaner. Ivan Petrov had spent half his life on ladders, and he had got used to hearing swifts scream past his head. "One June I realised that I'd been working all morning in silence," he told me. He wrote to the council, which thanked him politely and did nothing. So he built twenty wooden boxes in his garage and asked the priest, Helen Marsh, whether they could be put inside the openings of the tower.
+
+For two summers the boxes stayed empty. Some people joked that Ivan had built the most expensive flats in town. Then someone suggested playing recordings of swift calls from the tower, since the birds prefer to settle where others already live. The recordings were played every morning and evening, which was not popular with everyone who lived nearby. In the third summer, two pairs moved in. Last year there were twenty, and every box was taken.
+
+The success has changed the way the town builds. Anyone who repairs a roof in Harcombe is now asked to check it for nests first, and the new school has been given special bricks with a space inside for birds. The council, which once ignored Ivan's letter, has printed a leaflet about the project with his photograph on the front. He finds this amusing. "They spelled my name wrong," he says.
+
+When I visited in late August, the tower was quiet again. Ivan, however, was already carrying a ladder towards the door. He had ten new boxes to put up, and he wanted them to be ready by spring.
+? What is the main idea of the text? | Swifts were disappearing from a town because roofs were repaired, but a window cleaner brought them back by building nest boxes. | swift/swifts/bird/birds/pájaro/pájaros/ave/aves/vencejo/vencejos ; disappear/disappeared/disappearing/fewer/lost/losing/roof/roofs/hole/holes/repair/repaired/nest/nests/desaparecían/desapareciendo/desaparecer/desaparecieron/menos/techo/techos/agujeros/huecos/nido/nidos ; ivan/window cleaner/man/box/boxes/built/build/tower/church/save/saved/help/helped/return/returned/came back/come back/brought/back/limpiador/hombre/caja/cajas/construyó/torre/iglesia/salvó/salvar/ayudó/volvieron/regresaron
+? How did the council's attitude change? Give evidence. | At first it did nothing about Ivan's letter, but later it printed a leaflet about the project with his photo. | nothing/ignored/ignore/letter/first/not interested/didn't help/did not help/didn't care/thanked/polite/politely/nada/ignoró/ignoraron/carta/primero/al principio/no hizo/no ayudó/agradeció ; leaflet/photo/photograph/picture/printed/support/supports/supported/proud/now/later/interested/folleto/foto/fotografía/imprimió/apoya/apoyó/orgulloso/ahora/después/interesado
+Q detail 2 | Why do swifts need buildings?
++ To have their young | Lo único que no pueden hacer en el aire es poner huevos.
+c To sleep at night | Duermen mientras vuelan.
+o To hide from larger birds | No se menciona ese peligro.
+c To find food and water | Comen y beben en el aire.
+> The one thing they cannot do in the sky is lay eggs.
+Q reference 2 | "This loyalty is exactly what caused the trouble." What does "This loyalty" refer to?
++ The birds' habit of using the same hole | Vuelven cada año al mismo hueco.
+r The builders' respect for old roofs | Los constructores aparecen después.
+r The birds' love of flying | Vuelan mucho, pero eso no es lealtad a un lugar.
+o The town's affection for its church | No se dice eso.
+> they return to the same one year after year
+Q inference 3 | What does the writer think of the builders?
++ They did damage without knowing it | Nadie quería hacer daño: no sabían que se usaban.
+c They wanted to get rid of the birds | El texto niega la mala intención.
+o They did their work badly and too fast | No critica la calidad del trabajo.
+e They always check the holes before closing them | Entonces no lo sabían; ahora se les pide revisar.
+> the builders had no idea that the holes were being used
+Q inference 4 | What made Ivan realise that there was a problem?
++ The absence of a familiar sound | Trabajó toda la mañana en silencio.
+r A letter from the council | La carta la escribió él.
+o A report written by a scientist | Él mismo lo notó, y no es científico.
+c The loud screams above his head | Lo extraño fue no oírlos.
+> "One June I realised that I'd been working all morning in silence," he told me.
+Q inference 5 | Why were the recordings useful?
++ They made the tower seem already occupied | Los vencejos prefieren vivir donde ya hay otros.
+r They kept the noisy neighbours away | A algunos vecinos les molestaban, pero no era el fin.
+o They taught young birds how to sing | No se dice nada de eso.
+o They frightened other kinds of birds | No se mencionan otras aves.
+> the birds prefer to settle where others already live
+Q tone 6 | How does Ivan react to the leaflet?
++ He sees the funny side of it | Le parece gracioso, y además escribieron mal su nombre.
+c He is furious with the council | Le hace gracia, no lo enfurece.
+e He is prouder of it than of anything else | No dice que sea su mayor orgullo.
+o He asks them to print it again | No lo pide.
+> He finds this amusing.
+Q synthesis 0 | Which sentence best summarises the text?
++ One observant person helped a town to repair its mistake | Ivan lo notó, actuó y el pueblo cambió.
+e Old buildings should never be repaired | Se repara, pero revisando si hay nidos.
+c The council saved the swifts as soon as it was asked | Al principio no hizo nada.
+r The birds came back because the winters in Africa were too hard | Volvieron gracias a las cajas y las grabaciones.
+> The success has changed the way the town builds.
+
+## month-without-maps | Lost on Purpose | Technology
+Last spring I got lost two streets from my own flat. My phone had run out of battery, the road I normally used was closed, and I stood on a corner for ten minutes like a tourist. I had lived in that part of Glasgow for six years. It was then that I decided to spend a month without using the map on my phone.
+
+The rules were simple. I could look at a paper map before leaving home, I could read signs, and I could ask people. What I couldn't do was follow a blue dot. My girlfriend, Shona, who has an excellent sense of direction and is not modest about it, gave me a compass and laughed for quite a long time.
+
+The first week was a disaster. I was late for the dentist, for a football match and, more seriously, for lunch with Shona's parents. I had always believed that I knew the city, but what I really knew was a collection of separate bus journeys. I had no idea how they were connected. Two places which I had considered far apart, because I went to them on different buses, turned out to be on opposite sides of the same small park.
+
+Little by little, I began to look up. I used a church, a bridge and a building with an ugly green roof to work out where I was. I noticed that the streets near my flat ran downhill towards the river, which meant that I could find my way home by paying attention to my feet. None of this was secret information. It had been there for six years while I was staring at my hand.
+
+Asking for directions was the part that I had dreaded most, yet it became the best thing about the month. Some people were in a hurry, and one man sent me confidently the wrong way. Most, however, seemed pleased to be asked. A woman who was walking her dog came with me for half a mile because, she said, the route was too difficult to explain. By the time we arrived, I knew all about her sister's divorce.
+
+When the month ended, I expected to go back to my old habits. In fact, I have found a compromise. I still use the phone if I'm late or if I'm in a strange city, because I'm not against technology and I don't enjoy missing trains. For everyday journeys, though, I look at the map once, put the phone in my pocket and try to remember. I make mistakes, but they are usually interesting ones.
+
+Last Sunday, Shona and I were walking in an area that neither of us knew well. She was sure that the station was on the left. I thought that it was on the right, because the road went down that way. We went left. Twenty minutes later we turned round and walked back, and I would like it to be recorded that I said nothing at all.
+? What did the writer learn from the experiment? | He learned to notice the city and find his way without depending on his phone. | phone/map/maps/technology/gps/app/dot/teléfono/celular/móvil/mapa/mapas/tecnología ; notice/notices/noticed/look/looked/looking/attention/observe/city/streets/area/way/direction/directions/remember/ask/asking/people/find/know/knew/lost/less/without/depend/depended/notar/observar/mirar/fijarse/atención/ciudad/calles/barrio/camino/orientarse/recordar/preguntar/gente/conocer/conocía/perderse/menos/sin/depender
+? Has he stopped using the map on his phone completely? Give evidence. | No. He still uses it when he is late or in a strange city, but for everyday journeys he looks once and tries to remember. | no/not/still/sometimes/compromise/partly/less/todavía/aún/sigue/a veces/menos/en parte ; late/hurry/strange/new city/unknown/trains/everyday/once/pocket/remember/remembers/tarde/prisa/apuro/ciudad/desconocida/desconocido/nueva/trenes/diario/diarios/una vez/bolsillo/recordar/memoria
+Q inference 1 | Why did getting lost affect the writer so much?
++ He was so close to his own home | Se perdió a dos calles, tras seis años allí.
+o He missed an important meeting | No se menciona ninguna reunión.
+c He had just moved to that part of Glasgow | Llevaba seis años viviendo ahí.
+o His phone had been stolen | Se quedó sin batería.
+> I had lived in that part of Glasgow for six years.
+Q detail 2 | Which of these was allowed during the month?
++ Getting help from a stranger | Podía preguntarle a la gente.
+c Checking his position on the screen | «Seguir el punto azul» estaba prohibido.
+r Letting the phone read the signs to him | Podía leer señales él mismo, sin el teléfono.
+o Calling Shona when he was lost | Esa posibilidad no aparece en las reglas.
+> I could read signs, and I could ask people
+Q reference 3 | "I had no idea how they were connected." What are "they"?
++ The bus journeys that he knew | Conocía trayectos sueltos, no la ciudad completa.
+r Shona's parents | Se mencionan antes, pero no se habla de su relación.
+r The dentist and the football match | Solo son citas a las que llegó tarde.
+o The rules of the experiment | Las reglas eran sencillas y están en otro párrafo.
+> what I really knew was a collection of separate bus journeys
+Q inference 4 | What does the writer mean by "while I was staring at my hand"?
++ He had been looking at his phone | En la mano llevaba el teléfono, y no miraba la calle.
+r He had been studying a paper map | El mapa de papel es del experimento, no de esos seis años.
+o He had hurt his hand on a bridge | No se habla de ninguna herida.
+o He had been checking the time | No se menciona un reloj.
+> It had been there for six years
+Q vocabulary 5 | "The part that I had dreaded most" was the part that he had...
++ felt most worried about | «Dread» es temer algo que va a pasar.
+c looked forward to most | Es lo contrario: «yet» marca la sorpresa.
+o planned most carefully | No se habla de planes.
+r enjoyed most in the end | Eso pasó después; «dreaded» es lo que sentía antes.
+> yet it became the best thing about the month
+Q inference 7 | What does the last paragraph suggest?
++ The writer had been right about the station | Fueron a la izquierda y tuvieron que volver.
+c Shona admitted her mistake and apologised | No se cuenta que ella dijera nada.
+c The writer reminded Shona that she was wrong | Él no dijo nada en absoluto.
+o They missed the last train home | No se menciona ningún tren perdido.
+> Twenty minutes later we turned round and walked back
+Q synthesis 0 | Which sentence best summarises the text?
++ Using the phone less helped him to discover his own city | Observó, preguntó y conoció mejor el lugar.
+e Phone maps are harmful and nobody should use them | Dice que no está contra la tecnología.
+c The experiment failed, so he returned to his old habits | Encontró un punto medio.
+o People in big cities are too busy to help others | La mayoría lo ayudó con gusto.
+> For everyday journeys, though, I look at the map once, put the phone in my pocket and try to remember.
+
+## young-referee | Somebody Has to Blow the Whistle | Sport
+At ten o'clock on Sunday morning, while many nineteen-year-olds in Cardiff are still asleep, Aisha Rahman is standing in a muddy field and checking the boots of a long line of footballers. In half an hour she will start a match between two teams of eleven-year-old boys. She is not afraid of the boys. It is their parents who worry her.
+
+Aisha played football herself until a knee injury stopped her at sixteen. She missed it badly, and watching from the side made her feel worse. When a coach suggested that she should train as a referee, she laughed, since she had spent most of her childhood arguing with them. Nevertheless, she went on a weekend course, passed an exam and was given two cards and a whistle. "I thought that learning the rules would be the hard part," she says.
+
+It wasn't. During her third match, a father followed her along the side of the pitch, shouting that she needed glasses. She kept going until the end, but she cried in the car. Her experience is not rare. The local league loses several young referees every season, and when nobody can replace them, matches have to be cancelled.
+
+Two years ago the league decided to try something different. Once a month, parents have to watch in silence. They may clap for either team, but nobody is allowed to shout instructions or comment on decisions. Anyone who finds this impossible is offered a lollipop. It is meant as a joke, although Aisha has seen quite a few grown men accept one.
+
+The first silent Sunday felt strange, she remembers, as if someone had turned down the sound on a television. Then, after about ten minutes, another noise could be heard. The children had begun to talk to each other. They were warning their team-mates, asking for the ball and deciding who should take the corners, which were things that adults had always shouted for them. One coach told her that he had learned more about his players that morning than in the whole season.
+
+It has not solved everything. On ordinary Sundays some parents still behave badly, and a few have complained that the idea treats them like children. Aisha understands why they get excited, because she was just as loud when she played. What has changed, in her opinion, is that people now notice the noise. Twice this year, a parent who was shouting has been asked to stop by another parent rather than by her.
+
+She has also started to answer differently. At the end of one match, a mother came over to complain about a penalty. Instead of defending herself, Aisha held out the whistle and invited her to referee the next game. The woman looked at it for a moment. "No, thank you," she said. "I wouldn't do your job for anything." Then, after a pause, she added that it had probably been a penalty after all.
+? What is the main idea of the text? | A young referee suffers because parents shout at her, and silent matches have improved the situation a little. | referee/referees/aisha/girl/woman/football/match/matches/árbitro/árbitra/árbitros/chica/joven/fútbol/partido/partidos ; parent/parents/father/fathers/adults/shout/shouts/shouted/shouting/noise/loud/insult/insults/padre/padres/adultos/gritan/gritar/gritos/gritaban/ruido/insultos ; silent/silence/quiet/better/improve/improved/change/changed/respect/idea/solution/league/silencio/callados/mejor/mejorar/mejoró/cambio/cambió/respeto/solución/liga
+? How did the children benefit from the silent matches? Give evidence. | They started to talk to each other and to make their own decisions, such as who should take the corners. | talk/talks/talked/talking/speak/spoke/speaking/communicate/communicated/communication/each other/warn/warned/warning/ask/asked/asking/hablar/hablaron/hablaban/hablan/comunicarse/comunicaron/comunicación/entre ellos/avisar/avisaban/pedir/pedían ; decide/decided/deciding/decision/decisions/corner/corners/ball/themselves/own/team/team-mates/teammates/independent/organise/organised/organize/organized/think/without/decidir/decidían/decidieron/decisión/decisiones/balón/pelota/solos/ellos mismos/equipo/compañeros/independientes/organizarse/organizaron/pensar/sin
+Q inference 2 | Why did Aisha laugh at the coach's suggestion?
++ She had often disagreed with referees | De niña discutía mucho con ellos.
+o She thought that the exam was too easy | El examen aparece después y no dice eso.
+o She wanted to become a coach instead | No se menciona.
+c She already knew that she would enjoy it | Le pareció absurdo; aceptó de todos modos.
+> she had spent most of her childhood arguing with them
+Q detail 3 | What happens when too many referees leave?
++ Some games can't be played | Sin reemplazo, se cancelan partidos.
+o Parents have to do the job | No se dice que los sustituyan.
+o The children play without rules | Los partidos se cancelan.
+r The league organises more courses | El curso lo hizo Aisha antes; aquí no se habla de eso.
+> when nobody can replace them, matches have to be cancelled
+Q detail 4 | What can parents do on a silent Sunday?
++ Applaud the other team | Pueden aplaudir a cualquiera de los dos equipos.
+c Tell their children where to run | Dar instrucciones está prohibido.
+c Say politely that a decision was wrong | No pueden comentar las decisiones.
+r Give lollipops to the referee | El dulce se les ofrece a los padres.
+> They may clap for either team
+Q inference 5 | Why did the coach learn so much that morning?
++ The players were making their own decisions | Sin gritos, se vio cómo pensaban y hablaban.
+r The parents explained their children's problems | Los padres estaban callados.
+o The team won for the first time | No se dice el resultado.
+c The players were completely silent | Los niños empezaron a hablar entre ellos.
+> The children had begun to talk to each other.
+Q inference 6 | What does Aisha see as a sign of progress?
++ Some parents now correct one another | Dos veces un padre pidió a otro que parara.
+e Parents have stopped shouting on all Sundays | Algunos siguen portándose mal.
+c Nobody has complained about the idea | Unos pocos sí se quejaron.
+o She has become louder than the parents | Era ruidosa cuando jugaba, no como árbitra.
+> a parent who was shouting has been asked to stop by another parent rather than by her
+Q inference 7 | Why did Aisha offer the whistle to the mother?
++ To make her think about how hard the job is | Al imaginarse en su lugar, la mujer cambia de tono.
+c To show that the penalty had been a mistake | No admite ningún error.
+o To give up refereeing for ever | No dice que quiera dejarlo.
+r To thank her for her support during the match | La mujer venía a quejarse.
+> "I wouldn't do your job for anything."
+Q synthesis 0 | Which sentence best summarises the text?
++ A little silence can lead to more respect | Los partidos en silencio mejoran la actitud, sin resolverlo todo.
+e Parents should be banned from children's sport | Siguen yendo; solo se les pide silencio a veces.
+c Learning the rules is the hardest part of refereeing | Ella descubrió que no lo era.
+r A knee injury ended Aisha's interest in football | Dejó de jugar, pero volvió como árbitra.
+> What has changed, in her opinion, is that people now notice the noise.
