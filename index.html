@@ -2541,6 +2541,10 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
 .sfwave .b1{animation-delay:-.2s!important}.sfwave .b2{animation-delay:-.45s!important}.sfwave .b3{animation-delay:-.65s!important}.sfwave .b4{animation-delay:-.8s!important}
 @keyframes sfwv{50%{transform:scaleY(.55)}}
 @media(prefers-reduced-motion:reduce){.sfwave rect{animation:none!important}}
+/* respuesta elegida: que se note en cualquier color y tema */
+.rm-o.sel,.gopts button.sel,.mx-opts button.sel,label.sel,label:has(>input[type=radio]:checked){background:color-mix(in srgb,var(--a) 38%,transparent)!important;border-color:var(--a)!important;box-shadow:inset 0 0 0 2px var(--a)!important}
+.rm-o.sel i{color:inherit!important}
+.rm-o.sel::after{content:'✓';margin-left:auto;font-weight:800;font-size:1.15em;flex:none}
 </style>
 </head>
 <body>
@@ -2553,7 +2557,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">Replay Me <small>Beta 41</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">Replay Me <small>Beta 42</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Hablar</span></button>
@@ -2676,7 +2680,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">Replay Me Beta 41</span><p class="msg"><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a></p></div>
+  <div class="st-foot"><span class="msg">Replay Me Beta 42</span><p class="msg"><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a></p></div>
  </div>
 </section>
 
@@ -12066,7 +12070,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='beta41';
+const LIBCV='beta42';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();

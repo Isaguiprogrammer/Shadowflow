@@ -43,6 +43,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/cel.css` · 3 líneas, 1 KB
 - `src/base/pc.css` · 8 líneas, 1 KB
 - `src/base/colores.css` · 79 líneas, 7 KB
+- `src/base/seleccion.css` · 4 líneas, 1 KB
 - `src/base/cuerpo.html` · 29 líneas, 4 KB
 - `src/base/pantallas-vacias.html` · 10 líneas, 1 KB
 - `src/base/pie.html` · 10 líneas, 1 KB
