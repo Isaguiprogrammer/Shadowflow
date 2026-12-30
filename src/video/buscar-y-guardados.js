@@ -121,6 +121,7 @@ function openFavPicker(v,done){
   pc.querySelector('.fdn').onsubmit=e=>{e.preventDefault();const f=fdMake(e.target.querySelector('input').value);if(f)put(f.id);else e.target.querySelector('input').focus()};
   const d=pc.querySelector('[data-del]');if(d)d.onclick=()=>{const old=S.favs.slice();S.favs=S.favs.filter(f=>f.id!==v.id);save();closePop();done&&done();toastUndo('Quitado de guardados',()=>{S.favs=old;save();done&&done()})};
 }
-function toggleFav(){if(!cur||cur.type!=='yt')return;openFavPicker(cur,updFav)}
-function updFav(){const on=cur&&S.favs.some(f=>f.id===cur.id);$('favbtn').textContent=on?'★ Guardado':'☆ Guardar';$('favbtn').setAttribute('aria-pressed',!!on);$('favbtn').classList.toggle('hide',!cur||cur.type!=='yt')}
+const favCur=()=>cur&&S.favs.find(f=>f.id===cur.id||(cur.from&&f.id===cur.from));
+function toggleFav(){if(!cur||cur.type!=='yt')return;const f=favCur();openFavPicker(f?Object.assign({},cur,{id:f.id}):cur,updFav)}
+function updFav(){const on=!!favCur();$('favbtn').textContent=on?'★ Guardado':'☆ Guardar';$('favbtn').setAttribute('aria-pressed',!!on);$('favbtn').classList.toggle('hide',!cur||cur.type!=='yt')}
 

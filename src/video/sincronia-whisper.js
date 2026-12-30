@@ -84,12 +84,12 @@ async function preYT(manual){
   try{
     const aw=await asrWords(id);if(!cur||cur.id!==id)return;
     const res=preAlign(subs.map(x=>({t:x.t,s0:x.s0,e0:x.e0})),aw,getDur()||dur);
-    if(!res||!res.lines){if(manual)toast('No pude alinear: el audio y los subtítulos no coinciden lo suficiente ('+Math.round(((res&&res.ratio)||0)*100)+'%)');S.preNo=S.preNo||{};S.preNo[id]=1;return}
+    if(!res||!res.lines){if(manual)toast('No pude alinear: el audio y los subtítulos no coinciden lo suficiente ('+Math.round(((res&&res.ratio)||0)*100)+'%)');S.preNo=S.preNo||{};S.preNo[id]=Date.now()+2592e6;return}
     preApply(res,'precisa');toast('🎯 Sincronía precisa activada ('+Math.round(res.ratio*100)+'% de palabras con tiempo real)');
-  }catch(e){if(manual)toast(cur&&cur.type==='yt'?'Este video no tiene reconocimiento de voz de YouTube para alinear.':'No se pudo sincronizar');S.preNo=S.preNo||{};S.preNo[id]=1}
+  }catch(e){if(manual)toast(cur&&cur.type==='yt'?'Este video no tiene reconocimiento de voz de YouTube para alinear.':'No se pudo sincronizar');S.preNo=S.preNo||{};S.preNo[id]=Date.now()+(/sin reconocimiento/.test([e&&e.message].concat(((e&&e.errors)||[]).map(x=>x.message)).join())?6048e5:36e5)}
   finally{PRE.busy=false;PRE.msg='';preUI()}
 }
-function preAuto(){if(!cur||cur.type!=='yt'||!subs.length||preOn()||PRE.busy||(S.preNo&&S.preNo[cur.id]))return;preYT(false)}
+function preAuto(){if(!cur||cur.type!=='yt'||!subs.length||preOn()||PRE.busy||(S.preNo&&S.preNo[cur.id]>Date.now()))return;preYT(false)}
 /* ---- Whisper (archivos locales) ---- */
 const WH_MODELS=['onnx-community/whisper-tiny_timestamped','onnx-community/whisper-base_timestamped'];
 function whWorker(){

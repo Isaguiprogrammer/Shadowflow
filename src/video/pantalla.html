@@ -29,7 +29,7 @@
       <button class="vs-sw vs-pc" id="cinebtn" aria-pressed="false" onclick="toggleDrawer();cineToggle()">Ampliar el video</button>
       <h4>Subtítulos</h4>
       <p class="msg">Ahora: <span id="srclabel">—</span></p>
-      <div class="row"><button onclick="toggleDrawer();aiTranscribeStudy()">Hacerlos de nuevo con IA</button><button id="prebtn" class="hide" onclick="preStart(true)">Marcar cada palabra a tiempo</button></div>
+      <div class="row"><button id="prebtn" class="hide" onclick="preStart(true)">Marcar cada palabra a tiempo</button></div>
       <details id="dsync"><summary>Van adelantados o atrasados: <span id="offlabel">+0.0s</span></summary>
         <div class="row"><button onclick="nudge(-.5)">Adelantar</button><button onclick="nudge(.5)">Retrasar</button><button onclick="setOff(0);setScale(1)">Restablecer</button></div>
         <p class="msg">También puedes mantener pulsada la línea que estás oyendo.</p>

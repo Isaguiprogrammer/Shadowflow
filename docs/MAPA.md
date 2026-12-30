@@ -156,12 +156,12 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/video/pc.css` · 2 líneas, 1 KB
 - `src/video/buscar-y-guardados.html` · 16 líneas, 2 KB
 - `src/video/pantalla.html` · 46 líneas, 5 KB
-- `src/video/reproductor.js` · 120 líneas, 10 KB · 4. REPRODUCTOR
-- `src/video/fuentes-subtitulos.js` · 202 líneas, 14 KB · 5. FUENTES DE SUBTÍTULOS
-- `src/video/subtitulos.js` · 131 líneas, 10 KB · 6. SUBTÍTULOS, SINCRONÍA Y RENDER
+- `src/video/reproductor.js` · 124 líneas, 11 KB · 4. REPRODUCTOR
+- `src/video/fuentes-subtitulos.js` · 213 líneas, 15 KB · 5. FUENTES DE SUBTÍTULOS
+- `src/video/subtitulos.js` · 140 líneas, 11 KB · 6. SUBTÍTULOS, SINCRONÍA Y RENDER
 - `src/video/practica.js` · 132 líneas, 10 KB · 10. MODOS DE PRÁCTICA
-- `src/video/buscar-y-guardados.js` · 126 líneas, 14 KB · 11. BÚSQUEDA, FAVORITOS
-- `src/video/transcribir-ia.js` · 155 líneas, 12 KB · 18. TRANSCRIPCIÓN IA [MM:SS] (audio/video local)
+- `src/video/buscar-y-guardados.js` · 127 líneas, 14 KB · 11. BÚSQUEDA, FAVORITOS
+- `src/video/transcribir-ia.js` · 159 líneas, 12 KB · 18. TRANSCRIPCIÓN IA [MM:SS] (audio/video local)
 - `src/video/sincronia-whisper.js` · 164 líneas, 14 KB · Sincronía precisa (palabra por palabra)
 
 ## vocabulario

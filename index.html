@@ -2561,7 +2561,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">Replay Me <small>Omega 1</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">Replay Me <small>Omega 2</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Hablar</span></button>
@@ -2684,7 +2684,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">Replay Me Omega 1</span><p class="msg"><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a></p></div>
+  <div class="st-foot"><span class="msg">Replay Me Omega 2</span><p class="msg"><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a></p></div>
  </div>
 </section>
 
@@ -2884,7 +2884,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
       <button class="vs-sw vs-pc" id="cinebtn" aria-pressed="false" onclick="toggleDrawer();cineToggle()">Ampliar el video</button>
       <h4>Subtítulos</h4>
       <p class="msg">Ahora: <span id="srclabel">—</span></p>
-      <div class="row"><button onclick="toggleDrawer();aiTranscribeStudy()">Hacerlos de nuevo con IA</button><button id="prebtn" class="hide" onclick="preStart(true)">Marcar cada palabra a tiempo</button></div>
+      <div class="row"><button id="prebtn" class="hide" onclick="preStart(true)">Marcar cada palabra a tiempo</button></div>
       <details id="dsync"><summary>Van adelantados o atrasados: <span id="offlabel">+0.0s</span></summary>
         <div class="row"><button onclick="nudge(-.5)">Adelantar</button><button onclick="nudge(.5)">Retrasar</button><button onclick="setOff(0);setScale(1)">Restablecer</button></div>
         <p class="msg">También puedes mantener pulsada la línea que estás oyendo.</p>
@@ -3307,10 +3307,13 @@ function ytLoad(id,at,alt){
       }});
   });
 }
+/* video bloqueado → la otra subida que sí funcionó: al volver se abre esa directamente, con su letra */
+SF_MERGE.push((m,cl,lo)=>{m.valt=Object.assign({},cl&&cl.valt,lo&&lo.valt)});
 function openYT(v,at=0){
   if(!vidGate(v.id))return;
+  let from='';{const b=S.valt&&S.valt[v.id];if(b&&b.id&&b.id!==v.id&&!S.blocked[b.id]){from=v.id;v={id:b.id,title:b.title||v.title,thumb:v.thumb||b.thumb,ch:v.ch}}}
   {const r=S.resume[v.id];if(!at&&r&&r.t>8&&(!r.d||r.t<r.d-15)){at=Math.max(0,r.t-2);setTimeout(()=>resumeBar(at),600)}else setTimeout(()=>{const b=$('resbar');if(b)b.classList.add('hide')},0)}
-  cur={type:'yt',id:v.id,title:v.title,thumb:v.thumb,ch:v.ch};
+  cur={type:'yt',id:v.id,title:v.title,thumb:v.thumb,ch:v.ch,from};
   addVHist({type:'yt',id:v.id,title:v.title,thumb:v.thumb||('https://i.ytimg.com/vi/'+v.id+'/mqdefault.jpg'),ch:v.ch||''});
   S.lastVid={id:v.id,title:v.title,thumb:v.thumb||('https://i.ytimg.com/vi/'+v.id+'/mqdefault.jpg'),ch:v.ch||'',at:Date.now()};save();
   startStudy();
@@ -3341,8 +3344,9 @@ async function handleBlocked(){
   for(const suf of sufs){
     let list=[];try{list=await searchVideos(base+suf,10,false)}catch(e){}
     const alt=list.find(x=>x.id!==bad&&!S.blocked[x.id]&&tags.every(t=>new RegExp(t.replace(/\s+/g,'\\s*'),'i').test(x.title)));
-    if(alt){swaps++;migrate(bad,alt.id);cur.id=alt.id;cur.title=alt.title;cur.thumb=alt.thumb;$('vtitle').textContent=alt.title;try{ytp.loadVideoById(alt.id)}catch(e){}
-      $('verr').textContent='↪ Cambié a otra subida de la misma versión'+vtxt+': '+alt.title+' (la letra se conservó)';updFav();return}
+    if(!cur||cur.id!==bad)return;
+    if(alt){swaps++;migrate(bad,alt.id);if(!S.valt)S.valt={};[bad,cur.from].forEach(k=>{if(k)S.valt[k]={id:alt.id,title:alt.title,thumb:alt.thumb||''}});if(!cur.from)cur.from=bad;S.vhist=(S.vhist||[]).filter(x=>x.id!==alt.id);S.vhist.forEach(x=>{if(x.id===bad){x.id=alt.id;x.title=alt.title}});if(S.lastVid&&S.lastVid.id===bad){S.lastVid.id=alt.id;S.lastVid.title=alt.title}save();cur.id=alt.id;cur.title=alt.title;cur.thumb=alt.thumb;$('vtitle').textContent=alt.title;try{ytp.loadVideoById(alt.id)}catch(e){}
+      $('verr').textContent='↪ Cambié a otra subida de la misma versión'+vtxt+': '+alt.title;updFav();if(!hasSrc(alt.id))autoYT();return}
   }
   $('verr').innerHTML=tags.length?'⛔ Ninguna subida de la versión'+esc(vtxt)+' permite reproducirse fuera de YouTube, así que no la cambié por la original. <a style="color:var(--a)" target="_blank" href="https://www.youtube.com/watch?v='+esc(bad)+'">Abrir en YouTube</a> · <button onclick="document.getElementById(\'q\').value='+esc(JSON.stringify(base+' '+tags.join(' ')))+';show(\'search\');doSearch()">🔎 Ver otras subidas</button> · <button onclick="document.getElementById(\'file2\').click()">📁 Usar archivo local</button>':blockedMsg();
 }
@@ -3371,7 +3375,8 @@ function openLocalMany(fl){
   save();toast('📁 '+n+' archivos agregados a tu lista'+(big?' ('+big+' pesan más de 150 MB: tendrás que volver a elegirlos para practicar)':'. Toca ▶ Practicar en el que quieras'));
   show('files');
 }
-function hasSource(){return !!(S.trans[cur.id]||S.cache[cur.id])}
+function hasSource(){return hasSrc(cur.id)}
+function srcShow(){const id=cur.id;if(S.trans[id]){setSubs(parseRaw(S.trans[id]));$('srclabel').textContent='Manual'}else if(S.cache[id]){setSubs(S.cache[id]);$('srclabel').textContent=S.src[id]||'Guardado'}}
 function startStudy(){
   show('study');
   $('nostudy').classList.add('hide');$('studywrap').classList.remove('hide');
@@ -3379,8 +3384,7 @@ function startStudy(){
   $('lres').innerHTML='';$('srcmsg').textContent='';$('verr').textContent='';
   dur=0;act=-1;subs=[];chunks=[];pickSync=false;apLine=-1;swaps=0;
   const id=cur.id;
-  if(S.trans[id]){setSubs(parseRaw(S.trans[id]));$('srclabel').textContent='Manual'}
-  else if(S.cache[id]){setSubs(S.cache[id]);$('srclabel').textContent=S.src[id]||'Guardado'}
+  if(hasSrc(id))srcShow();
   else{render();$('srclabel').textContent='—'}
   $('raw').value=S.trans[id]||'';
   setMode('read');updFav();renderVidLv();setTimeout(()=>vidLevelEnsure(id),3000);
@@ -3496,20 +3500,31 @@ function fetchAuto(id){
 const STV={};
 function stMsg(id,o){STV[id]=o;if(cur&&cur.id===id&&!subs.length)$('subs').innerHTML=noSubsHtml()}
 const isSong=(t,ch)=>/\bofficial\b|lyrics?\b|music video|\bm\/?v\b|karaoke|\bcover\b|remix|\b(ft|feat)\b\.?|slowed|sped up|nightcore|\(audio\)/i.test(t||'')||/vevo$| - topic$/i.test(ch||'')||/^[^-–—|:?]{2,45}\s[-–—]\s[^-–—|:?]{2,50}$/.test(t||'')&&!/english|podcast|learn|lesson|episode|\bted\b|\bbbc\b|news|story|interview|grammar|vocabulary|how to|\bday\b/i.test((t||'')+' '+(ch||''));
-/* primero los de YouTube, luego la letra si es una canción y, si no hay nada, la IA los hace sin preguntar */
+/* YouTube y, si es canción, la letra. Si en 4 s no hay nada, la IA empieza sola mientras se sigue buscando: se queda lo primero que llegue. */
+const AUT=new Set(),AI_WAIT=4000,hasSrc=id=>!!(S.trans[id]||(S.cache[id]&&S.cache[id].length));
 async function autoYT(){
   if(!cur||cur.type!=='yt')return;
-  const id=cur.id,live=()=>cur&&cur.id===id&&!hasSource();
+  const id=cur.id,here=()=>!!cur&&cur.id===id,live=()=>here()&&!hasSrc(id);
+  /* lo guardado puede tardar un instante en cargar al abrir la app */
+  if(!IDB.loaded&&!IDB.failed)await Promise.race([idbReady,sleep(3000)]).catch(()=>{});
+  if(!here())return;
+  if(hasSrc(id)){if(!subs.length)srcShow();return}
+  if(AUT.has(id))return;AUT.add(id);
   stMsg(id,{w:'Buscando los subtítulos'});
   try{
-    const a=await Promise.race([fetchAuto(id),new Promise((_,rej)=>setTimeout(()=>rej(new Error('tiempo agotado')),12000))]);
-    if(!cur||cur.id!==id)return;
-    setSource(a,'los de YouTube');$('srcmsg').textContent='';return;
-  }catch(e){}
-  if(!live())return;
-  if(isSong(cur.title,cur.ch)){stMsg(id,{w:'Buscando la letra de la canción'});try{await waitDur(3500);if(!live())return;if(await lyricsSearch(true))return}catch(e){}if(!live())return}
-  if(!hasG()){stMsg(id,{w:'Preparando la IA'});try{await wPing()}catch(e){}if(!live())return}
-  aiTranscribeStudy();
+    const yt=Promise.race([fetchAuto(id),sleep(12000).then(()=>{throw new Error('tiempo agotado')})]).then(a=>{
+      if(hasSrc(id))return;
+      if(here()){setSource(a,'los de YouTube');$('srcmsg').textContent=''}
+      else{S.cache[id]=a.map(x=>x.w?{s:x.s,e:x.e,t:x.t,w:x.w}:{s:x.s,e:x.e,t:x.t});S.src[id]='los de YouTube';save()} /* ya se fue a otra pantalla: queda guardado igual */
+    }).catch(()=>{});
+    const ly=(async()=>{await Promise.race([yt,sleep(1200)]);if(!live()||!isSong(cur.title,cur.ch))return;
+      if(!TRB.has(id))stMsg(id,{w:'Buscando la letra de la canción'});await waitDur(3500);if(live())await lyricsSearch(true)})().catch(()=>{});
+    const all=Promise.all([yt,ly]);
+    await Promise.race([all,sleep(AI_WAIT)]);if(!live())return;
+    if(!hasG()){await wPing().catch(()=>{});if(!live())return}
+    if(!hasG()){await all;if(!live())return}
+    await aiTranscribeStudy(true);
+  }finally{AUT.delete(id)}
 }
 async function waitDur(ms){const t0=Date.now();while(!getDur()&&Date.now()-t0<ms)await new Promise(r=>setTimeout(r,250))}
 /* letras de canciones (LRCLIB → lyrics.ovh) */
@@ -3523,7 +3538,7 @@ const normWords=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300
 let LR=[];
 const lrcGet=async u=>{const r=await tfetch(u,10000);if(!r.ok)throw new Error('LRCLIB '+r.status);return r.json()};
 async function lyricsSearch(auto){
-  const q=$('lq').value.trim();if(!q)return false;
+  const q=$('lq').value.trim();if(!q||!cur)return false;const vid=cur.id,gone=()=>!cur||cur.id!==vid||(auto&&hasSrc(vid));
   $('lres').innerHTML='<p class="msg">Buscando letras...</p>';
   const urls=['https://lrclib.net/api/search?q='+encodeURIComponent(q)];
   const m=q.match(/^(.+?)\s+-\s+(.+)$/);
@@ -3531,7 +3546,7 @@ async function lyricsSearch(auto){
     urls.push('https://lrclib.net/api/search?artist_name='+encodeURIComponent(m[1])+'&track_name='+encodeURIComponent(m[2]));
     urls.push('https://lrclib.net/api/search?artist_name='+encodeURIComponent(m[2])+'&track_name='+encodeURIComponent(m[1]));
   }
-  const rs=await Promise.allSettled(urls.map(lrcGet));
+  const rs=await Promise.allSettled(urls.map(lrcGet));if(gone())return false;
   const seen=new Set(),all=[];
   rs.forEach(r=>{if(r.status==='fulfilled'&&Array.isArray(r.value))r.value.forEach(x=>{if(!seen.has(x.id)&&(x.syncedLyrics||x.plainLyrics)){seen.add(x.id);all.push(x)}})});
   const d=getDur(),vt=' '+normWords(q+' '+cleanTitle(cur&&cur.title)+' '+(cur&&cur.ch||'')).join(' ')+' ';
@@ -3548,7 +3563,7 @@ async function lyricsSearch(auto){
   if(m){
     try{
       const r=await tfetch('https://api.lyrics.ovh/v1/'+encodeURIComponent(m[1])+'/'+encodeURIComponent(m[2]),10000);
-      const j=await r.json();
+      const j=await r.json();if(gone())return false;
       if(j.lyrics){
         const ls=j.lyrics.split(/\n+/).map(t=>t.trim()).filter(t=>t&&!/^paroles de la chanson/i.test(t));
         setSource(ls.map(t=>({s:null,e:null,t,est:true})),'Letra sin tiempos (lyrics.ovh): '+m[1]+' – '+m[2]);
@@ -3595,7 +3610,7 @@ let chunks=[],pickSync=false;
 function setSubs(arr){
   try{libQueue(uniqWords((arr||[]).slice(0,200).map(x=>x.t).join(' ')).slice(0,300))}catch(e){}
   subs=arr.map(x=>({s0:x.s,e0:x.e,s:x.s,e:x.e,t:x.t,est:x.est,w:x.w,a:x.a}));
-  act=-1;applyOff();buildChunks();render();try{preUI()}catch(e){}
+  act=-1;paceSet();applyOff();buildChunks();render();try{preUI()}catch(e){}
 }
 function applyOff(){
   const o=(cur&&S.off[cur.id])||0,sc=(cur&&S.tscale[cur.id])||1;
@@ -3620,6 +3635,11 @@ function relayoutPlain(){
 }
 /* tiempo de cada palabra dentro de la línea (segundos desde el inicio de la línea, sin escala) */
 function sylN(w){w=w.toLowerCase().replace(/[^a-z]/g,'');if(!w)return 1;if(w.length<=3)return 1;w=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'');const m=w.match(/[aeiouy]{1,2}/g);return Math.max(1,m?m.length:1)}
+const wUnits=t=>t.split(/\s+/).map(tk=>.55+sylN(tk)*.45+(/[.!?]["')]?$/.test(tk)?1.1:/[,;:—-]["')]?$/.test(tk)?.6:0));
+/* ritmo de quien habla o canta en ESTE video: segundos por unidad, medido en sus propias líneas (las que no tienen pausa larga) */
+let PACE=0;
+function paceSet(){const r=[];subs.forEach((x,i)=>{if(x.s0==null||x.a||x.w)return;const n=subs[i+1],e=n&&n.s0!=null&&n.s0>x.s0?Math.min(x.e0||n.s0,n.s0):x.e0,d=e-x.s0,k=x.t.split(/\s+/).length;if(k>=3&&d>.4&&d<15)r.push(d/wUnits(x.t).reduce((a,v)=>a+v,0))});
+  r.sort((a,b)=>a-b);PACE=r.length>=4?Math.max(.15,Math.min(.8,r[Math.floor(r.length*.4)])):0}
 function wordTimes(x){
   const toks=x.t.split(/\s+/),n=toks.length;if(!n)return [];
   if(x.a&&x.a.length===n&&x.s0!=null)return x.a.map(v=>v-x.s0);
@@ -3631,9 +3651,9 @@ function wordTimes(x){
     return out;
   }
   const d=Math.max(.2,(x.e0!=null?x.e0-x.s0:x.e-x.s)||2);
-  const wt=toks.map(tk=>.55+sylN(tk)*.45+(/[.!?]["')]?$/.test(tk)?1.1:/[,;:—-]["')]?$/.test(tk)?.6:0));
+  const wt=wUnits(x.t);
   const tot=wt.reduce((a,v)=>a+v,0);
-  const span=Math.min(d,Math.max(d*.55,tot*.24+.25)); // no estirar una línea corta a toda la pausa
+  const span=PACE?Math.min(d*.97,Math.max(d*.5,tot*PACE)):Math.min(d,Math.max(d*.55,tot*.24+.25)); // no estirar una línea corta a toda la pausa
   let acc=0;return wt.map(v=>{const o=acc/tot*span;acc+=v;return o});
 }
 function render(){
@@ -3673,10 +3693,14 @@ function render(){
 }
 /* ciclo de sincronía (50 ms) */
 const AUTOSC={};
+/* YouTube da la hora a saltos (hasta ¼ de segundo): entre salto y salto se calcula */
+const CLK={v:-1,p:0};
+function nowS(){const t=now();if(!cur||cur.type!=='yt')return t;const p=performance.now();if(t!==CLK.v){CLK.v=t;CLK.p=p;return t}
+  let on=0,r=1;try{on=ytp.getPlayerState()===1;r=ytp.getPlaybackRate()||1}catch(e){}return on?t+Math.min(.3,(p-CLK.p)/1000)*r:t}
 setInterval(()=>{
   if(!cur||!subs.length)return;
   if(subs[0].s==null){relayoutPlain();return}
-  const t=now();
+  const t=nowS();
   if(!AUTOSC[cur.id]&&!S.tscale[cur.id]&&subs[0].s0!=null){const d=getDur();if(d){AUTOSC[cur.id]=1;const m=/\((\d+):(\d{2})\)\s*$/.exec(S.src[cur.id]||'');if(m){const L=+m[1]*60+ +m[2],r=d/L;if(L&&Math.abs(r-1)>0.06&&r>0.5&&r<2){S.tscale[cur.id]=Math.round(r*1000)/1000;save();applyOff();buildChunks();toast('⏱ Ajusté la letra a esta versión ('+(r<1?'más rápida':'más lenta')+')')}}}}
   if(mode!=='read'){practiceTick(t);return}
   let i=-1;
@@ -5288,8 +5312,9 @@ function openFavPicker(v,done){
   pc.querySelector('.fdn').onsubmit=e=>{e.preventDefault();const f=fdMake(e.target.querySelector('input').value);if(f)put(f.id);else e.target.querySelector('input').focus()};
   const d=pc.querySelector('[data-del]');if(d)d.onclick=()=>{const old=S.favs.slice();S.favs=S.favs.filter(f=>f.id!==v.id);save();closePop();done&&done();toastUndo('Quitado de guardados',()=>{S.favs=old;save();done&&done()})};
 }
-function toggleFav(){if(!cur||cur.type!=='yt')return;openFavPicker(cur,updFav)}
-function updFav(){const on=cur&&S.favs.some(f=>f.id===cur.id);$('favbtn').textContent=on?'★ Guardado':'☆ Guardar';$('favbtn').setAttribute('aria-pressed',!!on);$('favbtn').classList.toggle('hide',!cur||cur.type!=='yt')}
+const favCur=()=>cur&&S.favs.find(f=>f.id===cur.id||(cur.from&&f.id===cur.from));
+function toggleFav(){if(!cur||cur.type!=='yt')return;const f=favCur();openFavPicker(f?Object.assign({},cur,{id:f.id}):cur,updFav)}
+function updFav(){const on=!!favCur();$('favbtn').textContent=on?'★ Guardado':'☆ Guardar';$('favbtn').setAttribute('aria-pressed',!!on);$('favbtn').classList.toggle('hide',!cur||cur.type!=='yt')}
 
 /* ===================== 12. AJUSTES Y COPIAS ===================== */
 function workerCode(){
@@ -5369,7 +5394,7 @@ function importData(f){
   };
   r.readAsText(f);
 }
-function clearCache(){const keep={};Object.keys(S.cache).forEach(k=>{if(k.startsWith('file:'))keep[k]=S.cache[k]});S.cache=keep;S.trmap={};S.dict={};save();toast('Caché limpiada (se conservan las transcripciones de tus archivos)')}
+function clearCache(){const keep={},my=new Set([].concat(S.favs||[],S.vhist||[]).map(x=>x&&x.id));Object.values(S.valt||{}).forEach(b=>my.add(b.id));Object.keys(S.cache).forEach(k=>{if(k.startsWith('file:')||my.has(k))keep[k]=S.cache[k]});S.cache=keep;S.trmap={};S.dict={};save();toast('Caché limpiada (se conservan las letras de tus videos y archivos)')}
 
 /* ===================== 13. IA (JSON) ===================== */
 const TEACHER='You are a strict but fair Cambridge English examiner and teacher for Spanish-speaking learners. Do not inflate marks. Reply with ONE valid JSON object only: no markdown and no text outside the JSON.';
@@ -6091,7 +6116,7 @@ function parseTS(txt,off,segLen){
 }
 function finalizeTS(arr,dur){
   const a=arr.slice().sort((x,y)=>x.s-y.s).filter((x,i,r)=>x.t&&!(i&&r[i-1].t===x.t&&Math.abs(r[i-1].s-x.s)<1));
-  return a.map((x,i)=>({s:x.s,e:a[i+1]?Math.max(x.s+0.5,Math.min(a[i+1].s,x.s+12)):Math.min(Math.max(x.s+1,dur||x.s+6),x.s+6),t:x.t}));
+  return a.map((x,i)=>({s:x.s,e:x.e>x.s?Math.max(x.s+.3,a[i+1]?Math.min(x.e,Math.max(a[i+1].s,x.s+.3)):x.e):a[i+1]?Math.max(x.s+0.5,Math.min(a[i+1].s,x.s+12)):Math.min(Math.max(x.s+1,dur||x.s+6),x.s+6),t:x.t}));
 }
 function tsText(arr){return arr.map(x=>'['+mmss(x.s)+'] '+x.t).join('\n')}
 async function transcribeFile(file,onProg,onPart){
@@ -6125,13 +6150,14 @@ function saveTranscript(key,arr,label){S.cache[key]=arr.map(x=>({s:x.s,e:x.e,t:x
 let TRY=null;
 const YT_SYS='You are a precise speech transcription engine.';
 function ytPrompt(id,title,a,b){
-  return 'Video title: "'+title+'"\nvideoId: '+id+'\nURL: https://www.youtube.com/watch?v='+id+'\n\nTranscribe the SPOKEN audio of this video word for word, in English (or the language spoken). Output ONLY lines in the exact format [MM:SS] text, one line per sentence or short phrase (about 4-12 seconds each), where MM:SS is the time in the video timeline. '+(b?'Only transcribe the part between '+mmss(a)+' and '+mmss(b)+'. ':'')+'No speaker names, no notes, no markdown. If you cannot access the audio of this video, reply exactly CANNOT_ACCESS. Never invent or guess the content from the title.';
+  return 'Video title: "'+title+'"\nvideoId: '+id+'\nURL: https://www.youtube.com/watch?v='+id+'\n\nTranscribe the SPOKEN audio of this video word for word, in English (or the language spoken). Output ONLY lines in the exact format [MM:SS.s-MM:SS.s] text, where the first time is when the first word of that line starts being spoken or sung and the second time is when its last word ends, in the video timeline, with tenths of a second. Do not include silence or instrumental parts inside a line. One line per sentence or short phrase (2-8 seconds each); in a song, one line per sung line, repeating every repetition. '+(b?'Only transcribe the part between '+mmss(a)+' and '+mmss(b)+'. ':'')+'No speaker names, no notes, no markdown. If you cannot access the audio of this video, reply exactly CANNOT_ACCESS. Never invent or guess the content from the title.';
 }
 function parseTSRaw(txt){
   const out=[];
   String(txt).split('\n').forEach(l=>{
-    const m=l.trim().match(/^[\[(]?(?:(\d{1,2}):)?(\d{1,2}):(\d{2})[\])]?\s*[-–:]?\s*(.+)$/);
-    if(m&&m[4].trim())out.push({rel:(+m[1]||0)*3600+(+m[2])*60+(+m[3]),t:m[4].trim()});
+    const m=l.trim().match(/^[\[(]?(?:(\d{1,2}):)?(\d{1,2}):(\d{2}(?:[.,]\d{1,3})?)(?:\s*(?:-|–|-->)\s*(?:(\d{1,2}):)?(\d{1,2}):(\d{2}(?:[.,]\d{1,3})?))?[\])]?\s*[-–:]?\s*(.+)$/);
+    if(!m||!m[7].trim())return;const n=(h,a,b)=>(+h||0)*3600+(+a)*60+parseFloat(String(b).replace(',','.')),r={rel:n(m[1],m[2],m[3]),t:m[7].trim()};
+    if(m[5]!=null){const e=n(m[4],m[5],m[6]);if(e>r.rel+.3&&e-r.rel<=20)r.end=e}out.push(r);
   });
   return out;
 }
@@ -6161,7 +6187,7 @@ async function transcribeYT(id,title,onProg,onPart){
     if(!rows.length)throw new Error('YT_EMPTY');
     const mn=Math.min.apply(null,rows.map(r=>r.rel));
     const off=b?((a>0&&mn>=a-15)?0:a):0;
-    T.arr=T.arr.concat(rows.map(r=>({s:off+r.rel,t:r.t})));
+    T.arr=T.arr.concat(rows.map(r=>r.end?{s:off+r.rel,e:off+r.end,t:r.t}:{s:off+r.rel,t:r.t}));
     T.next++;
     if(onPart)onPart(finalizeTS(T.arr,T.dur));
   }
@@ -6170,20 +6196,23 @@ async function transcribeYT(id,title,onProg,onPart){
   return arr;
 }
 const TRB=new Set();
-async function aiTranscribeStudy(){
+async function aiTranscribeStudy(auto){
   if(!cur){toast('Abre primero un video o un archivo');return}
   const id=cur.id,isYT=cur.type==='yt',f=curFile,title=cur.title,had=subs.length;
-  if(TRB.has(id)){toast('Ya se están creando los subtítulos');return}
+  if(TRB.has(id)){if(!auto)toast('Ya se están creando los subtítulos');return}
+  const late=()=>auto&&hasSrc(id); /* llegó antes la de YouTube o la letra */
   if(!hasG()){stMsg(id,{f:isYT?'YouTube no trae subtítulos para este video y ahora no hay conexión con la IA.':'Este archivo no tiene subtítulos y ahora no hay conexión con la IA.'});if(had)toast('Ahora no hay conexión con la IA');return}
   if(!isYT&&!f){stMsg(id,{f:'Vuelve a elegir el archivo para crear sus subtítulos.',file:1});if(had)toast('Vuelve a elegir el archivo «'+title+'»');return}
   TRB.add(id);trBusy=true;if(had)toast('Creando subtítulos nuevos con IA');
   stMsg(id,{w:'Creando los subtítulos con IA',c:1});
   let r;
   try{
-    const arr=isYT?await transcribeYT(id,title,t=>stMsg(id,{w:t,c:1}),p=>{if(cur&&cur.id===id&&(!had||!isYT))setSubs(p)}):await transcribeFile(f,t=>stMsg(id,{w:t.replace(/^[^\p{L}]+/u,''),c:1}),p=>{if(cur&&cur.id===id&&!had)setSubs(p)});
-    saveTranscript(id,arr,'hechos con IA');S.off[id]=0;save();delete STV[id];
-    if(cur&&cur.id===id){setSubs(arr);$('srclabel').textContent=S.src[id];$('raw').value=tsText(arr);vidLevelEnsure(id,true);toast('Subtítulos listos')}
+    const arr=isYT?await transcribeYT(id,title,t=>stMsg(id,{w:t,c:1}),p=>{if(cur&&cur.id===id&&(!had||!isYT)&&!late())setSubs(p)}):await transcribeFile(f,t=>stMsg(id,{w:t.replace(/^[^\p{L}]+/u,''),c:1}),p=>{if(cur&&cur.id===id&&!had)setSubs(p)});
+    if(late()){delete STV[id];TRB.delete(id);trBusy=TRB.size>0;return}
+    saveTranscript(id,arr,'hechos con IA');S.off[id]=0;delete S.tscale[id];save();delete STV[id];
+    if(cur&&cur.id===id){setSubs(arr);$('srclabel').textContent=S.src[id];$('raw').value=tsText(arr);vidLevelEnsure(id,true);toast('Subtítulos listos');if(isYT)setTimeout(()=>{if(cur&&cur.id===id)preAuto()},1500)}
   }catch(e){
+    if(late()){delete STV[id];TRB.delete(id);trBusy=TRB.size>0;return}
     const m=e&&e.message;
     r=m==='CANCEL'?'Cancelaste la creación de los subtítulos. Lo que ya estaba hecho se conserva.':m==='YT_NOACCESS'?'YouTube no trae subtítulos y la IA no pudo escuchar este video. Suele pasar si es privado o tiene límite de edad o de país.':m==='YT_EMPTY'?'YouTube no trae subtítulos y la IA no encontró voz en este video.':m==='YT_LONG'?'El video dura más de 2 horas y es demasiado largo para la IA. Prueba con uno más corto.':'La IA no pudo crear los subtítulos. '+errText(e);
     if(cur&&cur.id===id&&subs.length&&!hasSource()&&!isYT)r='';
@@ -11036,12 +11065,12 @@ async function preYT(manual){
   try{
     const aw=await asrWords(id);if(!cur||cur.id!==id)return;
     const res=preAlign(subs.map(x=>({t:x.t,s0:x.s0,e0:x.e0})),aw,getDur()||dur);
-    if(!res||!res.lines){if(manual)toast('No pude alinear: el audio y los subtítulos no coinciden lo suficiente ('+Math.round(((res&&res.ratio)||0)*100)+'%)');S.preNo=S.preNo||{};S.preNo[id]=1;return}
+    if(!res||!res.lines){if(manual)toast('No pude alinear: el audio y los subtítulos no coinciden lo suficiente ('+Math.round(((res&&res.ratio)||0)*100)+'%)');S.preNo=S.preNo||{};S.preNo[id]=Date.now()+2592e6;return}
     preApply(res,'precisa');toast('🎯 Sincronía precisa activada ('+Math.round(res.ratio*100)+'% de palabras con tiempo real)');
-  }catch(e){if(manual)toast(cur&&cur.type==='yt'?'Este video no tiene reconocimiento de voz de YouTube para alinear.':'No se pudo sincronizar');S.preNo=S.preNo||{};S.preNo[id]=1}
+  }catch(e){if(manual)toast(cur&&cur.type==='yt'?'Este video no tiene reconocimiento de voz de YouTube para alinear.':'No se pudo sincronizar');S.preNo=S.preNo||{};S.preNo[id]=Date.now()+(/sin reconocimiento/.test([e&&e.message].concat(((e&&e.errors)||[]).map(x=>x.message)).join())?6048e5:36e5)}
   finally{PRE.busy=false;PRE.msg='';preUI()}
 }
-function preAuto(){if(!cur||cur.type!=='yt'||!subs.length||preOn()||PRE.busy||(S.preNo&&S.preNo[cur.id]))return;preYT(false)}
+function preAuto(){if(!cur||cur.type!=='yt'||!subs.length||preOn()||PRE.busy||(S.preNo&&S.preNo[cur.id]>Date.now()))return;preYT(false)}
 /* ---- Whisper (archivos locales) ---- */
 const WH_MODELS=['onnx-community/whisper-tiny_timestamped','onnx-community/whisper-base_timestamped'];
 function whWorker(){
@@ -11130,7 +11159,7 @@ const ACC={fb:null,user:null,busy:false,t:null,chk:0,msg:''};
 const SYNC_SKIP=new Set(['cache','dict','wmeta','trmap','docs','chat','gkey','apikey','aikey','owner','wcap','clTr','_mt','_syncT','_syncU']);
 function syncPayload(){const o={};Object.keys(S).forEach(k=>{if(!SYNC_SKIP.has(k))o[k]=S[k]});
   // transcripciones de lo que abriste (videos y audios): viajan con la cuenta, hasta ~2,5 MB
-  try{const C=S.cache||{},ids=[];const add=i=>{if(i&&Array.isArray(C[i])&&!ids.includes(i))ids.push(i)};(S.vhist||[]).forEach(x=>add(x.id));(S.favs||[]).forEach(x=>add(x.id));if(S.lastVid)add(S.lastVid.id);
+  try{const C=S.cache||{},ids=[];const add=i=>{if(i&&Array.isArray(C[i])&&!ids.includes(i))ids.push(i)};(S.favs||[]).forEach(x=>{add(x.id);const b=S.valt&&S.valt[x.id];if(b)add(b.id)});(S.vhist||[]).forEach(x=>add(x.id));if(S.lastVid)add(S.lastVid.id);
     const tc={};let n=0;for(const i of ids){const js=JSON.stringify(C[i]);if(n+js.length>2.5e6)break;tc[i]=C[i];n+=js.length}o.cache=tc}catch(e){}
   return o}
 function syncUnion(m,loc,cl){cl=cl||{};try{
@@ -12153,7 +12182,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='omega1';
+const LIBCV='omega2';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();

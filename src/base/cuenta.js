@@ -14,7 +14,7 @@ const ACC={fb:null,user:null,busy:false,t:null,chk:0,msg:''};
 const SYNC_SKIP=new Set(['cache','dict','wmeta','trmap','docs','chat','gkey','apikey','aikey','owner','wcap','clTr','_mt','_syncT','_syncU']);
 function syncPayload(){const o={};Object.keys(S).forEach(k=>{if(!SYNC_SKIP.has(k))o[k]=S[k]});
   // transcripciones de lo que abriste (videos y audios): viajan con la cuenta, hasta ~2,5 MB
-  try{const C=S.cache||{},ids=[];const add=i=>{if(i&&Array.isArray(C[i])&&!ids.includes(i))ids.push(i)};(S.vhist||[]).forEach(x=>add(x.id));(S.favs||[]).forEach(x=>add(x.id));if(S.lastVid)add(S.lastVid.id);
+  try{const C=S.cache||{},ids=[];const add=i=>{if(i&&Array.isArray(C[i])&&!ids.includes(i))ids.push(i)};(S.favs||[]).forEach(x=>{add(x.id);const b=S.valt&&S.valt[x.id];if(b)add(b.id)});(S.vhist||[]).forEach(x=>add(x.id));if(S.lastVid)add(S.lastVid.id);
     const tc={};let n=0;for(const i of ids){const js=JSON.stringify(C[i]);if(n+js.length>2.5e6)break;tc[i]=C[i];n+=js.length}o.cache=tc}catch(e){}
   return o}
 function syncUnion(m,loc,cl){cl=cl||{};try{

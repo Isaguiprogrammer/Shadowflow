@@ -44,7 +44,7 @@ function parseTS(txt,off,segLen){
 }
 function finalizeTS(arr,dur){
   const a=arr.slice().sort((x,y)=>x.s-y.s).filter((x,i,r)=>x.t&&!(i&&r[i-1].t===x.t&&Math.abs(r[i-1].s-x.s)<1));
-  return a.map((x,i)=>({s:x.s,e:a[i+1]?Math.max(x.s+0.5,Math.min(a[i+1].s,x.s+12)):Math.min(Math.max(x.s+1,dur||x.s+6),x.s+6),t:x.t}));
+  return a.map((x,i)=>({s:x.s,e:x.e>x.s?Math.max(x.s+.3,a[i+1]?Math.min(x.e,Math.max(a[i+1].s,x.s+.3)):x.e):a[i+1]?Math.max(x.s+0.5,Math.min(a[i+1].s,x.s+12)):Math.min(Math.max(x.s+1,dur||x.s+6),x.s+6),t:x.t}));
 }
 function tsText(arr){return arr.map(x=>'['+mmss(x.s)+'] '+x.t).join('\n')}
 async function transcribeFile(file,onProg,onPart){
@@ -78,13 +78,14 @@ function saveTranscript(key,arr,label){S.cache[key]=arr.map(x=>({s:x.s,e:x.e,t:x
 let TRY=null;
 const YT_SYS='You are a precise speech transcription engine.';
 function ytPrompt(id,title,a,b){
-  return 'Video title: "'+title+'"\nvideoId: '+id+'\nURL: https://www.youtube.com/watch?v='+id+'\n\nTranscribe the SPOKEN audio of this video word for word, in English (or the language spoken). Output ONLY lines in the exact format [MM:SS] text, one line per sentence or short phrase (about 4-12 seconds each), where MM:SS is the time in the video timeline. '+(b?'Only transcribe the part between '+mmss(a)+' and '+mmss(b)+'. ':'')+'No speaker names, no notes, no markdown. If you cannot access the audio of this video, reply exactly CANNOT_ACCESS. Never invent or guess the content from the title.';
+  return 'Video title: "'+title+'"\nvideoId: '+id+'\nURL: https://www.youtube.com/watch?v='+id+'\n\nTranscribe the SPOKEN audio of this video word for word, in English (or the language spoken). Output ONLY lines in the exact format [MM:SS.s-MM:SS.s] text, where the first time is when the first word of that line starts being spoken or sung and the second time is when its last word ends, in the video timeline, with tenths of a second. Do not include silence or instrumental parts inside a line. One line per sentence or short phrase (2-8 seconds each); in a song, one line per sung line, repeating every repetition. '+(b?'Only transcribe the part between '+mmss(a)+' and '+mmss(b)+'. ':'')+'No speaker names, no notes, no markdown. If you cannot access the audio of this video, reply exactly CANNOT_ACCESS. Never invent or guess the content from the title.';
 }
 function parseTSRaw(txt){
   const out=[];
   String(txt).split('\n').forEach(l=>{
-    const m=l.trim().match(/^[\[(]?(?:(\d{1,2}):)?(\d{1,2}):(\d{2})[\])]?\s*[-–:]?\s*(.+)$/);
-    if(m&&m[4].trim())out.push({rel:(+m[1]||0)*3600+(+m[2])*60+(+m[3]),t:m[4].trim()});
+    const m=l.trim().match(/^[\[(]?(?:(\d{1,2}):)?(\d{1,2}):(\d{2}(?:[.,]\d{1,3})?)(?:\s*(?:-|–|-->)\s*(?:(\d{1,2}):)?(\d{1,2}):(\d{2}(?:[.,]\d{1,3})?))?[\])]?\s*[-–:]?\s*(.+)$/);
+    if(!m||!m[7].trim())return;const n=(h,a,b)=>(+h||0)*3600+(+a)*60+parseFloat(String(b).replace(',','.')),r={rel:n(m[1],m[2],m[3]),t:m[7].trim()};
+    if(m[5]!=null){const e=n(m[4],m[5],m[6]);if(e>r.rel+.3&&e-r.rel<=20)r.end=e}out.push(r);
   });
   return out;
 }
@@ -114,7 +115,7 @@ async function transcribeYT(id,title,onProg,onPart){
     if(!rows.length)throw new Error('YT_EMPTY');
     const mn=Math.min.apply(null,rows.map(r=>r.rel));
     const off=b?((a>0&&mn>=a-15)?0:a):0;
-    T.arr=T.arr.concat(rows.map(r=>({s:off+r.rel,t:r.t})));
+    T.arr=T.arr.concat(rows.map(r=>r.end?{s:off+r.rel,e:off+r.end,t:r.t}:{s:off+r.rel,t:r.t}));
     T.next++;
     if(onPart)onPart(finalizeTS(T.arr,T.dur));
   }
@@ -123,20 +124,23 @@ async function transcribeYT(id,title,onProg,onPart){
   return arr;
 }
 const TRB=new Set();
-async function aiTranscribeStudy(){
+async function aiTranscribeStudy(auto){
   if(!cur){toast('Abre primero un video o un archivo');return}
   const id=cur.id,isYT=cur.type==='yt',f=curFile,title=cur.title,had=subs.length;
-  if(TRB.has(id)){toast('Ya se están creando los subtítulos');return}
+  if(TRB.has(id)){if(!auto)toast('Ya se están creando los subtítulos');return}
+  const late=()=>auto&&hasSrc(id); /* llegó antes la de YouTube o la letra */
   if(!hasG()){stMsg(id,{f:isYT?'YouTube no trae subtítulos para este video y ahora no hay conexión con la IA.':'Este archivo no tiene subtítulos y ahora no hay conexión con la IA.'});if(had)toast('Ahora no hay conexión con la IA');return}
   if(!isYT&&!f){stMsg(id,{f:'Vuelve a elegir el archivo para crear sus subtítulos.',file:1});if(had)toast('Vuelve a elegir el archivo «'+title+'»');return}
   TRB.add(id);trBusy=true;if(had)toast('Creando subtítulos nuevos con IA');
   stMsg(id,{w:'Creando los subtítulos con IA',c:1});
   let r;
   try{
-    const arr=isYT?await transcribeYT(id,title,t=>stMsg(id,{w:t,c:1}),p=>{if(cur&&cur.id===id&&(!had||!isYT))setSubs(p)}):await transcribeFile(f,t=>stMsg(id,{w:t.replace(/^[^\p{L}]+/u,''),c:1}),p=>{if(cur&&cur.id===id&&!had)setSubs(p)});
-    saveTranscript(id,arr,'hechos con IA');S.off[id]=0;save();delete STV[id];
-    if(cur&&cur.id===id){setSubs(arr);$('srclabel').textContent=S.src[id];$('raw').value=tsText(arr);vidLevelEnsure(id,true);toast('Subtítulos listos')}
+    const arr=isYT?await transcribeYT(id,title,t=>stMsg(id,{w:t,c:1}),p=>{if(cur&&cur.id===id&&(!had||!isYT)&&!late())setSubs(p)}):await transcribeFile(f,t=>stMsg(id,{w:t.replace(/^[^\p{L}]+/u,''),c:1}),p=>{if(cur&&cur.id===id&&!had)setSubs(p)});
+    if(late()){delete STV[id];TRB.delete(id);trBusy=TRB.size>0;return}
+    saveTranscript(id,arr,'hechos con IA');S.off[id]=0;delete S.tscale[id];save();delete STV[id];
+    if(cur&&cur.id===id){setSubs(arr);$('srclabel').textContent=S.src[id];$('raw').value=tsText(arr);vidLevelEnsure(id,true);toast('Subtítulos listos');if(isYT)setTimeout(()=>{if(cur&&cur.id===id)preAuto()},1500)}
   }catch(e){
+    if(late()){delete STV[id];TRB.delete(id);trBusy=TRB.size>0;return}
     const m=e&&e.message;
     r=m==='CANCEL'?'Cancelaste la creación de los subtítulos. Lo que ya estaba hecho se conserva.':m==='YT_NOACCESS'?'YouTube no trae subtítulos y la IA no pudo escuchar este video. Suele pasar si es privado o tiene límite de edad o de país.':m==='YT_EMPTY'?'YouTube no trae subtítulos y la IA no encontró voz en este video.':m==='YT_LONG'?'El video dura más de 2 horas y es demasiado largo para la IA. Prueba con uno más corto.':'La IA no pudo crear los subtítulos. '+errText(e);
     if(cur&&cur.id===id&&subs.length&&!hasSource()&&!isYT)r='';

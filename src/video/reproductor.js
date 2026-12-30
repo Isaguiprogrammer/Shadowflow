@@ -37,10 +37,13 @@ function ytLoad(id,at,alt){
       }});
   });
 }
+/* video bloqueado → la otra subida que sí funcionó: al volver se abre esa directamente, con su letra */
+SF_MERGE.push((m,cl,lo)=>{m.valt=Object.assign({},cl&&cl.valt,lo&&lo.valt)});
 function openYT(v,at=0){
   if(!vidGate(v.id))return;
+  let from='';{const b=S.valt&&S.valt[v.id];if(b&&b.id&&b.id!==v.id&&!S.blocked[b.id]){from=v.id;v={id:b.id,title:b.title||v.title,thumb:v.thumb||b.thumb,ch:v.ch}}}
   {const r=S.resume[v.id];if(!at&&r&&r.t>8&&(!r.d||r.t<r.d-15)){at=Math.max(0,r.t-2);setTimeout(()=>resumeBar(at),600)}else setTimeout(()=>{const b=$('resbar');if(b)b.classList.add('hide')},0)}
-  cur={type:'yt',id:v.id,title:v.title,thumb:v.thumb,ch:v.ch};
+  cur={type:'yt',id:v.id,title:v.title,thumb:v.thumb,ch:v.ch,from};
   addVHist({type:'yt',id:v.id,title:v.title,thumb:v.thumb||('https://i.ytimg.com/vi/'+v.id+'/mqdefault.jpg'),ch:v.ch||''});
   S.lastVid={id:v.id,title:v.title,thumb:v.thumb||('https://i.ytimg.com/vi/'+v.id+'/mqdefault.jpg'),ch:v.ch||'',at:Date.now()};save();
   startStudy();
@@ -71,8 +74,9 @@ async function handleBlocked(){
   for(const suf of sufs){
     let list=[];try{list=await searchVideos(base+suf,10,false)}catch(e){}
     const alt=list.find(x=>x.id!==bad&&!S.blocked[x.id]&&tags.every(t=>new RegExp(t.replace(/\s+/g,'\\s*'),'i').test(x.title)));
-    if(alt){swaps++;migrate(bad,alt.id);cur.id=alt.id;cur.title=alt.title;cur.thumb=alt.thumb;$('vtitle').textContent=alt.title;try{ytp.loadVideoById(alt.id)}catch(e){}
-      $('verr').textContent='↪ Cambié a otra subida de la misma versión'+vtxt+': '+alt.title+' (la letra se conservó)';updFav();return}
+    if(!cur||cur.id!==bad)return;
+    if(alt){swaps++;migrate(bad,alt.id);if(!S.valt)S.valt={};[bad,cur.from].forEach(k=>{if(k)S.valt[k]={id:alt.id,title:alt.title,thumb:alt.thumb||''}});if(!cur.from)cur.from=bad;S.vhist=(S.vhist||[]).filter(x=>x.id!==alt.id);S.vhist.forEach(x=>{if(x.id===bad){x.id=alt.id;x.title=alt.title}});if(S.lastVid&&S.lastVid.id===bad){S.lastVid.id=alt.id;S.lastVid.title=alt.title}save();cur.id=alt.id;cur.title=alt.title;cur.thumb=alt.thumb;$('vtitle').textContent=alt.title;try{ytp.loadVideoById(alt.id)}catch(e){}
+      $('verr').textContent='↪ Cambié a otra subida de la misma versión'+vtxt+': '+alt.title;updFav();if(!hasSrc(alt.id))autoYT();return}
   }
   $('verr').innerHTML=tags.length?'⛔ Ninguna subida de la versión'+esc(vtxt)+' permite reproducirse fuera de YouTube, así que no la cambié por la original. <a style="color:var(--a)" target="_blank" href="https://www.youtube.com/watch?v='+esc(bad)+'">Abrir en YouTube</a> · <button onclick="document.getElementById(\'q\').value='+esc(JSON.stringify(base+' '+tags.join(' ')))+';show(\'search\');doSearch()">🔎 Ver otras subidas</button> · <button onclick="document.getElementById(\'file2\').click()">📁 Usar archivo local</button>':blockedMsg();
 }
@@ -101,7 +105,8 @@ function openLocalMany(fl){
   save();toast('📁 '+n+' archivos agregados a tu lista'+(big?' ('+big+' pesan más de 150 MB: tendrás que volver a elegirlos para practicar)':'. Toca ▶ Practicar en el que quieras'));
   show('files');
 }
-function hasSource(){return !!(S.trans[cur.id]||S.cache[cur.id])}
+function hasSource(){return hasSrc(cur.id)}
+function srcShow(){const id=cur.id;if(S.trans[id]){setSubs(parseRaw(S.trans[id]));$('srclabel').textContent='Manual'}else if(S.cache[id]){setSubs(S.cache[id]);$('srclabel').textContent=S.src[id]||'Guardado'}}
 function startStudy(){
   show('study');
   $('nostudy').classList.add('hide');$('studywrap').classList.remove('hide');
@@ -109,8 +114,7 @@ function startStudy(){
   $('lres').innerHTML='';$('srcmsg').textContent='';$('verr').textContent='';
   dur=0;act=-1;subs=[];chunks=[];pickSync=false;apLine=-1;swaps=0;
   const id=cur.id;
-  if(S.trans[id]){setSubs(parseRaw(S.trans[id]));$('srclabel').textContent='Manual'}
-  else if(S.cache[id]){setSubs(S.cache[id]);$('srclabel').textContent=S.src[id]||'Guardado'}
+  if(hasSrc(id))srcShow();
   else{render();$('srclabel').textContent='—'}
   $('raw').value=S.trans[id]||'';
   setMode('read');updFav();renderVidLv();setTimeout(()=>vidLevelEnsure(id),3000);

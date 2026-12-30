@@ -106,20 +106,31 @@ function fetchAuto(id){
 const STV={};
 function stMsg(id,o){STV[id]=o;if(cur&&cur.id===id&&!subs.length)$('subs').innerHTML=noSubsHtml()}
 const isSong=(t,ch)=>/\bofficial\b|lyrics?\b|music video|\bm\/?v\b|karaoke|\bcover\b|remix|\b(ft|feat)\b\.?|slowed|sped up|nightcore|\(audio\)/i.test(t||'')||/vevo$| - topic$/i.test(ch||'')||/^[^-–—|:?]{2,45}\s[-–—]\s[^-–—|:?]{2,50}$/.test(t||'')&&!/english|podcast|learn|lesson|episode|\bted\b|\bbbc\b|news|story|interview|grammar|vocabulary|how to|\bday\b/i.test((t||'')+' '+(ch||''));
-/* primero los de YouTube, luego la letra si es una canción y, si no hay nada, la IA los hace sin preguntar */
+/* YouTube y, si es canción, la letra. Si en 4 s no hay nada, la IA empieza sola mientras se sigue buscando: se queda lo primero que llegue. */
+const AUT=new Set(),AI_WAIT=4000,hasSrc=id=>!!(S.trans[id]||(S.cache[id]&&S.cache[id].length));
 async function autoYT(){
   if(!cur||cur.type!=='yt')return;
-  const id=cur.id,live=()=>cur&&cur.id===id&&!hasSource();
+  const id=cur.id,here=()=>!!cur&&cur.id===id,live=()=>here()&&!hasSrc(id);
+  /* lo guardado puede tardar un instante en cargar al abrir la app */
+  if(!IDB.loaded&&!IDB.failed)await Promise.race([idbReady,sleep(3000)]).catch(()=>{});
+  if(!here())return;
+  if(hasSrc(id)){if(!subs.length)srcShow();return}
+  if(AUT.has(id))return;AUT.add(id);
   stMsg(id,{w:'Buscando los subtítulos'});
   try{
-    const a=await Promise.race([fetchAuto(id),new Promise((_,rej)=>setTimeout(()=>rej(new Error('tiempo agotado')),12000))]);
-    if(!cur||cur.id!==id)return;
-    setSource(a,'los de YouTube');$('srcmsg').textContent='';return;
-  }catch(e){}
-  if(!live())return;
-  if(isSong(cur.title,cur.ch)){stMsg(id,{w:'Buscando la letra de la canción'});try{await waitDur(3500);if(!live())return;if(await lyricsSearch(true))return}catch(e){}if(!live())return}
-  if(!hasG()){stMsg(id,{w:'Preparando la IA'});try{await wPing()}catch(e){}if(!live())return}
-  aiTranscribeStudy();
+    const yt=Promise.race([fetchAuto(id),sleep(12000).then(()=>{throw new Error('tiempo agotado')})]).then(a=>{
+      if(hasSrc(id))return;
+      if(here()){setSource(a,'los de YouTube');$('srcmsg').textContent=''}
+      else{S.cache[id]=a.map(x=>x.w?{s:x.s,e:x.e,t:x.t,w:x.w}:{s:x.s,e:x.e,t:x.t});S.src[id]='los de YouTube';save()} /* ya se fue a otra pantalla: queda guardado igual */
+    }).catch(()=>{});
+    const ly=(async()=>{await Promise.race([yt,sleep(1200)]);if(!live()||!isSong(cur.title,cur.ch))return;
+      if(!TRB.has(id))stMsg(id,{w:'Buscando la letra de la canción'});await waitDur(3500);if(live())await lyricsSearch(true)})().catch(()=>{});
+    const all=Promise.all([yt,ly]);
+    await Promise.race([all,sleep(AI_WAIT)]);if(!live())return;
+    if(!hasG()){await wPing().catch(()=>{});if(!live())return}
+    if(!hasG()){await all;if(!live())return}
+    await aiTranscribeStudy(true);
+  }finally{AUT.delete(id)}
 }
 async function waitDur(ms){const t0=Date.now();while(!getDur()&&Date.now()-t0<ms)await new Promise(r=>setTimeout(r,250))}
 /* letras de canciones (LRCLIB → lyrics.ovh) */
@@ -133,7 +144,7 @@ const normWords=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300
 let LR=[];
 const lrcGet=async u=>{const r=await tfetch(u,10000);if(!r.ok)throw new Error('LRCLIB '+r.status);return r.json()};
 async function lyricsSearch(auto){
-  const q=$('lq').value.trim();if(!q)return false;
+  const q=$('lq').value.trim();if(!q||!cur)return false;const vid=cur.id,gone=()=>!cur||cur.id!==vid||(auto&&hasSrc(vid));
   $('lres').innerHTML='<p class="msg">Buscando letras...</p>';
   const urls=['https://lrclib.net/api/search?q='+encodeURIComponent(q)];
   const m=q.match(/^(.+?)\s+-\s+(.+)$/);
@@ -141,7 +152,7 @@ async function lyricsSearch(auto){
     urls.push('https://lrclib.net/api/search?artist_name='+encodeURIComponent(m[1])+'&track_name='+encodeURIComponent(m[2]));
     urls.push('https://lrclib.net/api/search?artist_name='+encodeURIComponent(m[2])+'&track_name='+encodeURIComponent(m[1]));
   }
-  const rs=await Promise.allSettled(urls.map(lrcGet));
+  const rs=await Promise.allSettled(urls.map(lrcGet));if(gone())return false;
   const seen=new Set(),all=[];
   rs.forEach(r=>{if(r.status==='fulfilled'&&Array.isArray(r.value))r.value.forEach(x=>{if(!seen.has(x.id)&&(x.syncedLyrics||x.plainLyrics)){seen.add(x.id);all.push(x)}})});
   const d=getDur(),vt=' '+normWords(q+' '+cleanTitle(cur&&cur.title)+' '+(cur&&cur.ch||'')).join(' ')+' ';
@@ -158,7 +169,7 @@ async function lyricsSearch(auto){
   if(m){
     try{
       const r=await tfetch('https://api.lyrics.ovh/v1/'+encodeURIComponent(m[1])+'/'+encodeURIComponent(m[2]),10000);
-      const j=await r.json();
+      const j=await r.json();if(gone())return false;
       if(j.lyrics){
         const ls=j.lyrics.split(/\n+/).map(t=>t.trim()).filter(t=>t&&!/^paroles de la chanson/i.test(t));
         setSource(ls.map(t=>({s:null,e:null,t,est:true})),'Letra sin tiempos (lyrics.ovh): '+m[1]+' – '+m[2]);

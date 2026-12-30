@@ -3,7 +3,7 @@ let chunks=[],pickSync=false;
 function setSubs(arr){
   try{libQueue(uniqWords((arr||[]).slice(0,200).map(x=>x.t).join(' ')).slice(0,300))}catch(e){}
   subs=arr.map(x=>({s0:x.s,e0:x.e,s:x.s,e:x.e,t:x.t,est:x.est,w:x.w,a:x.a}));
-  act=-1;applyOff();buildChunks();render();try{preUI()}catch(e){}
+  act=-1;paceSet();applyOff();buildChunks();render();try{preUI()}catch(e){}
 }
 function applyOff(){
   const o=(cur&&S.off[cur.id])||0,sc=(cur&&S.tscale[cur.id])||1;
@@ -28,6 +28,11 @@ function relayoutPlain(){
 }
 /* tiempo de cada palabra dentro de la línea (segundos desde el inicio de la línea, sin escala) */
 function sylN(w){w=w.toLowerCase().replace(/[^a-z]/g,'');if(!w)return 1;if(w.length<=3)return 1;w=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'');const m=w.match(/[aeiouy]{1,2}/g);return Math.max(1,m?m.length:1)}
+const wUnits=t=>t.split(/\s+/).map(tk=>.55+sylN(tk)*.45+(/[.!?]["')]?$/.test(tk)?1.1:/[,;:—-]["')]?$/.test(tk)?.6:0));
+/* ritmo de quien habla o canta en ESTE video: segundos por unidad, medido en sus propias líneas (las que no tienen pausa larga) */
+let PACE=0;
+function paceSet(){const r=[];subs.forEach((x,i)=>{if(x.s0==null||x.a||x.w)return;const n=subs[i+1],e=n&&n.s0!=null&&n.s0>x.s0?Math.min(x.e0||n.s0,n.s0):x.e0,d=e-x.s0,k=x.t.split(/\s+/).length;if(k>=3&&d>.4&&d<15)r.push(d/wUnits(x.t).reduce((a,v)=>a+v,0))});
+  r.sort((a,b)=>a-b);PACE=r.length>=4?Math.max(.15,Math.min(.8,r[Math.floor(r.length*.4)])):0}
 function wordTimes(x){
   const toks=x.t.split(/\s+/),n=toks.length;if(!n)return [];
   if(x.a&&x.a.length===n&&x.s0!=null)return x.a.map(v=>v-x.s0);
@@ -39,9 +44,9 @@ function wordTimes(x){
     return out;
   }
   const d=Math.max(.2,(x.e0!=null?x.e0-x.s0:x.e-x.s)||2);
-  const wt=toks.map(tk=>.55+sylN(tk)*.45+(/[.!?]["')]?$/.test(tk)?1.1:/[,;:—-]["')]?$/.test(tk)?.6:0));
+  const wt=wUnits(x.t);
   const tot=wt.reduce((a,v)=>a+v,0);
-  const span=Math.min(d,Math.max(d*.55,tot*.24+.25)); // no estirar una línea corta a toda la pausa
+  const span=PACE?Math.min(d*.97,Math.max(d*.5,tot*PACE)):Math.min(d,Math.max(d*.55,tot*.24+.25)); // no estirar una línea corta a toda la pausa
   let acc=0;return wt.map(v=>{const o=acc/tot*span;acc+=v;return o});
 }
 function render(){
@@ -81,10 +86,14 @@ function render(){
 }
 /* ciclo de sincronía (50 ms) */
 const AUTOSC={};
+/* YouTube da la hora a saltos (hasta ¼ de segundo): entre salto y salto se calcula */
+const CLK={v:-1,p:0};
+function nowS(){const t=now();if(!cur||cur.type!=='yt')return t;const p=performance.now();if(t!==CLK.v){CLK.v=t;CLK.p=p;return t}
+  let on=0,r=1;try{on=ytp.getPlayerState()===1;r=ytp.getPlaybackRate()||1}catch(e){}return on?t+Math.min(.3,(p-CLK.p)/1000)*r:t}
 setInterval(()=>{
   if(!cur||!subs.length)return;
   if(subs[0].s==null){relayoutPlain();return}
-  const t=now();
+  const t=nowS();
   if(!AUTOSC[cur.id]&&!S.tscale[cur.id]&&subs[0].s0!=null){const d=getDur();if(d){AUTOSC[cur.id]=1;const m=/\((\d+):(\d{2})\)\s*$/.exec(S.src[cur.id]||'');if(m){const L=+m[1]*60+ +m[2],r=d/L;if(L&&Math.abs(r-1)>0.06&&r>0.5&&r<2){S.tscale[cur.id]=Math.round(r*1000)/1000;save();applyOff();buildChunks();toast('⏱ Ajusté la letra a esta versión ('+(r<1?'más rápida':'más lenta')+')')}}}}
   if(mode!=='read'){practiceTick(t);return}
   let i=-1;

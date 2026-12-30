@@ -76,5 +76,5 @@ function importData(f){
   };
   r.readAsText(f);
 }
-function clearCache(){const keep={};Object.keys(S.cache).forEach(k=>{if(k.startsWith('file:'))keep[k]=S.cache[k]});S.cache=keep;S.trmap={};S.dict={};save();toast('Caché limpiada (se conservan las transcripciones de tus archivos)')}
+function clearCache(){const keep={},my=new Set([].concat(S.favs||[],S.vhist||[]).map(x=>x&&x.id));Object.values(S.valt||{}).forEach(b=>my.add(b.id));Object.keys(S.cache).forEach(k=>{if(k.startsWith('file:')||my.has(k))keep[k]=S.cache[k]});S.cache=keep;S.trmap={};S.dict={};save();toast('Caché limpiada (se conservan las letras de tus videos y archivos)')}
 
