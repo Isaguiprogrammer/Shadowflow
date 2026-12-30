@@ -2,10 +2,10 @@
 /* ===================== PHRASAL VERBS: tocar «look» o «up» abre «look up»; juntar palabras a mano; lista propia ===================== */
 /* Banco: content/phrasal_en.json (fuente tools/content_src/phrasal.txt). Lo que busca o añade el alumno queda en S.pvx y no se vuelve a buscar:
    S.pvx[clave]={i:ipa,s:[[nivel,s|j,es,en,ejemplo,traducción]],my:1 si lo añadió,w:1 si falta buscarlo,del,ts} */
-const PV={d:null,p:null,ix:null,st:null,pick:null,q:'',by:'part',lv:'all',add:false,run:false,msg:''};
+const PV={d:null,p:null,ix:null,st:null,pick:null,q:'',by:'part',lv:'all',add:false,run:false,msg:'',view:'ap'};
 const pvX=()=>S.pvx&&typeof S.pvx==='object'&&!Array.isArray(S.pvx)?S.pvx:(S.pvx={});
 SF_MERGE.push((m,cl,lo)=>{const a=(cl||{}).pvx||{},b=(lo||{}).pvx||{},o=Object.assign({},a);Object.keys(b).forEach(k=>{if(!o[k]||(b[k].ts||0)>=(o[k].ts||0))o[k]=b[k]});if(Object.keys(o).length)m.pvx=o});
-function pvLoad(){if(PV.d)return Promise.resolve(PV.d);return PV.p=PV.p||fetch('content/phrasal_en.json?'+LIBCV).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{PV.ix=null;return PV.d=new Map(j.l.map(x=>[x[0],{i:x[1],s:x[2]}]))}).catch(()=>{PV.p=null;return null})}
+function pvLoad(){if(PV.d)return Promise.resolve(PV.d);return PV.p=PV.p||fetch('content/phrasal_en.json?v4').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{PV.ix=null;return PV.d=new Map(j.l.map(x=>[x[0],{i:x[1],s:x[2],t:x[3]}]))}).catch(()=>{PV.p=null;return null})}
 const pvGet=k=>{const x=pvX()[k],b=PV.d&&PV.d.get(k);if(x&&!x.del&&x.s&&x.s.length)return b?Object.assign({},b,{my:x.my,s:x.s.concat(b.s.filter(s=>!x.s.some(y=>y[2]===s[2])))}):x;return b||(x&&!x.del?x:null)};
 /* ---- de «gave», «giving», «gives» a «give» ---- */
 const PV_IR={};('be:am is are was were been|become:became|bend:bent|bear:bore borne|blow:blew blown|break:broke broken|bring:brought|build:built|burn:burnt|buy:bought|catch:caught|choose:chose chosen|come:came|cut:cut|deal:dealt|do:does did done|draw:drew drawn|drive:drove driven|dwell:dwelt|eat:ate eaten|fall:fell fallen|feel:felt|fight:fought|find:found|fly:flew flown|get:got gotten|give:gave given|go:goes went gone|grow:grew grown|hang:hung|have:has had|hear:heard|hit:hit|hold:held|keep:kept|know:knew known|lay:laid|leave:left|let:let|lie:lay lain lying|die:dying|light:lit|live:living|lose:lost|make:made|meet:met|pay:paid|put:put|read:read|ride:rode ridden|ring:rang rung|run:ran|say:said|see:saw seen|sell:sold|send:sent|set:set|shake:shook shaken|show:shown|shut:shut|sink:sank sunk|sit:sat|sleep:slept|speak:spoke spoken|spell:spelt|spend:spent|split:split|stand:stood|steal:stole stolen|stick:stuck|swim:swam swum|take:took taken|teach:taught|tear:tore torn|tell:told|think:thought|throw:threw thrown|wake:woke woken|wear:wore worn|win:won|wind:wound|write:wrote written').split('|').forEach(l=>{const [b,f]=l.split(':');f.split(' ').forEach(x=>(PV_IR[x]=PV_IR[x]||[]).push(b))});
@@ -65,9 +65,21 @@ openWord=async function(k,ctx,time,src){
   PV.st={k:w,at:a,T,hits,near,ctx,time:time||0,src:src||''};
   return hits.length?pvOpen(hits[0].p):PV.ow.apply(this,arguments)};
 /* ---- ficha del phrasal ---- */
-const pvMark=(ex,k)=>{const T=pvTok(ex),h=pvFind(T).find(h=>h.p===k);if(!h)return esc(ex);let o='',e=0;h.ix.forEach(i=>{const t=T[i];o+=esc(ex.slice(e,t.s))+'<b>'+esc(t.t)+'</b>';e=t.s+t.t.length});return o+esc(ex.slice(e))};
-const pvSep=(k,x)=>{const w=k.split(' ');if(w.length!==2)return '';return x[1]==='s'?'Se puede separar: '+k+' something · '+w[0]+' it '+w[1]:x[1]==='j'?'Siempre van juntos.':''};
+/* dónde está un phrasal concreto en una frase, aunque sea de los que no saltan solos */
+function pvAt(T,k,strict){const r=k.split(' ').slice(1),v=k.split(' ')[0],is=w=>pvBase(w).includes(v)||v==='be'&&/'(m|s|re)$/.test(w);for(let i=0;i<T.length;i++)if(is(T[i].w)&&r.every((x,n)=>T[i+1+n]&&T[i+1+n].w===x&&!T[i+1+n].b))return [i].concat(r.map((_,n)=>i+1+n));
+  const old=PV.ix;PV.ix=new Map([[v,[{p:k,r,sep:true}]]]);let h;try{h=pvFind(T)[0]}finally{PV.ix=old}if(h||strict)return h?h.ix:null;
+  /* «Is your mother in?»: el phrasal está seguro en la frase, así que basta con que la partícula venga después */
+  for(let i=0;i<T.length;i++)if(is(T[i].w))for(let j=i+2;j<T.length&&j<i+6;j++)if(r.every((x,n)=>T[j+n]&&T[j+n].w===x))return [i].concat(r.map((_,n)=>j+n));return null}
+const pvMark=(ex,k)=>{const T=pvTok(ex),h=pvAt(T,k);if(!h)return esc(ex);let o='',e=0;h.forEach(i=>{const t=T[i];o+=esc(ex.slice(e,t.s))+'<b>'+esc(t.t)+'</b>';e=t.s+t.t.length});return o+esc(ex.slice(e))};
+const pvSep=(k,x)=>{const w=k.split(' ');if(w.length!==2)return '';return x[1]==='s'?'Se puede separar. Con «it» o «them», siempre en medio: '+w[0]+' it '+w[1]+' (no «'+k+' it»).':x[1]==='j'?'Siempre van juntos.':''};
 function pvBody(k,x){return x.s.map((s,n)=>'<div class="pv-s">'+(x.s.length>1?'<span class="pv-n">'+(n+1)+'</span>':'')+'<div class="es">'+esc(s[2])+'</div>'+(s[3]?'<p class="pv-en" lang="en">'+esc(s[3])+'</p>':'')+(s[4]?'<div class="pv-x"><button class="pv-sy" aria-label="Escuchar el ejemplo" onclick="say(this.dataset.t)" data-t="'+esc(s[4])+'">🔊</button><div><span lang="en">'+pvMark(s[4],k)+'</span>'+(s[5]?'<small>'+esc(s[5])+'</small>':'')+'</div></div>':'')+(pvSep(k,s)?'<p class="msg">'+esc(pvSep(k,s))+'</p>':'')+'</div>').join('')}
+/* truco, segundo ejemplo, formas y familia */
+function pvForms(v){if(v==='be')return ['is','being','was'];const c=/^[^aeiou]*[aeiou][^aeiouwxy]$/.test(v)?v+v.slice(-1):v,y=/[^aeiou]y$/.test(v),e=/[^eoy]e$/.test(v),ir=!/^(burn|spell|live|die)$/.test(v)&&Object.keys(PV_IR).find(f=>PV_IR[f].includes(v)&&!/ing$|^(does|goes)$/.test(f));
+  return [y?v.slice(0,-1)+'ies':/(s|x|z|ch|sh|o)$/.test(v)?v+'es':v+'s',/ie$/.test(v)?v.slice(0,-2)+'ying':e?v.slice(0,-1)+'ing':c+'ing',ir||(y?v.slice(0,-1)+'ied':/e$/.test(v)?v+'d':c+'ed')]}
+const pvTk=t=>t?'<div class="pv-tk"><b>Para recordarlo</b><p>'+esc(t[0])+'</p></div>':'',pvEj=(k,en,es)=>'<div class="pv-x"><button class="pv-sy" aria-label="Escuchar el ejemplo" onclick="say(this.dataset.t)" data-t="'+esc(en)+'">🔊</button><div><span lang="en">'+pvMark(en,k)+'</span>'+(es?'<small>'+esc(es)+'</small>':'')+'</div></div>';
+function pvMore(k,x){const w=k.split(' '),v=w[0],r=w.slice(1).join(' '),F=/^[a-z]+$/.test(v)&&r?pvForms(v):null,fam=PV.d?[...PV.d.keys()].filter(z=>z!==k&&z.split(' ')[0]===v&&!PV_LIT.has(z)).slice(0,6):[];
+  return pvTk(x.t)+(x.t?pvEj(k,x.t[1],x.t[2]):'')+(F?'<dl class="pv-fm"><div><dt>Ella…</dt><dd lang="en">'+F[0]+' '+esc(r)+'</dd></div><div><dt>-ing</dt><dd lang="en">'+F[1]+' '+esc(r)+'</dd></div><div><dt>Pasado</dt><dd lang="en">'+F[2]+' '+esc(r)+'</dd></div></dl>':'')+
+    (fam.length?'<p class="pv-fa">No lo confundas con</p><div class="pv-fb">'+fam.map(z=>'<button onclick="PV.pick=null;PV.st=null;pvOpen(\''+esc(z.replace(/'/g,"\\'"))+'\')"><b>'+esc(z)+'</b> '+esc(pvGet(z).s[0][2].split(/[;(,]/)[0].trim())+'</button>').join('')+'</div>':'')}
 async function pvOpen(k){pauseP();const s=PV.st||(PV.st={k,at:0,T:[],hits:[],near:[],ctx:'',time:0,src:'vocab'});
   PW={k,ctx:s.ctx,time:s.time,src:s.src,es:'',def:'',ex:'',ipa:''};const pc=$('popc'),mine=PW;$('pop').classList.remove('hide');
   let x=pvGet(k);
@@ -75,7 +87,7 @@ async function pvOpen(k){pauseP();const s=PV.st||(PV.st={k,at:0,T:[],hits:[],nea
     try{x=await pvInfo(k)}catch(e){x=null}if(PW!==mine||$('pop').classList.contains('hide'))return;
     if(!x){pc.innerHTML=pvTabs(k)+'<h2>'+esc(k)+'</h2><p class="msg">No pude buscarlo ahora. Revisa tu conexión.</p><div class="row"><button class="on" onclick="pvOpen(PW.k)">Intentar otra vez</button><button onclick="closePop()">Cerrar</button></div>';return}}
   const f=x.s[0],bank=PV.d&&PV.d.has(k),my=(pvX()[k]||{}).my;Object.assign(PW,{es:x.s.map(y=>y[2]).slice(0,2).join('; '),def:f[3],ex:f[4],ipa:x.i||'',lv:f[0]});
-  pc.innerHTML=pvTabs(k)+'<div class="pwh"><h2>'+esc(k)+' <button id="pw-say" aria-label="Escuchar" onclick="say(PW.k)">🔊</button></h2>'+(f[0]?lvTag(f[0]):'')+'</div>'+(x.i?'<div class="pi">/'+esc(x.i)+'/</div>':'')+pvBody(k,x)+
+  pc.innerHTML=pvTabs(k)+'<div class="pwh"><h2>'+esc(k)+' <button id="pw-say" aria-label="Escuchar" onclick="say(PW.k)">🔊</button></h2>'+(f[0]?lvTag(f[0]):'')+'</div>'+(x.i?'<div class="pi">/'+esc(x.i)+'/</div>':'')+pvBody(k,x)+pvMore(k,x)+
     '<div class="row" style="margin-top:12px"><button class="on" id="pw-save" onclick="pvSave()">'+(S.vocab[k]?'★ Guardado para repasar':'⭐ Guardar para repasar')+'</button>'+(bank?'':my?'<button onclick="pvDel()">Quitar de mi lista</button>':'<button onclick="pvMine()">Añadir a Phrasal verbs</button>')+'<button onclick="closePop()">Cerrar</button></div>'}
 function pvSave(){if(!PW)return;if(S.vocab[PW.k]){toast('Ya está en tus palabras');return}const lv=PW.lv;addWordFromPop();if(lv&&S.vocab[PW.k]){S.vocab[PW.k].lv=lv;save()}$('pw-save').textContent='★ Guardado para repasar';pvList()}
 function pvMine(){const x=pvX()[PW.k];if(!x)return;x.my=1;x.ts=Date.now();PV.ix=null;save();toast('Añadido a tus phrasal verbs');pvOpen(PW.k);pvList()}
@@ -100,7 +112,8 @@ const PV_ID={up:'subir, terminar del todo, aparecer',down:'bajar, reducir, parar
 const PV_LV=['all','A1','A2','B1','B2','C1','C2'];
 function pvAll(){const X=pvX(),o=[];if(PV.d)PV.d.forEach((v,k)=>o.push({k,x:pvGet(k),my:!!(X[k]&&X[k].my&&!X[k].del)}));Object.keys(X).forEach(k=>{if(X[k].my&&!X[k].del&&!(PV.d&&PV.d.has(k)))o.push({k,x:X[k],my:true})});return o.sort((a,b)=>a.k.localeCompare(b.k))}
 function pvDraw(){const el=$('vbody');if(!PV.d){el.innerHTML=skl(5);pvLoad().then(d=>{if(vtab!=='pv')return;if(d)pvDraw();else el.innerHTML='<p class="msg">No se pudieron cargar. Revisa tu conexión.</p><div class="row"><button class="on" onclick="pvDraw()">Intentar otra vez</button></div>'});return}
-  el.innerHTML='<div class="pvw"><p class="msg">Un phrasal verb son dos o tres palabras que juntas significan otra cosa. En cualquier texto o video, toca una de ellas y se abre completo.</p>'+
+  if(vxDraw(el))return;
+  el.innerHTML='<div class="pvw">'+vxSeg()+'<p class="msg">Un phrasal verb son dos o tres palabras que juntas significan otra cosa. En cualquier texto o video, toca una de ellas y se abre completo.</p>'+
     '<div class="pv-top"><input id="pv-q" type="search" placeholder="Busca en inglés o en español" aria-label="Buscar phrasal verb" value="'+esc(PV.q)+'"><button id="pv-ad" class="'+(PV.add?'':'on')+'" aria-expanded="'+PV.add+'" onclick="PV.add=!PV.add;PV.msg=\'\';pvDraw();if(PV.add)$(\'pv-tx\').focus()">'+(PV.add?'Cerrar':'＋ Añadir los míos')+'</button></div>'+
     (PV.add?'<div class="pv-add"><label for="pv-tx"><b>Escribe o pega tu lista</b></label><p class="msg">Uno por línea. Si ya tienes el significado, ponlo así: look up = buscar. La app busca lo demás y lo guarda.</p><textarea id="pv-tx" rows="6" placeholder="look up&#10;run out of = quedarse sin"></textarea><div class="row"><button class="on" id="pv-sv" onclick="pvAdd()">Buscar y guardar</button></div></div>':'')+
     '<p class="msg" id="pv-m" role="status">'+esc(PV.msg)+'</p>'+
@@ -123,7 +136,7 @@ async function pvAdd(){const {L,bad}=pvParse($('pv-tx').value);if(!L.length){PV.
     if(b){had++;X[k]={my:1,ts:Date.now(),i:b.i,s:es&&!b.s.some(s=>s[2].toLowerCase()===es.toLowerCase())?[[b.s[0][0],b.s[0][1],es,'','','']]:o&&o.s||[]}}
     else if(o&&o.s&&o.s.length){o.my=1;o.ts=Date.now();if(es)o.s[0][2]=es}
     else X[k]={my:1,w:1,es,ts:Date.now(),i:'',s:es?[['','',es,'','','']]:[]}});
-  PV.ix=null;save();PV.add=false;PV.by='my';PV.q='';PV.lv='all';PV.msg=L.length+(L.length===1?' guardado.':' guardados.')+(had?' '+had+' ya venían explicados.':'')+(bad.length?' No entendí: '+bad.slice(0,3).join(', ')+'.':'');pvDraw()}
+  PV.ix=null;save();PV.view='li';PV.add=false;PV.by='my';PV.q='';PV.lv='all';PV.msg=L.length+(L.length===1?' guardado.':' guardados.')+(had?' '+had+' ya venían explicados.':'')+(bad.length?' No entendí: '+bad.slice(0,3).join(', ')+'.':'');pvDraw()}
 /* busca lo pendiente, de uno en uno; si se corta, sigue la próxima vez que abras la pantalla */
 async function pvResume(){if(PV.run)return;const T=()=>Object.keys(pvX()).filter(k=>pvX()[k].w&&!pvX()[k].del);let L=T();if(!L.length)return;PV.run=true;let ok=0,no=0;const say1=t=>{PV.msg=t;const e=$('pv-m');if(e)e.textContent=t};
   try{for(const k of L){if(no>=2)break;say1('Buscando «'+k+'» · '+(ok+1)+' de '+L.length);try{await pvInfo(k,pvX()[k].es);ok++;no=0;pvList()}catch(e){no++}}}finally{PV.run=false}

@@ -1,0 +1,648 @@
+wake up|UP = pasar a estar activo: abres los ojos y «subes» al día.|The baby woke up at three.|El bebé se despertó a las tres.
+get up|UP = arriba: tu cuerpo sube de la cama. Wake up es abrir los ojos; get up, levantarte.|I got up late and missed the bus.|Me levanté tarde y perdí el bus.
+sit down|DOWN = abajo: bajas el cuerpo a la silla.|We sat down near the window.|Nos sentamos cerca de la ventana.
+stand up|UP = arriba: te pones de pie.|My legs hurt when I stand up.|Me duelen las piernas cuando me pongo de pie.
+turn on|Imagina girar una perilla hasta ON.|She turned on the radio.|Ella encendió la radio.
+turn off|Giras la perilla hasta OFF.|Did you turn off the oven?|¿Apagaste el horno?
+put on|Pones la ropa «sobre» (ON) tu cuerpo.|He put on his glasses to read.|Se puso los lentes para leer.
+take off|OFF = separarse: la ropa se separa de ti y el avión, del suelo.|Take off your hat inside.|Quítate el sombrero adentro.
+come in|IN = adentro, y COME = hacia donde estoy yo.|She came in and closed the door.|Ella entró y cerró la puerta.
+come back|BACK = de vuelta, hacia aquí.|My brother came back from Spain.|Mi hermano volvió de España.
+go back|BACK = de vuelta, pero hacia allá, lejos de aquí.|I want to go back to that beach.|Quiero volver a esa playa.
+go out|OUT = fuera de casa.|Are you going out tonight?|¿Vas a salir esta noche?
+look at|AT es un punto: tu mirada apunta ahí.|Why are you looking at me?|¿Por qué me miras?
+look for|FOR = en busca de: miras para encontrar algo.|She's looking for a new job.|Ella busca un trabajo nuevo.
+listen to|TO = hacia: tu oído va hacia el sonido. Nunca olvides el TO.|Listen to me, please.|Escúchame, por favor.
+wait for|FOR marca lo que esperas. En español no hace falta; en inglés, sí.|Wait for me at the door.|Espérame en la puerta.
+come from|FROM = desde: el lugar desde donde vienes.|Where do you come from?|¿De dónde eres?
+go to|TO = hacia tu destino.|They went to the beach on Sunday.|Fueron a la playa el domingo.
+go away|AWAY = lejos: se aleja hasta desaparecer.|Go away! I'm busy.|¡Vete! Estoy ocupado.
+grow up|UP = hacia arriba: un niño crece hacia arriba.|What do you want to be when you grow up?|¿Qué quieres ser cuando seas grande?
+lie down|DOWN = abajo: bajas hasta quedar echado.|He lay down on the sofa.|Se echó en el sofá.
+get on|Subes a algo donde puedes ir de pie, «sobre» el piso: bus, tren, avión.|She got on the bus at the corner.|Subió al bus en la esquina.
+get off|OFF = separarse: dejas el bus o el tren.|I got off the train at Central Station.|Me bajé del tren en la Estación Central.
+get in|IN = dentro: en un auto te metes y te sientas.|He got in the taxi and closed the door.|Subió al taxi y cerró la puerta.
+get out|OUT = fuera: sales de un lugar cerrado.|Get out of my room!|¡Sal de mi cuarto!
+get back|BACK = de vuelta al punto de partida.|We got back home at midnight.|Volvimos a casa a medianoche.
+look after|Miras detrás (AFTER) de un niño para que no le pase nada.|My aunt looks after three children.|Mi tía cuida a tres niños.
+look up|Levantas la vista hacia el estante para sacar el diccionario.|Look up the address on your phone.|Busca la dirección en tu celular.
+look around|AROUND = alrededor: miras en círculo.|She looked around but saw nobody.|Miró alrededor, pero no vio a nadie.
+look out|Miras hacia fuera porque viene un peligro.|Look out! The floor is wet.|¡Cuidado! El piso está mojado.
+pick up|UP = lo levantas del suelo; también «levantas» a alguien con tu auto.|Pick up your clothes from the floor.|Recoge tu ropa del piso.
+put away|AWAY = lejos de la vista: cada cosa a su cajón.|He put away the dishes.|Guardó los platos.
+put down|DOWN = abajo: lo dejas sobre la mesa.|Put down that knife!|¡Suelta ese cuchillo!
+throw away|THROW = lanzar y AWAY = lejos: directo a la basura.|I threw away the old bread.|Tiré el pan viejo.
+try on|Pruebas la ropa puesta ON, encima de ti.|She tried on five dresses.|Se probó cinco vestidos.
+fill in|Metes información DENTRO de los espacios vacíos.|Fill in your name and address.|Rellena con tu nombre y dirección.
+find out|OUT = sale a la luz lo que no sabías.|I found out that he was lying.|Me enteré de que mentía.
+give back|GIVE = dar y BACK = de vuelta.|Give me back my pen!|¡Devuélveme mi lapicero!
+take back|Llevas algo de vuelta a donde salió.|If it doesn't fit, take it back.|Si no te queda, devuélvelo.
+write down|DOWN = lo bajas de la cabeza al papel.|I wrote down her phone number.|Anoté su número de teléfono.
+turn up|Giras la perilla y el volumen SUBE.|Turn up the heating, it's cold.|Sube la calefacción, hace frío.
+turn down|Giras la perilla y el volumen BAJA. A una oferta le bajas el pulgar.|She turned down the radio to talk.|Bajó la radio para hablar.
+turn around|Giras alrededor de ti mismo.|He turned around and saw his sister.|Se dio la vuelta y vio a su hermana.
+switch on|Mueves el interruptor (switch) a ON.|He switched on the lamp.|Encendió la lámpara.
+switch off|Mueves el interruptor a OFF.|Switch off the TV, please.|Apaga la tele, por favor.
+hurry up|UP da energía: ¡arriba, rápido!|If you hurry up, we can get a seat.|Si te apuras, conseguimos asiento.
+come on|Como decir «¡venga, sigue!».|Come on, let's dance!|¡Vamos, a bailar!
+go on|ON = seguir: la acción no se detiene.|The meeting went on for three hours.|La reunión siguió tres horas.
+go up|UP = arriba: el número sube.|The rent went up in January.|El alquiler subió en enero.
+go down|DOWN = abajo: el número baja.|The price of eggs went down.|Bajó el precio de los huevos.
+check in|IN = entras al hotel y te registras.|You can check in online.|Puedes registrarte por internet.
+check out|OUT = sales del hotel y entregas la llave.|We checked out and took a taxi.|Dejamos el hotel y tomamos un taxi.
+eat out|OUT = comes fuera de casa.|I don't want to cook. Let's eat out.|No quiero cocinar. Comamos fuera.
+move in|IN = metes tus cosas en la casa nueva.|Our new neighbours moved in yesterday.|Nuestros nuevos vecinos se mudaron ayer.
+move out|OUT = sacas tus cosas de la casa.|She wants to move out of her parents' house.|Quiere irse de la casa de sus padres.
+stay up|UP = sigues levantado, sin echarte.|Don't stay up too late.|No te quedes despierto hasta muy tarde.
+clean up|UP = del todo: queda limpio por completo.|We cleaned up after the party.|Limpiamos después de la fiesta.
+call back|BACK = de vuelta: la llamada regresa a quien llamó.|She never called me back.|Nunca me devolvió la llamada.
+fall down|DOWN = abajo: terminas en el suelo.|A tree fell down in the storm.|Un árbol se cayó en la tormenta.
+look like|LIKE = como: se ve como otra cosa.|It looks like rain.|Parece que va a llover.
+take out|OUT = fuera: lo sacas de donde estaba.|Take out the rubbish, please.|Saca la basura, por favor.
+think of|Lo que tienes en la mente: piensas EN algo.|I thought of you yesterday.|Ayer pensé en ti.
+tidy up|TIDY = ordenado, UP = del todo.|I tidied up before my friends arrived.|Ordené antes de que llegaran mis amigos.
+wash up|UP = hasta terminar toda la pila de platos.|Who's going to wash up tonight?|¿Quién va a lavar los platos esta noche?
+ask about|ABOUT = acerca de: preguntas sobre un tema.|They asked about my family.|Preguntaron por mi familia.
+ask for|FOR = lo que quieres recibir. Ask sin FOR es solo preguntar.|I asked for the bill.|Pedí la cuenta.
+be about|ABOUT = acerca de: de qué va la historia.|What is the book about?|¿De qué trata el libro?
+be away|AWAY = lejos de casa.|The boss is away this week.|El jefe está fuera esta semana.
+be back|BACK = ya de vuelta.|I'll be back in five minutes.|Vuelvo en cinco minutos.
+be in|IN = dentro de casa.|Is your mother in?|¿Está tu mamá en casa?
+be on|ON = encendido.|The TV was on, but nobody was watching.|La tele estaba encendida, pero nadie la veía.
+be out|OUT = fuera.|She's out at the moment.|Ella no está en este momento.
+be over|OVER = ya pasó por encima: se acabó.|The holidays are over.|Se acabaron las vacaciones.
+be up|UP = de pie, ya levantado.|Is Tom up yet?|¿Ya se levantó Tom?
+buy for|FOR = para quién es, o a cambio de cuánto.|She bought a present for her dad.|Compró un regalo para su papá.
+eat up|UP = del todo: el plato queda vacío.|He ate up all the cake.|Se comió toda la torta.
+fall in love|Es como caer en un pozo sin querer: el amor.|I fell in love with the city.|Me enamoré de la ciudad.
+fall over|OVER = te vuelcas de lado, como un vaso.|He ran too fast and fell over.|Corrió muy rápido y se cayó.
+get to|TO = hasta el destino.|What time do you get to work?|¿A qué hora llegas al trabajo?
+go in|IN = hacia dentro.|The door was open, so I went in.|La puerta estaba abierta, así que entré.
+walk around|AROUND = por varios sitios, sin ruta fija.|I like walking around the market.|Me gusta pasear por el mercado.
+walk down|DOWN = bajando, o a lo largo de una calle.|They walked down the hill.|Bajaron la colina a pie.
+give up|Levantas (UP) las manos: te rindes.|She gave up smoking last year.|Dejó de fumar el año pasado.
+set up|Pones en pie (UP) algo que no existía.|He set up a small café.|Montó un pequeño café.
+set off|OFF = te separas de casa: empieza el viaje.|They set off for Cusco yesterday.|Salieron hacia Cusco ayer.
+break down|Se rompe (BREAK) y se viene abajo (DOWN).|The bus broke down and we had to walk.|El bus se averió y tuvimos que caminar.
+break up|La pareja se rompe del todo (UP).|I heard that Ana and Luis broke up.|Oí que Ana y Luis terminaron.
+break into|Rompen algo para entrar (INTO).|Thieves broke into the shop last night.|Anoche entraron a robar en la tienda.
+bring up|Traes a un niño hacia arriba: lo haces crecer.|They brought up four children.|Criaron a cuatro hijos.
+bring back|Lo traes de vuelta: un objeto o un recuerdo.|Bring back my umbrella tomorrow.|Devuélveme el paraguas mañana.
+call off|OFF = apagado: se apaga el evento.|The match was called off because of the rain.|Cancelaron el partido por la lluvia.
+calm down|DOWN = bajan los nervios.|Take a deep breath and calm down.|Respira hondo y cálmate.
+carry on|ON = seguir: cargas con ello hacia adelante.|She was tired, but she carried on.|Estaba cansada, pero continuó.
+carry out|Llevas la idea hacia fuera, a la realidad.|The team carried out the plan.|El equipo llevó a cabo el plan.
+catch up|Subes hasta quedar al nivel de los demás.|Go ahead, I'll catch up with you.|Adelántate, ya te alcanzo.
+cheer up|UP = sube el ánimo.|Her friends tried to cheer her up.|Sus amigos intentaron animarla.
+come across|Se te cruza (ACROSS) en el camino sin buscarlo.|She came across a great restaurant.|Encontró por casualidad un gran restaurante.
+come over|OVER = cruzas de tu casa a la mía.|Come over and see my new flat.|Ven a ver mi nuevo departamento.
+come up|UP = sale a la superficie de repente.|A problem came up at work.|Surgió un problema en el trabajo.
+come up with|La idea sube a tu cabeza y vienes CON ella.|Who came up with that name?|¿A quién se le ocurrió ese nombre?
+come out|OUT = sale al público.|Her new book came out last week.|Su nuevo libro salió la semana pasada.
+cut down on|Cortas para que la cantidad BAJE.|You should cut down on coffee.|Deberías reducir el café.
+cut off|Cortas y se separa (OFF).|The village was cut off by the snow.|El pueblo quedó aislado por la nieve.
+deal with|Tienes un «trato» CON el problema: te toca resolverlo.|She deals with angry customers.|Ella trata con clientes molestos.
+do up|UP = subes el cierre hasta arriba.|He can't do up his shirt.|No puede abrocharse la camisa.
+dress up|UP = subes de nivel tu ropa.|The children dressed up as pirates.|Los niños se disfrazaron de piratas.
+drop off|DROP = soltar: lo sueltas y se separa del auto.|She dropped off the kids and went to work.|Dejó a los niños y se fue a trabajar.
+drop by|BY = de paso: caes por ahí un momento.|My cousin dropped by yesterday.|Mi primo pasó a visitar ayer.
+end up|Donde acabas al final, sin haberlo planeado.|He ended up in hospital.|Terminó en el hospital.
+fall out|OUT = se caen fuera de la amistad.|I don't want to fall out with you.|No quiero pelearme contigo.
+figure out|Sacas (OUT) la respuesta después de pensar.|She figured out how to open it.|Descubrió cómo abrirlo.
+fill up|UP = hasta arriba: lleno del todo.|He filled up my glass.|Me llenó el vaso.
+get along|ALONG = caminan lado a lado sin pelear.|Do you get along with your boss?|¿Te llevas bien con tu jefe?
+get away|AWAY = lejos: logras alejarte.|We need to get away this weekend.|Necesitamos escaparnos este fin de semana.
+get into|INTO = te metes dentro de un tema y te gusta.|My son is getting into chess.|Mi hijo se está aficionando al ajedrez.
+get over|Pasas por ENCIMA del problema y lo dejas atrás.|He never got over the divorce.|Nunca superó el divorcio.
+get rid of|RID = libre: quedas libre de algo.|I need to get rid of these boxes.|Necesito deshacerme de estas cajas.
+get together|TOGETHER = juntos.|Let's get together for lunch.|Reunámonos para almorzar.
+give away|Lo das y se va lejos (AWAY), gratis.|They're giving away free tickets.|Están regalando entradas.
+go ahead|AHEAD = adelante: tienes vía libre.|Can I sit here? Sure, go ahead.|¿Puedo sentarme aquí? Claro, adelante.
+go off|OFF = se dispara: alarma, bomba o cohete.|The bomb went off at noon.|La bomba estalló al mediodía.
+go over|Pasas la vista por ENCIMA para revisar.|She went over her notes before the exam.|Repasó sus apuntes antes del examen.
+go through|THROUGH = cruzas un túnel difícil de lado a lado.|They went through a lot last year.|Pasaron por mucho el año pasado.
+go with|WITH = van bien una cosa CON la otra.|Red wine goes with meat.|El vino tinto combina con la carne.
+go for|FOR = vas a por ello: lo eliges.|She went for the blue one.|Eligió el azul.
+hand in|De tu mano a DENTRO de la pila del profesor.|He handed in the report late.|Entregó el informe tarde.
+hand out|De tu mano hacia FUERA, para todos.|She handed out sweets to the kids.|Repartió dulces a los niños.
+hang on|Te quedas colgado del teléfono, esperando.|Hang on! I forgot my keys.|¡Espera! Olvidé mis llaves.
+hang out|Estar fuera sin hacer nada especial con amigos.|We hung out at the park.|Pasamos el rato en el parque.
+hang up|Antes el teléfono se colgaba arriba, en la pared.|Don't hang up! Listen to me.|¡No cuelgues! Escúchame.
+hold on|Te agarras (HOLD) y sigues ahí (ON).|Hold on tight, it goes fast.|Agárrate fuerte, va rápido.
+join in|IN = te metes en el grupo.|Can I join in the game?|¿Puedo participar en el juego?
+keep on|KEEP = mantener y ON = seguir.|It kept on raining all night.|Siguió lloviendo toda la noche.
+keep up with|Te mantienes arriba, al nivel de alguien.|It's hard to keep up with the news.|Es difícil seguir el ritmo de las noticias.
+keep away|AWAY = a distancia.|Keep the medicine away from children.|Mantén la medicina lejos de los niños.
+leave behind|BEHIND = detrás: se queda atrás.|We left the dog behind.|Dejamos atrás al perro.
+leave out|OUT = lo dejas fuera de la lista.|They left me out of the team.|Me excluyeron del equipo.
+let down|Es como soltar la cuerda de alguien: cae.|He let his friends down.|Defraudó a sus amigos.
+let in|LET = dejar, IN = entrar.|They didn't let us in without a ticket.|No nos dejaron entrar sin entrada.
+log in|IN = entras a tu cuenta.|Log in with your email.|Inicia sesión con tu correo.
+log out|OUT = sales de tu cuenta.|I logged out by mistake.|Cerré sesión por error.
+look back|BACK = atrás: miras hacia el pasado.|She looked back on her childhood with a smile.|Recordó su infancia con una sonrisa.
+look forward to|Miras hacia adelante con ganas. Después va -ING: to seeing you.|We look forward to seeing you.|Tenemos ganas de verte.
+look through|THROUGH = pasas las hojas de principio a fin.|He looked through the magazine quickly.|Hojeó la revista rápido.
+make up|Construyes algo de la nada: una historia… o la paz.|She made up a story for the kids.|Inventó un cuento para los niños.
+mix up|MIX = mezclar: en tu cabeza quedan revueltos.|The nurse mixed up the papers.|La enfermera confundió los papeles.
+move on|ON = seguir: avanzas y dejas lo anterior.|It's over. You need to move on.|Se acabó. Tienes que seguir adelante.
+pay back|El dinero vuelve (BACK) a su dueño.|He never paid me back.|Nunca me devolvió el dinero.
+plug in|Metes el enchufe (PLUG) DENTRO de la pared.|Plug in the computer first.|Primero enchufa la computadora.
+point out|Apuntas con el dedo para que salga a la vista.|She pointed out that it was late.|Señaló que era tarde.
+put back|Lo pones de vuelta en su lugar.|Put the book back on the shelf.|Vuelve a poner el libro en el estante.
+put off|Lo pones lejos (OFF) en el calendario.|They put off the meeting until Friday.|Pospusieron la reunión hasta el viernes.
+put out|OUT = se apaga la llama.|He put out his cigarette.|Apagó su cigarro.
+put together|TOGETHER = pones las piezas juntas.|She put together a bike by herself.|Armó una bicicleta ella sola.
+put up|UP = lo pones arriba, en la pared.|We put up the tent before dark.|Levantamos la carpa antes de que oscureciera.
+run away|Corres (RUN) lejos (AWAY).|The boy ran away when he saw the police.|El niño huyó cuando vio a la policía.
+run into|Vas corriendo y chocas con alguien conocido.|Guess who I ran into today!|¡Adivina con quién me encontré hoy!
+run out of|Lo que tenías «salió corriendo»: ya no queda.|They ran out of time.|Se quedaron sin tiempo.
+run over|El auto pasa por ENCIMA.|He nearly ran over a dog.|Casi atropella a un perro.
+save up|UP = la montaña de monedas sube.|She saved up to buy a car.|Ahorró para comprar un auto.
+sell out|OUT = no queda ninguno: todo salió vendido.|The shop sold out of bread.|En la tienda se agotó el pan.
+send back|BACK = de vuelta por correo.|If you don't like it, send it back.|Si no te gusta, devuélvelo.
+show off|Muestras (SHOW) para lucirte.|Stop showing off!|¡Deja de presumir!
+show up|Apareces como quien sube al escenario.|He showed up an hour late.|Apareció una hora tarde.
+show around|Muestras el lugar dando vueltas por él.|Ana showed us around the school.|Ana nos mostró el colegio.
+shut up|Cierras (SHUT) la boca del todo. Es grosero.|Shut up and listen!|¡Cállate y escucha!
+sign up|Firmas (SIGN) para entrar en la lista.|Did you sign up for the course?|¿Te inscribiste en el curso?
+slow down|DOWN = la velocidad baja.|The car slowed down at the corner.|El auto bajó la velocidad en la esquina.
+sort out|Separas lo revuelto y sacas (OUT) la solución.|Don't worry, I'll sort it out.|No te preocupes, yo lo resuelvo.
+speak up|UP = subes la voz.|Speak up! I can't hear you.|¡Habla más fuerte! No te oigo.
+split up|SPLIT = partir en dos.|Her parents split up when she was ten.|Sus padres se separaron cuando tenía diez años.
+stand for|Las letras están de pie EN LUGAR de las palabras.|The letters UN stand for United Nations.|Las letras UN significan Naciones Unidas.
+stay in|IN = te quedas dentro de casa.|I'm tired, so I'm staying in tonight.|Estoy cansado, así que esta noche me quedo en casa.
+take after|Vienes DETRÁS de alguien de tu familia y tomas su forma.|She takes after her grandmother.|Se parece a su abuela.
+take place|El evento «toma su lugar» en el calendario.|The wedding took place in a garden.|La boda tuvo lugar en un jardín.
+take up|Levantas una actividad nueva y la haces tuya.|He took up the guitar at forty.|Empezó con la guitarra a los cuarenta.
+tell off|Le dices las cosas hasta que se aparta.|The teacher told them off for talking.|La profesora los regañó por hablar.
+try out|Lo sacas y lo pruebas para ver si sirve.|Try out the app for a week.|Prueba la app por una semana.
+turn into|Gira (TURN) y entra en otra forma.|The frog turned into a prince.|La rana se convirtió en príncipe.
+turn out|Cómo sale (OUT) al final.|It turned out that he was right.|Resultó que tenía razón.
+turn over|Giras por ENCIMA: queda la otra cara.|She turned over the card.|Dio la vuelta a la carta.
+use up|UP = del todo: no queda nada.|We used up all the paper.|Gastamos todo el papel.
+warm up|UP = sube la temperatura del cuerpo.|The players are warming up now.|Los jugadores están calentando ahora.
+watch out|Miras hacia fuera por si viene un peligro.|Watch out! That plate is hot.|¡Cuidado! Ese plato está caliente.
+work on|ON = estás encima de la tarea.|She worked on her English all summer.|Trabajó en su inglés todo el verano.
+work out|Trabajas y sacas algo: sudor… o una respuesta.|I work out before breakfast.|Hago ejercicio antes del desayuno.
+back up|BACK = respaldo: alguien detrás que te sostiene.|My friends backed me up.|Mis amigos me apoyaron.
+blow up|Soplas y crece (UP)… hasta que explota.|The car blew up after the crash.|El auto explotó tras el choque.
+blow out|Soplas y la llama se apaga (OUT).|He blew out the match.|Apagó el fósforo de un soplido.
+care for|Tu cuidado es PARA alguien.|Nurses care for sick people.|Las enfermeras cuidan a los enfermos.
+count on|Te apoyas ON alguien, como en un bastón.|I'm counting on your help.|Cuento con tu ayuda.
+cross out|Haces una cruz y queda fuera.|She crossed out my name.|Tachó mi nombre.
+add up|Sumas hasta arriba… y el total cuadra.|These numbers don't add up.|Estos números no cuadran.
+ask in|IN = le pides que pase dentro.|They asked us in for tea.|Nos invitaron a pasar a tomar té.
+ask out|OUT = le pides salir fuera: una cita.|Are you going to ask her out?|¿La vas a invitar a salir?
+be off|OFF = te separas de aquí: te vas.|We're off to the beach!|¡Nos vamos a la playa!
+bend down|Doblas (BEND) el cuerpo hacia abajo.|She bent down to look under the bed.|Se agachó para mirar debajo de la cama.
+bend over|Doblas la cintura por encima de algo.|He bent over the desk to read it.|Se inclinó sobre el escritorio para leerlo.
+blow away|Tan bueno que te lleva volando.|The show blew us away.|El espectáculo nos dejó impresionados.
+bring along|ALONG = a tu lado: lo traes contigo.|She brought along her guitar.|Trajo su guitarra.
+call over|Lo llamas para que cruce hasta ti.|He called over his son.|Llamó a su hijo para que se acercara.
+call up|Marcas y el teléfono «se levanta».|I'll call up my mother tonight.|Llamaré a mi madre esta noche.
+close down|DOWN = baja la reja para siempre.|They closed down three schools.|Cerraron tres colegios.
+eat in|IN = comes dentro de casa.|We usually eat in during the week.|Entre semana solemos comer en casa.
+fall off|OFF = te separas de donde estabas y caes.|A button fell off my coat.|Se me cayó un botón del abrigo.
+fall on|La fecha «cae» sobre un día.|My birthday falls on a Sunday.|Mi cumpleaños cae domingo.
+fill out|Completas todo el papel, de punta a punta.|I filled out the form online.|Rellené el formulario por internet.
+get along with|Igual que get along, y WITH dice con quién.|She gets along with everyone.|Se lleva bien con todos.
+get out of|Sales (OUT) de una obligación.|How can I get out of this meeting?|¿Cómo me libro de esta reunión?
+go around|Da la vuelta y alcanza para todos.|There are enough chairs to go around.|Hay sillas suficientes para todos.
+go by|BY = pasa por tu lado sin parar.|Three weeks went by.|Pasaron tres semanas.
+go round|ROUND = en círculo.|The earth goes round the sun.|La Tierra gira alrededor del Sol.
+hand back|De mano en mano, de vuelta a ti.|She handed back my passport.|Me devolvió mi pasaporte.
+hang around|Estás «colgado» por ahí, sin rumbo.|They hang around the shopping centre.|Pasan el rato en el centro comercial.
+have on|Tienes la ropa ON, encima.|She has a red hat on.|Lleva puesto un sombrero rojo.
+keep off|OFF = mantente sin tocar.|Keep off the wet floor.|No pises el piso mojado.
+keep out|OUT = quédate fuera.|This coat keeps out the cold.|Este abrigo no deja pasar el frío.
+keep up|UP = que no baje.|You're doing well. Keep it up!|Vas bien. ¡Sigue así!
+kick off|La patada (KICK) que inicia el partido.|The concert kicked off with a hit.|El concierto empezó con un éxito.
+kick out|Una patada hacia FUERA.|She was kicked out of school.|La expulsaron del colegio.
+knock over|Golpeas y se vuelca (OVER).|I knocked over my coffee.|Volqué mi café.
+let into|LET = dejar, INTO = hacia dentro de.|He let me into the house.|Me dejó entrar en la casa.
+look round|ROUND = en círculo, como look around.|Do you want to look round the shop?|¿Quieres mirar la tienda?
+pass by|BY = por al lado, sin parar.|I pass by your house every day.|Paso por tu casa todos los días.
+pass through|THROUGH = entras por un lado y sales por el otro.|The train passes through Rome.|El tren pasa por Roma.
+run after|Corres DETRÁS de algo.|He ran after the bus.|Corrió tras el bus.
+sit around|Sentado por ahí, dejando pasar el tiempo.|Don't just sit around, help me!|No te quedes ahí sentado, ¡ayúdame!
+take away|AWAY = lejos: se lo llevan de ti.|They took away his phone.|Le quitaron el celular.
+throw out|Lo lanzas FUERA.|He was thrown out of the bar.|Lo echaron del bar.
+turn back|Giras y vuelves atrás.|We can't turn back now.|Ya no podemos regresar.
+turn round|Giras en redondo, como turn around.|Turn round, let me see you.|Date la vuelta, déjame verte.
+walk away|Caminas y te alejas.|Don't walk away when I'm talking!|¡No te vayas cuando te hablo!
+walk back|Caminas de vuelta.|I walked back to the hotel.|Volví al hotel caminando.
+walk in|Caminas hacia dentro.|She walked in and everyone stopped talking.|Entró y todos dejaron de hablar.
+wash off|Lavas y la suciedad se separa (OFF).|Wash off the sand before you come in.|Quítate la arena antes de entrar.
+break out|Algo encerrado rompe y sale de golpe.|War broke out in 1939.|La guerra estalló en 1939.
+bring out|Lo traes FUERA, a la tienda o a la luz.|The band brought out a new song.|La banda sacó una nueva canción.
+call for|La situación llama PIDIENDO algo.|This news calls for a party!|¡Esta noticia merece una fiesta!
+come round|Da la vuelta y vuelve en sí, o a tu opinión.|She'll come round to the idea.|Ya cambiará de opinión.
+cut out|Lo cortas y queda FUERA de tu vida.|I cut out fried food.|Dejé de comer frituras.
+do without|WITHOUT = sin: haces tu vida sin eso.|We can do without a car.|Podemos arreglárnoslas sin auto.
+drop out|Te sueltas y caes fuera del grupo.|She dropped out of the race.|Abandonó la carrera.
+fall apart|Se cae en partes (APART).|Their marriage fell apart.|Su matrimonio se vino abajo.
+fall behind|BEHIND = quedas detrás de los demás.|Don't fall behind in class.|No te atrases en clase.
+fall for|Caes en la trampa… o en el amor.|He fell for his best friend.|Se enamoró de su mejor amiga.
+fit in|IN = tu pieza entra en el rompecabezas.|She fits in well with the team.|Encaja bien en el equipo.
+get away with|Te vas lejos CON el botín y nadie te atrapa.|You won't get away with this!|¡No te saldrás con la tuya!
+get by|BY = pasas justo, sin que sobre nada.|My French isn't great, but I get by.|Mi francés no es muy bueno, pero me las arreglo.
+get down|DOWN = te baja el ánimo.|Don't let it get you down.|No dejes que te deprima.
+get through|THROUGH = logras pasar al otro lado.|We got through the winter.|Superamos el invierno.
+give in|Cedes y la puerta se hunde hacia dentro.|He gave in and told the truth.|Cedió y dijo la verdad.
+give out|OUT = das hacia fuera, a muchos.|She gave out the books to the class.|Repartió los libros a la clase.
+go without|Vas SIN algo que necesitas.|I went without sleep for a night.|Pasé una noche sin dormir.
+hand over|De tu mano, por encima, a la del otro.|Hand over your phone, please.|Entrega tu celular, por favor.
+hold back|Agarras algo hacia atrás para que no salga.|The police held back the crowd.|La policía contuvo a la gente.
+hold up|Te sostienen en alto: no avanzas.|The snow held up our flight.|La nieve retrasó nuestro vuelo.
+knock down|Un golpe y cae abajo.|He was knocked down by a bike.|Lo atropelló una bicicleta.
+knock out|Un golpe y quedas fuera: K.O.|Brazil knocked out France.|Brasil eliminó a Francia.
+let off|Te sueltan (OFF) del castigo.|The police let him off with a warning.|La policía lo dejó ir con una advertencia.
+let out|LET = dejar, OUT = salir.|Let the cat out, please.|Deja salir al gato, por favor.
+look down on|Miras hacia abajo a alguien, como si fuera menos.|Never look down on anyone.|Nunca mires a nadie por encima del hombro.
+look into|Miras DENTRO del asunto.|I'll look into the problem.|Investigaré el problema.
+look up to|Miras hacia arriba a alguien grande.|I've always looked up to my father.|Siempre he admirado a mi padre.
+make out|Logras sacar la forma entre la niebla.|Can you make out that sign?|¿Distingues ese letrero?
+make up for|Rellenas el hueco que dejaste.|Let me make up for my mistake.|Déjame compensar mi error.
+pass away|Se va lejos. Forma suave de «morir».|His dog passed away in May.|Su perro falleció en mayo.
+pass out|La conciencia sale: se apaga la luz.|She nearly passed out in the lift.|Casi se desmaya en el ascensor.
+pass on|Lo pasas y sigue (ON) hacia otro.|Please pass on the news to Ana.|Por favor, pásale la noticia a Ana.
+pay off|Pagas hasta quitarte (OFF) la deuda; el esfuerzo también «paga».|We paid off the house last year.|Terminamos de pagar la casa el año pasado.
+pick on|Eliges a alguien y te pones ENCIMA de él.|The older boys picked on him.|Los mayores se metían con él.
+pick out|Eliges uno y lo sacas del montón.|Help me pick out a gift.|Ayúdame a elegir un regalo.
+pull down|Jalas hacia abajo hasta que cae.|Pull down the blinds, please.|Baja las persianas, por favor.
+pull over|Jalas el volante hacia un lado de la vía.|Pull over, I feel sick.|Para a un lado, me siento mal.
+put through|Tu llamada pasa a través de la línea.|Could you put me through to Sales?|¿Me comunica con Ventas?
+put up with|Cargas algo en alto y sigues CON ello.|How do you put up with him?|¿Cómo lo aguantas?
+rely on|Te apoyas ON alguien firme.|We rely on the internet for work.|Dependemos de internet para trabajar.
+see off|Ves a alguien separarse (OFF) y partir.|They saw me off at the station.|Me despidieron en la estación.
+set out|Sales (OUT) con una meta.|We set out early to avoid the heat.|Partimos temprano para evitar el calor.
+settle down|El polvo baja y todo queda tranquilo.|Settle down, children!|¡Cálmense, niños!
+shut down|Bajas la palanca y todo se cierra.|Shut down your computer.|Apaga tu computadora.
+speed up|UP = la velocidad sube.|Can you speed up a little?|¿Puedes acelerar un poco?
+stand out|Está de pie FUERA de la fila: se ve.|Her work really stands out.|Su trabajo realmente destaca.
+stand up for|Te pones de pie A FAVOR de alguien.|He stood up for his rights.|Defendió sus derechos.
+stick to|STICK = pegar: te quedas pegado al plan.|She stuck to her diet.|Cumplió su dieta.
+take in|Lo metes DENTRO de tu cabeza.|I couldn't take in all the information.|No pude asimilar toda la información.
+take on|Te pones una carga ENCIMA.|They took on ten new workers.|Contrataron a diez trabajadores nuevos.
+take over|Tomas el mando y quedas por encima.|Can you take over? I'm tired.|¿Puedes tomar mi lugar? Estoy cansado.
+talk into|Con palabras lo metes DENTRO de la idea.|He talked me into buying it.|Me convenció de comprarlo.
+tell apart|APART = separas a uno del otro.|How do you tell them apart?|¿Cómo los distingues?
+think over|Le das vueltas por ENCIMA antes de decidir.|I need a day to think it over.|Necesito un día para pensarlo bien.
+throw up|La comida sale lanzada hacia arriba.|I feel like I'm going to throw up.|Siento que voy a vomitar.
+top up|TOP = tope: rellenas hasta el tope.|Can I top up your drink?|¿Te relleno el vaso?
+turn to|Giras HACIA alguien para pedir ayuda.|You can always turn to me.|Siempre puedes recurrir a mí.
+wear out|De tanto usarlo, se acaba. A ti también.|I wore out my shoes in a month.|Gasté mis zapatos en un mes.
+wrap up|WRAP = envolver: cierras el paquete y listo.|She wrapped up the presents.|Envolvió los regalos.
+build up|Construyes hacia arriba, capa a capa.|Dust builds up under the bed.|El polvo se acumula debajo de la cama.
+burn down|El fuego la baja hasta el suelo.|The old theatre burned down.|El viejo teatro se quemó por completo.
+clear up|UP = del todo: queda claro.|Let me clear up one thing.|Déjame aclarar una cosa.
+cope with|Puedes CON la carga.|How do you cope with the pressure?|¿Cómo lidias con la presión?
+die out|Mueren hasta que no queda ninguno.|Dinosaurs died out long ago.|Los dinosaurios se extinguieron hace mucho.
+add up to|Sumas hacia arriba hasta LLEGAR A un total.|It all adds up to a big problem.|Todo suma un gran problema.
+answer back|Devuelves (BACK) la respuesta de mala forma.|My son answers back all the time.|Mi hijo contesta mal todo el tiempo.
+back away|Vas hacia atrás y te alejas.|Back away from the edge.|Aléjate del borde.
+back out|Sales marcha atrás de un compromiso.|You promised! You can't back out now.|¡Lo prometiste! Ahora no puedes echarte atrás.
+be for|FOR = a favor (lo contrario es AGAINST).|I'm for a shorter week.|Estoy a favor de una semana más corta.
+blow down|El viento sopla y lo tumba.|The wind blew down our fence.|El viento derribó nuestra cerca.
+break in|Rompen y entran. También rompes una charla.|Someone broke in while we slept.|Alguien entró a robar mientras dormíamos.
+break off|Un trozo se rompe y se separa.|A piece broke off the cup.|Se desprendió un trozo de la taza.
+bring down|Lo traes hacia abajo.|We must bring down costs.|Debemos bajar los costos.
+bring in|Lo traes DENTRO: una ley o dinero.|The shop brings in a lot of money.|La tienda genera mucho dinero.
+burn up|UP = del todo: se quema por completo.|The paper burned up in seconds.|El papel se consumió en segundos.
+call in|Llamas a alguien para que ENTRE a ayudar.|They called in an expert.|Llamaron a un experto.
+call on|Tu llamada cae SOBRE una persona.|We called on my aunt on Sunday.|Visitamos a mi tía el domingo.
+call out|La voz sale FUERA, fuerte.|He called out for help.|Gritó pidiendo ayuda.
+clear away|Dejas libre la mesa: todo lejos.|He cleared away the snow.|Retiró la nieve.
+clear out|Sacas todo FUERA para limpiar.|Clear out that cupboard.|Vacía ese armario.
+come after|Viene DETRÁS de ti.|Two men came after him.|Dos hombres lo persiguieron.
+cheer on|Gritas para que siga (ON).|Thousands cheered the runners on.|Miles animaron a los corredores.
+appeal to|El atractivo llega HASTA ti.|Does this job appeal to you?|¿Te atrae este trabajo?
+end in|Termina DENTRO de ese resultado.|The match ended in a draw.|El partido acabó en empate.
+fall behind with|Quedas detrás CON tus pagos o tareas.|I've fallen behind with my work.|Me he atrasado con mi trabajo.
+fall in|El techo cae hacia dentro.|The snow made the roof fall in.|La nieve hizo que el techo se derrumbara.
+fall into|Cae DENTRO de grupos o de un estado.|She fell into a deep sleep.|Cayó en un sueño profundo.
+feel for|Tu sentimiento es PARA otro.|I feel for his family.|Compadezco a su familia.
+get ahead|AHEAD = adelante de los demás.|She works hard to get ahead.|Trabaja duro para progresar.
+get around|AROUND = te mueves por todos lados.|He gets around by bike.|Se mueve en bicicleta.
+get behind|BEHIND = detrás de tu tarea… o respaldando a alguien.|Let's get behind our team.|Apoyemos a nuestro equipo.
+get down to|Bajas la cabeza y te pones A trabajar.|It's time to get down to work.|Es hora de ponerse a trabajar.
+get over with|Pásalo por encima y termina CON ello.|I just want to get this over with.|Solo quiero acabar con esto de una vez.
+get up to|¿Hasta dónde subiste? ¿En qué andabas?|The kids are getting up to something.|Los niños están tramando algo.
+give up on|Levantas las manos RESPECTO a alguien.|She gave up on her dream.|Perdió la esperanza en su sueño.
+go after|Vas DETRÁS de lo que quieres.|The police went after the thief.|La policía fue tras el ladrón.
+go ahead with|Sigues adelante CON el plan.|We'll go ahead with the party.|Seguiremos adelante con la fiesta.
+go along|ALONG = a lo largo del camino.|I make changes as I go along.|Hago cambios sobre la marcha.
+go along with|Caminas al lado de la idea de otro.|She went along with the joke.|Le siguió la broma.
+go into|Entras DENTRO del tema.|He went into politics.|Entró en la política.
+grow into|Creces hasta quedar DENTRO de esa forma.|She grew into a fine woman.|Se convirtió en una gran mujer.
+grow out of|Creces tanto que te sales de la ropa.|She'll grow out of it.|Ya se le pasará con la edad.
+hang about|Cuelgas por ahí, sin prisa.|Don't hang about, we're late!|¡No pierdas el tiempo, vamos tarde!
+hang down|Cuelga hacia abajo.|The branches hang down over the river.|Las ramas cuelgan sobre el río.
+hold down|Lo sujetas abajo para que no se escape.|Hold down this button.|Mantén presionado este botón.
+hold on to|Te agarras a algo y no lo sueltas.|She held on to his arm.|Se aferró a su brazo.
+hold out|Sostienes la mano hacia FUERA.|He held out a cup of tea.|Le ofreció una taza de té.
+keep at|Sigues apuntando al mismo punto (AT).|It's hard, but keep at it.|Es difícil, pero persevera.
+keep back|Lo guardas detrás de ti.|She kept back some of the money.|Se guardó parte del dinero.
+keep down|Lo mantienes abajo.|They kept down the noise.|Mantuvieron bajo el ruido.
+keep from|FROM = lejos de: te apartas de hacerlo.|The noise kept me from sleeping.|El ruido me impidió dormir.
+keep in|Lo mantienes DENTRO.|The teacher kept us in after class.|La profesora no nos dejó salir después de clase.
+keep out of|Te mantienes FUERA DE algo.|Keep out of the sun at noon.|No te pongas al sol al mediodía.
+keep to|Te mantienes pegado A la regla.|Keep to the left.|Mantente a la izquierda.
+keep together|TOGETHER = juntos, sin separarse.|She keeps the family together.|Ella mantiene unida a la familia.
+kick back|Echas los pies hacia atrás y descansas.|Kick back and enjoy the show.|Relájate y disfruta del espectáculo.
+knock off|De un golpe quitas parte del precio… o la jornada.|We knock off at five.|Terminamos de trabajar a las cinco.
+lay out|Lo pones extendido hacia FUERA.|He laid out his plan clearly.|Explicó su plan con claridad.
+leave off|Lo dejas y se corta (OFF) ahí.|Leave off the last page.|Omite la última página.
+let through|LET = dejar, THROUGH = atravesar.|They let us through without a problem.|Nos dejaron pasar sin problema.
+look ahead|Miras adelante: el futuro.|We should look ahead, not back.|Deberíamos mirar adelante, no atrás.
+look in|Asomas la cabeza un momento.|She looked in on her way home.|Pasó un momento de camino a casa.
+look out for|Miras hacia fuera BUSCANDO algo.|Look out for each other.|Cuídense entre ustedes.
+look over|Pasas la vista por ENCIMA, rápido.|He looked over the contract.|Revisó rápido el contrato.
+make into|Lo haces pasar A otra forma.|The book was made into a film.|Convirtieron el libro en película.
+make of|¿Qué sacas DE esto en tu cabeza?|I don't know what to make of him.|No sé qué pensar de él.
+mark down|Marcas un precio más ABAJO.|The shop marked down all its coats.|La tienda rebajó todos sus abrigos.
+nod off|La cabeza cabecea (NOD) y te apagas (OFF).|Grandpa nods off after lunch.|El abuelo se queda dormido después de almorzar.
+pull along|Jalas algo a tu lado.|He pulled along a heavy suitcase.|Arrastraba una maleta pesada.
+pull apart|Jalas hasta separar las partes.|They pulled apart the old engine.|Desmontaron el viejo motor.
+pull away|Se aleja jalando.|She pulled away from him.|Se apartó de él.
+pull in|Entra y se detiene.|A car pulled in behind us.|Un auto se detuvo detrás de nosotros.
+pull on|Jalas la ropa hasta tenerla encima.|She pulled on a sweater.|Se puso rápido un suéter.
+pull out|Jalas hacia FUERA.|The team pulled out of the race.|El equipo se retiró de la carrera.
+pull up|El auto llega hasta ti y frena.|Pull up a chair and sit with us.|Acerca una silla y siéntate con nosotros.
+put aside|ASIDE = a un lado.|He put aside his book and listened.|Dejó a un lado su libro y escuchó.
+put in|Pones algo DENTRO: una ducha u horas.|She put in a lot of work.|Dedicó mucho trabajo.
+ride around|Vas montado por varios sitios.|He rides around town on his bike.|Pasea por la ciudad en su bicicleta.
+ride away|Te alejas montado.|She rode away on her bike.|Se alejó en su bicicleta.
+ride back|Vuelves montado.|They rode back to the village.|Volvieron al pueblo a caballo.
+rip off|Te arrancan el dinero de encima.|Twenty dollars? What a price! They ripped you off.|¿Veinte dólares? ¡Qué precio! Te estafaron.
+rip up|RIP = rasgar, UP = del todo.|He ripped up the photo.|Rompió la foto en pedazos.
+run across|Se te cruza corriendo por delante.|She ran across the street.|Cruzó la calle corriendo.
+run down|La energía baja hasta cero.|My phone runs down quickly.|A mi celular se le acaba rápido la batería.
+see through|Ves A TRAVÉS de él como si fuera de vidrio.|She saw through his excuse.|No se creyó su excusa.
+slip into|Te deslizas DENTRO de la ropa.|I slipped into my pyjamas.|Me puse rápido el pijama.
+slip off|La ropa se desliza y sale.|She slipped off her ring.|Se quitó el anillo.
+slip on|La ropa se desliza sobre ti.|He slipped on his jacket and left.|Se puso la chaqueta y se fue.
+stand back|Te paras más ATRÁS.|Stand back from the fire.|Aléjate del fuego.
+stand by|BY = al lado: sigues junto a alguien.|My family always stands by me.|Mi familia siempre me apoya.
+stand up to|Te pones de pie FRENTE A alguien.|You must stand up to him.|Tienes que hacerle frente.
+start up|Se levanta un negocio o un motor.|The car won't start up.|El auto no arranca.
+take apart|APART = en partes.|She took the clock apart.|Desarmó el reloj.
+take aside|ASIDE = a un lado, para hablar a solas.|I took him aside and explained.|Lo llevé aparte y le expliqué.
+take down|Lo tomas y lo bajas.|Take down that picture.|Baja ese cuadro.
+tell on|Lo que cuentas cae SOBRE otro.|Please don't tell on me.|Por favor, no me acuses.
+throw back|Lanzas de vuelta.|He threw the fish back into the sea.|Devolvió el pez al mar.
+throw on|Te lanzas la ropa encima.|She threw on a T-shirt.|Se puso rápido un polo.
+tick off|Pones un visto (TICK) y queda fuera de la lista.|She ticked off the last task.|Marcó la última tarea.
+try for|Lo intentas PARA conseguirlo.|They're trying for a baby.|Están intentando tener un bebé.
+turn away|Giras hacia otro lado, lejos.|She turned away to hide her tears.|Apartó la cara para ocultar sus lágrimas.
+turn in|Lo metes en la bandeja… o te metes en la cama.|I turned in my homework late.|Entregué tarde mi tarea.
+wait around|Esperas dando vueltas por ahí.|We waited around for two hours.|Esperamos dos horas sin hacer nada.
+wait behind|Esperas DETRÁS mientras los demás salen.|Can you wait behind after class?|¿Puedes quedarte después de clase?
+wait on|El mozo está pendiente ENCIMA de tu mesa.|She waits on tables at night.|Ella atiende mesas de noche.
+wait up for|Sigues levantado (UP) ESPERANDO A alguien.|My mum waited up for me.|Mi mamá me esperó despierta.
+walk about|Caminas por ahí sin rumbo.|People walked about in the sun.|La gente paseaba bajo el sol.
+walk into|Caminas y entras… o chocas.|She walked into the kitchen.|Entró en la cocina.
+walk out|Caminas hacia FUERA, molesto.|He walked out of the meeting.|Se marchó de la reunión.
+wash out|Lavas y la mancha sale (OUT).|The colour washed out quickly.|El color se fue rápido al lavar.
+yell back|YELL = gritar: devuelves el grito.|He yelled back at the driver.|Le contestó gritando al conductor.
+bring about|Traes el cambio y lo pones a rodar.|What brought about this decision?|¿Qué provocó esta decisión?
+fall through|El plan se cae por un agujero.|The deal fell through at the last minute.|El trato fracasó a último minuto.
+get round to|Das toda la vuelta y por fin LLEGAS A la tarea.|I finally got round to calling her.|Por fin encontré tiempo para llamarla.
+give off|El olor o la luz se desprende (OFF).|The flowers give off a sweet smell.|Las flores desprenden un olor dulce.
+go against|AGAINST = en contra.|He went against his parents.|Fue en contra de sus padres.
+live up to|Vives a la altura (UP) DE lo esperado.|She lived up to her promise.|Estuvo a la altura de su promesa.
+own up|Reconoces que es «tuyo» (OWN).|He owned up to the mistake.|Confesó el error.
+phase out|PHASE = fase: sale por etapas.|The company phased out the old model.|La empresa retiró poco a poco el modelo antiguo.
+play down|Le bajas (DOWN) la importancia.|She played down her success.|Le restó importancia a su éxito.
+pull off|Jalas fuerte y lo consigues.|They pulled off a big surprise.|Lograron una gran sorpresa.
+pull through|Sales jalando por el otro lado del túnel.|He was very ill, but he pulled through.|Estuvo muy enfermo, pero se recuperó.
+rule out|RULE = regla: trazas una línea y queda FUERA.|We can't rule out rain.|No podemos descartar la lluvia.
+see to|Miras HACIA ello y lo resuelves.|Can you see to the dinner?|¿Puedes encargarte de la cena?
+set aside|Lo pones a un lado para después.|We set aside some food for him.|Le apartamos algo de comida.
+settle for|Te asientas CON menos de lo que querías.|I settled for the cheaper room.|Me conformé con el cuarto más barato.
+step down|Bajas un escalón: dejas el cargo.|She stepped down as captain.|Dejó el puesto de capitana.
+step up|Subes un escalón: más intensidad.|We need to step up our efforts.|Tenemos que intensificar nuestros esfuerzos.
+wear off|El efecto se despega de ti (OFF).|The excitement soon wore off.|La emoción pasó pronto.
+weigh up|WEIGH = pesar: pones los pros y contras en la balanza.|She weighed up her options.|Sopesó sus opciones.
+wind up|Das cuerda hasta el tope: acabas ahí… o explotas.|We wound up at a tiny café.|Acabamos en un café diminuto.
+account for|Rindes cuentas POR algo.|Women account for half of the staff.|Las mujeres representan la mitad del personal.
+back down|Vas hacia atrás y bajas los brazos.|Neither side backed down.|Ninguna de las partes cedió.
+bear with|BEAR = soportar: aguanta un poco CONMIGO.|Bear with us while we fix it.|Tengan paciencia mientras lo arreglamos.
+boil down to|Hierve y solo queda lo esencial en la olla.|The choice boils down to price.|La elección se reduce al precio.
+brush up on|Le pasas el cepillo a lo que ya sabías.|I brushed up on my maths.|Repasé mis matemáticas.
+burn out|La vela se consume hasta apagarse.|Rest, or you'll burn out.|Descansa o te vas a agotar.
+catch on|La gente «lo atrapa» y se queda.|The new dance caught on fast.|El nuevo baile se puso de moda rápido.
+come down with|Bajas a la cama CON un virus.|She came down with the flu.|Se enfermó de gripe.
+draw up|DRAW = trazar: levantas un documento.|They drew up a list of rules.|Redactaron una lista de reglas.
+face up to|Levantas la cara FRENTE A ello.|He faced up to the truth.|Afrontó la verdad.
+get across|Tu idea cruza hasta el otro.|It's hard to get this idea across.|Es difícil hacer entender esta idea.
+get at|¿A qué punto (AT) quieres llegar?|I see what you're getting at.|Veo lo que insinúas.
+hit on|Golpeas justo SOBRE la respuesta.|She hit on a great idea.|Dio con una gran idea.
+iron out|IRON = plancha: planchas las arrugas del plan.|We need to iron out a few problems.|Tenemos que resolver algunos problemas.
+jot down|JOT = nota breve: la bajas al papel.|He jotted down the address.|Apuntó rápido la dirección.
+lay off|La empresa te pone fuera (OFF).|She was laid off in March.|La despidieron en marzo.
+narrow down|NARROW = estrecho: el embudo baja y quedan pocos.|Let's narrow down the options.|Reduzcamos las opciones.
+opt out|OPT = optar: eliges quedar FUERA.|Three students opted out of the trip.|Tres alumnos decidieron no ir al viaje.
+root for|Gritas A FAVOR de tu equipo.|Who are you rooting for?|¿A quién apoyas?
+run by|Pasas la idea por al lado de alguien, para ver qué opina.|Run it by your boss first.|Consúltalo primero con tu jefe.
+sink in|La noticia se hunde DENTRO de ti, despacio.|It took a minute for his words to sink in.|Sus palabras tardaron un minuto en asimilarse.
+spell out|SPELL = deletrear: lo dices letra por letra.|The letter spells out the rules.|La carta explica las reglas con detalle.
+answer for|Das la respuesta POR lo que hiciste.|He must answer for his crimes.|Debe responder por sus crímenes.
+ask after|Preguntas DETRÁS de alguien: ¿cómo sigue?|My teacher always asks after you.|Mi profesora siempre pregunta por ti.
+ask back|Le pides que vuelva.|She asked me back to her place.|Me invitó a su casa.
+blow off|Soplas el plan y sale volando.|He blew off his class again.|Otra vez no fue a su clase.
+break away|Rompes el lazo y te alejas.|Two regions broke away from the country.|Dos regiones se separaron del país.
+brush off|Lo sacudes como polvo del hombro.|She brushed off the criticism.|No dio importancia a las críticas.
+buy up|UP = del todo: compran hasta el último.|One man bought up all the tickets.|Un hombre compró todas las entradas.
+call at|AT = un punto: el tren «saluda» en cada estación.|The ship called at Lisbon.|El barco paró en Lisboa.
+call away|Una llamada te lleva lejos.|I was called away before dinner.|Me llamaron y tuve que irme antes de la cena.
+carry off|Te lo llevas cargado: el premio o el éxito.|It was a hard role, but he carried it off.|Era un papel difícil, pero lo logró.
+clear off|Dejas el lugar libre: te vas.|Clear off or I'll call the police!|¡Lárgate o llamo a la policía!
+eat away|Muerde poco a poco hasta que desaparece.|The sea is eating away the cliff.|El mar está desgastando el acantilado.
+eat into|Muerde DENTRO de tus ahorros.|Meetings eat into my free time.|Las reuniones consumen mi tiempo libre.
+fall away|Cae y se aleja.|Her fears fell away.|Sus miedos desaparecieron.
+fall back|Caen hacia atrás, a su base.|The troops fell back to the river.|Las tropas se replegaron hasta el río.
+fall back on|Si caes de espaldas, caes SOBRE tu plan B.|You always have your family to fall back on.|Siempre puedes recurrir a tu familia.
+fall under|Queda DEBAJO de una etiqueta.|This falls under a different law.|Esto entra en otra ley.
+feel up to|¿Te sientes a la altura DE hacerlo?|Do you feel up to a walk?|¿Te sientes con fuerzas para caminar?
+figure on|FIGURE = cálculo: te basas SOBRE él.|Figure on about two hours.|Calcula unas dos horas.
+fill in for|Llenas el hueco POR otra persona.|Marta filled in for the teacher.|Marta sustituyó a la profesora.
+get about|Te mueves por ahí; las noticias también.|News gets about fast here.|Aquí las noticias corren rápido.
+get around to|Das la vuelta y LLEGAS A hacerlo, por fin.|He never gets around to fixing it.|Nunca encuentra tiempo para arreglarlo.
+get on to|Subes A otro tema o contacto.|Let's get on to the next question.|Pasemos a la siguiente pregunta.
+get round|Rodeas el obstáculo.|There's no way to get round it.|No hay forma de esquivarlo.
+give in to|Cedes A algo.|She gave in to temptation.|Cedió a la tentación.
+give over|Entregas todo el espacio a un uso.|The evening was given over to music.|La noche se dedicó a la música.
+go about|Te mueves alrededor de la tarea: ¿por dónde empiezo?|She went about her work quietly.|Hizo su trabajo en silencio.
+go back on|Vuelves atrás SOBRE lo que dijiste.|Never go back on a promise.|Nunca incumplas una promesa.
+go down with|Caes en cama CON una enfermedad.|He went down with a fever.|Cayó enfermo con fiebre.
+go in for|Entras EN BUSCA DE algo que te gusta.|She goes in for long walks.|Es aficionada a las caminatas largas.
+go off with|Te separas y te vas CON algo o alguien.|Who went off with my keys?|¿Quién se llevó mis llaves?
+go over to|Cruzas HACIA el otro lado.|Many customers went over to the new bank.|Muchos clientes se pasaron al nuevo banco.
+go through with|Cruzas hasta el final CON ello.|She went through with the operation.|Siguió adelante con la operación.
+go towards|TOWARDS = en dirección a: ahí va el dinero.|This prize will go towards my studies.|Este premio se destinará a mis estudios.
+go under|El barco se va DEBAJO del agua.|The restaurant went under last year.|El restaurante quebró el año pasado.
+grow apart|Dos ramas que crecen separándose.|Old friends sometimes grow apart.|Los viejos amigos a veces se distancian.
+grow on|Crece SOBRE ti como una planta: cada vez te gusta más.|The city grew on me.|La ciudad me llegó a gustar.
+hand around|De mano en mano, en círculo.|She handed around the photos.|Pasó las fotos a todos.
+hand down|De mano en mano, hacia abajo en la familia.|My clothes were handed down to my sister.|Mi ropa pasó a mi hermana.
+hand on|De tu mano a la siguiente.|Read it and hand it on.|Léelo y pásalo.
+hang back|Te quedas colgado ATRÁS.|She hung back while the others went in.|Se quedó atrás mientras los demás entraban.
+have out|Hacen que salga: la muela, fuera.|He had his tonsils out.|Le sacaron las amígdalas.
+hold off|Lo mantienes a distancia: todavía no.|The rain held off until night.|La lluvia no llegó hasta la noche.
+jack up|JACK = gato del auto: sube el auto… o los precios.|They jacked up the car to change the tyre.|Levantaron el auto para cambiar la llanta.
+jump at|Saltas HACIA la oportunidad.|He jumped at the offer.|Aceptó la oferta sin pensarlo.
+kick around|Pateas la idea como una pelota entre todos.|Let's kick around some names.|Demos vueltas a algunos nombres.
+kick in|El efecto entra de una patada.|The heating kicks in at six.|La calefacción empieza a funcionar a las seis.
+knock back|Echas la cabeza hacia ATRÁS y bebes de golpe.|She knocked back two glasses of water.|Se bebió dos vasos de agua de un trago.
+lay aside|Lo pones a un lado.|She laid aside her sewing.|Dejó a un lado su costura.
+lay down|Pones la regla sobre la mesa.|He laid down his bag.|Soltó su bolsa.
+lay on|Pones todo SOBRE la mesa para los demás.|The hotel lays on a free bus.|El hotel ofrece un bus gratis.
+lay over|Te quedas parado a medio viaje.|You lay over in Madrid for a night.|Haces escala una noche en Madrid.
+let on|Dejas ver lo que sabías.|He knew, but he didn't let on.|Lo sabía, pero no lo contó.
+let up|Afloja la presión.|The heat never lets up here.|Aquí el calor nunca afloja.
+look in on|Asomas la cabeza PARA VER A alguien.|I'll look in on Grandma later.|Luego paso a ver a la abuela.
+look on|Miras desde fuera, sin entrar.|She looks on him as a brother.|Lo considera un hermano.
+look onto|La ventana «mira» HACIA la vista.|The kitchen looks onto the street.|La cocina da a la calle.
+look to|Miras HACIA alguien esperando ayuda.|We look to you for ideas.|Contamos contigo para las ideas.
+make for|Vas DIRECTO A un sitio.|She made for the door.|Se dirigió a la puerta.
+make off|OFF = se separan corriendo.|The thief made off on foot.|El ladrón huyó a pie.
+make off with|Huyen CON lo robado.|They made off with the jewels.|Se llevaron las joyas.
+make over|Lo haces de nuevo de arriba abajo.|She made over her bedroom.|Renovó su dormitorio.
+make up to|Rellenas lo que le debes A alguien.|I was rude. How can I make it up to her?|Fui grosero. ¿Cómo puedo compensarla?
+mark off|Marcas una línea y lo separas.|Mark off the days on the calendar.|Tacha los días en el calendario.
+mark out|Dibujas el contorno hacia fuera.|Her talent marks her out.|Su talento la distingue.
+mark up|Marcas un precio más ARRIBA.|The teacher marked up my essay.|La profesora llenó mi ensayo de anotaciones.
+pan out|Como buscar oro con una batea (PAN): a ver qué sale.|The plan didn't pan out.|El plan no resultó.
+pass down|Pasa hacia abajo en el árbol familiar.|These stories are passed down to children.|Estas historias se transmiten a los niños.
+pass for|Pasas POR otra cosa.|Her English is so good she could pass for a native.|Su inglés es tan bueno que podría pasar por nativa.
+pass off|Lo haces pasar como si fuera otra cosa.|She tried to pass off the cake as homemade.|Intentó hacer pasar la torta por casera.
+pass over|Pasan por ENCIMA de ti sin verte.|Let's pass over that detail.|Pasemos por alto ese detalle.
+pass up|La oportunidad pasa y no la agarras.|I can't pass up a free trip.|No puedo dejar pasar un viaje gratis.
+pick at|Picoteas EN el plato, como un pájaro.|Don't pick at your food.|No picotees la comida.
+pick off|Los quitas uno por uno.|The eagle picked off a rabbit.|El águila cazó un conejo.
+pick up on|Tu antena recoge la señal SOBRE algo.|He didn't pick up on the hint.|No captó la indirecta.
+pitch in|Te lanzas DENTRO a ayudar.|If we all pitch in, we'll finish soon.|Si todos colaboramos, terminaremos pronto.
+pull back|Jalas hacia ATRÁS.|He pulled back the curtain.|Corrió la cortina.
+put across|Haces que la idea cruce al otro lado.|She puts her points across clearly.|Comunica sus ideas con claridad.
+put forward|Pones la idea ADELANTE, para que la vean.|He put forward three names.|Propuso tres nombres.
+ride on|Todo va montado SOBRE un resultado.|My future rides on this interview.|Mi futuro depende de esta entrevista.
+ride out|Sigues montado hasta que pasa la tormenta.|We can ride out the storm here.|Podemos aguantar la tormenta aquí.
+round down|Redondeas hacia ABAJO.|She rounded the bill down to ten.|Redondeó la cuenta a diez.
+round off|Dejas redondo el final.|A walk rounded off the day.|Un paseo cerró el día.
+round up|Los rodeas y los juntas.|Round up the team, please.|Reúne al equipo, por favor.
+run away with|Te escapas CON alguien o con tus ideas.|Don't let your imagination run away with you.|No te dejes llevar por la imaginación.
+run off|Corres y te separas.|The dog ran off into the woods.|El perro salió corriendo hacia el bosque.
+run off with|Corres llevándote algo o a alguien.|She ran off with her neighbour.|Se fugó con su vecino.
+set about|Te pones en movimiento alrededor de la tarea.|She set about finding a job.|Se puso a buscar trabajo.
+set against|Los colocas uno EN CONTRA del otro.|The cost is small when set against the benefits.|El costo es pequeño comparado con los beneficios.
+set apart|APART = te coloca separado del resto.|What sets this phone apart?|¿Qué distingue a este celular?
+set back|Te pone más ATRÁS.|That car set me back a lot.|Ese auto me costó un dineral.
+set down|Lo pones abajo, en el papel.|He set down his ideas in a notebook.|Puso sus ideas por escrito en un cuaderno.
+set in|Se instala DENTRO y se queda.|Panic set in.|El pánico empezó.
+slip away|Te deslizas lejos sin ruido.|The afternoon slipped away.|La tarde se fue volando.
+slip by|El tiempo se desliza a tu lado.|Don't let this chance slip by.|No dejes pasar esta oportunidad.
+slip in|Te deslizas DENTRO sin que te vean.|He slipped in a joke.|Metió una broma de paso.
+slip out|Se desliza FUERA sin querer.|She slipped out before the end.|Salió sin que la vieran antes del final.
+slip out of|Te deslizas FUERA DE algo.|She slipped out of her wet clothes.|Se quitó la ropa mojada.
+slip up|SLIP = resbalar: un resbalón, un error.|The bank slipped up again.|El banco se equivocó otra vez.
+stand aside|Te paras a un lado.|Stand aside and let them work.|Apártate y déjalos trabajar.
+stand down|Bajas del puesto.|He was asked to stand down.|Le pidieron que dimitiera.
+stand in for|Te paras EN LUGAR DE otro.|Who stood in for the singer?|¿Quién sustituyó al cantante?
+stand over|De pie, por ENCIMA de alguien que trabaja.|She stood over him until he finished.|Lo vigiló hasta que terminó.
+take for|Lo tomas POR otra cosa.|What do you take me for?|¿Por quién me tomas?
+take out on|Sacas tu enojo y cae SOBRE otro.|He takes his anger out on his family.|Descarga su enojo con su familia.
+take over from|Tomas el mando DE manos de otro.|She took over from her father.|Relevó a su padre.
+take to|Vas HACIA algo y te gusta.|He took to swimming quickly.|Le agarró el gusto a nadar enseguida.
+take up on|Tomas la oferta y le respondes que sí.|Can I take you up on that lift?|¿Puedo aceptarte que me lleves?
+throw in|Lo lanzan DENTRO de la bolsa, de regalo.|Buy two and we'll throw in a third.|Compra dos y te regalamos el tercero.
+throw off|Lo lanzas lejos de ti.|He threw off his coat.|Se quitó el abrigo de golpe.
+tick away|El tictac del reloj se aleja.|Time is ticking away.|El tiempo se va.
+turn against|Giras y quedas EN CONTRA.|She turned the kids against him.|Puso a los niños en su contra.
+wade through|WADE = caminar por el agua: avanzas con esfuerzo.|He's wading through the report.|Está leyendo a duras penas el informe.
+wait about|Esperas por ahí, sin hacer nada.|I can't wait about all day.|No puedo esperar todo el día.
+walk away with|Te vas caminando CON el premio.|She walked away with first prize.|Se llevó fácilmente el primer premio.
+walk off|Caminas y se separa: tú… o la barriga.|He walked off without a word.|Se fue sin decir nada.
+walk over|Te caminan por ENCIMA, como a una alfombra.|He walks over everyone.|Pisotea a todo el mundo.
+walk through|Caminas junto a alguien A TRAVÉS de los pasos.|Let me walk you through it.|Déjame explicártelo paso a paso.
+warn off|WARN = advertir: que se aleje.|The sign warns off visitors.|El cartel advierte a los visitantes que no se acerquen.
+wear away|Se gasta hasta que se va.|The writing had worn away.|La inscripción se había borrado.
+wear down|Te gasta hacia abajo, como una suela.|Her questions wore him down.|Sus preguntas lo agotaron.
+switch over|Mueves el interruptor al otro lado.|We switched over to solar power.|Nos cambiamos a la energía solar.
+abide by|Te quedas AL LADO de la regla.|Both teams abided by the decision.|Ambos equipos acataron la decisión.
+dwell on|DWELL = habitar: te quedas a vivir en ese pensamiento.|She dwells on her mistakes.|Le da vueltas a sus errores.
+fend off|Lo empujas lejos para defenderte.|He fended off the dog with a stick.|Se defendió del perro con un palo.
+gloss over|GLOSS = brillo: le pasas barniz por encima al problema.|He glossed over the bad news.|Pasó por alto las malas noticias.
+mull over|Le das vueltas despacio, por encima.|Mull it over for a few days.|Piénsalo unos días.
+sail through|Navegas A TRAVÉS sin una ola.|He sailed through the interview.|Superó la entrevista con facilidad.
+scale down|SCALE = escala: más pequeña.|The army scaled down its operations.|El ejército redujo sus operaciones.
+stem from|STEM = tallo: de ahí brota.|Many problems stem from stress.|Muchos problemas provienen del estrés.
+tamper with|Metes mano CON algo que no debes.|Do not tamper with the machine.|No manipule la máquina.
+tide over|TIDE = marea: te lleva por encima del mal momento.|Here's a snack to tide you over.|Aquí tienes algo para aguantar.
+water down|WATER = agua: le echas agua y pierde fuerza.|He waters down the juice for the kids.|Diluye el jugo para los niños.
+whittle down|Tallas la madera hasta que queda poco.|She whittled down her debts.|Redujo poco a poco sus deudas.
+zero in on|Pones la mira en el punto cero.|The camera zeroed in on her face.|La cámara se centró en su cara.
+ask down|Pides que baje, o que viaje a tu casa.|Ask them down for the weekend.|Invítalos a venir el fin de semana.
+ask up|Pides que suba a tu piso.|She asked me up for a drink.|Me invitó a subir a tomar algo.
+ask up to|El precio sube HASTA un tope.|Sellers ask up to a thousand dollars.|Los vendedores piden hasta mil dólares.
+buy over|Con dinero pasa a tu lado.|The company bought over the judge.|La empresa sobornó al juez.
+call down|Llamas para que baje.|He called her down to see the snow.|La llamó para que bajara a ver la nieve.
+carry along|Te lleva a su lado, como un río.|The river carried the boat along.|El río arrastró el bote.
+egg on|No tiene que ver con huevos: EGG viene de una palabra vieja, «pinchar».|She egged them on to fight.|Los incitó a pelear.
+end off|Pones el cierre final.|Let's end off with a prayer.|Terminemos con una oración.
+fall about|Te caes por todos lados de la risa.|They fell about at my hat.|Se partieron de risa con mi sombrero.
+fall back on to|Caes hacia atrás SOBRE tu apoyo.|She fell back on to the pillow.|Cayó de espaldas sobre la almohada.
+fall in with|Caes DENTRO de un grupo, CON ellos.|I'll fall in with your plans.|Aceptaré tus planes.
+fall to|La tarea cae HACIA ti.|It falls to us to decide.|Nos corresponde a nosotros decidir.
+get off with|Muy informal, inglés británico: te vas aparte CON alguien.|She got off with his cousin.|Ligó con su primo.
+get on for|El reloj avanza HACIA esa hora.|He must be getting on for eighty.|Debe de tener casi ochenta años.
+give onto|La puerta te da paso HACIA la vista.|The doors give onto a terrace.|Las puertas dan a una terraza.
+grow away from|Creces LEJOS DE alguien.|He grew away from his family.|Se distanció de su familia.
+hold forth|FORTH = hacia afuera: suelta su discurso.|She loves to hold forth on art.|Le encanta hablar largamente de arte.
+hold over|Lo guardas para más allá de la fecha.|The meeting was held over until Monday.|Aplazaron la reunión hasta el lunes.
+hold with|Te agarras de la misma idea CON alguien. Casi siempre en negativo.|She doesn't hold with fast food.|No está de acuerdo con la comida rápida.
+jack in|Informal, inglés británico: tiras la toalla con el trabajo.|I'm going to jack it in.|Voy a dejarlo.
+keep in with|Te mantienes DENTRO del círculo CON alguien.|It's wise to keep in with your neighbours.|Conviene llevarse bien con los vecinos.
+keep on about|Sigue y sigue ACERCA DE lo mismo.|Stop keeping on about money!|¡Deja de hablar tanto de dinero!
+keep under|Lo mantienes DEBAJO, sin que suba.|He kept his anger under control.|Mantuvo su enojo bajo control.
+kick against|Das patadas EN CONTRA.|She kicked against the system.|Se rebeló contra el sistema.
+knock about|Rebotas por ahí, de un lugar a otro.|They knocked about Europe together.|Recorrieron Europa juntos.
+knock together|Juntas las piezas a golpes, rápido.|He knocked together a small shelf.|Hizo deprisa un estante pequeño.
+knock up|Cuidado: en Estados Unidos significa dejar embarazada.|She knocked up a quick meal.|Preparó una comida rápida.
+lay about|Repartes golpes a todos lados.|He laid about him with an umbrella.|Repartió golpes con un paraguas.
+lay before|Lo pones DELANTE de alguien.|She laid the facts before the committee.|Presentó los hechos ante el comité.
+lay by|Lo dejas AL LADO para el futuro.|He lays by some money each month.|Guarda algo de dinero cada mes.
+lay in|Metes provisiones DENTRO de casa.|We laid in plenty of water.|Nos abastecimos de mucha agua.
+lay into|Te lanzas DENTRO del ataque.|My boss laid into me for being late.|Mi jefe me criticó duramente por llegar tarde.
+lay up|Quedas echado y guardado.|She was laid up with a broken leg.|Estuvo en cama con una pierna rota.
+let up on|Aflojas la presión SOBRE alguien.|The coach never lets up on us.|El entrenador nunca afloja con nosotros.
+make after|Sales DETRÁS de alguien.|She made after him down the road.|Salió tras él por la carretera.
+make away with|Te vas lejos CON lo ajeno.|He made away with the cash.|Se llevó el efectivo.
+make with|De película antigua: ¡suelta eso!|Make with the coffee, please!|¡Trae el café, por favor!
+pitch forward|PITCH = lanzar: sales lanzado hacia adelante.|The bus stopped and I pitched forward.|El bus frenó y salí hacia adelante.
+pitch into|Te lanzas DENTRO.|They pitched into their dinner.|Se lanzaron a cenar.
+pitch off|Sales lanzado y te separas.|The rider pitched off the bike.|El ciclista cayó de la bicicleta.
+pitch on|Lanzas el dardo y cae SOBRE uno.|We pitched on the red one.|Elegimos el rojo.
+pitch out|Te lanzan FUERA.|She pitched out the old papers.|Tiró los papeles viejos.
+pitch over|Se vuelca (OVER).|The lorry pitched over on the bend.|El camión se volcó en la curva.
+pull about|Jalas de un lado a otro.|They pulled him about in the crowd.|Lo zarandearon entre la gente.
+pull round|Das la vuelta a la enfermedad.|The patient pulled round slowly.|El paciente se recuperó lentamente.
+put apart|Los pones SEPARADOS.|Put apart the ones you like.|Separa los que te gusten.
+put by|Lo pones A UN LADO para después.|We put by fifty dollars a week.|Ahorramos cincuenta dólares por semana.
+put forth|FORTH = hacia afuera: sacas una idea o una hoja.|The tree put forth new leaves.|El árbol echó hojas nuevas.
+put one over on|Le pasas un truco por ENCIMA.|He tried to put one over on us.|Intentó engañarnos.
+put upon|Te ponen todo ENCIMA.|She is always put upon at work.|Siempre abusan de ella en el trabajo.
+ride about|Vas montado por ahí.|We rode about the park all morning.|Paseamos por el parque toda la mañana.
+round on|Te giras en redondo y atacas.|She rounded on me angrily.|Se volvió contra mí, enojada.
+run along|Corre por tu camino, pequeño.|Run along and play.|Anda a jugar.
+run in|Corres hacia DENTRO.|He ran in to tell us.|Entró corriendo a contarnos.
+set forth|FORTH = hacia afuera: pones tus ideas, o tu viaje, en marcha.|They set forth at sunrise.|Partieron al amanecer.
+set on|Los lanzan SOBRE alguien.|They set the dogs on him.|Le echaron los perros.
+set to|Te pones A ello con ganas.|We set to and cleaned the whole house.|Nos pusimos con ganas y limpiamos toda la casa.
+stand to|De pie, listo para actuar.|The guards stood to all night.|Los guardias estuvieron en alerta toda la noche.
+take up with|Empiezas a andar CON alguien.|She took up with a painter.|Empezó a juntarse con un pintor.
+take upon|Lo tomas y lo pones SOBRE ti.|He took upon himself the whole task.|Se encargó él mismo de toda la tarea.
+tell against|Lo que se cuenta va EN CONTRA de ti.|Her lack of experience told against her.|Su falta de experiencia la perjudicó.
+throw back on|Te lanzan de vuelta SOBRE lo que tienes.|He was thrown back on his savings.|Se vio obligado a recurrir a sus ahorros.
+tick over|El motor encendido, sin avanzar.|The engine was ticking over.|El motor estaba en marcha, sin avanzar.
+wear on|El tiempo se gasta y sigue (ON).|The meeting wore on until dark.|La reunión se alargó hasta el anochecer.

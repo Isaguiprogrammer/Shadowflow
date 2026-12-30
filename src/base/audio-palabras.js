@@ -71,7 +71,7 @@ async function gtSay(t,rate,tok){
   }
 }
 /* ---- una sola voz: lo de las clases está grabado por el mismo narrador (tools/aula_audio.py) ---- */
-const AUV='3',AULA={},AUU=new Map();
+const AUV='4',AULA={},AUU=new Map();
 const inAula=()=>{const e=$('v-learn');return !!e&&!e.classList.contains('hide')};
 function auLoad(b){if(AULA[b])return AULA[b];
   AULA[b]=(async()=>{const id='au:'+AUV+':'+b;let buf=null;
