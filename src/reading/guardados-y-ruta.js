@@ -7,7 +7,7 @@ function rpLvs(){return RP_LV[TL()]||['A1','A2','B1','B2']}
 function rpKey(lv){return TL()==='en'?lv:TL()+'_'+lv}
 async function rpLoad(){const k=TL();if(RP[k])return RP[k];try{const r=await fetch('content/rp_'+k+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)RP[k]=await r.json();else if(r.status===404)RP[k]={}}catch(e){}return RP[k]||null}
 function rpProg(lv){S.rp=S.rp||{};const k=rpKey(lv);return S.rp[k]=S.rp[k]||{}}
-function rpSave(lv,i,ok,n){const p=rpProg(lv),k='t'+i,pc=Math.round(ok/n*100),o=p[k]||{best:0,tries:0};p[k]={best:Math.max(o.best||0,pc),last:pc,tries:(o.tries||0)+1,d:Date.now()};save()}
+function rpSave(lv,i,ok,n,nt){const p=rpProg(lv),k='t'+i,pc=Math.round(ok/n*100),o=p[k]||{best:0,tries:0};p[k]={nota:Math.max(o.nota!=null?o.nota:Math.round((o.best||0)/5),nt!=null?nt:Math.round(pc/5)),best:Math.max(o.best||0,pc),last:pc,tries:(o.tries||0)+1,d:Date.now()};save()}
 function rpStat(lv){const p=rpProg(lv);let done=0,sum=0,cnt=0;for(let i=0;i<10;i++){const x=p['t'+i];if(x){cnt++;sum+=x.best;if(x.best>=70)done++}}return{done,avg:cnt?Math.round(sum/cnt):0,cnt}}
 async function rpRender(){
   const el=$('rd-path');if(!el)return;
@@ -16,15 +16,15 @@ async function rpRender(){
   const LV=rpLvs();let lv=S.rpLv||(LV.includes(S.level)?S.level:'A1');if(!LV.includes(lv))lv='A1';if(!(D[lv]||[]).length&&!S.rpLv)lv=LV.find(l=>(D[l]||[]).length)||'A1';
   const chips=LV.map(l=>{const st=rpStat(l),has=(D[l]||[]).length;return '<button class="'+(l===lv?'on':'')+'" onclick="S.rpLv=\''+l+'\';save();rpRender()">'+l+(has?' <small>'+st.done+'/10</small>':' <small>·</small>')+'</button>'}).join('');
   const arr=D[lv]||[],st=rpStat(lv),p=rpProg(lv);
-  let h='<div class="al-head"><div class="grow"><h2>Ruta de lectura</h2><p class="msg">10 textos por nivel con 10 preguntas cada uno. El vocabulario es del nivel (como mucho un nivel más y dos menos). Aprueba un texto con 70% o más. Al final de cada nivel hay un examen final (8/10 para aprobar).</p>'+(rpCert()?'<p class="msg"><b>🎓 Tu nivel de lectura certificado: '+rpCert()+'</b></p>':'')+'</div></div><div class="row seg">'+chips+'</div>';
+  let h='<div class="al-head"><div class="grow"><h2>Ruta de lectura</h2><p class="msg">10 textos por nivel con 10 preguntas cada uno. El vocabulario es del nivel (como mucho un nivel más y dos menos). Aprueba un texto con 14 de 20 o más. Al final de cada nivel hay un examen final (8/10 para aprobar).</p>'+(rpCert()?'<p class="msg"><b>🎓 Tu nivel de lectura certificado: '+rpCert()+'</b></p>':'')+'</div></div><div class="row seg">'+chips+'</div>';
   if(!arr.length){el.innerHTML=h+'<div class="sheet"><p class="msg">Los textos del nivel '+lv+' se están preparando. Pronto estarán aquí.</p></div>';return}
-  h+='<div class="sheet"><div class="row"><b class="grow">Nivel '+lv+' · '+st.done+' de '+arr.length+' textos aprobados</b><span class="msg">Promedio '+st.avg+'%</span></div><div style="height:8px;border-radius:6px;background:var(--p2);margin-top:8px;overflow:hidden"><div style="height:100%;width:'+Math.round(st.done/arr.length*100)+'%;background:var(--a)"></div></div>'+(st.done===arr.length?'<p class="msg" style="margin-top:8px">🏆 ¡Nivel '+lv+' completado! Puedes pasar al siguiente.</p>':'')+'</div>';
+  h+='<div class="sheet"><div class="row"><b class="grow">Nivel '+lv+' · '+st.done+' de '+arr.length+' textos aprobados</b><span class="msg">Promedio '+rdN20(null,st.avg)+'</span></div><div style="height:8px;border-radius:6px;background:var(--p2);margin-top:8px;overflow:hidden"><div style="height:100%;width:'+Math.round(st.done/arr.length*100)+'%;background:var(--a)"></div></div>'+(st.done===arr.length?'<p class="msg" style="margin-top:8px">🏆 ¡Nivel '+lv+' completado! Puedes pasar al siguiente.</p>':'')+'</div>';
   let nextDone=false;
   arr.forEach((t,i)=>{const x=p['t'+i],ok=x&&x.best>=70,rec=!ok&&!nextDone;if(rec)nextDone=true;
     const wc=t.paragraphs.join(' ').split(/\s+/).length;
-    h+='<button class="sheet rp-card" style="display:block;width:100%;text-align:left;margin-top:8px" onclick="rpOpen(\''+lv+'\','+i+')"><div class="row"><b class="grow">'+(i+1)+'. '+esc(t.title)+'</b>'+(ok?'<span class="badge" style="background:#4ade80;color:#000">✔ '+x.best+'%</span>':x?'<span class="badge">Mejor '+x.best+'%</span>':rec?'<span class="badge" style="background:var(--a);color:var(--on)">Siguiente</span>':'')+'</div><span class="msg">'+esc(t.topic||'')+' · '+wc+' palabras · '+t.qs.length+' preguntas'+(x?' · '+x.tries+' intento'+(x.tries>1?'s':''):'')+'</span></button>'});
+    h+='<button class="sheet rp-card" style="display:block;width:100%;text-align:left;margin-top:8px" onclick="rpOpen(\''+lv+'\','+i+')"><div class="row"><b class="grow">'+(i+1)+'. '+esc(t.title)+'</b>'+(x?rdBadge(ok,x.nota,x.best):rec?'<span class="badge" style="background:var(--a);color:var(--on)">Siguiente</span>':'')+'</div><span class="msg">'+esc(t.topic||'')+' · '+wc+' palabras · '+t.qs.length+' preguntas'+(x?' · '+x.tries+' intento'+(x.tries>1?'s':''):'')+'</span></button>'});
   const X=await rpxLoad(),xp=rpxP(lv),hasX=X&&X[lv];
-  h+='<button class="sheet rp-card" style="display:block;width:100%;text-align:left;margin-top:14px;border:1px solid var(--a)" onclick="rpxOpen(\''+lv+'\')"><div class="row"><b class="grow">🎓 Examen final del nivel '+lv+'</b>'+(xp&&xp.passed?'<span class="badge" style="background:#4ade80;color:#000">✔ Aprobado · '+xp.best+'%</span>':xp?'<span class="badge">Mejor '+xp.best+'%</span>':'')+'</div><span class="msg">'+(hasX?'Texto largo y difícil · 10 preguntas · aprueba con 8/10 (80%) para certificar tu nivel de lectura '+lv+(xp?' · '+xp.tries+' intento'+(xp.tries>1?'s':''):''):'Se está preparando')+'</span></button>';
+  h+='<button class="sheet rp-card" style="display:block;width:100%;text-align:left;margin-top:14px;border:1px solid var(--a)" onclick="rpxOpen(\''+lv+'\')"><div class="row"><b class="grow">🎓 Examen final del nivel '+lv+'</b>'+(xp?rdBadge(xp.passed,xp.nota,xp.best,'Aprobado'):'')+'</div><span class="msg">'+(hasX?'Texto largo y difícil · 10 preguntas · aprueba con 8 de 10 para certificar tu nivel de lectura '+lv+(xp?' · '+xp.tries+' intento'+(xp.tries>1?'s':''):''):'Se está preparando')+'</span></button>';
   el.innerHTML=h;
 }
 async function rpOpen(lv,i){
@@ -37,7 +37,7 @@ async function rpOpen(lv,i){
 let RPX={};
 async function rpxLoad(){const k=TL();if(RPX[k])return RPX[k];try{const r=await fetch('content/rpx_'+k+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)RPX[k]=await r.json();else if(r.status===404)RPX[k]={}}catch(e){}return RPX[k]||null}
 function rpxP(lv){S.rpx=S.rpx||{};return S.rpx[rpKey(lv)]||null}
-function rpxSave(lv,ok,n){S.rpx=S.rpx||{};const k=rpKey(lv),o=S.rpx[k]||{best:0,tries:0},pc=Math.round(ok/n*100);S.rpx[k]={best:Math.max(o.best||0,pc),last:pc,tries:(o.tries||0)+1,passed:!!o.passed||ok>=8,d:Date.now()};save()}
+function rpxSave(lv,ok,n,nt){S.rpx=S.rpx||{};const k=rpKey(lv),o=S.rpx[k]||{best:0,tries:0},pc=Math.round(ok/n*100);S.rpx[k]={nota:Math.max(o.nota!=null?o.nota:Math.round((o.best||0)/5),nt!=null?nt:Math.round(pc/5)),best:Math.max(o.best||0,pc),last:pc,tries:(o.tries||0)+1,passed:!!o.passed||ok>=8,d:Date.now()};save()}
 function rpCert(){let c=null;rpLvs().forEach(l=>{const x=rpxP(l);if(x&&x.passed)c=l});return c}
 async function rpxOpen(lv){
   const D=await rpxLoad();const t=D&&D[lv];if(!t){toast('El examen de '+lv+' se está preparando');return}

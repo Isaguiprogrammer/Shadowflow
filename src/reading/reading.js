@@ -93,10 +93,10 @@ function renderQs(){
   else{
     const n=qs.length,by={};let ok=0;
     qs.forEach((q,i)=>{const c=S.rd.answers[i]===q.answer;if(c)ok++;const t=QT[q.type]?q.type:'detail';(by[t]=by[t]||[0,0])[1]++;if(c)by[t][0]++});
-    const pct=Math.round(ok/n*100),lab=pct===100?'Excelente':pct>=80?'Muy bien':pct>=60?'Aceptable':'Necesitas repasar';
+    const pct=Math.round(ok/n*100),nota=rdNota(qs.map(q=>q.type),qs.map((q,i)=>S.rd.answers[i]===q.answer)),lab=pct===100?'Excelente':pct>=80?'Muy bien':pct>=60?'Aceptable':'Necesitas repasar';
     const TIP={main_idea:'Idea principal: lee la primera y la última oración de cada párrafo y descarta opciones que solo cubren un detalle.',inference:'Inferencia: busca la pista en el párrafo indicado y descarta lo que el texto no respalda, aunque suene lógico.',vocabulary:'Significado en contexto: sustituye cada opción en la frase y mira cuál mantiene el sentido del párrafo.',reference:'Referencia: busca hacia atrás el sustantivo o la idea más cercana que encaje en número y sentido.',tone:'Tono/actitud: fíjate en adjetivos, adverbios y conectores que muestran la opinión del autor.',detail:'Detalle: localiza la información exacta y desconfía de palabras extremas (always, never, only).',literal:'Detalle: localiza la información exacta y desconfía de palabras extremas (always, never, only).'};
     const weak=Object.keys(by).find(t=>by[t][0]<by[t][1]);
-    h+='<div class="sheet"><div class="sh">Resultado</div><div class="row"><span class="big">'+ok+'<small>/'+n+'</small></span><span class="badge" style="font-size:1rem">'+lab+'</span><span class="msg">'+pct+'% · '+Object.keys(by).map(t=>(QT[t]||QT.detail)[0]+' '+by[t][0]+'/'+by[t][1]).join(' · ')+'</span></div>'+
+    h+='<div class="sheet"><div class="sh">Tu nota</div><div class="row"><span class="big">'+nota+'<small>/20</small></span><span class="badge" style="font-size:1rem">'+lab+'</span><span class="msg">'+ok+' de '+n+' correctas · '+Object.keys(by).map(t=>(QT[t]||QT.detail)[0]+' '+by[t][0]+'/'+by[t][1]).join(' · ')+'</span></div>'+
       '<p class="msg" style="margin-top:6px">'+(weak?'Tip · '+TIP[weak]:'Excelente lectura: dominaste todos los tipos de pregunta.')+'</p>'+
       '<div class="row"><button onclick="rdRetry()">↻ Reintentar</button><button onclick="rdSol()">'+(S.rd.sol?'🙈 Ocultar explicaciones':'👁 Ver explicaciones')+'</button>'+(st.path?'':'<button class="on" onclick="rdGen()">✨ Nueva historia</button>')+'</div></div>';
   }
@@ -115,7 +115,7 @@ function rdGrade(){
   S.rd.graded=true;
   const ok=st.questions.filter((q,i)=>S.rd.answers[i]===q.answer).length;
   S.hist.rd.push({d:Date.now(),level:st.level,ok,n});S.hist.rd=S.hist.rd.slice(-30);
-  if(st.path){if(st.path.exam)rpxSave(st.path.lv,ok,n);else rpSave(st.path.lv,st.path.i,ok,n)}
+  if(st.path){const nt=rdNota(st.questions.map(q=>q.type),st.questions.map((q,i)=>S.rd.answers[i]===q.answer));if(st.path.exam)rpxSave(st.path.lv,ok,n,nt);else rpSave(st.path.lv,st.path.i,ok,n,nt)}
   save();bumpStats(Math.round(ok/n*100));renderQs();rdAutoSave();
 }
 function rdRetry(){S.rd.answers=[];S.rd.graded=false;S.rd.sol=false;save();renderQs();$('r-qs').scrollIntoView({behavior:'smooth'})}

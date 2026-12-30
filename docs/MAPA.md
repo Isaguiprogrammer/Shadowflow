@@ -133,7 +133,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/reading/guardados-y-ruta.js` · 91 líneas, 10 KB · 23. READING: TEXTOS GUARDADOS
 - `src/reading/libros.js` · 137 líneas, 15 KB · 24. LIBROS (Project Gutenberg / Gutendex)
 - `src/reading/practica.js` · 43 líneas, 11 KB · LECTURA: por habilidad, formatos de examen, tiempo y resumen
-- `src/reading/reading-en.js` · 146 líneas, 35 KB · LECTURA EN INGLÉS: ReadingModule (A1–C2) ===================== Textos en content/read_en.j
+- `src/reading/reading-en.js` · 153 líneas, 36 KB · LECTURA EN INGLÉS: ReadingModule (A1–C2) ===================== Textos en content/read_en.j
 
 ## seguimiento
 - `src/seguimiento/estilos.css` · 10 líneas, 2 KB
