@@ -36,6 +36,7 @@ inicio/pc.css
 bienvenida/cel.css
 bienvenida/pc.css
 speaking/mivoz.css
+speaking/dilo.css
 aprender/cel.css
 aprender/pc.css
 vocabulario/cel.css
@@ -87,6 +88,7 @@ vocabulario/mis-clases.js
 gramatica/use-of-english.js
 speaking/speaking.js
 speaking/frases.js
+speaking/dilo.js
 video/practica.js
 video/buscar-y-guardados.js
 ajustes/ajustes.js

@@ -24,17 +24,16 @@ function mvCard(){if(!window.MediaRecorder||!navigator.mediaDevices||!mvPhrase()
     '<button class="'+(MV.rec?'rec':'on')+'" onclick="mvRec()">'+(MV.rec?'■ Parar':a?'🎙 Grabar otra vez':'🎙 Grabarme')+'</button></div></section>'}
 /* ---- reto a un amigo: viaja en el enlace, sin servidor ---- */
 const RT_K='sf_reto';
-try{const q=new URLSearchParams(location.search),m=/^(A1|A2|B1|B2|C1|C2)\.([0-5])\.(\d{1,3})$/.exec(q.get('reto')||'');
+try{const q=new URLSearchParams(location.search),m=/^(A1|A2|B1|B2|C1|C2)\.([0-5]|1\d{2})\.(\d{1,3})$/.exec(q.get('reto')||'');
   if(m){localStorage.setItem(RT_K,JSON.stringify({lv:m[1],i:+m[2],p:Math.min(100,+m[3])}));history.replaceState(null,'',location.pathname+location.hash)}}catch(e){}
-const rtGet=()=>{try{const r=JSON.parse(localStorage.getItem(RT_K));return r&&FRS[r.lv]&&FRS[r.lv][r.i]?r:null}catch(e){return null}};
+const rtGet=()=>{try{const r=JSON.parse(localStorage.getItem(RT_K));return r&&dtFr(r.lv,r.i)?r:null}catch(e){return null}};
 function rtDrop(){try{localStorage.removeItem(RT_K)}catch(e){}sfExtra()}
-function rtCard(){const r=rtGet();if(!r||TL()!=='en')return '';return '<section class="sf-mv sf-rt"><h3>Un amigo te retó</h3><p class="msg">Di esta frase. A tu amigo se le entendió el '+(+r.p)+' %.</p><p class="sf-q" lang="en-GB">'+esc(FRS[r.lv][r.i][0])+'</p><div class="sf-b"><button class="on" onclick="rtGo()">Aceptar el reto</button><button onclick="rtDrop()">Ahora no</button></div></section>'}
-async function rtGo(){const r=rtGet();if(!r)return;rtDrop();FRS_ST().lv=r.lv;await spLoad();show('speak');mnGo('speak','frs');frsOpen(r.i)}
-async function rtShare(){const lv=FRS_RUN.on,i=FRS_RUN.i,p=FRS_RUN.f&&FRS_RUN.f.pct;if(!lv||p==null)return;
-  const url=location.origin+location.pathname+'?reto='+lv+'.'+i+'.'+p,text='Dije «'+FRS[lv][i][0]+'» y se me entendió el '+p+' %. ¿Me ganas?';
+function rtCard(){const r=rtGet();if(!r||TL()!=='en')return '';return '<section class="sf-mv sf-rt"><h3>Un amigo te retó</h3><p class="msg">Di esta frase. A tu amigo se le entendió el '+(+r.p)+' %.</p><p class="sf-q" lang="en-GB">'+esc(dtFr(r.lv,r.i)[0])+'</p><div class="sf-b"><button class="on" onclick="rtGo()">Aceptar el reto</button><button onclick="rtDrop()">Ahora no</button></div></section>'}
+async function rtGo(){const r=rtGet();if(!r)return;rtDrop();await dtLoad();await spLoad();show('speak');mnGo('speak','frs');dtGo([dtItem('f',dtFr(r.lv,r.i),r.lv)],'Reto',{rt:1})}
+async function rtShare(){const q=dtQ(),f=DT.f,i=q&&q.k==='f'?dtFi(q.lv,q.t):-1;if(!f||f.pct==null||i<0)return;
+  const url=location.origin+location.pathname+'?reto='+q.lv+'.'+i+'.'+f.pct,text='Dije «'+q.t+'» y se me entendió el '+f.pct+' %. ¿Me ganas?';
   try{if(navigator.share){await navigator.share({title:'Reto de Replay Me',text,url});return}}catch(e){if(e&&e.name==='AbortError')return}
   window.open('https://wa.me/?text='+encodeURIComponent(text+' '+url),'_blank','noopener')}
-{const _f=frsRun;frsRun=function(){let h=_f.apply(this,arguments);const f=FRS_RUN.f;if(f&&f.pct!=null)h=h.replace(/<\/div><\/div>$/,'<button class="sf-share" onclick="rtShare()">Retar a un amigo</button></div></div>');return h}}
 /* ---- las dos tarjetas en Inicio ---- */
 function sfExtra(){const el=$('home');if(!el)return;el.querySelectorAll('.sf-mv').forEach(x=>x.remove());if(!el.querySelector('.ms')||!S.onboarded)return;
   const r=rtCard(),m=mvCard();if(r)el.insertAdjacentHTML('afterbegin',r);if(m)el.insertAdjacentHTML('beforeend',m)}

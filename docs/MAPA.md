@@ -141,12 +141,14 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 
 ## speaking
 - `src/speaking/mivoz.css` · 10 líneas, 1 KB
-- `src/speaking/estilos.css` · 20 líneas, 2 KB
+- `src/speaking/dilo.css` · 42 líneas, 8 KB
+- `src/speaking/estilos.css` · 1 líneas, 1 KB
 - `src/speaking/cel.css` · 3 líneas, 1 KB
 - `src/speaking/pc.css` · 3 líneas, 1 KB
 - `src/speaking/speaking.js` · 858 líneas, 214 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
-- `src/speaking/frases.js` · 41 líneas, 8 KB · SPEAKING · REPETIR FRASES: escucha, dilas y mira qué se entendió
-- `src/speaking/mivoz.js` · 41 líneas, 6 KB · MI VOZ (antes y hoy) y RETO A UN AMIGO
+- `src/speaking/frases.js` · 12 líneas, 4 KB · SPEAKING · DILO TÚ: las 36 frases base (la pantalla está en dilo.js)
+- `src/speaking/dilo.js` · 122 líneas, 27 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
+- `src/speaking/mivoz.js` · 40 líneas, 6 KB · MI VOZ (antes y hoy) y RETO A UN AMIGO
 
 ## video
 - `src/video/estilos.css` · 21 líneas, 3 KB

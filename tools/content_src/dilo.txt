@@ -1,0 +1,1008 @@
+# w A1 👋 Saludos
+hello|hola
+goodbye|adiós
+please|por favor
+thank you|gracias
+sorry|perdón
+good morning|buenos días
+good night|buenas noches
+welcome|bienvenido
+yes|sí
+friend|amigo
+# w A1 🍎 Comida
+apple|manzana
+bread|pan
+water|agua
+milk|leche
+egg|huevo
+rice|arroz
+chicken|pollo
+cheese|queso
+coffee|café
+juice|jugo
+# w A1 🏠 La casa
+house|casa
+kitchen|cocina
+bathroom|baño
+bedroom|dormitorio
+door|puerta
+window|ventana
+table|mesa
+chair|silla
+bed|cama
+garden|jardín
+# w A1 👪 Familia
+mother|madre
+father|padre
+brother|hermano
+sister|hermana
+son|hijo
+daughter|hija
+grandmother|abuela
+husband|esposo
+wife|esposa
+baby|bebé
+# w A1 🔢 Números
+one|uno
+three|tres
+five|cinco
+eight|ocho
+eleven|once
+twelve|doce
+thirteen|trece
+twenty|veinte
+thirty|treinta
+hundred|cien
+# w A1 📅 Días y tiempo
+Monday|lunes
+Tuesday|martes
+Wednesday|miércoles
+Thursday|jueves
+Saturday|sábado
+today|hoy
+tomorrow|mañana
+yesterday|ayer
+month|mes
+year|año
+# w A1 🎨 Colores y ropa
+red|rojo
+yellow|amarillo
+green|verde
+orange|anaranjado
+white|blanco
+black|negro
+shirt|camisa
+shoes|zapatos
+jacket|chaqueta
+pants|pantalón
+# w A1 🐶 Animales
+dog|perro
+cat|gato
+bird|pájaro
+fish|pez
+horse|caballo
+cow|vaca
+mouse|ratón
+bear|oso
+lion|león
+snake|serpiente
+# w A2 🚌 Moverse
+station|estación
+street|calle
+bridge|puente
+bicycle|bicicleta
+ticket|boleto
+traffic|tráfico
+corner|esquina
+airport|aeropuerto
+driver|conductor
+journey|viaje
+# w A2 🌧 El clima
+weather|clima
+cloudy|nublado
+windy|ventoso
+storm|tormenta
+snow|nieve
+warm|cálido
+cold|frío
+sunshine|sol
+umbrella|paraguas
+temperature|temperatura
+# w A2 🍽 Restaurante
+menu|menú
+bill|cuenta
+waiter|mesero
+fork|tenedor
+knife|cuchillo
+spoon|cuchara
+vegetables|verduras
+soup|sopa
+dessert|postre
+delicious|delicioso
+# w A2 🩺 El cuerpo
+head|cabeza
+mouth|boca
+tooth|diente
+throat|garganta
+shoulder|hombro
+stomach|estómago
+knee|rodilla
+finger|dedo
+heart|corazón
+headache|dolor de cabeza
+# w A2 🛒 Compras
+cheap|barato
+expensive|caro
+receipt|recibo
+price|precio
+size|talla
+money|dinero
+change|cambio
+discount|descuento
+market|mercado
+customer|cliente
+# w A2 😊 Cómo te sientes
+happy|feliz
+tired|cansado
+angry|enojado
+bored|aburrido
+excited|emocionado
+worried|preocupado
+hungry|con hambre
+thirsty|con sed
+surprised|sorprendido
+scared|asustado
+# w A2 💼 Trabajos
+nurse|enfermera
+teacher|profesor
+engineer|ingeniero
+lawyer|abogado
+cook|cocinero
+farmer|agricultor
+builder|albañil
+dentist|dentista
+police officer|policía
+hairdresser|peluquero
+# w A2 🏃 Cada día
+breakfast|desayuno
+lunch|almuerzo
+shower|ducha
+homework|tarea
+exercise|ejercicio
+early|temprano
+usually|normalmente
+sometimes|a veces
+always|siempre
+weekend|fin de semana
+# w B1 💻 Oficina
+meeting|reunión
+schedule|horario
+colleague|colega
+salary|sueldo
+deadline|fecha límite
+interview|entrevista
+experience|experiencia
+company|empresa
+answer|respuesta
+knowledge|conocimiento
+# w B1 ✈ De viaje
+luggage|equipaje
+flight|vuelo
+passenger|pasajero
+passport|pasaporte
+abroad|en el extranjero
+island|isla
+customs|aduana
+delay|retraso
+souvenir|recuerdo
+reservation|reserva
+# w B1 🧠 Cómo es la gente
+honest|honesto
+shy|tímido
+patient|paciente
+stubborn|terco
+generous|generoso
+lazy|flojo
+reliable|confiable
+jealous|celoso
+confident|seguro de sí
+selfish|egoísta
+# w B1 🌳 Naturaleza
+environment|medio ambiente
+pollution|contaminación
+earthquake|terremoto
+desert|desierto
+waste|desperdicio
+energy|energía
+climate|clima de una región
+wildlife|fauna
+drought|sequía
+recycle|reciclar
+# w B1 📱 Tecnología
+password|contraseña
+screen|pantalla
+keyboard|teclado
+download|descargar
+device|aparato
+battery|batería
+wireless|inalámbrico
+file|archivo
+search engine|buscador
+update|actualización
+# w B1 🎓 Estudios
+subject|materia
+degree|título universitario
+exam|examen
+science|ciencia
+history|historia
+language|idioma
+library|biblioteca
+research|investigación
+improve|mejorar
+mistake|error
+# w B1 💊 Salud
+medicine|medicina
+prescription|receta médica
+fever|fiebre
+cough|tos
+injury|lesión
+healthy|saludable
+disease|enfermedad
+pain|dolor
+surgery|cirugía
+recover|recuperarse
+# w B1 🔤 Difíciles de decir
+comfortable|cómodo
+chocolate|chocolate
+clothes|ropa
+world|mundo
+girl|chica
+beach|playa
+enough|suficiente
+through|a través de
+thought|pensamiento
+beautiful|hermoso
+# w B2 📈 Negocios
+entrepreneur|emprendedor
+revenue|ingresos
+invoice|factura
+negotiate|negociar
+launch|lanzar
+budget|presupuesto
+wholesale|al por mayor
+warehouse|almacén
+profit|ganancia
+bankruptcy|bancarrota
+# w B2 📰 Noticias
+headline|titular
+source|fuente
+issue|asunto
+crime|delito
+witness|testigo
+government|gobierno
+election|elección
+protest|protesta
+journalist|periodista
+awareness|conciencia
+# w B2 ❤ Relaciones
+trust|confianza
+argue|discutir
+engaged|comprometido
+divorce|divorcio
+acquaintance|conocido
+relative|pariente
+childhood|niñez
+support|apoyo
+loneliness|soledad
+gratitude|gratitud
+# w B2 🎭 Arte y cultura
+audience|público
+sculpture|escultura
+novel|novela
+plot|trama
+rehearsal|ensayo
+exhibition|exposición
+masterpiece|obra maestra
+performance|actuación
+playwright|dramaturgo
+genre|género
+# w B2 ⚖ Leyes
+guilty|culpable
+judge|juez
+evidence|pruebas
+lawsuit|demanda
+prison|prisión
+fine|multa
+jury|jurado
+sentence|condena
+innocent|inocente
+theft|robo
+# w B2 😤 Emociones fuertes
+overwhelmed|agobiado
+frustrated|frustrado
+relieved|aliviado
+embarrassed|avergonzado
+disappointed|decepcionado
+exhausted|agotado
+furious|furioso
+anxious|ansioso
+thrilled|encantado
+ashamed|con vergüenza
+# w B2 🤐 Letras mudas
+though|aunque
+debt|deuda
+doubt|duda
+half|mitad
+wrist|muñeca
+muscle|músculo
+castle|castillo
+sword|espada
+psychology|psicología
+plumber|plomero
+# w B2 👅 Trabalenguas
+squirrel|ardilla
+rural|rural
+sixth|sexto
+clothing|vestimenta
+throughout|a lo largo de
+literally|literalmente
+particularly|especialmente
+determined|decidido
+width|ancho
+strengths|fortalezas
+# w C1 💬 Debatir
+nevertheless|sin embargo
+thorough|minucioso
+albeit|aunque sea
+hence|por lo tanto
+controversy|polémica
+bias|sesgo
+reluctant|reacio
+compelling|convincente
+assumption|suposición
+drawback|desventaja
+# w C1 🔬 Ciencia
+hypothesis|hipótesis
+phenomenon|fenómeno
+breakthrough|gran avance
+laboratory|laboratorio
+variable|variable
+molecule|molécula
+vaccine|vacuna
+analysis|análisis
+measurement|medición
+species|especie
+# w C1 🏛 Política
+bureaucracy|burocracia
+legislation|legislación
+sovereignty|soberanía
+parliament|parlamento
+diplomat|diplomático
+campaign|campaña
+regime|régimen
+policy|política pública
+welfare|bienestar social
+treaty|tratado
+# w C1 💹 Economía
+inflation|inflación
+unemployment|desempleo
+mortgage|hipoteca
+inequality|desigualdad
+shareholder|accionista
+subsidy|subsidio
+currency|moneda
+recession|recesión
+wealth|riqueza
+scarcity|escasez
+# w C1 🧐 Personalidad
+conscientious|responsable y cuidadoso
+arrogant|arrogante
+charismatic|carismático
+resilient|resistente
+meticulous|meticuloso
+naive|ingenuo
+witty|ingenioso
+ruthless|despiadado
+eloquent|elocuente
+considerate|considerado
+# w C1 🥘 Cocina fina
+recipe|receta de cocina
+ingredient|ingrediente
+flavor|sabor
+cuisine|gastronomía
+garnish|decorar un plato
+nutritious|nutritivo
+raw|crudo
+herbs|hierbas
+appetizer|entrada
+leftovers|sobras
+# w C1 🎙 Acento traicionero
+photograph|fotografía
+photographer|fotógrafo
+photographic|fotográfico
+economy|economía
+economic|económico
+democracy|democracia
+democratic|democrático
+politician|político
+advertisement|anuncio
+catastrophe|catástrofe
+# w C1 🤔 Raras de decir
+queue|fila
+choir|coro
+colonel|coronel
+recipient|destinatario
+aisle|pasillo
+yacht|yate
+height|altura
+gauge|medidor
+salmon|salmón
+subtle|sutil
+# w C2 📜 Palabras cultas
+ubiquitous|omnipresente
+ephemeral|efímero
+quintessential|por excelencia
+idiosyncrasy|peculiaridad
+paradigm|paradigma
+juxtaposition|yuxtaposición
+serendipity|hallazgo afortunado
+dichotomy|dicotomía
+epitome|máximo ejemplo
+hyperbole|hipérbole
+# w C2 🗣 Hablar con precisión
+candid|franco
+articulate|expresarse bien
+rhetoric|retórica
+ambiguous|ambiguo
+concede|reconocer
+allude|aludir
+reiterate|reiterar
+succinct|conciso
+verbose|palabrero
+pertinent|pertinente
+# w C2 ⚕ Medicina
+diagnosis|diagnóstico
+anesthetic|anestesia
+chronic|crónico
+pneumonia|neumonía
+symptom|síntoma
+contagious|contagioso
+physician|médico
+rehabilitation|rehabilitación
+hemorrhage|hemorragia
+immunity|inmunidad
+# w C2 🕵 Engaños
+deceitful|mentiroso
+conspiracy|conspiración
+fraudulent|fraudulento
+clandestine|clandestino
+hypocrisy|hipocresía
+scheme|plan turbio
+forgery|falsificación
+subterfuge|artimaña
+scrutiny|escrutinio
+plausible|creíble
+# w C2 🌌 Ideas profundas
+conscience|conciencia moral
+consciousness|estado consciente
+existential|existencial
+ethical|ético
+finite|finito
+infinite|infinito
+transcend|trascender
+virtue|virtud
+mortality|mortalidad
+philosophy|filosofía
+# w C2 🔥 Conflicto
+belligerent|agresivo
+hostility|hostilidad
+retaliate|tomar represalias
+truce|tregua
+siege|asedio
+reconcile|reconciliar
+grievance|queja formal
+animosity|animadversión
+turmoil|agitación
+coup|golpe de Estado
+# w C2 🥖 Del francés
+entourage|séquito
+rendezvous|encuentro
+cliché|cliché
+façade|fachada
+silhouette|silueta
+bouquet|ramo
+connoisseur|conocedor
+lingerie|ropa interior
+memoir|memorias
+debris|escombros
+# w C2 🤯 Las más difíciles
+worcestershire|salsa inglesa
+otorhinolaryngologist|otorrinolaringólogo
+anemone|anémona
+isthmus|istmo
+mischievous|travieso
+onomatopoeia|onomatopeya
+phlegm|flema
+synecdoche|sinécdoque
+rhythm|ritmo
+indefatigable|incansable
+# f A1 👋 Preséntate
+Hi, my name is Carlos.|Hola, me llamo Carlos.
+I'm from Peru.|Soy de Perú.
+Nice to meet you.|Mucho gusto.
+How are you today?|¿Cómo estás hoy?
+I'm twenty years old.|Tengo veinte años.
+I live with my parents.|Vivo con mis padres.
+I speak Spanish and English.|Hablo español e inglés.
+What's your name?|¿Cómo te llamas?
+Where are you from?|¿De dónde eres?
+See you tomorrow!|¡Nos vemos mañana!
+# f A1 ☕ En la cafetería
+A coffee, please.|Un café, por favor.
+Can I have some water?|¿Me da un poco de agua?
+How much is it?|¿Cuánto cuesta?
+I don't like milk.|No me gusta la leche.
+I want a sandwich.|Quiero un sándwich.
+It's very good.|Está muy rico.
+Can I pay by card?|¿Puedo pagar con tarjeta?
+Is this seat free?|¿Está libre este asiento?
+For here or to go?|¿Para aquí o para llevar?
+Keep the change.|Quédese con el vuelto.
+# f A1 👪 Mi familia
+I have two sisters.|Tengo dos hermanas.
+This is my brother.|Este es mi hermano.
+My mother is a teacher.|Mi mamá es profesora.
+Are you married?|¿Estás casado?
+She has three children.|Ella tiene tres hijos.
+My father works a lot.|Mi papá trabaja mucho.
+We have a small dog.|Tenemos un perro pequeño.
+Who is that man?|¿Quién es ese hombre?
+My grandmother lives with us.|Mi abuela vive con nosotros.
+I love my family.|Amo a mi familia.
+# f A1 🧭 Dónde queda
+Where is the bathroom?|¿Dónde está el baño?
+It's on the left.|Está a la izquierda.
+Go straight, please.|Siga de frente, por favor.
+Is it far from here?|¿Está lejos de aquí?
+The bank is over there.|El banco está por allá.
+I'm lost.|Estoy perdido.
+It's next to the park.|Está al lado del parque.
+Can you help me?|¿Me puedes ayudar?
+Turn right at the corner.|Dobla a la derecha en la esquina.
+Thanks for your help.|Gracias por tu ayuda.
+# f A1 🕒 Mi día
+I get up at six.|Me levanto a las seis.
+What time is it?|¿Qué hora es?
+I go to work by bus.|Voy al trabajo en bus.
+We have lunch at one.|Almorzamos a la una.
+I'm tired today.|Hoy estoy cansado.
+I study English every day.|Estudio inglés todos los días.
+She works at night.|Ella trabaja de noche.
+I watch TV after dinner.|Veo televisión después de cenar.
+It's time to go home.|Es hora de ir a casa.
+I go to bed late.|Me acuesto tarde.
+# f A1 🏫 En clase
+I don't understand.|No entiendo.
+Can you repeat that, please?|¿Puede repetir eso, por favor?
+Please speak more slowly.|Por favor, hable más despacio.
+What does this word mean?|¿Qué significa esta palabra?
+How do you say "gato"?|¿Cómo se dice «gato»?
+Open your books, please.|Abran sus libros, por favor.
+I have a question.|Tengo una pregunta.
+How do you spell it?|¿Cómo se escribe?
+Is this right?|¿Está bien esto?
+I forgot my notebook.|Olvidé mi cuaderno.
+# f A2 🍽 En el restaurante
+A table for two, please.|Una mesa para dos, por favor.
+Could I see the menu?|¿Podría ver el menú?
+What do you recommend?|¿Qué me recomienda?
+I'd like the chicken soup.|Quisiera la sopa de pollo.
+I'm allergic to nuts.|Soy alérgico a las nueces.
+Can we have the bill, please?|¿Nos trae la cuenta, por favor?
+This isn't what I ordered.|Esto no es lo que pedí.
+The food was delicious.|La comida estuvo deliciosa.
+Is the service included?|¿Está incluido el servicio?
+Could I have some more bread?|¿Me trae un poco más de pan?
+# f A2 ✈ En el aeropuerto
+Where do I check in?|¿Dónde hago el check-in?
+Here's my passport.|Aquí está mi pasaporte.
+I only have one bag.|Solo tengo una maleta.
+Can I have a window seat?|¿Me da un asiento junto a la ventana?
+What time do we board?|¿A qué hora abordamos?
+My flight is delayed.|Mi vuelo está retrasado.
+I'm here on holiday.|Estoy aquí de vacaciones.
+I'm staying for ten days.|Me quedo diez días.
+My suitcase didn't arrive.|Mi maleta no llegó.
+Where can I get a taxi?|¿Dónde puedo tomar un taxi?
+# f A2 📞 Por teléfono
+Hello, who's calling?|Hola, ¿quién llama?
+Can I speak to Anna?|¿Puedo hablar con Anna?
+She's not here right now.|Ella no está en este momento.
+Can I leave a message?|¿Puedo dejar un mensaje?
+I'll call you back later.|Te devuelvo la llamada más tarde.
+Sorry, wrong number.|Disculpe, número equivocado.
+I can't hear you very well.|No te oigo muy bien.
+Could you say that again?|¿Podrías decirlo otra vez?
+My battery is almost dead.|Casi no tengo batería.
+Thanks for calling.|Gracias por llamar.
+# f A2 🛍 De compras
+I'm just looking, thanks.|Solo estoy mirando, gracias.
+Do you have a smaller size?|¿Tiene una talla más pequeña?
+Can I try this on?|¿Puedo probarme esto?
+It doesn't fit me.|No me queda bien.
+Do you have it in blue?|¿Lo tiene en azul?
+That's too expensive for me.|Eso es muy caro para mí.
+I'll take this one.|Me llevo este.
+Where are the fitting rooms?|¿Dónde están los probadores?
+I'd like to return this shirt.|Quisiera devolver esta camisa.
+Can I have the receipt?|¿Me da el recibo?
+# f A2 🩺 En el doctor
+I don't feel very well.|No me siento muy bien.
+I have a sore throat.|Me duele la garganta.
+My back hurts a lot.|Me duele mucho la espalda.
+How long have you been sick?|¿Hace cuánto está enfermo?
+I've had a fever since Monday.|Tengo fiebre desde el lunes.
+Take this twice a day.|Tome esto dos veces al día.
+You should rest at home.|Debería descansar en casa.
+Is it serious?|¿Es grave?
+Do I need an appointment?|¿Necesito una cita?
+I feel much better now.|Ahora me siento mucho mejor.
+# f A2 🎉 Fin de semana
+What did you do yesterday?|¿Qué hiciste ayer?
+I went to the cinema.|Fui al cine.
+We had a great time.|La pasamos muy bien.
+Are you free on Saturday?|¿Estás libre el sábado?
+Let's meet at eight.|Nos vemos a las ocho.
+I stayed at home and slept.|Me quedé en casa y dormí.
+Do you want to come?|¿Quieres venir?
+I can't, I'm working tomorrow.|No puedo, mañana trabajo.
+That sounds like fun.|Suena divertido.
+I'm going to visit my cousin.|Voy a visitar a mi primo.
+# f B1 💼 Entrevista de trabajo
+I've been working in sales for three years.|Llevo tres años trabajando en ventas.
+I'm good at solving problems quickly.|Soy bueno resolviendo problemas con rapidez.
+Could you tell me more about the job?|¿Me podría contar más sobre el puesto?
+I left because I wanted a new challenge.|Me fui porque quería un nuevo reto.
+I work well both alone and in a team.|Trabajo bien tanto solo como en equipo.
+What would my working hours be?|¿Cuál sería mi horario de trabajo?
+I'm available to start next month.|Puedo empezar el próximo mes.
+I learned a lot from my last boss.|Aprendí mucho de mi último jefe.
+I'd like to improve my English at work.|Me gustaría mejorar mi inglés en el trabajo.
+When will I hear from you?|¿Cuándo tendré noticias de ustedes?
+# f B1 🏨 En el hotel
+I booked a double room for three nights.|Reservé una habitación doble por tres noches.
+What time is breakfast served?|¿A qué hora se sirve el desayuno?
+The air conditioning in my room isn't working.|El aire acondicionado de mi habitación no funciona.
+Could you send someone to fix it?|¿Podría enviar a alguien a arreglarlo?
+Is there a quieter room available?|¿Hay una habitación más tranquila disponible?
+I think there's a mistake in the bill.|Creo que hay un error en la cuenta.
+Can we leave our luggage here until five?|¿Podemos dejar el equipaje aquí hasta las cinco?
+I've lost the key to my room.|Perdí la llave de mi habitación.
+How do I connect to the internet?|¿Cómo me conecto a internet?
+We really enjoyed our stay, thank you.|Disfrutamos mucho la estadía, gracias.
+# f B1 💬 Dar tu opinión
+In my opinion, it's a great idea.|En mi opinión, es una gran idea.
+I totally agree with what you said.|Estoy totalmente de acuerdo con lo que dijiste.
+I'm not sure that's true.|No estoy seguro de que eso sea cierto.
+I see your point, but I disagree.|Entiendo tu punto, pero no estoy de acuerdo.
+It depends on how much time we have.|Depende de cuánto tiempo tengamos.
+What do you think about this plan?|¿Qué piensas de este plan?
+I'd rather stay here than go out.|Prefiero quedarme aquí que salir.
+That's exactly what I was thinking.|Eso es justo lo que estaba pensando.
+I used to think so, but not anymore.|Antes pensaba así, pero ya no.
+Let me explain why I think that.|Déjame explicarte por qué pienso eso.
+# f B1 🤝 Pedir favores
+Would you mind opening the window?|¿Te molestaría abrir la ventana?
+Could you give me a hand with this?|¿Me podrías dar una mano con esto?
+I was wondering if you could help me.|Quería saber si me podrías ayudar.
+Do you think I could borrow your car?|¿Crees que podría usar tu carro?
+Can you remind me to call her tonight?|¿Me recuerdas que la llame esta noche?
+I'm sorry, but I'm really busy right now.|Lo siento, pero ahora estoy muy ocupado.
+Of course, I'd be happy to help.|Claro, con gusto te ayudo.
+I really appreciate your help.|De verdad agradezco tu ayuda.
+Could you keep an eye on my bag?|¿Podrías cuidar mi bolso un momento?
+Let me know if you need anything.|Avísame si necesitas algo.
+# f B1 😤 Quejarse con educación
+Excuse me, I've been waiting for an hour.|Disculpe, llevo una hora esperando.
+I'm afraid there's a problem with my order.|Me temo que hay un problema con mi pedido.
+This phone stopped working after two days.|Este teléfono dejó de funcionar a los dos días.
+I'd like to speak to the manager, please.|Quisiera hablar con el gerente, por favor.
+I'd like to get my money back.|Quisiera que me devuelvan mi dinero.
+Nobody told me about the extra cost.|Nadie me avisó del costo adicional.
+Could you turn the music down a little?|¿Podría bajar un poco la música?
+The website says it's still in stock.|La página dice que todavía hay.
+I expected better service than this.|Esperaba un servicio mejor que este.
+How soon can you fix the problem?|¿Qué tan pronto pueden resolver el problema?
+# f B1 📖 Contar algo
+You won't believe what happened to me today.|No vas a creer lo que me pasó hoy.
+I was walking home when it started to rain.|Iba caminando a casa cuando empezó a llover.
+I had never seen anything like that before.|Nunca había visto algo así antes.
+At first I didn't recognize her.|Al principio no la reconocí.
+We ended up laughing about it.|Terminamos riéndonos de eso.
+It turned out that the shop was closed.|Resultó que la tienda estaba cerrada.
+I was so nervous that I forgot everything.|Estaba tan nervioso que olvidé todo.
+Luckily, a neighbor had an extra key.|Por suerte, un vecino tenía otra llave.
+It was the best trip of my life.|Fue el mejor viaje de mi vida.
+I wish you had been there with us.|Ojalá hubieras estado allí con nosotros.
+# f B2 📊 En una reunión
+Let's go over the main points one more time.|Repasemos los puntos principales una vez más.
+Could we move on to the next topic?|¿Podríamos pasar al siguiente tema?
+I'd like to add something to what Laura said.|Quisiera agregar algo a lo que dijo Laura.
+We're running out of time, so let's be brief.|Se nos acaba el tiempo, así que seamos breves.
+I'll send everyone a summary by tomorrow morning.|Les enviaré a todos un resumen mañana temprano.
+Who's going to be in charge of the budget?|¿Quién va a estar a cargo del presupuesto?
+We should have dealt with this weeks ago.|Debimos haber resuelto esto hace semanas.
+Can you walk us through the numbers?|¿Nos puedes explicar los números paso a paso?
+Let's put that idea on hold for now.|Dejemos esa idea en pausa por ahora.
+Does anyone have any questions before we finish?|¿Alguien tiene preguntas antes de terminar?
+# f B2 ⚖ Debatir
+You have a point, but there's another side to it.|Tienes razón en parte, pero hay otro lado.
+I'm not convinced that would actually work.|No estoy convencido de que eso funcione de verdad.
+The advantages clearly outweigh the disadvantages.|Las ventajas claramente superan a las desventajas.
+What makes you think people would agree to that?|¿Qué te hace pensar que la gente aceptaría eso?
+That may be true in some cases, but not always.|Puede ser cierto en algunos casos, pero no siempre.
+Let's look at this from a different angle.|Veamos esto desde otro ángulo.
+I couldn't agree with you more.|No podría estar más de acuerdo contigo.
+There's no evidence to support that claim.|No hay pruebas que apoyen esa afirmación.
+The real question is whether we can afford it.|La verdadera pregunta es si podemos pagarlo.
+I think you're missing the point here.|Creo que no estás entendiendo lo importante aquí.
+# f B2 🔮 Lo que hubiera pasado
+If I had known, I would have told you.|Si lo hubiera sabido, te lo habría dicho.
+I should have listened to my mother.|Debí haber escuchado a mi mamá.
+You could have called me at any time.|Me pudiste haber llamado a cualquier hora.
+What would you do if you were me?|¿Qué harías si fueras yo?
+If only I had started saving earlier.|Ojalá hubiera empezado a ahorrar antes.
+He must have missed the last train.|Debe de haber perdido el último tren.
+Things might have been very different.|Las cosas pudieron haber sido muy distintas.
+I wouldn't have made it without your support.|No lo habría logrado sin tu apoyo.
+Suppose you won the lottery, would you quit your job?|Supón que ganas la lotería, ¿dejarías tu trabajo?
+I regret not learning English when I was younger.|Me arrepiento de no haber aprendido inglés de joven.
+# f B2 🏦 Trámites y problemas
+I'm calling about a charge I don't recognize.|Llamo por un cobro que no reconozco.
+I've already filled in this form twice.|Ya llené este formulario dos veces.
+Could you put that in writing, please?|¿Podría ponerlo por escrito, por favor?
+How long does the whole process usually take?|¿Cuánto suele demorar todo el proceso?
+My card was blocked without any warning.|Bloquearon mi tarjeta sin ningún aviso.
+Is there any way to speed this up?|¿Hay alguna forma de acelerar esto?
+I was told to bring two copies of my contract.|Me dijeron que trajera dos copias de mi contrato.
+Can I speak to someone who can solve this?|¿Puedo hablar con alguien que pueda resolver esto?
+I'd like to cancel my subscription right away.|Quisiera cancelar mi suscripción de inmediato.
+Thank you for sorting it out so quickly.|Gracias por resolverlo tan rápido.
+# f B2 💔 Hablar de sentimientos
+I didn't mean to hurt your feelings.|No quise herir tus sentimientos.
+It's been bothering me for quite a while.|Me viene molestando desde hace bastante tiempo.
+I feel like you never really listen to me.|Siento que nunca me escuchas de verdad.
+Let's talk about it when we've both calmed down.|Hablemos cuando los dos nos hayamos calmado.
+I can't help worrying about the future.|No puedo evitar preocuparme por el futuro.
+It took me years to get over it.|Me tomó años superarlo.
+I'm so proud of how far you've come.|Estoy muy orgulloso de lo lejos que has llegado.
+Don't be so hard on yourself.|No seas tan duro contigo mismo.
+You can always count on me, no matter what.|Siempre puedes contar conmigo, pase lo que pase.
+I owe you an apology for what I said.|Te debo una disculpa por lo que dije.
+# f B2 🌎 Vivir en otro país
+It took me a while to get used to the food.|Me tomó un tiempo acostumbrarme a la comida.
+I miss my family more than I expected.|Extraño a mi familia más de lo que esperaba.
+People here are friendlier than I thought.|La gente aquí es más amable de lo que pensaba.
+I'm looking for a flat close to the center.|Busco un departamento cerca del centro.
+How much is the deposit, and is it refundable?|¿Cuánto es el depósito, y es reembolsable?
+I still struggle to understand the local accent.|Todavía me cuesta entender el acento local.
+You should never be afraid to ask for help.|Nunca deberías tener miedo de pedir ayuda.
+I've been thinking about moving back home.|He estado pensando en regresar a mi país.
+What surprised me most was the price of everything.|Lo que más me sorprendió fue el precio de todo.
+Living abroad has changed the way I see things.|Vivir en el extranjero cambió mi forma de ver las cosas.
+# f C1 🎤 Hacer una presentación
+I'd like to begin by asking you a simple question.|Quisiera empezar haciéndoles una pregunta sencilla.
+As you can see from this chart, sales have doubled in two years.|Como ven en este gráfico, las ventas se duplicaron en dos años.
+What I want to highlight here is the speed of the change.|Lo que quiero destacar aquí es la velocidad del cambio.
+Let me put that into perspective for you.|Permítanme ponerlo en perspectiva.
+This brings me to my next point, which is cost.|Esto me lleva a mi siguiente punto, que es el costo.
+I'll come back to that question at the end, if you don't mind.|Volveré a esa pregunta al final, si no le molesta.
+Broadly speaking, there are three reasons behind this trend.|En términos generales, hay tres razones detrás de esta tendencia.
+If there's one thing you should remember, it's this.|Si hay una cosa que deben recordar, es esta.
+To sum up, we need to act sooner rather than later.|En resumen, debemos actuar más temprano que tarde.
+I'd be glad to go into more detail if anyone's interested.|Con gusto daré más detalles si a alguien le interesa.
+# f C1 🤝 Negociar
+I'm sure we can find a solution that works for both sides.|Estoy seguro de que hallaremos una solución que sirva a ambas partes.
+That's slightly more than we were hoping to pay.|Es un poco más de lo que esperábamos pagar.
+Would you be willing to meet us halfway?|¿Estaría dispuesto a ceder un poco, igual que nosotros?
+We could be flexible on price if you ordered in larger quantities.|Podríamos ser flexibles con el precio si pidiera cantidades mayores.
+I'm afraid that's as far as we can go.|Me temo que hasta ahí podemos llegar.
+Let me run it past my team before I commit to anything.|Déjeme consultarlo con mi equipo antes de comprometerme a algo.
+What if we extended the deadline by a couple of weeks?|¿Y si ampliáramos el plazo un par de semanas?
+Provided that you deliver on time, we have a deal.|Siempre que entreguen a tiempo, tenemos un trato.
+I'd be reluctant to sign without seeing the full terms.|Me resistiría a firmar sin ver las condiciones completas.
+It's in everyone's interest to settle this quickly.|A todos nos conviene resolver esto rápido.
+# f C1 🧠 Matizar una idea
+It's not so much the money as the principle of it.|No es tanto el dinero, sino el principio.
+To some extent I agree, although I have a few reservations.|Hasta cierto punto estoy de acuerdo, aunque tengo algunas reservas.
+What strikes me most is how little has actually changed.|Lo que más me llama la atención es lo poco que ha cambiado.
+That's a bit of an oversimplification, don't you think?|Eso es simplificar demasiado, ¿no crees?
+On the face of it, the plan seems perfectly reasonable.|A primera vista, el plan parece perfectamente razonable.
+I wouldn't go so far as to call it a failure.|No llegaría al punto de llamarlo un fracaso.
+There's more to this story than meets the eye.|Hay más en esta historia de lo que parece.
+Be that as it may, we still have to make a decision.|Sea como sea, todavía tenemos que tomar una decisión.
+It's worth bearing in mind that circumstances were different then.|Vale la pena recordar que las circunstancias eran distintas entonces.
+I'm inclined to think that both of them are right.|Me inclino a pensar que ambos tienen razón.
+# f C1 📰 Temas de actualidad
+Social media has completely changed the way we argue.|Las redes sociales cambiaron por completo nuestra forma de discutir.
+Many young people can no longer afford to buy a house.|Muchos jóvenes ya no pueden darse el lujo de comprar una casa.
+The gap between rich and poor keeps getting wider.|La brecha entre ricos y pobres sigue creciendo.
+It's hard to tell which news stories you can trust.|Es difícil saber en qué noticias se puede confiar.
+Working from home isn't as easy as it's made out to be.|Trabajar desde casa no es tan fácil como lo pintan.
+We're only beginning to understand the long-term effects.|Apenas empezamos a entender los efectos a largo plazo.
+Something has to be done before it's too late.|Hay que hacer algo antes de que sea demasiado tarde.
+Public transport would solve half of our problems.|El transporte público resolvería la mitad de nuestros problemas.
+People tend to resist change until it benefits them.|La gente suele resistirse al cambio hasta que le conviene.
+Whether we like it or not, technology is here to stay.|Nos guste o no, la tecnología llegó para quedarse.
+# f C1 😌 Consejos y apoyo
+If I were in your shoes, I'd take the offer.|Si estuviera en tu lugar, aceptaría la oferta.
+You might want to sleep on it before you decide.|Quizá te convenga consultarlo con la almohada antes de decidir.
+There's no point in beating yourself up over it.|No tiene sentido que te castigues por eso.
+You've got nothing to lose by asking.|No pierdes nada con preguntar.
+Take it one step at a time and you'll be fine.|Ve paso a paso y todo saldrá bien.
+I know it's easier said than done.|Sé que es más fácil decirlo que hacerlo.
+Don't let anyone talk you out of following your dream.|No dejes que nadie te convenza de abandonar tu sueño.
+Sometimes the best thing you can do is walk away.|A veces lo mejor que puedes hacer es alejarte.
+Whatever you decide, I'll back you up.|Decidas lo que decidas, te apoyaré.
+It'll all make sense when you look back on it.|Todo tendrá sentido cuando lo mires en retrospectiva.
+# f C1 🎬 Recomendar y criticar
+It's one of those films that stay with you for days.|Es una de esas películas que se te quedan por días.
+The plot was predictable, but the acting made up for it.|La trama era predecible, pero la actuación lo compensó.
+I couldn't put the book down until I'd finished it.|No pude soltar el libro hasta terminarlo.
+It didn't quite live up to my expectations.|No estuvo del todo a la altura de mis expectativas.
+If you're into history, you'll absolutely love it.|Si te interesa la historia, te va a encantar.
+The ending left a lot to be desired.|El final dejó mucho que desear.
+It's slow at first, but it's well worth the wait.|Es lenta al principio, pero vale mucho la espera.
+I can't recommend this place highly enough.|No me canso de recomendar este lugar.
+It's overrated, if you ask me.|Está sobrevalorada, si me preguntas a mí.
+What I liked most was how honest the dialogue felt.|Lo que más me gustó fue lo honesto que se sentía el diálogo.
+# f C2 🏛 Discurso formal
+It is a great honor to stand before you this evening.|Es un gran honor estar ante ustedes esta noche.
+Allow me to express my sincere gratitude to everyone involved.|Permítanme expresar mi sincera gratitud a todos los que participaron.
+We find ourselves at a crossroads, and the choice is ours.|Nos encontramos en una encrucijada, y la decisión es nuestra.
+Never before has so much depended on so few decisions.|Nunca antes tanto había dependido de tan pocas decisiones.
+Let us not lose sight of what truly matters.|No perdamos de vista lo que de verdad importa.
+History will judge us not by our words but by our actions.|La historia nos juzgará no por nuestras palabras, sino por nuestros actos.
+I urge you to consider the consequences before casting your vote.|Los exhorto a considerar las consecuencias antes de emitir su voto.
+The task ahead is daunting, yet by no means impossible.|La tarea que nos espera intimida, pero no es en absoluto imposible.
+May this be the beginning of a long and fruitful partnership.|Que este sea el inicio de una larga y fructífera colaboración.
+I would be remiss if I failed to mention our volunteers.|Sería una falta de mi parte no mencionar a nuestros voluntarios.
+# f C2 😏 Ironía e indirectas
+Well, that went better than anyone could have hoped, didn't it?|Bueno, salió mejor de lo que cualquiera esperaba, ¿no?
+I wouldn't trust him as far as I could throw him.|No confiaría en él ni un poquito.
+She has a remarkable talent for stating the obvious.|Tiene un talento notable para decir lo evidente.
+Let's just say diplomacy isn't his strong suit.|Digamos que la diplomacia no es su fuerte.
+Far be it from me to criticize, but the soup is cold.|No soy quién para criticar, pero la sopa está fría.
+With friends like that, who needs enemies?|Con amigos así, ¿quién necesita enemigos?
+He's not exactly the sharpest tool in the shed.|No es precisamente el más listo del grupo.
+I'll believe it when I see it.|Lo creeré cuando lo vea.
+Oh, brilliant, another meeting that could have been an email.|Ah, genial, otra reunión que pudo ser un correo.
+You could cut the tension in that room with a knife.|En esa sala, la tensión se podía cortar con un cuchillo.
+# f C2 🔬 Argumentar con rigor
+The findings lend considerable weight to the original hypothesis.|Los hallazgos dan un peso considerable a la hipótesis original.
+Correlation, however tempting, should not be mistaken for causation.|La correlación, por tentadora que sea, no debe confundirse con causalidad.
+The study raises more questions than it answers.|El estudio plantea más preguntas de las que responde.
+One could argue that the sample was far too small.|Se podría argumentar que la muestra era demasiado pequeña.
+This line of reasoning falls apart under closer scrutiny.|Este razonamiento se desmorona al examinarlo de cerca.
+Were this the case, we would expect to see different results.|Si así fuera, esperaríamos ver resultados distintos.
+The author conveniently overlooks a number of crucial details.|El autor pasa por alto, convenientemente, varios detalles cruciales.
+It remains to be seen whether these results can be replicated.|Queda por ver si estos resultados se pueden replicar.
+Suffice it to say that the evidence is inconclusive.|Basta decir que las pruebas no son concluyentes.
+At the heart of the debate lies a question of ethics.|En el centro del debate hay una cuestión de ética.
+# f C2 💥 Situaciones delicadas
+I'd hate for this to come between us.|Odiaría que esto se interpusiera entre nosotros.
+With all due respect, I think you've crossed a line.|Con todo respeto, creo que te pasaste de la raya.
+I'd appreciate it if you kept this strictly between us.|Agradecería que esto quedara estrictamente entre nosotros.
+I may have been a little too harsh earlier.|Quizá fui un poco duro hace un rato.
+There's no easy way to say this, so I'll be direct.|No hay forma fácil de decirlo, así que seré directo.
+I'd rather you heard it from me than from someone else.|Prefiero que lo sepas por mí y no por otra persona.
+Let's agree to disagree and leave it at that.|Aceptemos que pensamos distinto y dejémoslo ahí.
+I had no intention of putting you on the spot.|No tenía intención de ponerte en aprietos.
+It would be unwise to jump to conclusions at this stage.|Sería imprudente sacar conclusiones apresuradas en este momento.
+I'm prepared to let it go, just this once.|Estoy dispuesto a dejarlo pasar, solo por esta vez.
+# f C2 🌌 Reflexionar
+The older I get, the less certain I am of anything.|Cuanto más envejezco, menos seguro estoy de todo.
+We tend to regret the things we never dared to do.|Solemos lamentar lo que nunca nos atrevimos a hacer.
+Happiness, it seems to me, is largely a matter of attention.|La felicidad, me parece, es en gran parte cuestión de atención.
+Little did I know how much that day would change me.|Poco imaginaba cuánto me cambiaría aquel día.
+There is something oddly comforting about routine.|Hay algo extrañamente reconfortante en la rutina.
+Not until I left home did I appreciate what I had.|No aprecié lo que tenía hasta que me fui de casa.
+Perhaps we attach too much importance to being right.|Quizá le damos demasiada importancia a tener la razón.
+Time has a way of putting everything in its place.|El tiempo se encarga de poner todo en su lugar.
+We are, for better or worse, the sum of our choices.|Somos, para bien o para mal, la suma de nuestras decisiones.
+Some questions are worth asking even if they have no answer.|Algunas preguntas valen la pena aunque no tengan respuesta.
+# f C2 🧩 Con modismos
+Let's not beat about the bush any longer.|No sigamos dándole vueltas al asunto.
+He really hit the nail on the head with that remark.|Dio justo en el clavo con ese comentario.
+We'll cross that bridge when we come to it.|Ya veremos eso cuando llegue el momento.
+I'm afraid that ship has already sailed.|Me temo que esa oportunidad ya pasó.
+She's been burning the candle at both ends lately.|Últimamente se está exigiendo demasiado, sin descansar.
+It's a blessing in disguise, when you think about it.|Es un mal que trajo un bien, si lo piensas.
+Take whatever he says with a pinch of salt.|No te tomes muy en serio lo que él diga.
+You can't have your cake and eat it too.|No se puede tener todo en la vida.
+They managed to pull it off against all the odds.|Lo lograron contra todo pronóstico.
+I got the wrong end of the stick, I'm afraid.|Me temo que entendí todo al revés.
+# p 😊 ship / sheep|La i corta y la i larga. Para la corta, relaja la boca; para la larga, sonríe y estira el sonido.
+ship|barco|sheep|oveja
+live|vivir|leave|irse
+fill|llenar|feel|sentir
+sit|sentarse|seat|asiento
+been|sido o estado|being|siendo
+# p 💬 very / berry|La v y la b. Para la v, apoya los dientes de arriba en el labio de abajo; para la b, junta los dos labios.
+very|muy|berry|baya
+vote|votar|boat|bote
+vest|chaleco|best|mejor
+van|camioneta|ban|prohibir
+vowel|vocal|bowel|intestino
+# p 👅 think / tink|La th y la t. Para la th, saca un poco la lengua entre los dientes y sopla.
+three|tres|tree|árbol
+thank|agradecer|tank|tanque
+thin|delgado|tin|lata
+bath|baño|bat|murciélago
+both|ambos|boat|bote
+# p 🔔 they / day|La th que vibra y la d. Saca la punta de la lengua entre los dientes y haz sonar la garganta.
+they|ellos|day|día
+then|entonces|den|guarida
+those|esos|doze|dormitar
+breathe|respirar|breed|criar
+worthy|digno|wordy|con muchas palabras
+# p 🐘 mouth / mouse|La th y la s. En la th la lengua sale entre los dientes; en la s se queda adentro.
+think|pensar|sink|hundirse
+mouth|boca|mouse|ratón
+thing|cosa|sing|cantar
+path|camino|pass|pasar
+worth|valor|worse|peor
+# p 🤐 share / chair|La sh y la ch. La sh es como pedir silencio, sin cortar; la ch empieza con un golpe de la lengua.
+share|compartir|chair|silla
+shoes|zapatos|choose|elegir
+wash|lavar|watch|mirar
+cash|efectivo|catch|atrapar
+shop|tienda|chop|picar
+# p 🟡 yellow / jello|La y y la j. La y es suave, como una i rápida; la j empieza con un golpe, como en «jeans».
+yet|todavía|jet|avión a reacción
+yes|sí|Jess|Jess (nombre)
+year|año|jeer|abucheo
+use|uso|juice|jugo
+yolk|yema|joke|broma
+# p 💲 price / prize|La s y la z. En la z haz vibrar la garganta, como una abeja.
+price|precio|prize|premio
+rice|arroz|rise|subir
+ice|hielo|eyes|ojos
+peace|paz|peas|arvejas
+bus|bus|buzz|zumbido
+# p 🐱 cat / cut|Dos vocales parecidas a la a. Para cat, abre mucho la boca hacia los lados; para cut, casi no la abras.
+cat|gato|cut|cortar
+hat|sombrero|hut|cabaña
+bag|bolso|bug|insecto
+cap|gorra|cup|taza
+ran|corrió|run|correr
+# p 🏨 bad / bed|La a abierta y la e. Para bad, baja más la mandíbula; para bed, di una e corta.
+bad|malo|bed|cama
+man|hombre|men|hombres
+sad|triste|said|dijo
+pan|sartén|pen|lapicero
+had|tenía|head|cabeza
+# p 🌙 full / fool|La u corta y la u larga. Para la corta, relaja los labios; para la larga, haz un beso y alarga.
+full|lleno|fool|tonto
+pull|jalar|pool|piscina
+look|mirar|Luke|Lucas
+foot|pie|food|comida
+soot|hollín|suit|traje
+# p 🛑 can / can't|El final de la palabra. En la t corta el aire de golpe; en la d deja sonar la voz y alarga la vocal.
+can|poder|can't|no poder
+bat|murciélago|bad|malo
+seat|asiento|seed|semilla
+hurt|doler|heard|oyó
+wrote|escribió|road|carretera
+# p 🚶 walk / work|Vocales que se confunden. Para walk, abre la boca y no digas la l; para work, enrolla la lengua en la r.
+walk|caminar|work|trabajar
+warm|cálido|worm|gusano
+heat|calor|eat|comer
+hair|cabello|air|aire
+hold|sostener|old|viejo
+# p 👂 thin / thing|La n y la ng al final. En la ng la punta de la lengua no toca arriba: el sonido sale por la nariz.
+thin|delgado|thing|cosa
+win|ganar|wing|ala
+son|hijo|sung|cantado
+ban|prohibir|bang|golpe fuerte
+sin|pecado|sing|cantar
