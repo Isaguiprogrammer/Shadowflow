@@ -1,0 +1,674 @@
+# phrasal|nivel|s = se puede separar, j = siempre juntos|español|inglés simple|ejemplo|traducción   (repetir el phrasal = otro significado)
+wake up|A1|s|despertarse, despertar a alguien|stop sleeping|I wake up at seven every day.|Me despierto a las siete todos los días.
+get up|A1|j|levantarse|leave your bed|She gets up early on Mondays.|Ella se levanta temprano los lunes.
+sit down|A1|j|sentarse|move to a seat|Please sit down and open your book.|Por favor, siéntate y abre tu libro.
+stand up|A1|j|ponerse de pie|rise to your feet|Everyone stood up when she came in.|Todos se pusieron de pie cuando ella entró.
+turn on|A1|s|encender|make a machine or light start|Can you turn on the light?|¿Puedes encender la luz?
+turn off|A1|s|apagar|make a machine or light stop|Turn the TV off before you go to bed.|Apaga la tele antes de acostarte.
+put on|A1|s|ponerse (ropa)|start wearing something|Put on your coat, it's cold.|Ponte el abrigo, hace frío.
+take off|A1|s|quitarse (ropa)|remove clothes|He took off his shoes at the door.|Se quitó los zapatos en la puerta.
+take off|A2|j|despegar (un avión)|leave the ground|The plane took off an hour late.|El avión despegó una hora tarde.
+come in|A1|j|entrar, pasar|enter a room or building|Come in, the door is open.|Pasa, la puerta está abierta.
+come back|A1|j|volver, regresar|return to a place|I'll come back in ten minutes.|Vuelvo en diez minutos.
+go back|A1|j|volver (allá)|return to where you were before|We went back to the hotel after dinner.|Volvimos al hotel después de cenar.
+go out|A1|j|salir (a divertirse)|leave home to do something fun|They go out every Friday night.|Salen todos los viernes por la noche.
+go away|A2|j|irse, alejarse; desaparecer|leave, or disappear|The pain went away after a day.|El dolor se fue después de un día.
+look at|A1|j|mirar|turn your eyes to something|Look at this photo!|¡Mira esta foto!
+look for|A1|j|buscar|try to find something|I'm looking for my keys.|Estoy buscando mis llaves.
+listen to|A1|j|escuchar|pay attention to a sound|She listens to music on the bus.|Ella escucha música en el bus.
+wait for|A1|j|esperar (a alguien o algo)|stay until something happens|We're waiting for the bus.|Estamos esperando el bus.
+grow up|A2|j|crecer, criarse|become an adult|I grew up in a small town.|Crecí en un pueblo pequeño.
+lie down|A2|j|acostarse, echarse|put your body flat|I need to lie down for a while.|Necesito echarme un rato.
+get on|A2|j|subirse (a un bus, tren, avión)|enter a bus, train or plane|We got on the wrong train.|Nos subimos al tren equivocado.
+get on|B1|j|llevarse bien|have a good relationship|Do you get on with your boss?|¿Te llevas bien con tu jefe?
+get off|A2|j|bajarse (de un bus, tren, avión)|leave a bus, train or plane|Get off at the next stop.|Bájate en la próxima parada.
+get in|A2|j|subirse (a un auto); entrar|enter a car or a place|Get in the car, we're late.|Sube al auto, vamos tarde.
+get out|A2|j|salir, bajarse (de un auto)|leave a car or a place|He got out of the taxi and ran.|Bajó del taxi y corrió.
+get back|A2|j|volver, regresar|return|What time did you get back last night?|¿A qué hora volviste anoche?
+get back|B1|s|recuperar|receive something again|I never got my money back.|Nunca recuperé mi dinero.
+look after|A2|j|cuidar|take care of someone or something|Can you look after my dog this weekend?|¿Puedes cuidar a mi perro este fin de semana?
+look up|A2|s|buscar (un dato, una palabra)|search for information|I looked up the word in a dictionary.|Busqué la palabra en un diccionario.
+look up|B2|j|mejorar (las cosas)|get better|Things are finally looking up.|Las cosas por fin están mejorando.
+look around|A2|j|mirar alrededor, recorrer|see what is in a place|We looked around the old town.|Recorrimos el centro antiguo.
+look out|A2|j|¡cuidado!, estar atento|be careful|Look out! There's a car coming.|¡Cuidado! Viene un auto.
+pick up|A2|s|recoger|lift something, or collect someone|I'll pick you up at the airport.|Te recojo en el aeropuerto.
+pick up|B1|s|aprender de oído, sin estudiar|learn something without trying|She picked up some French in Paris.|Aprendió algo de francés en París.
+put away|A2|s|guardar en su sitio|put something in its usual place|Put your toys away, please.|Guarda tus juguetes, por favor.
+put down|A2|s|dejar, soltar|stop holding something|He put down the phone and smiled.|Dejó el teléfono y sonrió.
+put down|B2|s|menospreciar|make someone feel stupid|She always puts him down in public.|Siempre lo menosprecia en público.
+throw away|A2|s|tirar a la basura|put something in the bin|Don't throw away that box.|No tires esa caja.
+try on|A2|s|probarse (ropa)|put on clothes to see if they fit|Can I try on these jeans?|¿Me puedo probar estos jeans?
+fill in|A2|s|rellenar (un formulario)|write information on a form|Please fill in this form.|Por favor, rellena este formulario.
+find out|A2|s|averiguar, enterarse|discover a fact|How did you find out the truth?|¿Cómo te enteraste de la verdad?
+give back|A2|s|devolver|return something to its owner|I gave the book back to her.|Le devolví el libro.
+take back|A2|s|devolver (a la tienda)|return something you bought|I took the shoes back to the shop.|Devolví los zapatos a la tienda.
+take back|B2|s|retirar lo dicho|admit that what you said was wrong|I take back what I said about him.|Retiro lo que dije de él.
+write down|A2|s|anotar|put words on paper|Write down your address here.|Anota tu dirección aquí.
+turn up|A2|s|subir (el volumen, la temperatura)|make louder or stronger|Turn up the volume, I can't hear.|Sube el volumen, no escucho.
+turn up|B1|j|aparecer, presentarse|arrive, often unexpectedly|He turned up an hour late.|Apareció una hora tarde.
+turn down|A2|s|bajar (el volumen, la temperatura)|make quieter or weaker|Could you turn the music down?|¿Podrías bajar la música?
+turn down|B1|s|rechazar|refuse an offer|She turned down the job.|Rechazó el trabajo.
+turn around|A2|j|darse la vuelta|move to face the other way|Turn around and close your eyes.|Date la vuelta y cierra los ojos.
+switch on|A2|s|encender|make a machine or light start|Switch on the computer, please.|Enciende la computadora, por favor.
+switch off|A2|s|apagar|make a machine or light stop|I switched off my phone.|Apagué mi teléfono.
+hurry up|A2|j|apurarse|move or act faster|Hurry up or we'll miss the bus!|¡Apúrate o perderemos el bus!
+come on|A2|j|¡vamos!, ¡dale!|said to encourage someone|Come on, you can do it!|¡Vamos, tú puedes!
+go on|A2|j|continuar|continue|Please go on, I'm listening.|Sigue, por favor, te escucho.
+go on|B1|j|pasar, suceder|happen|What's going on here?|¿Qué está pasando aquí?
+go up|A2|j|subir, aumentar|increase or move higher|Prices went up again this month.|Los precios subieron otra vez este mes.
+go down|A2|j|bajar, disminuir|decrease or move lower|The temperature goes down at night.|La temperatura baja en la noche.
+check in|A2|j|registrarse (hotel, aeropuerto)|say that you have arrived|We checked in at three o'clock.|Nos registramos a las tres.
+check out|A2|j|dejar el hotel|pay and leave a hotel|You must check out before noon.|Debes dejar el hotel antes del mediodía.
+check out|B1|s|echar un vistazo, mirar|look at something interesting|Check out this new app.|Mira esta aplicación nueva.
+eat out|A2|j|comer fuera|eat in a restaurant|We eat out once a week.|Comemos fuera una vez por semana.
+move in|A2|j|mudarse (a un lugar)|start living in a home|They moved in last month.|Se mudaron el mes pasado.
+move out|A2|j|mudarse (de un lugar)|leave your home for good|He moved out when he was twenty.|Se fue de casa a los veinte.
+stay up|A2|j|quedarse despierto|not go to bed|We stayed up late to watch the match.|Nos quedamos despiertos hasta tarde para ver el partido.
+clean up|A2|s|limpiar, ordenar|make a place clean|Let's clean up the kitchen.|Limpiemos la cocina.
+call back|A2|s|devolver la llamada|phone someone again|I'll call you back later.|Te devuelvo la llamada más tarde.
+give up|B1|j|rendirse|stop trying|Don't give up now!|¡No te rindas ahora!
+give up|B1|s|dejar (un hábito)|stop a habit|She gave up smoking last year.|Dejó de fumar el año pasado.
+set up|B1|s|montar, crear (un negocio); instalar|start or prepare something|They set up a company together.|Crearon una empresa juntos.
+set off|B1|j|salir (de viaje)|start a journey|We set off at six in the morning.|Salimos a las seis de la mañana.
+break down|B1|j|averiarse|stop working|My car broke down on the motorway.|Mi auto se averió en la autopista.
+break down|B2|j|derrumbarse, echarse a llorar|start crying|She broke down when she heard the news.|Se echó a llorar cuando oyó la noticia.
+break up|B1|j|terminar (una relación)|end a relationship|They broke up after two years.|Terminaron después de dos años.
+break into|B1|j|entrar a robar|enter by force|Someone broke into our house.|Alguien entró a robar a nuestra casa.
+break out|B2|j|estallar (guerra, incendio)|start suddenly|A fire broke out in the kitchen.|Se desató un incendio en la cocina.
+bring up|B1|s|criar|care for a child until it is an adult|She was brought up by her aunt.|La crio su tía.
+bring up|B2|s|sacar (un tema)|start to talk about something|Don't bring up politics at dinner.|No saques el tema de la política en la cena.
+bring back|B1|s|devolver; traer recuerdos|return, or make you remember|This song brings back good memories.|Esta canción me trae buenos recuerdos.
+bring about|C1|s|provocar, causar|make something happen|The law brought about real change.|La ley provocó un cambio real.
+bring out|B2|s|sacar al mercado; resaltar|produce, or make noticeable|They brought out a new model.|Sacaron un modelo nuevo.
+call off|B1|s|cancelar|cancel|They called off the wedding.|Cancelaron la boda.
+call for|B2|j|requerir, exigir|need or demand|This job calls for patience.|Este trabajo requiere paciencia.
+calm down|B1|s|calmarse, calmar|become less angry or worried|Calm down and tell me what happened.|Cálmate y cuéntame qué pasó.
+carry on|B1|j|continuar|continue|Carry on with your work.|Sigan con su trabajo.
+carry out|B1|s|llevar a cabo|do or complete a task|They carried out a survey.|Llevaron a cabo una encuesta.
+catch up|B1|j|ponerse al día, alcanzar|reach the same level or point|I need to catch up on my emails.|Necesito ponerme al día con mis correos.
+cheer up|B1|s|animarse, animar|become happier|Cheer up! It's not so bad.|¡Anímate! No es para tanto.
+come across|B1|j|encontrar por casualidad|find by chance|I came across an old photo.|Encontré por casualidad una foto vieja.
+come across|B2|j|dar la impresión de|seem to be|He comes across as very confident.|Da la impresión de ser muy seguro.
+come over|B1|j|venir (a casa)|visit someone at home|Why don't you come over tonight?|¿Por qué no vienes a casa esta noche?
+come up|B1|j|surgir|appear or happen|Something came up and I can't go.|Surgió algo y no puedo ir.
+come up with|B1|j|ocurrírsele (una idea)|think of an idea|She came up with a great plan.|Se le ocurrió un gran plan.
+come out|B1|j|salir, publicarse|become available|The film comes out in May.|La película sale en mayo.
+come from|A1|j|ser de, venir de|have as your origin|I come from Peru.|Soy de Perú.
+come round|B2|j|recuperar el conocimiento; cambiar de opinión|wake up, or change your mind|He came round after a few minutes.|Recuperó el conocimiento a los pocos minutos.
+cut down on|B1|j|reducir (el consumo)|have or do less of something|I'm trying to cut down on sugar.|Estoy tratando de reducir el azúcar.
+cut off|B1|s|cortar, aislar|stop a supply or connection|They cut off the water this morning.|Cortaron el agua esta mañana.
+cut out|B2|s|eliminar, dejar de comer|stop eating or doing something|The doctor told me to cut out salt.|El doctor me dijo que eliminara la sal.
+deal with|B1|j|ocuparse de, tratar con|take action about something|I'll deal with it tomorrow.|Me ocuparé de eso mañana.
+do up|B1|s|abrochar; renovar|fasten, or repair and decorate|Do up your jacket.|Abróchate la chaqueta.
+do without|B2|j|arreglárselas sin|manage without something|I can't do without coffee.|No puedo vivir sin café.
+dress up|B1|j|vestirse elegante; disfrazarse|wear special clothes|You don't need to dress up.|No hace falta que te vistas elegante.
+drop off|B1|s|dejar (a alguien en un lugar)|take someone to a place and leave|I'll drop you off at school.|Te dejo en el colegio.
+drop out|B2|j|abandonar (los estudios)|leave before finishing|He dropped out of university.|Abandonó la universidad.
+drop by|B1|j|pasar a visitar|make a short visit|Drop by any time you want.|Pasa cuando quieras.
+end up|B1|j|terminar, acabar (haciendo algo)|finally be in a situation|We ended up eating pizza.|Terminamos comiendo pizza.
+fall down|A2|j|caerse|drop to the ground|The child fell down on the stairs.|El niño se cayó en la escalera.
+fall apart|B2|j|deshacerse, venirse abajo|break into pieces, or fail|My old shoes are falling apart.|Mis zapatos viejos se están deshaciendo.
+fall behind|B2|j|atrasarse|go slower than others|She fell behind with her studies.|Se atrasó en sus estudios.
+fall for|B2|j|enamorarse de; caer (en un engaño)|start to love, or be tricked by|I can't believe you fell for that trick.|No puedo creer que cayeras en ese truco.
+fall out|B1|j|pelearse|stop being friends after an argument|They fell out over money.|Se pelearon por dinero.
+fall through|C1|j|fracasar (un plan)|fail to happen|Our holiday plans fell through.|Nuestros planes de vacaciones fracasaron.
+figure out|B1|s|entender, resolver|understand after thinking|I can't figure out this problem.|No logro resolver este problema.
+fill up|B1|s|llenar|make completely full|Fill up the tank, please.|Llene el tanque, por favor.
+fit in|B2|j|encajar|feel accepted in a group|He never fitted in at school.|Nunca encajó en el colegio.
+get along|B1|j|llevarse bien|have a good relationship|My sisters get along very well.|Mis hermanas se llevan muy bien.
+get away|B1|j|escapar; irse de descanso|escape, or go on a short holiday|The thief got away on a motorbike.|El ladrón escapó en moto.
+get away with|B2|j|salirse con la suya|do something bad without punishment|He cheated and got away with it.|Hizo trampa y se salió con la suya.
+get by|B2|j|arreglárselas|have just enough to live|They get by on one salary.|Se las arreglan con un solo sueldo.
+get down|B2|s|deprimir|make someone sad|This weather gets me down.|Este clima me deprime.
+get into|B1|j|aficionarse a; entrar en|become interested in|I got into cooking last year.|Me aficioné a la cocina el año pasado.
+get over|B1|j|superar, recuperarse de|recover from something|It took her months to get over the flu.|Tardó meses en recuperarse de la gripe.
+get rid of|B1|j|deshacerse de|throw away or remove|We got rid of the old sofa.|Nos deshicimos del sofá viejo.
+get through|B2|j|superar; comunicarse (por teléfono)|survive, or reach by phone|I couldn't get through to the bank.|No pude comunicarme con el banco.
+get together|B1|j|reunirse|meet socially|We get together every Sunday.|Nos reunimos todos los domingos.
+get round to|C1|j|encontrar tiempo para|finally do something|I never got round to reading it.|Nunca encontré tiempo para leerlo.
+give away|B1|s|regalar; revelar|give for free, or tell a secret|She gave away all her old clothes.|Regaló toda su ropa vieja.
+give in|B2|j|ceder|finally agree|My parents gave in and bought a dog.|Mis padres cedieron y compraron un perro.
+give out|B2|s|repartir|give to many people|They were giving out free samples.|Estaban repartiendo muestras gratis.
+give off|C1|j|desprender (olor, luz, calor)|produce a smell, light or heat|The lamp gives off a warm light.|La lámpara desprende una luz cálida.
+go ahead|B1|j|adelante, seguir adelante|start or continue|Go ahead, ask me anything.|Adelante, pregúntame lo que sea.
+go off|B1|j|sonar (alarma); estallar; echarse a perder|ring, explode, or go bad|My alarm went off at five.|Mi alarma sonó a las cinco.
+go over|B1|j|repasar, revisar|check carefully|Let's go over the answers.|Repasemos las respuestas.
+go through|B1|j|pasar por (algo difícil); revisar|experience, or examine|She's going through a hard time.|Está pasando por un momento difícil.
+go with|B1|j|combinar con|look good together|That tie goes with your shirt.|Esa corbata combina con tu camisa.
+go without|B2|j|pasar sin|live without something|They went without food for two days.|Pasaron dos días sin comida.
+go for|B1|j|elegir; ir por|choose|I'll go for the chicken.|Yo elijo el pollo.
+go against|C1|j|ir en contra de|oppose or not agree with|It goes against my principles.|Va en contra de mis principios.
+hand in|B1|s|entregar (un trabajo)|give work to a teacher or boss|Hand in your homework on Friday.|Entreguen la tarea el viernes.
+hand out|B1|s|repartir|give to each person in a group|The teacher handed out the exams.|El profesor repartió los exámenes.
+hand over|B2|s|entregar, ceder|give control or an object|He handed over the keys.|Entregó las llaves.
+hang on|B1|j|esperar un momento|wait a short time|Hang on, I'm almost ready.|Espera, ya casi estoy listo.
+hang out|B1|j|pasar el rato|spend time relaxing|I hang out with my friends on Saturdays.|Paso el rato con mis amigos los sábados.
+hang up|B1|s|colgar|end a phone call|She hung up without saying goodbye.|Colgó sin despedirse.
+hold on|B1|j|esperar; agarrarse|wait, or keep holding|Hold on a second, please.|Espera un segundo, por favor.
+hold back|B2|s|contener, frenar|stop from moving or showing|He held back his tears.|Contuvo las lágrimas.
+hold up|B2|s|retrasar|delay|We were held up by traffic.|Nos retrasó el tráfico.
+join in|B1|j|unirse, participar|take part|Everybody joined in the singing.|Todos se unieron al canto.
+keep on|B1|j|seguir (haciendo algo)|continue|He kept on talking for an hour.|Siguió hablando durante una hora.
+keep up with|B1|j|seguir el ritmo de|stay at the same level or speed|I can't keep up with you!|¡No puedo seguirte el ritmo!
+keep away|B1|s|mantener(se) alejado|not go near|Keep away from the fire.|Mantente alejado del fuego.
+knock down|B2|s|derribar; atropellar|make fall to the ground|They knocked down the old building.|Derribaron el edificio viejo.
+knock out|B2|s|dejar inconsciente; eliminar|make unconscious, or defeat|The boxer knocked him out in round two.|El boxeador lo noqueó en el segundo asalto.
+leave behind|B1|s|dejar atrás, olvidar|not take with you|I left my umbrella behind.|Me olvidé el paraguas.
+leave out|B1|s|omitir, excluir|not include|You left out an important detail.|Omitiste un detalle importante.
+let down|B1|s|decepcionar, fallar a alguien|disappoint|I won't let you down.|No te voy a fallar.
+let in|B1|s|dejar entrar|allow to enter|Open the door and let me in.|Abre la puerta y déjame entrar.
+let off|B2|s|perdonar, no castigar|not punish|The teacher let him off this time.|El profesor lo perdonó esta vez.
+let out|B2|s|dejar salir, soltar|allow to leave, or make a sound|She let out a scream.|Soltó un grito.
+live up to|C1|j|estar a la altura de|be as good as expected|The film didn't live up to the hype.|La película no estuvo a la altura de las expectativas.
+log in|B1|j|iniciar sesión|enter a computer system|I can't log in to my account.|No puedo iniciar sesión en mi cuenta.
+log out|B1|j|cerrar sesión|leave a computer system|Don't forget to log out.|No olvides cerrar sesión.
+look back|B1|j|recordar, mirar atrás|think about the past|When I look back, I feel proud.|Cuando miro atrás, me siento orgulloso.
+look down on|B2|j|mirar por encima del hombro|think you are better than someone|He looks down on people without degrees.|Menosprecia a la gente sin estudios.
+look forward to|B1|j|tener ganas de, esperar con ilusión|feel happy about something in the future|I'm looking forward to the trip.|Tengo muchas ganas de que llegue el viaje.
+look into|B2|j|investigar|examine a problem|The police are looking into the case.|La policía está investigando el caso.
+look like|A2|j|parecerse a; parecer|have a similar appearance|You look like your mother.|Te pareces a tu mamá.
+look through|B1|j|hojear, revisar|read quickly|I looked through my old notes.|Revisé mis apuntes viejos.
+look up to|B2|j|admirar|respect someone|She looks up to her older sister.|Admira a su hermana mayor.
+make out|B2|s|distinguir, descifrar|see or hear with difficulty|I couldn't make out what he said.|No logré distinguir lo que dijo.
+make up|B1|s|inventar|invent a story|He made up an excuse.|Inventó una excusa.
+make up|B1|j|reconciliarse|become friends again|They argued but soon made up.|Discutieron, pero pronto se reconciliaron.
+make up for|B2|j|compensar|do something good after something bad|He bought flowers to make up for being late.|Compró flores para compensar su tardanza.
+mix up|B1|s|confundir|think one thing is another|I always mix up their names.|Siempre confundo sus nombres.
+move on|B1|j|pasar a otra cosa, seguir adelante|start something new|Let's move on to the next topic.|Pasemos al siguiente tema.
+own up|C1|j|confesar|admit you did something wrong|Nobody owned up to breaking the window.|Nadie confesó haber roto la ventana.
+pass away|B2|j|fallecer|die (polite)|Her grandfather passed away last year.|Su abuelo falleció el año pasado.
+pass out|B2|j|desmayarse|become unconscious|He passed out from the heat.|Se desmayó por el calor.
+pass on|B2|s|transmitir, pasar (un mensaje)|give information or things to another person|I'll pass on your message.|Pasaré tu mensaje.
+pay back|B1|s|devolver (dinero)|return money you borrowed|I'll pay you back on Monday.|Te devuelvo el dinero el lunes.
+pay off|B2|s|terminar de pagar; dar resultado|finish paying, or have a good result|All that hard work paid off.|Todo ese esfuerzo dio resultado.
+phase out|C1|s|eliminar poco a poco|stop using gradually|They are phasing out plastic bags.|Están eliminando poco a poco las bolsas de plástico.
+pick on|B2|j|meterse con, molestar|treat someone badly|Stop picking on your brother!|¡Deja de molestar a tu hermano!
+pick out|B2|s|elegir; distinguir|choose, or recognise in a group|She picked out a blue dress.|Eligió un vestido azul.
+play down|C1|s|restar importancia a|make something seem less important|The company played down the problem.|La empresa le restó importancia al problema.
+plug in|B1|s|enchufar|connect to electricity|You forgot to plug in the charger.|Olvidaste enchufar el cargador.
+point out|B1|s|señalar, indicar|tell someone a fact|He pointed out a mistake in the text.|Señaló un error en el texto.
+pull down|B2|s|demoler; bajar|destroy a building, or lower|They pulled down the old cinema.|Demolieron el cine viejo.
+pull off|C1|s|lograr (algo difícil)|succeed in something difficult|I can't believe we pulled it off.|No puedo creer que lo logramos.
+pull over|B2|j|detenerse a un lado (en auto)|stop at the side of the road|The police told him to pull over.|La policía le dijo que se detuviera.
+pull through|C1|j|recuperarse, salir adelante|survive an illness|The doctors think she'll pull through.|Los doctores creen que saldrá adelante.
+put back|B1|s|volver a poner en su sitio|return to its place|Put the milk back in the fridge.|Vuelve a poner la leche en el refrigerador.
+put off|B1|s|posponer|delay|Don't put off your homework.|No pospongas tu tarea.
+put off|B2|s|quitar las ganas|make someone not want something|The smell put me off my lunch.|El olor me quitó las ganas de almorzar.
+put out|B1|s|apagar (fuego)|stop something burning|They put out the fire quickly.|Apagaron el fuego rápidamente.
+put through|B2|s|comunicar (por teléfono)|connect a phone call|I'll put you through to the manager.|Lo comunico con el gerente.
+put together|B1|s|armar, montar|join the parts of something|We put together the new table.|Armamos la mesa nueva.
+put up|B1|s|colgar (un cuadro); levantar|fix to a wall, or build|She put up a poster in her room.|Colgó un póster en su cuarto.
+put up with|B2|j|aguantar, soportar|accept something unpleasant|I can't put up with this noise.|No soporto este ruido.
+rely on|B2|j|confiar en, depender de|need or trust|You can rely on me.|Puedes confiar en mí.
+rule out|C1|s|descartar|decide something is impossible|Doctors ruled out an infection.|Los médicos descartaron una infección.
+run away|B1|j|huir, escaparse|escape by running|The dog ran away from home.|El perro se escapó de casa.
+run into|B1|j|encontrarse por casualidad con|meet by chance|I ran into an old friend yesterday.|Ayer me encontré con un viejo amigo.
+run out of|B1|j|quedarse sin|have none left|We've run out of milk.|Nos quedamos sin leche.
+run over|B1|s|atropellar|hit with a vehicle|The cat was run over by a car.|Un auto atropelló al gato.
+save up|B1|j|ahorrar|keep money for the future|I'm saving up for a new phone.|Estoy ahorrando para un teléfono nuevo.
+see off|B2|s|despedir (en la estación)|say goodbye at a station or airport|We went to the airport to see her off.|Fuimos al aeropuerto a despedirla.
+see to|C1|j|encargarse de|deal with a job|I'll see to the drinks.|Yo me encargo de las bebidas.
+sell out|B1|j|agotarse|have no more to sell|The tickets sold out in an hour.|Las entradas se agotaron en una hora.
+send back|B1|s|devolver (por correo)|return by post|I sent the dress back because it was too big.|Devolví el vestido porque me quedaba grande.
+set aside|C1|s|reservar, apartar|keep for a special purpose|Set aside an hour every day to read.|Reserva una hora cada día para leer.
+set out|B2|j|proponerse; partir|start with an aim, or start a journey|She set out to change the law.|Se propuso cambiar la ley.
+settle down|B2|j|asentarse; calmarse|start a quiet life, or become calm|He wants to settle down and have children.|Quiere asentarse y tener hijos.
+settle for|C1|j|conformarse con|accept something less good|Don't settle for second best.|No te conformes con menos.
+show off|B1|s|presumir|try to impress people|He's always showing off his new car.|Siempre está presumiendo su auto nuevo.
+show up|B1|j|aparecer, llegar|arrive|She didn't show up for the meeting.|No apareció en la reunión.
+show around|B1|s|mostrar un lugar|guide someone in a place|I'll show you around the city.|Te muestro la ciudad.
+shut down|B2|s|cerrar (un negocio); apagar|stop operating|The factory shut down in 2010.|La fábrica cerró en 2010.
+shut up|B1|j|callarse (grosero)|stop talking (rude)|He told me to shut up.|Me dijo que me callara.
+sign up|B1|j|inscribirse|agree to join|I signed up for a yoga class.|Me inscribí en una clase de yoga.
+slow down|B1|s|ir más despacio|go less fast|Slow down, the road is wet.|Ve más despacio, la pista está mojada.
+sort out|B1|s|resolver, ordenar|solve or organise|We need to sort out this problem.|Tenemos que resolver este problema.
+speak up|B1|j|hablar más fuerte|talk louder|Can you speak up, please?|¿Puedes hablar más fuerte, por favor?
+speed up|B2|s|acelerar|go or make faster|The new system speeds up the process.|El nuevo sistema acelera el proceso.
+split up|B1|j|separarse|end a relationship, or divide|The band split up in 1998.|La banda se separó en 1998.
+stand for|B1|j|significar (siglas)|mean, be short for|What does USA stand for?|¿Qué significa USA?
+stand out|B2|j|destacar|be easy to notice|She stands out because of her red hair.|Destaca por su cabello rojo.
+stand up for|B2|j|defender|support when others attack|You should stand up for your friends.|Deberías defender a tus amigos.
+stay in|B1|j|quedarse en casa|not go out|We stayed in and watched a film.|Nos quedamos en casa y vimos una película.
+step down|C1|j|dimitir|leave an important job|The president stepped down in March.|El presidente dimitió en marzo.
+step up|C1|s|intensificar|increase|The police stepped up security.|La policía intensificó la seguridad.
+stick to|B2|j|ceñirse a, cumplir|continue with a plan|Let's stick to the plan.|Ciñámonos al plan.
+take after|B1|j|parecerse a (un familiar)|be similar to a parent|He takes after his father.|Se parece a su padre.
+take in|B2|s|asimilar; engañar|understand, or trick|It was a lot to take in.|Era mucho que asimilar.
+take on|B2|s|asumir; contratar|accept work, or employ|She took on too much work.|Asumió demasiado trabajo.
+take out|A2|s|sacar|remove from a place|He took out his wallet.|Sacó su billetera.
+take over|B2|s|tomar el control|get control of something|A bigger company took over the business.|Una empresa más grande tomó el control del negocio.
+take place|B1|j|tener lugar|happen|The concert takes place in July.|El concierto tiene lugar en julio.
+take up|B1|s|empezar (un pasatiempo); ocupar|start a hobby, or fill space or time|I took up running last summer.|Empecé a correr el verano pasado.
+talk into|B2|s|convencer de|persuade to do something|She talked me into going.|Me convenció de ir.
+tell apart|B2|s|distinguir (entre dos)|see the difference|I can't tell the twins apart.|No puedo distinguir a los gemelos.
+tell off|B1|s|regañar|speak angrily to someone|My mum told me off for being late.|Mi mamá me regañó por llegar tarde.
+think over|B2|s|pensar bien|consider carefully|Think it over and call me.|Piénsalo bien y llámame.
+think of|A2|j|pensar en; opinar de|have an idea or opinion|What do you think of my new house?|¿Qué opinas de mi casa nueva?
+throw up|B2|j|vomitar|vomit|The boy threw up in the car.|El niño vomitó en el auto.
+tidy up|A2|s|ordenar|make a place tidy|Tidy up your room, please.|Ordena tu cuarto, por favor.
+top up|B2|s|recargar, rellenar|add more to make it full|I need to top up my phone.|Necesito recargar mi teléfono.
+try out|B1|s|probar|test something|I want to try out this new recipe.|Quiero probar esta receta nueva.
+turn into|B1|j|convertirse en|become|The rain turned into snow.|La lluvia se convirtió en nieve.
+turn out|B1|j|resultar|happen in a particular way|Everything turned out fine.|Todo resultó bien.
+turn over|B1|s|dar la vuelta (a una hoja)|move to the other side|Turn over the page.|Den la vuelta a la hoja.
+turn to|B2|j|recurrir a|ask for help|She had nobody to turn to.|No tenía a quién recurrir.
+use up|B1|s|gastar por completo|finish something|Who used up all the shampoo?|¿Quién se acabó todo el champú?
+warm up|B1|j|calentar (antes del deporte)|prepare your body for exercise|Always warm up before you run.|Calienta siempre antes de correr.
+wash up|A2|j|lavar los platos|wash the dishes|I cooked, so you wash up.|Yo cociné, así que tú lavas los platos.
+watch out|B1|j|tener cuidado|be careful|Watch out for the dog!|¡Cuidado con el perro!
+wear off|C1|j|pasar (el efecto)|slowly disappear|The painkiller wore off after an hour.|El efecto del analgésico pasó después de una hora.
+wear out|B2|s|gastar(se); agotar|use until useless, or make very tired|The children wore me out today.|Los niños me agotaron hoy.
+weigh up|C1|s|sopesar|think about good and bad points|We need to weigh up the risks.|Debemos sopesar los riesgos.
+wind up|C1|s|acabar; molestar|end in a situation, or annoy|He wound up living in Canada.|Acabó viviendo en Canadá.
+work on|B1|j|trabajar en|try to improve or finish|I'm working on a new project.|Estoy trabajando en un proyecto nuevo.
+work out|B1|j|hacer ejercicio|do physical exercise|She works out three times a week.|Hace ejercicio tres veces por semana.
+work out|B1|s|calcular, resolver|find the answer|I can't work out the total.|No logro calcular el total.
+wrap up|B2|s|concluir; envolver|finish, or cover with paper|Let's wrap up the meeting.|Concluyamos la reunión.
+abide by|C2|j|acatar, cumplir|obey a rule|You must abide by the rules.|Debes acatar las reglas.
+account for|C1|j|explicar; representar (un %)|explain, or be a part of a total|How do you account for this mistake?|¿Cómo explicas este error?
+back down|C1|j|echarse atrás, ceder|admit you were wrong or stop|He refused to back down.|Se negó a ceder.
+back up|B1|s|hacer copia de seguridad; apoyar|make a copy, or support|Back up your files every week.|Haz copia de tus archivos cada semana.
+bear with|C1|j|tener paciencia con|be patient with|Please bear with me for a moment.|Por favor, tenme paciencia un momento.
+blow up|B1|s|explotar; inflar|explode, or fill with air|We blew up fifty balloons.|Inflamos cincuenta globos.
+blow out|B1|s|apagar soplando|stop a flame by blowing|Blow out the candles and make a wish.|Apaga las velas y pide un deseo.
+boil down to|C1|j|reducirse a|be the main point|It all boils down to money.|Todo se reduce al dinero.
+brush up on|C1|j|repasar, refrescar|practise something you forgot|I need to brush up on my English.|Necesito refrescar mi inglés.
+build up|B2|s|acumular, aumentar|increase slowly|She built up her confidence.|Fue aumentando su confianza.
+burn down|B2|s|quemarse por completo|destroy by fire|The house burned down in the night.|La casa se quemó por completo en la noche.
+burn out|C1|j|agotarse (por trabajo)|become exhausted from work|He burned out after years of stress.|Se agotó tras años de estrés.
+care for|B1|j|cuidar de|look after someone|She cares for her elderly mother.|Cuida de su madre anciana.
+catch on|C1|j|ponerse de moda; darse cuenta|become popular, or understand|The idea caught on quickly.|La idea se puso de moda rápido.
+clear up|B2|s|aclarar; despejarse|explain, or become sunny|The sky cleared up in the afternoon.|El cielo se despejó en la tarde.
+come down with|C1|j|enfermarse de|start to have an illness|I'm coming down with a cold.|Me estoy resfriando.
+cope with|B2|j|lidiar con|manage a difficult situation|He copes with stress very well.|Lidia muy bien con el estrés.
+count on|B1|j|contar con|trust someone to help|You can count on us.|Puedes contar con nosotros.
+cross out|B1|s|tachar|draw a line through|Cross out the wrong answer.|Tacha la respuesta incorrecta.
+die out|B2|j|extinguirse|disappear completely|Many languages are dying out.|Muchos idiomas se están extinguiendo.
+draw up|C1|s|redactar (un contrato)|prepare a document|The lawyer drew up a contract.|El abogado redactó un contrato.
+dwell on|C2|j|darle vueltas a|think too much about something|Don't dwell on the past.|No le des vueltas al pasado.
+face up to|C1|j|afrontar|accept a difficult truth|You have to face up to your problems.|Tienes que afrontar tus problemas.
+fend off|C2|s|repeler, defenderse de|defend yourself from|She fended off his questions.|Se defendió de sus preguntas.
+get across|C1|s|hacer entender|communicate an idea|He got his message across clearly.|Hizo entender su mensaje con claridad.
+get at|C1|j|insinuar|suggest indirectly|What are you getting at?|¿Qué estás insinuando?
+gloss over|C2|j|pasar por alto|avoid talking about a problem|The report glosses over the errors.|El informe pasa por alto los errores.
+hit on|C1|j|dar con (una idea)|suddenly think of|We hit on the perfect solution.|Dimos con la solución perfecta.
+iron out|C1|s|resolver (detalles)|solve small problems|They ironed out the last details.|Resolvieron los últimos detalles.
+jot down|C1|s|apuntar rápido|write quickly|Let me jot down your number.|Déjame apuntar tu número.
+lay off|C1|s|despedir (por falta de trabajo)|stop employing|The company laid off fifty workers.|La empresa despidió a cincuenta trabajadores.
+mull over|C2|s|meditar, darle vueltas|think carefully|I'm still mulling over the offer.|Todavía estoy meditando la oferta.
+narrow down|C1|s|reducir (opciones)|make a list smaller|We narrowed down the list to three.|Redujimos la lista a tres.
+opt out|C1|j|no participar, darse de baja|choose not to take part|You can opt out at any time.|Puedes darte de baja cuando quieras.
+root for|C1|j|apoyar, animar|support a team or person|We're all rooting for you.|Todos te apoyamos.
+run by|C1|s|consultar (una idea)|tell someone to get an opinion|Can I run something by you?|¿Te puedo consultar algo?
+sail through|C2|j|superar con facilidad|succeed very easily|She sailed through her exams.|Aprobó sus exámenes con facilidad.
+scale down|C2|s|reducir la escala de|make smaller|They scaled down the project.|Redujeron la escala del proyecto.
+sink in|C1|j|asimilarse poco a poco|be slowly understood|The news hasn't sunk in yet.|Todavía no asimilo la noticia.
+spell out|C1|s|explicar con detalle|explain very clearly|Do I have to spell it out?|¿Tengo que explicártelo con detalle?
+stem from|C2|j|provenir de|be caused by|His fear stems from childhood.|Su miedo proviene de la infancia.
+tamper with|C2|j|manipular (sin permiso)|touch or change without permission|Someone tampered with the lock.|Alguien manipuló la cerradura.
+tide over|C2|s|sacar del apuro|help through a difficult time|This money will tide us over until Friday.|Este dinero nos sacará del apuro hasta el viernes.
+water down|C2|s|suavizar, diluir|make weaker|They watered down the proposal.|Suavizaron la propuesta.
+whittle down|C2|s|reducir poco a poco|make smaller step by step|We whittled the list down to five names.|Redujimos la lista poco a poco a cinco nombres.
+zero in on|C2|j|centrarse en|direct all attention to|Let's zero in on the main issue.|Centrémonos en el tema principal.
+# ---- ampliación: cubre la lista del dueño (textos propios)
+add up|B2|j|tener sentido, cuadrar|make sense|His story doesn't add up.|Su historia no cuadra.
+add up|B1|s|sumar|calculate the total|Add up these numbers.|Suma estos números.
+add up to|B2|j|sumar en total|have as a total|The bills add up to two hundred dollars.|Las cuentas suman doscientos dólares.
+answer back|B2|s|contestar de mala manera|reply rudely|Don't answer back to your teacher!|¡No le contestes así a tu profesor!
+answer for|C1|j|responder por|be responsible for|You'll have to answer for your actions.|Tendrás que responder por tus actos.
+ask about|A2|j|preguntar por (un tema)|request information|She asked about the price.|Preguntó por el precio.
+ask after|C1|j|preguntar por (la salud de alguien)|ask how someone is|Grandma asked after you yesterday.|La abuela preguntó por ti ayer.
+ask back|C1|s|invitar a volver; invitar a casa|invite again, or invite home|They never asked us back.|Nunca nos volvieron a invitar.
+ask down|C2|s|invitar a bajar o a visitar|invite to come down|They asked us down to their beach house.|Nos invitaron a su casa de playa.
+ask for|A2|j|pedir|say you want something|He asked for a glass of water.|Pidió un vaso de agua.
+ask in|B1|s|invitar a entrar|invite someone inside|She asked me in for a coffee.|Me invitó a pasar a tomar un café.
+ask out|B1|s|invitar a salir|invite on a date|He finally asked her out.|Por fin la invitó a salir.
+ask up|C2|s|invitar a subir|invite to come up|He asked us up to his flat.|Nos invitó a subir a su departamento.
+ask up to|C2|j|pedir hasta (un precio)|want as much as|They ask up to fifty dollars for a ticket.|Piden hasta cincuenta dólares por una entrada.
+back away|B2|j|retroceder (por miedo)|move backwards from something|She backed away from the snake.|Retrocedió ante la serpiente.
+back out|B2|j|echarse atrás|decide not to do what you promised|He backed out at the last minute.|Se echó atrás a última hora.
+be about|A2|j|tratar de|have as a subject|The film is about two brothers.|La película trata de dos hermanos.
+be about|C1|j|estar por ahí|be somewhere near (British)|Is your brother about?|¿Está tu hermano por ahí?
+be away|A2|j|estar fuera, de viaje|be in another place|I'll be away until Sunday.|Estaré fuera hasta el domingo.
+be back|A2|j|estar de vuelta|have returned|She was back before lunch.|Estuvo de vuelta antes del almuerzo.
+be for|B2|j|estar a favor de|support|Are you for or against the plan?|¿Estás a favor o en contra del plan?
+be in|A2|j|estar en casa o en la oficina|be at home or at work|I'm sorry, Mr Lee isn't in.|Lo siento, el señor Lee no está.
+be off|B1|j|irse; estar apagado|leave, or not be working|Right, I'm off. See you tomorrow!|Bueno, me voy. ¡Hasta mañana!
+be on|A2|j|estar encendido; estar dando (en la tele)|be working, or be showing|The lights were on all night.|Las luces estuvieron encendidas toda la noche.
+be out|A2|j|estar fuera de casa|not be at home|My parents are out this evening.|Mis padres han salido esta noche.
+be over|A2|j|haber terminado|be finished|The match is over.|El partido terminó.
+be up|A2|j|estar levantado|be out of bed|I was up before six.|Estaba levantado antes de las seis.
+be up|B1|j|pasar (algo raro)|be wrong or unusual|What's up with him?|¿Qué le pasa?
+bend down|B1|j|agacharse|lower your body|I bent down to tie my shoes.|Me agaché para atarme los zapatos.
+bend over|B1|j|inclinarse|lean forward from your waist|He bent over to pick up the coin.|Se inclinó para recoger la moneda.
+blow away|B2|s|dejar impresionado|impress very much|Her voice blew me away.|Su voz me dejó impresionado.
+blow away|B1|s|llevarse el viento|be moved by the wind|My hat blew away.|El viento se llevó mi sombrero.
+blow down|B2|s|derribar (el viento)|make fall with wind|The storm blew down three trees.|La tormenta derribó tres árboles.
+blow off|C1|s|plantar a alguien, no ir|not keep a plan (American)|She blew off the meeting.|No fue a la reunión.
+break away|C1|j|soltarse, separarse|escape or leave a group|One rider broke away from the group.|Un ciclista se separó del grupo.
+break in|B2|j|entrar a la fuerza; interrumpir|enter by force, or interrupt|The thieves broke in through a window.|Los ladrones entraron por una ventana.
+break off|B2|s|romper (relaciones); desprenderse|end suddenly, or separate|They broke off their engagement.|Rompieron su compromiso.
+bring along|B1|s|traer consigo|bring with you|Bring along a friend if you like.|Trae a un amigo si quieres.
+bring down|B2|s|derribar; bajar (precios)|make fall, or reduce|The shop brought down its prices.|La tienda bajó sus precios.
+bring in|B2|s|introducir; generar (dinero)|introduce, or earn|They brought in a new rule.|Introdujeron una regla nueva.
+brush off|C1|s|ignorar, no dar importancia|refuse to listen to|He brushed off my advice.|Ignoró mi consejo.
+burn up|B2|s|consumirse (por el fuego); quemar|destroy or use completely|Running burns up a lot of energy.|Correr quema mucha energía.
+buy for|A2|j|comprar para; comprar por (un precio)|get as a gift, or at a price|I bought it for ten dollars.|Lo compré por diez dólares.
+buy over|C2|s|sobornar, ganarse con dinero|pay someone to support you|They tried to buy over a witness.|Intentaron sobornar a un testigo.
+buy up|C1|s|acaparar, comprarlo todo|buy all or most of something|Investors bought up the land.|Los inversionistas acapararon las tierras.
+call at|C1|j|parar en (un tren, un barco)|stop for a short time|This train calls at every station.|Este tren para en todas las estaciones.
+call away|C1|s|llamar para que se vaya|ask to leave to go elsewhere|The doctor was called away to an emergency.|Llamaron al doctor por una emergencia.
+call down|C2|s|llamar para que baje|shout for someone to come down|Mum called us down for dinner.|Mamá nos llamó para que bajáramos a cenar.
+call in|B2|s|llamar (a un experto); llamar al trabajo|ask to come and help, or phone work|We called in a plumber.|Llamamos a un gasfitero.
+call on|B2|j|visitar; pedir a alguien que hable|visit, or ask to speak|The teacher called on me to answer.|El profesor me pidió que respondiera.
+call out|B2|s|gritar; señalar en público|shout, or criticise openly|Someone called out my name.|Alguien gritó mi nombre.
+call over|B1|s|llamar para que se acerque|ask to come nearer|She called the waiter over.|Llamó al mozo para que se acercara.
+call up|B1|s|telefonear; convocar|phone, or order to join|He called me up at midnight.|Me llamó por teléfono a medianoche.
+carry along|C2|s|arrastrar, llevarse consigo|take forward with force|The crowd carried us along.|La multitud nos arrastró.
+carry off|C1|s|lograr con éxito; llevarse|succeed in, or take away|She carried off first prize.|Se llevó el primer premio.
+clear away|B2|s|recoger, retirar|remove to make a place tidy|Clear away the plates, please.|Recoge los platos, por favor.
+clear off|C1|j|largarse; despejar|leave quickly (informal)|He told the boys to clear off.|Les dijo a los chicos que se largaran.
+clear out|B2|s|vaciar y ordenar; largarse|empty and tidy|We cleared out the garage.|Vaciamos y ordenamos el garaje.
+close down|B1|s|cerrar para siempre|stop business|The bookshop closed down last year.|La librería cerró el año pasado.
+come after|B2|j|perseguir; venir después de|chase, or follow|The dog came after me.|El perro me persiguió.
+cheer on|B2|s|animar, alentar|shout to encourage|We cheered on our team.|Alentamos a nuestro equipo.
+appeal to|B2|j|atraer, gustar|be attractive to|The idea appeals to me.|La idea me atrae.
+eat away|C1|j|corroer, desgastar|destroy slowly|Rust is eating away at the car.|El óxido está corroyendo el auto.
+eat in|B1|j|comer en casa|have a meal at home|Let's eat in tonight.|Comamos en casa esta noche.
+eat into|C1|j|consumir (tiempo, ahorros)|use a part of something|The repairs ate into our savings.|Las reparaciones consumieron parte de nuestros ahorros.
+eat up|A2|s|comérselo todo|eat all of something|Eat up your vegetables!|¡Cómete todas las verduras!
+egg on|C2|s|incitar (a algo malo)|encourage someone to do something bad|His friends egged him on to jump.|Sus amigos lo incitaron a saltar.
+end in|B2|j|acabar en|have as a result|The argument ended in tears.|La discusión acabó en lágrimas.
+end off|C2|s|terminar, rematar|finish something|She ended off the show with a song.|Terminó el espectáculo con una canción.
+fall about|C2|j|partirse de risa|laugh a lot (British)|We fell about when he said that.|Nos partimos de risa cuando dijo eso.
+fall away|C1|j|disminuir, desaparecer|become less or disappear|Her support fell away.|Su apoyo fue desapareciendo.
+fall back|C1|j|retroceder, replegarse|move back|The soldiers fell back.|Los soldados se replegaron.
+fall back on|C1|j|recurrir a|use when other plans fail|I have some savings to fall back on.|Tengo unos ahorros a los que recurrir.
+fall back on to|C2|j|recurrir a; caer de espaldas sobre|use as a last option, or drop back onto|He fell back on to the bed.|Cayó de espaldas sobre la cama.
+fall behind with|B2|j|atrasarse con|be late with|They fell behind with the rent.|Se atrasaron con el alquiler.
+fall in|B2|j|derrumbarse (un techo)|collapse inwards|The roof fell in after the storm.|El techo se derrumbó tras la tormenta.
+fall in love|A2|j|enamorarse|start to love|They fell in love at university.|Se enamoraron en la universidad.
+fall in with|C2|j|juntarse con; aceptar|become friends with, or agree to|He fell in with a bad crowd.|Se juntó con malas compañías.
+fall into|B2|j|dividirse en; caer en|be divided into, or enter a state|The book falls into three parts.|El libro se divide en tres partes.
+fall off|B1|j|caerse de; disminuir|drop from, or decrease|He fell off his bike.|Se cayó de la bici.
+fall on|B1|j|caer en (una fecha)|happen on a day|Christmas falls on a Friday this year.|La Navidad cae viernes este año.
+fall over|A2|j|caerse, tropezar|drop to the ground|She fell over on the ice.|Se cayó en el hielo.
+fall to|C2|j|corresponderle a|be someone's duty|It fell to me to tell them.|Me correspondió a mí decírselo.
+fall under|C1|j|entrar en (una categoría)|belong to a group|Whales fall under the group of mammals.|Las ballenas entran en el grupo de los mamíferos.
+feel for|B2|j|compadecer a|have sympathy for|I really feel for her.|De verdad la compadezco.
+feel up to|C1|j|sentirse con fuerzas para|have the energy for|I don't feel up to going out.|No me siento con fuerzas para salir.
+figure on|C1|j|contar con, prever|expect (American)|We didn't figure on so much traffic.|No contábamos con tanto tráfico.
+fill in for|C1|j|sustituir a|do someone else's job|Can you fill in for me on Monday?|¿Puedes sustituirme el lunes?
+fill out|B1|s|rellenar (un formulario)|write information on a form (American)|Fill out this form, please.|Rellene este formulario, por favor.
+get about|C1|j|moverse; difundirse (una noticia)|move from place to place, or spread|She gets about with a stick.|Se mueve con un bastón.
+get ahead|B2|j|progresar|be successful|You need English to get ahead.|Necesitas inglés para progresar.
+get along with|B1|j|llevarse bien con|be friendly with|I get along with my neighbours.|Me llevo bien con mis vecinos.
+get around|B2|j|moverse, desplazarse; esquivar|travel, or avoid a problem|It's easy to get around by bus.|Es fácil moverse en bus.
+get around to|C1|j|encontrar tiempo para|finally do something|I'll get around to it tomorrow.|Mañana encontraré tiempo para eso.
+get behind|B2|j|atrasarse; apoyar|be late, or support|I got behind with my work.|Me atrasé con mi trabajo.
+get down to|B2|j|ponerse a (trabajar)|start seriously|Let's get down to business.|Pongámonos a trabajar.
+get off with|C2|j|ligar con|start a romance (British, informal)|He got off with a girl at the party.|Ligó con una chica en la fiesta.
+get on for|C2|j|ser casi (hora, edad)|be nearly (British)|It's getting on for midnight.|Ya es casi medianoche.
+get on to|C1|j|contactar con; pasar a (un tema)|contact, or start talking about|I'll get on to the bank today.|Hoy contactaré con el banco.
+get out of|B1|j|librarse de; salir de|avoid a duty, or leave|He got out of doing the dishes.|Se libró de lavar los platos.
+get over with|B2|s|acabar de una vez con|finish something unpleasant|Let's get it over with.|Acabemos con esto de una vez.
+get round|C1|j|esquivar, sortear|avoid a problem (British)|We found a way to get round the rule.|Encontramos cómo esquivar la regla.
+get to|A2|j|llegar a|arrive at|We got to the station at nine.|Llegamos a la estación a las nueve.
+get up to|B2|j|hacer (travesuras); llegar hasta|do something, often naughty|What did you get up to last night?|¿Qué hiciste anoche?
+give in to|C1|j|ceder ante|stop resisting|Don't give in to pressure.|No cedas ante la presión.
+give onto|C2|j|dar a (una vista)|have a view of|The window gives onto the garden.|La ventana da al jardín.
+give over|C1|s|dedicar; parar (coloquial)|use for one purpose, or stop|One room was given over to books.|Un cuarto estaba dedicado a los libros.
+give up on|B2|j|perder la esperanza en|stop believing in|Don't give up on me!|¡No pierdas la esperanza en mí!
+go about|C1|j|abordar, emprender|start to deal with|How do I go about getting a visa?|¿Qué hago para obtener una visa?
+go after|B2|j|ir tras, perseguir|try to get or catch|She went after her dream.|Fue tras su sueño.
+go ahead with|B2|j|seguir adelante con|start or continue a plan|They went ahead with the sale.|Siguieron adelante con la venta.
+go along|B2|j|avanzar, ir (sobre la marcha)|progress, or move forward|You'll learn as you go along.|Aprenderás sobre la marcha.
+go along with|B2|j|estar de acuerdo con|agree with or accept|I'll go along with your plan.|Estoy de acuerdo con tu plan.
+go around|B1|j|alcanzar para todos; circular|be enough for all, or spread|Is there enough cake to go around?|¿Alcanza la torta para todos?
+go back on|C1|j|no cumplir (una promesa)|break a promise|He went back on his word.|No cumplió su palabra.
+go by|B1|j|pasar (el tiempo)|pass (time)|The years go by so quickly.|Los años pasan muy rápido.
+go down with|C1|j|caer enfermo de|become ill with (British)|Half the class went down with flu.|Media clase cayó con gripe.
+go in|A2|j|entrar|enter|It's cold, let's go in.|Hace frío, entremos.
+go in for|C1|j|ser aficionado a; presentarse a|enjoy, or enter a competition|I don't go in for team sports.|No me van los deportes de equipo.
+go into|B2|j|entrar en (detalles, una profesión)|describe in detail, or start a career|I won't go into details.|No entraré en detalles.
+go off with|C1|j|irse con; llevarse|leave with someone, or take|She went off with my umbrella.|Se llevó mi paraguas.
+go over to|C1|j|pasarse a, cambiar a|change to|He went over to the other party.|Se pasó al otro partido.
+go round|B1|j|girar; pasar por casa de|turn, or visit (British)|The wheels go round.|Las ruedas giran.
+go through with|C1|j|llevar a cabo (algo difícil)|do what you planned|He couldn't go through with the wedding.|No fue capaz de seguir adelante con la boda.
+go to|A1|j|ir a|travel or move to a place|I go to school by bus.|Voy al colegio en bus.
+go towards|C1|j|destinarse a|be used to pay part of|The money goes towards a new roof.|El dinero se destina a un techo nuevo.
+go under|C1|j|quebrar; hundirse|fail (a business), or sink|Many small shops went under.|Muchas tiendas pequeñas quebraron.
+grow apart|C1|j|distanciarse|become less close|We grew apart after school.|Nos distanciamos después del colegio.
+grow away from|C2|j|distanciarse de|become less close to|She grew away from her old friends.|Se distanció de sus viejos amigos.
+grow into|B2|j|convertirse en; crecer hasta llenar (ropa)|become, or get big enough for|The jacket is big, but he'll grow into it.|La chaqueta es grande, pero ya le quedará bien.
+grow on|C1|j|llegar a gustar|become more liked by|This song is growing on me.|Esta canción me está empezando a gustar.
+grow out of|B2|j|quedarle chico; dejar atrás con la edad|become too big or too old for|He grew out of his shoes.|Los zapatos le quedaron chicos.
+hand around|C1|s|repartir, pasar|offer to each person|Hand the sandwiches around, please.|Pasa los sándwiches, por favor.
+hand back|B1|s|devolver|return to someone|The teacher handed back our tests.|El profesor nos devolvió los exámenes.
+hand down|C1|s|pasar de generación en generación|give to younger people|This ring was handed down by my grandmother.|Este anillo me lo dejó mi abuela.
+hand on|C1|s|pasar a otra persona|give to the next person|He handed on the business to his son.|Le pasó el negocio a su hijo.
+hang about|B2|j|perder el tiempo; esperar|wait or do nothing (British)|They were hanging about outside the shop.|Estaban perdiendo el tiempo fuera de la tienda.
+hang around|B1|j|pasar el rato; esperar|spend time doing little|We hung around until she arrived.|Esperamos por ahí hasta que llegó.
+hang back|C1|j|quedarse atrás|not move forward|The shy boy hung back.|El niño tímido se quedó atrás.
+hang down|B2|j|colgar, caer|be fixed at the top and loose below|Her hair hung down to her waist.|El pelo le caía hasta la cintura.
+have on|B1|s|llevar puesto|be wearing|He had a blue shirt on.|Llevaba puesta una camisa azul.
+have on|C1|s|tomar el pelo a|trick as a joke (British)|Are you having me on?|¿Me estás tomando el pelo?
+have out|C1|s|sacarse (una muela)|have removed by a doctor|I had two teeth out.|Me sacaron dos muelas.
+hold down|B2|s|sujetar; conservar (un trabajo)|keep in place, or keep a job|He can't hold down a job.|No es capaz de conservar un trabajo.
+hold forth|C2|j|hablar largo y tendido|talk for a long time|He held forth about politics for an hour.|Habló largo y tendido de política durante una hora.
+hold off|C1|j|esperar, aplazar|delay doing something|Let's hold off until Monday.|Esperemos hasta el lunes.
+hold on to|B2|j|aferrarse a; conservar|hold firmly, or keep|Hold on to the rail.|Agárrate de la baranda.
+hold out|B2|s|tender, ofrecer; resistir|offer, or last|She held out her hand.|Tendió la mano.
+hold over|C2|s|aplazar; seguir en cartelera|delay, or continue|The show was held over for a week.|El espectáculo continuó una semana más.
+hold with|C2|j|estar de acuerdo con|approve of (British)|I don't hold with lying.|No apruebo que se mienta.
+jack in|C2|s|dejar, abandonar|stop doing (British, informal)|He jacked in his job.|Dejó su trabajo.
+jack up|C1|s|levantar con gato; subir mucho (precios)|lift a car, or raise prices|They jacked up the rent.|Subieron muchísimo el alquiler.
+jump at|C1|j|aceptar sin pensarlo|accept eagerly|I jumped at the chance to travel.|Acepté sin pensarlo la oportunidad de viajar.
+keep at|B2|j|perseverar en|continue working at|Keep at it and you'll improve.|Persevera y mejorarás.
+keep back|B2|s|retener, no contar|not give or not tell|You're keeping something back.|Estás callando algo.
+keep down|B2|s|mantener bajo|stop from increasing|Keep your voice down, please.|Baja la voz, por favor.
+keep from|B2|j|abstenerse de, evitar|stop yourself doing|I couldn't keep from laughing.|No pude evitar reírme.
+keep in|B2|s|no dejar salir; contener|make stay inside|The doctors kept him in overnight.|Los médicos lo dejaron internado esa noche.
+keep in with|C2|j|mantener buenas relaciones con|stay friendly with (British)|He keeps in with the boss.|Se mantiene en buenos términos con el jefe.
+keep off|B1|s|no pisar; no tocar|not go on or touch|Keep off the grass.|No pises el césped.
+keep on about|C2|j|no parar de hablar de|talk about too much|She keeps on about her holiday.|No para de hablar de sus vacaciones.
+keep out|B1|s|no entrar; impedir la entrada|not enter, or stop from entering|The sign says «Keep out».|El cartel dice «Prohibido entrar».
+keep out of|B2|j|no meterse en|not get involved in|Keep out of my business!|¡No te metas en mis asuntos!
+keep to|B2|j|ceñirse a, cumplir|follow a plan or rule|Please keep to the path.|Por favor, no se salgan del camino.
+keep together|B2|s|mantener(se) juntos|not separate|Keep together so nobody gets lost.|Manténganse juntos para que nadie se pierda.
+keep under|C2|s|mantener controlado|control|They kept the fire under control.|Mantuvieron el fuego bajo control.
+keep up|B1|s|mantener, seguir así|continue at the same level|Good work! Keep it up.|¡Buen trabajo! Sigue así.
+kick against|C2|j|rebelarse contra|fight or protest against|Teenagers often kick against rules.|Los adolescentes suelen rebelarse contra las reglas.
+kick around|C1|s|dar vueltas a (una idea)|discuss informally|We kicked around a few ideas.|Le dimos vueltas a algunas ideas.
+kick back|B2|j|relajarse|relax (American)|On Sundays I just kick back.|Los domingos simplemente me relajo.
+kick in|C1|j|hacer efecto|start to work|The medicine kicked in quickly.|El medicamento hizo efecto rápido.
+kick off|B1|j|empezar (un partido, un evento)|begin|The game kicks off at eight.|El partido empieza a las ocho.
+kick out|B1|s|echar, expulsar|force to leave|They kicked him out of the club.|Lo echaron del club.
+knock about|C2|j|recorrer mundo; maltratar|travel around, or treat roughly (British)|He knocked about Asia for a year.|Recorrió Asia durante un año.
+knock back|C1|s|beberse de un trago|drink quickly|He knocked back his coffee and left.|Se bebió el café de un trago y se fue.
+knock off|B2|s|descontar; terminar de trabajar|reduce a price, or stop work|She knocked off ten dollars.|Descontó diez dólares.
+knock over|B1|s|volcar, tirar|make something fall by hitting it|The cat knocked over the vase.|El gato tiró el florero.
+knock together|C2|s|hacer deprisa|make quickly|I'll knock together some lunch.|Prepararé algo rápido para almorzar.
+knock up|C2|s|hacer rápidamente; despertar tocando la puerta|make quickly (British)|He knocked up a simple table.|Hizo rápidamente una mesa sencilla.
+lay about|C2|j|agredir, dar golpes a|attack (old use)|He laid about them with a stick.|Los atacó a golpes con un palo.
+lay aside|C1|s|dejar a un lado|stop using or thinking about|They laid aside their differences.|Dejaron a un lado sus diferencias.
+lay before|C2|j|presentar ante|show for a decision|They laid before the judge new evidence.|Presentaron ante el juez nuevas pruebas.
+lay by|C2|s|guardar, ahorrar|save for later (old use)|She laid by a little money.|Ahorró un poco de dinero.
+lay down|C1|s|establecer (reglas); soltar|state a rule, or put down|The school laid down strict rules.|El colegio estableció reglas estrictas.
+lay in|C2|s|abastecerse de|get and store|They laid in food for the winter.|Se abastecieron de comida para el invierno.
+lay into|C2|j|atacar, criticar duramente|attack or criticise strongly|The coach laid into the players.|El entrenador criticó duramente a los jugadores.
+lay on|C1|s|ofrecer, proporcionar|provide (British)|They laid on a big lunch.|Ofrecieron un gran almuerzo.
+lay out|B2|s|disponer, extender; explicar|arrange, or explain clearly|She laid out the map on the table.|Extendió el mapa sobre la mesa.
+lay over|C1|j|hacer escala|stop on a journey (American)|We laid over in Miami.|Hicimos escala en Miami.
+lay up|C2|s|dejar en cama; almacenar|make stay in bed, or store|Flu laid him up for a week.|La gripe lo dejó en cama una semana.
+leave off|B2|s|dejar de; omitir|stop, or not include|Let's start where we left off.|Empecemos donde lo dejamos.
+let into|B1|s|dejar entrar en|allow to enter|They let us into the building.|Nos dejaron entrar en el edificio.
+let on|C1|j|contar (un secreto)|tell a secret|Don't let on that you know.|No digas que lo sabes.
+let through|B2|s|dejar pasar|allow to pass|Let the ambulance through!|¡Dejen pasar la ambulancia!
+let up|C1|j|parar, amainar|become less strong or stop|The rain didn't let up all day.|La lluvia no paró en todo el día.
+let up on|C2|j|ser menos duro con|be less strict with|Let up on her, she's tired.|No seas tan duro con ella, está cansada.
+look ahead|B2|j|mirar hacia adelante|think about the future|It's time to look ahead.|Es hora de mirar hacia adelante.
+look in|B2|j|hacer una visita corta|make a short visit|I'll look in later.|Pasaré un momento más tarde.
+look in on|C1|j|pasar un momento a ver a|visit briefly|The nurse looked in on him.|La enfermera pasó un momento a verlo.
+look on|C1|j|observar sin participar; considerar|watch, or consider|People looked on but nobody helped.|La gente miraba, pero nadie ayudó.
+look onto|C1|j|dar a (una vista)|have a view of|My room looks onto the park.|Mi cuarto da al parque.
+look out for|B2|j|estar atento a|try to notice|Look out for the blue door.|Estate atento a la puerta azul.
+look over|B2|s|revisar rápido|examine quickly|Could you look over my essay?|¿Podrías revisar mi ensayo?
+look round|B1|j|mirar alrededor; visitar|see what is in a place (British)|We looked round the museum.|Visitamos el museo.
+look to|C1|j|recurrir a, contar con|hope to get help from|They look to her for advice.|Recurren a ella en busca de consejo.
+make after|C2|j|salir tras|chase (old use)|The police made after the thief.|La policía salió tras el ladrón.
+make away with|C2|j|llevarse, robar|steal|Thieves made away with the paintings.|Los ladrones se llevaron los cuadros.
+make for|C1|j|dirigirse a; contribuir a|go towards, or help to create|We made for the exit.|Nos dirigimos a la salida.
+make into|B2|s|convertir en|change to something else|They made the garage into a gym.|Convirtieron el garaje en un gimnasio.
+make of|B2|j|opinar de, pensar de|have an opinion about|What do you make of this letter?|¿Qué opinas de esta carta?
+make off|C1|j|huir, largarse|leave quickly to escape|The robbers made off in a van.|Los ladrones huyeron en una camioneta.
+make off with|C1|j|llevarse, robar|steal and escape|Someone made off with my bike.|Alguien se llevó mi bici.
+make over|C1|s|transformar, renovar|change the look of|They made over the whole kitchen.|Renovaron toda la cocina.
+make up to|C1|s|compensar a (alguien)|do something good after hurting someone|I'll make it up to you.|Te lo compensaré.
+make with|C2|j|dar, traer (coloquial)|give or produce quickly (American)|Make with the money!|¡Suelta el dinero!
+mark down|B2|s|rebajar (el precio); bajar la nota|reduce a price or a mark|These shoes were marked down.|Estos zapatos estaban rebajados.
+mark off|C1|s|delimitar; tachar de una lista|separate an area, or tick|They marked off the area with tape.|Delimitaron la zona con cinta.
+mark out|C1|s|trazar; distinguir|draw the edges, or make different|They marked out a football pitch.|Trazaron una cancha de fútbol.
+mark up|C1|s|subir (el precio); anotar un texto|increase a price, or add notes|Shops mark up the prices in summer.|Las tiendas suben los precios en verano.
+nod off|B2|j|quedarse dormido|fall asleep without wanting to|I nodded off during the film.|Me quedé dormido durante la película.
+pan out|C1|j|resultar, salir|happen or develop|Let's see how things pan out.|Veamos cómo salen las cosas.
+pass by|B1|j|pasar de largo; pasar cerca|go past|A bus passed by without stopping.|Un bus pasó sin detenerse.
+pass down|C1|s|transmitir (de padres a hijos)|give to younger people|The recipe was passed down for years.|La receta se transmitió durante años.
+pass for|C1|j|hacerse pasar por, parecer|be accepted as|He could pass for twenty.|Podría pasar por alguien de veinte años.
+pass off|C1|s|hacer pasar por; transcurrir|pretend that something is something else|He passed off the copy as real.|Hizo pasar la copia por auténtica.
+pass over|C1|s|pasar por alto, no elegir|ignore for a job|She was passed over for promotion.|No la tuvieron en cuenta para el ascenso.
+pass through|B1|j|pasar por, estar de paso|travel through a place|We passed through Cusco.|Pasamos por Cusco.
+pass up|C1|s|dejar pasar (una oportunidad)|not take a chance|Don't pass up this offer.|No dejes pasar esta oferta.
+pick at|C1|j|comer sin ganas|eat only small amounts|He picked at his dinner.|Cenó sin ganas.
+pick off|C1|s|eliminar uno a uno|shoot or remove one by one|The lion picked off the weakest animals.|El león eliminó a los animales más débiles.
+pick up on|C1|j|darse cuenta de; retomar|notice, or return to a topic|She picked up on his bad mood.|Se dio cuenta de su mal humor.
+pitch forward|C2|j|caer de bruces|fall suddenly to the front|He pitched forward onto the floor.|Cayó de bruces al suelo.
+pitch in|C1|j|colaborar, arrimar el hombro|help together|Everyone pitched in to clean.|Todos colaboraron para limpiar.
+pitch into|C2|j|atacar; ponerse a hacer con energía|attack, or start with energy|She pitched into the work.|Se puso a trabajar con energía.
+pitch off|C2|j|caer de golpe de|fall suddenly from|He pitched off his horse.|Cayó de golpe del caballo.
+pitch on|C2|j|elegir, dar con|choose (old use)|They pitched on a name at last.|Por fin dieron con un nombre.
+pitch out|C2|s|echar, tirar|throw out|They pitched him out of the bar.|Lo echaron del bar.
+pitch over|C2|j|volcarse, caer|fall over suddenly|The boat pitched over in the storm.|El bote se volcó en la tormenta.
+pull about|C2|s|tratar con brusquedad|handle roughly|Don't pull the puppy about.|No trates al cachorro con brusquedad.
+pull along|B2|s|arrastrar|move by pulling|The child pulled along a toy train.|El niño arrastraba un tren de juguete.
+pull apart|B2|s|separar tirando; desmontar|separate by pulling|She pulled the bread apart.|Partió el pan con las manos.
+pull away|B2|j|arrancar (un vehículo); apartarse|start moving, or move back|The bus pulled away.|El bus arrancó.
+pull back|C1|s|retirar(se)|move back or withdraw|The army pulled back.|El ejército se retiró.
+pull in|B2|s|detenerse, llegar (un tren); atraer|arrive and stop, or attract|The train pulled in at noon.|El tren llegó al mediodía.
+pull on|B2|s|ponerse deprisa (ropa)|put on quickly|He pulled on his boots.|Se puso las botas deprisa.
+pull out|B2|s|sacar; retirarse|take out, or stop taking part|She pulled out her phone.|Sacó su teléfono.
+pull round|C2|j|recuperarse|get better after illness (British)|He was very ill but pulled round.|Estuvo muy enfermo, pero se recuperó.
+pull up|B2|s|detenerse (un auto); acercar (una silla)|stop, or bring nearer|A taxi pulled up outside.|Un taxi se detuvo afuera.
+put across|C1|s|comunicar, hacer entender|explain clearly|He put his ideas across well.|Comunicó bien sus ideas.
+put apart|C2|s|separar, distinguir|separate from others|They put apart the broken chairs.|Separaron las sillas rotas.
+put aside|B2|s|dejar a un lado; ahorrar|ignore for now, or save|I put aside some money every month.|Ahorro algo de dinero cada mes.
+put by|C2|s|ahorrar|save money (British)|She has a little put by.|Tiene algo ahorrado.
+put forth|C2|s|proponer; echar (hojas)|suggest, or produce|He put forth a new theory.|Propuso una teoría nueva.
+put forward|C1|s|proponer|suggest an idea|She put forward a good idea.|Propuso una buena idea.
+put in|B2|s|instalar; dedicar (tiempo)|install, or spend time|We put in a new shower.|Instalamos una ducha nueva.
+put one over on|C2|j|engañar a|trick someone|You can't put one over on her.|A ella no la puedes engañar.
+put upon|C2|j|abusar de|treat unfairly (usually passive)|He feels put upon by his family.|Siente que su familia abusa de él.
+ride around|B2|j|pasear (en bici, auto o caballo)|travel for fun|We rode around the lake.|Paseamos alrededor del lago.
+ride about|C2|j|pasearse (en bici, auto o caballo)|travel in different directions (British)|They rode about on old bikes.|Se paseaban en bicis viejas.
+ride away|B2|j|alejarse (en bici o a caballo)|leave on a bike or horse|He got on his horse and rode away.|Montó su caballo y se alejó.
+ride back|B2|j|volver (en bici o a caballo)|return on a bike or horse|We rode back before dark.|Volvimos en bici antes del anochecer.
+ride on|C1|j|depender de|depend on|A lot is riding on this exam.|Mucho depende de este examen.
+ride out|C1|s|capear, aguantar hasta el final|survive a difficult time|They rode out the crisis.|Capearon la crisis.
+rip off|B2|s|estafar; arrancar|charge too much, or tear away|That shop ripped me off.|Esa tienda me estafó.
+rip up|B2|s|romper en pedazos|tear into pieces|She ripped up the letter.|Rompió la carta en pedazos.
+round down|C1|s|redondear hacia abajo|make a number lower|Round down 4.3 to 4.|Redondea 4.3 a 4.
+round off|C1|s|terminar, rematar|finish in a good way|We rounded off the meal with coffee.|Terminamos la comida con un café.
+round on|C2|j|volverse contra|suddenly attack with words|He rounded on his critics.|Se volvió contra sus críticos.
+round up|C1|s|reunir; redondear hacia arriba|bring together, or make a number higher|The farmer rounded up the sheep.|El granjero reunió las ovejas.
+run across|B2|j|encontrar por casualidad; cruzar corriendo|find by chance|I ran across an old letter.|Encontré por casualidad una carta vieja.
+run after|B1|j|correr tras, perseguir|chase|The dog ran after the ball.|El perro corrió tras la pelota.
+run along|C2|j|irse (se dice a niños)|go away (said to children)|Run along now, children.|Váyanse ya, niños.
+run away with|C1|j|fugarse con; dejarse llevar por|leave secretly with, or lose control to|She ran away with the gardener.|Se fugó con el jardinero.
+run down|B2|s|atropellar; criticar; agotarse (batería)|hit with a car, criticise, or lose power|The battery has run down.|La batería se ha agotado.
+run in|C2|s|entrar corriendo; rodar (un motor)|enter quickly, or use a new engine gently|The children ran in from the garden.|Los niños entraron corriendo del jardín.
+run off|C1|s|salir corriendo; imprimir copias|leave quickly, or print|He ran off when he saw us.|Salió corriendo cuando nos vio.
+run off with|C1|j|fugarse con; llevarse|leave secretly with, or steal|He ran off with all the money.|Se escapó con todo el dinero.
+see through|B2|j|ver la verdad, no dejarse engañar|know that someone is lying|I can see through his lies.|A mí no me engañan sus mentiras.
+see through|C1|s|llevar hasta el final|continue until the end|She saw the project through.|Llevó el proyecto hasta el final.
+set about|C1|j|ponerse a|start doing something|They set about cleaning the house.|Se pusieron a limpiar la casa.
+set against|C1|s|poner en contra de; comparar con|make an enemy of, or compare|The war set brother against brother.|La guerra enfrentó a hermano contra hermano.
+set apart|C1|s|distinguir, hacer diferente|make different and special|His voice sets him apart.|Su voz lo distingue.
+set back|C1|s|retrasar; costar (dinero)|delay, or cost|The rain set us back two weeks.|La lluvia nos retrasó dos semanas.
+set down|C1|s|poner por escrito; establecer|write, or fix as a rule|The rules are set down in this book.|Las reglas están escritas en este libro.
+set forth|C2|s|exponer; partir|explain formally, or leave|He set forth his reasons.|Expuso sus razones.
+set in|C1|j|instalarse, empezar (algo malo)|begin and continue|Winter has set in.|El invierno se ha instalado.
+set on|C2|j|atacar, echar (un perro)|attack|He was set on by two dogs.|Lo atacaron dos perros.
+set to|C2|j|ponerse a trabajar con ganas|start working with energy|They set to and finished by noon.|Se pusieron a trabajar y acabaron al mediodía.
+sit around|B1|j|estar sentado sin hacer nada|spend time doing nothing|We sat around all afternoon.|Pasamos la tarde sentados sin hacer nada.
+slip away|C1|j|irse sin ser visto; pasar (el tiempo)|leave quietly, or pass|He slipped away during the speech.|Se fue sin que lo vieran durante el discurso.
+slip by|C1|j|pasar (el tiempo) sin notarlo|pass quickly|The weeks slipped by.|Las semanas pasaron sin darnos cuenta.
+slip in|C1|s|colarse; mencionar de paso|enter quietly, or say quickly|She slipped in at the back.|Se coló por la parte de atrás.
+slip into|B2|j|ponerse (ropa) rápido|put on quickly|She slipped into a dress.|Se puso rápido un vestido.
+slip off|B2|s|quitarse (ropa) rápido|take off quickly|He slipped off his shoes.|Se quitó los zapatos rápido.
+slip on|B2|s|ponerse (ropa) rápido|put on quickly|Slip on a jacket.|Ponte una chaqueta.
+slip out|C1|j|salir sin ser visto; escaparse (un secreto)|leave quietly, or be said by accident|The secret slipped out.|Se me escapó el secreto.
+slip out of|C1|j|quitarse (ropa); escabullirse de|take off quickly, or leave quietly|He slipped out of the room.|Se escabulló del cuarto.
+slip up|C1|j|cometer un error|make a small mistake|I slipped up on the last question.|Me equivoqué en la última pregunta.
+stand aside|C1|j|apartarse|move to one side|He stood aside to let her pass.|Se apartó para dejarla pasar.
+stand back|B2|j|echarse hacia atrás, alejarse|move a little away|Stand back, please!|¡Aléjense, por favor!
+stand by|B2|j|apoyar; estar preparado|support, or be ready|She stood by him in hard times.|Lo apoyó en los momentos difíciles.
+stand down|C1|j|dimitir, retirarse|leave an important job (British)|The mayor stood down in June.|El alcalde dimitió en junio.
+stand in for|C1|j|sustituir a|do someone's job for a time|I'm standing in for Laura today.|Hoy sustituyo a Laura.
+stand over|C1|j|vigilar de cerca|watch closely|Don't stand over me while I work.|No me vigiles mientras trabajo.
+stand to|C2|j|estar en estado de alerta (militar)|be ready for an attack (army)|The soldiers stood to at dawn.|Los soldados estaban en alerta al amanecer.
+stand up to|B2|j|hacer frente a|resist someone strong|She stood up to the bully.|Le hizo frente al abusador.
+start up|B2|s|empezar (un negocio); arrancar (un motor)|create a business, or make an engine work|He started up his own company.|Empezó su propia empresa.
+take apart|B2|s|desmontar|separate into pieces|He took the radio apart.|Desmontó la radio.
+take aside|B2|s|llevar aparte|speak to privately|The boss took me aside.|El jefe me llevó aparte.
+take away|B1|s|llevarse, quitar; restar|remove, or subtract|The waiter took away the plates.|El mozo se llevó los platos.
+take down|B2|s|bajar, quitar; anotar|remove from a high place, or write|We took down the Christmas tree.|Quitamos el árbol de Navidad.
+take for|C1|s|tomar por, confundir con|think someone is something else|I took him for a doctor.|Lo tomé por un médico.
+take out on|C1|s|desquitarse con|make others suffer for your anger|Don't take it out on me!|¡No te desquites conmigo!
+take over from|C1|j|relevar a, sustituir|start doing someone's job|Ana takes over from me at six.|Ana me releva a las seis.
+take to|C1|j|tomarle cariño a; aficionarse a|start to like|The children took to her at once.|Los niños le tomaron cariño enseguida.
+take up on|C1|s|aceptarle (una oferta) a alguien|accept someone's offer|I'll take you up on that offer.|Te acepto esa oferta.
+take up with|C2|j|empezar a juntarse con|start a friendship with|He took up with some musicians.|Empezó a juntarse con unos músicos.
+take upon|C2|s|encargarse de|decide to be responsible for|She took it upon herself to help.|Se encargó ella misma de ayudar.
+tell against|C2|j|perjudicar, obrar en contra de|be a disadvantage to|His age told against him.|Su edad lo perjudicó.
+tell on|B2|j|acusar a, delatar|report someone's bad behaviour|I'll tell on you!|¡Te voy a acusar!
+throw back|B2|s|devolver (lanzando); echar hacia atrás|return by throwing|Throw the ball back!|¡Devuelve la pelota!
+throw back on|C2|j|obligar a recurrir a|force to depend on|We were thrown back on our own resources.|Tuvimos que recurrir a nuestros propios medios.
+throw in|C1|s|incluir gratis|add for free|They threw in a free case.|Incluyeron un estuche gratis.
+throw off|C1|s|librarse de; despistar|get rid of, or confuse|I can't throw off this cold.|No puedo librarme de este resfriado.
+throw on|B2|s|ponerse (ropa) rápido|put on quickly|I threw on a coat and ran out.|Me puse un abrigo y salí corriendo.
+throw out|B1|s|tirar a la basura; expulsar|put in the bin, or force to leave|I threw out my old notebooks.|Tiré mis cuadernos viejos.
+tick away|C1|j|pasar (los segundos)|pass (time)|The minutes ticked away.|Los minutos pasaban.
+tick off|B2|s|marcar en una lista; regañar|mark as done, or speak angrily (British)|Tick off each item on the list.|Marca cada cosa de la lista.
+tick over|C2|j|ir tirando, funcionar sin más|work slowly and steadily (British)|The business is just ticking over.|El negocio va tirando.
+try for|B2|j|intentar conseguir|attempt to get|She's trying for a scholarship.|Está intentando conseguir una beca.
+turn against|C1|s|poner(se) en contra de|stop supporting|His friends turned against him.|Sus amigos se pusieron en su contra.
+turn away|B2|s|no dejar entrar; apartar la mirada|refuse to let in, or look away|They turned away fifty people.|No dejaron entrar a cincuenta personas.
+turn back|B1|s|dar media vuelta, regresar|return the way you came|It started to snow, so we turned back.|Empezó a nevar, así que dimos media vuelta.
+turn in|B2|s|entregar; acostarse|give to someone in authority, or go to bed|He turned himself in to the police.|Se entregó a la policía.
+turn round|B1|j|darse la vuelta|move to face the other way (British)|She turned round and waved.|Se dio la vuelta y saludó.
+wade through|C1|j|leer o hacer algo largo y aburrido|read something long and boring|I waded through a hundred emails.|Leí cien correos aburridos.
+wait about|C1|j|esperar sin hacer nada|stay doing nothing (British)|We waited about for an hour.|Esperamos una hora sin hacer nada.
+wait around|B2|j|esperar sin hacer nada|stay doing nothing|I hate waiting around.|Odio esperar sin hacer nada.
+wait behind|B2|j|quedarse (cuando los demás se van)|stay after others leave|She waited behind to talk to him.|Se quedó para hablar con él.
+wait on|B2|j|atender (en un restaurante)|serve food to|A young man waited on us.|Nos atendió un joven.
+wait up for|B2|j|quedarse despierto esperando a|not go to bed until someone arrives|Don't wait up for me.|No me esperes despierto.
+walk about|B2|j|pasear, andar por ahí|walk without a direction (British)|He walked about the garden.|Paseó por el jardín.
+walk around|A2|j|pasear, dar una vuelta|walk in different directions|We walked around the city.|Paseamos por la ciudad.
+walk away|B1|j|irse, alejarse|leave|She turned and walked away.|Se dio la vuelta y se alejó.
+walk away with|C1|j|llevarse (un premio) con facilidad|win easily|They walked away with three prizes.|Se llevaron tres premios.
+walk back|B1|j|volver a pie|return on foot|We walked back in the rain.|Volvimos a pie bajo la lluvia.
+walk down|A2|j|bajar a pie; ir por|go along or down on foot|I walked down the street.|Fui por la calle.
+walk in|B1|j|entrar (sin avisar)|enter, often unexpectedly|He walked in without knocking.|Entró sin tocar la puerta.
+walk into|B2|j|entrar en; chocar con; caer en (una trampa)|enter, or hit by accident|I walked into a glass door.|Choqué con una puerta de vidrio.
+walk off|C1|s|bajar (la comida) caminando; irse|get rid of by walking, or leave|Let's walk off that big lunch.|Caminemos para bajar ese almuerzo.
+walk out|B2|j|marcharse (en protesta)|leave to show anger|Half the audience walked out.|La mitad del público se marchó.
+walk over|C1|j|tratar mal a, pisotear|treat badly|Don't let them walk over you.|No dejes que te pisoteen.
+walk through|C1|s|explicar paso a paso; ensayar|explain or practise step by step|She walked me through the program.|Me explicó el programa paso a paso.
+warn off|C1|s|advertir que no se acerque|tell to stay away|The dog warned them off.|El perro los ahuyentó.
+wash off|B1|s|quitar lavando|remove by washing|The mud washed off easily.|El barro salió fácilmente.
+wash out|B2|s|quitar lavando; suspenderse por la lluvia|remove by washing, or stop because of rain|This stain won't wash out.|Esta mancha no sale.
+wear away|C1|s|desgastar(se)|become thin after use|The steps have worn away.|Los escalones se han desgastado.
+wear down|C1|s|desgastar; agotar|make smaller or weaker|The noise wore us down.|El ruido nos agotó.
+wear on|C2|j|transcurrir lentamente|pass slowly (time)|As the night wore on, we got tired.|A medida que avanzaba la noche, nos cansamos.
+yell back|B2|j|contestar gritando|shout an answer|«I'm coming!» she yelled back.|«¡Ya voy!», contestó gritando.
+switch over|C1|j|cambiar (de canal, de sistema)|change to another|We switched over to the news.|Cambiamos a las noticias.

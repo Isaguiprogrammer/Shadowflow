@@ -40,6 +40,7 @@ aprender/cel.css
 aprender/pc.css
 vocabulario/cel.css
 vocabulario/pc.css
+vocabulario/phrasal.css
 gramatica/cel.css
 gramatica/pc.css
 speaking/estilos.css
@@ -142,4 +143,5 @@ gramatica/limpieza.js
 aprender/desde-cero.js
 avance/avance.js
 speaking/mivoz.js
+vocabulario/phrasal.js
 base/fin.html

@@ -13,6 +13,7 @@ src=open('src/speaking/frases.js',encoding='utf-8').read();blk=src[src.index('co
 T+=[json.loads('"'+m.replace("\\'","'").replace('"','\\"')+'"') for m in re.findall(r"\['((?:[^'\\]|\\.)*)','(?:[^'\\]|\\.)*'\]",blk)];print('frases',len(T))
 for c in json.load(open('content/cards_en.json',encoding='utf-8'))['cards']:T+=[c['en'],c['ex'],c['en']+'. '+c['ex']]
 for L in json.load(open('content/ejemplos_en.json',encoding='utf-8'))['lv'].values():T+=[x[0] for x in L if ' ' in x[0]]
+P=json.load(open('content/phrasal_en.json',encoding='utf-8'))['l'];T+=[x[0] for x in P]+[s[4] for x in P for s in x[2]]
 B=[]
 for x in range(32):
     b=open(f'audio/aula/{x:02d}.bin','rb').read();n=struct.unpack('<I',b[:4])[0];B.append([json.loads(b[4:4+n]),bytearray(b[4+n:])])

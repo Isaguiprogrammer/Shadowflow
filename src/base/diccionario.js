@@ -56,11 +56,11 @@ async function openWord(k,ctx,time,src){
   if(!k)return;
   pauseP();
   PW={k,ctx:ctx||'',time:time||0,src:src||'',es:'',def:'',ex:'',ipa:''};gtWarm(k);
-  const pc=$('popc');pc.innerHTML='<h2>'+esc(k)+'</h2>'+skl(2);$('pop').classList.remove('hide');
+  const pc=$('popc');pc.innerHTML=pvTabs(k)+'<h2>'+esc(k)+'</h2>'+skl(2);$('pop').classList.remove('hide');
   if(S.dict[dk(k)]===undefined){const fp=fetchWord(k);await Promise.race([fp,sleep(window._tlx?700:2000)]);if(S.dict[dk(k)]===undefined)fp.then(()=>{if(PW&&PW.k===k&&S.dict[dk(k)]&&!PW.def&&!$('pop').classList.contains('hide'))openWord(k,PW.ctx,PW.time,PW.src)})}
   const d=S.dict[dk(k)];PW.ipa=ipaOf(k);
   if(d&&d.meanings.length){PW.def=d.meanings[0].d[0].d;PW.ex=d.meanings[0].d[0].e}
-  let h='<div class="pwh"><h2>'+esc(k)+' <button id="pw-say">🔊</button></h2>'+(window._tlx?'<span class="pw-tl">'+tlFlag(TL(),14)+' '+TLS[TL()].n+(tlFreqLv(k)?'<span class="pw-lvb lv-'+tlFreqLv(k)+'" title="Palabra n.º '+tlRank(k)+' más usada">'+tlFreqLv(k)+'</span>':'')+'</span><select id="pw-lv" hidden></select>':lvSelect('pw-lv',wLevel(k),true))+'</div>';
+  let h=pvTabs(k)+'<div class="pwh"><h2>'+esc(k)+' <button id="pw-say">🔊</button></h2>'+(window._tlx?'<span class="pw-tl">'+tlFlag(TL(),14)+' '+TLS[TL()].n+(tlFreqLv(k)?'<span class="pw-lvb lv-'+tlFreqLv(k)+'" title="Palabra n.º '+tlRank(k)+' más usada">'+tlFreqLv(k)+'</span>':'')+'</span><select id="pw-lv" hidden></select>':lvSelect('pw-lv',wLevel(k),true))+'</div>';
   if(PW.ipa)h+='<div class="pi">/'+esc(PW.ipa)+'/</div>';
   h+='<div class="es" id="pes">…</div>';
   if(d&&d.meanings.length)d.meanings.forEach(m=>{h+='<div class="pos">'+esc(m.p)+'</div>';m.d.forEach(x=>{h+='<div>• '+esc(x.d)+'</div>';if(x.e)h+='<div class="ex">“'+esc(x.e)+'”</div>'})});

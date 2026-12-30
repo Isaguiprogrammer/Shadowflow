@@ -19,7 +19,7 @@ App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin frame
 | Mis errores | `src/errores` |
 | Guardar, Guardados, Mi progreso | `src/avance` |
 | Clases | `src/aprender` |
-| Palabras, frases, Juegos, Mis clases | `src/vocabulario` |
+| Palabras, frases, Phrasal verbs, Juegos, Mis clases | `src/vocabulario` |
 | Perfil, nivel, estadísticas, plan | `src/perfil`, `src/seguimiento` |
 | Ajustes | `src/ajustes` |
 | Menús, «Volver», cuenta, IA, colores | `src/base` |
@@ -49,3 +49,4 @@ App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin frame
 - Una lectura = una sola voz: `src/base/voz-lectura.js` la elige al empezar (grabación de `content/audio/rm/` o voz del aparato) y no la cambia. Si tocas un texto de lectura, vuelve a grabar: `python3 tools/content_src/reading_audio.py`. Prueba: `node tools/pruebas/voz.js`.
 - Frases fuera de las clases: `python3 tools/aula_extra.py voz.onnx` (también después de `aula_audio.py`) y sube `AUV`.
 - «Tus ideas» se califica en el aparato (`rmGrade1`). Lecturas y audios nuevos salen de `reading_extra/` y `listening_extra/`; los juegos, de `content/ejemplos_en.json`.
+- Phrasal verbs (`src/vocabulario/phrasal.js`): el banco se edita en `tools/content_src/phrasal.txt` → `phrasal_build.py` → `aula_extra.py` y sube `AUV`. Toda palabra tocada pasa por `openWord`; lo que busca o añade el alumno queda en `S.pvx`. Prueba: `node tools/pruebas/phrasal.js`.

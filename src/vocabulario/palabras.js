@@ -33,13 +33,14 @@ function filBar(items,getLv){
   return '<div class="fil">'+[['all','Todos']].concat(LEVELS.map(l=>[l,l])).map(([k,l])=>'<button class="'+(S.vfil===k?'on':'')+'" data-a="fil" data-f="'+k+'">'+l+' ('+c[k]+')</button>').join('')+(none?'<span class="msg">'+none+' sin nivel</span>':'')+'</div>';
 }
 function renderVocab(){
-  if(vtab===null)vtab=TL()==='en'?'cls':'words';if(vtab==='cls'&&TL()!=='en')vtab='words';
+  if(vtab===null)vtab=TL()==='en'?'cls':'words';if((vtab==='cls'||vtab==='pv')&&TL()!=='en')vtab='words';
   const nW=Object.keys(S.vocab).length,nP=S.phrases.length,nD=dueItems().length,nT=todayItems().length;
-  {const vh=$('vhead');if(vh)vh.innerHTML='<div class="vh-l"><h2>'+(({cls:'Mis clases',words:'Palabras',phrases:'Frases',review:'Repasar',games:'Juegos',tutor:'Tutor'})[vtab]||'Vocabulario')+'</h2></div>'}
+  {const vh=$('vhead');if(vh)vh.innerHTML='<div class="vh-l"><h2>'+(({cls:'Mis clases',pv:'Phrasal verbs',words:'Palabras',phrases:'Frases',review:'Repasar',games:'Juegos',tutor:'Tutor'})[vtab]||'Vocabulario')+'</h2></div>'}
   $('vtabs').innerHTML=(TL()==='en'?[['cls','📒 Mis clases']]:[]).concat([['words','Palabras ('+nW+')'],['phrases','Frases ('+nP+')'],['review','Repasar ('+nD+')'],['games','🎮 Juegos'],['tutor','🤖 Tutor']]).map(([k,l])=>'<button class="'+(vtab===k?'on':'')+'" onclick="'+'setVtab(\''+k+'\')'+'">'+l+'</button>').join('')+'';
   clVw();if(clHeadOnly)return;
   const el=$('vbody');
   if(vtab==='cls')renderCls();
+  else if(vtab==='pv')pvDraw();
   else if(vtab==='words'){
     const all=Object.values(S.vocab).sort((a,b)=>b.added-a.added),list=all.filter(v=>S.vfil==='all'||wLevel(v.w)===S.vfil),miss=all.filter(v=>!wLevel(v.w)).length;
     el.innerHTML=filBar(all,v=>wLevel(v.w))+(miss&&hasG()?'<div class="row"><button data-a="classify">🏷 Clasificar con IA las '+miss+' palabras sin nivel</button><span id="cls-msg" class="msg"></span></div>':'')+(list.map(v=>

@@ -167,10 +167,12 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 ## vocabulario
 - `src/vocabulario/cel.css` · 5 líneas, 1 KB
 - `src/vocabulario/pc.css` · 3 líneas, 1 KB
+- `src/vocabulario/phrasal.css` · 27 líneas, 3 KB
 - `src/vocabulario/pantalla.html` · 5 líneas, 1 KB
-- `src/vocabulario/palabras.js` · 111 líneas, 12 KB · 9. VOCABULARIO, FRASES Y REPASO
+- `src/vocabulario/palabras.js` · 112 líneas, 12 KB · 9. VOCABULARIO, FRASES Y REPASO
 - `src/vocabulario/mis-clases.js` · 118 líneas, 21 KB · MIS CLASES: carpetas por fecha + traductor español ⇄ inglés
 - `src/vocabulario/juegos.js` · 386 líneas, 47 KB · 36. APRENDER · MINIJUEGOS DE VOCABULARIO
+- `src/vocabulario/phrasal.js` · 131 líneas, 23 KB · PHRASAL VERBS: tocar «look» o «up» abre «look up»; juntar palabras a mano; lista propia
 
 ## writing
 - `src/writing/cel.css` · 3 líneas, 1 KB
