@@ -1,0 +1,712 @@
+## A1 | a1-the-blue-umbrella | The Blue Umbrella | 🌧 | Nora encuentra un paraguas azul con una llave y una dirección dentro.
+# A Wet Monday | -
+It is Monday morning and it is raining. Nora is at the bus stop. She is cold and wet, and she does not have an umbrella.
+There is a small seat at the bus stop. On the seat, there is a blue umbrella. Nora looks left and right. There is nobody there.
+"Whose umbrella is this?" she says. She opens it. Something falls on the ground. It is a small key, and there is a piece of paper with it.
+Nora reads the paper. There is an address: Twelve River Street. Under the address, there are three words: "Please come quickly."
+The bus arrives. Nora looks at the bus. Then she looks at the key in her hand. River Street is not far. What can she do?
+w: bus stop=paradero; seat=asiento; key=llave; address=dirección; quickly=rápido
+tf: Nora has an umbrella at the start=F; There is a key in the umbrella=T; The paper has an address on it=T
+# Twelve River Street | Nora encontró un paraguas con una llave y un papel que pedía ayuda.
+Nora does not take the bus. She walks to River Street with the blue umbrella. The street is quiet and the houses are old.
+Number twelve is a tall green house. The windows are dark. Nora knocks on the door. Nobody answers.
+"Hello?" she says. "I have your umbrella!"
+She hears a sound inside the house. It is a very small sound. Is it a person? Is it an animal? Nora is afraid, but she is curious too.
+She takes the key and puts it in the door. The key turns. The door opens slowly.
+The house is dark and cold. In the kitchen, there is a light. And on the kitchen table, there is a big box. The box is moving!
+w: quiet=tranquila; knocks=toca la puerta; afraid=asustada; curious=curiosa; slowly=lentamente
+tf: Nora goes to River Street by bus=F; The key opens the door=T; There is a box on the kitchen table=T
+# The Box | Nora entró en la casa verde y vio una caja que se movía.
+Nora walks to the table. The box moves again. She opens it with one finger.
+Two small eyes look at her. Then four eyes. Then six! There are three little kittens in the box. They are black and white, and they are very hungry.
+"Oh!" says Nora. "You are beautiful! But where is your family?"
+She finds some milk in the fridge and gives it to the kittens. They drink it all.
+Next to the box, there is a photo of an old man. He has a white beard and a blue umbrella. He is smiling.
+Then the telephone rings. Nora looks at it. It is not her house. It is not her phone. But it rings and rings. She answers it.
+"Hello?" says a woman. "Who are you?"
+w: finger=dedo; kittens=gatitos; hungry=con hambre; fridge=refrigerador; beard=barba
+tf: There are three kittens in the box=T; The kittens are not hungry=F; The old man in the photo has a beard=T
+# The Phone Call | En la caja había tres gatitos, y una mujer llamó por teléfono.
+"My name is Nora," she says. "I have a blue umbrella and a key. Is this your house?"
+"No," says the woman. "It is my father's house. His name is Henry. I am his daughter, Rose. My father is in hospital!"
+"Is he OK?" asks Nora.
+"His leg is bad, but he is OK. He was at the bus stop on Sunday night and he fell. He is very sad today. He says one word again and again: kittens, kittens, kittens."
+Nora smiles. "The kittens are fine," she says. "They are here with me."
+"Thank you!" says Rose. "But I live in another country, and I can't come today. My father needs his kittens, and the kittens need a home."
+Nora looks at the box. She has a small flat. She has a job. Can she help?
+w: daughter=hija; leg=pierna; fell=se cayó; again and again=una y otra vez; needs=necesita
+tf: Henry is Rose's father=T; Henry is at home now=F; Rose lives in another country=T
+# Tea at Four | Henry está en el hospital y sus gatitos necesitan a alguien.
+Nora takes the kittens home. Every evening, she gives them food and plays with them. On Saturday, she goes to the hospital with a big bag.
+Henry is in bed. He is old and tired. Nora opens the bag, and three little heads come out.
+"My kittens!" says Henry. He laughs and he cries at the same time. The nurse laughs too. "Animals can't come in here," she says, "but I don't see any animals."
+Two weeks later, Henry is at home again. Now Nora visits him every Sunday at four o'clock. They drink tea and they talk about their week.
+One kitten lives with Nora. Her name is Monday.
+It is raining today, but Nora is not wet. She has a blue umbrella. It is a present from her friend Henry.
+w: evening=noche; tired=cansado; nurse=enfermera; visits=visita; present=regalo
+tf: Nora takes the kittens to the hospital=T; Nora visits Henry every Friday=F; One kitten lives with Nora=T
+## A1 | a1-my-cat-has-a-job | My Cat Has a Job | 🐱 | El gato de Leo sale cada mañana y vuelve con dinero. ¿Adónde va?
+# Money in the Kitchen | -
+My name is Leo. I live in a small flat with my cat. His name is Mango. He is big, orange and very lazy. He sleeps on my bed, on my sofa and on my computer.
+I love Mango, but he does nothing. He eats, he sleeps, and he eats again.
+Every morning at eight, I go to work. Mango goes out of the window. Every evening at six, I come home, and Mango is on the sofa.
+But today is different. Today there is something on the kitchen floor. It is money! There are ten dollars next to Mango's bowl.
+"Mango," I say, "where is this money from?"
+Mango looks at me. He closes his eyes. The next day, there are twenty dollars.
+w: lazy=flojo; floor=piso; bowl=plato hondo; closes=cierra; next day=día siguiente
+tf: Mango is a small black cat=F; Leo goes to work at eight=T; There is money near Mango's bowl=T
+# Follow That Cat | Leo encontró dinero junto al plato de su gato, dos días seguidos.
+It is Saturday. I do not work today. At eight o'clock, Mango goes to the window. He looks at me. I close my eyes. I am not asleep, but Mango does not know that.
+He goes out. I put on my shoes and I go out too.
+Mango walks down the street. He is not lazy now! He walks fast, like a man with a meeting. He stops at the red light. He waits. Then he crosses the road.
+I walk behind him. A woman says, "Good morning, sir!" She is not talking to me. She is talking to my cat!
+Mango turns left and stops in front of a tall building. A man in a black jacket opens the door for him. Mango goes in. The man closes the door.
+w: asleep=dormido; meeting=reunión; crosses=cruza; behind=detrás de; building=edificio
+tf: Leo works on Saturday=F; Mango stops at the red light=T; A man opens the door for Mango=T
+# Mister Mango | Leo siguió a Mango hasta un edificio alto, y un hombre le abrió la puerta.
+I go to the man in the black jacket. "Excuse me," I say. "That is my cat."
+"Your cat?" says the man. "No, sir. That is Mister Mango. He works here, on the fifth floor."
+"He works here? My cat?"
+"Yes. He is very good. Everybody loves him."
+I go up to the fifth floor. There is a big white office with twenty desks. The people are quiet and happy. In the middle of the room, there is a big red chair. Mango is on the chair. He has a small blue tie!
+A woman with grey hair comes to me. She is not smiling. "Are you Mango's friend?" she asks. "Good. Please come to my office. We have a big problem."
+w: floor=piso (de un edificio); desks=escritorios; tie=corbata; grey hair=pelo canoso; middle=centro
+tf: Mango works on the fifth floor=T; The office is noisy=F; Mango has a blue tie=T
+# The Big Problem | Mango trabaja en una oficina, y su jefa le dice a Leo que hay un problema.
+The woman's name is Mrs Hill. She is the boss. I sit down. My hands are cold.
+"This is a stressful office," she says. "People work a lot. They are tired and angry. But one day, your cat comes in the window. He sleeps on a desk. A man stops and touches him. The man smiles. Now everybody touches Mango, and everybody is happy. So we pay him."
+"And what is the problem?" I ask.
+"Another company wants him," says Mrs Hill. "They have fish. Good fish. Every day."
+I look at Mango through the glass door. He is asleep. A man in a suit is next to him. The man has a bag, and the bag smells of fish.
+Mango opens one eye. Then he stands up.
+w: boss=jefa; stressful=estresante; touches=toca; pay=pagamos; smells of=huele a
+tf: Mrs Hill is the boss=T; The people are angry about Mango=F; Another company wants Mango=T
+# Mango's Answer | Otra empresa quiere llevarse a Mango y le ofrece pescado todos los días.
+Mango walks to the man with the bag. He smells the fish. He looks at the man. He looks at Mrs Hill. Then he looks at me.
+"Please, Mango," I say. "I can buy fish too."
+Mango thinks for a long time. Then he takes one fish from the bag, walks to my feet and sits on my shoe.
+Everybody laughs and claps. The man in the suit goes home without his fish.
+"He stays!" says Mrs Hill. "And we have a job for you too, Leo. Mango needs a helper."
+Now I go to work with my cat. I answer his letters and I clean his chair. He makes more money than me.
+Every evening, we come home. Mango sleeps on the sofa. He is not lazy. He is tired from work.
+w: feet=pies; shoe=zapato; claps=aplaude; helper=ayudante; without=sin
+tf: Mango goes with the man in the suit=F; Leo works with Mango now=T; Mango makes more money than Leo=T
+## A2 | a2-the-last-bus-to-pisac | The Last Bus to Pisac | 🚌 | Dani viaja por el Valle Sagrado y toma la mochila equivocada.
+# The Wrong Bag | -
+Dani was on holiday in Peru, and he was late. The last bus to Pisac left Cusco at seven o'clock, and it was six fifty-eight. He ran through the station with his black backpack, jumped on the bus and sat down at the back.
+"That was close," he said to the old woman next to him. She smiled and gave him a piece of bread.
+The bus went slowly up the mountain road. Outside, the sky was full of stars. Dani was hungry again, so he opened his backpack to look for his biscuits.
+There were no biscuits. There was no jacket, no camera and no passport. There was only an old wooden box with a gold lock, and a letter in Spanish.
+Dani felt cold. This was not his bag! At the station, a tall man in a red hat had the same backpack. And now that man had Dani's passport.
+Then the bus stopped suddenly in the dark. A car was in the middle of the road, and somebody was getting out of it. He was wearing a red hat.
+w: backpack=mochila; biscuits=galletas; wooden=de madera; lock=cerradura; suddenly=de repente
+tf: Dani was almost late for the bus=T; Dani's passport was in the bag on the bus=F; The man in the car was wearing a red hat=T
+# The Man in the Red Hat | Dani se llevó la mochila de un hombre de sombrero rojo, y él detuvo el bus.
+The man got on the bus and talked to the driver. He looked worried. He walked between the seats and looked at every bag.
+Dani held the backpack tightly. Was the man dangerous? The old woman looked at Dani, and then she put her big blanket over the bag. "Quiet," she said softly.
+The man came to the back of the bus. "Excuse me," he said in English. "Did you see a black backpack like this one?" He was carrying Dani's bag!
+Dani wanted his passport, but he was afraid. "Why is your bag important?" he asked.
+The man sat down. "Because it is not mine," he said. "It belongs to my grandmother's village. If I don't take it there before Sunday, something terrible is going to happen."
+The old woman laughed out loud. "Terrible?" she said. "Mateo, you are always so dramatic. Tell the boy the truth."
+Dani looked at her, then at the man. They knew each other!
+w: worried=preocupado; tightly=con fuerza; blanket=manta; belongs to=pertenece a; truth=verdad
+tf: The old woman hid the backpack=T; The man had Dani's bag=T; The old woman and the man were strangers=F
+# The Song in the Box | La anciana y el hombre del sombrero, Mateo, se conocían.
+The old woman's name was Rosa, and Mateo was her grandson. They gave Dani his bag, and he checked his passport. Everything was there.
+"So what is in the box?" Dani asked.
+"Music," said Mateo. "Inside, there is a small flute. It is more than three hundred years old. Every year, on the last Sunday of August, somebody plays it in our village. Last year, a museum borrowed it to study it. Now I am bringing it home."
+"And the terrible thing?"
+Rosa smiled. "People say that if nobody plays the flute, the rain does not come. I don't know if it is true. But my mother believed it, and her mother too."
+The bus arrived in Pisac at nine. It was dark and there were no more buses to the village. It was fifteen kilometres away.
+"We can walk," said Mateo, "but my grandmother can't." Then he looked at the box and his face turned white. The gold lock was open, and the box was empty.
+w: grandson=nieto; flute=flauta; borrowed=tomó prestada; village=pueblo; empty=vacía
+tf: The flute is more than three hundred years old=T; Mateo stole the flute from a museum=F; The box was empty in Pisac=T
+# Looking for the Flute | Al llegar a Pisac, la caja estaba abierta y la flauta había desaparecido.
+They looked under the seats and between the bags. The driver helped them with a light. The flute wasn't there.
+"Who sat near us?" asked Dani. He tried to remember. There was a family with a baby, two students and a little girl with a yellow hat. The girl was sitting in front of him, and she looked at the box many times.
+"The girl!" he said. "She got off at the last stop, near the river."
+A farmer with a truck heard them. "I know that girl," he said. "That's Luz. Her father looks after the horses. Get in, I'll take you."
+The road was narrow and very cold. After ten minutes, they saw a small house with one light. Dani opened the window of the truck, and everybody was quiet.
+Somebody was playing music. It was slow and beautiful, and it sounded like wind and water.
+Rosa took Mateo's hand. "That song," she said. "Nobody has played it for forty years. How does a little girl know it?"
+w: truck=camión; looks after=cuida; narrow=angosto; got off=se bajó; sounded like=sonaba como
+tf: Luz was sitting in front of Dani=T; They walked to the girl's house=F; Rosa recognised the song=T
+# Rain on Sunday | Encontraron a Luz tocando una canción que nadie tocaba desde hacía cuarenta años.
+Luz was sitting next to the fire with the flute. When she saw them, she started to cry. "I'm sorry," she said. "The box opened when the bus stopped. I only wanted to try it."
+"Who taught you that song?" asked Rosa.
+"My great-grandfather. He was a musician. He taught me before he died, with a flute that he made from wood."
+Rosa was quiet for a long time. "His name was Julián," she said at last. "He was the best player in the valley. We thought that his song was lost."
+On Sunday, the whole village came to the square. This year, they didn't ask Mateo to play. They asked Luz. She stood in the middle in her yellow hat and played the old song. Many people cried, and Dani cried too.
+When she finished, a drop of water fell on Dani's nose. Then another. Everybody laughed and danced in the rain.
+Dani missed his plane on Monday, but he didn't care. Some things are worth more than a ticket.
+w: fire=fuego; great-grandfather=bisabuelo; valley=valle; square=plaza; didn't care=no le importó
+tf: Luz learned the song from her great-grandfather=T; Mateo played the flute on Sunday=F; It rained after the song=T
+## A2 | a2-coffee-for-two | Coffee for Two | ☕ | Alguien le deja notas a Emma en su café de siempre, pero nunca firma.
+# The First Note | -
+Emma went to the same café every morning at half past seven. She always ordered the same thing, a coffee with milk, and she always sat at the same table near the window. She liked quiet mornings, because her job at the hospital was noisy and difficult.
+One Tuesday, there was a small piece of paper under the sugar on her table. It said: "You looked sad yesterday. I hope today is better."
+Emma looked around. There was a man with a newspaper, two students with laptops and a woman with a dog. Nobody was looking at her.
+"Did you see who left this?" she asked Ben, the waiter. Ben was tall and shy, and he had flour on his shirt. He shook his head. "Sorry," he said, and his face went red.
+Emma put the note in her pocket. All day, she thought about it. Yesterday was a terrible day, but she didn't tell anybody about it. So who knew?
+The next morning, there was another note. This one was a question.
+w: ordered=pedía; noisy=ruidoso; waiter=mesero; shy=tímido; flour=harina
+tf: Emma worked in a hospital=T; The first note was angry=F; Ben said that he saw the person=F
+# Questions and Answers | Emma encontró una nota amable en su mesa y, al día siguiente, otra con una pregunta.
+The second note said: "What is your favourite place in the world?"
+Emma laughed. Then she took a pen and wrote her answer on the back. "The beach in winter, when nobody is there." She put it under the sugar and went to work.
+On Thursday, there was a new note. "I love that too! I once found a glass bottle on the sand. There was no message in it, only a dead spider. What makes you laugh?"
+The notes became the best part of Emma's day. She learned that the stranger was afraid of birds, that he cooked when he was sad, and that he wanted to open his own bakery one day.
+She told her friend Sara about him. "How do you know it's a man?" asked Sara. "And what if he's strange?"
+"He isn't strange," said Emma. But that night, she couldn't sleep.
+On Friday, she wrote a different note. "I want to meet you. Tomorrow at six, here. Please come." When she looked up, the man with the newspaper was watching her.
+w: sand=arena; spider=araña; stranger=desconocido; bakery=panadería; watching=observando
+tf: Emma's favourite place is the beach in winter=T; The stranger is afraid of dogs=F; Emma asked to meet the stranger=T
+# Saturday at Six | Emma le pidió al desconocido que se vieran el sábado a las seis.
+On Saturday, Emma changed her clothes four times. In the end, she chose her old green dress, because it was comfortable. She arrived at the café at ten to six.
+It was almost empty. Ben was cleaning the tables, and he looked nervous. "The usual?" he asked, and he dropped a cup.
+At six o'clock, the door opened. It was the man with the newspaper! He was about fifty, with a kind face. He walked to her table and sat down.
+"Hello," he said. "I think you are waiting for somebody."
+Emma's heart was beating fast. He was older than she expected. "Did you write the notes?" she asked.
+The man smiled. "Me? No! I'm married. But I come here every day, and I see everything. I know who writes them." He looked at the kitchen, and then he stood up. "I promised not to tell. But look at the notes again. Smell them."
+He left. Emma took the notes from her bag and held them near her nose. They smelled of cinnamon and fresh bread.
+w: chose=eligió; dropped=dejó caer; heart=corazón; older=mayor; cinnamon=canela
+tf: Emma wore a green dress=T; The man with the newspaper wrote the notes=F; The notes smelled of bread=T
+# The Closed Door | El hombre del periódico no escribió las notas, pero sabía quién era.
+Emma ran to the kitchen. "Ben?" she called. But the kitchen was dark. There was only a warm cake on the table and a note next to it. "I'm sorry. I'm not brave enough. You were expecting somebody better."
+On Monday, Ben was not at the café. There was a new waitress. "He doesn't work here any more," she said. "He left on Saturday night. He said he was going back to his town."
+"Which town?" asked Emma.
+"I don't know. He never talked about himself."
+Emma sat at her table near the window. There was no note under the sugar. The coffee was cold and the café was too quiet.
+Then she remembered something. She put all the notes on the table and read them again, one by one. The beach. The birds. The bakery. In one of them, he wrote about the smell of the sea from his mother's kitchen, and about a red lighthouse behind the house.
+There was only one red lighthouse on that coast. It was four hours away by train.
+w: brave=valiente; expecting=esperando; any more=ya no; lighthouse=faro; coast=costa
+tf: Ben was waiting for Emma in the kitchen=F; Ben left his job=T; There was a red lighthouse near his mother's house=T
+# The Red Lighthouse | Ben se fue avergonzado, pero sus notas daban una pista: un faro rojo.
+Emma took the early train on Saturday. It was January, and the beach was empty, grey and beautiful. She walked along the sand until she saw the red lighthouse. Behind it, there was a little white house, and the air smelled of cinnamon.
+A woman opened the door. "Are you Emma?" she asked, before Emma could speak. "Thank goodness. He has made forty cakes this week. Please talk to him."
+Ben was in the kitchen, with flour in his hair. When he saw her, he didn't say a word.
+Emma took a piece of paper from her pocket and gave it to him. It said: "I wasn't expecting somebody better. I was hoping it was you."
+Ben read it twice. Then he smiled for the first time, a big, warm smile. "Would you like a coffee?" he asked.
+"With milk," said Emma.
+Today there is a small bakery next to the red lighthouse. It has six tables, and there is always paper and a pen under the sugar. You can write a note if you like. You never know who is going to answer.
+w: along=a lo largo de; Thank goodness=menos mal; twice=dos veces; hoping=con la esperanza; next to=al lado de
+tf: Emma travelled to the coast in summer=F; Ben's mother was happy to see Emma=T; There is a bakery next to the lighthouse now=T
+## B1 | b1-the-voice-on-the-old-radio | The Voice on the Old Radio | 📻 | Una radio rota empieza a hablar, y sabe cosas que todavía no han pasado.
+# Channel Zero | -
+When my grandfather died, everybody in the family wanted something from his house. My aunt took the paintings, my cousins took the furniture, and I took the old radio. Nobody else wanted it, because it hadn't worked for thirty years.
+I put it on a shelf in my bedroom. It was brown and heavy, with a round dial and a crack in the glass. I liked it because it reminded me of him. He used to sit next to it every night, even though it was broken. When I was a child, I thought that was funny.
+On the third night, I woke up at two in the morning. The room was dark, but there was a soft yellow light on the shelf. The radio was on. I hadn't touched it, and it wasn't even plugged in.
+First there was only noise, like rain on a roof. Then I heard a woman's voice. She was reading the news, very calmly.
+"Good evening," she said. "Tomorrow, Thursday the ninth, a bridge will close in the north of the city. A dog called Biscuit will come home after six days. And Clara Mendes will miss her train, which will save her life."
+The light went out. I sat in the dark with my heart beating hard, because I have a train to catch every morning, and my name is Clara Mendes.
+w: shelf=repisa; dial=perilla; crack=rajadura; plugged in=enchufada; went out=se apagó
+tf: Clara chose the radio because nobody else wanted it and it reminded her of her grandfather=T; The radio was connected to the electricity=F; The voice said Clara's name=T
+# The Ten Past Eight | La radio rota anunció que Clara perdería su tren y que eso le salvaría la vida.
+I told myself it was a dream. I had a shower, drank my coffee and left the house at the usual time. I had never missed the ten past eight, and I wasn't going to start because of a broken radio.
+But at the corner of my street, I stopped. A small white dog was running towards me. It was dirty and thin, and it was wearing a red collar. I read the name on it, and my hands started to shake. It said Biscuit.
+There was a phone number under the name, so I called it. A little boy answered and began to cry with happiness. "He's been lost for six days!" he shouted. His mother asked me to wait with the dog, and I couldn't say no.
+By the time they arrived, it was twenty past eight. My train had already gone.
+I walked to the station anyway. There were police cars everywhere. A man told me that part of the station roof had fallen onto platform four, just after the train left. The people on the train were fine. But on platform four there is a bench by the coffee machine, and I sit there every morning.
+That night I didn't sleep. I sat in front of the radio and waited. At two o'clock, the yellow light came on.
+"Good evening," said the voice. "Good evening, Clara."
+w: usual=habitual; collar=collar; shake=temblar; platform=andén; bench=banca
+tf: Clara found the lost dog=T; Clara caught her usual train=F; The roof fell where Clara usually sits=T
+# Good Evening, Clara | El perro existía y el accidente ocurrió. La noche siguiente, la voz la saludó por su nombre.
+"Who are you?" I whispered.
+There was a long silence. I could hear the noise like rain again. "I'm only the person who reads the news," the woman said at last. "I don't write it. I can't see you very well. Is Tomás there?"
+Tomás was my grandfather. I told her that he had died in March, and I heard her breathe in slowly.
+"I'm sorry," she said. "He listened to me for thirty years. He was a good listener. He helped a lot of people, you know. Didn't he ever tell you?"
+I thought about all the strange things that he used to do. Once, he stopped a wedding because the kitchen was going to catch fire. Another time, he drove all night to tell a stranger not to go fishing. We thought he was a little crazy. He never explained anything, and he never asked for thanks.
+"Now it's your turn, if you want it," the voice continued. "You can turn the dial to the left, and you will never hear me again. Nobody will be angry with you."
+"And if I don't?"
+"Then listen carefully, because tomorrow's news is bad. At noon, a blue van will not stop at the school on Garden Street."
+My little brother goes to that school. I looked at the clock. It was four minutes past two, and I had less than ten hours.
+w: whispered=susurré; breathe in=tomar aire; crazy=loco; turn=turno; van=camioneta
+tf: Clara's grandfather had listened to the voice for years=T; The voice writes the news herself=F; Clara's brother goes to the school on Garden Street=T
+# The Blue Van | La voz avisó que una camioneta azul no se detendría frente al colegio del hermano de Clara.
+At eleven o'clock I was standing outside the school. I had called the police, but what could I tell them? "A radio told me" is not a very good explanation. They were polite, but they didn't come.
+I had tried to speak to the head teacher too. She said that the children always crossed the road at noon to have lunch in the park, and that nothing had ever happened.
+So I had to do something myself. I looked around. On the other side of the street, some workers were repairing the pavement. They had orange cones, a big yellow sign and a small lorry.
+"I need your help," I said to the oldest one. "Please, can you close the road for fifteen minutes?"
+He looked at me as if I had asked him for the moon. "Why would I do that?"
+I opened my mouth, but I had no good answer. I thought of my grandfather, who never explained anything. "Because someone is going to get hurt," I said, "and I don't want to be right."
+The man studied my face. Then he asked a strange question. "What's your surname?"
+"Mendes."
+He turned white. "Twenty years ago, an old man called Mendes knocked on my door and told me not to climb a ladder. I didn't listen to him." He pulled up his trousers and showed me a long scar. Then he picked up the cones and ran.
+It was two minutes to twelve. At the top of the hill, I saw a blue van.
+w: head teacher=directora; pavement=vereda; lorry=camión; scar=cicatriz; ladder=escalera
+tf: The police came to the school quickly=F; The worker had met Clara's grandfather=T; The worker decided to help Clara=T
+# The Listener | Un obrero que había conocido al abuelo de Clara corrió a cerrar la calle justo a tiempo.
+The van came down the hill much too fast. The driver was waving his arms behind the glass, and I understood that his brakes weren't working. The workers put the last cone on the road and pushed a huge pile of sand into the middle of the street.
+The van hit the sand and stopped. It made a terrible noise, and then everything was quiet. The driver got out, pale but not hurt. Ten metres away, sixty children were standing at the school gate with their mouths open. My brother waved at me.
+The old worker sat down on the pavement. "I suppose that's how he felt," he said. "Your grandfather. Every time."
+That night at two, the yellow light came on, as usual.
+"Good evening, Clara. In the news tomorrow: nothing happened at a school on Garden Street." I could hear that she was smiling. "It's my favourite kind of news. I don't often get to read it."
+"What's your name?" I asked. "You've never told me."
+"It's Elena," she said, "and I'm so glad that somebody finally asked."
+Elena was my grandmother's name. She used to read the news on the radio, and she died before I was born.
+I didn't turn the dial to the left. I never have. If a stranger ever knocks on your door and tells you not to do something, please listen. I probably won't be able to explain.
+w: waving=agitando; brakes=frenos; pile=montón; gate=portón; glad=contenta
+tf: The van stopped in the sand=T; Clara's brother was hurt=F; The voice belonged to Clara's grandmother=T
+## B1 | b1-the-worlds-worst-chef | The World's Worst Chef | 🍳 | Oscar no sabe cocinar, pero por error entra a un concurso de cocina en televisión.
+# The Wrong Email | -
+My name is Oscar, and I can't cook. I don't mean that I cook badly. I mean that last year I burned a salad. My neighbours know the sound of my smoke alarm so well that they no longer look out of the window.
+So I was quite surprised when I got an email from a television company. "Congratulations!" it said. "You have been chosen for The Golden Spoon, the biggest cooking competition in the country. We loved your lobster."
+I have never cooked a lobster. I have never even met one. Clearly, they had written to the wrong Oscar Bell. There must be another one somewhere, a talented one with clean pans.
+I started to write a polite reply. Then I read the last line. The winner would receive fifty thousand pounds, and every contestant would get a free week in a five-star hotel with a swimming pool.
+I looked at my kitchen. I looked at the hole in the ceiling, which was also my fault. I thought about the pool.
+"I'll go for one day," I told my sister Kate. "I'll lose in the first round, swim a little and come home. What could go wrong?"
+Kate laughed so much that she had to sit down. "Oscar," she said, "they're going to give you a knife."
+On Monday I walked into the studio with a new white jacket and a big smile. A woman with a clipboard shook my hand. "The famous Oscar Bell!" she said. "The judges are so excited. You're cooking first."
+w: smoke alarm=alarma de humo; lobster=langosta; pans=sartenes; contestant=concursante; ceiling=techo
+tf: Oscar had sent the company a photo of his lobster=F; Oscar went to the competition partly because of the hotel=T; Oscar was going to cook first=T
+# Soup, More or Less | Por una confusión de nombres, Oscar entró a un concurso de cocina sin saber cocinar.
+There were eight contestants. The woman on my left had two restaurants. The man on my right had cooked for a king. I had once made toast for a king-size bed, when I was ill.
+"You have one hour," said the presenter. "Make us something that tells the story of your childhood. Go!"
+Everybody ran to get their ingredients. I ran too, because it seemed rude not to. I came back with a cabbage, some chocolate, a fish and a thing that I still can't name.
+I put water in a pot. That part went well. I added the fish. Then I remembered that my mother always put a potato in everything, so I added a potato. I forgot to peel it. I also dropped the chocolate in, by accident, and my watch.
+After an hour, my soup was grey and it was making a noise. The three judges stood in front of it in silence. The most frightening one was Madame Fournier, who had made grown men cry on live television.
+She took a spoon. She closed her eyes. I closed mine too.
+"This is awful," she said slowly. "It tastes of sadness, metal and old socks." There was a long pause. "It is exactly like my childhood. Nobody has ever been so honest with me."
+A tear ran down her face. "Mister Bell goes to the next round," she said, and the audience stood up and clapped.
+I found my watch at the bottom of the bowl. It had stopped, and so had my plan.
+w: cabbage=repollo; peel=pelar; frightening=que da miedo; awful=horrible; audience=público
+tf: Oscar had wanted to win the first round=F; Madame Fournier thought the soup was delicious=F; Oscar's watch fell into the soup=T
+# Genius | La sopa horrible de Oscar hizo llorar a la jueza, y pasó a la siguiente ronda.
+By Wednesday, I was famous. The newspapers called me "the poet of the kitchen". In the second round, I burned a chicken until it was completely black, and the judges said it was a brave comment on climate change. In the third, I forgot to turn on the oven and served raw pastry. "He's asking us to be patient," whispered one of them.
+I tried to lose. I really did. I put salt in the ice cream, and people wrote articles about it.
+The only person who didn't clap was Priya, the woman with two restaurants. She was a wonderful cook. Her food made people go quiet and hold hands. But the judges just nodded and said "very nice", and then they ran to my table to look at my disaster.
+On Thursday night I found her sitting alone by the pool.
+"I need that money," she said, without looking at me. "One of my restaurants is closing. Twelve people are going to lose their jobs. I've worked since I was sixteen, Oscar. And I'm losing to a man who cooked his own watch."
+I didn't know what to say, so I told her the truth. I told her about the email, the lobster and the hole in my ceiling. I waited for her to shout at me.
+But Priya wasn't looking at me any more. She was looking over my shoulder, and her mouth was open.
+I turned around. A man in a white jacket was standing behind us. He had a suitcase in one hand and a live lobster under his arm.
+"Good evening," he said. "My name is Oscar Bell."
+w: poet=poeta; raw=cruda; nodded=asintieron; shoulder=hombro; suitcase=maleta
+tf: Oscar was trying to lose the competition=T; Priya needed the money to buy a house=F; The real Oscar Bell appeared at the pool=T
+# The Other Oscar | Priya necesitaba el premio para salvar empleos, y de pronto apareció el verdadero Oscar Bell.
+The other Oscar was not happy. He had been on a boat for a month, looking for the perfect lobster, and he had only just read his emails. "You stole my place," he said. The lobster looked angry too.
+"It was a mistake," I said. "You can have it back. Please take it."
+"It's not so simple," said Priya. "The final is tomorrow, and it's live. If we tell them now, they'll cancel the show, and nobody will get the money."
+We sat down around a small table, three cooks and a lobster, or two cooks, a lobster and me. We talked until midnight. The other Oscar calmed down when I gave him some chips, which I had not cooked.
+"I don't care about the money," he admitted. "I just want people to taste my food."
+"I just want to save my restaurant," said Priya.
+"I just want to go home," I said.
+Then I had an idea. It was probably the first good idea of my life, so I didn't recognise it immediately. I explained it twice. When I finished, Priya was smiling for the first time that week.
+"It's crazy," she said. "They'll be furious."
+"They'll call it genius," I said. "They always do."
+The next evening, the lights went on and the music started. Two million people were watching at home. Madame Fournier leaned forward with a clean spoon.
+"Mister Bell," said the presenter, "what are you going to cook for us tonight?"
+I took off my white jacket. "Nothing," I said.
+w: midnight=medianoche; admitted=admitió; furious=furiosos; leaned forward=se inclinó hacia adelante; live=en vivo
+tf: The other Oscar wanted people to taste his food=T; They decided to tell the judges the truth that same night=F; Oscar said he was going to cook nothing=T
+# The Final Dish | En la final en vivo, Oscar se quitó la chaqueta y dijo que no iba a cocinar nada.
+Nobody in the studio moved. I walked to the middle of the stage and spoke into the camera.
+"I can't cook," I said. "I got in here by mistake. This week you've clapped for burned chicken and salty ice cream because somebody told you I was important. Meanwhile, the best cook in this room has been standing next to me, and hardly anybody noticed. So tonight I'm not a chef. I'm a waiter."
+I went to Priya's kitchen, picked up her plates and carried them to the judges. With her, cooking as her assistant, was the real Oscar Bell. They had made one dish together: lobster in a warm coconut sauce, the way her grandmother used to do it.
+I only dropped one plate. For me, that is excellent.
+Madame Fournier tasted it. She put down her spoon and said nothing for a long time. "I have been a fool," she said finally. "I was so busy looking for something clever that I forgot to look for something good."
+Priya won. She saved both restaurants and all twelve jobs, and the other Oscar works with her now. The lobster on the plate, by the way, was not his lobster. He couldn't do it. She lives in a big tank next to the bar, and her name is Goldie.
+And me? The television company was furious for one day. Then they gave me my own programme. It's on Tuesdays at eight, and it's called Don't Do This at Home.
+My neighbours watch it every week. They say the smoke alarm sounds much better on television.
+w: stage=escenario; Meanwhile=mientras tanto; hardly anybody=casi nadie; tank=tanque; clever=ingenioso
+tf: Oscar told the audience the truth=T; Priya and the other Oscar cooked together=T; They cooked the other Oscar's own lobster=F
+## B2 | b2-room-fourteen | Room Fourteen | 🏨 | Una recepcionista nocturna recibe llamadas de una habitación que no existe.
+# The Night Shift | -
+The first rule of the night shift, according to the manager of the Hotel Meridian, was never to fall asleep. The second was never to argue with a guest. There was no rule about what to do if the telephone rang from a room that didn't exist, so when it happened, Ines had to improvise.
+It was her fourth night. The lobby was empty, and the rain was running down the big glass doors. At ten past three, a small red light appeared on the old switchboard behind the desk. Next to it, in faded letters, was the number fourteen.
+"Reception, good evening," said Ines.
+"I'm sorry to bother you," said a man's voice, tired and polite. "Could somebody bring me another blanket? It's extremely cold in here."
+"Of course, sir," said Ines. She reached for the keys and then stopped. The hotel had thirteen rooms on the first floor and began the second at twenty. She had memorised the plan during her training. There had never been a fourteen; guests, the manager had explained, tended to be superstitious about numbers.
+"I'm afraid there may be a mistake, sir. Which floor are you on?"
+There was a pause. She could hear him breathing, and behind that, very faintly, a sound like a train.
+"The same floor as always," he said. "Please hurry. She'll be back soon, and I don't want her to find the door open."
+The line went dead. Ines stared at the switchboard until the red light faded. Then she took a torch and a blanket, feeling slightly ridiculous, and climbed the stairs.
+On the first floor she walked past ten, eleven, twelve and thirteen. After thirteen there was only a long wall covered with green wallpaper. She was about to turn back when she noticed the carpet. It was worn thin all along the corridor by a hundred years of footsteps, and the worn path did not end at thirteen. It continued for three more metres and stopped in front of the wall, exactly where a door would be.
+She put her hand on the wallpaper. It was as cold as ice.
+w: night shift=turno de noche; switchboard=central telefónica; faded=descoloridas; torch=linterna; worn=gastada
+tf: The hotel plan showed a room number fourteen=F; The caller asked for a blanket=T; The worn carpet suggested that there had once been a door=T
+# What the Porter Knew | Ines descubrió que la alfombra gastada terminaba frente a una pared helada.
+"You're not the first," said Mr Aldous the next evening. He had been the porter at the Meridian for forty-one years, and he polished the brass bell on the desk while he spoke, as though it were a perfectly ordinary conversation. "The last girl left after a month. The boy before her lasted a week."
+"So there was a room?"
+"There was. They closed it up in nineteen sixty-two, before my time. The owners said it was because of the damp." He held the bell up to the light. "Nobody bricks up a room because of the damp, Miss."
+Ines had spent the afternoon in the city library, and she put a photocopy on the desk between them. It was a short newspaper article. In February of that year, a pianist called Viktor Lasek had disappeared from the Hotel Meridian two hours before a concert. His coat, his shoes and his music were found in his room. The police had questioned his wife, who had been travelling with him, and then had let her go. He was never seen again.
+Mr Aldous read it without surprise. "They used to say that he had run off with someone," he said. "People prefer that kind of ending."
+"What do you think?"
+The old man folded the paper carefully. "I think that if I were you, I'd stop answering the telephone."
+That night, Ines promised herself that she would follow his advice. She turned the radio up and did a crossword. But at ten past three the red light appeared, and it kept flashing, patiently, like something that had all the time in the world.
+She picked up the receiver.
+"You didn't come," said the voice, without anger. "I waited. Listen, I haven't got long. I've hidden it behind the bath, where she won't think of looking. If anything happens to me, somebody has to know."
+"Mr Lasek?" whispered Ines.
+The breathing stopped. When he spoke again, he sounded terrified. "How do you know my name?" he said. "Did she send you?"
+w: porter=portero; damp=humedad; bricks up=tapia con ladrillos; run off=huido; receiver=auricular
+tf: Mr Aldous believed the official story about the damp=F; Viktor Lasek disappeared just before a concert=T; The voice said he had hidden something behind the bath=T
+# Behind the Wallpaper | La voz era la de Viktor Lasek, un pianista desaparecido en mil novecientos sesenta y dos.
+For the next two days, Ines tried to convince herself that somebody was playing an elaborate joke. She checked the switchboard and discovered that the wire for number fourteen had been cut decades ago. The end of it hung in the air, connected to nothing at all.
+That settled the matter. On Friday, when the manager had gone home, she borrowed a hammer from the boiler room.
+Mr Aldous was waiting for her on the first floor. She expected him to stop her, but he was holding a lamp and a second hammer. "Forty-one years," he said simply. "I'd like to sleep properly before I retire."
+The wallpaper came off in long green strips. Underneath was a layer of cheap brick, badly laid, as if the work had been done in a hurry. After half an hour they had made a hole large enough to climb through. The air that came out was freezing, and it smelled of dust and lavender.
+The room had been left exactly as it was. There was a bed with one thin blanket, a pair of black shoes beside it, and a stack of music on the chair. A calendar on the wall showed the second week of February. On the bedside table stood a telephone, and Ines did not look at it for long.
+"The bath," said Mr Aldous.
+It was an old iron bath, and it took both of them to move it. Behind it, one of the tiles was loose. Ines pulled it away and felt inside with her fingers until they touched something soft. It was an envelope wrapped in oilcloth.
+She had just opened it when she heard a noise below them in the lobby. Somebody was ringing the brass bell on the desk, again and again, impatiently.
+They looked at each other. The front doors were locked. Ines had turned the key herself.
+From the bottom of the stairs came the voice of an elderly woman, clear and cold. "Is there nobody here?" it called. "I have come for my husband's things."
+w: wire=cable; hammer=martillo; strips=tiras; loose=suelta; elderly=anciana
+tf: The telephone line of the room was still connected=F; Mr Aldous helped Ines to break the wall=T; An old woman arrived although the doors were locked=T
+# Mrs Lasek | Dentro del cuarto tapiado hallaron un sobre, y una anciana entró pese a la puerta cerrada.
+She was small and very straight, and she must have been over ninety. Rain dripped from her fur coat onto the marble. In her gloved hand she held an old key with a brass number on it.
+"My key still fits," she said, noticing Ines's expression. "They never changed the side door. I've had a man here for years, paid to tell me if anyone took an interest in that room. The librarian, in case you're wondering. You asked for a rather unusual newspaper."
+Ines kept the envelope behind her back. "What happened to him?" she asked.
+"He was going to leave me," said Mrs Lasek. "He was also going to tell the world that he hadn't written a single note of the music that made him famous. Can you imagine it? The concerts, the house, everything we had. All because his conscience had started to bother him." She smiled as if at a private joke. "I told him that nobody would ever believe him without proof."
+"So he hid the proof."
+"I looked for it for three days. Then I paid the owner to build a wall, which was cheaper than looking for a fourth." Her eyes moved to Ines's arm. "I'm an old woman. I'd like to die with my name intact. Give it to me, and I'll make sure you never have to work at night again."
+Mr Aldous stepped forward, but Ines shook her head. There was something that she still needed to understand.
+"You said he hid the proof," she said slowly. "You haven't said where he went."
+For the first time, Mrs Lasek looked uncertain. "He went out for some air," she said. "In February, without his shoes. I locked the door behind him. I only intended to frighten him."
+In the silence, all three of them heard it: upstairs, in a room with a cut wire, a telephone had started to ring.
+w: dripped=goteaba; gloved=enguantada; proof=pruebas; conscience=conciencia; intact=intacto
+tf: The librarian had been informing Mrs Lasek=T; Viktor had really composed all his famous music=F; Mrs Lasek had locked the door behind her husband=T
+# The Last Call | La señora Lasek confesó que lo dejó afuera en pleno invierno, y el teléfono volvió a sonar.
+Nobody moved for several seconds. Then, to Ines's astonishment, it was Mrs Lasek who began to climb the stairs. She went slowly, holding the rail, and they followed her along the corridor, past the torn wallpaper and through the hole in the bricks.
+The telephone was still ringing. The old woman sat down on the edge of the bed and lifted the receiver with both hands.
+"Viktor?" she said.
+Ines never found out what he told her. She saw only that Mrs Lasek's face changed, first with fear and then with something that looked almost like relief. "Yes," she said several times. "Yes, I know. I should have opened it. I heard you knocking." She listened for a long while. Then she put the receiver down, gently, and the room, which had been freezing for sixty years, began to grow warm.
+"You may read it now," she said, without turning around.
+The envelope contained a letter and forty pages of music in a different hand. The composer had been a young woman called Hanna Weiss, a chambermaid at the hotel, who used to play the lobby piano when the guests were asleep. Viktor had stolen her work, and he had spent his last evening writing down the truth.
+Mrs Lasek signed a statement the following morning. She died in the spring. The newspapers were full of it for a week, and then, in the way of newspapers, they weren't.
+But in October there was a concert in the lobby of the Meridian. Hanna Weiss's granddaughter played the piano, and her name was printed on the programme in large letters. Mr Aldous, who had finally retired, sat in the front row and slept through most of it with a peaceful smile.
+There is a door on the first floor now, with a brass fourteen on it, and people ask for the room months in advance. Ines still works there, though these days she's the manager. She has added one rule of her own for the night shift.
+If the telephone rings, answer it. Somebody may have been waiting a very long time.
+w: astonishment=asombro; rail=pasamanos; relief=alivio; chambermaid=camarera de hotel; in advance=con anticipación
+tf: Mrs Lasek answered the telephone herself=T; The real composer was a hotel chambermaid=T; Ines left the hotel after the concert=F
+## B2 | b2-the-memory-shop | The Memory Shop | 🧠 | En una ciudad donde se venden recuerdos, Teo compra uno que resulta ser suyo.
+# Second-Hand | -
+People sold their memories for all sorts of reasons. Students sold their summers to pay the rent. Divorced couples sold their honeymoons, usually on the same day and at the same counter, without looking at each other. Teo had worked in the shop on Lantern Street for six years, and he had learned not to ask questions.
+The process was simple. The customer sat in the chair, put on the silver band and thought about what they wanted to sell. A small glass tube filled slowly with light. Happy memories came out gold, sad ones blue, and frightening ones a deep, restless green. After that, the customer forgot, and somebody else could buy an afternoon at the seaside that they had never had.
+Teo was not allowed to try the products. It was the one rule that his boss, Mrs Okafor, took seriously. "A chef who eats everything gets fat," she used to say. "A seller who remembers everything goes mad."
+He had never been tempted until the night he found the red one.
+It was at the back of the storeroom, behind a box of unsold birthdays. The tube was covered in dust, and the light inside it was a colour he had never seen in any catalogue: a dark, warm red, beating slowly, like something alive. There was no name on it and no date. The label said only: not for sale.
+Teo knew perfectly well that he should put it back. Instead, he held it up to the lamp. It grew brighter in his hand, as though it had recognised him.
+He looked over his shoulder. The shop was closed, and Mrs Okafor had gone home an hour before. He put on the silver band, placed the tube in the machine and closed his eyes.
+He was standing in a kitchen full of morning sun. A little girl of about four was sitting on the table, swinging her legs and laughing at something he had said. She had his nose. She had his mother's curly hair.
+"Again, Daddy," she said. "Do it again."
+Teo tore the band from his head. He was thirty-four years old. He lived alone, and he had never had a child.
+w: rent=alquiler; counter=mostrador; storeroom=almacén; label=etiqueta; swinging=balanceando
+tf: After selling a memory, the customer forgot it=T; Teo was allowed to try the memories=F; In the memory, a little girl called him Daddy=T
+# The Receipt Book | Teo probó un recuerdo prohibido y vio a una niña que lo llamaba papá.
+He didn't sleep. By dawn he had thought of a dozen explanations, and none of them satisfied him. The memory could belong to somebody who merely looked like him. The machine could be faulty. But he could still feel the weight of the child's hand on his arm, and he knew, in the way that you know your own handwriting, that the hand was meant for him.
+Every sale in the shop was recorded in a set of heavy green books that Mrs Okafor kept in her office. She didn't trust computers. While she was serving a customer, Teo took the volume from seven years earlier, the year before he had started to work there, and turned the pages with a dry mouth.
+He found it in November. The entry was in her neat handwriting. One item, red, complete. Everything from March two years before until the present day. Payment: none. And underneath, where the customer had to sign, was his own name.
+He read it three times. It wasn't a single afternoon that he had given up. It was almost three years of his life.
+"I wondered when you'd look," said a voice behind him.
+Mrs Okafor was standing in the doorway with her glasses in her hand. She didn't seem angry. She looked, if anything, relieved, like someone who has been carrying a heavy bag and has finally been told that she can put it down.
+"You told me that I'd moved here from the coast," said Teo. "You said I'd been ill."
+"You had been ill, in a way."
+"Who is she?" His voice broke. "Where's the little girl?"
+The old woman closed the office door. Outside, a customer was ringing the bell, but she ignored it.
+"You came in one night in the rain," she said. "You begged me to take it all. I refused twice. The third time, you told me what you'd do if I didn't, and I believed you. I gave you a job so that I could keep an eye on you." She hesitated. "Her name was Lucía, Teo. And before you ask me anything else, you'd better sit down."
+w: dawn=amanecer; faulty=defectuosa; handwriting=letra; relieved=aliviada; begged=rogaste
+tf: Teo had signed the entry in the book himself=T; Mrs Okafor had paid him a lot of money=F; Mrs Okafor gave him a job to look after him=T
+# What He Had Asked For | Teo mismo había entregado casi tres años de su vida, incluida su hija Lucía.
+There had been an accident, Mrs Okafor told him. A wet road, a lorry, a second or two. His wife, Marta, had been driving. He had been at home, making pancakes, because it was Sunday.
+Teo listened as if she were describing a film. That was the horrible part. He knew that he ought to be on the floor, howling, and he felt only a sort of cold politeness, as you do at a stranger's funeral.
+"They both died?" he said.
+Mrs Okafor didn't answer at once, and he noticed.
+"That's what you believed," she said carefully. "That's what they told you at the hospital on the first night. You came straight here from there. You were out of your mind, and you didn't wait." She took off her glasses and cleaned them, though they were already clean. "A week later, a doctor came to the shop looking for you. The little girl had woken up."
+The room seemed to tilt. "She's alive?"
+"She was in a coma. They'd made a mistake with the names. It was a terrible night, and there were a lot of people."
+"And you didn't tell me?" He was shouting now. "Seven years! You watched me sweep the floor and eat my sandwiches, and you didn't tell me?"
+"I tried to," said Mrs Okafor, and her eyes were wet. "I sat you down and told you that you had a daughter. You laughed. You thought it was a joke, and then you got frightened, and the next day you didn't recognise me at all. The mind protects the hole, Teo. If somebody else describes what's missing, it just closes over. You had to find it for yourself. So I put it where you'd be bound to see it, one day, when you were ready. I've been dusting around that tube for six years."
+Teo stood up. His legs were shaking. "Where is she now?"
+"With Marta's sister, in the north. She's eleven." The old woman opened a drawer and took out a photograph. "But listen to me first. If you take back the red one, you take back all of it. The kitchen, and the road as well. It doesn't come in halves."
+w: howling=aullando; tilt=inclinarse; coma=coma; bound to=seguro que; drawer=cajón
+tf: Teo's daughter had survived the accident=T; Mrs Okafor had never tried to tell him=F; Teo could take back only the happy part=F
+# The Whole Thing | Su hija está viva y tiene once años, pero recuperar el recuerdo significa recuperar también el dolor.
+He carried the tube in his pocket for three days. He told himself that he was thinking, but in fact he was afraid.
+There was another way, and it was tempting. He could go to her as he was, without the memory. He could learn the facts from a piece of paper: her birthday, her favourite colour, the name of her first toy. He could be a pleasant man who happened to be her father, and he would never have to know what the telephone had sounded like that Sunday morning.
+On the third evening a customer came in, a woman of about his age in an expensive coat. She wanted to sell her brother.
+"All of him?" asked Teo.
+"He died in May," she said. "I can't concentrate. I've got a presentation on Monday."
+Normally he would have reached for the forms. Instead, he heard himself say, "What was he like?"
+She looked annoyed. Then, unwillingly, she began to talk. Her brother used to sing in the car, always the wrong words. He had taught her to ride a bicycle by lying about holding the seat. By the time she had finished, she was crying hard, and she was also, Teo realised, laughing.
+"If I take the pain," he told her, "the bicycle goes with it. I can't separate them. Nobody can."
+She sat still for a while. Then she blew her nose, picked up her bag and left without selling anything. At the door she turned round. "You're a terrible salesman," she said gratefully.
+Teo locked up. He took down the silver band and set the red tube in the machine. His hands were perfectly steady now, which surprised him.
+Mrs Okafor had come in quietly and was standing by the light switch. "Do you want me to stay?" she asked.
+"Yes," said Teo. "I think somebody had better."
+He closed his eyes. For a moment there was nothing. Then the morning sun came pouring into the kitchen, and behind it, still a long way off, he could hear a telephone beginning to ring.
+w: tempting=tentadora; unwillingly=a regañadientes; blew her nose=se sonó la nariz; gratefully=con gratitud; steady=firmes
+tf: Teo considered meeting his daughter without the memory=T; The woman finally sold the memory of her brother=F; Mrs Okafor stayed with Teo while he took the memory back=T
+# Again, Daddy | Teo decidió recuperarlo todo: la cocina llena de sol y también la llamada.
+It took him most of the winter. Grief that has been kept in a bottle for seven years does not come out politely. There were days when he couldn't get out of bed, and Mrs Okafor climbed the stairs to his flat with soup and sat beside him, saying nothing useful, which was exactly what he needed.
+But the rest came back too. It came back in pieces, at odd moments, while he was brushing his teeth or waiting for the lights to change. Marta singing out of tune. The smell of Lucía's hair. The stupid trick with the pancake, which he used to throw in the air and catch on his head like a hat, and which had made a small girl on a kitchen table laugh until she got hiccups.
+In March he took a train to the north.
+Marta's sister opened the door. He had written her a long letter, and she had replied with a short one, and he could see that she hadn't decided whether to forgive him. "She doesn't remember you," she warned him. "She was only four. She knows who you are, but don't expect too much."
+Lucía was sitting at the table, doing her homework. She was tall for her age, with curly hair and his nose, and she examined him as if he were a difficult sum.
+"Aunt Pilar says that you forgot me," she said.
+"I did," said Teo. "It was the worst thing I've ever done. I've remembered now, and I'm not going to do it again."
+She thought about that. She didn't smile. "I don't remember you either," she said, "so I suppose we're even."
+There was a long silence. Teo looked round the kitchen. There were eggs in a bowl, and flour on the shelf. "Are you hungry?" he asked.
+Ten minutes later, he threw a pancake into the air. It turned over once in the afternoon sun, and it landed, perfectly, on top of his head.
+Lucía stared at him with her mouth open. Something moved in her face, far away, like a light in a glass tube. And then, slowly, she began to laugh.
+"Again," she said, and she seemed surprised to hear herself say it. "Do it again."
+w: Grief=duelo; out of tune=desafinado; hiccups=hipo; forgive=perdonar; even=a mano
+tf: Teo recovered quickly from his grief=F; Lucía did not remember her father at first=T; The pancake trick made Lucía laugh=T
+## C1 | c1-the-cartographers-mistake | The Cartographer's Mistake | 🗺 | Un mapa antiguo de los Andes muestra un pueblo que ningún satélite ha visto jamás.
+# A Village Called Nothing | -
+There is a trick that mapmakers have used for centuries. In order to catch anyone copying their work, they invent something: a street that leads nowhere, a hill with a comic name, a village with no inhabitants. If the same village turns up on a rival's map, the theft is proved. In the trade they are known as paper towns, and Julia Arana, who had spent eleven years cataloguing maps at the National Library in Lima, had come across dozens of them.
+So when she unrolled the Valdivia map of eighteen seventy-three and saw a tiny circle labelled Mana Ima, high above the tree line in a valley where there had never been anything at all, she merely smiled. In Quechua, the words mean "nothing". As jokes go, it was a rather elegant one.
+What bothered her was the ink. Everything else on the sheet had been drawn in the same brownish black, faded by a century and a half of dust. The little circle was darker. Somebody had gone over it again, more than once, and quite recently.
+She checked the register. In the past ten years, precisely three people had asked to see that map. The first was a professor who had since retired. The second was herself, as a student. The third had signed only four weeks earlier, in a hurried, sloping hand that she would have recognised anywhere, since it had filled every birthday card of her childhood.
+Her father had walked out when she was twelve. He was a surveyor, a charming, unreliable man who could find his way across a glacier and yet never managed to find his way home for dinner. She hadn't spoken to him for nine years.
+There was no telephone number beside the signature. But in the column reserved for the purpose of the visit, where scholars generally wrote something dull, Ernesto Arana had left five words. Julia read them, closed the book, and sat for some time with her palm flat on the cover, as if it might otherwise open by itself.
+"It exists," he had written. "Come and see."
+w: come across=encontrado por casualidad; unrolled=desenrolló; faded=desteñido; sloping=inclinada; dull=aburrido
+tf: Mapmakers invented places to detect people who copied them=T; All the ink on the map looked equally old=F; Julia's father had seen the map before her that month=T
+# Above the Tree Line | El padre de Julia, a quien no veía hacía nueve años, le dejó un mensaje en el registro: «Existe. Ven a ver».
+She told her colleagues that she was going to a conference. It was easier than explaining that she was about to follow a man she didn't trust to a place that wasn't there.
+From Cusco she took two buses, each smaller and more crowded than the last, and then a seat in the back of a potato truck. In the final village on the modern map, the woman who ran the only shop looked at the name on Julia's piece of paper and went on weighing rice.
+"There's nothing up there," she said. "The name tells you so."
+"Has anyone else asked about it?"
+The woman tied up the bag of rice rather more tightly than was necessary. "A grey-haired man with a bad knee. He talked too much. He bought all my batteries." She glanced towards the mountain, whose upper half had vanished into cloud. "That was a month ago. He said he'd be back in a week."
+Julia hired a guide, a silent teenager called Wilber, who agreed to take her as far as the pass and not one step beyond it. They climbed for two days. The grass grew thinner and the air thinner still, until every sentence cost her a rest. On the second afternoon, Wilber stopped beside a heap of stones, the sort that travellers build for luck, and pointed.
+At the bottom of the heap, held down by a flat rock, was a battery wrapper. Beneath it was a page torn from a surveyor's notebook, covered with her father's figures. She could still read his notation; he had taught it to her at the kitchen table, as other fathers teach chess. She worked through the numbers, frowned, and worked through them again.
+They described a valley directly ahead, five kilometres long and enclosed on every side. Yet directly ahead there was only a wall of black rock, streaming with water.
+"He went that way," said Wilber quietly.
+"What way? There isn't one."
+The boy shook his head, already turning back towards the path. "Wait for the evening," he said. "In the evening, the wind changes. And señorita, whatever they offer you, don't tell them that you make maps."
+w: weighing=pesando; vanished=desaparecido; pass=paso de montaña; heap=montón; enclosed=cerrado
+tf: The shopkeeper had met Julia's father=T; Wilber agreed to accompany her all the way to the valley=F; The numbers described a valley where Julia could see only rock=T
+# When the Wind Changes | Las notas del padre describían un valle justo donde solo había una pared de roca.
+She waited, feeling foolish, with her back against the stones. The sun slid behind the ridge and the cold came down like a lid. Then, just as Wilber had predicted, the wind swung round to the east, and the waterfall that had been pouring down the rock face was blown sideways, like a curtain in front of an open window.
+Behind it was a gap barely wider than her shoulders.
+She had perhaps ten minutes before the wind dropped. She pushed her rucksack ahead of her and squeezed in, soaked to the skin, following the cleft by touch until the darkness turned grey, then blue, and she stepped out onto grass.
+The valley lay below her precisely as the numbers had promised. There were terraces, green even in the dry season, and a lake the shape of a bean. There were some forty houses with smoke rising from their roofs, and somewhere a dog was barking at nothing in particular. She caught herself doing what she always did, estimating distances, giving everything a scale, and deliberately stopped.
+A woman of about seventy was sitting on a wall, spinning wool. She did not appear in the least surprised.
+"You've got his chin," she remarked in Spanish. "He said you'd come. He also said that you'd be furious."
+"Where is he?"
+"In my son's bed, eating my son's food. He broke his leg on the way in." The woman wound her thread. "You will have noticed that we aren't on your maps. In my great-grandfather's day, a mapmaker came through the water, half dead. We looked after him all winter. When he left, he asked how he could repay us, and we asked him for nothing." She smiled at some old family joke. "So he gave us exactly that. He wrote Nothing, and for a hundred and fifty years, everybody has believed him."
+Julia looked down at the houses, at the lake, at a line of children running home. She thought about roads, and what generally travels along them.
+"And my father?" she asked slowly. "What did he come here for?"
+The woman's hands stopped moving. "That," she said, "is what we were rather hoping you could tell us. We found a machine in his bag."
+w: ridge=cresta; squeezed in=se metió apretándose; terraces=andenes; spinning=hilando; repay=recompensar
+tf: The entrance was hidden behind a waterfall=T; The old woman was astonished to see Julia=F; The original mapmaker had protected the village on purpose=T
+# The Machine in the Bag | El mapa mentía a propósito para proteger al pueblo, pero su padre llevaba un aparato sospechoso.
+Ernesto Arana was propped up on three pillows, thinner than she remembered and considerably greyer. He had prepared a speech, she could tell, and at the sight of her he forgot every word of it.
+"You came," he said.
+"There's a receiver in your bag," said Julia. She had promised herself that she wouldn't shout. "I know what it's for. It logs a position every second. You could put this place on every screen on earth in an afternoon. Who's paying you?"
+He didn't pretend not to understand, which was at least something. A mining company, he said. There was copper under the lake, or there might be. They had seen a shadow on a satellite image, and they needed someone who could walk in and measure it. They'd offered him more money than he had earned in his entire life.
+"And you said yes."
+"I said yes," he agreed. "I'm sixty-eight, I've got a bad knee and I rent a room above a garage. I said yes at once." He rubbed his face. "Then I went to look at Valdivia's map, to see how he'd done it, and I saw how careful he had been. A single dot. He could have made his name with this valley, and instead he turned it into a joke that nobody would ever get. I sat in that library and I thought, there's a man who knew when to put down his pencil."
+"So why come at all?"
+"Because if I'd refused, they'd have sent somebody else." He nodded at the window, beyond which the lake was turning violet. "I came to take the measurements, Julia. Beautiful, detailed, professional measurements. And every one of them wrong."
+She stared at him. It was, she realised, precisely the sort of thing he would say, and precisely the sort of thing he had said, in various forms, throughout her childhood, generally in place of an apology.
+"Why should I believe you?" she asked.
+"You shouldn't," said her father. "That's why I needed you. They won't trust my figures without a second signature, from somebody respectable. They're expecting the report on Friday." He hesitated. "And there's another thing. I haven't been entirely honest about the leg."
+w: propped up=recostado; receiver=receptor; copper=cobre; respectable=respetable; apology=disculpa
+tf: A mining company had hired Ernesto=T; Ernesto claimed that he intended to give false measurements=T; Julia trusted him immediately=F
+# The Second Signature | Ernesto quiere engañar a la minera con datos falsos, pero necesita la firma de su hija.
+He hadn't broken it by falling. He had been halfway back through the gap, with the true figures in his pocket and the receiver switched on, when he had stopped. He had stood in the dark for a long time, he told her, calculating what the money would buy. Then he had turned round, hurrying, before he could change his mind again, and had slipped.
+"I wanted you to think I'd been noble from the start," he said. "I was noble at the last minute, by a margin of about four metres."
+It was the first unflattering thing she had ever heard him say about himself, and oddly enough it was what convinced her.
+They worked for two nights by candlelight, at a table that smelled of potatoes. It is surprisingly hard to lie well with numbers. A careless invention gives itself away; every false height must agree with every other. They moved the lake three kilometres to the west and laid it over solid granite. They filled the valley with ice. Julia found, to her irritation, that she was enjoying herself, and that he still hummed when he was concentrating.
+At the end, she took the pen. She had never falsified anything in her life. She thought about the library, and the oath she had once sworn there to preserve the truth on paper. Then she thought about the woman on the wall, winding her thread, and she signed.
+The company lost interest by Christmas. A glacier, the report concluded, of no commercial value whatsoever.
+Ernesto stayed. The leg had healed badly, he claimed, though Julia noticed that he managed the terraces well enough when he thought nobody was watching. She visits each August, when the wind is right. They argue a good deal. They are both making up for lost time.
+And should you ever find yourself in the National Library, you may ask to see the Valdivia map. An assistant will bring it to you, along with a pair of cotton gloves. If you look closely, high above the tree line, you will find a tiny circle, a shade darker than everything around it, because once a year somebody goes over it with fresh ink.
+Ask her what is there, and she will smile at you very pleasantly. "Nothing," she'll say.
+w: slipped=resbalado; unflattering=poco favorecedora; hummed=tarareaba; oath=juramento; whatsoever=en absoluto
+tf: Ernesto had been tempted to leave with the real figures=T; Julia refused to sign the false report=F; Julia keeps darkening the circle on the map=T
+## C1 | c1-the-understudy | The Understudy | 🎭 | La suplente lleva dos años esperando su noche. Cuando llega, alguien quiere que fracase.
+# Page Forty-One | -
+An understudy is paid to hope for a disaster. Nobody says so, naturally. They say that you're part of the family, that the show couldn't run without you, and then they give you a dressing room next to the boiler and a script with somebody else's name on it. For two years Dee Calloway had known every line of the leading role in The Winter Guest, and for two years Margot Vane had enjoyed perfect health.
+Margot was sixty-one and magnificent. She had never missed a performance, not for flu, not for a broken toe, not on the evening of her own husband's funeral, when she was widely agreed to have been at her best. Critics ran out of adjectives. Dee, sitting on an upturned bucket in the wings, mouthed the words along with her eight times a week, half a second behind, like an echo.
+She wasn't bitter, or at any rate she had stopped mentioning it. She was thirty-eight, she had a daughter to feed, and it was a job.
+Then, on a Thursday in November, at twenty-five minutes past six, the stage manager appeared at her door. Colin was a man who prided himself on never running, and he was out of breath.
+"She's not coming," he said. "She hasn't rung, she isn't answering, and the car's come back empty. You're on in an hour."
+There are moments that one has rehearsed so often in the bath that the real thing feels like a poor imitation. Dee heard herself say something calm. She was laced into Margot's costume, which had to be pinned at the back, and someone painted Margot's eyebrows onto her face. Through the loudspeaker came the murmur of nine hundred people finding their seats.
+It was as she reached for the script, simply to steady her hands, that she noticed the envelope tucked inside it. It marked page forty-one, the great confession scene at the end of the second act. The writing was large and theatrical, and there was no mistaking it.
+"Darling," Margot had written, "when you get to the letter, whatever you do, don't open the one on the table. Somebody has changed it. I found out this afternoon, and I'm afraid that I've had to disappear."
+"Two minutes, Miss Calloway," said the loudspeaker.
+w: wings=bastidores; bitter=amargada; laced into=le ajustaron con cordones; steady=calmar; tucked=metido
+tf: Margot had often missed performances=F; Dee was told an hour before the show that she would perform=T; Margot's note warned her about a letter used on stage=T
+# The Letter on the Table | Margot desapareció y dejó una advertencia: no abras la carta que está en escena.
+The first act went by in a blaze of light, and afterwards Dee could recall almost nothing of it, except that people had laughed where they were supposed to and, once, where they weren't. She was good. She knew it in the way that one knows one is swimming and not drowning. But all the while, part of her mind was walking ahead of her, down the long corridor of the play, towards page forty-one.
+The scene is famous. The heroine, alone at last, takes a letter from the table, breaks the seal and reads aloud the confession of the man she loves. Every night for two years the letter had been the same sheet of paper, tea-stained by the props department, with the words written out in case of nerves. Margot, of course, never needed to look.
+And there it lay now, white against the green cloth. The paper was new.
+Dee picked it up. She could feel nine hundred people leaning forward. If she didn't open it, the scene would collapse; if she did, she would be ignoring the only advice she'd been given. She turned it over. The wax seal was still soft, and beneath the flap, barely visible under the lights, she could make out a line of typing.
+What she did next was discussed in the bar for weeks. She walked slowly down to the very front of the stage, held the envelope against her heart, and spoke the entire confession from memory, with the letter unopened, as though the woman already knew what it contained and couldn't bear to have it confirmed. There was a silence so complete that she heard the electric hum of the exit signs. Then somebody sobbed in the third row.
+It was a better scene. Everybody said so, including the author, who had been dead for forty years and could therefore be quoted freely.
+In the darkness of the interval she tore it open. It did not contain the confession. It contained a photocopied bank statement from the theatre's own account, with a column of withdrawals underlined in red, and a typed sentence at the foot of the page.
+"Read this out," it said, "and ask Colin where the money went."
+From the other side of the door came a gentle knock. "Dee?" said Colin's voice. "You didn't open the letter. I couldn't help noticing."
+w: drowning=ahogando; seal=sello; flap=solapa; withdrawals=retiros; underlined=subrayados
+tf: Dee opened the envelope in front of the audience=F; Dee performed the confession from memory=T; The envelope contained evidence about missing money=T
+# Interval | El sobre no traía la confesión de la obra, sino pruebas de un robo que señalaban a Colin.
+She slid the paper into her corset and opened the door. Colin was holding two cups of tea. In the harsh light of the corridor he looked older than he had an hour before, and there was a smear of white powder on his sleeve where he had leaned against the wall.
+"I improvised," said Dee. "I hope it wasn't out of line."
+"It was wonderful." He offered her a cup, and she took it without drinking. "It's only that the props girl swears there was a different envelope on the table when she checked at six. I wondered whether you'd seen anything in it. Anything odd."
+Eleven years he had worked there. He had lent her money when her daughter was ill, and he had never once asked for it back. She tried to fit that man together with the column of red lines, and found to her dismay that the pieces didn't quite refuse to go.
+"I haven't looked," she lied. "I've been rather busy."
+He seemed to breathe out. "Good. Best not to. Some people have a peculiar sense of humour." He turned to leave and then paused. "Did Margot say anything to you? Before she vanished?"
+"Why would she? She barely knows my name."
+When he'd gone, she locked the door and spread out the statement among the pots of paint. She was no accountant, but she had been poor all her life, which is an education in itself, and she could follow money when she saw it. The withdrawals had been made on the last Friday of every month. The sums were not enormous. What caught her eye was something the underliner had apparently missed: beside each of them, in tiny print, there was a reference. MV. MV. MV.
+Not Colin's initials. Margot Vane's.
+So either Margot had been robbing the theatre and was trying to put the blame on Colin before she ran, or somebody else had wished it to look that way. And Dee, in Margot's dress, with Margot's eyebrows, had very nearly read it all out loud to nine hundred people and a man from The Times.
+The loudspeaker crackled. "Beginners for act three, please."
+As she stood up, something fell from the lining of the costume and rang on the concrete floor. It was a key with a paper label, and on it, in that same extravagant hand, was a single word: "Boiler."
+Dee looked at the wall. Her dressing room was next to the boiler. And from behind it, now that she was listening, there came a faint and regular tapping.
+w: smear=mancha; dismay=consternación; peculiar=raro; blame=culpa; tapping=golpeteo
+tf: Dee told Colin what she had found=F; The references pointed to Margot rather than Colin=T; A key was hidden in the costume=T
+# Behind the Wall | Las iniciales del robo eran las de Margot, y alguien golpeaba detrás de la pared del camerino.
+She had four minutes. The boiler-room door was iron and hadn't been painted since the war, but the lock turned sweetly, as though somebody had oiled it that very day. Inside, on an upturned crate, wearing a mink coat and a woollen hat, sat the greatest actress of her generation, eating a cheese sandwich.
+"You took your time," said Margot Vane. "I've been tapping since the interval. How did you handle the letter?"
+"I didn't open it."
+"On stage? You held it shut?" The older woman put down her sandwich. For a second something naked and professional passed across her face, and it might have been envy. "Oh, that's good. I wish I'd thought of that in nineteen ninety-eight."
+"Miss Vane," said Dee, "did you steal the money?"
+"I took it," said Margot, "which isn't the same. It was mine. I've been giving half my salary back to this place for six years, because otherwise it would have closed, and Colin was the only soul who knew. We set it up between us. It went out under my name, and it came back in as an anonymous gift." She brushed the crumbs from her lap. "Then the new owner bought the building. He wants to knock it down and put up flats. He can't do so while the show's running, but a nice juicy scandal would finish us by the weekend. Leading lady a thief, stage manager her accomplice, all announced from the stage by an innocent. He had the statement typed up and planted. I saw his man at the props table."
+"Then why not simply tell someone?"
+"Because this afternoon I couldn't prove it. I needed a few hours, and I needed him to believe that his plan was working." She held up an ancient telephone, attached to the wall by a cable. "I've been on this for three hours. There's a journalist in row F. She has the real accounts, she has his emails, and she's waiting for a signal." Margot leaned forward, and her famous voice dropped to a whisper. "I'd planned to walk on and give it myself. But I have just heard, through a brick wall, what you did with my scene."
+Overhead, the orchestra had begun to play.
+"So here's the question, darling," said Margot. "Shall I go on, or will you?"
+w: oiled=aceitado; crate=cajón de madera; anonymous=anónimo; accomplice=cómplice; planted=colocado a escondidas
+tf: Margot had secretly been supporting the theatre with her own money=T; The new owner wanted the show to continue for years=F; Margot offered Dee the choice of who should perform=T
+# Curtain Call | Margot había salvado el teatro en secreto, y le pregunta a Dee quién de las dos debe salir a escena.
+Afterwards, people wanted to know whether she had hesitated. She always said no, because it made a neater story. In truth she stood in the heat of the boiler for what felt like a season, looking at the thing she'd wanted for two years being held out to her in a mittened hand, and discovered that wanting it had been a good deal simpler.
+"What's the signal?" she asked.
+The third act of The Winter Guest ends with a door. The heroine opens it, the snow blows in, and she walks out alone into the white. It is a bleak ending, much admired. That night, when Dee opened the door, she did not go through it. She held out her hand, and out of the snow, in a mink coat and a woollen hat, came Margot Vane.
+The audience rose before they understood why. In row F, a woman in a grey suit stood up, turned to the box where the new owner was sitting, and asked him, in the clear, carrying tone of somebody who had once been to drama school, whether he would care to comment on some emails.
+He would not. He left by the side exit, and so, within the month, did his plans for the flats.
+What stayed with Dee, though, was not the shouting, nor even the applause, which went on so long that Colin wept openly into the curtain. It was a small thing. As they took their bow, Margot stepped back. She did it so smoothly that hardly anyone would have noticed: half a pace, no more, just enough to leave the other woman alone in the light.
+They share the part now, four nights each. The critics argue about which of them is better, and both ladies claim, unconvincingly, not to read the reviews. Dee has moved out of the room by the boiler. She did ask for one thing to be left there, however, for whoever comes next.
+It's an upturned bucket. There's a card on it, in her own plain handwriting. "It's a long wait," it says. "Learn all the lines, including the ones that aren't yours. And if you find an envelope, for heaven's sake, read it in private."
+w: hesitated=dudado; bleak=sombrío; wept=lloró; bow=reverencia; for heaven's sake=por el amor de Dios
+tf: Dee followed the original ending exactly=F; The new owner left without answering=T; Dee and Margot now share the role=T
+## C2 | c2-the-listening-station | The Listening Station | 🛰 | Tres personas escuchan el silencio del espacio. Una noche, el silencio contesta.
+# Nothing to Report | -
+It was generally held that nobody was ever posted to Halloran Station as a reward. Perched on the far side of the Moon, shielded by three thousand kilometres of rock from the incessant chatter of the Earth, it was the quietest place that human beings had ever contrived to inhabit, and it attracted, or perhaps produced, a certain kind of person. The brochure spoke of contemplation. The three members of the crew, who had long since used the brochure to level a table, spoke of very little at all.
+Their task was to listen. A dish four kilometres wide lay in the crater like an upturned eye, gathering whatever fell into it from the sky, and every morning Ruth Adeyemi signed a report which stated, in one form of words or another, that nothing had. She had signed eight hundred and twelve of them. She had grown rather fond of the phrase.
+It was not that she had ceased to believe in the enterprise. It was, rather, that belief had worn down, as a step wears down, to the shape of her own daily weight upon it. She was fifty-three. She had missed two weddings, a birth and the whole of her mother's final illness, and she had come to suspect that the great silence she was paid to study had been, from the outset, chiefly her own.
+On the eight hundred and thirteenth night, she was woken by Okonjo, the engineer, a man so averse to drama that he had once reported a fire as a surplus of heat.
+"You had better come," he said. "I believe we're being quoted."
+In the control room, the youngest of them, Lindqvist, sat bolt upright with the headphones clamped to her ears and tears running unregarded down her face. She reached out and turned a switch, and the room filled with sound: a slow, uneven rhythm, dense with static, rising and falling like breath. It lasted for eleven seconds. Then it began afresh.
+"It's coming from beyond the edge of the galaxy," said Lindqvist. "I've checked it six times. It has been travelling for longer than there have been people."
+Ruth listened. Something about the cadence plucked at her, absurdly intimate, like a word on the tip of the tongue. It took her a full minute to place it, and when she did, she had to sit down.
+It was a lullaby. Her mother used to sing it to her, in a kitchen in Lagos. Her mother had made it up herself.
+w: shielded=protegida; contrived=ingeniado; averse to=reacio a; static=estática; lullaby=canción de cuna
+tf: The station was built where it could not hear the Earth's noise=T; Ruth had received many signals before that night=F; Ruth recognised the melody as one her mother had invented=T
+# A Matter of Protocol | La señal, que viaja desde antes de que existieran humanos, es la canción que inventó la madre de Ruth.
+There exists a protocol for such an occasion. It runs to ninety pages and was drafted by a committee, and it makes provision for every conceivable contingency save the one that had actually arisen. It assumes, in particular, that the message will be addressed to humanity at large. Nowhere does it suggest what ought to be done if the message should prove to be addressed to Ruth.
+She did not tell them immediately. She was aware of the pause lengthening, and of Okonjo observing it.
+"We are obliged to inform the Earth within the hour," he remarked at length, in the mild tone he reserved for matters of great importance. "Is there any reason why we shouldn't?"
+Had it been anyone else, she might have lied. "I know what it is," she said, and she told them.
+To their credit, neither of them laughed. Lindqvist, who was twenty-six and had not yet learned to be embarrassed by wonder, merely nodded, as though this confirmed something. Okonjo removed his glasses. He pointed out, with some delicacy, that the human brain is an incorrigible finder of patterns, that people see faces in clouds and hear their names in running taps, and that grief, in his experience, was the greatest forger of them all.
+"I agree entirely," said Ruth. "So test me."
+He did it properly, being incapable of doing it any other way. He had her write down the melody from memory, sealed in another room, before he would let her hear the signal again. Then he laid the one upon the other. He was silent for so long that the machine, sensing no movement, dimmed the lights.
+"There are thirty-one notes," he said eventually. "You have thirty of them. The last one is different."
+"It can't be," said Ruth. "I've known that song all my life."
+"I don't dispute it. I am only telling you what's there." He turned the screen towards her. "In your version, the tune comes home. It resolves. In this one it doesn't; it goes up at the end, as one's voice does when one is asking something."
+Nobody spoke. On the wall, the clock that kept Earth time moved past the hour, and with it went the deadline, unremarked by anyone.
+"That," said Lindqvist, almost inaudibly, "isn't a recording. That's a question."
+And then, before any of them could reply, the signal, which had repeated itself without variation for five hours, stopped.
+w: drafted=redactado; contingency=imprevisto; incorrigible=incorregible; forger=falsificador; resolves=concluye (en música)
+tf: The protocol covered exactly this situation=F; Okonjo tested Ruth's claim with care=T; The final note of the signal differed from the song Ruth knew=T
+# The Thirty-First Note | La melodía coincide salvo en la última nota, que sube como una pregunta. Y entonces la señal calló.
+They ought to have been swamped by then. The Earth should have been clamouring for explanations; there should have been ministers. But a solar storm of quite exceptional ferocity had blotted out the relay, and for the next nineteen hours, Halloran Station was as thoroughly alone as any place has ever been. Okonjo, who distrusted coincidence on principle, regarded the storm with open resentment.
+Ruth spent those hours in the dome, staring at the dish. She was attempting to recall her mother's voice, and discovering that what she possessed was no longer the voice itself but merely the memory of having remembered it.
+There had been a quarrel, the last time they spoke. It was not a spectacular one. Her mother had asked when she was coming home, and Ruth, with a launch in nine days and a hundred things to see to, had said that she couldn't possibly tell. "You are always listening to people who aren't there," her mother had said. It had struck Ruth at the time as unjust. It had since come to strike her as merely accurate.
+She had received the news of the death in a message of forty words, on day two hundred and six. She had signed that morning's report. Nothing to report.
+Lindqvist found her there towards midnight and sat down beside her without asking, as the young do.
+"I have been thinking about the distances," she said. "It isn't possible, of course. It set out before the Moon had finished cooling. So either something out there knew a song that hadn't yet been written, or else it wasn't sent in the sense we mean. Suppose that it doesn't travel. Suppose it is more like a mirror. You shout into the dark for long enough, and in due course, the dark learns your voice."
+"I never shouted," said Ruth. "I only ever listened."
+"Did you?" The girl looked at her curiously. "You hum, you know. At the desk, when you're signing the reports. You've done it every morning since I got here. It goes out through the open channel. I assumed you knew."
+Ruth found that she could not answer. Eight hundred and twelve mornings. She had supposed herself to be silent, and all that time she had been singing her mother's song into the largest ear ever built.
+"And I always stop," she said slowly, "before the last note."
+Below them, in the crater, the great dish had begun, very slightly, to move.
+w: clamouring=exigiendo a gritos; blotted out=anulado; quarrel=discusión; in due course=a su debido tiempo; hum=tarareas
+tf: A solar storm had cut off communication with the Earth=T; Ruth had parted from her mother on excellent terms=F; Ruth had been humming into an open channel without realising it=T
+# An Open Channel | Sin saberlo, Ruth tarareó la canción hacia el espacio cada mañana, siempre sin la última nota.
+Nobody had touched the controls; on that point the records are unambiguous. The dish swung through eleven degrees with the unhurried dignity of a cow turning its head, and came to rest pointing at a patch of sky in which there was, according to every catalogue then in existence, nothing whatever.
+"I should like it noted," said Okonjo, "that I object to this."
+Then they heard it again. It was fainter now, and it had altered. The melody had been slowed, and it was being offered phrase by phrase, with a gap after each, in the manner of someone teaching a child, or of a child who has been taught and wishes to have it confirmed. It climbed towards that unfinished ending, halted, and waited.
+The protocol was explicit. Under no circumstances was any individual to respond. A reply would have to be debated, translated, weighed by philosophers and voted upon; it was estimated that agreement on the opening sentence alone would require about eleven years. There was a red cover over the transmission switch, and a wire seal, and a notice.
+"If we wait for the Earth," said Lindqvist, "will it still be there?"
+"That is not the question," said Okonjo. He had grown rather pale. "The question is what we should be telling it. That we are here. That we are three frightened people on a rock, with no weapons and no authority. One doesn't get to unsay such a thing. Whoever breaks that seal does so on behalf of everyone who has ever lived."
+He was right, and Ruth knew it. She had devoted her career to being the sort of person who didn't break the seal. She considered the ninety pages. She considered the committee, all of them honourable, many of them dead. It seemed to her that they had imagined a voice from the stars in every guise that wisdom or terror could suggest: conqueror, prophet, merchant, god. It had not crossed anyone's mind that it might simply be lonely, and that it might have picked up, from the one human sound that reached it with any regularity, the notion that this was how one said good morning.
+"It thinks that I forgot the ending," she said.
+"Ruth," said Okonjo.
+"I didn't forget it. I couldn't bear to sing it. When you get to the last note, it's over, and she puts out the light." She found to her surprise that her hand was quite steady. She lifted the red cover. "I've been leaving it unfinished for eight hundred days, and all the while something has been waiting to find out how it ends."
+w: unambiguous=claros; unhurried=pausada; on behalf of=en nombre de; guise=apariencia; notion=idea
+tf: Okonjo moved the dish himself=F; The rules prohibited anyone from replying alone=T; Ruth believed that the voice might be lonely=T
+# How It Ends | Romper el sello está prohibido, pero Ruth cree que alguien espera, desde hace años, oír el final.
+What she transmitted lasted for twelve seconds and has since been analysed by a great many people, some of whom have built entire careers upon it. It has been called an act of unpardonable arrogance and the finest thing our species ever did. It was, to be exact, a middle-aged woman singing a lullaby, a trifle flat, with a catch in her voice before the final note. And then the final note.
+They waited. Okonjo, who had declared that he would have no part in it, had taken hold of Lindqvist's hand, and appeared not to have noticed.
+No answer came that night, nor on the following one. The storm subsided, the relay awoke, and the Earth descended on them with all its voices at once. Ruth was relieved of her post, commended, reprimanded and invited to dinner by two presidents. In due course she was permitted to go home, which was the only one of these honours that she had ever wanted.
+She found the kitchen in Lagos much as she had left it. Her sister had kept their mother's radio on the windowsill. For some weeks Ruth did very little apart from sit beside it, with the window open and the whole gorgeous racket of the street pouring in, and be, for once, among people who were there.
+The reply arrived on the anniversary. By then there was a new crew at Halloran, and it was a boy of twenty-four who heard it first. He played it to her over the telephone, with the time lag of a second or so that always makes a conversation with the Moon sound like a conversation with someone very thoughtful.
+It was the lullaby, complete, with all thirty-one notes in their proper order, resolving, as it was meant to, upon the last. But there was something underneath it. Beneath the melody, low and tentative and unmistakably new, there ran a second line, weaving in and out of the first, such as nobody in Lagos or anywhere else had ever composed.
+"What does it mean?" asked the boy. "They all want to know. They've been at it all night."
+Ruth shut her eyes. Outside, somebody was laughing, and a pan was being struck repeatedly with a spoon. She listened until it was over, and then she asked him to play it again.
+"It means that it isn't alone in the kitchen any more," she said. "It's learned to sing along."
+w: a trifle flat=un poco desafinada; subsided=amainó; reprimanded=amonestada; racket=bullicio; tentative=vacilante
+tf: The answer came within hours=F; Ruth returned to the house in Lagos=T; The reply added a new melody beneath the lullaby=T
+## C2 | c2-the-forgers-daughter | The Forger's Daughter | 🖼 | Una experta en arte debe autenticar un cuadro perdido que sospecha que pintó su propio padre.
+# Provenance | -
+A forgery, my father used to say, is merely a painting with an unfortunate biography. He said it often, and generally over dinner, and since he was a restorer of modest reputation and impeccable manners, people took it for wit. I was eleven when it dawned on me that he was not joking, and thirty when I took up the only profession in which that knowledge could conceivably be of service. I authenticate pictures. I am very good at it. It has always seemed prudent not to explain why.
+The house of Lorimer and Finch summoned me one morning in March, in the hushed and slightly breathless tones that auctioneers employ when they are about to become extremely rich. They had been offered a Vermeij. Not a drawing, nor a workshop copy, but the Woman at the Shutter itself, which had vanished from a villa outside Antwerp in the summer of nineteen forty and had not been seen by a living soul from that day to this. It had surfaced in the attic of a widow in Leeds. They desired my opinion by Friday, and they made it delicately plain what they hoped that opinion would be.
+They had set it upon an easel in a north-facing room, and they had the tact to leave me alone with it.
+I ought to describe my sensations, and I find it difficult. She stood at a half-open window with her back very nearly turned, one hand raised to the wood, and the light came in across her wrist as if it had been travelling towards that wrist, and no other, since the beginning of the world. I have looked at pictures all my life. I can count on my fingers those that have looked back.
+Everything was as it should be. The canvas was right, and the nails were right. The cracks ran across the paint as cracks do when they've had three centuries in which to make up their minds. I went over it inch by inch, with the lamp and the glass, and I could find no fault in it; and all the while, a cold little hand was closing around my heart.
+For there was a jug on the sill behind her, blue and white, with a chip out of its rim in the shape of a crescent moon.
+I knew that chip. I had made it myself, at the age of nine, with a cricket ball. The jug stood on our kitchen windowsill until the day my father died.
+w: wit=ingenio; prudent=prudente; hushed=en voz baja; attic=ático; chip=desportilladura
+tf: The narrator's father was secretly a forger=T; The narrator found several technical faults in the picture=F; The jug in the painting came from the narrator's childhood home=T
+# The Widow in Leeds | En el supuesto cuadro del siglo diecisiete aparece la jarra que la narradora rompió de niña.
+There were two courses open to me, and I am not proud of how long I spent considering the wrong one. I could condemn the picture, in which case somebody would sooner or later enquire how I had known; or I could bless it, and my father, eleven years in his grave, would hang in a national museum, under another man's name, for as long as there were museums. He would have been insufferable about it.
+I did what one does when one cannot decide. I took a train.
+The widow's name was Mrs Pell. She inhabited a narrow brick house that smelled of lavender polish, and she gave me tea in a cup so thin that I could see my fingers through it. She did not look like an accomplice. But then, my father had always maintained that nobody worth employing ever did.
+"My late husband drove a van," she said, in response to my question. "He was forever bringing things home. That was up there with the Christmas decorations, wrapped in a blanket, for the best part of thirty years. I only took it down on account of the damp."
+"And did he ever mention where he'd got it?"
+She stirred her tea for rather longer than the sugar warranted. "He said a gentleman had given it to him to look after. A gentleman with lovely hands. He was supposed to come back for it." Her gaze came to rest upon my own hands, which were lying in my lap, and stayed there. "You're not what I expected," she observed. "You're the first one who has asked about him rather than the money."
+I put my cup down. It rattled.
+"He told my Arthur that somebody would turn up in the end," Mrs Pell continued, "and that I'd know her, because she would be cross. He left something for her." She rose, not without difficulty, and took a biscuit tin from the top of the dresser. "I've never opened it. I'm not saying that I wasn't tempted."
+There was a photograph inside, and a sheet of paper folded in four. The photograph was of our kitchen, taken from the garden. A young woman was standing at the window with her back very nearly turned, one hand raised to the shutter, and the morning light across her wrist.
+She had died when I was two years old. In the entire course of my childhood, my father had assured me that not a single picture of her existed.
+w: condemn=declarar falso; insufferable=insoportable; accomplice=cómplice; rattled=tintineó; dresser=aparador
+tf: The narrator considered approving the painting=T; Mrs Pell seemed interested mainly in the money=F; The woman in the picture was the narrator's mother=T
+# A Letter from the Dead | La mujer del cuadro es la madre de la narradora, y su padre le dejó una carta con la viuda.
+I read the letter on the train, in a carriage full of football supporters, who were kind enough to pretend that I was not crying.
+"My dear Cordelia," it began. "If you are reading this, then they have found her, and you have been sent for, and you are cross. I should have preferred to be there. I've always enjoyed you when you're cross.
+"You will have noticed the jug. I put it there for you. Any fool may forge a signature; it takes a certain vanity to leave one. I'd like you to know that I never sold her. I sold a great many others, about which I have been moderately ashamed, but this one I made for no one. When your mother died, I found I could remember everything about her except the thing that mattered, which was the way that she stood in the light. I painted it forty times, in my own manner, and forty times I produced a competent picture of a woman at a window. My own manner, I'm afraid, was not good enough. So I borrowed a better one.
+"It took me six years. I ground the colours by hand. I learned how he breathed. And one morning I put down the brush, and there she was, and I understood that the only truthful thing I'd ever painted was a lie from one edge to the other.
+"I gave her to Arthur because I was about to be arrested, or so I believed, and they would have burned her along with the rest. Then I wasn't arrested, and I lacked the courage to go and fetch her. I told you that there were no pictures. That was the other lie, and the worse one.
+"You must do as you think right. You always have; it's a quality that you certainly didn't get from me. But before you decide, there's one thing you ought to know about the Woman at the Shutter, the real one, the one that disappeared in Antwerp. I've never told this to anybody."
+I turned the page over. The final paragraph was in a different ink, and the hand had begun to shake.
+"I have seen it," my father had written. "I know exactly where it is. It isn't lost at all, Cordelia. You have walked past it every working day for the last nine years."
+w: cross=molesta; vanity=vanidad; competent=correcto; ground=molí; fetch=recoger
+tf: Cordelia's father had tried to sell this painting=F; He imitated an old master because his own style failed him=T; He claimed to know where the genuine painting was=T
+# Under the Varnish | El padre pintó el cuadro por amor, no por dinero. Y asegura saber dónde está el original.
+For nine years I had been retained as a consultant by the Harcourt Collection, and each morning I hung my coat in a small vestibule adorned with a large, brown and quite exceptionally tedious picture of some cattle. It was catalogued as Follower of Somebody, circa seventeen hundred. Visitors used it for checking their reflections. I had long ceased to see it, which is, when one comes to think of it, the most accomplished disguise there is.
+I went in on Thursday evening, after the attendants had left. I took it down from its hook with my own two hands, an offence for which I might have been dismissed on the spot, and laid it face upwards beneath the lamp.
+It is a lengthy business, looking under a picture. One begins with a corner. A swab, a drop of solvent, a great deal of patience. My father had taught me how to do it when I was fourteen, at the same table where other girls were presumably being taught to make pastry. The varnish came away the colour of tea, followed by a ribbon of brown sky; and then, no wider than a fingernail, a blue of such depth and such composure that I heard myself say something aloud.
+I knew then, too, how it must have got there. A frightened household in the summer of nineteen forty, a jobbing painter, a few hours' work with some cows. It had been hidden so well that everyone who knew of it had died, and it had been sold after the war, in a mixed lot, for the price of its frame.
+He'd have come upon it by chance, I imagine, on one of his occasional visits. He would have wandered into the vestibule and halted, with his head on one side. He would have seen in thirty seconds what I had failed to see in nine years. And then he had said nothing. To reveal it would have been to answer the question of how a humble restorer came to be so thoroughly acquainted with that particular painter's hand.
+I sat back on my heels. The great clock in the hall struck two. By noon that day I was due at Lorimer and Finch. I had in my possession a false picture that was true, and a true one that everybody took for rubbish; and it lay within my power, for one more night, to make either of them vanish.
+It was at that moment that the light in the corridor came on.
+"I did wonder," said a pleasant voice from the doorway, "which of us would be the first to get to it. Do go on, Miss Ashe. You've missed a bit."
+w: tedious=aburrido; disguise=disfraz; swab=hisopo; varnish=barniz; rubbish=basura
+tf: The real painting had been hidden beneath another picture=T; Cordelia's father had told the museum what he had found=F; Someone caught Cordelia while she was working=T
+# The Opinion | El original estaba oculto bajo un cuadro de vacas, y alguien sorprendió a Cordelia de madrugada.
+It was Mr Finch, of Lorimer and Finch, in evening dress, with a bottle of something under his arm. I had always supposed him to be a decorative sort of man. It was one of the more serious errors of my career.
+"Your father sold me a Cuyp in nineteen eighty-four," he said, settling himself upon the attendant's chair. "It was superb. I've got it over my bed. I knew what it was, naturally, by the following Tuesday, and I never said a word, for the simple reason that nobody had ever gone to so much trouble to deceive me." He considered the ribbon of blue beneath the lamp, and for a time he had no expression at all. "He was here with me when he saw that. He turned the colour of milk. I've been waiting ever since for one of you to do something about it."
+"You sent for me on purpose," I said.
+"I sent for the best. The rest was curiosity." He uncorked the bottle. "Well? You have a picture to pronounce upon at twelve o'clock. I stand to lose rather a lot of money, and I find that I don't greatly mind. What is it going to be?"
+I should like to report that I wrestled with it. But I had been up all night with a cotton swab, and there's nothing like it for clarifying the mind.
+At noon I told a roomful of gentlemen that the picture from Leeds was not by Vermeij. I said that it had been painted between nineteen sixty-one and nineteen sixty-seven, in a kitchen in Kent, by a man named Gabriel Ashe, and that it was a portrait of his wife. Then I told them where they might find the other one.
+There was, as you will recall, something of a commotion.
+They hang together now, on facing walls, in a room that was built for the purpose. The visitors come for the Vermeij, as they should; it is very great. They stand in front of it, and they nod, and they take their photographs. And then they turn round. I've sat upon the bench there on many an afternoon, pretending to read, purely to watch it happen. They stop talking. They go up to it, closer than the rope permits, and they stay.
+The label gives his name, spelled correctly, and the date. I wrote it myself. Under the heading of provenance, where one lists the hands through which a picture has passed, it says simply: from the artist, to his daughter, by way of a biscuit tin.
+The jug is on my windowsill. I've never had it mended.
+w: superb=magnífico; deceive=engañar; wrestled=luchado; commotion=revuelo; mended=reparado
+tf: Mr Finch had known for years that Cordelia's father was a forger=T; Cordelia declared that the picture from Leeds was genuine=F; Both paintings are now displayed in the same room=T

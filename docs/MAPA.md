@@ -45,12 +45,12 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/colores.css` · 79 líneas, 7 KB
 - `src/base/seleccion.css` · 4 líneas, 1 KB
 - `src/base/cuerpo.html` · 29 líneas, 4 KB
-- `src/base/pantallas-vacias.html` · 10 líneas, 1 KB
+- `src/base/pantallas-vacias.html` · 11 líneas, 1 KB
 - `src/base/pie.html` · 10 líneas, 1 KB
 - `src/base/almacen.js` · 98 líneas, 11 KB · puntos de unión entre módulos: tareas para «Para hoy», aviso de actividad terminada y unió
 - `src/base/audio-palabras.js` · 117 líneas, 12 KB · Audio integrado: ~30.000 palabras + todo el curso, en audio/*.bin (se guarda en el disposi
 - `src/base/datos-niveles.js` · 13 líneas, 361 KB · 2b. NIVELES CEFR INTEGRADOS (instantáneo, sin IA)
-- `src/base/navegacion.js` · 62 líneas, 9 KB · 3. NAVEGACIÓN
+- `src/base/navegacion.js` · 75 líneas, 13 KB · 3. NAVEGACIÓN
 - `src/base/diccionario.js` · 88 líneas, 8 KB · 7. PRONUNCIACIÓN, TRADUCCIÓN, DICCIONARIO
 - `src/base/ia.js` · 79 líneas, 8 KB · 13. IA (JSON)
 - `src/base/gemini.js` · 60 líneas, 5 KB · v45.48: recordar la pestaña, seguir sonando en segundo plano
@@ -125,6 +125,16 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/perfil/progreso.js` · 52 líneas, 7 KB · 30. ALMACENAMIENTO
 - `src/perfil/nivel.js` · 96 líneas, 17 KB · módulo:bienvenida
 
+## practica
+- `src/practica/estilos.css` · 37 líneas, 11 KB
+- `src/practica/menu.css` · 21 líneas, 4 KB
+- `src/practica/base.js` · 70 líneas, 12 KB · PRÁCTICAS DE LAS CUATRO HABILIDADES: sitio común (#ej), guardado, audio y motor de pregunt
+- `src/practica/lectura.js` · 48 líneas, 14 KB · READING: historias por capítulos, palabras del texto, formatos de examen, trucos y velocid
+- `src/practica/oido.js` · 41 líneas, 14 KB · LISTENING: oído fino, completar notas, ¿quién lo dijo?, dictado y acentos
+- `src/practica/escribir.js` · 23 líneas, 8 KB · WRITING: diario sin nota y mensajes reales
+- `src/practica/imagenes.js` · 18 líneas, 6 KB · SPEAKING: describe una imagen (comparar dos escenas durante un minuto)
+- `src/practica/cuatro.js` · 21 líneas, 7 KB · UN TEXTO, CUATRO PASOS: el mismo capítulo se lee, se escucha, se cuenta y se escribe
+
 ## reading
 - `src/reading/cel.css` · 3 líneas, 1 KB
 - `src/reading/pc.css` · 3 líneas, 1 KB
@@ -147,7 +157,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/speaking/pc.css` · 3 líneas, 1 KB
 - `src/speaking/speaking.js` · 858 líneas, 214 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
 - `src/speaking/frases.js` · 12 líneas, 4 KB · SPEAKING · DILO TÚ: las 36 frases base (la pantalla está en dilo.js)
-- `src/speaking/dilo.js` · 122 líneas, 27 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
+- `src/speaking/dilo.js` · 128 líneas, 29 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
 - `src/speaking/mivoz.js` · 40 líneas, 6 KB · MI VOZ (antes y hoy) y RETO A UN AMIGO
 
 ## video
@@ -184,4 +194,4 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/writing/pantalla.html` · 35 líneas, 4 KB
 - `src/writing/writing.js` · 286 líneas, 37 KB · 14. WRITING
 - `src/writing/ruta.js` · 60 líneas, 8 KB · Ruta de escritura
-- `src/writing/versiones.js` · 31 líneas, 8 KB · ESCRITURA: comparar versiones, errores repetidos y práctica corta
+- `src/writing/versiones.js` · 33 líneas, 9 KB · ESCRITURA: comparar versiones, errores repetidos y práctica corta

@@ -131,4 +131,4 @@ HOY_SRC.push(()=>{if(TL()!=='en'||!PV.d)return null;const g=vxS(),n=vxDue().leng
   if(n)return {k:'pv',sk:'vocab',ic:'🧩',t:n===1?'Repasa un phrasal verb':'Repasa '+Math.min(10,n)+' phrasal verbs',s:'Toca recordarlos hoy',w:79,m:3,go:go(vxRev)};
   const P=Object.values(g.p);if(!P.length||P.some(x=>dayKey(x.ts)===dayKey()))return null;const l=vxNext();return l?{k:'pv',sk:'vocab',ic:'🧩',t:'Aprende '+l.ks.length+' phrasal verbs',s:l.ks.slice(0,3).join(', '),w:60,m:8,go:go(()=>vxStart(l.id))}:null});
 /* aviso en el menú */
-{const _m=mnDraw;mnDraw=function(){_m.apply(this,arguments);if(TL()!=='en'||!PV.d)return;const n=vxDue().length,b=[...document.querySelectorAll('#mnv .ue-it')].find(x=>/'pv'/.test(x.getAttribute('onclick')||''));if(n&&b)b.insertAdjacentHTML('beforeend','<span class="ue-p">'+n+' por repasar</span>')}}
+{const _m=mnDraw;mnDraw=function(){_m.apply(this,arguments);if(TL()!=='en'||!PV.d)return;const n=vxDue().length,b=[...document.querySelectorAll('#mnv .mz-r')].find(x=>/'pv'/.test(x.getAttribute('onclick')||''));if(n&&b)b.insertAdjacentHTML('beforeend','<span class="ue-p">'+n+' por repasar</span>')}}

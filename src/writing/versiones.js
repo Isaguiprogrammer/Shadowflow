@@ -11,7 +11,9 @@ function weDrill(){const Q=[];const seen=new Set();weAll().forEach(e=>{if(seen.h
   ueLoad().then(()=>{UE.back=1;UE.v='area';UE.r={rev:1,own:1,lv:S.wr.level||S.level,st:'q',qs:shuffle(Q),i:0,ok:0,bad:[]};show('use');weTab()}).catch(()=>toast('Sin conexión'))}
 let WT='';
 function wtGo(v){WT=v;PA.id=null;wpRender();try{window.scrollTo({top:0})}catch(e){}}
-const wtHead=(t,d)=>'<div class="cl-head"><button onclick="wtGo(\'\')" aria-label="Volver a Textos por nivel">←</button><div class="grow"><h3>'+t+'</h3><span class="msg">'+d+'</span></div></div>';
+/* si se entró directo desde el menú (WTM), «volver» regresa al menú y el nivel se elige aquí mismo */
+let WTM=0;
+const wtHead=(t,d)=>'<div class="cl-head"><button onclick="'+(WTM?'WTM=0;show(\'output\')':'wtGo(\'\')')+'" aria-label="'+(WTM?'Volver al menú':'Volver a Textos por nivel')+'">←</button><div class="grow"><h3>'+t+'</h3><span class="msg">'+d+'</span></div></div>'+(WTM?'<div class="dt-lv wt-lv" role="group" aria-label="Nivel">'+rpLvs().map(l=>'<button aria-pressed="'+(l===(S.wpLv||S.level))+'" onclick="S.wpLv=\''+l+'\';save();wpRender()">'+l+'</button>').join('')+'</div>':'');
 async function wtRender(base){const el=$('w-path');if(!el)return;if(PA.id&&PA.d)return paView();const k=WT;if(!el.innerHTML||!el.querySelector('.cl-head,.seg'))el.innerHTML=skl(4,1);
   if(k==='tar'){await base();if(WT!==k||PA.id)return;const hd=el.querySelector('.al-head'),sg=el.querySelector('.seg'),l=S.wpLv||S.level;if(hd)hd.outerHTML=wtHead('Tareas','Nivel '+esc(l)+' · con boceto que puedes ocultar · se aprueba con 12/20');if(sg)sg.remove();return}
   let D=null,U=null;try{D=await wpLoad()}catch(e){}try{await paLoad()}catch(e){}try{U=await ueLoad()}catch(e){}if(WT!==k||PA.id||TL()!=='en')return;if(!PA.d){el.innerHTML='<p class="msg">No se pudo cargar. Revisa tu conexión.</p>';return}

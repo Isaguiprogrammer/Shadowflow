@@ -48,6 +48,8 @@ gramatica/pc.css
 speaking/estilos.css
 speaking/cel.css
 speaking/pc.css
+practica/estilos.css
+practica/menu.css
 writing/cel.css
 writing/pc.css
 reading/cel.css
@@ -148,4 +150,10 @@ avance/avance.js
 speaking/mivoz.js
 vocabulario/phrasal.js
 vocabulario/phrasal-metodo.js
+practica/base.js
+practica/lectura.js
+practica/oido.js
+practica/escribir.js
+practica/imagenes.js
+practica/cuatro.js
 base/fin.html

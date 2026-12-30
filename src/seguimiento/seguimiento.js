@@ -48,7 +48,7 @@ SF_MERGE.push((m,nube,local)=>{const A=(nube||{}).daily||{},B=(local||{}).daily|
 
 /* ---- aviso único al terminar cada actividad con resultado ---- */
 const sgEmit=(sk,pct,pass,id,t)=>sfDone({sk,pct:Math.max(0,Math.min(100,Math.round(+pct||0))),pass:!!pass,id:String(id),t:String(t||'')});
-document.addEventListener('sf:done',e=>{const d=e.detail||{};if(!SG_NM[d.sk])return;if(!Array.isArray(S.nts))S.nts=[];S.nts.push({d:Date.now(),sk:d.sk,p:Math.round(+d.pct||0),ok:d.pass?1:0,id:String(d.id||'').slice(0,60),t:String(d.t||'').slice(0,80)});if(S.nts.length>150)S.nts=S.nts.slice(-150);save()});
+document.addEventListener('sf:done',e=>{const d=e.detail||{};if(!SG_NM[d.sk]||d.pct===null)return;if(!Array.isArray(S.nts))S.nts=[];S.nts.push({d:Date.now(),sk:d.sk,p:Math.round(+d.pct||0),ok:d.pass?1:0,id:String(d.id||'').slice(0,60),t:String(d.t||'').slice(0,80)});if(S.nts.length>150)S.nts=S.nts.slice(-150);save()});
 /* nota de una conversación hablada: {p, ok} cuando ya tiene la que le corresponde */
 function sgSpN(r){if(r.rs){const R=r.rs,d=rsBest(R);if(!d||!R.ai&&!r.er)return null;const C=R.tg?rsChk(d,R.tg,r.lv):[],off=R.ai&&R.ai.off,ck=C.length?100*C.filter(c=>c[1]).length/C.length:0;
     if(R.m==='ret')return R.n==null?null:{p:R.n,ok:R.n>=70};if(R.m==='pod')return {p:Math.min(100,d.v/60*100),ok:d.v>=60&&!off};if(R.m==='v3')return {p:off?0:ck,ok:R.rd.length>1&&ck>=70&&!off};return {p:off?0:ck,ok:rsOk(r)}}

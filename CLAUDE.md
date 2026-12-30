@@ -13,6 +13,7 @@ App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin frame
 | YouTube, video, subtítulos, guardados, carpetas | `src/video` |
 | Listening, audios | `src/listening` |
 | Reading, libros | `src/reading` |
+| Historias, oído fino, notas, dictado, acentos, diario, mensajes, describir imágenes, cuatro pasos; menús de las 4 habilidades | `src/practica` |
 | Speaking, voz, Dilo tú, Mi ciclo, Reto, Examen | `src/speaking` |
 | Writing, conversaciones escritas | `src/writing` |
 | Práctica por temas, Test de nivel | `src/gramatica` |
@@ -51,3 +52,5 @@ App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin frame
 - «Tus ideas» se califica en el aparato (`rmGrade1`). Lecturas y audios nuevos salen de `reading_extra/` y `listening_extra/`; los juegos, de `content/ejemplos_en.json`.
 - Phrasal verbs (`src/vocabulario/phrasal.js`): el banco se edita en `tools/content_src/phrasal.txt` → `phrasal_build.py` → `aula_extra.py` y sube `AUV`. Toda palabra tocada pasa por `openWord`; lo que busca o añade el alumno queda en `S.pvx`. «Aprender» (lecciones de 5 y repasos, `phrasal-metodo.js`, datos en `S.pvl`) usa los trucos y segundos ejemplos de `phrasal_trucos.txt`. Prueba: `node tools/pruebas/phrasal.js` y `phrasal-metodo.js`.
 - Dilo tú (`src/speaking/dilo.js`, menú Hablar): palabras, frases y sonidos parecidos en `tools/content_src/dilo.txt` → `dilo_build.py` → `aula_extra.py` y sube `AUV`. `dtCmp` compara lo oído con lo pedido (igual, suena igual, se parece, otra) con `content/sonidos_en.json`. Datos en `S.dt`. Prueba: `node tools/pruebas/dilo.js`.
+- Prácticas de las cuatro habilidades (`src/practica`, sección `#ej`): cada una se registra con `ejDef` y se abre con `ejOpen`. Datos en `S.hx`. El menú (`mnDraw`) tiene lo de hoy (`MZ_H`) y cuatro bloques (`MZ`: Aprender, Practicar, Por gusto, Medirme); para añadir una opción: una línea en `MNU` y su clave en `MZ`.
+  Contenido: `historias.txt` → `historias_build.py --voz`; `readx_mas.json` ya unido a `readx_en.json` (añadir siempre al final); `oido_en.json` → `oido_audio.py` (Kokoro); `escenas.js` → `escenas_en.json`; `trucos_en`, `diario_en` y `mensajes_en` se editan directo. Voz de Reino Unido de Dilo tú: `dilo_uk.py`. Prueba: `node tools/pruebas/habilidades.js [parte]`.

@@ -49,3 +49,4 @@ Una voz habla y otra la repite un instante después: eso es hacer *shadowing*. L
 - `src/base/colores.css` da a cada apartado su color propio (`--k-*`, versión oscura y clara). **No cambia con la paleta**: la paleta manda en el fondo y en el botón principal (`--a`).
 - Una pantalla o tarjeta nueva usa `data-sk` (writing, speaking, listening, reading, practice, test, grammar, vocab, clases, games, tutor) y `var(--c)`.
 - Verde y rojo sueltos siguen siendo solo «bien» y «mal».
+- **Menús de las habilidades (`src/practica/menu.css`):** pestañas en píldora, una sola pieza grande de color con lo de hoy, y opciones sin caja (ícono en círculo, nombre y una línea) en cuatro bloques iguales. Guardados, Historial y Mi progreso van pequeños al pie. Nada de rectángulos con borde inferior.
