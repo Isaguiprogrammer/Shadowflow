@@ -3,40 +3,6 @@
 try{const h=$('hlogo');if(h)h.innerHTML=SF_MARK(34)}catch(e){}
 
 
-/* ---------- bienvenida: prueba de nivel de 5 preguntas que se adapta ---------- */
-const OB_TT=['mc','lis','chip','ord','mc'];
-function obPool(){const P={};GRAM.forEach(t=>{if(!['A1','A2','B1','B2','C1'].includes(t.lv))return;const p=P[t.lv]=P[t.lv]||{mc:[],ord:[],lis:[]};
-  t.q.forEach(q=>{if(q[0]==='mc'&&q[2].length>=3&&q[2].length<=4&&/_{2,}/.test(q[1]))p.mc.push(q);else if(q[0]==='ord'&&lxTok(q[1]).length>=4&&lxTok(q[1]).length<=9)p.ord.push(q);else if(q[0]==='lis'&&/escuchaste/i.test(q[2]))p.lis.push(q)})});return P}
-function obTestStart(){const P=obPool(),st=['A1','A2','B1','B2','C1'].filter(l=>P[l]&&P[l].mc.length>4&&P[l].ord.length>3);if(!st.length)return bvLvl('A1');let li=st.indexOf(S.onb.self||'A2');if(li<0)li=0;
-  OBT={P,st,li,n:5,k:0,ok:0,used:new Set(),log:[],pick:null,fb:null,t0:Date.now()};obNextQ();obTKeep();obTo('test')}
-/* si se recarga a mitad, la prueba sigue en la misma pregunta */
-function obTKeep(){if(BV.re||!OBT)return;const {P,used,...o}=OBT;S.onb.t=JSON.parse(JSON.stringify(Object.assign(o,{used:[...used]})))}
-function bvTestBack(){if(OBT)return true;if(OBK==='res')return !!S.onb.placed;const t=S.onb.t;if(!t||!t.q)return false;OBT=Object.assign({},t,{P:obPool(),used:new Set(t.used||[])});return true}
-function obTake(arr){const a=arr.filter(q=>!OBT.used.has(q[1]));const q=a[Math.floor(Math.random()*a.length)]||arr[0];OBT.used.add(q[1]);return q}
-function obNextQ(){const lv=OBT.st[OBT.li],ty=OB_TT[OBT.k]||'mc',P=OBT.P[lv];OBT.pick=null;OBT.fb=null;
-  if(ty==='ord'&&P.ord.length){const q=obTake(P.ord),tk=lxTok(q[1]);OBT.q={ty,lv,en:q[1],es:q[2],pool:bvMix(tk).map((w,i)=>({w,i,used:0})),built:[]};return}
-  if(ty==='lis'){if(P.lis.length){const q=obTake(P.lis),ord=obShuf(q[3].map((x,i)=>i));OBT.q={ty,lv,audio:q[1],opts:ord.map(i=>q[3][i]),ans:ord.indexOf(q[4]),why:q[5]}}
-    else{const a=obShuf(P.ord).slice(0,3);a.forEach(q=>OBT.used.add(q[1]));OBT.q={ty,lv,audio:a[0][1]+'.',opts:obShuf(a.map(q=>q[1]+'.')),why:''};OBT.q.ans=OBT.q.opts.indexOf(a[0][1]+'.')}
-    setTimeout(()=>{if(OBK==='test'&&bvOn()&&OBT.q.audio)try{say(OBT.q.audio)}catch(e){}},400);return}
-  const q=obTake(P.mc),ord=obShuf(q[2].map((x,i)=>i));OBT.q={ty:ty==='chip'?'chip':'mc',lv,stem:q[1],opts:ord.map(i=>q[2][i]),ans:ord.indexOf(q[3]),why:q[4]}}
-function obTestHtml(){const q=OBT.q,fb=OBT.fb,t=bvH({mc:'¿Cuál completa la frase?',lis:'¿Qué escuchaste?',chip:'¿Cuál completa la frase?',ord:'Ponla en orden'}[q.ty],q.ty==='ord'?'«'+esc(q.es)+'»':'Pregunta '+(OBT.k+1)+' de '+OBT.n);let h=t;
-  if(q.ty==='lis')h+=bvAud('say(OBT.q.audio)')+bvQOpts(q.opts,q.ans,OBT.pick,fb,'obTPick',1);
-  else if(q.ty==='ord')h+=bvBuilt(q.built,q.pool,fb,'obTUnb','obTBld');
-  else h+='<p class="bv-ph" lang="'+bvCode()+'">'+bvBlank(q.stem,q.opts[q.ans],fb)+'</p>'+bvQOpts(q.opts,q.ans,OBT.pick,fb,'obTPick',1);
-  if(fb){const sol=q.ty==='ord'?q.en:q.opts[q.ans];h+=bvFb(fb.ok,fb.ok?['Bien.','Eso es.','Exacto.','Así es.','Bien.'][OBT.k%5]:'Era «'+esc(sol)+'».',esc(q.why||''),'obAfter()')}
-  else h+=bvFoot('<button class="bv-2" onclick="obSkipQ()">Esta no la sé</button>');
-  return h}
-function obTPick(i){OBT.pick=i;obCheck()}
-function obTBld(i){const t=OBT.q.pool.find(x=>x.i===i);t.used=1;OBT.q.built.push(t);if(OBT.q.built.length===OBT.q.pool.length)return obCheck();renderOb()}
-function obTUnb(j){const t=OBT.q.built.splice(j,1)[0];t.used=0;renderOb()}
-function obSkipQ(){if(OBT.q.ty==='ord'){OBT.q.built=[]}else OBT.pick=-1;obCheck()}
-function obCheck(){const q=OBT.q;let ok;if(q.ty==='ord')ok=lxNorm(q.built.map(t=>t.w).join(' '))===lxNorm(q.en);else ok=OBT.pick===q.ans;
-  OBT.fb={ok};OBT.log.push([OBT.li,ok]);if(ok)OBT.ok++;obTKeep();bvKeep();try{sfx(ok?'ok':'tap')}catch(e){}renderOb();bvSay(ok?'Correcto':'La respuesta era otra')}
-function obAfter(){const ok=OBT.fb.ok;OBT.k++;OBT.li=Math.max(0,Math.min(OBT.st.length-1,OBT.li+(ok?1:-1)));bvStop();
-  if(OBT.k>=OBT.n){const good=OBT.log.filter(x=>x[1]).map(x=>x[0]);let r=good.length?Math.max(...good):0;
-    const bad=OBT.log.filter(x=>!x[1]&&x[0]<=r).length;if(good.length&&bad>=2)r=Math.max(0,r-1);
-    const L=OBT.st[r];OBT.res=L;/* cinco preguntas no bastan para dar un C2 */setLevel(L);S.onb.placed=L;S.onb.self='';delete S.onb.t;delete S.onb.sk;try{sfx('ok')}catch(e){}return obTo('res')}
-  obNextQ();obTKeep();renderOb();bvKeep()}
 
 /* ---------- plan gratis vs Premium ---------- */
 const PREMIUM_LIMITS=true; // false = todo libre para todos (pruebas)

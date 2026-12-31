@@ -156,4 +156,5 @@ practica/oido.js
 practica/escribir.js
 practica/imagenes.js
 practica/cuatro.js
+bienvenida/prueba.js
 base/fin.html

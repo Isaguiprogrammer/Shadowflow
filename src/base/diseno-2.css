@@ -66,13 +66,13 @@ section:not(.hide){animation:sfIn .26s var(--ease)}#spv.spsw>*{animation:sfUp .3
 .rt-d>.rx-d>:not(summary):first-of-type,.rt-d>.rx-d>.ue-h:first-of-type{margin-top:0}.rt-d>.rx-d[open]{padding-bottom:16px}
 @media(max-width:560px){.rt{grid-template-columns:1fr}.rt-n{grid-row:auto;margin-bottom:10px;display:flex;align-items:baseline;gap:8px}.rt-n small{margin:0}.rt-b{display:grid}}
 
-/* ---- entrada: una voz y su sombra ---- */
-#splash{position:fixed;inset:0;z-index:300;display:grid;place-content:center;justify-items:center;background:var(--bg);cursor:pointer;animation:siOut .24s 1.24s ease-in forwards}
+/* ---- entrada: la marca se dibuja ---- */
+#splash{position:fixed;inset:0;z-index:300;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,2vh,22px);background:var(--bg);color:var(--t);cursor:pointer;animation:siOut .24s 1.24s ease-in forwards}
 #splash.out{animation:siOut .16s ease-in forwards}
-.si-w{grid-area:1/1;display:flex;align-items:center;justify-content:space-between;width:min(90vw,1180px);height:min(38vh,340px)}.si-w i{display:block;width:clamp(3px,.62vw,8px);height:var(--h);border-radius:8px;background:var(--a);transform:scaleY(.03);opacity:0;animation:siV .66s calc(var(--n)*8.5ms) var(--ease) forwards}
-.si-w+.si-w{translate:clamp(5px,.8vw,11px) clamp(6px,1.1vw,14px);z-index:-1}.si-w+.si-w i{background:var(--a4);animation-delay:calc(140ms + var(--n)*8.5ms)}
-.si-t{grid-area:1/1;align-self:center;margin-top:calc(-1*clamp(4rem,14vw,10.5rem));font:650 clamp(2.7rem,9.5vw,6.8rem)/1 var(--fd);letter-spacing:-.045em;color:var(--t)}.si-t span{display:inline-block;opacity:0;animation:siT .42s .56s var(--ease) forwards}.si-t span+span{animation-delay:.68s;color:var(--at)}
-@keyframes siV{0%{transform:scaleY(.03);opacity:0}22%{opacity:1}42%{transform:scaleY(1);opacity:1}100%{transform:scaleY(.025);opacity:.85}}
+.si-m{width:clamp(150px,34vmin,260px);height:auto;overflow:visible}.si-m .ar{stroke-dasharray:100;animation:siD .62s cubic-bezier(.5,0,.2,1) both}.si-m .rp path:not(.ar){transform-box:fill-box;opacity:0;animation:siP .3s .46s var(--ease) forwards}.si-m .rp path:last-child{transform-origin:100% 0;animation-delay:.2s}.si-m .pl{transform-box:fill-box;transform-origin:40% 50%;opacity:0;animation:siP .36s .62s cubic-bezier(.2,1.500,.4,1) forwards}
+.si-t{font:650 clamp(2rem,8vw,3.4rem)/1 var(--fd);letter-spacing:-.04em;opacity:0;animation:siT .4s .66s var(--ease) forwards}
+@keyframes siD{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes siP{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
 @keyframes siT{from{opacity:0;transform:translateY(.22em)}to{opacity:1;transform:none}}
 @keyframes siOut{to{opacity:0;visibility:hidden}}
 

@@ -9,7 +9,7 @@ grep -rlE "$O|LIBCV='" src --include=*.html --include=*.js | xargs sed -i "s/<sm
 sed -i "s/shadowflow-v[0-9a-z]*'/shadowflow-vomega$N'/" sw.js
 python3 tools/armar.py; [ -d node_modules ] || npm i --silent; node tools/revisar.js
 [ "$(grep -c "LIBCV='omega$N'" index.html)" = 1 ] && grep -q "<small>Omega $N<" index.html
-git add -A; git status --short | grep -E "\.(png|jpg)$" && { echo 'Hay capturas sueltas: quítalas'; exit 1; }
+git add -A; git status --short | grep -E "\.(png|jpg)$" | grep -vE ' icono?-(192|512)\.png$' && { echo 'Hay capturas sueltas: quítalas'; exit 1; }
 git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -q -m "Omega $N: $2
 
 Co-Authored-By: Claude <noreply@anthropic.com>"; git push origin HEAD:refs/heads/main 2>&1 | grep -v remote | tail -1

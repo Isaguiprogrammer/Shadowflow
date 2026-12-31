@@ -4,6 +4,8 @@
 .sfmark .b,.sfmark .r{transform-box:fill-box}
 .sfmark.talk .b{transform-origin:50% 100%;animation:sfTalk 1.4s ease-in-out infinite}
 .sfmark.talk .r{transform-origin:50% 0;animation:sfTalk 1.4s ease-in-out infinite}
+/* marca: el «play» late y la flecha da un empujón */
+.sfbub{color:#fff}.sfbub .pl,.sfbub .rp{transform-box:fill-box;transform-origin:50% 50%}.sfbub.talk .pl{animation:sfPl 1.6s ease-in-out infinite}.sfbub.talk .rp{animation:sfRp 1.6s ease-in-out infinite}@keyframes sfPl{0%,100%{transform:scale(1)}40%{transform:scale(.8)}62%{transform:scale(1.1)}}@keyframes sfRp{0%,30%,100%{transform:none}58%{transform:rotate(9deg)}}@media(prefers-reduced-motion:reduce){.sfbub *{animation:none!important}}
 @keyframes sfTalk{0%,100%{transform:scaleY(1)}35%{transform:scaleY(.62)}65%{transform:scaleY(1.08)}}
 .logo{background:none!important;box-shadow:none!important;width:34px;height:34px}.logo .sfmark{width:34px;height:34px;filter:drop-shadow(0 6px 14px color-mix(in srgb,var(--a) 33%,transparent))}
 .bname{font-weight:800;letter-spacing:-.02em}

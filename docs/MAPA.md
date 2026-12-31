@@ -61,7 +61,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/voz-ia.js` · 97 líneas, 9 KB · 26. FRASES DESDE CADA LÍNEA
 - `src/base/pwa.js` · 11 líneas, 1 KB · 33. PWA (app instalable)
 - `src/base/cuenta.js` · 178 líneas, 20 KB · Cuentas y sincronización (Firebase)
-- `src/base/premium-examen.js` · 123 líneas, 21 KB · v32: marca, entrada, prueba de 5, límites y examen
+- `src/base/premium-examen.js` · 89 líneas, 17 KB · v32: marca, entrada, prueba de 5, límites y examen
 - `src/base/idiomas.js` · 63 líneas, 9 KB · v36: idiomas, intro con pose, rapidez y “qué se puede tocar”
 - `src/base/idiomas-2.js` · 142 líneas, 34 KB · v38: 5 idiomas más (español, coreano, italiano, hindi, árabe)
 - `src/base/biblioteca.js` · 166 líneas, 35 KB · v39: biblioteca compartida, material ×3, niveles por idioma, vistas, tutoriales
@@ -69,10 +69,11 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/fin.html` · 3 líneas, 1 KB
 
 ## bienvenida
-- `src/bienvenida/estilos.css` · 84 líneas, 14 KB
+- `src/bienvenida/estilos.css` · 92 líneas, 18 KB
 - `src/bienvenida/cel.css` · 3 líneas, 1 KB
 - `src/bienvenida/pc.css` · 3 líneas, 1 KB
-- `src/bienvenida/bienvenida.js` · 291 líneas, 59 KB · 39. PRESENTACIÓN INICIAL (v28)
+- `src/bienvenida/bienvenida.js` · 135 líneas, 20 KB · 39. PRESENTACIÓN INICIAL (v28)
+- `src/bienvenida/prueba.js` · 87 líneas, 15 KB
 
 ## contenido
 - `src/contenido/clases-1.js` · 2025 líneas, 355 KB · 41b. CURSO COMPLETO A1→C2 (clases nuevas)
@@ -97,7 +98,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 
 ## inicio
 - `src/inicio/estilos-viejos.css` · 39 líneas, 5 KB
-- `src/inicio/estilos-v28.css` · 192 líneas, 23 KB
+- `src/inicio/estilos-v28.css` · 194 líneas, 23 KB
 - `src/inicio/estilos.css` · 89 líneas, 18 KB
 - `src/inicio/cel.css` · 3 líneas, 1 KB
 - `src/inicio/pc.css` · 3 líneas, 1 KB

@@ -15,6 +15,7 @@ for c in json.load(open('content/cards_en.json',encoding='utf-8'))['cards']:T+=[
 for L in json.load(open('content/ejemplos_en.json',encoding='utf-8'))['lv'].values():T+=[x[0] for x in L if ' ' in x[0]]
 P=json.load(open('content/phrasal_en.json',encoding='utf-8'))['l'];T+=[x[0] for x in P]+[s[4] for x in P for s in x[2]]+[x[3][1] for x in P]
 P=json.load(open('content/dilo_en.json',encoding='utf-8'));T+=[z[0] for g in 'wf' for L in P[g].values() for s in L for z in s[2]]+[w for s in P['p'] for z in s[3] for w in (z[0],z[2])]
+for S in json.load(open('content/nivel_en.json',encoding='utf-8'))['levels'].values():T+=[q['t'] for s in S for q in s if q['k'] in 'lc']
 B=[]
 for x in range(32):
     b=open(f'audio/aula/{x:02d}.bin','rb').read();n=struct.unpack('<I',b[:4])[0];B.append([json.loads(b[4:4+n]),bytearray(b[4+n:])])

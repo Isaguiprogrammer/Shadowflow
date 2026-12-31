@@ -34,7 +34,8 @@ Una voz habla y otra la repite un instante después: eso es hacer *shadowing*. L
 - **Nivel por habilidad:** sale solo de `lvSkill` y solo de pruebas aprobadas; sin datos se dice «Sin medir aún». Barra sólida = superado, tenue = en camino.
 - **Mis errores:** practica, no califica. Calendario propio en `S.er` (1, 3, 7 y 16 días).
 - **Listening en inglés:** contrato de Reading con `segs` (`content/listen_en.json`, fuente en `tools/content_src/listening`, voz con `listen_audio.py`) y contexto en `listen_ctx_en.json`. Los `id` no se cambian. Level Check: 2 escuchas a 1x, sin transcripción ni pistas.
-- **Bienvenida (`bv-*`):** una cosa por pantalla, 2 toques hasta la primera práctica, cuenta de Google después de la primera victoria. Omitir deja en A1. Una pista de una línea por sección (`TUT`).
+- **Bienvenida (`bv-*`, `bq-*`, `bp-*`):** una cosa por pantalla. Portada con el camino de los seis niveles, para qué, cómo empezar (prueba, de cero o ya sé mi nivel), resultado con puntos por nivel y plan de tres pasos. Nada de una frase de ejemplo repetida. En la prueba no se dice si acertó: se revisa al final. Omitir deja en A1 o en lo que ya respondió.
+- **Marca:** blanco sobre negro, sin otro color. En la entrada y la portada toma el color del texto.
 - **Voz cortada:** la conversación queda en «Mis conversaciones» como «Sin terminar». El borrador es solo texto.
 - **Tacto:** 44 px de alto en pantallas táctiles.
 - **Datos nuevos en `S`:** se unen con `SF_MERGE.push((m,nube,local)=>…)`.
