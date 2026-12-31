@@ -2088,19 +2088,23 @@ body.ms-lk #ms-sh.min{bottom:0}body.ms-pad main{padding-bottom:190px}body.ms-pad
 /* portada: el camino de los seis niveles */
 .bv-hi{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:12px}.bv-hx{display:flex;flex-direction:column}.bv-hx .bv-h{font-size:clamp(2.1rem,9.6vw,2.7rem);line-height:1.08;margin:0}.bv-hx .bv-s{font-size:1.08rem;margin-top:14px}.bv-hx .bv-foot{margin-top:22px;padding-top:0}
 .bv-road{flex:1;min-height:0;display:grid;place-items:center}.bv-road svg{width:100%;height:100%;max-height:360px;overflow:visible}
-.bv-road .r0,.bv-road .r1{fill:none;stroke-width:9;stroke-linecap:round}.bv-road .r0{stroke:var(--p2)}.bv-road .r1{stroke:var(--a);stroke-dasharray:100;stroke-dashoffset:45;animation:bvRd 2.3s var(--w) cubic-bezier(.4,0,.2,1) both}
-@keyframes bvRd{0%{stroke-dashoffset:100}62%{stroke-dashoffset:14}100%{stroke-dashoffset:45}}
+.bv-road .r0,.bv-road .r1{fill:none;stroke-width:9;stroke-linecap:round}.bv-road .r0{stroke:var(--p2)}.bv-road .r1{stroke:var(--a);stroke-dasharray:100;stroke-dashoffset:var(--to);animation:bvRd 2.3s var(--w) cubic-bezier(.4,0,.2,1) both}
+@keyframes bvRd{0%{stroke-dashoffset:100}62%{stroke-dashoffset:14}100%{stroke-dashoffset:var(--to)}}
 .bv-road .nd circle{fill:var(--p);stroke:var(--b2);stroke-width:2}.bv-road .nd text{font:700 14px var(--fd);fill:var(--t);text-anchor:middle}
-.bv-road .nd:nth-of-type(-n+4) circle{animation:bvNd .3s calc(var(--w) + var(--n)*.3s) both}@keyframes bvNd{to{fill:var(--a);stroke:var(--a)}}.bv-road .nd:nth-of-type(-n+4) text{animation:bvNt .3s calc(var(--w) + var(--n)*.3s) both}@keyframes bvNt{to{fill:var(--on)}}
+.bv-road .nd.on circle{animation:bvNd .3s calc(var(--w) + var(--n)*.3s) both}@keyframes bvNd{to{fill:var(--a);stroke:var(--a)}}.bv-road .nd.on text{animation:bvNt .3s calc(var(--w) + var(--n)*.3s) both}@keyframes bvNt{to{fill:var(--on)}}
 .bv-road .mk{color:var(--t)}.bv-road .mk2{transform-box:fill-box;transform-origin:50% 100%;animation:bvMk 2.4s calc(var(--w) + 2.5s) ease-in-out infinite}@keyframes bvMk{0%,100%{transform:none}50%{transform:translateY(-6px)}}
 .bv.k-hi .bv-main>*{animation:none}
 /* para qué: círculos con nombre */
 .bv-why{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.bv-why .bv-opt,html.light .bv-why .bv-opt{flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;min-height:118px;padding:16px;border-radius:22px;font-weight:600;line-height:1.3}.bv-why .bv-ic{width:46px;height:46px;border-radius:50%;background:var(--p2);color:var(--at)}.bv-why .on .bv-ic{background:var(--a);color:var(--on)}.bv-why b{font-weight:600}
+/* final: tu nivel en el camino y lo que te espera */
+.bv-road.fin{flex:none;margin-top:6px;justify-items:start}.bv-road.fin svg{height:auto;max-width:430px}.k-fin .bv-main>:first-child{margin-top:6px}.bv-road.fin .r1{animation:bvRf 1.4s var(--w) cubic-bezier(.4,0,.2,1) both}@keyframes bvRf{from{stroke-dashoffset:100}}.k-fin .bv-road+.bv-h{margin-top:8px}
+.bv-ft{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}.bv-ft li{display:flex;align-items:center;gap:14px;max-width:none;margin:0}.bv-ft .bp-i{width:44px;height:44px;font-size:1.3rem}.bv-ft .bp-t b{font-size:1.05rem}.bv-ft .bp-t small{margin-top:1px;font-size:.95rem}
+.bv-rm{margin-top:20px}.bv-rm p{display:flex;gap:10px;line-height:1.45}.bv-rm p .ic{flex:none;color:var(--g);margin-top:2px}.bv-rm>div{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.bv-rm>div button{min-height:52px;padding:6px 4px;border-radius:99px;font-weight:600;font-size:1rem;line-height:1.2}.bv-rm>div small{display:block;color:var(--m);font-weight:500;font-size:.85rem}
+/* cuánto sabe: puntos que crecen */
+.bv-rd .bv-opt,html.light .bv-rd .bv-opt{border-radius:20px;padding:10px 18px}.bv-sg{display:flex;gap:4px;flex:none}.bv-sg i{width:9px;height:9px;border-radius:50%;background:var(--p3)}.bv-sg i.y{background:var(--at)}
 /* por dónde empezar: la prueba manda */
 .bv-how{display:grid;gap:12px;margin-top:22px}.bv-how .bv-opt,html.light .bv-how .bv-opt{border-radius:20px;min-height:68px;padding:12px 20px}
 .bv-big,html.light .bv-big{display:grid;gap:8px;text-align:left;padding:22px 20px;border-radius:26px;background:var(--a);color:var(--on);border-color:var(--a3);box-shadow:0 2px 0 var(--a4);font-weight:500;font-size:1rem;line-height:1.45}.bv-big:hover,html.light .bv-big:hover{background:var(--a2);color:var(--on)}.bv-big b{font:700 1.45rem/1.15 var(--fd);letter-spacing:-.02em}
-.bv-kk{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:6px}.bv-kk i{display:flex;align-items:center;gap:5px;font-style:normal;font-weight:600;font-size:.92rem}
-.bv-lvn{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--p2);color:var(--t);font:700 1rem var(--fd)}.bv-opt.on .bv-lvn{background:var(--a);color:var(--on)}
 /* prueba: un tramo por nivel */
 .bq-tr{flex:1;display:flex;gap:5px}.bq-tr span{flex:1;display:grid;gap:4px;justify-items:center;font-size:.8rem;font-weight:600;line-height:1;color:var(--m)}.bq-tr i{display:block;width:100%;height:8px;border-radius:99px;background:var(--p2);overflow:hidden}.bq-tr i b{display:block;height:100%;border-radius:99px;background:var(--a);transition:width .3s var(--ease)}.bq-tr .me{color:var(--at)}.bq-tr .sk b{opacity:.35}
 .bv .bq-k{display:flex;align-items:center;gap:8px;margin-top:20px;color:var(--at);font-size:1rem}.bq-k span{margin-left:auto;color:var(--m);font-variant-numeric:tabular-nums}.k-test .bv-h{margin-top:12px;font-size:1.25rem;color:var(--m);font-weight:600;letter-spacing:-.01em}.k-test .bv-ph{margin-top:8px}
@@ -2109,8 +2113,8 @@ body.ms-lk #ms-sh.min{bottom:0}body.ms-pad main{padding-bottom:190px}body.ms-pad
 .bq-sy{display:flex;align-items:center;gap:14px;margin-top:18px}.bq-sy p{position:relative;padding:14px 18px;border-radius:20px 20px 20px 5px;background:var(--p2);font:600 1.2rem/1.35 var(--fd)}
 .k-test .bv-opt,html.light .k-test .bv-opt{border-radius:18px}.k-test .bv-tx b{font-weight:500;font-size:1.05rem}
 .bq-ft{flex-direction:row}.bq-ft .bv-2,html.light .bq-ft .bv-2{flex:1;width:auto;min-width:0}.bq-sh{animation:bvIn .22s var(--ease);border-top:1px solid var(--b2)}.bv .bq-sh p{text-align:center;font-size:1.05rem;padding-bottom:4px}
-.bq-mid{margin:auto 0;text-align:center;display:grid;justify-items:center}.k-test .bq-mid .bv-h{font-size:clamp(1.7rem,7vw,2.2rem);color:var(--t);font-weight:700;margin-top:16px}.bq-big{font:700 clamp(5rem,24vw,7.5rem)/.9 var(--fd);letter-spacing:-.06em;color:var(--at)}.bq-big small{font-size:.4em;color:var(--m);letter-spacing:-.02em}
-.bv .bq-ds,.bq-ds{display:flex;gap:7px;margin:0}.bq-ds i{width:14px;height:14px;border-radius:50%;background:var(--p3)}.bq-ds i.y{background:var(--g)}.bq-mid .bq-ds{margin-top:22px;gap:10px}.bq-mid .bq-ds i{width:18px;height:18px}
+.bq-mid,html.light .bq-mid{margin:auto 0;background:none;border:0;box-shadow:none;width:100%;color:var(--t);text-align:center;display:grid;justify-items:center}.k-test .bq-mid .bv-h{font-size:clamp(1.7rem,7vw,2.2rem);color:var(--t);font-weight:700;margin-top:16px}.bq-big{font:700 clamp(5rem,24vw,7.5rem)/.9 var(--fd);letter-spacing:-.06em;color:var(--at)}.bq-big small{font-size:.4em;color:var(--m);letter-spacing:-.02em}
+.bv .bq-ds,.bq-ds{display:flex;gap:7px;margin:0}.bq-ds i{width:14px;height:14px;border-radius:50%;background:var(--p3)}.bq-ds i.y{background:var(--g)}.bq-mid .bv-s{margin-top:22px}.bq-mid .bq-ds{margin-top:22px;gap:10px}.bq-mid .bq-ds i{width:18px;height:18px}
 .bq-rs{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:4px}.bq-rs li{display:flex;align-items:center;gap:14px;max-width:none;margin:0;padding:6px 16px 6px 6px;border-radius:99px;animation:bvIn .35s calc(var(--n)*50ms) var(--ease) both}.bq-rs li>b{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--p2);color:var(--m);font:700 1rem var(--fd)}.bq-rs li>span,.bq-rs em{margin-left:auto;color:var(--m);font-style:normal;font-variant-numeric:tabular-nums}.bq-rs .y>b{background:color-mix(in srgb,var(--a) 30%,var(--p));color:var(--t)}.bq-rs .no{gap:6px}.bq-rs .no>b{opacity:.75}.bq-rs .me{background:var(--sel)}.bq-rs .me>b{background:var(--a);color:var(--on)}.bq-rs .me>span,.bq-rs .me em{color:var(--t)}
 .bq-bd{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.bq-bd small{display:block;color:var(--m);font-size:.95rem}.bq-bd b{display:flex;align-items:center;gap:7px;margin-top:3px;font-size:1.08rem}.bq-bd .ic{color:var(--at)}
 .bq-rv h2{display:flex;align-items:baseline;gap:12px;margin:26px 0 4px;font:700 1.4rem var(--fd)}.bq-rv h2 small{color:var(--m);font:500 1rem var(--f)}.bq-rv>div{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--b2)}.bq-rv>div>div{flex:1;min-width:0}.bq-rv .ic{flex:none;margin-top:2px}.bq-rv .y>.ic{color:var(--g)}.bq-rv .n>.ic{color:var(--r)}.bq-rv p{line-height:1.5}.bq-rv p b{color:var(--at)}.bq-rv p span,.bq-rv .me{color:var(--m)}.bq-rv small{display:block;margin-top:4px;color:var(--m);font-size:.95rem;line-height:1.45}
@@ -2118,12 +2122,12 @@ body.ms-lk #ms-sh.min{bottom:0}body.ms-pad main{padding-bottom:190px}body.ms-pad
 .bp{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:4px}.bp li{max-width:none;margin:0}.bp button,html.light .bp button{display:flex;align-items:center;gap:16px;width:100%;text-align:left;padding:12px 8px;border:0;border-radius:22px;background:none;box-shadow:none;font-weight:400;color:var(--t)}.bp button:hover,html.light .bp button:hover{background:var(--p);color:var(--t)}
 .bp-i{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--p2);color:var(--at);font-size:1.5rem}.bp-t{flex:1;min-width:0}.bp-t b{display:block;font:650 1.15rem var(--fd);letter-spacing:-.01em}.bp-t small{display:block;margin-top:3px;color:var(--m);font-size:.97rem;line-height:1.4}.bp-a{color:var(--m)}.bp .ic{flex:none}
 #bp-home .bp-h{display:flex;align-items:center;justify-content:space-between;gap:12px}#bp-home h3{margin:0;font:650 1.2rem var(--fd)}#bp-home .bp{margin-top:4px}#bp-home .bp-h button,html.light #bp-home .bp-h button{background:none;border:0;box-shadow:none;color:var(--m);min-height:44px;padding:0 6px;font-weight:500}
-@media(max-height:700px){.bv-h{margin-top:12px}.bv-list{gap:8px;margin-top:14px}.bv-opt,html.light .bv-opt{min-height:50px;padding:8px 14px}.bv-hi{gap:8px}.bv-hx .bv-h{font-size:1.85rem}.bv-hx .bv-s{font-size:1rem;margin-top:10px}.bv-hx .bv-foot{margin-top:12px}.bv-opt .bv-tx small{font-size:.875rem;margin-top:1px}.bv-why{gap:10px;margin-top:16px}.bv-why .bv-opt,html.light .bv-why .bv-opt{min-height:104px;padding:12px 14px;gap:8px}.bq-rs li>b{width:36px;height:36px}.bv .bq-k{margin-top:12px}.bv .bq-q{margin-top:14px}.bv .bq-tx{padding:14px 16px;font-size:1rem;line-height:1.5}}
+@media(max-height:700px){.bv-ft{gap:6px;margin-top:10px}.bv-ft .bp-i{width:40px;height:40px}.bv-rm{margin-top:14px}.bv-h{margin-top:12px}.bv-list{gap:8px;margin-top:14px}.bv-opt,html.light .bv-opt{min-height:50px;padding:8px 14px}.bv-hi{gap:8px}.bv-hx .bv-h{font-size:1.85rem}.bv-hx .bv-s{font-size:1rem;margin-top:10px}.bv-hx .bv-foot{margin-top:12px}.bv-opt .bv-tx small{font-size:.875rem;margin-top:1px}.bv-why{gap:10px;margin-top:16px}.bv-why .bv-opt,html.light .bv-why .bv-opt{min-height:104px;padding:12px 14px;gap:8px}.bq-rs li>b{width:36px;height:36px}.bv .bq-k{margin-top:12px}.bv .bq-q{margin-top:14px}.bv .bq-tx{padding:14px 16px;font-size:1rem;line-height:1.5}}
 @media(min-width:800px){.bv{padding-top:22px;padding-bottom:32px}.bv-main>:first-child{margin-top:clamp(16px,9vh,100px)}.bv-foot{margin-top:0;padding-top:26px}
  .bv-foot .og-cta,.bv-foot .bv-2,html.light .bv-foot .bv-2{width:auto;min-width:240px}.bv-foot{align-items:flex-start}.bv-foot .bv-lk{align-self:flex-start;margin-left:-10px}.bv-h{font-size:2.1rem}.bv-dos{justify-content:flex-start}
  .bv.k-hi{width:min(1180px,100%);padding-left:40px;padding-right:40px}.bv-hi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:72px;align-items:center;margin:auto 0!important}.bv-hx{order:-1}.bv-hx .bv-h{font-size:clamp(2.8rem,4.4vw,3.7rem)}.bv-hx .bv-s{font-size:1.15rem;max-width:30em}.bv-road svg{max-height:460px}
  .bv-why{grid-template-columns:repeat(3,1fr)}.k-test .bv-main>:first-child{margin-top:clamp(16px,6vh,60px)}.bq-mid{margin:auto 0!important}.k-test .bq-mid+.bv-foot{align-items:center}.bq-mid+.bv-foot .bv-lk{align-self:center;margin:0}.bq-ft .bv-2,html.light .bq-ft .bv-2{flex:none;min-width:200px}.bv .bq-sh p{text-align:left}}
-@media(prefers-reduced-motion:reduce){.bv *,.bv-tip{animation:none!important;transition:none!important}.bv-road .nd:nth-of-type(-n+4) circle{fill:var(--a)}.bv-road .nd:nth-of-type(-n+4) text{fill:var(--on)}}
+@media(prefers-reduced-motion:reduce){.bv *,.bv-tip{animation:none!important;transition:none!important}.bv-road .nd.on circle{fill:var(--a)}.bv-road .nd.on text{fill:var(--on)}}
 /* pistas de la primera visita */
 #tut{position:static}.bv-tip,html.light .bv-tip{position:fixed;z-index:70;display:flex;align-items:center;gap:12px;text-align:left;padding:12px 14px;border-radius:12px;background:var(--t);color:var(--bg);border:0;box-shadow:0 12px 28px -12px rgba(0,0,0,.6);font-size:1rem;font-weight:500;line-height:1.4;animation:bvIn .25s var(--ease)}.bv-tip span{flex:1;text-wrap:balance}.bv-tip .ic{flex:none;opacity:.7}
 .bv-tip:hover,.bv-tip:active{background:var(--t)!important;transform:none!important}.bv-tip::after{content:'';position:absolute;left:var(--x);top:-5px;width:12px;height:12px;margin-left:-6px;background:inherit;rotate:45deg;border-radius:2px}.bv-tip.up::after{top:auto;bottom:-5px}
@@ -2717,7 +2721,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">Replay Me <small>Omega 8</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">Replay Me <small>Omega 9</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Hablar</span></button>
@@ -2840,7 +2844,7 @@ html.light body .ms-dy li.y>span{background:#f2ab1f;border-color:#f2ab1f;color:#
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">Replay Me Omega 8</span><p class="msg"><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a></p></div>
+  <div class="st-foot"><span class="msg">Replay Me Omega 9</span><p class="msg"><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a></p></div>
  </div>
 </section>
 
@@ -7591,23 +7595,16 @@ const IC={
 function ic(n,s){return '<svg class="ic" width="'+(s||22)+'" height="'+(s||22)+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(IC[n]||'')+'</svg>'}
 
 /* ==== módulo:bienvenida ==== */
-/* Primera entrada: hi → why (para qué) → how (prueba, de cero o ya sé mi nivel) → test → res → goal → rem → save → plan → Inicio.
-   Aparte: tl (idioma), acct (ya tengo cuenta), lvl (elegir el nivel) y rev (mis respuestas). La prueba y el plan viven en prueba.js. El paso se guarda en S.onb.step para retomarlo al recargar. */
+/* Primera entrada: hi → why (para qué) → foc (qué mejorar) → goal (minutos) → know (cuánto sabe) → how (¿lo comprobamos?) → test → res → fin → Inicio.
+   Quien empieza de cero pasa de know a fin. Aparte: tl (idioma), acct (ya tengo cuenta) y rev (mis respuestas). fin cierra siempre en Inicio: nunca manda a una lección. La prueba y el plan viven en prueba.js. El paso se guarda en S.onb.step. */
 let OBK='hi',OBT=null,OBM='';
 const BV={re:0,key:'',tm:0};
 const OB_WHY=[['media','play','Ver series, videos y música'],['work','bag','Mi trabajo'],['study','cap','Estudios y exámenes'],['travel','plane','Viajar'],['people','chat','Conversar con gente'],['fun','spark','Porque me gusta']];
-const OB_GOAL=[[5,'Un ejercicio corto'],[10,'Una práctica completa'],[15,'Una práctica y un repaso'],[20,'Dos prácticas'],[30,'Una clase o un video con calma']];
-const BV_LV=[['A1','Empiezo de cero'],['A2','Puedo pedir un café'],['B1','Puedo contar mi fin de semana'],['B2','Puedo dar mi opinión y explicarla'],['C1','Puedo hablar de casi todo con soltura'],['C2','Lo domino y capto los matices']];
-/* ejemplo de cada nivel, en el idioma que se estudia */
-const BV_EX={
- en:["Hello, I'm Ana.","Can I have a coffee, please?","I went to the beach with my friends.","I'd rather work from home because it saves me time.","It's not so much the price as the quality that worries me.","Far be it from me to criticise, but something doesn't add up."],
- pt:['Olá, eu sou a Ana.','Um café, por favor.','No fim de semana fui à praia.','Prefiro trabalhar em casa porque economizo tempo.','Não é tanto o preço, mas a qualidade que me preocupa.'],
- fr:["Bonjour, je m'appelle Ana.","Un café, s'il vous plaît.",'Ce week-end, je suis allée à la plage.','Je préfère travailler chez moi parce que je gagne du temps.',"Ce n'est pas tant le prix que la qualité qui m'inquiète."],
- de:['Hallo, ich heiße Ana.','Einen Kaffee, bitte.','Am Wochenende war ich am Strand.','Ich arbeite lieber zu Hause, weil ich Zeit spare.','Nicht der Preis macht mir Sorgen, sondern die Qualität.'],
- ja:['はじめまして、アナです。','コーヒーをください。','週末は海に行きました。','通勤がないので、家で働くほうが好きです。','心配なのは値段というより、品質です。'],
- zh:['你好，我叫安娜。','请给我一杯咖啡。','周末我去了海边。','我更喜欢在家工作，因为可以节省时间。','我担心的不是价格，而是质量。']};
+const OB_FOC=[['c','mic','Hablar'],['l','head','Entender lo que oigo'],['r','book','Leer'],['w','pen','Escribir'],['v','cards','Vocabulario'],['g','check','Gramática']];
+const OB_GOAL=[[5,'Relajado'],[10,'Normal'],[15,'Constante'],[20,'Intenso']];
+/* cuánto sabe: de ahí sale dónde empieza la prueba */
+const BV_KN=[['0','A1','Nada todavía'],['1','A1','Algunas palabras y frases'],['2','A2','Pido algo y hablo de mí'],['3','B1','Cuento lo que hice y opino'],['4','B2','Hablo de casi todo'],['5','C1','Lo hablo con soltura']];
 const bvLang=()=>TLS[TL()].n.toLowerCase().split(' ')[0],bvCode=()=>TL()==='en'?'en-GB':TLS[TL()].tts;
-const bvEx=i=>(BV_EX[TL()]||[])[i]||'';
 /* otros idiomas: solo los niveles que tienen curso */
 const bvLvs=()=>{const n=['A1','A2','B1','B2','C1'];if(TL()==='en')return n.concat('C2');const h=new Set(GRAM.map(t=>t.lv));return n.filter(l=>h.has(l)||l==='A1')};
 /* alguien que ya usa la app no ve nada de esto, aunque sus datos sean de una versión sin estas marcas */
@@ -7617,26 +7614,28 @@ const bvOn=()=>!$('onb').classList.contains('hide');
 const bvInert=()=>document.querySelectorAll('body>header,body>main').forEach(e=>e.inert=bvOn());new MutationObserver(bvInert).observe($('onb'),{attributes:true,attributeFilter:['class']});
 
 /* pasos de versiones anteriores que ya no existen */
-const BV_OLD={mini:'goal',win:'goal',lesson:'goal',done:'goal'};
-function showOnboarding(){const el=$('onb');BV.re=S.onboarded?1:0;OBM='';S.onb=Object.assign({why:[]},S.onb||{});if(!BV.re&&!S.onb.nv)S.onb.nv=Date.now();
-  OBK=!BV.re&&S.onb.step||'hi';OBK=BV_OLD[OBK]||OBK;if(!BV_S[OBK])OBK='hi';if(OBK==='test'&&!bqBack()||['res','rev'].includes(OBK)&&!S.onb.tr)OBK='how';
+const BV_OLD=['mini','win','lesson','done','rem','save','plan'];
+function showOnboarding(){const el=$('onb');BV.fx=0;BV.re=S.onboarded?1:0;OBM='';S.onb=Object.assign({why:[]},S.onb||{});if(!BV.re&&!S.onb.nv)S.onb.nv=Date.now();
+  OBK=!BV.re&&S.onb.step||'hi';if(BV_OLD.includes(OBK))OBK=S.onb.self||S.onb.placed?'fin':'why';if(OBK==='lvl')OBK='know';if(!BV_S[OBK])OBK='hi';if(OBK==='how'&&!S.onb.kn)OBK='know';if(OBK==='test'&&!bqBack()||['res','rev'].includes(OBK)&&!S.onb.tr)OBK='know';
   el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-labelledby','bv-h');el.innerHTML='<div class="bv-live" id="bv-live" aria-live="polite"></div><div id="bv"></div>';
   el.classList.remove('hide');document.body.classList.add('obopen');bvInert();BV.key='';bvGuard();renderOb()}
 /* el paso se guarda en el momento: recargar no hace perder nada */
 function bvKeep(){if(BV.re)return;S.onb.step=OBK;S._mt=Date.now();persistNow()}
 function obTo(k){bvStop();OBK=k;OBM='';if(k!=='hi')bvGuard();renderOb();bvKeep()}
-const bvCanRem=()=>'Notification' in window&&Notification.permission!=='denied'&&!plS().rem.on;
 const bvCanSave=()=>!!FB_CFG&&!ACC.user&&navigator.onLine!==false;
-const bvEndK=()=>bvCanRem()?'rem':bvCanSave()?'save':'plan';
-function obNext(){try{sfx('tap')}catch(e){}const n={hi:'why',tl:'hi',why:'how',lvl:'goal',res:'goal',rev:'res',goal:bvEndK(),rem:bvCanSave()?'save':'plan',save:'plan'}[OBK];n?obTo(n):obEnd()}
+
+function obNext(){try{sfx('tap')}catch(e){}const n={hi:'why',tl:'hi',why:'foc',foc:'goal',goal:'know',know:'how',res:'fin',rev:'res'}[OBK];n?obTo(n):obEnd()}
 function obBack(){const k=OBK;if(k==='test'&&bqPrev())return;
-  const n={tl:'hi',acct:'hi',why:'hi',how:'why',lvl:'how',test:'how',res:'how',rev:'res',goal:S.onb.placed&&S.onb.tr?'res':S.onb.self&&S.onb.self!=='A1'?'lvl':'how',rem:'goal',save:bvCanRem()?'rem':'goal',plan:bvCanSave()?'save':bvCanRem()?'rem':'goal'}[k];if(n)obTo(n)}
+  const n={tl:'hi',acct:'hi',why:'hi',foc:'why',goal:'foc',know:'goal',how:'know',test:'how',res:'know',rev:'res',fin:S.onb.placed&&S.onb.tr?'res':'know'}[k];if(n)obTo(n)}
 function obEnd(go){bvStop();const el=$('onb');S.onboarded=true;S.onb2=1;S.onb=S.onb||{};if(!S.onb.done)S.onb.done=Date.now();if(!S.onb.pl&&(S.onb.self||S.onb.placed))S.onb.pl=bvPlan();['step','mk','t','les'].forEach(k=>delete S.onb[k]);OBT=null;if(S.onb.tr)delete S.onb.tr.rev;S._mt=Date.now();persistNow();
   el.classList.add('hide');el.innerHTML='';document.body.classList.remove('obopen');bvInert();show(go||'home');try{updHdr()}catch(e){}}
 /* omitir: vale lo que ya respondió en la prueba; si no hay nada, empieza en A1 (nunca en el B2 de fábrica) */
 function obSkip(){if(BV.re){bvStop();const el=$('onb');el.classList.add('hide');el.innerHTML='';document.body.classList.remove('obopen');OBT=null;bvInert();return}
   if(OBT&&Object.keys(OBT.R).length&&OBK==='test')bqEnd(1);if(!S.onb.self&&!S.onb.placed){setLevel('A1');S.onb.sk=1}obEnd('home')}
-function bvLvl(l){S.onb.self=l;delete S.onb.placed;delete S.onb.sk;delete S.onb.pl;setLevel(l);try{sfx('tap')}catch(e){}obTo('goal')}
+/* elegir nivel sin prueba: directo al final */
+function bvLvl(l){S.onb.self=l;delete S.onb.placed;delete S.onb.sk;delete S.onb.pl;setLevel(l);try{sfx('tap')}catch(e){}obTo('fin')}
+function bvKnow(k){const x=BV_KN.find(y=>y[0]===k);if(S.onb.kn!==k){OBT=null;S.onb.t=null}S.onb.kn=k;k==='0'?bvLvl('A1'):obNext()}
+function obFoc(k){S.onb.foc=k;delete S.onb.pl;obNext()}
 
 /* atrás del celular: un paso atrás dentro de la bienvenida */
 function bvGuard(){try{if(!(history.state&&history.state.ob)){history.pushState({nv:1,ob:1},'');nvUrl=location.href}}catch(e){}}
@@ -7653,46 +7652,46 @@ const bvH=(t,s)=>'<h1 class="bv-h" id="bv-h" tabindex="-1">'+t+'</h1>'+(s?'<p cl
 const bvCta=(t,on,dis,x)=>'<button class="og-cta"'+(dis?' disabled':'')+' '+(x||'')+' onclick="'+on+'">'+t+'</button>';
 const bvFoot=h=>'<div class="bv-foot">'+h+'</div>';
 const bvOpt=(i,h,on,c,d)=>'<button class="bv-opt'+(c?' '+c:'')+'" data-n="'+i+'"'+(d?' disabled':'')+' onclick="'+on+'">'+h+'</button>';
-function bvPct(){return {tl:0,acct:0,why:12,how:24,lvl:36,test:36,res:60,rev:60,goal:72,rem:82,save:92,plan:100}[OBK]||0}
+function bvPct(){return {why:12,foc:28,goal:44,know:60,how:76,res:88,rev:88,fin:100}[OBK]||0}
 /* portada: el camino de los seis niveles y la marca que lo recorre buscando el tuyo */
-function bvRoad(){const P=[[32,220],[92,200],[142,160],[198,134],[250,92],[312,44]],d='M32 220C54 220 74 214 92 200S120 172 142 160S178 148 198 134S228 104 250 92S292 74 312 44',w=$('splash')?1.3:.25,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  return '<div class="bv-road" style="--w:'+w+'s" aria-hidden="true"><svg viewBox="0 0 346 250"><path class="r0" d="'+d+'"/><path class="r1" pathLength="100" d="'+d+'"/>'+P.map((p,i)=>'<g class="nd" style="--n:'+i+'"><circle cx="'+p[0]+'" cy="'+p[1]+'" r="19"/><text x="'+p[0]+'" y="'+(p[1]+5)+'">'+LEVELS[i]+'</text></g>').join('')+
-   '<g class="mk"'+(still?' transform="translate(198 134)"':'')+'>'+(still?'':'<animateMotion dur="2.3s" begin="'+w+'s" fill="freeze" calcMode="spline" keyPoints="0;.9;.59" keyTimes="0;.62;1" keySplines=".45 0 .3 1;.5 0 .2 1" path="'+d+'"/>')+'<g class="mk2"><g transform="translate(-37 -90) scale(.145)">'+SF_BUB+'</g></g></g></svg></div>'}
+function bvRoad(lv){const fin=lv!=null,P=fin?[[24,112],[83,108],[142,102],[201,96],[260,89],[319,80]]:[[32,220],[92,200],[142,160],[198,134],[250,92],[312,44]],d=fin?'M24 112C122 106 220 96 319 80':'M32 220C54 220 74 214 92 200S120 172 142 160S178 148 198 134S228 104 250 92S292 74 312 44',F=[0,.196,.394,.594,.796,1],to=fin?F[lv]:.59,w=fin?.15:$('splash')?1.3:.25,still=matchMedia('(prefers-reduced-motion: reduce)').matches,at=fin?P[lv]:P[3],n=fin?lv:3;
+  return '<div class="bv-road'+(fin?' fin':'')+'" style="--w:'+w+'s;--to:'+(100-Math.round(to*100))+'"'+(fin?' role="img" aria-label="Estás en '+LEVELS[lv]+', nivel '+(lv+1)+' de 6"':' aria-hidden="true"')+'><svg viewBox="0 '+(fin?-10:0)+' 346 '+(fin?144:250)+'"><path class="r0" d="'+d+'"/><path class="r1" pathLength="100" d="'+d+'"/>'+P.map((p,i)=>'<g class="nd'+(i<=n?' on':'')+'" style="--n:'+i+'"><circle cx="'+p[0]+'" cy="'+p[1]+'" r="19"/><text x="'+p[0]+'" y="'+(p[1]+5)+'">'+LEVELS[i]+'</text></g>').join('')+
+   '<g class="mk"'+(still?' transform="translate('+at.join(' ')+')"':'')+'>'+(still?'':'<animateMotion dur="'+(fin?1.4:2.3)+'s" begin="'+w+'s" fill="freeze" calcMode="spline" '+(fin?'keyPoints="0;'+to+'" keyTimes="0;1" keySplines=".4 0 .2 1"':'keyPoints="0;.9;.59" keyTimes="0;.62;1" keySplines=".45 0 .3 1;.5 0 .2 1"')+' path="'+d+'"/>')+'<g class="mk2"><g transform="translate(-37 -90) scale(.145)">'+SF_BUB+'</g></g></g></svg></div>'}
 
 /* ---- pantallas ---- */
 const BV_S={
- hi(){return '<div class="bv-hi">'+bvRoad()+'<div class="bv-hx">'+bvH('Descubre tu nivel de '+bvLang()+' y súbelo.','Una prueba de verdad, una ruta hecha para ti y práctica diaria para hablar, escuchar, leer y escribir.')+bvFoot(bvCta('Empezar','obNext()')+'<button class="bv-lk" onclick="obTo(\'acct\')">Ya tengo cuenta</button>')+'</div></div>'},
+ hi(){return '<div class="bv-hi">'+bvRoad()+'<div class="bv-hx">'+bvH('Descubre tu nivel de '+bvLang()+' y súbelo.','Unas preguntas rápidas y te preparo por dónde empezar a hablar, escuchar, leer y escribir.')+bvFoot(bvCta('Empezar','obNext()')+'<button class="bv-lk" onclick="obTo(\'acct\')">Ya tengo cuenta</button>')+'</div></div>'},
  tl(){return bvH('¿Qué idioma quieres aprender?','Puedes cambiarlo cuando quieras. Cada idioma guarda su propio avance.')+'<div class="bv-list">'+tlList().map((k,i)=>bvOpt(i+1,'<span class="bv-fl">'+tlFlag(k,20)+'</span><span class="bv-tx"><b>'+TLS[k].n+'</b></span>'+(TL()===k?ic('check',20):''),"bvTl('"+k+"')",TL()===k?'on':'')).join('')+'</div>'},
  acct(){return bvH('Entra y sigue donde lo dejaste','Tus palabras, tu avance y tu racha vuelven a este aparato.')+'<div class="bv-ac">'+bvGoogle()+'<div class="og-or"><span>o con tu correo</span></div><label class="bv-lb">Correo<input id="ob-em" class="bv-in" type="email" autocomplete="email"></label><label class="bv-lb">Contraseña<input id="ob-pw" class="bv-in" type="password" autocomplete="current-password"></label>'+bvMsg()+'</div>'+bvFoot(bvCta('Entrar','obEmail()'))},
- why(){return bvH('¿Para qué quieres el '+bvLang()+'?','Con esto elijo qué ponerte primero.')+'<div class="bv-why">'+OB_WHY.map((w,i)=>bvOpt(i+1,'<span class="bv-ic">'+ic(w[1],26)+'</span><b>'+w[2]+'</b>',"obWhy('"+w[0]+"')",(S.onb.why||[])[0]===w[0]?'on':'')).join('')+'</div>'},
- how(){const t=bqBack()&&Object.keys(OBT.R).length;return bvH('¿Por dónde quieres empezar?')+'<div class="bv-how"><button class="bv-big" data-n="1" onclick="bqStart()"><b>'+(t?'Seguir la prueba':'Hacer la prueba de nivel')+'</b><span>'+(t?'Ibas en '+OBT.L[OBT.i]+'. Tus respuestas siguen guardadas.':'5 preguntas por nivel, de '+bvLvs()[0]+' a '+bvLvs().slice(-1)[0]+'. Vas subiendo mientras puedas y paras cuando quieras.')+'</span><span class="bv-kk">'+(TL()==='en'?BQ_K:BQ_K.filter(k=>'gl'.includes(k[0]))).map(k=>'<i>'+ic(k[2],17)+k[1]+'</i>').join('')+'</span></button>'+
-   bvOpt(2,'<span class="bv-tx"><b>Empiezo de cero</b><small>No sé nada o casi nada</small></span>',"bvLvl('A1')",S.onb.self==='A1'?'on':'')+bvOpt(3,'<span class="bv-tx"><b>Ya sé mi nivel</b><small>Lo eliges tú de una lista</small></span>',"obTo('lvl')")+'</div>'+(t?bvFoot('<button class="bv-lk" onclick="bqStart(1)">Empezar la prueba otra vez</button>'):'')},
- lvl(){const o=S.onb,L=bvLvs();return bvH('¿Qué puedes decir ya en '+bvLang()+'?','Elige la que más se parezca a ti. Luego puedes cambiarla.')+'<div class="bv-list">'+BV_LV.map((x,i)=>L.includes(x[0])?bvOpt(i+1,'<span class="bv-lvn">'+x[0]+'</span><span class="bv-tx"><b>'+x[1]+'</b><small lang="'+bvCode()+'">'+esc(bvEx(i))+'</small></span>',"bvLvl('"+x[0]+"')",o.self===x[0]?'on':''):'').join('')+'</div>'},
+ why(){return bvH('¿Para qué quieres el '+bvLang()+'?')+bvGrid(OB_WHY,'obWhy',(S.onb.why||[])[0])},
+ foc(){return bvH('¿Qué quieres mejorar primero?')+bvGrid(OB_FOC,'obFoc',S.onb.foc)},
+ goal(){const g=S.onb.g||0;return bvH('¿Cuánto tiempo al día?','Mejor poco y todos los días. Puedes cambiarlo cuando quieras.')+'<div class="bv-list bv-rd">'+OB_GOAL.map((x,i)=>bvOpt(i+1,'<span class="bv-mn"><b>'+x[0]+'</b> min</span><span class="bv-tx"><span>'+x[1]+'</span></span>'+(g===x[0]?ic('check',20):''),'bvGoal('+x[0]+')',g===x[0]?'on':'')).join('')+'</div>'},
+ know(){const o=S.onb,L=bvLvs(),r=o.placed&&o.tr;return bvH('¿Cuánto '+bvLang()+' sabes?')+'<div class="bv-list bv-rd">'+BV_KN.map((x,i)=>L.includes(x[1])?bvOpt(i+1,'<span class="bv-sg" aria-hidden="true">'+[1,2,3,4,5].map(n=>'<i class="'+(n<=i?'y':'')+'"></i>').join('')+'</span><span class="bv-tx"><b>'+x[2]+'</b></span>',"bvKnow('"+x[0]+"')",o.kn===x[0]&&!r?'on':''):'').join('')+'</div>'},
+ how(){const x=BV_KN.find(y=>y[0]===S.onb.kn),t=bqBack()&&Object.keys(OBT.R).length;return bvH('¿Lo comprobamos?')+'<div class="bv-how"><button class="bv-big" data-n="1" onclick="bqStart()"><b>'+(t?'Seguir la prueba':'Hacer la prueba')+'</b><span>'+(t?'Ibas en '+OBT.L[OBT.i]+'. Tus respuestas siguen guardadas.':'Empieza en '+x[1]+'. Son 5 preguntas por nivel y paras cuando quieras.')+'</span></button>'+
+   bvOpt(2,'<span class="bv-tx"><b>Entrar sin prueba</b><small>Empiezas en '+x[1]+' y lo cambias cuando quieras</small></span>',"bvLvl('"+x[1]+"')")+'</div>'+(t?bvFoot('<button class="bv-lk" onclick="bqStart(1)">Empezar la prueba otra vez</button>'):'')},
  test(){return bqHtml()},
  res(){return bqRes()},
  rev(){return bqRev()},
- goal(){const g=S.onb.g||0;return bvH('¿Cuánto tiempo tienes al día?','Elige algo que también puedas cumplir en un día complicado.')+'<div class="bv-list">'+OB_GOAL.map((x,i)=>bvOpt(i+1,'<span class="bv-mn"><b>'+x[0]+'</b> min</span><span class="bv-tx"><span>'+x[1]+'</span></span>'+(g===x[0]?ic('check',20):''),'bvGoal('+x[0]+')',g===x[0]?'on':'')).join('')+'</div><p class="bv-n">Puedes cambiarlo en Inicio.</p>'},
- rem(){const t=BV.rt||(BV.rt=plS().rem.time||'20:00'),H=[['08:00','Por la mañana'],['13:00','A mediodía'],['20:00','Por la noche']];return bvH('¿A qué hora te aviso?','Un aviso al día para tus '+(S.goal||10)+' minutos. El navegador te pedirá permiso.')+'<div class="bv-list">'+H.map((x,i)=>bvOpt(i+1,'<span class="bv-mn"><b>'+x[0].replace(/^0/,'')+'</b></span><span class="bv-tx"><span>'+x[1]+'</span></span>'+(t===x[0]?ic('check',20):''),"BV.rt='"+x[0]+"';renderOb()",t===x[0]?'on':'')).join('')+'</div><label class="bv-lb row">Otra hora<input id="bv-t" class="bv-in" type="time" value="'+t+'" onchange="if(this.value){BV.rt=this.value;renderOb()}"></label>'+bvMsg()+'<p class="bv-n">Suena mientras Replay Me está abierta. Para que suene siempre, <button class="bv-in-lk" onclick="bvIcs()">añádelo a tu calendario</button>.</p>'+bvFoot(bvCta('Avisarme a las '+t.replace(/^0/,''),'bvRem()')+'<button class="bv-lk" onclick="obNext()">Sin avisos</button>')},
- save(){return bvH('Guarda tu nivel y tu ruta','Ahora mismo están solo en este aparato. Con tu cuenta los tienes también en los demás y no los pierdes.')+'<div class="bv-ac">'+bvGoogle()+bvMsg()+'</div>'+bvFoot('<button class="bv-2" onclick="obNext()">Ahora no</button>')},
- plan(){return bvPlanHtml()}
+ fin(){return bvFin()}
 };
 const bvGoogle=()=>'<div id="gis-ob"></div><button class="gfb bv-gg" onclick="obGoogle()">'+GSVG+'<span>Continuar con Google</span></button>';
 const bvMsg=()=>'<p class="bv-msg" role="alert">'+(OBM||'')+'</p>';
 function bvTl(k){tlSwitch(k,1);S.onb.self='';['placed','tr','pl'].forEach(x=>delete S.onb[x]);OBT=null;S.onb.t=null;obTo('hi')}
+const bvGrid=(L,f,on)=>'<div class="bv-why">'+L.map((w,i)=>bvOpt(i+1,'<span class="bv-ic">'+ic(w[1],26)+'</span><b>'+w[2]+'</b>',f+"('"+w[0]+"')",on===w[0]?'on':'')).join('')+'</div>';
 function bvGoal(n){S.goal=S.onb.g=n;save();obNext()}
 /* si la hora de hoy ya pasó, el primer aviso es mañana */
 function bvRemSet(){const P=plS(),d=new Date(),hm=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');P.rem={on:true,time:BV.rt||'20:00'};if(hm>=P.rem.time)P.nt['d'+dayKey()]=1;save()}
-async function bvRem(){let r='denied';try{r=Notification.permission==='granted'?'granted':await Notification.requestPermission()}catch(e){}if(!bvOn()||OBK!=='rem')return;
-  if(r==='granted'){bvRemSet();toast('Te aviso cada día a las '+plS().rem.time);return obNext()}OBM='Sin ese permiso no puedo avisarte aquí. Puedes añadirlo a tu calendario o seguir sin avisos.';renderOb()}
+async function bvRem(){let r='denied';try{r=Notification.permission==='granted'?'granted':await Notification.requestPermission()}catch(e){}if(!bvOn()||OBK!=='fin')return;
+  if(r==='granted'){bvRemSet();OBM=''}else OBM='Sin ese permiso no puedo avisarte aquí.';renderOb()}
 function bvIcs(){const P=plS(),t=P.rem.time;P.rem.time=BV.rt||t;try{plIcs()}catch(e){}save()}
 function obWhy(k){S.onb.why=[k];delete S.onb.pl;obNext()}
 
-function renderOb(){const el=$('bv');if(!el)return;if(OBK==='test'&&!OBT||['res','rev'].includes(OBK)&&!S.onb.tr)OBK='how';
+function renderOb(){const el=$('bv');if(!el)return;if(OBK==='test'&&!OBT||['res','rev'].includes(OBK)&&!S.onb.tr)OBK='know';if(OBK==='how'&&!S.onb.kn)OBK='know';
   const key=OBK+(OBK==='test'?bqKey():''),same=key===BV.key,ae=document.activeElement,fn=same&&ae&&el.contains(ae)?[...el.querySelectorAll('button,input')].indexOf(ae):-1,sc=same?(el.querySelector('.bv-main')||{}).scrollTop:0;BV.key=key;
   const back=OBK!=='hi',pct=bvPct(),fl=OBK==='hi'?'<button class="bv-tl" onclick="obTo(\'tl\')" aria-label="Idioma que quieres aprender: '+TLS[TL()].n+'. Cambiar">'+tlFlag(TL(),14)+'<span>'+TLS[TL()].n.split(' ')[0]+'</span></button>':'';
-  el.innerHTML='<div class="bv k-'+OBK+(same?' still':'')+'"><div class="bv-top">'+(back?'<button class="bv-bk" onclick="obBack()" aria-label="Volver">'+ic('back',22)+'</button>':fl)+(['hi','acct','tl'].includes(OBK)?'<div class="grow"></div>':OBK==='test'?bqTrack():'<div class="bv-prg" role="progressbar" aria-label="Avance de la bienvenida" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pct+'"><i style="width:'+pct+'%"></i></div>')+(['save','acct','plan'].includes(OBK)?'':'<button class="bv-sk" onclick="obSkip()">'+(BV.re?'Cerrar':'Omitir')+'</button>')+'</div><div class="bv-main">'+BV_S[OBK]()+'</div></div>';
+  el.innerHTML='<div class="bv k-'+OBK+(same?' still':'')+'"><div class="bv-top">'+(back?'<button class="bv-bk" onclick="obBack()" aria-label="Volver">'+ic('back',22)+'</button>':fl)+(['hi','acct','tl'].includes(OBK)?'<div class="grow"></div>':OBK==='test'?bqTrack():'<div class="bv-prg" role="progressbar" aria-label="Avance de la bienvenida" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pct+'"><i style="width:'+pct+'%"></i></div>')+(['acct','fin'].includes(OBK)?'':'<button class="bv-sk" onclick="obSkip()">'+(BV.re?'Cerrar':'Omitir')+'</button>')+'</div><div class="bv-main">'+BV_S[OBK]()+'</div></div>';
   if($('gis-ob'))setTimeout(()=>gisBtn('gis-ob',340),0);
-  if(OBK==='test'&&!same)bqPlay();
+  if(OBK==='test'&&!same)bqPlay();if(OBK==='fin'&&!same&&!BV.fx){BV.fx=1;setTimeout(()=>{try{sfx('win');confetti(70)}catch(e){}},900)}
   if(same){const L=el.querySelectorAll('button,input'),x=el.querySelector('.bv-main');if(x)x.scrollTop=sc||0;const nx=el.querySelector('.bv-fb .og-cta')||L[fn];if(nx&&(fn>=0||el.querySelector('.bv-fb')))try{nx.focus({preventScroll:true})}catch(e){}}
   else{const h=$('bv-h');if(h)try{h.focus({preventScroll:true})}catch(e){}}}
 
@@ -12262,7 +12261,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='omega8';
+const LIBCV='omega9';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -17309,10 +17308,10 @@ const bqMix=q=>{const o=obShuf(q.o.map((x,i)=>i));return Object.assign({},q,{o:o
 function bqPool(l,n){const P=[],A=[];GRAM.filter(t=>t.lv===l).forEach(t=>(t.q||[]).forEach(q=>{if(q[0]==='mc'&&q[2].length>=3&&q[2].length<=4&&/_{2,}/.test(q[1]))P.push({k:'g',q:q[1],o:q[2],a:q[3],w:q[4]||''});else if(q[0]==='lis'&&/escuchaste/i.test(q[2])&&q[3].length>2)A.push({k:'l',t:q[1],q:'¿Qué escuchaste?',o:q[3],a:q[4],w:q[5]||'',z:1})}));
   const g=obShuf(P),a=obShuf(A).slice(0,1);return g.slice(0,n-a.length).concat(a).slice(0,n)}
 function bqQs(l,s){return (TL()==='en'&&BQ_D?BQ_D.levels[l][s]:bqPool(l,5)).map(bqMix)}
-async function bqStart(re){try{sfx('tap')}catch(e){}if(!re&&bqBack()&&Object.keys(OBT.R).length)return obTo('test');
+async function bqStart(re){try{sfx('tap')}catch(e){}if(!re&&bqBack()&&Object.keys(OBT.R).length)return obTo('test');const k0=(BV_KN.find(x=>x[0]===S.onb.kn)||BV_KN[1])[1];
   if(TL()==='en'&&!BQ_D)try{BQ_D=await(await fetch('content/nivel_en.json?1')).json()}catch(e){BQ_D=null}
   if(!bvOn()||OBK!=='how')return;const L=bvLvs().filter(l=>TL()==='en'&&BQ_D||bqPool(l,5).length===5);if(!L.length){toast('No se pudo cargar la prueba. Revisa tu conexión.');return}
-  S.onb.ts=S.onb.ts?0:1;OBT={v:2,tl:TL(),L,i:0,q:0,R:{},Q:{},sk:{},st:S.onb.ts,f:'q',dn:0};bqLoad();bqKeep();obTo('test')}
+  S.onb.ts=S.onb.ts?0:1;const i0=Math.max(0,L.indexOf(k0)),sk={};L.slice(0,i0).forEach(l=>sk[l]='easy');OBT={v:2,tl:TL(),L,i:i0,q:0,R:{},Q:{},sk,st:S.onb.ts,f:'q',dn:0};bqLoad();bqKeep();obTo('test')}
 const bqLoad=()=>{const l=OBT.L[OBT.i];if(!OBT.Q[l])OBT.Q[l]=bqQs(l,OBT.st)};
 /* si se recarga a mitad, sigue en la misma pregunta */
 function bqKeep(){if(!BV.re&&OBT)S.onb.t=JSON.parse(JSON.stringify(OBT))}
@@ -17323,8 +17322,8 @@ const bqN=(T,l)=>(T.R[l]||[]).filter(x=>x.ok).length,bqSc=(T,l)=>T.R[l]&&T.R[l].
 function bqTrack(){const T=OBT;return '<div class="bq-tr" role="img" aria-label="Nivel '+T.L[T.i]+', pregunta '+(T.q+1)+' de 5">'+T.L.map((l,i)=>{const n=(T.R[l]||[]).length,e=T.sk[l]==='easy';return '<span class="'+(i===T.i?'me':n||e?'y':'')+(e?' sk':'')+'"><i><b style="width:'+(e?100:n*20)+'%"></b></i>'+l+'</span>'}).join('')+'</div>'}
 const bqBlank=s=>esc(s).replace(/_{2,}/,'<span class="bv-gap">&nbsp;</span>').replace(/_{2,}/g,'…');
 function bqHtml(){const T=OBT,l=T.L[T.i],nx=T.L[T.i+1];
-  if(T.f==='ok'){const n=bqN(T,l);return '<div class="bq-mid"><div class="bq-big">'+n+'<small>/5</small></div>'+bvH(n===5?l+' completo.':l+' superado.',n===5?'No fallaste ninguna. Ahora viene '+nx+'.':'Sigue '+nx+'. Es normal que cueste más.')+bqDots(T.R[l])+'</div>'+bvFoot(bvCta('Seguir con '+nx,'bqUp()')+'<button class="bv-lk" onclick="bqEnd()">Terminar aquí y ver mi nivel</button>')}
-  if(T.f==='dn')return '<div class="bq-mid"><div class="bq-big">'+l+'</div>'+bvH('Probemos '+l+' antes de decidir','Lo habías saltado por fácil. Con estas 5 preguntas sabremos en qué nivel ponerte.')+'</div>'+bvFoot(bvCta('Hacer '+l,"OBT.f='q';bqGo()")+'<button class="bv-lk" onclick="bqEnd()">Terminar aquí y ver mi nivel</button>');
+  if(T.f==='ok'){const n=bqN(T,l);return '<button class="bq-mid" onclick="bqUp()" aria-label="Seguir con '+nx+'"><span class="bq-big">'+n+'<small>/5</small></span><span class="bv-h" id="bv-h" tabindex="-1">'+l+(n===5?' completo':' superado')+'</span>'+bqDots(T.R[l])+'<span class="bv-s">Ahora, '+nx+'</span></button>'}
+  if(T.f==='dn')return '<div class="bq-mid"><div class="bq-big">'+l+'</div>'+bvH('Probemos con '+l,'Con estas 5 preguntas sabremos en qué nivel ponerte.')+'</div>'+bvFoot(bvCta('Hacer '+l,"OBT.f='q';bqGo()")+'<button class="bv-lk" onclick="bqEnd()">Terminar aquí y ver mi nivel</button>');
   const q=T.Q[l][T.q],K=BQ_K.find(k=>k[0]===q.k),en=q.q[0]!=='¿',es=!en&&!q.z&&'lr'.includes(q.k);
   let h='<p class="bq-k">'+ic(K[2],18)+'<b>'+K[1]+'</b><span>'+(T.q+1)+' de 5</span></p>';
   if('vg'.includes(q.k))h+=bvH(BQ_H[q.k])+'<p class="bv-ph" lang="'+bvCode()+'">'+bqBlank(q.q)+'</p>';
@@ -17334,15 +17333,16 @@ function bqHtml(){const T=OBT,l=T.L[T.i],nx=T.L[T.i+1];
     else h+='<div class="bq-sy"><button class="bv-play sm" onclick="bqPlay(1)" aria-label="Escuchar">'+ic('play',24)+'</button><p lang="'+bvCode()+'">'+esc(q.t)+'</p></div>'+qh}
   h+='<div class="bv-list">'+q.o.map((o,i)=>bvOpt(i+1,'<span class="bv-tx"><b'+(es?'':' lang="'+bvCode()+'"')+'>'+esc(o)+'</b></span>','bqPick('+i+')')).join('')+'</div>';
   if(T.sh)return h+'<div class="bv-foot bq-sh" role="group" aria-label="Saltar '+l+'"><p><b>¿Por qué quieres saltar '+l+'?</b></p>'+(nx&&!T.dn?'<button class="bv-2" onclick="bqSkip(\'easy\')">Es muy fácil: pasar a '+nx+'</button>':'')+'<button class="bv-2" onclick="bqSkip(\'none\')">No entiendo nada: ver mi nivel</button><button class="bv-lk" onclick="OBT.sh=0;renderOb()">Seguir contestando</button></div>';
-  return h+(T.i||T.q?'':'<p class="bv-n">Si no sabes una, no adivines: toca «No la sé» y el resultado será más justo.</p>')+'<div class="bv-foot bq-ft"><button class="bv-2" onclick="bqPick(-1)">No la sé</button><button class="bv-2" onclick="OBT.sh=1;renderOb()">Saltar '+l+'</button></div>'}
+  return h+(Object.keys(T.R).length||T.q?'':'<p class="bv-n">Si no sabes una, no adivines: toca «No la sé» y el resultado será más justo.</p>')+'<div class="bv-foot bq-ft"><button class="bv-2" onclick="bqPick(-1)">No la sé</button><button class="bv-2" onclick="OBT.sh=1;renderOb()">Saltar '+l+'</button></div>'}
 const bqDots=R=>'<p class="bq-ds" role="img" aria-label="'+R.filter(x=>x.ok).length+' de 5 bien">'+[0,1,2,3,4].map(i=>'<i class="'+(R[i]?R[i].ok?'y':'n':'')+'"></i>').join('')+'</p>';
-function bqPlay(x){const T=OBT,q=T&&T.f==='q'&&T.Q[T.L[T.i]][T.q];if(!q||!'lc'.includes(q.k)||!x&&q.k==='c')return;clearTimeout(BV.tm);if(x)return say(q.t);BV.tm=setTimeout(()=>{if(bvOn()&&OBK==='test')try{say(q.t)}catch(e){}},420)}
+/* entre un nivel y otro no hay que tocar nada */
+function bqPlay(x){const T=OBT;if(!x&&T&&T.f==='ok'){clearTimeout(BV.tm);BV.tm=setTimeout(()=>{if(bvOn()&&OBK==='test'&&OBT===T&&T.f==='ok')bqUp()},1700);return}const q=T&&T.f==='q'&&T.Q[T.L[T.i]][T.q];if(!q||!'lc'.includes(q.k)||!x&&q.k==='c')return;clearTimeout(BV.tm);if(x)return say(q.t);BV.tm=setTimeout(()=>{if(bvOn()&&OBK==='test')try{say(q.t)}catch(e){}},420)}
 /* no se dice si acertó: al terminar puede ver todas sus respuestas */
 function bqPick(i){const T=OBT;if(BV.lk||!T||T.f!=='q')return;BV.lk=1;const l=T.L[T.i],q=T.Q[l][T.q],R=T.R[l]=(T.R[l]||[]).slice(0,T.q);R.push({p:i,ok:i===q.a?1:0});const b=document.querySelectorAll('#bv .bv-list .bv-opt')[i];if(b)b.classList.add('on');try{sfx('tap')}catch(e){}
   setTimeout(()=>{BV.lk=0;if(OBT!==T||OBK!=='test')return;bvStop();T.sh=0;if(T.q<4){T.q++;return bqGo()}bqLevel()},i<0?120:260)}
 function bqGo(){bqLoad();bqKeep();renderOb();bvKeep()}
 function bqLevel(){const T=OBT,l=T.L[T.i],nx=T.L[T.i+1];delete T.sk[l];if(bqN(T,l)<3)return bqDown();if(!nx||bqSc(T,nx)!=null)return bqEnd();T.f='ok';try{sfx('ok')}catch(e){}bqGo()}
-function bqUp(){OBT.i++;OBT.q=0;OBT.f='q';bqGo()}
+function bqUp(){clearTimeout(BV.tm);OBT.i++;OBT.q=0;OBT.f='q';bqGo()}
 /* si el nivel anterior se saltó por fácil, se comprueba antes de dar el resultado */
 function bqDown(){const T=OBT,p=T.L[T.i-1];if(!p||T.sk[p]!=='easy')return bqEnd();delete T.sk[p];delete T.R[p];T.i--;T.q=0;T.dn=1;T.f='dn';bqGo()}
 function bqSkip(w){const T=OBT,l=T.L[T.i];T.sh=0;bvStop();T.sk[l]=w;if(w==='none')return bqDown();delete T.R[l];bqUp()}
@@ -17361,23 +17361,28 @@ function bqWhy(r){const n=l=>r.s[l],i=r.L.indexOf(r.lv),nx=r.L[i+1];if(!r.p)retu
   if(r.p!==r.lv)return 'Dominas '+r.p+' ('+n(r.p)+' de 5) y en '+r.lv+' ya acertaste '+n(r.lv)+'. Ahí es donde más vas a avanzar.';
   return 'Acertaste '+n(r.lv)+' de 5 en '+r.lv+'. '+(!nx?'Es el nivel más alto.':n(nx)!=null?nx+' todavía queda un poco lejos: será lo siguiente.':'Paraste ahí. Si crees que sabes más, repite la prueba cuando quieras.')}
 function bqRes(){const r=S.onb.tr,b=bqBest(r),i=r.L.indexOf(r.lv),no=r.L.filter((l,j)=>j>i&&r.s[l]==null);
-  return bvH('Tu nivel es '+r.lv,bqWhy(r))+'<ol class="bq-rs">'+r.L.map((l,j)=>{const n=r.s[l];if(n==null&&j>i)return '';return '<li class="'+(j===i?'me':'y')+'" style="--n:'+j+'"><b>'+l+'</b>'+(n!=null?bqDots(Array.from({length:5},(_,x)=>({ok:x<n})))+'<span>'+n+' de 5</span>':'<em>'+(r.sk.includes(l)?'Lo saltaste por fácil':'Sin probar')+'</em>')+'</li>'}).join('')+(no.length?'<li class="no">'+no.map(l=>'<b>'+l+'</b>').join('')+'<em>Lo que viene</em></li>':'')+'</ol>'+
+  return bvH('Tu nivel es '+r.lv,bqWhy(r))+'<ol class="bq-rs">'+r.L.map((l,j)=>{const n=r.s[l];if(n==null&&j>i)return '';return '<li class="'+(j===i?'me':'y')+'" style="--n:'+j+'"><b>'+l+'</b>'+(n!=null?bqDots(Array.from({length:5},(_,x)=>({ok:x<n})))+'<span>'+n+' de 5</span>':'<em>'+'Lo diste por sabido'+'</em>')+'</li>'}).join('')+(no.length?'<li class="no">'+no.map(l=>'<b>'+l+'</b>').join('')+'<em>Lo que viene</em></li>':'')+'</ol>'+
    (b?'<div class="bq-bd"><p><small>Lo que mejor te sale</small><b>'+ic(BQ_K.find(k=>k[0]===b.up)[2],20)+bqNm(b.up)+'</b></p><p><small>Lo que toca reforzar</small><b>'+ic(BQ_K.find(k=>k[0]===b.dn)[2],20)+bqNm(b.dn)+'</b></p></div>':'')+
-   bvFoot(bvCta('Continuar','obNext()')+'<div class="bv-dos">'+(r.rev&&r.rev.length?'<button class="bv-lk" onclick="obTo(\'rev\')">Ver mis respuestas</button>':'')+'<button class="bv-lk" onclick="obTo(\'lvl\')">Elegir otro nivel</button></div>')}
+   bvFoot(bvCta('Continuar','obNext()')+'<div class="bv-dos">'+(r.rev&&r.rev.length?'<button class="bv-lk" onclick="obTo(\'rev\')">Ver mis respuestas</button>':'')+'<button class="bv-lk" onclick="obTo(\'know\')">No es mi nivel</button></div>')}
 function bqRev(){const r=S.onb.tr;let l0='';return bvH('Tus respuestas')+'<div class="bq-rv">'+(r.rev||[]).map(x=>{const h=x.l!==l0?'<h2>'+x.l+'<small>'+r.s[x.l]+' de 5</small></h2>':'';l0=x.l;const f='vg'.includes(x.k)?x.q.replace(/_{2,}/,'\u0001'):'';
    return h+'<div class="'+(x.ok?'y':'n')+'">'+ic(x.ok?'check':'x',20)+'<div>'+(f?'<p lang="'+bvCode()+'">'+esc(f).replace('\u0001','<b>'+esc(x.a)+'</b>')+'</p>':'<p lang="'+bvCode()+'">'+esc(x.t)+'</p><p><span>'+esc(x.q)+'</span> <b>'+esc(x.a)+'</b></p>')+(x.ok?'':'<p class="me">'+(x.p?'Elegiste: '+esc(x.p):'No la sabías')+'</p>')+(x.w?'<small>'+esc(x.w)+'</small>':'')+'</div></div>'}).join('')+'</div>'+bvFoot(bvCta('Volver a mi resultado','obTo(\'res\')'))}
 
 /* ---- por dónde empezar: tres cosas concretas según el nivel, lo que falló y para qué quiere el idioma ---- */
 const BP_M={cero:['learn','cero'],lv:['learn','lv'],pv:['vocab','pv'],games:['vocab','games'],frs:['speak','frs'],esq:['speak','esq'],lsp:['study','path'],oid:['study','oid'],yt:['study','search'],his:['reading','his'],rdp:['reading','path'],men:['writing','men'],wrp:['writing','path']},
- BP_S={v:'En la prueba, el vocabulario fue lo que más te costó.',g:'En la prueba, la gramática fue lo que más te costó.',l:'En la prueba, entender lo que oyes fue lo que más te costó.',r:'En la prueba, leer fue lo que más te costó.',c:'En la prueba, responder a otra persona fue lo que más te costó.'};
+ BP_S={v:'El vocabulario te costó en la prueba.',g:'La gramática te costó en la prueba.',l:'Escuchar te costó en la prueba.',r:'La lectura te costó en la prueba.',c:'Conversar te costó en la prueba.'};
 function bpInfo(k){const [m,x]=BP_M[k];if(k==='cero')return {t:'Desde cero',s:'Lecciones cortas con dibujos y voz',e:'🎯',sk:'grammar'};const g=Object.keys(MNU).find(g=>MNU[g][m]),I=MNU[g][m].find(y=>y[0]===x);return {t:k==='lv'?'Clases de '+S.level:I[2],s:I[3],e:I[1],sk:mnSk(m,x)}}
 function bvPlan(){const en=TL()==='en',lo=['A1','A2'].includes(S.level),r=S.onb.placed&&S.onb.tr,b=r&&bqBest(r),w=(S.onb.why||[])[0],O=[],add=(k,y)=>{if(k&&O.length<3&&!O.some(o=>o[0]===k)&&(en||['lv','esq','lsp','rdp','yt','wrp'].includes(k)))O.push([k,y])};
-  if(en&&S.level==='A1'&&(!r||(r.s.A1||0)<4))add('cero','Es el primer paso: escuchas, repites y te pones a prueba.');
+  if(en&&S.level==='A1'&&(!r||(r.s.A1||0)<4))add('cero','El primer paso, con dibujos y voz.');
+  const F={c:[lo?'frs':'esq','Quieres mejorar al hablar.'],l:[lo?'lsp':'oid','Quieres entender mejor lo que oyes.'],r:[lo?'his':'rdp','Quieres leer mejor.'],w:[lo?'men':'wrp','Quieres escribir mejor.'],v:[lo?'games':'pv','Quieres más vocabulario.'],g:['lv','Quieres mejorar tu gramática.']}[S.onb.foc];if(F)add(en?F[0]:{c:'esq',l:'lsp',r:'rdp',w:'wrp',g:'lv'}[S.onb.foc],F[1]);
   if(b)add({v:lo?'games':'pv',g:'lv',l:lo?'lsp':'oid',r:lo?'his':'rdp',c:lo?'frs':'esq'}[b.dn],BP_S[b.dn]);
-  const W={media:['yt','Videos reales con subtítulos y traducción, para llegar a ver tus series.'],work:S.level==='A1'?['frs','Frases cortas para decir en voz alta desde el primer día.']:['men','Correos y mensajes como los que se escriben en un trabajo.'],study:['rdp','Textos con preguntas, como en un examen.'],travel:['frs','Frases que vas a decir de verdad en un viaje.'],people:[lo?'frs':'esq','Para soltarte a hablar con otra persona.'],fun:['his','Historias por capítulos, sin exámenes.']}[w];if(W)add(W[0],W[1]);
-  add('lv','La base de tu nivel, explicada y con práctica.');add('frs','Hablas en voz alta y ves qué se te entendió.');add('his','Lees a tu nivel sin darte cuenta de que estudias.');add('lsp','Audios de tu nivel con preguntas.');add('rdp','Textos de tu nivel con preguntas.');add('esq','Hablas de un tema paso a paso.');return O}
+  const W={media:['yt','Videos reales con subtítulos.'],work:S.level==='A1'?['frs','Frases cortas desde el primer día.']:['men','Correos y mensajes de trabajo.'],study:['rdp','Textos con preguntas de examen.'],travel:['frs','Frases que usarás en un viaje.'],people:[lo?'frs':'esq','Para soltarte a conversar.'],fun:['his','Por capítulos y sin exámenes.']}[w];if(W)add(W[0],W[1]);
+  add('lv','La base de tu nivel.');add('frs','Hablas y ves qué se te entendió.');add('his','Lectura fácil de tu nivel.');add('lsp','Audios de tu nivel.');add('rdp','Textos de tu nivel.');add('esq','Hablas de un tema, paso a paso.');return O}
 const bpRow=(o,i,on)=>{const I=bpInfo(o[0]);return '<li data-sk="'+I.sk+'"><button data-n="'+(i+1)+'" onclick="'+on+'('+i+')"><span class="bp-i">'+I.e+'</span><span class="bp-t"><b>'+esc(I.t)+'</b><small>'+esc(o[1])+'</small></span>'+(o[2]?ic('check',22):'<svg class="ic bp-a" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>')+'</button></li>'};
-function bvPlanHtml(){if(!S.onb.pl)S.onb.pl=bvPlan();const P=S.onb.pl;return bvH('Empieza por aquí','Tres cosas elegidas para tu nivel, '+S.level+'. Las tendrás también en Inicio.')+'<ol class="bp">'+P.map((o,i)=>bpRow(o,i,'bpGo')).join('')+'</ol>'+bvFoot(bvCta('Empezar con «'+esc(bpInfo(P[0][0]).t)+'»','bpGo(0)')+'<button class="bv-lk" onclick="obEnd()">Ir a Inicio</button>')}
+/* el final: tu nivel en el camino, la ruta (solo se mira; se abre desde Inicio), aviso y cuenta si los quiere, y una sola puerta: Inicio */
+function bvFin(){if(!S.onb.pl)S.onb.pl=bvPlan();const P=S.onb.pl,R=plS().rem,g=S.onb.g||S.goal||10;return bvRoad(Math.max(0,LEVELS.indexOf(S.level)))+bvH('Todo listo','Empiezas en '+S.level+', con '+g+' minutos al día. Esto te espera en Inicio:')+
+  '<ol class="bv-ft">'+P.map(o=>'<li><span class="bp-i">'+bpInfo(o[0]).e+'</span><span class="bp-t"><b>'+esc(bpInfo(o[0]).t)+'</b><small>'+esc(o[1])+'</small></span></li>').join('')+'</ol>'+
+  ('Notification' in window?'<div class="bv-rm">'+(R.on?'<p>'+ic('check',20)+'<span>Te aviso cada día a las '+R.time+'. Suena con la app abierta; para que suene siempre, <button class="bv-in-lk" onclick="bvIcs()">añádelo a tu calendario</button>.</span></p>':'<p><b>¿Te lo recuerdo cada día?</b></p><div role="group" aria-label="Hora del aviso">'+[['08:00','Mañana'],['13:00','Mediodía'],['20:00','Noche']].map(x=>'<button onclick="BV.rt=\''+x[0]+'\';bvRem()">'+x[1]+'<small>'+x[0].replace(/^0/,'')+'</small></button>').join('')+'</div>')+bvMsg()+'</div>':bvMsg())+
+  bvFoot(bvCta('Entrar a la app','obEnd()')+(bvCanSave()?'<button class="bv-lk" onclick="obGoogle()">Guardar mi avance con Google</button>':''))}
 function bpGo(i){const P=S.onb.pl,o=P&&P[i];if(!o)return;o[2]=1;if(bvOn())obEnd();save();const m=BP_M[o[0]];mnGo(m[0],m[1])}
 /* en Inicio, hasta abrir las tres u ocultarlo */
 function bpHome(){const e=$('home'),old=$('bp-home');if(old)old.remove();const P=S.onb&&S.onb.pl;if(!e||!P||S.onb.plx||P.every(o=>o[2]))return;const at=e.querySelector('.ms-now');if(!at)return;

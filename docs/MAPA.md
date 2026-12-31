@@ -69,11 +69,11 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/fin.html` · 3 líneas, 1 KB
 
 ## bienvenida
-- `src/bienvenida/estilos.css` · 92 líneas, 18 KB
+- `src/bienvenida/estilos.css` · 96 líneas, 19 KB
 - `src/bienvenida/cel.css` · 3 líneas, 1 KB
 - `src/bienvenida/pc.css` · 3 líneas, 1 KB
-- `src/bienvenida/bienvenida.js` · 135 líneas, 20 KB · 39. PRESENTACIÓN INICIAL (v28)
-- `src/bienvenida/prueba.js` · 87 líneas, 15 KB
+- `src/bienvenida/bienvenida.js` · 130 líneas, 18 KB · 39. PRESENTACIÓN INICIAL (v28)
+- `src/bienvenida/prueba.js` · 93 líneas, 16 KB
 
 ## contenido
 - `src/contenido/clases-1.js` · 2025 líneas, 355 KB · 41b. CURSO COMPLETO A1→C2 (clases nuevas)
