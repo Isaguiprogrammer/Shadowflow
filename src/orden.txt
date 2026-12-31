@@ -15,6 +15,7 @@ aprender/desde-cero.css
 base/diseno.css
 base/diseno-2.css
 seguimiento/estilos.css
+seguimiento/ruta.css
 inicio/estilos.css
 bienvenida/estilos.css
 perfil/estilos-nivel.css
@@ -37,6 +38,7 @@ bienvenida/cel.css
 bienvenida/pc.css
 speaking/mivoz.css
 speaking/dilo.css
+speaking/shadow.css
 aprender/cel.css
 aprender/pc.css
 vocabulario/cel.css
@@ -90,6 +92,7 @@ vocabulario/mis-clases.js
 gramatica/use-of-english.js
 speaking/speaking.js
 speaking/frases.js
+speaking/oido.js
 speaking/dilo.js
 video/practica.js
 video/buscar-y-guardados.js
@@ -156,5 +159,7 @@ practica/oido.js
 practica/escribir.js
 practica/imagenes.js
 practica/cuatro.js
+speaking/shadow.js
 bienvenida/prueba.js
+seguimiento/ruta.js
 base/fin.html

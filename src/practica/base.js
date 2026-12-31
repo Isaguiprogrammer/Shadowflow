@@ -1,7 +1,7 @@
 /* ===================== PRÁCTICAS DE LAS CUATRO HABILIDADES: sitio común (#ej), guardado, audio y motor de preguntas ===================== */
 /* Cada pantalla se registra con ejDef(clave,{sk,t,ic,draw}). Se abre con ejOpen(clave,datos). Datos del alumno en S.hx:
    his{historia:{capítulo:ts}}, w{palabra:{n,ok,ts}}, v[{d,w,id}] velocidad, q{actividad:{b,l,n,ts}}, dia{fecha:{q,t,fx,ts}}, c4{capítulo:{1..4:nota,ts}}, lv, ac */
-const EJ={D:{},k:'',x:null,q:null,s:null,au:null,F:{}},EJ_G={reading:'input',listening:'input',writing:'output',speaking:'output'};
+const EJ={D:{},k:'',x:null,q:null,s:null,au:null,F:{}},EJ_G={reading:'input',listening:'input',writing:'output',speaking:'output',vocab:'english'};
 const ejDef=(k,o)=>{EJ.D[k]=o};
 const hxS=()=>{const g=S.hx&&typeof S.hx==='object'&&!Array.isArray(S.hx)?S.hx:(S.hx={});['his','w','q','dia','c4'].forEach(k=>{if(!g[k]||typeof g[k]!=='object')g[k]={}});if(!Array.isArray(g.v))g.v=[];return g};
 SF_MERGE.push((m,cl,lo)=>{const a=(cl||{}).hx,b=(lo||{}).hx;if(!a&&!b)return;const A=a||{},B=b||{},o=Object.assign({},A,B),nw=(x,y)=>{const r=Object.assign({},x);Object.keys(y||{}).forEach(k=>{if(!r[k]||(y[k].ts||0)>=(r[k].ts||0))r[k]=y[k]});return r};
@@ -51,7 +51,7 @@ const ejWc=t=>(String(t).match(/[A-Za-z][A-Za-z'’-]*/g)||[]).length;
 const ejCh=(L,t)=>'<div class="vx-ch">'+L.map(w=>'<span data-w="'+esc(w)+'" lang="en"'+(ejHas(t||'',w)?' class="ok"':'')+'>'+esc(w)+'</span>').join('')+'</div>';
 const ejChUp=t=>document.querySelectorAll('#ej .vx-ch span').forEach(c=>c.classList.toggle('ok',ejHas(t,c.dataset.w)));
 /* ---- menú: qué toca hoy en cada habilidad ---- */
-const MZ={reading:{A:['path','tru'],P:['gap','mat','voc'],G:['his','main'],M:['rlc','vel']},study:{A:['path','oid'],P:['not','qui','dic'],G:['search','ace','listening'],M:['llc']},writing:{A:['pat','wvo'],P:['tar','ref','esq','men'],G:['dia','free'],M:['wex']},speak:{A:['frs','esq'],P:['rst','img'],G:['lib'],M:['ret','exa']}},MZ_N={A:'Aprender',P:'Practicar',G:'Por gusto',M:'Medirme'},MZ_F={reading:['saved','prog'],study:['saved','vhist','prog'],writing:['saved','prog'],speak:['saved','prog']};
+const MZ={reading:{A:['path','tru'],P:['gap','mat','voc'],G:['his','main'],M:['rlc','vel']},study:{A:['path','oid'],P:['not','qui','dic'],G:['search','ace','listening'],M:['llc']},writing:{A:['pat','wvo'],P:['tar','ref','esq','men'],G:['dia','free'],M:['wex']},speak:{A:['sha','frs','esq'],P:['rst','img'],G:['lib'],M:['ret','exa']}},MZ_N={A:'Aprender',P:'Practicar',G:'Por gusto',M:'Medirme'},MZ_F={reading:['saved','prog'],study:['saved','vhist','prog'],writing:['saved','prog'],speak:['saved','prog']};
 const mzToday=k=>{const q=ejQ(k);return !!q&&dayKey(q.ts)===dayKey()};
 const MZ_H={
  reading(){const c=hiCur();return c?{t:c.n?'Sigue tu historia':'Empieza una historia',s:'«'+c.h.title+'» · capítulo '+(c.n+1)+' de '+c.h.c.length,go:()=>ejOpen('his',{id:c.h.id,n:c.n})}:{t:'Lee un capítulo corto',s:'Historias por gusto, sin examen',go:()=>ejOpen('his')}},

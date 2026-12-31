@@ -92,8 +92,8 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 ## gramatica
 - `src/gramatica/cel.css` · 3 líneas, 1 KB
 - `src/gramatica/pc.css` · 3 líneas, 1 KB
-- `src/gramatica/use-of-english.js` · 96 líneas, 20 KB · USE OF ENGLISH A1–C1: áreas, exámenes completos, prueba por nivel y repaso de errores
-- `src/gramatica/test-de-nivel.js` · 110 líneas, 24 KB · TEST DE NIVEL (solo inglés)
+- `src/gramatica/use-of-english.js` · 96 líneas, 21 KB · USE OF ENGLISH A1–C1: áreas, exámenes completos, prueba por nivel y repaso de errores
+- `src/gramatica/test-de-nivel.js` · 111 líneas, 24 KB · TEST DE NIVEL (solo inglés)
 - `src/gramatica/limpieza.js` · 34 líneas, 7 KB · módulo:limpieza
 
 ## inicio
@@ -115,7 +115,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/listening/audio-ia.js` · 598 líneas, 84 KB · 25. LISTENING: AUDIO GENERADO CON IA (speechSynthesis o Gemini TTS)
 - `src/listening/audios-locales.js` · 116 líneas, 24 KB · v33: Echo (mascota), reproductor propio y Audios locales
 - `src/listening/ruta-vieja.js` · 115 líneas, 16 KB · RUTA DE LISTENING
-- `src/listening/listening-en.js` · 241 líneas, 49 KB · módulo:listening
+- `src/listening/listening-en.js` · 241 líneas, 50 KB · módulo:listening
 
 ## perfil
 - `src/perfil/estilos-nivel.css` · 17 líneas, 5 KB
@@ -148,18 +148,23 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 
 ## seguimiento
 - `src/seguimiento/estilos.css` · 10 líneas, 2 KB
+- `src/seguimiento/ruta.css` · 15 líneas, 5 KB
 - `src/seguimiento/seguimiento.js` · 139 líneas, 23 KB · módulo:seguimiento
+- `src/seguimiento/ruta.js` · 76 líneas, 20 KB
 
 ## speaking
 - `src/speaking/mivoz.css` · 10 líneas, 1 KB
-- `src/speaking/dilo.css` · 42 líneas, 8 KB
+- `src/speaking/dilo.css` · 44 líneas, 9 KB
+- `src/speaking/shadow.css` · 13 líneas, 5 KB
 - `src/speaking/estilos.css` · 1 líneas, 1 KB
 - `src/speaking/cel.css` · 3 líneas, 1 KB
 - `src/speaking/pc.css` · 3 líneas, 1 KB
-- `src/speaking/speaking.js` · 858 líneas, 214 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
+- `src/speaking/speaking.js` · 858 líneas, 215 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
 - `src/speaking/frases.js` · 12 líneas, 4 KB · SPEAKING · DILO TÚ: las 36 frases base (la pantalla está en dilo.js)
-- `src/speaking/dilo.js` · 128 líneas, 29 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
+- `src/speaking/oido.js` · 48 líneas, 9 KB · DETECTOR DE VOZ PROPIO ===================== Comprueba en el aparato si se dijo lo que toc
+- `src/speaking/dilo.js` · 133 líneas, 29 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
 - `src/speaking/mivoz.js` · 40 líneas, 6 KB · MI VOZ (antes y hoy) y RETO A UN AMIGO
+- `src/speaking/shadow.js` · 80 líneas, 20 KB
 
 ## video
 - `src/video/estilos.css` · 21 líneas, 3 KB

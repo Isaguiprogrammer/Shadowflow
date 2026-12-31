@@ -14,14 +14,14 @@ App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin frame
 | Listening, audios | `src/listening` |
 | Reading, libros | `src/reading` |
 | Historias, oído fino, notas, dictado, acentos, diario, mensajes, describir imágenes, cuatro pasos; menús de las 4 habilidades | `src/practica` |
-| Speaking, voz, Dilo tú, Mi ciclo, Reto, Examen | `src/speaking` |
+| Speaking, voz, Dilo tú, Shadowing (`shadow.js`), detector propio (`oido.js`), Mi ciclo, Reto, Examen | `src/speaking` |
 | Writing, conversaciones escritas | `src/writing` |
 | Práctica por temas, Test de nivel | `src/gramatica` |
 | Mis errores | `src/errores` |
 | Guardar, Guardados, Mi progreso | `src/avance` |
 | Clases | `src/aprender` |
 | Palabras, frases, Phrasal verbs, Juegos, Mis clases | `src/vocabulario` |
-| Perfil, nivel, estadísticas, plan | `src/perfil`, `src/seguimiento` |
+| Perfil, nivel, estadísticas, plan; Mi Ruta y registro (`src/seguimiento/ruta.js`) | `src/perfil`, `src/seguimiento` |
 | Ajustes | `src/ajustes` |
 | Menús, «Volver», cuenta, IA, colores | `src/base` |
 
@@ -52,6 +52,11 @@ App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin frame
 - «Tus ideas» se califica en el aparato (`rmGrade1`). Lecturas y audios nuevos salen de `reading_extra/` y `listening_extra/`; los juegos, de `content/ejemplos_en.json`.
 - Phrasal verbs (`src/vocabulario/phrasal.js`): el banco se edita en `tools/content_src/phrasal.txt` → `phrasal_build.py` → `aula_extra.py` y sube `AUV`. Toda palabra tocada pasa por `openWord`; lo que busca o añade el alumno queda en `S.pvx`. «Aprender» (lecciones de 5 y repasos, `phrasal-metodo.js`, datos en `S.pvl`) usa los trucos y segundos ejemplos de `phrasal_trucos.txt`. Prueba: `node tools/pruebas/phrasal.js` y `phrasal-metodo.js`.
 - Dilo tú (`src/speaking/dilo.js`, menú Hablar): palabras, frases y sonidos parecidos en `tools/content_src/dilo.txt` → `dilo_build.py` → `aula_extra.py` y sube `AUV`. `dtCmp` compara lo oído con lo pedido (igual, suena igual, se parece, otra) con `content/sonidos_en.json`. Datos en `S.dt`. Prueba: `node tools/pruebas/dilo.js`.
+- Detector de voz propio (`voz/`: modelo de NVIDIA con licencia CC BY 4.0, 58 MB, se descarga una vez y corre en el aparato): `nucleo.js` compara el audio con la frase esperada, `obrero.js` es el worker y `src/speaking/oido.js` lo conecta. Donde se espera una frase se usa `vzSR(frase)`: devuelve el detector si está descargado o el del navegador. Prueba con micrófono simulado: `node tools/pruebas/voz-propia.js`.
+- Shadowing (`src/speaking/shadow.js`): 6 podcasts por nivel en `tools/content_src/shadowing.txt` → `shadowing_build.py` (Kokoro; mide el tiempo de cada palabra y avisa si el audio no dice el texto). Datos en `S.sh`.
+- Mi Ruta (`src/seguimiento/ruta.js`, en Perfil): pisos por habilidad, lo siguiente, «antes no podía, ahora sí» (`rtHit(habilidad, clave, texto, %)`), registro y pruebas cortas `dxv`/`dxs`. Datos en `S.rt`; clases CSS `mru`. El Test de nivel empieza un piso por debajo. Prueba de Shadowing y Mi Ruta: `node tools/pruebas/ruta.js`.
+- `node tools/pruebas/audios-dicen.js [listening|reading|historias]` escucha todos los audios grabados y avisa si alguno no dice su texto (tarda; no va en `completas.sh`).
+- Equilibrio: cada nivel A1–C2 lleva la misma cantidad en listening, lectura, Shadowing, historias, Dilo tú y mensajes. Si añades en uno, añade en los demás. Gramática C2: `tools/use_src/C2.txt`.
 - Prácticas de las cuatro habilidades (`src/practica`, sección `#ej`): cada una se registra con `ejDef` y se abre con `ejOpen`. Datos en `S.hx`. El menú (`mnDraw`) tiene lo de hoy (`MZ_H`) y cuatro bloques (`MZ`: Aprender, Practicar, Por gusto, Medirme); para añadir una opción: una línea en `MNU` y su clave en `MZ`.
   Contenido: `historias.txt` → `historias_build.py --voz`; `readx_mas.json` ya unido a `readx_en.json` (añadir siempre al final); `oido_en.json` → `oido_audio.py` (Kokoro); `escenas.js` → `escenas_en.json`; `trucos_en`, `diario_en` y `mensajes_en` se editan directo. Voz de Reino Unido de Dilo tú: `dilo_uk.py`. Prueba: `node tools/pruebas/habilidades.js [parte]`.
 - Bienvenida (`src/bienvenida`): `bienvenida.js` son las pantallas (hi → why → foc → goal → know → how → test → res → fin; `fin` cierra siempre en Inicio, sin mandar a una lección) y `prueba.js` la prueba de nivel (5 por nivel, corrección con el porqué de cada opción, saltar, `S.onb.t`/`tr`) y el plan «Empieza por aquí» (`S.onb.pl`, también en Inicio). Preguntas: `tools/content_src/nivel_build.py` → `content/nivel_en.json` → `aula_extra.py` y sube `AUV`. Prueba: `node tools/pruebas/bienvenida.js`.

@@ -132,3 +132,29 @@ k|The government decided to act, and people welcomed it.|The government's ___ ac
 g|This may ___ be the best solution.|well|may well = es muy posible.
 f|There are a lot of bad things about living in cities.|a lot of bad things about|many drawbacks to/several drawbacks to/a number of drawbacks to/many disadvantages to|Evita «bad things»: drawbacks to.
 f|Informations about the event are available online.|Informations about the event are|Information about the event is|information es incontable.
+
+@C2
+#A wrg6|🖋️|Estilo C2: ritmo y contundencia|una frase corta tras una larga · evitar tópicos
+= frase corta para rematar | After months of talks, promises and delays, nothing changed. | 
+= evita los tópicos | at the end of the day · think outside the box | di lo que quieres decir
+= matiza sin debilitar | arguably · by most accounts · it is tempting to think | 
+m|The most concise version is: «The plan ___.»|failed|was not a success in any way|did not manage to succeed|was not one that succeeded|Menos palabras, la misma idea.
+m|It is ___ to think that technology will solve everything.|tempting|attracting|calling|inviting us|it is tempting to think = es tentador pensar.
+m|This is ___ her finest novel.|arguably|argumentative|arguing|by argument|arguably = podría decirse que.
+g|The proposal, though well meant, falls short ___ what is needed.|of|fall short of = no llegar a.
+g|The report raises more questions ___ it answers.|than|more … than.
+k|The minister did not answer the question directly.|The minister gave ___ the question.|EVASIVE|an evasive answer to/an evasive reply to|Verbo + adverbio → adjetivo + nombre.
+k|People have criticised the plan because it is expensive.|The plan has attracted ___ its cost.|CRITICISM|criticism because of/criticism for/criticism over/criticism on account of|attract criticism for.
+f|At the end of the day, the reason why is because people are afraid.|the reason why is because|the reason is that|the reason is that (no «because»).
+#A wrg7|🧱|Cohesión C2: referencias y elipsis|the former · such · do so
+= the former / the latter | Paris and Rome… the latter is warmer. | el primero / el segundo
+= such + nombre | Such arguments are rarely convincing. | ese tipo de
+= do so | She was asked to leave, and did so. | para no repetir
+m|I have a cat and a dog. The ___ sleeps all day; the latter never stops.|former|first of all|prior|before|the former = el primero de dos.
+m|He promised to call, but failed to ___ so.|do|make|be|have|do so sustituye a la acción.
+m|Some critics call the film a masterpiece. ___ praise is exaggerated.|Such|So|That kind|As|Such + nombre = esos elogios.
+g|If you have not registered, please ___ so today.|do|do so.
+g|He says he is innocent, and I believe him ___ be.|to|to be: se omite innocent.
+k|She was asked to resign, and she resigned.|She was asked to resign, and she ___.|SO|did so|did so evita repetir.
+k|We were given two options, and we chose the second one.|Given two options, we ___ latter.|FOR|opted for the/went for the|opt for the latter.
+f|There are two rooms; the last is bigger.|the last|the latter/the second/the second one|the latter para el segundo de dos.

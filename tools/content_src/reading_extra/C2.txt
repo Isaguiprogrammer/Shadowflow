@@ -183,3 +183,91 @@ r Schubert's symphony is admired only because audiences have been misled about t
 T Schubert went on composing after he had put the symphony aside. | Escribió mucha gran música en seis años.
 F The writer accepts the view that all works are unfinished. | Desconfía de esa idea.
 N The writer has attempted an ending for Dickens's mystery. | No se dice.
+
+## on-being-late | A Defence of the Unpunctual | Time
+My grandfather was late for everything, including, by eleven days, his own birth, and he regarded the clock much as other men regard a neighbour's dog: a creature that might be perfectly good-natured, but with which he had no particular wish to be left alone. He missed trains with a serenity that his family mistook for stupidity. It was only at his funeral, which began at three and which he reached, owing to a misunderstanding about the road, at twenty to four, that it occurred to me to wonder whether the rest of us had not been unreasonably early.
+
+I ought to declare an interest. I am punctual to the point of illness. I arrive at stations while the previous train is still explaining itself; I have sat in parked cars, in all weathers, outside the houses of friends, waiting for it to become the time at which I was invited. Nobody has ever thanked me for this. The punctual are admired in the abstract and avoided in the hall, for there is no guest so unwelcome as the one who finds you with one shoe on, holding a lettuce.
+
+The case against lateness is generally put in terms of theft. The latecomer, we are told, steals from those who wait, and time, unlike an umbrella, cannot be given back. I used to find the argument unanswerable. What troubles me now is the assumption concealed in it, namely that the minutes belonged to us in the first place, laid up like coins, and that we had some better use in mind for them. I have observed people being robbed in this fashion. They look at the ceiling. They read the label on the mustard. They fall, now and then, into conversation with a stranger who has been similarly wronged. If this is destitution, one can think of worse.
+
+It is worth recalling how recent the offence is. Until the railways required otherwise, a town kept its own noon, and the noon of one valley might differ by several minutes from that of the next without anybody's being the poorer for it. One came at dusk, or after the milking, or when the tide allowed. To be late, in such a world, was to miss the thing itself, the boat or the burial, and not merely to miss a number. Then the factory acquired a bell, and the bell a list of fines; and a habit that had been drilled into labourers for the convenience of their employers was handed on to their grandchildren as a matter of good character. We are never so obedient as when we have forgotten who gave the order.
+
+I do not wish to be misunderstood, least of all by surgeons. There are people whose lateness kills, and there are people whose lateness is merely a form of rank. The minister who enters forty minutes after the hour, still talking over his shoulder, has not lost track of the time; he is showing us whose time it is. One seldom hears of a cleaner who is fashionably late. Any defence of the unpunctual must begin by throwing such persons overboard, and it is a melancholy fact that they make up a good part of the crew.
+
+My grandfather was of another party altogether. He was late because he had been somewhere. He had stopped to look at a wall that was being built, and had stayed until the corner was turned; he had met a man who knew about eels. It never seemed to him that these things lay between him and his destination. They were what there was, and the destination was simply the last of them. When he did arrive, moreover, he arrived entirely. He did not glance at the door. I have dined with people of exquisite punctuality who were, from the soup onwards, already on their way to the next engagement, and I am not sure that it was he who kept us waiting.
+
+My grandmother, it is only fair to add, took a different view. It was she who kept the dinners warm, and who stood at the window on evenings when the roads were bad, and I doubt that the eels were much comfort to her. She never reproached him in my hearing. But after his death she gave away the tall clock in the hall, which he had not once consulted in forty years, and when I asked her why, she said that she had been listening to it on his behalf. Charm of the kind I have been describing is seldom free. It is as a rule paid for by somebody else, in another room, and in small change.
+
+And so I find myself with a principle that I cannot honestly recommend and a habit that I cannot break. Last month I resolved to be late, on purpose, for a lunch of no importance. I walked slowly; I examined a wall. It was an ordinary wall, and it was not being built. I reached the restaurant with nine minutes in hand, and sat there, among the folded napkins, reading the label on the mustard.
+? What is the writer's attitude to punctuality? | Mixed: he questions why we treat lateness as theft and admires his grandfather's full attention, but he is punctual himself and admits that lateness has a cost for others. | mixed/ambivalent/ambiguous/divided/both/question/questions/doubt/doubts/critical/sceptical/skeptical/admire/admires/not sure/cannot recommend ; grandmother/cost/costs/paid/pay/others/punctual/early/habit/theft/steal/cannot break/can't break
+? How does the grandmother change the argument? Give evidence. | She shows that his charm was paid for by her: she kept dinners warm, waited at the window and listened to the clock for him. | cost/costs/price/paid/pay/suffer/suffered/burden/sacrifice/unfair/worry/worried/other side/charm/free ; dinner/dinners/warm/window/clock/waited/waiting/listen/listened/listening/roads
+Q inference 1 | What does the comparison with a neighbour's dog convey?
++ A polite reluctance to have much to do with the clock | No le desea mal, pero prefiere no quedarse a solas con él.
+c A secret affection which he was ashamed to admit | No quiere quedarse con él.
+e A lifelong terror of being ruled by machines | Es indiferencia, no terror.
+r A dispute with the people who lived next door | El perro es solo una imagen.
+> with which he had no particular wish to be left alone
+Q tone 2 | How does the writer present his own punctuality?
++ As a faintly ridiculous affliction | Habla de «enfermedad» y de esperar en el coche.
+c As a virtue for which his friends are grateful | Nadie se lo ha agradecido.
+e As the cause of every misfortune in his life | Se ríe de sí mismo, no se lamenta.
+r As a skill that he learnt from his grandfather | El abuelo llegaba siempre tarde.
+> I am punctual to the point of illness.
+Q inference 3 | Why does the writer describe people reading the label on the mustard?
++ To question whether the lost minutes were so precious | Si eso hacían con ellos, poco les robaron.
+c To show how much harm the latecomer does to them | Concluye que hay miserias peores.
+r To complain about the service in most restaurants | El tema es la espera, no el servicio.
+o To suggest that waiting makes people eat too much | No se menciona.
+> the assumption concealed in it
+Q implication 4 | "We are never so obedient as when we have forgotten who gave the order." What does this imply?
++ We take for a virtue what began as somebody's interest | La fábrica impuso la hora y hoy la llamamos carácter.
+c Workers were always proud to follow the factory bell | Se les impuso con multas.
+r Most people have poor memories for instructions | No habla de la memoria individual.
+e Every moral rule is a trick invented by employers | Solo habla de la puntualidad.
+> for the convenience of their employers
+Q implication 5 | What is implied by "One seldom hears of a cleaner who is fashionably late"?
++ Only the powerful can turn lateness into a sign of status | Al ministro se le tolera; a quien limpia, no.
+c Cleaners are by nature more careful than ministers | No es cuestión de carácter.
+o Cleaners are not interested in what they wear | «Fashionably» no va de ropa.
+r Cleaners usually finish work before anyone arrives | No se habla de sus horarios.
+> he is showing us whose time it is
+Q vocabulary 5 | "Any defence of the unpunctual must begin by throwing such persons overboard." In this context, this means...
++ refusing to include them in the defence | Los deja fuera de su argumento.
+r punishing them for arriving late | No propone castigos.
+c giving them the first place in the argument | Es justo lo contrario.
+r sending them away on a long voyage | La imagen del barco no es literal.
+> they make up a good part of the crew
+Q inference 6 | What does the writer mean by "he arrived entirely"?
++ Once present, he gave people his whole attention | No miraba la puerta ni pensaba en lo siguiente.
+c He was the last of all the guests to sit down | Habla de atención, no de orden.
+o He brought every member of the family with him | No se dice.
+r He always completed what he had stopped to watch | Eso explica el retraso, no la llegada.
+> He did not glance at the door.
+Q implication 6 | Who, by implication, "kept us waiting"?
++ The punctual guests whose minds were elsewhere | Estaban allí, pero ya de camino a otra cita.
+r The people who served the soup too slowly | La sopa solo marca el momento.
+c The grandfather, who had no excuse for it | Duda de que fuera él.
+o The man who knew so much about eels | No estaba en esas cenas.
+> already on their way to the next engagement
+Q inference 7 | Why had the grandmother been listening to the clock "on his behalf"?
++ She had borne the anxiety that he never felt | Ella contaba las horas que él ignoraba.
+c He had asked her to tell him when it was time | Nunca consultó el reloj.
+o He had become too deaf to hear it strike | No se dice.
+r She wanted to know what the clock was worth | Lo regaló.
+> stood at the window on evenings when the roads were bad
+Q tone 8 | What is the effect of the final scene?
++ It shows, with irony, that he cannot escape his nature | Quiso llegar tarde y llegó nueve minutos antes.
+c It proves that he has learnt to enjoy being late | Llegó temprano otra vez.
+e It suggests that he will never eat in a restaurant again | No hay nada de eso.
+r It reveals that the wall had been finished long before | El muro no enseña nada: ese es el chiste.
+> I reached the restaurant with nine minutes in hand
+Q synthesis 0 | Which statement best synthesises the argument?
++ Lateness may express a fuller way of living, though someone else often bears its cost | Une al abuelo, a la abuela y al autor.
+e Punctuality is a form of slavery that every free person has a duty to reject | Él sigue siendo puntual y admite límites.
+c Those who arrive late are thieves, and no amount of charm can excuse them | Pone en duda la idea del robo.
+r The railways were wrong to replace the local noon with a single national time | Es un dato histórico, no su tesis.
+> Charm of the kind I have been describing is seldom free.
+T Towns once kept slightly different times from one another. | Cada pueblo tenía su propio mediodía.
+F The grandfather often looked at the clock in the hall. | No lo consultó ni una vez en cuarenta años.
+N The writer's friends have complained about his early arrivals. | Solo dice que nadie se lo agradeció.

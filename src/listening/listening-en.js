@@ -17,7 +17,7 @@ const lmX=id=>/^lx-/.test(id||'');
 function lmXLoad(){if(LMX.xd)return Promise.resolve(LMX.xd);return LMX.xp=LMX.xp||fetch('content/listenx_en.json?'+LIBCV,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{LM_LV.forEach(l=>(d.levels[l]=d.levels[l]||[]).forEach(t=>t.lv=l));return LMX.xd=d}).catch(()=>{LMX.xp=null;return null})}
 const lmXHalf=id=>['l','p'].find(m=>lmHalf(lmS().at[id+'|'+m])),lmXDone=id=>{const p=lmS().p[id];return !!(p&&(p.p||p.l))},lmXAll=()=>LM_LV.flatMap(l=>LMX.xd.levels[l]);
 /* el primero sin hacer de ese nivel; si no quedan, el del nivel más cercano (a igual distancia, el más fácil); si no queda ninguno, el que se hizo hace más tiempo */
-function lmXNext(lv){const n=Math.max(0,LM_LV.indexOf(lv)),O=LM_LV.map((l,i)=>[l,Math.abs(i-n)+(i>n?.1:0)]).sort((a,b)=>a[1]-b[1]);for(const [l] of O){const t=LMX.xd.levels[l].find(t=>!lmXDone(t.id));if(t)return{t}}
+function lmXNext(lv){const n=Math.max(0,LM_LV.indexOf(lv)),O=LM_LV.map((l,i)=>[l,Math.abs(i-n)+(i>n?.1:0)]).sort((a,b)=>a[1]-b[1]);for(const [l] of O){const t=LMX.xd.levels[l].find(t=>!lmXDone(t.id)&&!(S.rt&&S.rt.w&&S.rt.w.id===t.id));if(t)return{t}}
   const P=lmS().p,d=t=>Math.max((P[t.id].p||{}).d||0,(P[t.id].l||{}).d||0),A=lmXAll(),t=A.find(t=>lmXHalf(t.id))||A.sort((a,b)=>d(a)-d(b))[0];return t?{t,again:1}:null}
 function lmXOpen(id,m){mnGo('study','path');return lmOpen(id,m)}
 async function lmXGive(lv){const D=await lmXLoad(),x=D&&lmXNext(lv);if(!x){toast('No se pudo cargar el audio. Revisa tu conexión');return}const id=x.t.id;if(x.again&&!lmXHalf(id))['p','l'].forEach(m=>delete lmS().at[id+'|'+m]);return lmXOpen(id)}

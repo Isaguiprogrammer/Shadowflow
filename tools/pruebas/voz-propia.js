@@ -1,0 +1,14 @@
+/* Detector propio de verdad, con un micrófono simulado que «oye» un audio: descarga, comprueba, falla cuando toca, sin internet del navegador.  node tools/pruebas/voz-propia.js */
+const {chromium}=require('./nav'),path=require('path'),Q=require('./voz/que.json');
+(async()=>{const S0=await require('./servidor')();let bad=0;const ck=(n,v,x)=>{if(!v)bad++;console.log((v?'ok   ':'MAL  ')+n+(v||x===undefined?'':' '+JSON.stringify(x)))};
+for(const [f,t] of Object.entries(Q)){const b=await chromium.launch({args:['--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream','--use-file-for-fake-audio-capture='+path.join(__dirname,'voz',f+'.wav')]}),c=await b.newContext({viewport:{width:390,height:800},permissions:['microphone'],serviceWorkers:'block'}),p=await c.newPage(),er=[];p.on('pageerror',e=>er.push(e.message));await c.route(/^https?:\/\/(?!localhost)/,r=>r.abort());
+  await p.goto(`http://localhost:${S0.puerto}/index.html`);await p.waitForTimeout(1200);await p.evaluate(()=>{S.onboarded=true;S.onb2=1;S.level='A1';S.tut={all:1};$('onb').classList.add('hide');['header','main'].forEach(q=>document.querySelector(q).inert=false);say=()=>{};mnGo('speak','frs')});await p.waitForTimeout(900);
+  const k=/\s/.test(t)?'f':'w';if(f==='water')ck('sale la tarjeta para descargarlo',await p.evaluate(()=>{dtGo([{k:'w',t:'water',es:'agua',lv:'A1'}],'x');return !!$('vz-c')}));
+  const t0=Date.now();await p.evaluate(()=>vzLoad());ck(f+': detector listo en '+(Date.now()-t0)+' ms',await p.evaluate(()=>vzOn()&&vzHas()));
+  const di=async(k,t,o)=>{await p.evaluate(([k,t,o])=>{dtGo([{k,t,es:'x',lv:'A1',o,oes:'y',tip:'z'}],'x');dtMic()},[k,t,o||'']);await p.waitForFunction(()=>!DT.rc,null,{timeout:20000});return p.evaluate(()=>({p:DT.f&&DT.f.pct,t:DT.f&&DT.f.t,e:DT.er,V:DT.f&&DT.f.V.map(v=>v.w+':'+v.st),b:!!DT.blob}))};
+  let r=await di(k,t);ck('oye «'+t+'» y lo da por bueno',r.p>=80&&r.b,r);if(f==='water')await p.screenshot({path:'/tmp/sf/vz-ok.png'});
+  r=await di(k,k==='f'?'We usually play tennis on Sunday mornings.':'bedroom');ck('no acepta otra cosa',r.p!=null&&r.p<50,r);if(f==='water')await p.screenshot({path:'/tmp/sf/vz-no.png'});
+  if(k==='f'){const W=t.split(' ');W[W.length-1]='seventeen.';r=await di('f',W.join(' '));ck('señala solo la palabra cambiada',r.V.filter(x=>!/:ok|:eq/.test(x)).length===1&&/seventeen/.test(r.V.find(x=>!/:ok|:eq/.test(x))),r);
+    r=await p.evaluate(t=>new Promise(ok=>{const s=vzSR(t);let z='';s.onresult=e=>z=e.results[0][0].transcript;s.onend=()=>ok(z);s.start()}),t);ck('sirve también en los demás ejercicios',r.toLowerCase()===t.toLowerCase(),r)}
+  await p.reload();await p.waitForTimeout(1200);const t1=Date.now();await p.evaluate(()=>vzLoad());ck('la segunda vez no descarga ('+(Date.now()-t1)+' ms)',await p.evaluate(async()=>!!await (await caches.open('voz-1')).match('voz/oido.onnx')));ck('sin errores',!er.length,er);await b.close()}
+S0.cerrar();console.log('FALLOS',bad);process.exit(bad?1:0)})()

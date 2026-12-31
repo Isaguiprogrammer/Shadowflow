@@ -20,7 +20,7 @@ async function renderTestTab(){const el=$('ptv');if(!el)return;if(TL()!=='en'){e
 function ptMenu(){const r=ptRes();let h='<div class="al-head"><div class="grow"><h2>Test de nivel</h2><p class="msg">Elige una parte. Cada nivel es corto; si no lo superas, esa parte termina y se calcula tu nivel. No hay respuestas hasta el final. Hazlo sin ayuda: el resultado solo sirve si es real.</p></div></div>';
   Object.keys(PT_SK).forEach(k=>{h+='<div class="sheet" data-sk="'+(k==='use'?'practice':k)+'" style="margin-top:10px"><div class="row"><b class="grow">'+PT_SK[k]+'</b>'+(r[k]?'<span class="badge" style="background:var(--a);color:var(--on)">Nivel '+r[k].lv+'</span>':'')+'</div><p class="msg">'+({reading:'Dos textos por nivel, 6 preguntas cada uno (opción múltiple y True / False / Not mentioned). Apruebas con 8/12.',use:'12 preguntas por nivel: elegir la opción, completar con una palabra, formar palabras y reescribir con una palabra clave. Apruebas con 8/12.',listening:'Dos audios por nivel y 12 preguntas. Máximo 2 reproducciones por audio. Apruebas con 8/12.',writing:'Una tarea (A1–A2) o dos (B1–C2), calificadas con rúbrica: Content, Organisation, Vocabulary y Grammar. Apruebas con 7/10 (o 14/20).'})[k]+'</p><div class="row"><button class="on" onclick="ptStart(\''+k+'\')">'+(r[k]?'↺ Repetir':'▶ Empezar')+'</button></div>'+''+'</div>'});
   if(Object.keys(r).length)h+='<div class="row" style="margin-top:12px"><button class="on" onclick="PT.view=\'res\';ptRender()">📊 Estadísticas del test</button></div>';return h}
-function ptStart(sk,at){PT.skill=sk;PT.li=at||0;PT.blocks={};PT.preview=at!=null;PT.view='run';ptBlock()}
+function ptStart(sk,at){PT.skill=sk;PT.li=at!=null?at:Math.max(0,PT_LV.indexOf(S.level)-1);PT.blocks={};PT.preview=at!=null;PT.view='run';ptBlock()}
 function ptJump(j){if(!isOwner())return;PT.preview=true;PT.li=j;ptBlock()}
 async function ptBlock(){const lv=PT_LV[PT.li],D=PT.D,sk=PT.skill;PT.ans=[];PT.plays={};
   if(sk==='reading')PT.items=D.R[lv].map((it,i)=>({...it,id:'R'+lv+i}));
@@ -60,7 +60,8 @@ function ptSubmit(){const lv=PT_LV[PT.li],sk=PT.skill;let rec;
     const its=PT.items.map((it,i)=>{const ok=ptOk(it,i);const v=PT.ans[i];const user=it.ty==='mc'?(typeof v==='number'?it.o[v]:''):(v||'');return{q:it.ty==='kt'?it.q+' → '+it.gap:it.q,user,right:it.ty==='mc'?it.o[0]:it.a.join(' / '),ok,e:it.e||'',t:it.t||''}});
     const okn=its.filter(x=>x.ok).length;rec={n:its.length,ok:okn,pass:okn>=ptPass(its.length),items:its}}
   PT.blocks[lv]=rec;if(PT.preview){try{if(PT.au){PT.au.pause();PT.au=null}}catch(e){}PT.view='prev';PT.rec=rec;PT.recLv=lv;ptRender();window.scrollTo&&window.scrollTo(0,0);return}try{if(PT.au){PT.au.pause();PT.au=null}}catch(e){}
-  if(rec.pass&&PT.li<PT_LV.length-1){PT.li++;ptBlock();return}
+  /* empieza un piso por debajo de tu nivel: si va bien sube; si no, baja a comprobar el anterior */
+  if(rec.pass&&PT.li<PT_LV.length-1&&!PT.blocks[PT_LV[PT.li+1]]){PT.li++;ptBlock();return}if(!rec.pass&&PT.li>0&&!PT.blocks[PT_LV[PT.li-1]]){PT.li--;ptBlock();return}
   let top=null;PT_LV.forEach(l=>{if(PT.blocks[l]&&PT.blocks[l].pass)top=l});
   S.placement=S.placement||{sk:{},hist:[]};S.placement.sk[sk]={lv:top||'Pre-A1',blocks:PT.blocks,ts:Date.now(),stopped:rec.pass?null:lv};
   S.placement.hist=(S.placement.hist||[]).concat([{ts:Date.now(),sk,lv:top||'Pre-A1'}]).slice(-30);save();

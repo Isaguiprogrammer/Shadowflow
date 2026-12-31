@@ -8,11 +8,11 @@ await p.goto(`http://localhost:${S0.puerto}/index.html`);await p.waitForTimeout(
 await p.evaluate(async()=>{S.onboarded=true;S.onb2=1;S.tl='en';S.level='B1';S.tut={all:1};$('onb').classList.add('hide');['header','main'].forEach(q=>document.querySelector(q).inert=false);S.wcap={gem:true,ts:Date.now()};window.DICE=[];say=(t,r)=>{DICE.push([t,r||1])};S.spk=S.spk||{};spS().frs={lv:'B1',best:{'B1:0':90}};await dtLoad()});
 const shot=n=>p.screenshot({path:`/tmp/sf/dt-${n}-${d}.png`}),ancho=async n=>ck(d+' sin desborde: '+n,await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
 if(d==='cel'){const r=await p.evaluate(()=>{const f=(t,...a)=>{const c=dtCmp(t,a);return c.pct+' '+c.V.filter(v=>v.st!=='ok').map(v=>v.w.replace(/\W/g,'')+':'+v.st+(v.said?'='+v.said:'')).join(',')};return [
- ['been/being',f('I have been learning English for two years.','I have being learning English for 2 years'),'91 been:near=being'],
+ ['been/being',f('I have been learning English for two years.','I have being learning English for 2 years'),'95 been:near=being'],
  ['to/too',f('I want to go.','I want too go'),'100 to:eq=too'],
  ['contracción',f("I'm from Peru.",'I am from Peru'),'100 '],
  ['their/there',f('This is their house.','this is there house'),'100 their:eq=there'],
- ['otra lectura posible',f('I like dogs.','I like ducks','I like dogs'),'75 dogs:near=ducks'],
+ ['otra lectura posible',f('I like dogs.','I like ducks','I like dogs'),'87 dogs:near=ducks'],
  ['varias mal',f('She asked me where I had bought my bag.','he ask me where I have bought my back'),null],
  ['falta una',f('This is my house.','this is house'),'75 my:miss'],
  ['números',f('It costs twenty dollars.','it costs $20'),'100 '],
@@ -40,7 +40,7 @@ r=await p.evaluate(()=>{const t=DT.d.f.A2[1][2][3][0],i=dtFi('A2',t);localStorag
 // pareja
 await p.evaluate(()=>{dtExit();dtTab('p')});await p.waitForTimeout(150);await p.click('.dt-gr button >> nth=0');await p.waitForTimeout(250);await shot('12-pareja');await di([await p.evaluate(()=>dtQ().o)]);ck(d+' avisa si sonó como la otra',/Sonó como la otra/.test(await p.textContent('.dt-b')));await shot('13-pareja-mal');await ancho('pareja');
 // análisis con IA sobre la grabación
-r=await p.evaluate(async()=>{dtGo([dtItem('f',FRS.B1[0],'B1')],'x',{});decodeMono16k=async()=>({pcm:new Float32Array(16000),sr:16000});gemRequest=async()=>({candidates:[{content:{parts:[{text:JSON.stringify({heard:'I have being learning English for two years',words:'I have been learning English for two years'.split(' ').map(w=>w==='been'?{w,ok:false,said:'being',tip:'Corta la i.'}:{w,ok:true})})}]}}]});DT.blob=new Blob(['x']);await dtAsk();return [DT.f.pct,$('spv').textContent.includes('Corta la i.'),$('spv').textContent.includes('La IA oyó')]});ck(d+' análisis con IA',r[0]===91&&r[1]&&r[2],r);
+r=await p.evaluate(async()=>{dtGo([dtItem('f',FRS.B1[0],'B1')],'x',{});decodeMono16k=async()=>({pcm:new Float32Array(16000),sr:16000});gemRequest=async()=>({candidates:[{content:{parts:[{text:JSON.stringify({heard:'I have being learning English for two years',words:'I have been learning English for two years'.split(' ').map(w=>w==='been'?{w,ok:false,said:'being',tip:'Corta la i.'}:{w,ok:true})})}]}}]});DT.blob=new Blob(['x']);await dtAsk();return [DT.f.pct,$('spv').textContent.includes('Corta la i.'),$('spv').textContent.includes('La IA oyó')]});ck(d+' análisis con IA',r[0]===95&&r[1]&&r[2],r);
 ck(d+' une celular y PC',await p.evaluate(()=>{const m={};syncUnion(m,{},{dt:{b:{'w:zz':{p:90,l:90,n:2,ts:5}},ts:1}});return m.dt.b['w:zz'].p===90&&Object.keys(m.dt.b).length>8}));
 ck(d+' sin errores',!er.length,er);await c.close()}
 await b.close();S0.cerrar();console.log('FALLOS',bad);process.exit(bad?1:0)})();

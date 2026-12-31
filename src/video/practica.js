@@ -107,13 +107,13 @@ function checkCloze(){
   finish(Math.round(good/P.gaps.size*100));
 }
 /* voz: reconocimiento y grabación */
-const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+let SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 let rec=null,mr=null;
 function stopSpeech(){try{if(rec)rec.abort()}catch(e){}rec=null;try{if(mr&&mr.state!=='inactive')mr.stop()}catch(e){}}
 function micToggle(){
   if(!SR){$('heard').textContent='Este navegador no tiene reconocimiento de voz (Brave lo desactiva). Usa "Grabar mi voz" o Chrome.';return}
   if(rec){rec.stop();return}
-  rec=new SR();rec.lang=tlTTS();rec.interimResults=true;let fin='';
+  rec=vzSR(chunks[P.k].t);rec.lang=tlTTS();rec.interimResults=true;let fin='';
   $('micbtn').textContent='⏹ Escuchando...';
   rec.onresult=e=>{let t='';for(const r of e.results)t+=r[0].transcript+' ';fin=t.trim();$('heard').textContent='🗣 '+fin};
   rec.onerror=e=>{const h=$('heard');if(h)h.textContent='Micrófono: '+e.error+(e.error==='not-allowed'?' (da permiso al micrófono)':e.error==='network'||e.error==='service-not-allowed'?' (este navegador no tiene servicio de voz; usa Grabar mi voz)':'')};

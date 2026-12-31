@@ -9,7 +9,7 @@ const lzIt=(go,ic,t,s,p,c)=>'<button class="ue-it'+(c?' '+c:'')+'" onclick="'+go
 function lzGrps(lv){const u=ueS(),D=UE.d[lv],IC={gr:'⏱',ss:'🔗',pv:'🧩',co:'🤝',wf:'🧬',kw:'🔀',cm:'💬'};
   const O=UE_CT.map(c=>{const A=D.a.filter(x=>ueCat(x.id)===c[0]),n=c[3]?D.a.reduce((a,x)=>a+x.q.filter(q=>q.t===c[3]).length,0):0,L=A.map(x=>lzIt('ueArea(\''+x.id+'\')',x.ic,esc(x.t),esc(x.s),lzPill(u.a[x.id])));
     if(n>=6)L.push(lzIt('ueDrill(\''+c[0]+'\')','🔀',c[4],Math.min(10,n)+' preguntas al azar de '+n+' de '+lv));return {k:c[0],n:c[1],d:c[2],ic:IC[c[0]],L,ok:A.filter(x=>(u.a[x.id]||{}).b>=70).length,of:A.length}}).filter(g=>g.L.length);
-  const cam=lv==='B2'||lv==='C1',X=D.t.map((t,i)=>({t,i,o:u.x[lv+'_'+i]})).sort((a,b)=>(a.t.x?1:0)-(b.t.x?1:0));
+  const cam=lv==='B2'||lv==='C1'||lv==='C2',X=D.t.map((t,i)=>({t,i,o:u.x[lv+'_'+i]})).sort((a,b)=>(a.t.x?1:0)-(b.t.x?1:0));
   if(X.length)O.push({k:'ex',n:cam?'Exámenes completos':'Prácticas completas',d:cam?'Formato Cambridge '+(lv==='B2'?'B2 First':'C1 Advanced')+' y prueba de nivel':'Varias partes seguidas y prueba de nivel',ic:'📝',ok:X.filter(x=>x.o&&x.o.b>=60).length,of:X.length,
     L:X.map(({t,i,o})=>t.x?lzIt('ueTest(\''+lv+'\','+i+')','🏁',esc(t.t),ueTn(t)+' preguntas · se supera con 60 %',o&&o.b>=60?'<span class="ue-p ok">Superada · '+o.b+'%</span>':lzPill(o)):lzIt('ueTest(\''+lv+'\','+i+')','📝',esc(t.t),t.p.length+' partes · '+ueTn(t)+' preguntas',lzPill(o)))});
   return O}

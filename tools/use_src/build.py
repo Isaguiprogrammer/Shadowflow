@@ -38,11 +38,11 @@ def line(l,lv,strict):
     if t=='k':
         assert len(p)==6,l;a=p[4].split('/')
         if p[2].count('___')!=1:bad.append(('hueco',l))
-        lo,hi=(3,6) if lv=='C1' else (2,5)
+        lo,hi=(1,8) if lv=='C2' else (3,6) if lv=='C1' else (2,5)
         for x in a:
             n=len(words(x));k=p[3].lower()
             if k not in words(x) and k not in re.findall(r"[a-z]+",x.lower()) and not(k=='not' and "n't" in x):bad.append(('sin palabra clave',p[3],x))
-            if strict and lv in('B2','C1') and not lo<=n<=hi:bad.append((lv,'palabras',n,x))
+            if strict and lv in('B2','C1','C2') and not lo<=n<=hi:bad.append((lv,'palabras',n,x))
         return {'t':'k','s':p[1],'q':p[2],'b':p[3],'a':a,'e':p[5]}
     raise SystemExit('linea '+l)
 def text(kind,s,lv):
@@ -61,7 +61,7 @@ def text(kind,s,lv):
     if kind=='P1':
         for x in g:pass
     return t,g
-for lv in('A1','A2','B1','B2','C1'):
+for lv in('A1','A2','B1','B2','C1','C2'):
     src=''.join(open(H+'/'+f,encoding='utf8').read()+'\n' for f in sorted(os.listdir(H)) if f.startswith(lv) and f.endswith('.txt'))
     A,T=[],[];cur=None;part=None
     for l in src.split('\n'):
@@ -81,7 +81,7 @@ for lv in('A1','A2','B1','B2','C1'):
     OUT[lv]={'a':A,'t':T};na=sum(len(a['q']) for a in A);nt=sum(len(p.get('g') or p.get('q')) for t in T for p in t['p']);N[lv]=(len(A),na,len(T),nt)
     for t in T:
         c=[len(p.get('g') or p.get('q')) for p in t['p']];w=[len(re.sub(r'\{\d+\}','x',p['x']).split()) for p in t['p'] if 'x' in p];print(lv,t['t'],c,w)
-        if lv in('B2','C1') and c!=[8,8,8,6]:bad.append((lv,t['t'],c))
+        if lv in('B2','C1','C2') and c!=[8,8,8,6]:bad.append((lv,t['t'],c))
 W={};cur=None
 for l in open(H+'/../write_src/W.txt',encoding='utf8').read().split('\n'):
     if not l.strip():continue

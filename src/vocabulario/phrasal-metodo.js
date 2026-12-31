@@ -109,7 +109,7 @@ function vxHint(){const k=VX.s.Q[VX.s.i].k,a=VX.a;a.hn=(a.hn||0)+1;a.h='Pista: '
 function vxNo(){VX.a.v=0;vxAns(false)}
 /* ---- repetir en voz alta ---- */
 function vxRep(){const a=VX.a,x=pvGet(VX.s.Q[VX.s.i].k),k=VX.s.Q[VX.s.i].k;a.rp=(a.rp||0)+1;const D=document.querySelectorAll('.vx-dt i');if(D[a.rp-1])D[a.rp-1].className='on';say(a.rp===1?k:a.rp%2?x.t?x.t[1]:x.s[0][4]||k:x.s[0][4]||k);$('vx-rm').textContent=a.rp<3?'Ahora dilo tú. Te '+(a.rp===2?'falta 1 vez.':'faltan 2 veces.'):'Muy bien. Ya lo dijiste 3 veces.'}
-function vxMic(){if(rec){rec.stop();return}stopSay();const k=VX.s.Q[VX.s.i].k,m=t=>{const e=$('vx-rm');if(e)e.textContent=t},b=t=>{const e=$('vx-mc');if(e)e.textContent=t};let fin='',er='';rec=new SR();rec.lang='en-US';rec.interimResults=true;m('Di «'+k+'» o una frase con él.');b('⏹ Escuchando…');
+function vxMic(){if(rec){rec.stop();return}stopSay();const k=VX.s.Q[VX.s.i].k,m=t=>{const e=$('vx-rm');if(e)e.textContent=t},b=t=>{const e=$('vx-mc');if(e)e.textContent=t};let fin='',er='';rec=vzSR(k);rec.lang='en-US';rec.interimResults=true;m('Di «'+k+'» o una frase con él.');b('⏹ Escuchando…');
   rec.onresult=e=>{fin=[...e.results].map(r=>r[0].transcript).join(' ')};rec.onerror=e=>{er=e.error==='not-allowed'?'Da permiso al micrófono para comprobar tu voz.':e.error==='no-speech'?'No te oí. Intenta otra vez.':e.error==='aborted'?'':'El micrófono no está disponible ahora. Repítelo en voz alta igual.'};
   rec.onend=()=>{rec=null;b('🎤 Comprobar mi voz');if(fin)m(pvAt(pvTok(fin),k,1)?'¡Se entendió! Dijiste: «'+fin+'».':'Entendí: «'+fin+'». Escúchalo y prueba otra vez.');else if(er)m(er)};try{rec.start()}catch(e){rec=null;b('🎤 Comprobar mi voz')}}
 /* ---- usarlos ---- */

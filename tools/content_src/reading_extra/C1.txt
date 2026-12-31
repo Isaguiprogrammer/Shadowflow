@@ -161,3 +161,79 @@ r Maintenance would improve if engineers like Finch attended more ceremonies | L
 F Finch left written instructions about the boiler. | Nunca apuntó su rutina.
 T The writer used to work as a teacher. | Enseñaba en la escuela de Finch.
 N The stain in the sports hall was later repaired. | El texto termina antes.
+
+## useful-hobbies | The Evening Pottery Nobody Buys | Leisure
+A colleague of mine took up baking last winter, and for some weeks our office was a happier place. Her loaves were dense, lopsided and still warm. By February, however, somebody had told her that she ought to sell them, somebody else had designed a label, and by Easter she was getting up at four in the morning to fill orders. The loaves are now excellent. She has not brought one in since, and when I asked whether she still enjoyed it, she looked at me as if I had enquired after a distant relative.
+
+It is a familiar story, and we usually tell it as a success. Turning a pastime into an income has become one of the approved plots of modern life, and there is no shortage of advice on how to go about it. What strikes me is not that some people do this, for many of them need the money, but that the suggestion is now made to almost anyone who shows the least sign of enjoying themselves. To say "you could sell those" is meant as the highest praise we have. It is worth asking what it says about the alternatives.
+
+The pressure is not only financial. Even those who would never dream of opening a shop are encouraged to treat their leisure as a project. The runner has a watch that congratulates her; the reader sets himself fifty books a year and announces the total in December. A friend who learnt the ukulele during a period of illness told me that he had given it up because he was "not getting anywhere". I wondered, though I did not say so, where it was that he had expected a ukulele to take him.
+
+There is, of course, a respectable case for improvement. Skill deepens pleasure: anyone who has struggled through the first months of an instrument knows that the good part comes later, and that it has to be earned. A hobby in which one never got any better would soon grow dull. Researchers who study motivation have long observed, moreover, that people like to feel competent. I do not dispute any of this. The trouble begins when progress, instead of being one of the pleasures, becomes the ticket that admits us to the rest.
+
+For something odd happens to an activity once it is measured or paid for. In a well-known experiment from the 1970s, young children who liked drawing were promised a certificate for it. They drew, and received their certificates; and some time later, left to themselves, they picked up the pens noticeably less often than children who had been promised nothing. It would be rash to build a philosophy on a nursery. Yet most adults will recognise the sensation of having been given a reason for something that had, until then, managed perfectly well without one.
+
+What a hobby offers, at its best, is a place in which nothing depends on us. At work my mistakes have consequences; people send emails about them. On Thursday evenings, in a cold room behind a church, I make bowls that lean to the left. My teacher, a patient woman called Ines Okafor, has stopped trying to straighten them. There are nine of us, among them a surgeon, and it was she who once held up something resembling a collapsed hat and said, with real contentment, that it was the only thing she had done all week that did not matter.
+
+I am aware that this is a comfortable argument. It is easier to praise uselessness when the rent has been paid, and a great many people have been driven to sell their weekends by something more pressing than vanity. If my colleague bakes at four in the morning because she must, then the fault does not lie with her, and an essay in favour of crooked bowls will be of little help. But that is a reason to want more people to have idle evenings, not to conclude that idle evenings are a waste.
+
+At Christmas I gave one of my bowls to my sister. She turned it round, looking for the side from which it might be admired, and then she said what people say. I told her that they were not for sale, and that in any case nobody would want them. "No," she agreed, after rather too short a pause. She keeps her keys in it. I have seldom been so pleased with a review.
+? What is the writer's main argument about hobbies? | That hobbies lose their value when they are turned into income or measured progress; their worth is that nothing depends on them. | sell/selling/sold/money/income/business/paid/measure/measured/progress/project/improvement/pressure/productive/useful ; pleasure/enjoy/enjoyment/enjoying/fun/freedom/free/not matter/doesn't matter/nothing depends/no consequences/useless/uselessness/rest/idle/own sake
+? What objection does the writer accept, and how does he or she answer it? | That it is easy to praise uselessness when you have money; the answer is that more people should have free evenings, not that free time is a waste. | money/rent/need/needs/poor/income/comfortable/afford/privilege/privileged/must/necessity ; more people/everyone/everybody/idle/evenings/free time/leisure/not a waste/fault/still
+Q inference 1 | What does the colleague's look suggest?
++ Baking has lost the place it once had in her life | Mira como si preguntaran por un pariente lejano.
+c She takes greater pleasure in it now that it pays | La mirada sugiere lo contrario.
+o She resents having been asked about her family | «Relative» es una comparación, no su familia.
+r She is offended that the writer disliked her loaves | A la oficina le gustaban.
+> as if I had enquired after a distant relative
+Q inference 2 | What troubles the writer about "you could sell those"?
++ It implies that enjoyment alone is not worth much | Si vender es el mayor elogio, disfrutar parece poco.
+e It proves that nobody values handmade things any more | No dice nada tan general.
+c It is normally said by people who dislike the work | Se dice como elogio.
+o It encourages people to break the law on food sales | No se menciona.
+> It is worth asking what it says about the alternatives.
+Q tone 3 | What is the tone of the comment about the ukulele?
++ Gently mocking of the idea that it should lead somewhere | Se pregunta adónde esperaba que lo llevara.
+c Impatient with a friend who refused to practise | No le reprocha falta de práctica.
+e Contemptuous of anybody who plays such an instrument | Se burla de la idea, no del músico.
+r Anxious about the state of the friend's health | La enfermedad es un dato del pasado.
+> where it was that he had expected a ukulele to take him
+Q reference 4 | "The ticket that admits us to the rest." What does "the rest" refer to?
++ The other pleasures a hobby can give | Progresar pasa a ser condición para disfrutar.
+r A period of sleep or relaxation | «The rest» aquí es «lo demás».
+r The remaining months of learning | Esos meses se citan antes, con otro fin.
+o The other members of a club | No se habla de un club.
+> instead of being one of the pleasures
+Q inference 5 | Why does the writer mention the drawing experiment?
++ To suggest that rewards can weaken a natural interest | Con diploma prometido, luego dibujaban menos.
+c To show that certificates help children to draw better | Dibujaron menos, y no se habla de calidad.
+e To prove beyond doubt that adults should not be paid | Advierte que sería arriesgado concluir tanto.
+o To criticise the way in which nurseries are organised | No opina sobre las guarderías.
+> they picked up the pens noticeably less often
+Q inference 6 | Why does the surgeon value her "collapsed hat"?
++ It is free from the weight her work carries | En su trabajo todo importa; aquí, nada.
+c It is the first object she has made successfully | Parece un sombrero hundido.
+r It reminds her of something that she used to wear | El sombrero es una comparación.
+o It will be shown in an exhibition at the church | No se dice.
+> it was the only thing she had done all week that did not matter
+Q vocabulary 7 | "Something more pressing than vanity." In this context, "pressing" means...
++ urgent | Habla de la necesidad de pagar el alquiler.
+r heavy | No se trata de peso.
+c trivial | Es justo lo contrario.
+r fashionable | La vanidad sería lo superficial, no esto.
+> It is easier to praise uselessness when the rent has been paid
+Q tone 8 | Why was the writer pleased with the "review"?
++ The bowl had found a modest use without being judged | Guarda las llaves en él; no hay precio ni nota.
+c The sister had offered to buy several more of them | Coincide en que nadie los querría.
+e The bowl had at last been recognised as a work of art | Ella buscaba un lado que admirar.
+r The sister had written about it in a newspaper | «Review» es una broma.
+> She keeps her keys in it.
+Q synthesis 0 | Which statement best synthesises the argument?
++ An activity that need not pay or progress is valuable for that very reason | Une el pan, el dibujo y los cuencos torcidos.
+e Nobody should ever try to earn a living from something they enjoy | Reconoce que muchos lo necesitan.
+c Hobbies are worthwhile only when we become skilled at them | Critica que progresar sea la condición.
+r Pottery is better for the mind than baking, music or running | Los compara por cómo se viven, no por actividad.
+> What a hobby offers, at its best, is a place in which nothing depends on us.
+T The writer attends a pottery class with other people. | Son nueve en total.
+F The writer denies that getting better can be enjoyable. | Admite que la destreza aumenta el placer.
+N The colleague earns more from bread than from the office. | No se habla de cuánto gana.

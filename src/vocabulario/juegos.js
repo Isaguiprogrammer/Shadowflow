@@ -314,12 +314,12 @@ async function gSelfRec(){
 async function gSpeak(){
   const x=gCur(),btn=$('g-rec'),hint=$('g-rhint'),heardEl=$('g-heard');if(G.lock)return gNext();
   if(G.rec){try{G.rec.stop()}catch(e){}return}
-  const own=gOwn();if(own&&(!SR||SRbroken||navigator.brave||G.self===x))return gSelfRec();
+  const own=gOwn();if(own&&(!vzOn()&&(!SR||SRbroken||navigator.brave)||G.self===x))return gSelfRec();
   const phrase=isPhr(x),setH=t=>{if(heardEl)heardEl.innerHTML=t};
-  const canRec=!!(!own&&hasG()&&window.MediaRecorder&&navigator.mediaDevices),useSR=SR&&!SRbroken&&!navigator.brave;
+  const canRec=!!(!own&&hasG()&&window.MediaRecorder&&navigator.mediaDevices),useSR=vzOn()||SR&&!SRbroken&&!navigator.brave;
   if(useSR||!canRec){
-    if(!SR||SRbroken){toast('Tu navegador no reconoce voz. Agrega tu clave de Gemini en ⚙ para evaluar tu pronunciación');return}
-    const r=new SR();G.rec=r;r.lang=tlTTS();r.maxAlternatives=5;r.interimResults=true;btn.classList.add('rec');btn.textContent='⏹';if(hint)hint.textContent='🎙 Escuchando... habla ahora';
+    if(!vzOn()&&(!SR||SRbroken)){toast('Tu navegador no reconoce voz. Agrega tu clave de Gemini en ⚙ para evaluar tu pronunciación');return}
+    const r=vzSR(x.w);G.rec=r;r.lang=tlTTS();r.maxAlternatives=5;r.interimResults=true;btn.classList.add('rec');btn.textContent='⏹';if(hint)hint.textContent='🎙 Escuchando... habla ahora';
     let heard=[],live='';
     r.onresult=e=>{live='';heard=[];for(const res of e.results){live+=res[0].transcript+' ';if(res.isFinal)for(const alt of res)heard.push(alt.transcript)}setH('🗣 '+esc(live.trim()))};
     r.onerror=e=>{if(own&&(!G||G.rec!==r))return;r._err=e.error;if(own&&!['no-speech','aborted'].includes(e.error)){if(e.error!=='not-allowed')SRbroken=true;gSelfBox(e.error==='not-allowed'?'No tengo permiso para usar el micrófono.':'Tu navegador no reconoce la voz.');return}if(e.error==='not-allowed'||e.error==='service-not-allowed'&&!canRec){setH('<span class="err">Permite el uso del micrófono en tu navegador (icono 🔒 junto a la dirección).</span>');return}if(['network','service-not-allowed','audio-capture','language-not-supported'].includes(e.error)){SRbroken=true;r._switch=canRec;setH(canRec?'🎙 Tu navegador no reconoce voz: grabando para que la IA te escuche...':'<span class="err">Tu navegador no tiene reconocimiento de voz. Agrega tu clave de Gemini en ⚙.</span>')}else if(e.error!=='no-speech'&&e.error!=='aborted')setH('<span class="err">Micrófono: '+esc(e.error)+'</span>')};

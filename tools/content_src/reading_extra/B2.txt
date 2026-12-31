@@ -149,3 +149,79 @@ r The council's patient planning turned a dangerous staircase into a successful 
 T The new colours made the steps harder to see at night. | Dos personas tropezaron y se añadió una línea blanca.
 N The singer has been back to the village since the photograph. | No se dice nada de eso.
 F The shop sells more ice creams now than ever before. | Vende la mitad que en el peor momento.
+
+## toy-hospital | The Hospital Where Nobody Is Ill | Work
+The waiting room has a bench, a pile of old magazines and a sign asking visitors to keep their voices down. Behind the counter, a woman in a white coat is filling in a form. Name of patient: Captain. Age: sixty-one. Problem: one ear missing, stuffing coming out of the left leg. Captain is a bear, and he has travelled two hundred kilometres in a shoebox to be here.
+
+The Alder Street Toy Hospital was opened in 1931 by a clockmaker who had run out of clocks to mend. His granddaughter, Teresa Vidal, took it over eleven years ago, when it was about to close. At that time it received around forty patients a year. Children no longer brought their toys, because a new one cost less than a repair, and Vidal assumed that she would be the person to turn off the lights.
+
+What saved the place was a mistake. A local newspaper, which had been asked to announce that the hospital was closing, printed the wrong date, so for six extra weeks people kept arriving to say goodbye. Vidal noticed something about them. Hardly any had come with children. They were in their fifties, sixties and seventies, and they were carrying bags that they did not want to open in front of strangers.
+
+She had been running a business for the wrong customers. Children, she now says, are not sentimental about toys at all; they will happily leave a doll in the rain. It is forty years later that the doll becomes important. She moved the bright posters from the window, put in a door that could be closed and began to offer private appointments. Last year she treated just over nine hundred patients, and there is a waiting list until March.
+
+The white coat was her grandfather's idea, and for a long time she refused to wear it, since it seemed a joke in poor taste. She changed her mind after a retired judge apologised three times for wasting her time with a cloth rabbit. "He needed me to take it seriously, so that he could," she says. The forms, the coat and the quiet voices are a kind of theatre, but it is theatre that gives people permission.
+
+The hardest part of the work is not sewing but stopping. A skilled repairer can make a seventy-year-old bear look as if it had been bought yesterday, and in her first year Vidal did precisely that. The owner looked at the result politely, paid and burst into tears in the street. It was a beautiful bear, but it was not hers. Since then every client has been asked the same question before any work begins: what must I not touch? The answers are written on the form in red. A burn from an iron. A smell. A badly sewn eye that somebody's father had put on during the war.
+
+Not everyone is convinced. A cousin who keeps the accounts points out that she turns away well-paid work from collectors, who want their toys to look new. Vidal admits that he has a point. She did accept one such job, a tin train, and found that she had nothing to ask the owner except what it was worth. She would rather have the waiting list.
+
+Captain went home on a Thursday. His leg had been closed and a new ear had been made from an old coat, in a slightly different brown. His owner turned him over and found the small hole under one arm that she had been worried about. It was still there. She put a finger in it, as she must have done a thousand times, and asked whether she could carry him home without the box.
+? Why did the hospital survive, and what did Vidal change? | She realised that her real customers were older adults, not children, so she offered privacy and appointments and treated their toys seriously. | adult/adults/older/old people/elderly/grown-up/grown-ups/fifties/sixties/seventies/not children/wrong customers/sentimental ; private/privacy/appointment/appointments/door/posters/serious/seriously/coat/forms/quiet/ask/asked
+? Why does Vidal not make old toys look new? Give evidence. | Because the damage holds memories: a client cried when her bear looked new, so now she asks what she must not touch. | memory/memories/remember/past/history/sentimental/feeling/feelings/emotional/not hers/not the same/different/meaning/identity ; cry/cried/tears/upset/ask/asks/question/touch/red/form/hole/burn/smell/eye
+Q detail 2 | Why were there so few patients when Vidal took over?
++ It was cheaper to replace a toy than to mend it | Uno nuevo costaba menos que la reparación.
+c The hospital had already closed its doors | Estaba a punto de cerrar, no cerrado.
+r The clockmaker preferred to work on clocks | Eso fue en 1931 y ya no tenía relojes.
+o Modern toys had become too difficult to repair | No se menciona.
+> a new one cost less than a repair
+Q inference 3 | How did the newspaper's mistake help?
++ It gave her time to see who really cared about the place | En esas semanas vio quiénes venían.
+c It persuaded parents to bring their children again | Casi nadie vino con niños.
+e It made the hospital famous all over the country | Solo era un periódico local.
+o It forced the newspaper to pay her some money | No se dice.
+> Vidal noticed something about them.
+Q inference 3 | Why did the visitors not want to open their bags?
++ They were embarrassed about what was inside | Les daba vergüenza cuidar un juguete a su edad.
+o They were afraid that the toys would be stolen | No se habla de robos.
+c They had brought presents for the staff | Traían sus propios juguetes.
+r They were still waiting for their children | Venían sin niños.
+> bags that they did not want to open in front of strangers
+Q tone 5 | What does Vidal now think of the white coat?
++ It is an act, but a useful one | Es teatro que da permiso.
+c It is a joke that upsets her clients | Eso pensaba antes.
+e It is the only reason for her success | Es una parte; también cambió otras cosas.
+r It is a sign that she trained as a doctor | Fue idea de su abuelo.
+> it is theatre that gives people permission
+Q inference 6 | Why did the woman cry in the street?
++ The repair had removed what made the bear her own | Era un oso bonito, pero ya no era el suyo.
+c The bear had been damaged even more by the repair | Quedó como nuevo.
+o She had paid much more than she expected | No se habla del precio.
+r She was thinking of her father and the war | Eso es de otro cliente.
+> It was a beautiful bear, but it was not hers.
+Q vocabulary 7 | "Vidal admits that he has a point." In this context, "has a point" means that...
++ his argument is reasonable | Reconoce que en parte tiene razón.
+r he has made a sharp needle | «Point» no es una punta aquí.
+r he has won the game | No es un marcador.
+c he has misunderstood her | Ella acepta lo que dice.
+> she turns away well-paid work from collectors
+Q inference 7 | Why did she not enjoy repairing the tin train?
++ There was no story behind it to protect | Solo podía preguntar cuánto valía.
+c It turned out to be worth very little | No se dice que valiera poco.
+o Metal is harder to work with than cloth | No se menciona.
+e She hates everyone who collects old toys | Prefiere otros clientes, no los odia.
+> she had nothing to ask the owner except what it was worth
+Q reference 8 | "It was still there." What does "It" refer to?
++ The little hole under the arm | Lo que la dueña temía perder.
+r The missing ear | La oreja se hizo de nuevo.
+r The box he came in | Aparece después y no quiere usarla.
+r The old coat | Se usó para la oreja.
+> found the small hole under one arm that she had been worried about
+Q synthesis 0 | Which statement best captures the text as a whole?
++ A good repair respects what an object means to its owner, not how it looks | Une la pregunta, el oso nuevo y el final.
+e Old things should never be repaired by anyone | Ella los repara, con límites.
+c Children suffer more than adults when a toy is broken | Dice que a los niños les importa menos.
+r Collectors are the customers that keep the hospital open | Rechaza casi todo ese trabajo.
+> what must I not touch?
+F Vidal wore the white coat from her first day. | Se negó durante mucho tiempo.
+T Captain's new ear does not match exactly. | Es de un marrón un poco distinto.
+N Captain's owner had kept him since she was born. | Solo se sabe la edad del oso.
