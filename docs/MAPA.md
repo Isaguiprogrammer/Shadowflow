@@ -155,7 +155,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 ## speaking
 - `src/speaking/mivoz.css` · 10 líneas, 1 KB
 - `src/speaking/dilo.css` · 44 líneas, 9 KB
-- `src/speaking/shadow.css` · 13 líneas, 5 KB
+- `src/speaking/shadow.css` · 22 líneas, 7 KB
 - `src/speaking/estilos.css` · 1 líneas, 1 KB
 - `src/speaking/cel.css` · 3 líneas, 1 KB
 - `src/speaking/pc.css` · 3 líneas, 1 KB
@@ -164,7 +164,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/speaking/oido.js` · 48 líneas, 9 KB · DETECTOR DE VOZ PROPIO ===================== Comprueba en el aparato si se dijo lo que toc
 - `src/speaking/dilo.js` · 133 líneas, 29 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
 - `src/speaking/mivoz.js` · 40 líneas, 6 KB · MI VOZ (antes y hoy) y RETO A UN AMIGO
-- `src/speaking/shadow.js` · 80 líneas, 20 KB
+- `src/speaking/shadow.js` · 115 líneas, 31 KB
 
 ## video
 - `src/video/estilos.css` · 21 líneas, 3 KB

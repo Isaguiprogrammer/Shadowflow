@@ -1,4 +1,4 @@
-# Podcasts propios para Shadowing. Seis por nivel, de unos 30 a 40 segundos, dos voces.
+# Podcasts propios para Shadowing. 24 por nivel, de unos 20 segundos (A1) a 1 minuto (C2), dos voces. Añadir siempre al final de su nivel.
 # == nivel | título | título en español | acento (us o uk)
 # V: frase = traducción      (V es A, mujer, o B, hombre)      > truco de sonido
 == A1 | A New Neighbour | Una vecina nueva | us
@@ -345,3 +345,1470 @@ A: And something found, if the translator has any nerve. = Y se encuentra algo, 
 B: That's a rather generous view of betrayal. = Es una visión bastante generosa de la traición.
 A: The best translations are the ones that get away with it. = Las mejores traducciones son las que se salen con la suya.
 > «Get away with it» se dice de un tirón: «guerawéiwizit».
+# ---- Del 7 al 24 de cada nivel: más largos según el nivel (A1 ~25 s, A2 ~30, B1 ~40, B2 ~50, C1 ~60, C2 ~70)
+== A1 | At the Café | En la cafetería | us
+A: Good morning. What would you like? = Buenos días. ¿Qué desea?
+B: Good morning. A tea with milk, please. = Buenos días. Un té con leche, por favor.
+A: Big or small? = ¿Grande o pequeño?
+B: Small, please. And do you have any cake? = Pequeño, por favor. ¿Y tienen torta?
+A: Yes, we do. We have chocolate cake and apple cake. = Sí. Tenemos torta de chocolate y torta de manzana.
+B: Chocolate for me, please. = De chocolate para mí, por favor.
+A: Here you are. That's five dollars. = Aquí tiene. Son cinco dólares.
+B: Thank you. Have a nice day. = Gracias. Que tenga un buen día.
+> «Would you like» suena «uúdiu láik»: la «d» y la «y» se juntan en un solo sonido.
+== A1 | My Job | Mi trabajo | uk
+B: What do you do, Anna? = ¿A qué te dedicas, Anna?
+A: I'm a nurse. I work in a big hospital. = Soy enfermera. Trabajo en un hospital grande.
+B: Do you like your job? = ¿Te gusta tu trabajo?
+A: Yes, I do, but I'm often tired. = Sí, pero a menudo estoy cansada.
+B: What time do you start? = ¿A qué hora empiezas?
+A: I start at seven and I finish at three. = Empiezo a las siete y termino a las tres.
+B: That's very early! I start at ten. = ¡Es muy temprano! Yo empiezo a las diez.
+A: Lucky you! = ¡Qué suerte tienes!
+> «I'm a nurse» va unido: «áimanérs». No hagas pausa antes de «a».
+== A1 | A New Coat | Un abrigo nuevo | us
+B: Can I help you? = ¿La puedo ayudar?
+A: Yes, please. I'm looking for a coat. = Sí, por favor. Busco un abrigo.
+B: What colour do you like? = ¿Qué color le gusta?
+A: I like blue, and I like green. = Me gusta el azul y me gusta el verde.
+B: Look at this one. It's very warm. = Mire este. Es muy abrigador.
+A: It's nice, but it's too big for me. = Es bonito, pero me queda muy grande.
+B: No problem. Here is a small one. = No hay problema. Aquí hay uno pequeño.
+A: Oh, it's perfect! How much is it? = ¡Ay, es perfecto! ¿Cuánto cuesta?
+> «Look at this» se une: «lúkatdís». La «k» salta a la palabra siguiente.
+== A1 | The Weather Today | El clima de hoy | uk
+A: What's the weather like? = ¿Cómo está el clima?
+B: It's cold and it's raining. = Hace frío y está lloviendo.
+A: Oh no! We want to go to the beach. = ¡Ay, no! Queremos ir a la playa.
+B: Not today. Look at the sky. It's black! = Hoy no. Mira el cielo. ¡Está negro!
+A: What can we do? = ¿Qué podemos hacer?
+B: We can stay at home and watch a film. = Podemos quedarnos en casa y ver una película.
+A: Good idea. I can make some popcorn. = Buena idea. Puedo hacer canchita.
+B: And tomorrow we can go to the beach. = Y mañana podemos ir a la playa.
+> En «we can stay», «can» es débil: «uikn stéi». La fuerza va en «stay».
+== A1 | On the Phone | Por teléfono | us
+B: Hello? Who is this? = ¿Hola? ¿Quién habla?
+A: Hi, Dad. It's me, Kate. = Hola, papá. Soy yo, Kate.
+B: Kate! Where are you? = ¡Kate! ¿Dónde estás?
+A: I'm at the station. My train is late. = Estoy en la estación. Mi tren está atrasado.
+B: Are you hungry? Dinner is ready. = ¿Tienes hambre? La cena está lista.
+A: Yes, very hungry. Please wait for me! = Sí, mucha. ¡Por favor, espérenme!
+B: Don't worry. We can wait. = No te preocupes. Podemos esperar.
+A: Thanks, Dad. See you soon. = Gracias, papá. Nos vemos pronto.
+> «I'm at the station»: «at the» casi desaparece, suena «áimatda stéishon».
+== A1 | My Room | Mi cuarto | us
+A: This is my room. Come in! = Este es mi cuarto. ¡Pasa!
+B: Wow, it's very clean. = Guau, está muy limpio.
+A: Thank you. My bed is next to the window. = Gracias. Mi cama está al lado de la ventana.
+B: And there are so many books! = ¡Y hay tantos libros!
+A: Yes, I read every night. = Sí, leo todas las noches.
+B: Is that a guitar behind the door? = ¿Esa es una guitarra, detrás de la puerta?
+A: It is, but I can't play it. = Sí, pero no sé tocarla.
+B: I can! Give it to me. = ¡Yo sí! Dámela.
+> «Give it to me» suena «guívituimí»: las cuatro palabras van en una.
+== A1 | At the Supermarket | En el supermercado | uk
+B: What do we need? = ¿Qué necesitamos?
+A: We need milk, rice and tomatoes. = Necesitamos leche, arroz y tomates.
+B: Do we need eggs? = ¿Necesitamos huevos?
+A: No, there are six eggs at home. = No, hay seis huevos en casa.
+B: What about ice cream? = ¿Y helado?
+A: Ice cream is not on the list. = El helado no está en la lista.
+B: Please! It's very hot today. = ¡Por favor! Hoy hace mucho calor.
+A: OK, but only one. And you carry the bags! = Está bien, pero solo uno. ¡Y tú llevas las bolsas!
+> «What about ice cream» se enlaza: «uotabáut áiskriim». Sin cortes.
+== A1 | At the Doctor's | Donde el doctor | us
+B: Good afternoon. What's the problem? = Buenas tardes. ¿Cuál es el problema?
+A: I have a headache, doctor. = Me duele la cabeza, doctor.
+B: Do you sleep well? = ¿Duerme bien?
+A: No, I don't. I go to bed at two. = No. Me acuesto a las dos.
+B: At two? Why so late? = ¿A las dos? ¿Por qué tan tarde?
+A: I watch videos on my phone. = Veo videos en mi celular.
+B: Then the problem is your phone! = ¡Entonces el problema es su celular!
+A: You're right. No phone tonight. = Tiene razón. Hoy, nada de celular.
+> «Headache» se dice «jédeik»: dos golpes, y el primero es el fuerte.
+== A1 | My Best Friend | Mi mejor amigo | uk
+A: Who is that man in the photo? = ¿Quién es ese hombre de la foto?
+B: That's Leo. He's my best friend. = Es Leo. Es mi mejor amigo.
+A: Is he from England? = ¿Es de Inglaterra?
+B: No, he's from Brazil, but he lives here. = No, es de Brasil, pero vive aquí.
+A: What does he do? = ¿A qué se dedica?
+B: He's a teacher. He teaches music. = Es profesor. Enseña música.
+A: And what do you do together? = ¿Y qué hacen juntos?
+B: We play football, and then we eat a lot! = Jugamos fútbol, ¡y después comemos mucho!
+> La «s» final se oye siempre: «lives», «teaches». No la pierdas.
+== A1 | Lost in Town | Perdido en la ciudad | us
+B: Excuse me. Where is the bank? = Disculpe. ¿Dónde está el banco?
+A: Go straight and turn left at the corner. = Siga derecho y doble a la izquierda en la esquina.
+B: Left at the corner. OK. = A la izquierda en la esquina. Bien.
+A: The bank is next to the school. = El banco está al lado de la escuela.
+B: Is it far from here? = ¿Está lejos de aquí?
+A: No, it isn't. You can walk. It's five minutes. = No. Puede ir caminando. Son cinco minutos.
+B: Thank you for your help. = Gracias por su ayuda.
+A: You're welcome. Have a good day! = De nada. ¡Que le vaya bien!
+> «Turn left at the corner»: marca fuerte «left» y «corner»; lo demás va rápido.
+== A1 | Dinner for Two | Cena para dos | uk
+A: What do you want for dinner? = ¿Qué quieres cenar?
+B: I don't know. Do we have any fish? = No sé. ¿Tenemos pescado?
+A: No, but we have chicken and potatoes. = No, pero tenemos pollo y papas.
+B: Great! I can make a salad. = ¡Genial! Yo puedo hacer una ensalada.
+A: And I can cook the chicken. = Y yo puedo cocinar el pollo.
+B: Who washes the dishes? = ¿Quién lava los platos?
+A: You do. It's your turn! = Tú. ¡Te toca a ti!
+B: Again? I always wash the dishes! = ¿Otra vez? ¡Siempre lavo los platos!
+> «I don't know» se dice casi «aidóunou»: la «t» no suena.
+== A1 | The Hotel | El hotel | us
+B: Welcome to the Park Hotel. = Bienvenida al Hotel Park.
+A: Thank you. I have a room for two nights. = Gracias. Tengo una habitación por dos noches.
+B: What's your name, please? = ¿Cuál es su nombre, por favor?
+A: Maria Lopez. = Maria Lopez.
+B: Here is your key. Your room is on the third floor. = Aquí tiene su llave. Su habitación está en el tercer piso.
+A: What time is breakfast? = ¿A qué hora es el desayuno?
+B: From seven to ten, in the garden. = De siete a diez, en el jardín.
+A: In the garden? How lovely! = ¿En el jardín? ¡Qué lindo!
+> «What's your» suena «uóchur»: la «t», la «s» y la «y» se mezclan.
+== A1 | I Can't Swim | No sé nadar | uk
+B: The water is beautiful. Come in! = El agua está hermosa. ¡Métete!
+A: No, thank you. I can't swim. = No, gracias. No sé nadar.
+B: Really? I can teach you. It's easy. = ¿De verdad? Yo te enseño. Es fácil.
+A: Is the water cold? = ¿El agua está fría?
+B: No, it's nice and warm. = No, está tibia y rica.
+A: OK, but don't go away! = Está bien, ¡pero no te vayas!
+B: I'm here. Give me your hand. = Aquí estoy. Dame la mano.
+A: Look! I'm swimming! I'm swimming! = ¡Mira! ¡Estoy nadando! ¡Estoy nadando!
+> En el inglés británico «can't» tiene una «a» larga: «káant». Así se distingue de «can».
+== A1 | A Photo of My Family | Una foto de mi familia | us
+A: Do you want to see a photo of my family? = ¿Quieres ver una foto de mi familia?
+B: Sure! Is this your mother? = ¡Claro! ¿Esta es tu mamá?
+A: No, that's my grandmother. She's eighty. = No, esa es mi abuela. Tiene ochenta años.
+B: Eighty? She looks very young! = ¿Ochenta? ¡Se ve muy joven!
+A: And this is my brother, Dan. = Y este es mi hermano, Dan.
+B: He's very tall. Who is the baby? = Es muy alto. ¿Quién es el bebé?
+A: The baby is me! It's an old photo. = ¡El bebé soy yo! Es una foto antigua.
+B: You have the same eyes! = ¡Tienes los mismos ojos!
+> «Want to» se dice «uána» cuando se habla normal: «du yu uána sí».
+== A1 | Monday Morning | Lunes por la mañana | uk
+A: Wake up, Peter! It's eight o'clock. = ¡Despierta, Peter! Son las ocho.
+B: Five more minutes, please. = Cinco minutos más, por favor.
+A: No! Your bus comes at half past eight. = ¡No! Tu bus pasa a las ocho y media.
+B: Where are my shoes? = ¿Dónde están mis zapatos?
+A: They're under your bed. = Están debajo de tu cama.
+B: And where is my bag? = ¿Y dónde está mi mochila?
+A: It's in the kitchen, next to your breakfast. = Está en la cocina, al lado de tu desayuno.
+B: Mum, wait. Today is Sunday! = Mamá, espera. ¡Hoy es domingo!
+> «Wake up» se une: «uéikap». La «k» pasa a la vocal de «up».
+== A1 | The Lost Dog | El perro perdido | us
+B: Is this your dog? = ¿Este es su perro?
+A: No, it isn't. I don't have a dog. = No. No tengo perro.
+B: He's alone, and he's very wet. = Está solo y muy mojado.
+A: Poor thing! Is there a name on him? = ¡Pobrecito! ¿Tiene algún nombre?
+B: Yes, his name is Lucky. And there's a phone number. = Sí, se llama Lucky. Y hay un número de teléfono.
+A: Let's call the number. = Llamemos al número.
+B: Good idea. He can sit next to me. = Buena idea. Puede sentarse a mi lado.
+A: I think he likes you! = ¡Creo que le caes bien!
+> «Let's call»: la «ts» de «let's» es un golpe corto, no una «s» larga.
+== A1 | English Class | La clase de inglés | uk
+A: Good evening, everyone. Please sit down. = Buenas noches a todos. Por favor, siéntense.
+B: Sorry, can I ask a question? = Perdón, ¿puedo hacer una pregunta?
+A: Of course you can. = Claro que sí.
+B: What does this word mean? = ¿Qué significa esta palabra?
+A: Which word? Oh, "quiet". It means "not noisy". = ¿Cuál palabra? Ah, «quiet». Significa «sin ruido».
+B: And how do you spell it? = ¿Y cómo se deletrea?
+A: Look at the board. I can write it for you. = Mira la pizarra. Te la puedo escribir.
+B: Thank you. Now I understand. = Gracias. Ahora entiendo.
+> «How do you spell it» suena «jaudiu spélit». Practícala: la usarás mucho.
+== A1 | See You Tomorrow | Nos vemos mañana | us
+B: It's late. I have to go. = Es tarde. Tengo que irme.
+A: So soon? It's only nine o'clock. = ¿Tan pronto? Recién son las nueve.
+B: I know, but I work tomorrow. = Lo sé, pero mañana trabajo.
+A: Take some food with you. = Llévate algo de comida.
+B: Thank you. The soup is delicious. = Gracias. La sopa está deliciosa.
+A: Do you have your keys? = ¿Tienes tus llaves?
+B: Yes, they're in my pocket. = Sí, están en mi bolsillo.
+A: Good night, then. See you tomorrow! = Buenas noches, entonces. ¡Nos vemos mañana!
+> «Have to» suena «jáfta»: la «v» se vuelve «f».
+== A2 | A Surprise Party | Una fiesta sorpresa | us
+A: Listen, it's Mark's birthday on Friday. = Oye, el viernes es el cumpleaños de Mark.
+B: I know. Are we going to do something? = Lo sé. ¿Vamos a hacer algo?
+A: Yes, but it's a secret. We're going to have a party at my house. = Sí, pero es un secreto. Vamos a hacer una fiesta en mi casa.
+B: Great! What should I bring? = ¡Genial! ¿Qué debo llevar?
+A: Can you make that lemon cake? Everybody loved it last time. = ¿Puedes hacer esa torta de limón? A todos les encantó la última vez.
+B: No problem. But how will we get him there? = No hay problema. Pero ¿cómo lo llevaremos hasta ahí?
+A: I told him that my computer is broken. = Le dije que mi computadora está malograda.
+B: Poor Mark! He's going to bring his tools! = ¡Pobre Mark! ¡Va a llevar sus herramientas!
+> «Going to» se dice «góna» al hablar: «uír góna jáv a párti».
+== A2 | The Broken Window | La ventana rota | uk
+B: What was that noise? = ¿Qué fue ese ruido?
+A: I think somebody broke a window. = Creo que alguien rompió una ventana.
+B: Look, there's a ball in the kitchen! = ¡Mira, hay una pelota en la cocina!
+A: It's the boys from next door. They were playing outside. = Son los chicos de al lado. Estaban jugando afuera.
+B: Should we talk to their parents? = ¿Deberíamos hablar con sus padres?
+A: Wait. Somebody is at the door. = Espera. Hay alguien en la puerta.
+B: It's one of the boys. He looks really sorry. = Es uno de los chicos. Se ve muy arrepentido.
+A: Well, at least he came. That was brave of him. = Bueno, al menos vino. Fue valiente de su parte.
+> «Somebody is at the door» fluye sin cortes: «sámbadi isat da dóor».
+== A2 | A Bad Haircut | Un mal corte de pelo | us
+A: Why are you wearing a hat inside? = ¿Por qué usas gorro adentro?
+B: I had a haircut yesterday, and I hate it. = Ayer me corté el pelo y lo odio.
+A: Let me see! It can't be that bad. = ¡Déjame ver! No puede estar tan mal.
+B: Promise me you won't laugh. = Prométeme que no te vas a reír.
+A: I promise. Oh! It's very short. = Lo prometo. ¡Oh! Está cortísimo.
+B: I asked for something new, and I fell asleep in the chair. = Pedí algo nuevo y me quedé dormido en la silla.
+A: Don't worry, it'll grow. = No te preocupes, va a crecer.
+B: I hope so. My wedding is in two weeks! = Eso espero. ¡Mi boda es en dos semanas!
+> «Let me» suena «lémi»: la «t» desaparece.
+== A2 | The Last Ticket | La última entrada | us
+B: Two tickets for the concert, please. = Dos entradas para el concierto, por favor.
+A: I'm sorry, there's only one left. = Lo siento, solo queda una.
+B: Only one? But I'm here with my brother. = ¿Solo una? Pero estoy aquí con mi hermano.
+A: You could come back tomorrow. There's another show. = Podrían volver mañana. Hay otra función.
+B: We can't. We're flying home tonight. = No podemos. Volamos a casa esta noche.
+A: Who likes the band more, you or him? = ¿A quién le gusta más la banda, a usted o a él?
+B: He does. He knows every song. = A él. Se sabe todas las canciones.
+A: Then you know what to do. = Entonces ya sabe qué hacer.
+> «There's only one left»: sube la voz en «one», que es lo importante.
+== A2 | A Day Without Water | Un día sin agua | uk
+A: There's no water again this morning. = Otra vez no hay agua esta mañana.
+B: I know. They're fixing the pipes in our street. = Lo sé. Están arreglando las tuberías de nuestra calle.
+A: When will it come back? = ¿Cuándo volverá?
+B: They said at six o'clock this evening. = Dijeron que a las seis de la tarde.
+A: At six? I can't even make a cup of tea! = ¿A las seis? ¡Ni siquiera puedo hacerme un té!
+B: I bought some bottles. They're under the table. = Compré unas botellas. Están debajo de la mesa.
+A: You're wonderful. Did you think of everything? = Eres maravilloso. ¿Pensaste en todo?
+B: Almost. I forgot to have a shower last night. = Casi. Anoche olvidé bañarme.
+> «A cup of tea» se dice «acápatíi»: «of» se queda en una «a» muy corta.
+== A2 | The Vegetable Garden | El huerto | us
+B: Did you grow all of these yourself? = ¿Cultivaste todo esto tú misma?
+A: Yes, I started last spring with just three plants. = Sí, empecé la primavera pasada con solo tres plantas.
+B: Is it difficult? = ¿Es difícil?
+A: Not really, but you have to be patient. = No mucho, pero hay que tener paciencia.
+B: I killed the last plant I had. = Yo maté la última planta que tuve.
+A: Did you water it every day? = ¿La regabas todos los días?
+B: Twice a day! Was that too much? = ¡Dos veces al día! ¿Era demasiado?
+A: Much too much. Here, take these tomatoes. They're safer with you. = Muchísimo. Toma, llévate estos tomates. Contigo están más seguros.
+> «Did you» suena «dídyu» o «díchu». Úsalo para arrancar preguntas sin trabarte.
+== A2 | A Night in the Mountains | Una noche en la montaña | uk
+A: How was your camping trip? = ¿Qué tal tu campamento?
+B: Cold! It rained all night. = ¡Frío! Llovió toda la noche.
+A: Oh no! Did the tent keep you dry? = ¡Ay, no! ¿La carpa los mantuvo secos?
+B: For about an hour. Then the wind took it. = Por una hora, más o menos. Después se la llevó el viento.
+A: What did you do? = ¿Qué hicieron?
+B: We ran to the car and slept there. = Corrimos al carro y dormimos ahí.
+A: So you won't do it again? = ¿Entonces no lo harás otra vez?
+B: Of course I will. In the morning, we saw the mountains. = Claro que sí. En la mañana vimos las montañas.
+> «For about an hour» se encadena: «forabáutanáuer». La «h» de «hour» no suena.
+== A2 | Too Much Coffee | Demasiado café | us
+A: Is that your fourth coffee today? = ¿Ese es tu cuarto café de hoy?
+B: My fifth. I didn't sleep well last night. = El quinto. No dormí bien anoche.
+A: Maybe you didn't sleep because of the coffee! = ¡Quizá no dormiste por el café!
+B: That's possible. But I can't work without it. = Es posible. Pero no puedo trabajar sin él.
+A: Try some water and a short walk. = Prueba con agua y una caminata corta.
+B: A walk? In the middle of the morning? = ¿Una caminata? ¿A media mañana?
+A: I do it every day, and I feel much better. = Yo lo hago todos los días y me siento mucho mejor.
+B: OK, let's go. We can walk to the café. = Está bien, vamos. Podemos caminar hasta la cafetería.
+> «Because of the coffee»: «because» pierde fuerza y queda «bikós»; el golpe va en «coffee».
+== A2 | Learning to Drive | Aprender a manejar | uk
+B: Are you ready? Start the engine. = ¿Lista? Enciende el motor.
+A: I'm a bit nervous. = Estoy un poco nerviosa.
+B: That's normal. Now look in the mirror. = Es normal. Ahora mira por el espejo.
+A: There's a bus behind us. Should I wait? = Hay un bus detrás. ¿Debo esperar?
+B: Yes, let it pass. Good. Now go slowly. = Sí, déjalo pasar. Bien. Ahora avanza despacio.
+A: I'm driving! I'm really driving! = ¡Estoy manejando! ¡Estoy manejando de verdad!
+B: You are. But that light is red. = Así es. Pero esa luz está en roja.
+A: Oh! Sorry. I was too happy to see it! = ¡Ay! Perdón. ¡Estaba demasiado feliz para verla!
+> «A bit nervous» suena «abítnérvas»: une «a» y «bit» como si fueran una palabra.
+== A2 | The Borrowed Book | El libro prestado | us
+A: I found this on my shelf. Isn't it yours? = Encontré esto en mi estante. ¿No es tuyo?
+B: My book! I was looking for it for two years. = ¡Mi libro! Lo estuve buscando dos años.
+A: I'm so sorry. I forgot I had it. = Lo siento mucho. Olvidé que lo tenía.
+B: I bought another copy last month. = Compré otro ejemplar el mes pasado.
+A: Oh dear. How much was it? = Ay, no. ¿Cuánto costó?
+B: Never mind. Did you enjoy it, at least? = No importa. ¿Al menos te gustó?
+A: To be honest, I never opened it. = La verdad, nunca lo abrí.
+B: Then keep it, and read it this time! = Entonces quédatelo, ¡y esta vez léelo!
+> «Looking for it» se une: «lúkinfórit». La «g» final casi no suena.
+== A2 | The Strange Neighbour | El vecino extraño | uk
+B: Have you seen the new man upstairs? = ¿Has visto al nuevo de arriba?
+A: Only once. He never says hello. = Solo una vez. Nunca saluda.
+B: And he goes out every night at eleven. = Y sale todas las noches a las once.
+A: Maybe he works at night. = Quizá trabaja de noche.
+B: With a big black bag? = ¿Con una bolsa negra grande?
+A: Wait, I hear music. Is that him? = Espera, oigo música. ¿Es él?
+B: It's a violin! It's coming from his flat. = ¡Es un violín! Viene de su departamento.
+A: So that's what's in the bag. = Así que eso es lo que hay en la bolsa.
+> «Goes out» se une con una «z»: «góuzáut».
+== A2 | No Plastic, Please | Sin plástico, por favor | us
+A: Do you need a bag for that? = ¿Necesita una bolsa para eso?
+B: No, thanks. I brought my own. = No, gracias. Traje la mía.
+A: Good for you. Most people still ask for one. = Muy bien. La mayoría todavía pide una.
+B: I used to forget it all the time. = Yo antes la olvidaba siempre.
+A: What changed? = ¿Qué cambió?
+B: My daughter started to draw sad fish on the kitchen door. = Mi hija empezó a dibujar peces tristes en la puerta de la cocina.
+A: Sad fish? = ¿Peces tristes?
+B: Yes. Now I can't leave the house without a bag. = Sí. Ahora no puedo salir de casa sin una bolsa.
+> «Used to» suena «yústa»: una sola «t». Sirve para hablar de lo que hacías antes.
+== A2 | The Job Interview | La entrevista de trabajo | us
+B: So, why do you want to work here? = Entonces, ¿por qué quiere trabajar aquí?
+A: I love animals, and I live near here. = Me encantan los animales y vivo cerca.
+B: Have you ever worked with dogs? = ¿Alguna vez ha trabajado con perros?
+A: No, but I have three at home. = No, pero tengo tres en casa.
+B: This job starts at six in the morning. = Este trabajo empieza a las seis de la mañana.
+A: That's fine. My dogs wake me up at five. = Está bien. Mis perros me despiertan a las cinco.
+B: Can you start on Monday? = ¿Puede empezar el lunes?
+A: I can start right now, if you like! = ¡Puedo empezar ahora mismo, si quiere!
+> «Wake me up» va junto: «uéikmiáp». El golpe fuerte es el último.
+== A2 | The Old Photograph | La fotografía antigua | uk
+A: Grandpa, who is this girl with the bicycle? = Abuelo, ¿quién es esta chica de la bicicleta?
+B: That's your grandmother. She was nineteen. = Es tu abuela. Tenía diecinueve años.
+A: She's beautiful! Where did you meet her? = ¡Es hermosa! ¿Dónde la conociste?
+B: On that road. Her bicycle was broken, and I stopped to help. = En ese camino. Su bicicleta estaba rota y me detuve a ayudar.
+A: Did you fix it? = ¿La arreglaste?
+B: No, I made it worse! = No, ¡la malogré más!
+A: So what happened? = ¿Y qué pasó?
+B: We walked home together. It took three hours. = Caminamos juntos a casa. Tardamos tres horas.
+> «Did you meet her»: la «h» de «her» se pierde y queda «míitar».
+== A2 | At the Airport | En el aeropuerto | us
+B: Can I see your passport, please? = ¿Me muestra su pasaporte, por favor?
+A: Here it is. Is the flight on time? = Aquí está. ¿El vuelo sale a tiempo?
+B: It's an hour late, I'm afraid. = Me temo que tiene una hora de retraso.
+A: That's OK. I have a book. = No hay problema. Tengo un libro.
+B: Would you like a window seat? = ¿Le gustaría un asiento de ventana?
+A: Yes, please. It's my first time on a plane. = Sí, por favor. Es mi primera vez en avión.
+B: Really? Then I'll find you the best one. = ¿En serio? Entonces le buscaré el mejor.
+A: Thank you so much. I'm so excited! = Muchísimas gracias. ¡Estoy muy emocionada!
+> «First time»: la «t» final de «first» se funde con la de «time». Dila una sola vez.
+== A2 | The Noisy Party | La fiesta ruidosa | uk
+A: It's one in the morning, and they're still singing. = Es la una de la mañana y todavía están cantando.
+B: I have to get up at six. = Tengo que levantarme a las seis.
+A: Shall I go and talk to them? = ¿Voy a hablar con ellos?
+B: No, I'll go. You stay here. = No, voy yo. Tú quédate aquí.
+A: That was an hour ago. Where were you? = De eso hace una hora. ¿Dónde estabas?
+B: They were very friendly. They gave me some food. = Fueron muy amables. Me dieron comida.
+A: And the music? = ¿Y la música?
+B: Oh! I forgot to ask about the music. = ¡Ah! Se me olvidó preguntar por la música.
+> «An hour ago» se enlaza: «anáuerágou». Todo suave hasta «ago».
+== A2 | A Letter From Grandma | Una carta de la abuela | us
+B: Nobody writes letters anymore. = Ya nadie escribe cartas.
+A: My grandmother does. I get one every month. = Mi abuela sí. Recibo una cada mes.
+B: What does she write about? = ¿Sobre qué escribe?
+A: Small things. The weather, her cat, the price of bread. = Cosas pequeñas. El clima, su gato, el precio del pan.
+B: Why doesn't she just call you? = ¿Por qué no te llama y ya?
+A: She says you can't keep a phone call in a box. = Dice que una llamada no se puede guardar en una caja.
+B: That's true. Do you keep them all? = Es verdad. ¿Las guardas todas?
+A: Every one. I have more than a hundred. = Todas. Tengo más de cien.
+> «What does she» suena «uódashí»: «does» se encoge porque no es lo importante.
+== A2 | The Football Match | El partido de fútbol | uk
+B: Did you see the match last night? = ¿Viste el partido anoche?
+A: I saw the first half. Then the lights went out. = Vi el primer tiempo. Después se fue la luz.
+B: You missed the best part! We were losing two to nothing. = ¡Te perdiste lo mejor! Íbamos perdiendo dos a cero.
+A: And what happened? = ¿Y qué pasó?
+B: We scored three goals in ten minutes. = Metimos tres goles en diez minutos.
+A: Three? I don't believe you! = ¿Tres? ¡No te creo!
+B: The last one was the most beautiful goal of the year. = El último fue el gol más bonito del año.
+A: I'm never going to forgive my electricity company. = Nunca voy a perdonar a mi compañía de luz.
+> «Went out» se une: «uéntáut». La «t» suena con la vocal siguiente.
+== B1 | The Lucky Mistake | El error con suerte | us
+A: Is it true that you met your husband by mistake? = ¿Es verdad que conociste a tu esposo por error?
+B: My wife, yes. I sent a message to the wrong number. = A mi esposa, sí. Mandé un mensaje a un número equivocado.
+A: What did it say? = ¿Qué decía?
+B: It said, "I've bought the fish, but I forgot the lemons." = Decía: «Ya compré el pescado, pero olvidé los limones».
+A: How romantic! And what did she answer? = ¡Qué romántico! ¿Y ella qué respondió?
+B: She wrote, "I have lemons. Who are you?" = Escribió: «Yo tengo limones. ¿Quién eres?».
+A: I would have blocked you immediately. = Yo te habría bloqueado de inmediato.
+B: Most people would. But we kept writing for three weeks. = La mayoría lo haría. Pero seguimos escribiéndonos tres semanas.
+A: And when you finally met? = ¿Y cuando por fin se conocieron?
+B: She was standing outside the station with a bag of lemons. = Estaba parada afuera de la estación con una bolsa de limones.
+A: So now you always check the number before you write? = ¿Y ahora siempre revisas el número antes de escribir?
+B: Never. Look how well it worked last time. = Nunca. Mira qué bien salió la última vez.
+> «Would have» suena «úudav»: la «h» se pierde. Casi nunca se dice completo.
+== B1 | A Year Without Shopping | Un año sin comprar | uk
+B: You didn't buy any clothes for a whole year. Why? = No compraste ropa durante todo un año. ¿Por qué?
+A: I opened my wardrobe and counted forty-one shirts. = Abrí mi clóset y conté cuarenta y una camisas.
+B: Forty-one! How many did you actually wear? = ¡Cuarenta y una! ¿Cuántas usabas de verdad?
+A: About six. The rest were just waiting. = Unas seis. El resto solo esperaba.
+B: Was it hard to stop? = ¿Fue difícil parar?
+A: The first two months were awful. I used to shop when I was bored. = Los primeros dos meses fueron horribles. Yo compraba cuando me aburría.
+B: So what did you do instead? = ¿Y qué hacías en lugar de eso?
+A: I learned to repair things. I'm quite good with buttons now. = Aprendí a arreglar cosas. Ahora soy bastante buena con los botones.
+B: And when the year was over, did you go shopping? = Y cuando terminó el año, ¿te fuiste de compras?
+A: I went to a shop, walked around for an hour and came home with nothing. = Fui a una tienda, di vueltas una hora y volví a casa sin nada.
+B: Were you disappointed? = ¿Te decepcionaste?
+A: No. It felt like leaving a party at exactly the right time. = No. Fue como irse de una fiesta en el momento justo.
+> «Walked around» se une: «uóktaráund». La «-ed» suena «t» y se pega a la vocal.
+== B1 | The Village Cinema | El cine del pueblo | us
+A: Your town has a cinema with only twenty seats. = Tu pueblo tiene un cine de solo veinte asientos.
+B: Twenty-two. We found two more chairs last month. = Veintidós. El mes pasado encontramos dos sillas más.
+A: Who started it? = ¿Quién lo empezó?
+B: A retired teacher called Rose. She was tired of watching films alone. = Una profesora jubilada que se llama Rose. Estaba cansada de ver películas sola.
+A: And people actually come? = ¿Y la gente de verdad va?
+B: Every Friday. If you don't arrive early, you sit on the floor. = Todos los viernes. Si no llegas temprano, te sientas en el piso.
+A: How do you choose the film? = ¿Cómo eligen la película?
+B: We vote, and then we argue about the result for a week. = Votamos y después discutimos el resultado una semana.
+A: Has anything ever gone wrong? = ¿Alguna vez salió algo mal?
+B: Once the sound stopped in the middle of a love scene. = Una vez se fue el sonido en medio de una escena de amor.
+A: Oh no. What did you do? = Ay, no. ¿Qué hicieron?
+B: Two farmers stood up and did the voices. It was much better than the film. = Dos agricultores se pararon e hicieron las voces. Fue mucho mejor que la película.
+> «Gone wrong»: la «w» de «wrong» no suena. Di «góun róng».
+== B1 | Sleeping on a Train | Dormir en un tren | uk
+B: You took a train for three days. Weren't you bored? = Viajaste tres días en tren. ¿No te aburriste?
+A: I thought I would be, so I packed five books. = Pensé que sí, así que llevé cinco libros.
+B: How many did you read? = ¿Cuántos leíste?
+A: Half of one. There was always something outside the window. = La mitad de uno. Siempre había algo en la ventana.
+B: What was the best part? = ¿Qué fue lo mejor?
+A: The nights. You fall asleep in one country and wake up in another. = Las noches. Te duermes en un país y despiertas en otro.
+B: And the worst part? = ¿Y lo peor?
+A: The man below me, who snored like a tractor. = El hombre de la cama de abajo, que roncaba como un tractor.
+B: Did you ask him to stop? = ¿Le pediste que parara?
+A: I couldn't. He had shared his dinner with me. = No pude. Había compartido su cena conmigo.
+B: Would you do it again? = ¿Lo harías otra vez?
+A: Tomorrow, if I could. But I'd bring one book and some earplugs. = Mañana, si pudiera. Pero llevaría un solo libro y tapones para los oídos.
+> «Fall asleep» se une: «fólasliip». La «l» pasa a la «a» siguiente.
+== B1 | The Smallest House | La casa más pequeña | us
+A: So you sold your house and moved into a van. = Entonces vendiste tu casa y te mudaste a una camioneta.
+B: It sounds crazy when you say it like that. = Suena loco cuando lo dices así.
+A: How did your family react? = ¿Cómo reaccionó tu familia?
+B: My mother cried. My brother asked if he could have my sofa. = Mi mamá lloró. Mi hermano preguntó si podía quedarse con mi sofá.
+A: What do you miss the most? = ¿Qué es lo que más extrañas?
+B: Hot showers, and being able to stand up straight. = Las duchas calientes y poder pararme derecho.
+A: And what don't you miss at all? = ¿Y qué no extrañas para nada?
+B: Cleaning. It takes me four minutes now. = Limpiar. Ahora me toma cuatro minutos.
+A: Do you feel lonely sometimes? = ¿A veces te sientes solo?
+B: Less than before. People knock on my door because they're curious. = Menos que antes. La gente toca mi puerta porque tiene curiosidad.
+A: Will you ever live in a normal house again? = ¿Volverás a vivir en una casa normal?
+B: Probably. But first I want to see where this road goes. = Es probable. Pero primero quiero ver adónde va este camino.
+> «Being able to» suena «bíineibolta»: fluido, sin separar las palabras.
+== B1 | My Father's Restaurant | El restaurante de mi papá | us
+B: You grew up in your father's restaurant, didn't you? = Creciste en el restaurante de tu papá, ¿no?
+A: Yes. I did my homework on a table next to the kitchen. = Sí. Hacía la tarea en una mesa al lado de la cocina.
+B: That must have been noisy. = Debió de ser ruidoso.
+A: It was, and everybody helped me. The cook was excellent at maths. = Sí, y todos me ayudaban. El cocinero era excelente en matemáticas.
+B: Did you want to work there when you were older? = ¿Querías trabajar ahí de grande?
+A: Not at all. I wanted to be anywhere else. = Para nada. Quería estar en cualquier otro lugar.
+B: But here you are. = Pero aquí estás.
+A: My father got ill, and I came back for two weeks. That was nine years ago. = Mi papá se enfermó y volví por dos semanas. De eso hace nueve años.
+B: Have you changed anything? = ¿Has cambiado algo?
+A: The menu, the chairs, the lights. But not that table. = El menú, las sillas, las luces. Pero no esa mesa.
+B: Why not? = ¿Por qué no?
+A: My son does his homework there now. = Ahora mi hijo hace ahí la tarea.
+> «Must have been» se reduce a «mástavbin». Apóyate solo en «noisy».
+== B1 | Talking to Strangers | Hablar con desconocidos | uk
+A: For a month, you spoke to one stranger every day. = Durante un mes hablaste con un desconocido al día.
+B: That was the idea. I'm shy, and I wanted to change that. = Esa era la idea. Soy tímido y quería cambiarlo.
+A: How was the first day? = ¿Cómo fue el primer día?
+B: Terrible. I asked a woman what time it was, and there was a clock behind her. = Terrible. Le pregunté la hora a una mujer y había un reloj detrás de ella.
+A: Did it get easier? = ¿Se hizo más fácil?
+B: After a week, yes. I learned that a real question works best. = Después de una semana, sí. Aprendí que lo mejor es una pregunta de verdad.
+A: For example? = ¿Por ejemplo?
+B: I asked an old man why he was carrying a ladder on the bus. = Le pregunté a un señor mayor por qué llevaba una escalera en el bus.
+A: And why was he? = ¿Y por qué la llevaba?
+B: He was going to change a light bulb for his sister. He does it every year. = Iba a cambiarle un foco a su hermana. Lo hace todos los años.
+A: That's lovely. Are you still shy? = Qué lindo. ¿Sigues siendo tímido?
+B: Yes. But now I know that everyone else is, too. = Sí. Pero ahora sé que todos los demás también.
+> «Asked an» suena «áastan»: la «k» casi se pierde entre tantas consonantes.
+== B1 | The Empty Office | La oficina vacía | us
+A: I went back to the office today, after two years at home. = Hoy volví a la oficina, después de dos años en casa.
+B: How did it feel? = ¿Qué se sintió?
+A: Strange. My plant was dead, and my calendar still said March. = Raro. Mi planta estaba muerta y mi calendario seguía en marzo.
+B: Were your colleagues there? = ¿Estaban tus compañeros?
+A: Only three of them. We didn't know whether to hug or shake hands. = Solo tres. No sabíamos si abrazarnos o darnos la mano.
+B: So what did you do? = ¿Y qué hicieron?
+A: We waved, like people on a screen. = Nos saludamos con la mano, como en una pantalla.
+B: Did you get any work done? = ¿Avanzaste algo de trabajo?
+A: Hardly any. We talked until lunch, and then we went for a walk. = Casi nada. Conversamos hasta el almuerzo y luego salimos a caminar.
+B: Your boss won't be happy. = Tu jefe no va a estar contento.
+A: She was one of the three! = ¡Ella era una de las tres!
+B: Then I'd go back tomorrow, if I were you. = Entonces yo volvería mañana, si fuera tú.
+> «Shake hands»: la «h» se suaviza después de la «k»: «shéikhánds», todo junto.
+== B1 | Bread From Scratch | Pan hecho en casa | uk
+B: I tried your bread recipe, and it was a disaster. = Probé tu receta de pan y fue un desastre.
+A: What happened? = ¿Qué pasó?
+B: It didn't rise. It looked like a plate. = No creció. Parecía un plato.
+A: Was the water too hot? = ¿El agua estaba muy caliente?
+B: I don't know. I just used the kettle. = No sé. Usé la tetera y ya.
+A: There's your problem. Boiling water kills the yeast. = Ahí está el problema. El agua hirviendo mata la levadura.
+B: You could have told me! = ¡Me lo podrías haber dicho!
+A: It's on the second line of the recipe. = Está en la segunda línea de la receta.
+B: I only looked at the picture. = Solo miré la foto.
+A: Then try again. This time, the water should feel like a warm bath. = Entonces inténtalo otra vez. Esta vez el agua debe sentirse como un baño tibio.
+B: And how long do I have to wait? = ¿Y cuánto tengo que esperar?
+A: Until it's twice as big. Go out, call a friend, forget about it. = Hasta que crezca al doble. Sal, llama a un amigo, olvídate.
+> «Could have told me»: «cúdav tóuldmi». El «have» es apenas una «av».
+== B1 | The Language App | La aplicación de idiomas | us
+A: You've studied English for a year. Can I ask you something? = Llevas un año estudiando inglés. ¿Te puedo preguntar algo?
+B: Of course, as long as you speak slowly. = Claro, siempre que hables despacio.
+A: What helped you the most? = ¿Qué te ayudó más?
+B: Talking to myself. I know it sounds strange. = Hablar solo. Sé que suena raro.
+A: What do you talk about? = ¿De qué hablas?
+B: Whatever I'm doing. "I'm washing the cup. The cup is dirty." = De lo que esté haciendo. «Estoy lavando la taza. La taza está sucia».
+A: Does anybody hear you? = ¿Alguien te oye?
+B: My neighbour does. She thinks I live with someone. = Mi vecina. Cree que vivo con alguien.
+A: And what was the hardest thing? = ¿Y qué fue lo más difícil?
+B: Understanding people on the phone. You can't see their mouths. = Entender a la gente por teléfono. No les ves la boca.
+A: What would you say to someone who's starting today? = ¿Qué le dirías a alguien que empieza hoy?
+B: Make mistakes early. They're cheaper at the beginning. = Equivócate pronto. Los errores salen más baratos al comienzo.
+> «As long as you» suena «aslóngashu»: la «s» y la «y» se mezclan en una «sh».
+== B1 | The Lost Wallet | La billetera perdida | uk
+B: Somebody found my wallet and posted it back to me. = Alguien encontró mi billetera y me la mandó por correo.
+A: Really? With the money inside? = ¿En serio? ¿Con el dinero adentro?
+B: Every coin. And there was a letter with it. = Cada moneda. Y venía con una carta.
+A: What did the letter say? = ¿Qué decía la carta?
+B: That he had found it on a beach, and that he liked my dog. = Que la había encontrado en una playa y que le gustaba mi perro.
+A: Your dog? = ¿Tu perro?
+B: I keep his photo in there. = Llevo ahí su foto.
+A: Did he leave his name? = ¿Dejó su nombre?
+B: No name, no address. I've been thinking about him all week. = Ni nombre ni dirección. He pensado en él toda la semana.
+A: What would you do if you could find him? = ¿Qué harías si lo pudieras encontrar?
+B: I'd take him to dinner, and the dog would come as well. = Lo invitaría a cenar, y el perro también iría.
+A: Well, you could always lose it again. = Bueno, siempre puedes perderla otra vez.
+> «Posted it back» se encadena: «póustiditbák». La «-ed» aquí sí es una sílaba: «id».
+== B1 | Learning to Swim at Sixty | Aprender a nadar a los sesenta | us
+A: My mother has just learned to swim. She's sixty-three. = Mi mamá acaba de aprender a nadar. Tiene sesenta y tres.
+B: That's amazing. Why now? = Qué increíble. ¿Por qué ahora?
+A: She was tired of sitting on the beach with everybody's bags. = Estaba cansada de quedarse en la playa con las cosas de todos.
+B: Was she afraid at first? = ¿Tenía miedo al principio?
+A: Terrified. She held the teacher's arm so tightly that it turned blue. = Pánico. Le apretaba tanto el brazo al profesor que se le puso morado.
+B: How long did it take? = ¿Cuánto le tomó?
+A: Eight months. Some days she only put her face in the water. = Ocho meses. Algunos días solo metía la cara en el agua.
+B: I would have given up. = Yo me habría rendido.
+A: She nearly did. Then my daughter said, "Grandma, I'll wait for you." = Casi lo hace. Entonces mi hija le dijo: «Abuela, yo te espero».
+B: And did they swim together? = ¿Y nadaron juntas?
+A: Last Sunday. I stayed on the beach with the bags. = El domingo pasado. Yo me quedé en la playa con las cosas.
+B: I think it's your turn for lessons. = Creo que ahora te tocan a ti las clases.
+> «Given up» se une: «guívenap». Recuerda: «give up» significa rendirse.
+== B1 | The Night Market | El mercado nocturno | us
+B: Where are all these people going at midnight? = ¿Adónde va toda esta gente a medianoche?
+A: To the market. It only opens when the shops close. = Al mercado. Solo abre cuando cierran las tiendas.
+B: What can you buy there? = ¿Qué se puede comprar?
+A: Everything. Soup, socks, old radios, and live crabs. = De todo. Sopa, medias, radios viejas y cangrejos vivos.
+B: Is the food safe to eat? = ¿La comida es segura?
+A: Choose the stall with the longest queue, and you'll be fine. = Elige el puesto con la cola más larga y estarás bien.
+B: What's that smell? = ¿Qué es ese olor?
+A: Grilled corn with butter. You have to try it. = Choclo a la parrilla con mantequilla. Tienes que probarlo.
+B: It's delicious! How much do I owe you? = ¡Está delicioso! ¿Cuánto te debo?
+A: Nothing, but you're buying the soup. = Nada, pero tú pagas la sopa.
+B: I was planning to go to bed early tonight. = Pensaba acostarme temprano hoy.
+A: Everybody says that the first time. = Todos dicen eso la primera vez.
+> «You have to try it»: «yu jáfta tráiit». El golpe musical va en «try».
+== B1 | The Silent Phone | El teléfono que no suena | uk
+A: I've been waiting for a phone call since Monday. = Llevo desde el lunes esperando una llamada.
+B: Is it about the flat? = ¿Es por el departamento?
+A: Yes. They said they'd ring by Wednesday, and it's already Friday. = Sí. Dijeron que llamarían a más tardar el miércoles, y ya es viernes.
+B: Why don't you ring them? = ¿Por qué no los llamas tú?
+A: I don't want to seem desperate. = No quiero parecer desesperada.
+B: But you are desperate. You're sleeping on my sofa. = Pero lo estás. Estás durmiendo en mi sofá.
+A: That's a fair point. What should I say? = Tienes razón. ¿Qué debería decir?
+B: Just say you're still interested and ask if they need anything else. = Solo di que sigues interesada y pregunta si necesitan algo más.
+A: And if they've given it to someone else? = ¿Y si ya se lo dieron a otra persona?
+B: Then at least you'll know, and we can keep looking. = Entonces al menos lo sabrás, y seguimos buscando.
+A: All right, I'm ringing. Oh, wait. My phone is on silent. = Está bien, voy a llamar. Ay, espera. Mi teléfono está en silencio.
+B: How many missed calls? = ¿Cuántas llamadas perdidas?
+> «Said they'd ring»: la «d» de «they'd» casi no suena, pero dice «llamarían».
+== B1 | Music at Work | Música en el trabajo | us
+B: Do you always listen to music when you work? = ¿Siempre escuchas música cuando trabajas?
+A: It depends on what I'm doing. = Depende de lo que esté haciendo.
+B: I can't write a single word if somebody is singing. = Yo no puedo escribir ni una palabra si alguien está cantando.
+A: Me neither. For writing, I need music without words. = Yo tampoco. Para escribir necesito música sin letra.
+B: And when do you listen to songs? = ¿Y cuándo escuchas canciones?
+A: When the job is boring, like cleaning up my email. = Cuando el trabajo es aburrido, como ordenar mi correo.
+B: Does it make you faster? = ¿Te hace más rápida?
+A: I'm not sure, but it makes me happier. = No estoy segura, pero me pone más contenta.
+B: My boss says that music is a distraction. = Mi jefe dice que la música distrae.
+A: Your boss whistles all day long. I've heard him. = Tu jefe silba todo el día. Lo he oído.
+B: True. And it's always the same song. = Cierto. Y siempre es la misma canción.
+A: Then you need headphones more than I do. = Entonces necesitas audífonos más que yo.
+> «Depends on what I'm doing»: todo baja hasta «doing». Es una sola ola, no cinco palabras.
+== B1 | The Community Fridge | La refrigeradora del barrio | uk
+A: There's a fridge in the middle of your street. = Hay una refrigeradora en medio de tu calle.
+B: It belongs to everybody. You leave food, or you take food. = Es de todos. Dejas comida o te llevas comida.
+A: And nobody has to pay? = ¿Y nadie tiene que pagar?
+B: Nobody pays, and nobody asks questions. = Nadie paga y nadie hace preguntas.
+A: Who looks after it? = ¿Quién la cuida?
+B: We take turns. I clean it on Thursdays. = Nos turnamos. Yo la limpio los jueves.
+A: What kind of things do people leave? = ¿Qué cosas deja la gente?
+B: Vegetables, mostly. But once somebody left a whole wedding cake. = Verduras, sobre todo. Pero una vez alguien dejó una torta de bodas entera.
+A: Had the wedding been cancelled? = ¿Se había cancelado la boda?
+B: We never found out. There was a note that said, "Please enjoy it." = Nunca lo supimos. Había una nota que decía: «Por favor, disfrútenla».
+A: That's a bit sad. = Es un poco triste.
+B: Perhaps. But that evening the whole street had cake. = Quizá. Pero esa noche toda la calle comió torta.
+> «Looks after it» se une: «lúksáafterit». «Look after» es cuidar, no mirar.
+== B1 | Growing Up Between Two Houses | Crecer entre dos casas | us
+B: Your parents separated when you were seven. What do you remember? = Tus padres se separaron cuando tenías siete años. ¿Qué recuerdas?
+A: The suitcase. I packed it every Friday. = La maleta. La hacía todos los viernes.
+B: That sounds difficult. = Suena difícil.
+A: It was normal for me. I had two beds and two toothbrushes. = Para mí era normal. Tenía dos camas y dos cepillos de dientes.
+B: Did you ever forget anything? = ¿Alguna vez olvidaste algo?
+A: Always the same thing, my school shoes. = Siempre lo mismo, los zapatos del colegio.
+B: So what happened on Mondays? = ¿Y qué pasaba los lunes?
+A: My father drove them across the city before breakfast. = Mi papá los llevaba de una punta a otra de la ciudad antes del desayuno.
+B: He never just bought another pair? = ¿Nunca compró otro par y ya?
+A: I asked him that last year. = Eso le pregunté el año pasado.
+B: And what did he say? = ¿Y qué dijo?
+A: He said, "Then I wouldn't have seen you on Mondays." = Dijo: «Entonces no te habría visto los lunes».
+> «Wouldn't have seen»: «úudntav síin». La «t» se corta en seco, sin soltar aire.
+== B1 | The Weather Man | El hombre del clima | uk
+A: You've written down the weather every day for thirty years. = Has anotado el clima todos los días durante treinta años.
+B: Thirty-one in June. I've only missed four days. = Treinta y uno en junio. Solo me faltan cuatro días.
+A: What happened on those four days? = ¿Qué pasó esos cuatro días?
+B: Two weddings, one funeral, and a very bad cold. = Dos bodas, un entierro y un resfriado muy fuerte.
+A: Why did you start? = ¿Por qué empezaste?
+B: I had an argument with my neighbour about the rain. = Discutí con mi vecino sobre la lluvia.
+A: An argument about rain? = ¿Una discusión sobre la lluvia?
+B: He said that it used to rain more. I wanted to prove he was wrong. = Dijo que antes llovía más. Quería demostrar que se equivocaba.
+A: And was he wrong? = ¿Y se equivocaba?
+B: No, he was right. It took me twenty years to find out. = No, tenía razón. Tardé veinte años en saberlo.
+A: Did you tell him? = ¿Se lo dijiste?
+B: I did. He said, "Well, at least you've kept busy." = Sí. Dijo: «Bueno, al menos te mantuviste ocupado».
+> «It took me twenty years»: «twenty» suena «tuéni» en mucha gente. Las dos formas valen.
+== B2 | The Slow Town | El pueblo lento | us
+A: Your town voted to get rid of its traffic lights. = Tu pueblo votó por quitar sus semáforos.
+B: All seven of them. It was the longest meeting we've ever had. = Los siete. Fue la reunión más larga que hemos tenido.
+A: I would have expected chaos. = Yo habría esperado un caos.
+B: So did I. For the first week, nobody knew who should go first. = Yo también. La primera semana nadie sabía quién debía pasar primero.
+A: And then what changed? = ¿Y después qué cambió?
+B: People started looking at each other. You can't wave at a traffic light. = La gente empezó a mirarse. A un semáforo no le puedes hacer señas.
+A: Were there more accidents? = ¿Hubo más accidentes?
+B: Fewer, as it turned out. When you're unsure, you slow down. = Menos, al final. Cuando no estás seguro, bajas la velocidad.
+A: That goes against everything I've been taught. = Eso va contra todo lo que me han enseñado.
+B: It does feel wrong. We tend to think that rules keep us safe. = Se siente raro. Solemos creer que las reglas nos protegen.
+A: So rules don't matter? = ¿Entonces las reglas no importan?
+B: They do, but attention matters more, and a green light switches it off. = Sí importan, pero la atención importa más, y una luz verde la apaga.
+A: Would it work in a big city? = ¿Funcionaría en una ciudad grande?
+B: I doubt it. But I'd love to be there on the first morning. = Lo dudo. Pero me encantaría estar ahí la primera mañana.
+> «As it turned out» fluye: «asitérndáut». Es una muletilla útil para contar cómo acabó algo.
+== B2 | Quitting a Good Job | Dejar un buen trabajo | uk
+B: You left a job that most people would fight for. = Dejaste un trabajo por el que muchos pelearían.
+A: That's exactly what my mother said, only louder. = Eso mismo dijo mi mamá, pero más fuerte.
+B: Was the work that bad? = ¿Era tan malo el trabajo?
+A: Not at all. The pay was good, and I liked my team. = Para nada. El sueldo era bueno y me caía bien mi equipo.
+B: Then I don't get it. What made you leave? = Entonces no entiendo. ¿Qué te hizo irte?
+A: I caught myself counting the years until I could retire. = Me sorprendí contando los años que faltaban para jubilarme.
+B: How old were you? = ¿Cuántos años tenías?
+A: Thirty-four. I had twenty-nine to go. = Treinta y cuatro. Me faltaban veintinueve.
+B: Ouch. Did you have a plan? = Uf. ¿Tenías un plan?
+A: I had some savings and a list of things I was curious about. = Tenía unos ahorros y una lista de cosas que me daban curiosidad.
+B: And now you make wooden boats. = Y ahora haces botes de madera.
+A: I do, and I earn about half of what I used to. = Sí, y gano más o menos la mitad que antes.
+B: Any regrets? = ¿Te arrepientes de algo?
+A: Only on rainy days, when the workshop leaks and nobody's buying. = Solo los días de lluvia, cuando el taller gotea y nadie compra.
+> «What made you leave» suena «uotméidyu líiv». Después de «made you» va el verbo sin «to».
+== B2 | Why We Queue | Por qué hacemos cola | us
+A: You study queues for a living. How did that happen? = Te ganas la vida estudiando colas. ¿Cómo pasó?
+B: I was waiting at a bank, and I got curious instead of angry. = Estaba esperando en un banco y, en vez de molestarme, me dio curiosidad.
+A: What's the first thing you noticed? = ¿Qué fue lo primero que notaste?
+B: That people don't mind waiting nearly as much as they mind unfairness. = Que a la gente no le molesta tanto esperar como la injusticia.
+A: You mean when somebody jumps the queue. = Te refieres a cuando alguien se cuela.
+B: Right. One person cuts in, and twenty strangers become a team. = Exacto. Una persona se mete y veinte desconocidos se vuelven un equipo.
+A: Is there a way to make waiting feel shorter? = ¿Hay forma de que la espera parezca más corta?
+B: Give people something to look at. That's why there are mirrors next to lifts. = Darle a la gente algo que mirar. Por eso hay espejos junto a los ascensores.
+A: Seriously? They're not there for decoration? = ¿En serio? ¿No son decoración?
+B: The story goes that complaints stopped as soon as they were put up. = Cuentan que las quejas pararon apenas los pusieron.
+A: So we'd rather look at ourselves than at the clock. = O sea que preferimos mirarnos a nosotros que al reloj.
+B: Wouldn't you? The clock never looks any better. = ¿Tú no? El reloj nunca se ve mejor.
+> «As soon as they were» se aplana: «asúunas déiuer». El acento llega en «put up».
+== B2 | The Apology | La disculpa | uk
+A: What makes a good apology, in your opinion? = ¿Qué hace que una disculpa sea buena, según tú?
+B: Well, for a start, it shouldn't contain the word "but". = Bueno, para empezar, no debería llevar la palabra «pero».
+A: "I'm sorry, but I was tired." I've said that a hundred times. = «Perdón, pero estaba cansada». Lo he dicho cien veces.
+B: We all have. What the other person hears is an excuse. = Todos lo hemos dicho. Lo que oye la otra persona es una excusa.
+A: So what should I say instead? = ¿Y qué debería decir?
+B: Say what you did, without making it smaller. = Di lo que hiciste, sin achicarlo.
+A: That sounds painfully simple. = Suena dolorosamente simple.
+B: It is, until you try it. I once practised in front of a mirror. = Lo es, hasta que lo intentas. Una vez practiqué frente a un espejo.
+A: Who were you apologising to? = ¿A quién le pedías disculpas?
+B: My brother. We hadn't spoken for six years. = A mi hermano. No nos hablábamos hacía seis años.
+A: And did he forgive you? = ¿Y te perdonó?
+B: He listened, and then he said, "You've still got my bicycle." = Me escuchó y luego dijo: «Todavía tienes mi bicicleta».
+A: I take it that was a yes. = Supongo que eso era un sí.
+B: It was the nicest thing he'd said to me in years. = Fue lo más lindo que me había dicho en años.
+> «I take it that» significa «supongo que». Se dice rápido: «aitéikit dat».
+== B2 | The Plant That Wouldn't Die | La planta que no moría | us
+B: You've had the same plant for twenty-six years. = Has tenido la misma planta veintiséis años.
+A: It's survived three flats, two cats and a fire. = Ha sobrevivido a tres departamentos, dos gatos y un incendio.
+B: A fire? How on earth did it survive that? = ¿Un incendio? ¿Cómo diablos sobrevivió a eso?
+A: I'd left it on the balcony by accident. = La había dejado en el balcón sin querer.
+B: So being forgotten saved its life. = Entonces que la olvidaras le salvó la vida.
+A: Exactly. I've thought about that more than I should admit. = Exacto. Lo he pensado más de lo que debería admitir.
+B: Where did you get it in the first place? = ¿Y de dónde la sacaste?
+A: It was a leaving present from a job I couldn't stand. = Fue un regalo de despedida de un trabajo que no soportaba.
+B: And you kept it all the same? = ¿Y aun así la conservaste?
+A: I meant to throw it away, but it kept growing. = Pensaba botarla, pero siguió creciendo.
+B: Does it have a name? = ¿Tiene nombre?
+A: It's named after my old boss. I enjoy cutting it back. = Se llama como mi antiguo jefe. Disfruto podándola.
+> «Meant to throw» suena «mentutróu»: una sola «t» entre «meant» y «to».
+== B2 | The Fake Review | La reseña falsa | uk
+B: You used to write fake reviews. Did I hear that correctly? = Antes escribías reseñas falsas. ¿Oí bien?
+A: For about four months, when I was a student. I'm not proud of it. = Unos cuatro meses, cuando era estudiante. No me enorgullece.
+B: What did you review? = ¿Qué reseñabas?
+A: Hotels I had never been to, mostly. I must have slept in forty of them. = Hoteles donde nunca había estado, sobre todo. Habré dormido en unos cuarenta.
+B: How did you make them sound real? = ¿Cómo hacías que sonaran reales?
+A: By complaining. If everything is perfect, nobody believes you. = Quejándome. Si todo es perfecto, nadie te cree.
+B: So you'd add a small problem. = Así que agregabas un problema pequeño.
+A: Always the same one. I said that the coffee was a little weak. = Siempre el mismo. Decía que el café estaba un poco aguado.
+B: What made you stop? = ¿Qué te hizo parar?
+A: My parents booked one of those hotels for their anniversary. = Mis papás reservaron uno de esos hoteles para su aniversario.
+B: Because of your review? = ¿Por tu reseña?
+A: They read it out to me over dinner. I couldn't look up from my plate. = Me la leyeron durante la cena. No pude levantar la vista del plato.
+B: And how was the hotel? = ¿Y qué tal el hotel?
+A: Awful. But apparently the coffee was excellent. = Horrible. Pero al parecer el café era excelente.
+> «Must have slept»: «mástav slépt». Así se hace una suposición sobre el pasado.
+== B2 | Running a Night Shift | El turno de noche | us
+A: What does a hospital sound like at four in the morning? = ¿A qué suena un hospital a las cuatro de la mañana?
+B: Quieter than you'd think. You can hear the machines breathing. = Más silencioso de lo que crees. Oyes respirar a las máquinas.
+A: You've been a night nurse for eleven years, haven't you? = Llevas once años como enfermero de noche, ¿no?
+B: I have, and I've given up explaining why I like it. = Sí, y ya dejé de explicar por qué me gusta.
+A: Try me. = Inténtalo conmigo.
+B: During the day, patients are brave. At night, they tell you the truth. = De día los pacientes son valientes. De noche te dicen la verdad.
+A: What do they want to talk about? = ¿De qué quieren hablar?
+B: Hardly ever about being ill. They talk about dogs, and old jobs, and people they let down. = Casi nunca de la enfermedad. Hablan de perros, de antiguos trabajos y de gente a la que le fallaron.
+A: Do you have to find the right words? = ¿Tienes que encontrar las palabras justas?
+B: I used to think so. Now I just bring tea and sit down. = Antes creía que sí. Ahora solo llevo té y me siento.
+A: And what happens when you go home? = ¿Y qué pasa cuando vuelves a casa?
+B: I walk against the crowd. Everybody is starting, and I've finished. = Camino contra la corriente. Todos empiezan y yo ya terminé.
+> «People they let down» baja de tono al final: así se cierra una lista triste.
+== B2 | The Price of Free | El precio de lo gratis | uk
+A: You deleted eleven free apps in one afternoon. = Borraste once aplicaciones gratis en una tarde.
+B: I'd finally read what one of them was collecting. = Por fin había leído lo que una de ellas recopilaba.
+A: Let me guess, your location? = A ver, ¿tu ubicación?
+B: My location, my contacts, and how long I looked at each photo. = Mi ubicación, mis contactos y cuánto tiempo miraba cada foto.
+A: What was the app supposed to do? = ¿Y para qué servía la aplicación?
+B: It was a torch. It turned a light on and off. = Era una linterna. Prendía y apagaba una luz.
+A: That's a lot of information for a light. = Es mucha información para una luz.
+B: There's an old saying: if you're not paying, you're the product. = Hay un dicho viejo: si no estás pagando, el producto eres tú.
+A: Isn't that a bit unfair? Some free things really are free. = ¿No es un poco injusto? Algunas cosas gratis sí lo son.
+B: Fair enough. Libraries, for instance, or your grandmother's advice. = Es cierto. Las bibliotecas, por ejemplo, o los consejos de tu abuela.
+A: So how do you decide what to keep? = ¿Y cómo decides qué conservar?
+B: I ask myself whether I'd pay a pound for it. = Me pregunto si pagaría una libra por ella.
+A: And if the answer is no? = ¿Y si la respuesta es no?
+B: Then I wonder who's paying instead. = Entonces me pregunto quién está pagando.
+> «Supposed to do» suena «sapóusta dú»: una sola «t» en el medio.
+== B2 | The Neighbours' War | La guerra de los vecinos | us
+B: How long did this argument about the tree go on? = ¿Cuánto duró esa pelea por el árbol?
+A: Nine years. It started with one branch over the fence. = Nueve años. Empezó con una rama sobre la cerca.
+B: And nobody simply cut it off? = ¿Y nadie la cortó y ya?
+A: That would have been far too easy. We wrote letters instead. = Habría sido demasiado fácil. Mejor nos escribimos cartas.
+B: To someone who lived ten metres away? = ¿A alguien que vivía a diez metros?
+A: I even paid a lawyer. He told me to buy a pair of scissors. = Hasta pagué un abogado. Me dijo que comprara unas tijeras.
+B: So what finally ended it? = ¿Y qué le puso fin?
+A: A storm. The whole tree came down across both gardens. = Una tormenta. El árbol entero cayó sobre los dos jardines.
+B: You must have been relieved. = Debiste de sentir alivio.
+A: I thought I would be. But the two of us stood there, feeling rather lost. = Eso creí. Pero ahí estábamos los dos, sintiéndonos medio perdidos.
+B: What did you end up doing? = ¿Qué terminaron haciendo?
+A: We chopped it up together. It took us three weekends. = Lo cortamos juntos. Nos tomó tres fines de semana.
+B: And now? = ¿Y ahora?
+A: He's planted a new one. I said he could put it wherever he liked. = Plantó uno nuevo. Le dije que lo pusiera donde quisiera.
+> «End up doing» se une: «éndap dúuin». Significa «terminar haciendo algo».
+== B2 | Teaching a Robot to Joke | Enseñarle a un robot a bromear | uk
+A: Your team spent a year teaching a computer to tell jokes. = Tu equipo pasó un año enseñándole a una computadora a contar chistes.
+B: And for the first ten months, nobody laughed. = Y durante los primeros diez meses nadie se rio.
+A: What was it getting wrong? = ¿En qué fallaba?
+B: It knew what a joke looks like, but not when to stop. = Sabía qué forma tiene un chiste, pero no cuándo callarse.
+A: Can you give me an example? = ¿Me das un ejemplo?
+B: It would tell a decent joke and then explain it for two paragraphs. = Contaba un chiste decente y luego lo explicaba en dos párrafos.
+A: I've got an uncle who does that. = Tengo un tío que hace eso.
+B: Everyone has. In fact, that gave us the idea of using real families. = Todos tenemos uno. De hecho, eso nos dio la idea de usar familias reales.
+A: You recorded family dinners? = ¿Grabaron cenas familiares?
+B: Hundreds of hours, with permission. And we discovered something odd. = Cientos de horas, con permiso. Y descubrimos algo curioso.
+A: Go on. = Sigue.
+B: Most of the laughter had nothing to do with jokes. = La mayoría de las risas no tenía nada que ver con los chistes.
+A: So what were people laughing at? = ¿Entonces de qué se reía la gente?
+B: At being together, as far as we could tell. That's rather hard to program. = De estar juntos, hasta donde pudimos ver. Eso es bastante difícil de programar.
+> «Nothing to do with» suena «náthingtadú uiz»: el «to» se reduce a «ta».
+== B2 | The Map Collector | El coleccionista de mapas | us
+B: I collect maps with mistakes on them. = Colecciono mapas con errores.
+A: Why would anyone want a map that's wrong? = ¿Por qué alguien querría un mapa equivocado?
+B: Because a mistake tells you what people were hoping for. = Porque un error te dice qué esperaba la gente.
+A: I'm not sure I follow. = No sé si te sigo.
+B: I have one from the seventeenth century that shows California as an island. = Tengo uno del siglo diecisiete que muestra California como una isla.
+A: An island! Did nobody go and check? = ¡Una isla! ¿Nadie fue a comprobarlo?
+B: Several people did, but the island sold better. = Varios lo hicieron, pero la isla se vendía mejor.
+A: So the error survived because it was attractive. = Entonces el error sobrevivió porque era atractivo.
+B: For more than a hundred years. It makes you wonder about our own maps. = Durante más de cien años. Te hace dudar de nuestros propios mapas.
+A: Surely satellites have put an end to all that. = Seguro que los satélites acabaron con todo eso.
+B: They've fixed the coastlines. The mistakes have simply moved somewhere else. = Arreglaron las costas. Los errores simplemente se mudaron a otro lado.
+A: Where to? = ¿Adónde?
+B: Ask me in three hundred years. = Pregúntame en trescientos años.
+> «It makes you wonder»: «itméiksiu uánder». Después de «makes you» va el verbo solo.
+== B2 | Alone on Purpose | A solas por decisión | uk
+A: You eat out alone once a week, and you actually enjoy it. = Sales a comer solo una vez por semana y de verdad lo disfrutas.
+B: Alone, yes. The first time, I hid behind a newspaper. = Solo, sí. La primera vez me escondí detrás de un periódico.
+A: What were you afraid of? = ¿De qué tenías miedo?
+B: That people would feel sorry for me. = De que la gente sintiera pena por mí.
+A: And did they? = ¿Y la sintió?
+B: They didn't even notice. It was a blow to my pride. = Ni se dieron cuenta. Fue un golpe a mi orgullo.
+A: So what do you get out of it? = ¿Y qué ganas con eso?
+B: I taste the food, for one thing. With friends, I could be eating cardboard. = Saboreo la comida, para empezar. Con amigos podría estar comiendo cartón.
+A: Don't your friends take it personally? = ¿Tus amigos no se ofenden?
+B: They did until one of them tried it. Now we compare notes. = Sí, hasta que uno lo probó. Ahora comparamos experiencias.
+A: I don't think I could do it without my phone. = No creo que pudiera hacerlo sin mi celular.
+B: Leave it in your coat. The first ten minutes are the worst. = Déjalo en el abrigo. Los primeros diez minutos son los peores.
+A: And after that? = ¿Y después?
+B: After that, somebody interesting turns up, and it's usually you. = Después aparece alguien interesante, y sueles ser tú.
+> «Get out of it» se encadena: «guetáutavit». Cuatro palabras, un solo golpe de voz.
+== B2 | The Two-Minute Rule | La regla de los dos minutos | us
+A: I've started at least six hobbies this year, and I've dropped them all. = Este año empecé al menos seis pasatiempos y los dejé todos.
+B: How long do you usually last? = ¿Cuánto sueles durar?
+A: About nine days. Then I miss one, and it all falls apart. = Unos nueve días. Luego fallo uno y todo se viene abajo.
+B: You could try the two-minute rule. = Podrías probar la regla de los dos minutos.
+A: Which is what, exactly? = ¿Y en qué consiste?
+B: You only promise to do the first two minutes. Put your shoes on. Open the book. = Solo prometes hacer los dos primeros minutos. Ponte las zapatillas. Abre el libro.
+A: And then I'm allowed to stop? = ¿Y luego puedo parar?
+B: Absolutely. That's the whole point. Stopping isn't a failure. = Por supuesto. De eso se trata. Parar no es un fracaso.
+A: It sounds like a trick. = Suena a truco.
+B: It is one. Starting is what hurts, and you've made it almost painless. = Lo es. Lo que duele es empezar, y lo volviste casi indoloro.
+A: So how often do you really stop after two minutes? = ¿Y cuántas veces paras de verdad a los dos minutos?
+B: Once in a while. Yesterday I put on my running shoes and had a nap. = De vez en cuando. Ayer me puse las zapatillas y tomé una siesta.
+A: In your shoes? = ¿Con las zapatillas puestas?
+B: It still counts. = Igual cuenta.
+> «Falls apart» se une: «fólsapáart». La «s» suena con la palabra siguiente.
+== B2 | The Forgotten Recipe | La receta olvidada | uk
+B: You've been trying to recreate your grandmother's soup for years. = Llevas años intentando recrear la sopa de tu abuela.
+A: Twelve years. I've made it more than two hundred times. = Doce años. La he hecho más de doscientas veces.
+B: Didn't she write it down? = ¿No la dejó escrita?
+A: She did. It says, "Cook it until it's ready." = Sí. Dice: «Cocinar hasta que esté lista».
+B: That's not very helpful, is it? = No ayuda mucho, ¿no?
+A: I've tried everything. Different salt, different pots, even water from her village. = He probado todo. Otra sal, otras ollas, hasta agua de su pueblo.
+B: And it never tastes the same? = ¿Y nunca sabe igual?
+A: Close, but never quite right. Then last winter I caught a terrible cold. = Casi, pero nunca igual. Entonces el invierno pasado me resfrié horrible.
+B: What does that have to do with it? = ¿Qué tiene que ver?
+A: My son made the soup, and he brought it to me in bed. = Mi hijo hizo la sopa y me la llevó a la cama.
+B: Don't tell me. = No me digas.
+A: It was perfect. And he'd left out half of the ingredients. = Estaba perfecta. Y había olvidado la mitad de los ingredientes.
+> «Have to do with it» corre hasta el final: «jáftadú uízit». Apóyate en «do».
+== B2 | The Honest Advert | El anuncio honesto | us
+A: Is it true that you once advertised your own hotel as terrible? = ¿Es verdad que una vez anunciaste tu propio hotel como pésimo?
+B: We were nearly bankrupt, so we had nothing to lose. = Estábamos casi en quiebra, así que no teníamos nada que perder.
+A: What did the advert say, word for word? = ¿Qué decía el anuncio, palabra por palabra?
+B: "Small rooms, thin walls, and a view of the car park." = «Cuartos pequeños, paredes delgadas y vista al estacionamiento».
+A: And that actually brought people in? = ¿Y eso atrajo gente?
+B: We were full within a month. People had their photos taken next to the sign. = En un mes estábamos llenos. La gente se tomaba fotos junto al letrero.
+A: Why do you think it worked? = ¿Por qué crees que funcionó?
+B: Everyone's sick of being promised paradise. = Todos están hartos de que les prometan el paraíso.
+A: So they arrived expecting the worst. = Entonces llegaban esperando lo peor.
+B: And they found clean sheets and a decent breakfast. They were thrilled. = Y encontraban sábanas limpias y un desayuno decente. Quedaban encantados.
+A: Did anybody complain? = ¿Alguien se quejó?
+B: One man did. He said the walls weren't as thin as we'd claimed. = Un señor. Dijo que las paredes no eran tan delgadas como decíamos.
+> «Had their photos taken»: «had» no lleva fuerza; la lleva «photos». Significa que otro las tomó.
+== B2 | When the Lights Went Out | Cuando se fue la luz | uk
+B: Where were you when the whole city lost power? = ¿Dónde estabas cuando toda la ciudad se quedó sin luz?
+A: In a lift, between the eighth and the ninth floor. = En un ascensor, entre el octavo y el noveno piso.
+B: Oh, you poor thing. Were you on your own? = Ay, pobre. ¿Estabas sola?
+A: No, I was with four people I'd never spoken to, although we worked in the same building. = No, estaba con cuatro personas con las que nunca había hablado, aunque trabajábamos en el mismo edificio.
+B: How long were you stuck? = ¿Cuánto tiempo estuvieron atrapados?
+A: Nearly three hours. Somebody had a torch, and somebody else had biscuits. = Casi tres horas. Alguien tenía una linterna y otro tenía galletas.
+B: Did anyone panic? = ¿Alguien entró en pánico?
+A: I was about to, until a man in a suit started singing. = Yo estaba a punto, hasta que un hombre de traje empezó a cantar.
+B: Was he any good? = ¿Cantaba bien?
+A: He was dreadful, which was precisely what we needed. = Cantaba horrible, que era justo lo que necesitábamos.
+B: And have you kept in touch? = ¿Y siguen en contacto?
+A: We have lunch every Thursday. We always take the stairs. = Almorzamos todos los jueves. Siempre usamos las escaleras.
+> «Was about to» suena «uosabáuta». Sirve para lo que casi haces y no haces.
+== B2 | The Second Opinion | La segunda opinión | us
+A: Everybody asks me for advice, and nobody ever takes it. = Todos me piden consejo y nadie lo sigue.
+B: Maybe they're not really asking for advice. = Quizá no están pidiendo consejo en realidad.
+A: Then what are they asking for? = ¿Y entonces qué piden?
+B: Most of the time, they've already decided. They want company. = La mayoría de las veces ya decidieron. Quieren compañía.
+A: That would explain my sister's boyfriend. = Eso explicaría al novio de mi hermana.
+B: What did you tell her? = ¿Qué le dijiste?
+A: That he was unreliable, and that she deserved better. = Que no era de fiar y que ella merecía algo mejor.
+B: And what did she do? = ¿Y qué hizo ella?
+A: She married him, and I had to give a speech. = Se casó con él, y a mí me tocó dar un discurso.
+B: So what will you do the next time somebody asks? = ¿Y qué harás la próxima vez que alguien te pregunte?
+A: I'll ask them what they'd like to hear. = Le preguntaré qué le gustaría oír.
+B: Or you could just ask, "What do you think you should do?" = O podrías preguntar: «¿Qué crees tú que deberías hacer?».
+A: That's annoyingly good advice. = Ese consejo es tan bueno que molesta.
+B: Thank you. I expect you'll ignore it. = Gracias. Supongo que lo vas a ignorar.
+> «They'd like to hear»: «déid láikta jíir». La «d» de «they'd» marca el «gustaría».
+== B2 | The Longest Walk | La caminata más larga | uk
+B: What on earth made you walk across the entire country? = ¿Qué diablos te hizo cruzar el país entero a pie?
+A: I'd lost my job, and I couldn't bear sitting at home. = Había perdido mi trabajo y no aguantaba estar sentada en casa.
+B: How far is it from one end to the other? = ¿Cuánto hay de una punta a la otra?
+A: Over nine hundred miles, if you don't get lost. I got lost a lot. = Más de novecientas millas, si no te pierdes. Yo me perdí mucho.
+B: What surprised you along the way? = ¿Qué te sorprendió en el camino?
+A: How little I needed. By the second week, I'd posted half my things home. = Lo poco que necesitaba. A la segunda semana ya había mandado la mitad de mis cosas a casa.
+B: Were you ever tempted to give up? = ¿Alguna vez quisiste rendirte?
+A: Every single morning, until I'd had my tea. = Todas las mañanas, hasta que tomaba mi té.
+B: And did you find what you were looking for? = ¿Y encontraste lo que buscabas?
+A: I don't think I was looking for anything. I just wanted to be tired for a good reason. = No creo que buscara nada. Solo quería estar cansada por una buena razón.
+B: What was the first thing you did when you got home? = ¿Qué fue lo primero que hiciste al llegar a casa?
+A: I sat down for three days. Then I went out to buy new boots. = Me senté tres días. Después salí a comprar botas nuevas.
+> «Couldn't bear sitting»: la «t» de «couldn't» no se suelta. «Can't bear» pide verbo en «-ing».
+== C1 | The Museum of Broken Things | El museo de las cosas rotas | us
+A: You run a museum in which nothing works. = Diriges un museo en el que nada funciona.
+B: That's the entry requirement. If it can be repaired, we send it back. = Es el requisito para entrar. Si se puede reparar, lo devolvemos.
+A: I have to ask what sort of person visits a place like that. = Tengo que preguntar qué clase de persona visita un lugar así.
+B: At first it was engineers. These days it's largely people who've just been through a divorce. = Al comienzo, ingenieros. Hoy en día son sobre todo personas que acaban de pasar por un divorcio.
+A: You're joking. = Bromeas.
+B: I wish I were. There's something oddly consoling about a toaster that has given up. = Ojalá. Hay algo extrañamente consolador en una tostadora que se rindió.
+A: Each object comes with a story, I gather. = Según entiendo, cada objeto viene con una historia.
+B: A handwritten one, by whoever broke it. We don't correct the spelling. = Una escrita a mano por quien lo rompió. No corregimos la ortografía.
+A: Is there one that stays with you? = ¿Hay alguna que se te haya quedado?
+B: A wristwatch that stopped at ten past four. Its owner had it examined, and there was nothing wrong with it. = Un reloj de pulsera que se detuvo a las cuatro y diez. Su dueño lo hizo revisar y no tenía nada.
+A: So why did it stop? = ¿Entonces por qué se detuvo?
+B: Nobody knows. He'd simply rather it was here than on his wrist. = Nadie sabe. Él simplemente prefiere que esté aquí y no en su muñeca.
+A: And what will happen when you run out of space? = ¿Y qué pasará cuando se les acabe el espacio?
+B: We already have. The roof leaks, which I suppose makes the building part of the collection. = Ya se acabó. El techo gotea, lo que supongo que hace al edificio parte de la colección.
+> «I wish I were» se enlaza: «aiuísh aiuér». Es la forma cuidada de decir «ojalá».
+== C1 | Against Multitasking | Contra hacer todo a la vez | uk
+B: You claim that nobody can actually do two things at once. = Afirmas que nadie puede hacer de verdad dos cosas a la vez.
+A: Not two things that require thinking. You can walk and talk, obviously. = No dos cosas que exijan pensar. Puedes caminar y hablar, claro.
+B: But I answer emails during meetings all the time. = Pero yo respondo correos en las reuniones todo el tiempo.
+A: You switch between them, very rapidly, and you pay a small fee each time. = Alternas entre ambas, muy rápido, y pagas una pequeña tarifa cada vez.
+B: What sort of fee? = ¿Qué tipo de tarifa?
+A: A moment of confusion. It's so brief that you hardly notice, but it adds up over a day. = Un momento de confusión. Es tan breve que casi no lo notas, pero se acumula durante el día.
+B: Surely some people are simply better at it than others. = Seguramente algunas personas son mejores que otras en eso.
+A: That's what everybody believes about themselves. Oddly enough, the most confident ones tend to perform worst. = Eso cree todo el mundo de sí mismo. Curiosamente, los más seguros suelen rendir peor.
+B: That's rather embarrassing. I consider myself excellent at it. = Qué vergüenza. Yo me considero excelente en eso.
+A: So did I, until I put salt in a guest's coffee while explaining my research. = Yo también, hasta que le puse sal al café de un invitado mientras explicaba mi investigación.
+B: What would you suggest, then? = ¿Qué sugieres, entonces?
+A: Do one thing until you reach a natural stop, and let the phone ring. = Haz una sola cosa hasta llegar a una pausa natural y deja que suene el teléfono.
+B: I'd like to, but I've just missed your last sentence. = Me gustaría, pero me acabo de perder tu última frase.
+> «Oddly enough» es una muletilla elegante: «ódlienáf». La «gh» suena «f».
+== C1 | The Interpreter | La intérprete | us
+B: You've interpreted for presidents, and yet nobody knows your face. = Has sido intérprete de presidentes y, sin embargo, nadie conoce tu cara.
+A: If they remember me, something has gone badly wrong. = Si me recuerdan, es que algo salió muy mal.
+B: How do you listen and speak at the same time? = ¿Cómo escuchas y hablas a la vez?
+A: You stay half a sentence behind, and you learn to live with the fear. = Te quedas media frase atrás y aprendes a convivir con el miedo.
+B: What's the hardest thing to translate? = ¿Qué es lo más difícil de traducir?
+A: Jokes, without a doubt. By the time I've explained it, the room has moved on. = Los chistes, sin duda. Cuando termino de explicarlo, la sala ya está en otra cosa.
+B: So what do you do? = ¿Y qué haces?
+A: I once said, "The gentleman has just told a joke that cannot be translated. Please laugh." = Una vez dije: «El caballero acaba de contar un chiste imposible de traducir. Por favor, rían».
+B: And did they? = ¿Y se rieron?
+A: Enthusiastically. He was so pleased that he told another one. = Con entusiasmo. Quedó tan contento que contó otro.
+B: Have you ever been tempted to soften what someone said? = ¿Alguna vez has querido suavizar lo que alguien dijo?
+A: Constantly. But the moment you improve a message, you've stopped being a bridge. = Constantemente. Pero en cuanto mejoras un mensaje, dejas de ser un puente.
+B: It sounds like a lonely profession. = Suena a una profesión solitaria.
+A: You say "I" all day long, and it's never you. It does take some getting used to. = Dices «yo» todo el día y nunca eres tú. Cuesta acostumbrarse.
+> «By the time I've explained it» va en una sola ola hasta «explained»: «baidatáimaiv…».
+== C1 | The Economics of Kindness | La economía de la amabilidad | uk
+A: You let your customers decide what to pay. Your bank can't have been thrilled. = Dejas que tus clientes decidan cuánto pagar. A tu banco no le habrá encantado.
+B: They asked whether I was feeling all right. = Me preguntaron si me sentía bien.
+A: And how has it worked out, in hard numbers? = ¿Y cómo ha resultado, en números concretos?
+B: On average, people pay slightly more than we used to charge. = En promedio, la gente paga un poco más de lo que cobrábamos.
+A: I find that hard to believe. What about those who pay nothing? = Me cuesta creerlo. ¿Y los que no pagan nada?
+B: There are some, and it took me a while to stop resenting them. = Hay algunos, y me tomó un tiempo dejar de guardarles rencor.
+A: What changed your mind? = ¿Qué te hizo cambiar?
+B: One of them came back two years later with an envelope. He'd kept a list of every soup. = Uno volvió dos años después con un sobre. Había anotado cada sopa.
+A: That's a lovely story, but it's hardly a business model. = Es una historia linda, pero no es un modelo de negocio.
+B: I'd have agreed with you once. What I've learned is that suspicion is expensive too. = Antes te habría dado la razón. Aprendí que la desconfianza también sale cara.
+A: In what sense? = ¿En qué sentido?
+B: Think of the cameras, the guards, the signs telling people what they mustn't do. = Piensa en las cámaras, los guardias, los letreros que prohíben cosas.
+A: So trust is the cheaper option. = Entonces confiar es la opción más barata.
+B: Over ten years, yes. Over a weekend, I wouldn't recommend it. = A diez años, sí. En un fin de semana, no te lo recomiendo.
+> «Can't have been thrilled»: en inglés británico «káantav biin». Expresa casi certeza de que no.
+== C1 | The Return of the Wolves | El regreso de los lobos | us
+B: Wolves have come back to your valley after nearly a century. = Los lobos han vuelto a tu valle después de casi un siglo.
+A: They weren't invited. They simply walked over the mountains. = Nadie los invitó. Simplemente cruzaron las montañas caminando.
+B: I imagine opinions are divided. = Me imagino que las opiniones están divididas.
+A: That's putting it mildly. There are families who no longer share a table. = Por decirlo suavemente. Hay familias que ya no comparten la mesa.
+B: Where do you stand, as somebody who keeps sheep? = ¿Cuál es tu postura, siendo alguien que cría ovejas?
+A: I lost eleven in one night, so I'm in no position to be romantic. = Perdí once en una noche, así que no estoy para romanticismos.
+B: And yet you voted to protect them. = Y aun así votaste por protegerlos.
+A: I did, and I've been called worse things than a fool. = Sí, y me han dicho cosas peores que tonta.
+B: What was your reasoning? = ¿Cuál fue tu razonamiento?
+A: I heard one, one evening in November. I'd lived here all my life and never known that the silence had a gap in it. = Oí uno, una tarde de noviembre. Había vivido aquí toda la vida y nunca supe que al silencio le faltaba algo.
+B: That won't pay for your sheep. = Eso no te va a pagar las ovejas.
+A: No. But nor would shooting the wolves. A good dog, on the other hand, just might. = No. Pero matar a los lobos tampoco. Un buen perro, en cambio, quizá sí.
+> «That's putting it mildly» baja al final. Se usa cuando la realidad es mucho peor.
+== C1 | The Myth of the Genius | El mito del genio | us
+A: You argue that the lone genius is largely a fiction. = Sostienes que el genio solitario es, en gran medida, una ficción.
+B: A very convenient one. It's far easier to remember a name than a network. = Una muy cómoda. Es mucho más fácil recordar un nombre que una red de personas.
+A: But some people plainly are more gifted than others. = Pero es evidente que algunos tienen más talento que otros.
+B: No argument there. What I question is the idea that talent works by itself. = En eso no discuto. Lo que cuestiono es la idea de que el talento trabaja solo.
+A: Give me a case in point. = Dame un ejemplo.
+B: Take any famous notebook, and look at who was paying the rent. = Toma cualquier cuaderno famoso y mira quién pagaba el alquiler.
+A: You're thinking of wives, I assume. = Supongo que piensas en las esposas.
+B: Wives, sisters, assistants, and the friend who said, "This chapter is dreadful." = Esposas, hermanas, asistentes y el amigo que dijo: «Este capítulo es pésimo».
+A: Doesn't that take something away from the achievement? = ¿No le quita eso algo al logro?
+B: On the contrary, it makes it possible for the rest of us. = Al contrario, lo vuelve posible para los demás.
+A: How so? = ¿Por qué?
+B: If greatness is a gift, you can only wait for it. If it's a conversation, you can go and join one. = Si la grandeza es un don, solo puedes esperarla. Si es una conversación, puedes ir y sumarte a una.
+A: I notice that your book has only one name on the cover. = Noto que tu libro tiene un solo nombre en la portada.
+B: Guilty. But have a look at the acknowledgements. They run to nine pages. = Culpable. Pero mira los agradecimientos. Ocupan nueve páginas.
+> «No argument there»: frase corta para aceptar un punto antes de discutir otro. «There» baja.
+== C1 | The Smell of Rain | El olor de la lluvia | uk
+B: You've spent a decade trying to put the smell of rain into a bottle. = Llevas una década intentando meter el olor de la lluvia en una botella.
+A: People assume it's the water, but water hardly smells of anything. = La gente cree que es el agua, pero el agua casi no huele a nada.
+B: Then what is it that we're smelling? = ¿Entonces qué es lo que olemos?
+A: The ground, for the most part. Dry soil holds on to oils, and the rain sets them free. = La tierra, en su mayor parte. El suelo seco retiene aceites y la lluvia los libera.
+B: So why does it have such an effect on us? = ¿Y por qué nos afecta tanto?
+A: There are plenty of theories, and I'm wary of most of them. = Hay muchas teorías, y desconfío de la mayoría.
+B: Tell me the one you'd like to be true. = Dime la que te gustaría que fuera cierta.
+A: That our ancestors followed it, because rain meant food. = Que nuestros antepasados lo seguían, porque la lluvia significaba comida.
+B: And have you managed it? Is it in this bottle? = ¿Y lo lograste? ¿Está en esta botella?
+A: It's close. When I tested it, people smiled and said it reminded them of something. = Está cerca. Cuando lo probé, la gente sonreía y decía que le recordaba algo.
+B: That sounds like a success. = Eso suena a éxito.
+A: I thought so too, until a storm broke and we all ran to the window. = Yo también lo creí, hasta que empezó una tormenta y todos corrimos a la ventana.
+B: And nobody looked at the bottle again. = Y nadie volvió a mirar la botella.
+A: Not one of them. I've never lost to a better opponent. = Ni uno. Nunca he perdido contra un rival mejor.
+> «For the most part» suena «fodamóuspart»: la «t» de «most» se pierde ante la «p».
+== C1 | Too Polite to Say | Demasiado educado para decirlo | us
+A: You teach people how to say no. I'd have thought that came naturally. = Enseñas a la gente a decir que no. Habría pensado que eso sale solo.
+B: To toddlers, yes. Most adults have had it trained out of them. = A los niños pequeños, sí. A la mayoría de los adultos se lo han quitado a fuerza de educación.
+A: What do people do instead of refusing? = ¿Qué hace la gente en vez de negarse?
+B: They say, "Let me get back to you," and then they lie awake. = Dice «déjame ver y te aviso», y luego no puede dormir.
+A: I may have done that this very week. = Puede que yo haya hecho eso esta misma semana.
+B: The trouble is that a vague answer isn't kind. It merely postpones the disappointment. = El problema es que una respuesta vaga no es amable. Solo aplaza la decepción.
+A: So how would you turn down an invitation, for instance? = ¿Y cómo rechazarías una invitación, por ejemplo?
+B: I'd say, "Thank you for thinking of me. I won't be able to come." = Diría: «Gracias por pensar en mí. No voy a poder ir».
+A: And then you'd explain why. = Y luego explicarías por qué.
+B: That's where it usually goes wrong. Every reason you give is an invitation to negotiate. = Ahí es donde suele salir mal. Cada razón que das es una invitación a negociar.
+A: It feels abrupt. = Se siente brusco.
+B: To you, perhaps. The other person has already moved on to the next name on the list. = Para ti, tal vez. La otra persona ya pasó al siguiente nombre de la lista.
+A: Would you consider coming back on the programme next month? = ¿Considerarías volver al programa el próximo mes?
+B: Thank you for thinking of me. = Gracias por pensar en mí.
+> «Let me get back to you»: «lémi guetbáktuyu». Útil, pero ojo: también sirve para no responder.
+== C1 | The Clock in the Square | El reloj de la plaza | uk
+A: The clock in your main square has been wrong for sixty years. = El reloj de su plaza principal lleva sesenta años equivocado.
+B: Seven minutes slow, to be precise. We're rather attached to it. = Siete minutos de atraso, para ser exactos. Le tenemos bastante cariño.
+A: Why has nobody put it right? = ¿Por qué nadie lo ha corregido?
+B: They did once, in the eighties, and half the town missed the bus. = Lo hicieron una vez, en los ochenta, y medio pueblo perdió el bus.
+A: So everyone had been allowing for the mistake. = Entonces todos ya contaban con el error.
+B: Without realising it. People had seven spare minutes, and somebody had taken them away. = Sin darse cuenta. La gente tenía siete minutos de sobra, y alguien se los había quitado.
+A: What became of the man who repaired it? = ¿Qué fue del hombre que lo reparó?
+B: He was politely asked to come back and break it again. = Le pidieron con educación que volviera y lo malograra otra vez.
+A: I can't decide whether that's charming or absurd. = No sé si es encantador o absurdo.
+B: I'd say it's both. There was even a debate about whether the clock was wrong at all. = Diría que las dos cosas. Hasta hubo un debate sobre si el reloj estaba realmente mal.
+A: How could it possibly not be? = ¿Cómo no iba a estarlo?
+B: If everybody in a town agrees on a time, you could argue that it's the rest of the world that's fast. = Si todos en un pueblo están de acuerdo en una hora, podrías decir que es el resto del mundo el que va adelantado.
+A: Shall we finish there? We seem to have run out of time. = ¿Terminamos ahí? Parece que se nos acabó el tiempo.
+B: Not here, we haven't. = Aquí, todavía no.
+> «To be precise» se dice como un aparte, más bajo y más rápido que lo demás.
+== C1 | The Last Speaker | La última hablante | us
+B: When you began recording her, she was the only person left who spoke the language. = Cuando empezaste a grabarla, era la única persona que quedaba que hablaba la lengua.
+A: The only fluent one, yes. She was eighty-eight, and she was in a hurry. = La única con fluidez, sí. Tenía ochenta y ocho años y estaba apurada.
+B: What does one record first, in a situation like that? = ¿Qué se graba primero en una situación así?
+A: I'd prepared long lists of words. She took one look at them and put the kettle on. = Yo había preparado largas listas de palabras. Les dio una mirada y puso a hervir el agua.
+B: She had other plans. = Ella tenía otros planes.
+A: She wanted to tell stories, and above all, she wanted to gossip. = Quería contar historias y, sobre todo, quería chismear.
+B: About whom? = ¿Sobre quién?
+A: People who'd been dead for fifty years. She hadn't been able to do it in any other language. = Gente que llevaba cincuenta años muerta. No había podido hacerlo en ningún otro idioma.
+B: Is it possible to lose a joke along with a language? = ¿Se puede perder un chiste junto con una lengua?
+A: You lose the person who'd have laughed at it, which comes to the same thing. = Pierdes a la persona que se habría reído, que viene a ser lo mismo.
+B: And what has become of the recordings? = ¿Y qué ha sido de las grabaciones?
+A: Her great-grandchildren are learning from them. They've picked up her accent, and all of her opinions. = Sus bisnietos están aprendiendo con ellas. Se les pegó su acento, y todas sus opiniones.
+> «Comes to the same thing» = viene a ser lo mismo. Ritmo parejo, fuerza en «same».
+== C1 | Designing a Door | Diseñar una puerta | uk
+B: How can it possibly take three years to design a door? = ¿Cómo puede tomar tres años diseñar una puerta?
+A: It was for a children's hospital, and every version we built was wrong. = Era para un hospital de niños, y todas las versiones que construimos estaban mal.
+B: Wrong in what way? = ¿Mal en qué sentido?
+A: The first was too heavy for a child. The second was so light that it frightened the parents. = La primera era muy pesada para un niño. La segunda era tan ligera que asustaba a los padres.
+B: I'd never have thought of a door as frightening. = Nunca habría pensado que una puerta asustara.
+A: Nor had I, until I stood in a corridor and watched people's shoulders. = Yo tampoco, hasta que me paré en un pasillo y miré los hombros de la gente.
+B: What were you looking for? = ¿Qué buscabas?
+A: The moment just before they went in. Almost everyone takes a breath. = El instante justo antes de entrar. Casi todos toman aire.
+B: So the door had to give them time. = Entonces la puerta tenía que darles tiempo.
+A: Precisely. In the end, we made the handle slightly warmer than the air around it. = Exacto. Al final hicimos que la manija estuviera un poco más tibia que el aire.
+B: And did anybody notice? = ¿Y alguien lo notó?
+A: Not a soul, which is as it should be. But they stopped hesitating. = Ni un alma, como debe ser. Pero dejaron de dudar.
+B: Three years for two degrees. = Tres años por dos grados.
+A: I've spent longer on things that mattered less. = He pasado más tiempo en cosas que importaban menos.
+> «As it should be» cierra con calma: «asitshúdbii». La «l» de «should» no suena.
+== C1 | The Unfinished Novel | La novela sin terminar | us
+A: You've been working on the same novel for nineteen years. = Llevas diecinueve años trabajando en la misma novela.
+B: I've been avoiding it for about seventeen of them. = Unos diecisiete de esos los he pasado evitándola.
+A: What is it that stops you finishing? = ¿Qué te impide terminarla?
+B: As long as it's unfinished, it might still be brilliant. = Mientras no esté terminada, todavía puede ser brillante.
+A: That's disarmingly honest. = Qué honestidad tan desarmante.
+B: I've had plenty of time to come up with it. = He tenido tiempo de sobra para pensarlo.
+A: Have you shown it to anyone? = ¿Se la has mostrado a alguien?
+B: My daughter read it when she was sixteen. She's now a mother of two. = Mi hija la leyó a los dieciséis. Ahora es mamá de dos.
+A: And what did she make of it? = ¿Y qué le pareció?
+B: She said the main character reminded her of someone who was always about to leave. = Dijo que el protagonista le recordaba a alguien que siempre está a punto de irse.
+A: Ouch. = Uf.
+B: I rewrote him entirely, and then I realised that she hadn't been talking about the book. = Lo reescribí por completo, y luego me di cuenta de que no hablaba del libro.
+A: So will we ever get to read it? = Entonces, ¿algún día podremos leerla?
+B: There's one chapter to go. I've cleared my desk, and sharpened every pencil in the house. = Falta un capítulo. Ya ordené mi escritorio y saqué punta a todos los lápices de la casa.
+> «What did she make of it» = ¿qué le pareció? Suena «uodidshi méikavit».
+== C1 | Food for Astronauts | Comida para astronautas | uk
+A: I'm told that food tastes different in space. = Me dicen que la comida sabe distinto en el espacio.
+B: It does. Fluid shifts towards the head, so it's rather like eating with a permanent cold. = Sí. Los líquidos suben a la cabeza, así que es como comer con un resfriado permanente.
+A: So how do you cook for somebody who can barely smell? = ¿Y cómo cocinas para alguien que apenas puede oler?
+B: You turn everything up. Hot sauce, in particular, has become practically a currency. = Le subes a todo. La salsa picante, en particular, se ha vuelto casi una moneda.
+A: What are you not allowed to send? = ¿Qué no te dejan enviar?
+B: Bread, for a start. Crumbs float, and they get into things that keep you alive. = Pan, para empezar. Las migas flotan y se meten en cosas que te mantienen vivo.
+A: I hadn't considered crumbs a matter of life and death. = No había pensado en las migas como asunto de vida o muerte.
+B: Nobody does, until they're weightless. We use flatbread instead. = Nadie, hasta que no pesa nada. Usamos pan plano.
+A: And what do they miss most, apart from bread? = ¿Y qué es lo que más extrañan, aparte del pan?
+B: You'd expect steak, or wine. What they actually ask for is something that crunches. = Uno esperaría carne o vino. Lo que de verdad piden es algo que cruja.
+A: Why crunching, of all things? = ¿Por qué justo que cruja?
+B: Everything up there is soft and comes out of a bag. They long for a bit of resistance. = Todo allá arriba es blando y sale de una bolsa. Añoran un poco de resistencia.
+> «Of all things» expresa sorpresa: «¿por qué justo eso?». Sube la voz en «all».
+== C1 | The Wrong Funeral | El funeral equivocado | us
+B: You once gave a speech at the funeral of a man you'd never met. = Una vez diste un discurso en el funeral de un hombre que no conocías.
+A: I'd gone into the wrong chapel, and by the time I noticed, I was in the front row. = Había entrado a la capilla equivocada y, cuando me di cuenta, estaba en la primera fila.
+B: Couldn't you have slipped out? = ¿No pudiste escabullirte?
+A: There were only four people there. Leaving would have been unforgivable. = Solo había cuatro personas. Irme habría sido imperdonable.
+B: So how did you end up speaking? = ¿Y cómo terminaste hablando?
+A: The priest asked whether anybody would like to say a few words, and nobody moved. = El sacerdote preguntó si alguien quería decir unas palabras, y nadie se movió.
+B: You didn't. = No me digas que lo hiciste.
+A: I stood up. I said that I wished I had known him better, which was perfectly true. = Me puse de pie. Dije que ojalá lo hubiera conocido mejor, lo que era totalmente cierto.
+B: And what on earth did you say after that? = ¿Y qué diablos dijiste después?
+A: I described the shoes by the door. They'd been repaired so many times that there was hardly any shoe left. = Describí los zapatos junto a la puerta. Los habían reparado tantas veces que casi no quedaba zapato.
+B: And how did the family react? = ¿Y cómo reaccionó la familia?
+A: His sister took my hand and said, "You clearly knew him very well." = Su hermana me tomó la mano y dijo: «Se nota que usted lo conocía muy bien».
+> «Slipped out» se une: «slíptáut». Significa salir sin que nadie lo note.
+== C1 | The Trouble With Averages | El problema con los promedios | uk
+B: You've got something of a grudge against averages. = Le tienes cierta manía a los promedios.
+A: They're useful servants, but we've begun to treat them as descriptions of real people. = Son sirvientes útiles, pero hemos empezado a tratarlos como descripciones de personas reales.
+B: What's the harm in that? = ¿Qué tiene de malo?
+A: Well, suppose you design a chair for the average body. Who does it fit? = Bueno, imagina que diseñas una silla para el cuerpo promedio. ¿A quién le queda?
+B: Most people, presumably. = A la mayoría, supongo.
+A: That's what you'd expect. In practice, it can turn out to fit almost nobody. = Eso esperarías. En la práctica puede terminar no quedándole a casi nadie.
+B: How is that possible? = ¿Cómo es posible?
+A: Because you may be average in height, but your arms are long and your back is short. = Porque puedes tener una estatura promedio, pero brazos largos y espalda corta.
+B: So everyone is unusual in some respect. = Entonces todos somos raros en algún aspecto.
+A: In several. Yet we go through life comparing ourselves with a person who doesn't exist. = En varios. Y aun así vivimos comparándonos con una persona que no existe.
+B: It would explain why school felt so uncomfortable. = Eso explicaría por qué el colegio era tan incómodo.
+A: It was built for a pupil nobody had ever taught. = Estaba hecho para un alumno al que nadie había enseñado jamás.
+B: So what's the alternative? We can't have a separate chair for everyone. = ¿Y cuál es la alternativa? No podemos tener una silla distinta para cada uno.
+A: No, but we can put a lever on it. = No, pero podemos ponerle una palanca.
+> «Something of a grudge»: suavizante muy británico. «Something of a» suena «sámthingava».
+== C1 | The Quiet Protest | La protesta silenciosa | us
+A: Your protest lasted two years, and there wasn't a single slogan. = Su protesta duró dos años y no hubo ni una consigna.
+B: We'd tried shouting. It's astonishing how quickly a city learns not to hear it. = Ya habíamos probado a gritar. Es asombroso lo rápido que una ciudad aprende a no oír.
+A: So what did you do instead? = ¿Y qué hicieron entonces?
+B: They were planning to close the library, so every day at noon we sat on the steps and read. = Planeaban cerrar la biblioteca, así que todos los días al mediodía nos sentábamos en las gradas a leer.
+A: That's all? = ¿Eso es todo?
+B: That's all. On the first day there were three of us, and one was my mother. = Eso es todo. El primer día éramos tres, y una era mi mamá.
+A: At what point did you feel that it was working? = ¿En qué momento sentiste que funcionaba?
+B: When people began to bring their own chairs, and the café started lending us umbrellas. = Cuando la gente empezó a traer sus sillas y la cafetería comenzó a prestarnos paraguas.
+A: How did the council respond? = ¿Cómo respondió la municipalidad?
+B: They couldn't very well arrest four hundred people for reading. = No podían arrestar a cuatrocientas personas por leer.
+A: I suppose it would have looked dreadful in the papers. = Supongo que se habría visto pésimo en los periódicos.
+B: It would. In the end the mayor came out, and somebody handed him a book. = Así es. Al final salió el alcalde y alguien le alcanzó un libro.
+A: What was it? = ¿Cuál era?
+B: I never found out. But he missed his two o'clock meeting. = Nunca lo supe. Pero se perdió su reunión de las dos.
+> «They couldn't very well» = no les convenía o no podían sin quedar mal. Fuerza en «very».
+== C1 | The Beekeeper on the Roof | El apicultor de la azotea | uk
+A: There are sixty thousand bees above our heads at this moment. = Hay sesenta mil abejas sobre nuestras cabezas en este momento.
+B: Give or take. They live on top of a bank, which I find quietly satisfying. = Más o menos. Viven encima de un banco, lo que me da una satisfacción silenciosa.
+A: I'd have assumed a city was the worst possible place for them. = Habría supuesto que una ciudad era el peor lugar para ellas.
+B: It depends on the city. Ours has parks, balconies and neglected corners, which suit them nicely. = Depende de la ciudad. La nuestra tiene parques, balcones y rincones abandonados que les vienen muy bien.
+A: How did you get into it? You were an accountant, weren't you? = ¿Cómo empezaste? Eras contador, ¿no?
+B: I still am. I inherited a hive from a client who couldn't pay his bill. = Lo sigo siendo. Heredé una colmena de un cliente que no podía pagar su cuenta.
+A: That's one way of settling a debt. = Es una forma de saldar una deuda.
+B: I'd fully intended to sell it. Then I opened the lid, and everything in my head went quiet. = Tenía toda la intención de venderla. Entonces abrí la tapa y todo en mi cabeza se calló.
+A: Surrounded by thousands of insects. = Rodeado de miles de insectos.
+B: You can't be anxious around bees. They notice, and they let you know. = No puedes estar ansioso cerca de las abejas. Lo notan y te lo hacen saber.
+A: Have you ever been badly stung? = ¿Alguna vez te picaron feo?
+B: Once, when I was thinking about taxes. I've kept the two things strictly apart ever since. = Una vez, cuando pensaba en impuestos. Desde entonces mantengo las dos cosas bien separadas.
+> «Give or take» = más o menos. Se dice de un tirón: «guivortéik».
+== C1 | The Honest Mirror | El espejo sincero | us
+B: You photograph people after telling them that they're beautiful. = Fotografías a la gente después de decirle que es hermosa.
+A: Two pictures, a minute apart. The only thing that changes is what I've just said. = Dos fotos, con un minuto de diferencia. Lo único que cambia es lo que acabo de decir.
+B: And the difference is really that visible? = ¿Y la diferencia se nota tanto?
+A: It's in the eyes, and then it spreads. Some people laugh, and a few get rather suspicious. = Está en los ojos y luego se extiende. Algunos ríen, y unos cuantos desconfían.
+B: Suspicious of what? = ¿Desconfían de qué?
+A: They assume I'm about to sell them something. It tells you how seldom they hear it. = Suponen que estoy a punto de venderles algo. Eso te dice qué pocas veces lo oyen.
+B: Do you mean it every time, or is it a technique? = ¿Lo dices en serio cada vez, o es una técnica?
+A: It began as a technique, I'll admit. But you can't look that closely at a face and go on lying. = Empezó como técnica, lo admito. Pero no puedes mirar tan de cerca una cara y seguir mintiendo.
+B: Which portrait has stayed with you? = ¿Qué retrato se te quedó grabado?
+A: A bus driver who didn't react at all. He just nodded and went back to work. = Un conductor de bus que no reaccionó en absoluto. Solo asintió y volvió al trabajo.
+B: So it had no effect on him. = Entonces no le hizo efecto.
+A: That's what I thought, until his wife wrote to me. He'd had the photograph framed. = Eso creí, hasta que me escribió su esposa. Había mandado enmarcar la foto.
+> «I'll admit» es un inciso: dilo más bajo, como entre paréntesis.
+== C2 | The Forger's Confession | La confesión del falsificador | us
+A: You forged paintings for the better part of thirty years. = Falsificaste cuadros durante casi treinta años.
+B: Thirty-one, if you count the one I did last summer, which I'd be grateful if you didn't. = Treinta y uno, si cuentas el del verano pasado, y te agradecería que no lo contaras.
+A: What does it take to fool an expert? = ¿Qué hace falta para engañar a un experto?
+B: Less skill than you might suppose. You have to give him the discovery he's been hoping to make. = Menos habilidad de la que supones. Tienes que darle el hallazgo que siempre quiso hacer.
+A: So you were selling vanity rather than art. = Entonces vendías vanidad, más que arte.
+B: I'd put it more kindly. I was selling a story, and the painting came free of charge. = Yo lo diría con más amabilidad. Vendía una historia, y el cuadro venía de regalo.
+A: Did it ever trouble your conscience? = ¿Alguna vez te remordió la conciencia?
+B: Only once. I stood in a gallery beside a young woman who was weeping in front of my work. = Solo una vez. Estaba en una galería junto a una joven que lloraba frente a mi obra.
+A: Did you tell her the truth? = ¿Le dijiste la verdad?
+B: I've asked myself ever since whether I ought to have. Her tears, at any rate, were genuine. = Desde entonces me pregunto si debí hacerlo. Sus lágrimas, en todo caso, eran auténticas.
+A: And what finally gave you away? = ¿Y qué te delató al final?
+B: A white paint that hadn't been invented yet. It's always the small things. = Una pintura blanca que aún no se había inventado. Siempre son los detalles.
+A: Do you paint under your own name these days? = ¿Ahora pintas con tu propio nombre?
+B: I do. The critics say that my work lacks originality. = Sí. Los críticos dicen que a mi obra le falta originalidad.
+A: How do you bear it? = ¿Cómo lo soportas?
+B: With a certain professional satisfaction. They've never been so right. = Con cierta satisfacción profesional. Nunca habían acertado tanto.
+> «I'd be grateful if you didn't»: ironía en tono plano. No subas la voz; el chiste está en no marcarlo.
+== C2 | The Ethics of Ghosts | La ética de los escritores fantasma | uk
+B: You've written eleven autobiographies, none of them your own. = Has escrito once autobiografías, ninguna de ellas la tuya.
+A: It's a peculiar trade. I know what it is to win a cup final, and I can't kick a ball. = Es un oficio peculiar. Sé lo que es ganar una final de copa, y no sé patear una pelota.
+B: Doesn't it strike you as faintly dishonest? = ¿No te parece ligeramente deshonesto?
+A: Everyone asks that, though nobody seems to mind that politicians don't write their speeches. = Todos preguntan eso, aunque a nadie parece importarle que los políticos no escriban sus discursos.
+B: Touché. How do you go about finding somebody else's voice? = Touché. ¿Cómo haces para encontrar la voz de otro?
+A: I listen for what they avoid. People circle round the truth, and the circles get smaller. = Presto atención a lo que evitan. La gente da vueltas alrededor de la verdad, y las vueltas se van achicando.
+B: And when you get to the centre? = ¿Y cuando llegas al centro?
+A: There's generally a parent standing there. = Por lo general hay un padre o una madre parado ahí.
+B: Have you ever refused to put something in? = ¿Alguna vez te negaste a incluir algo?
+A: I've refused to leave something out. A man wanted his first wife reduced to a comma. = Me negué a dejar algo fuera. Un hombre quería reducir a su primera esposa a una coma.
+B: What did you do? = ¿Qué hiciste?
+A: I gave her a chapter, and I told him that it was the only one in which he sounded human. = Le di un capítulo a ella, y a él le dije que era el único donde sonaba humano.
+B: Did he keep it? = ¿Y lo dejó?
+A: He did, grudgingly. It's the one that everybody quotes. = Sí, a regañadientes. Es el que todos citan.
+B: And will you ever write your own? = ¿Y algún día escribirás la tuya?
+A: I've tried. I keep catching myself making her more interesting than she was. = Lo he intentado. Siempre me descubro haciéndola más interesante de lo que fue.
+> «How do you go about finding…»: «go about» + «-ing» = cómo se hace algo. «Gouabáut» va junto.
+== C2 | What Silence Costs | Lo que cuesta el silencio | us
+A: You were the one who spoke up, and it cost you your career. = Fuiste quien habló, y te costó la carrera.
+B: I've never been entirely comfortable with the word "brave". I spoke up eighteen months late. = Nunca me ha sentado bien la palabra «valiente». Hablé con dieciocho meses de retraso.
+A: What held you back? = ¿Qué te frenó?
+B: Nothing so dramatic as fear. I simply kept assuming that somebody more senior must already know. = Nada tan dramático como el miedo. Simplemente suponía que alguien con más cargo ya debía de saberlo.
+A: And did they? = ¿Y lo sabían?
+B: All of them. Each one was waiting for the others, and every month of waiting made it harder to explain. = Todos. Cada uno esperaba a los demás, y cada mes de espera lo hacía más difícil de explicar.
+A: So silence isn't the absence of a decision. = Entonces el silencio no es la ausencia de una decisión.
+B: It's a decision that renews itself every morning, rather like a subscription. = Es una decisión que se renueva cada mañana, como una suscripción.
+A: What was the moment that broke the habit? = ¿Cuál fue el momento que rompió la costumbre?
+B: A trainee asked me, in all innocence, why one column of figures was written in pencil. = Una practicante me preguntó, con toda inocencia, por qué una columna de cifras estaba escrita a lápiz.
+A: And you had no answer. = Y no tenías respuesta.
+B: I had an excellent answer. I heard myself give it, and I didn't recognise the man who was speaking. = Tenía una respuesta excelente. Me oí darla y no reconocí al hombre que hablaba.
+A: If you had your time again, would you do the same? = Si pudieras volver atrás, ¿harías lo mismo?
+B: I'd like to think that I'd do it sooner. But I've learnt not to take my own word for it. = Quisiera creer que lo haría antes. Pero aprendí a no fiarme de mi propia palabra.
+> «Take my own word for it» = creerme solo porque lo digo. La fuerza cae en «own».
+== C2 | The Weight of Small Talk | El peso de la charla trivial | uk
+B: You've come here to defend small talk, which strikes me as a lost cause. = Viniste a defender la charla trivial, lo que me parece una causa perdida.
+A: It's the most underestimated social invention we have. Do sit down, by the way. = Es el invento social más subestimado que tenemos. Siéntate, por cierto.
+B: But it's empty. Nobody cares what I think about the weather. = Pero es vacía. A nadie le importa lo que opino del clima.
+A: Of course they don't. They're finding out whether you're safe to stand next to. = Claro que no. Están averiguando si es seguro estar a tu lado.
+B: So the words are beside the point. = Entonces las palabras son lo de menos.
+A: Entirely. It's the conversational equivalent of showing that your hands are empty. = Por completo. Es el equivalente, en una conversación, de mostrar que tienes las manos vacías.
+B: I'd still rather skip it and talk about something that matters. = Igual preferiría saltármela y hablar de algo que importe.
+A: So would everybody, and yet whoever begins with death at a dinner party tends to finish the evening alone. = Como todos, y sin embargo quien empieza por la muerte en una cena suele acabar la noche solo.
+B: You speak as though from experience. = Hablas como por experiencia.
+A: I was twenty-two and had just read a great deal of philosophy. = Tenía veintidós años y acababa de leer muchísima filosofía.
+B: So depth has to be earned. = Entonces la profundidad hay que ganársela.
+A: You wouldn't dive into water without putting a foot in first. = No te lanzarías al agua sin meter antes un pie.
+B: I might, if I were feeling reckless. = Puede que sí, si me sintiera temerario.
+A: Then I hope, for your sake, that somebody has mentioned how deep it is. = Entonces espero, por tu bien, que alguien te haya dicho qué tan hondo está.
+B: It's turned out rather mild today, hasn't it? = Ha quedado bastante templado el día, ¿no?
+A: You see? You're a natural. = ¿Ves? Te sale natural.
+> «Hasn't it?» al final baja, no sube: no es una pregunta real, es una invitación a estar de acuerdo.
+== C2 | The Inheritance | La herencia | us
+B: Your uncle left you a house on condition that you never sell it. = Tu tío te dejó una casa con la condición de que nunca la vendas.
+A: He called it a gift. My lawyer called it something rather less printable. = Él lo llamó regalo. Mi abogada le puso un nombre menos publicable.
+B: What state was it in when you first saw it? = ¿En qué estado estaba cuando la viste por primera vez?
+A: There was a tree growing through the dining room, and it was the soundest thing in the building. = Había un árbol creciendo en medio del comedor, y era lo más firme del edificio.
+B: You could have refused, presumably. = Podrías haberla rechazado, supongo.
+A: I'd drafted the letter. Then I found pencil marks on a door frame, with my name beside them. = Ya había redactado la carta. Entonces encontré unas marcas de lápiz en el marco de una puerta, con mi nombre al lado.
+B: Somebody had been measuring you. = Alguien te había estado midiendo.
+A: Every summer until I was nine. I had no recollection of it whatsoever. = Cada verano hasta que cumplí nueve. No tenía el menor recuerdo.
+B: And that settled the matter. = Y eso zanjó el asunto.
+A: It did, much to the despair of everyone who loves me. = Así fue, para desesperación de todos los que me quieren.
+B: How much have you sunk into it by now? = ¿Cuánto has invertido ya en ella?
+A: I stopped adding it up when the total began to look like a telephone number. = Dejé de sumar cuando el total empezó a parecer un número de teléfono.
+B: Do you ever suspect that he did it out of spite? = ¿Alguna vez sospechas que lo hizo por maldad?
+A: Frequently, as a rule when it rains. And then my son stands against the door frame and asks whether he's grown. = A menudo, por lo general cuando llueve. Y entonces mi hijo se para contra el marco y pregunta si ha crecido.
+B: And has he? = ¿Y ha crecido?
+A: Every time. It's the only investment I've ever made that reliably goes up. = Siempre. Es la única inversión de mi vida que sube sin falta.
+> «Much to the despair of» = para desesperación de. «Much to» suena «máchtu», ligero, hacia «despair».
+== C2 | On Being Misquoted | Sobre ser mal citado | uk
+A: The sentence you're best known for is one you never actually said. = La frase por la que más te conocen es una que nunca dijiste.
+B: It's on mugs. Somebody gave me one for my birthday, quite without irony. = Está en tazas. Alguien me regaló una por mi cumpleaños, sin ninguna ironía.
+A: What did you say in reality? = ¿Qué dijiste en realidad?
+B: Something longer, duller and a good deal more accurate. = Algo más largo, más aburrido y bastante más preciso.
+A: Which is presumably why it had to be improved. = Por eso, supongo, hubo que mejorarlo.
+B: Quite. A quotation gets handed round like a pebble, until every awkward edge has been worn away. = Exacto. Una cita pasa de mano en mano como una piedrita, hasta que se le gastan todos los bordes incómodos.
+A: Did you try to set the record straight? = ¿Intentaste aclarar las cosas?
+B: For years. I wrote letters. I was told, more than once, that I must be mistaken. = Durante años. Escribí cartas. Más de una vez me dijeron que debía de estar equivocado.
+A: About your own words! = ¡Sobre tus propias palabras!
+B: They'd looked it up, you see, and I had only been there. = Es que ellos lo habían consultado, y yo solo había estado ahí.
+A: I'm tempted to ask whether the false version is at least any good. = Me dan ganas de preguntar si al menos la versión falsa es buena.
+B: That's the galling part. It's considerably wiser than I am. = Eso es lo que más fastidia. Es bastante más sabia que yo.
+A: So have you made your peace with it? = Entonces, ¿hiciste las paces con ella?
+B: I've gone further than that. Last month a student asked me whether I'd really said it. = Fui más allá. El mes pasado una estudiante me preguntó si de verdad la había dicho.
+A: And what did you tell her? = ¿Y qué le contestaste?
+B: I said, "Not yet." = Le dije: «Todavía no».
+> «Set the record straight» = aclarar la verdad. Tres golpes: SET, RE-cord, STRAIGHT.
+== C2 | The Archivist of Smells | La archivista de los olores | us
+B: You keep a library of smells that are about to disappear. = Tienes una biblioteca de olores a punto de desaparecer.
+A: Typewriter ribbon, coal smoke, the inside of a telephone box. We've some four hundred so far. = Cinta de máquina de escribir, humo de carbón, el interior de una cabina telefónica. Llevamos unos cuatrocientos.
+B: Who decides what deserves to be saved? = ¿Quién decide qué merece salvarse?
+A: That's the question that keeps me up. Nobody thinks to preserve a thing while it's still a nuisance. = Esa es la pregunta que me quita el sueño. A nadie se le ocurre conservar algo mientras todavía es una molestia.
+B: I can't imagine that anybody misses coal smoke. = No imagino que alguien extrañe el humo de carbón.
+A: They don't, until they smell it. Then you have a retired miner gripping the edge of the table. = Nadie, hasta que lo huele. Y entonces tienes a un minero jubilado agarrado al borde de la mesa.
+B: Is it pleasure, or is it grief? = ¿Es placer o es pena?
+A: I've given up trying to draw the line. Whatever it is, it arrives before the words do. = Dejé de intentar trazar la línea. Sea lo que sea, llega antes que las palabras.
+B: Has anyone ever asked you for a smell that you couldn't supply? = ¿Alguna vez te pidieron un olor que no pudiste dar?
+A: Somebody does every week. They want their mother's coat, or a particular kitchen in nineteen seventy-four. = Cada semana. Quieren el abrigo de su mamá, o cierta cocina de mil novecientos setenta y cuatro.
+B: What do you say to them? = ¿Qué les dices?
+A: That we can manage the soap and the tobacco, but not the person who was wearing them. = Que podemos conseguir el jabón y el tabaco, pero no a la persona que los llevaba.
+B: That must be a hard thing to hear. = Debe de ser duro oír eso.
+A: You'd be surprised. Most of them nod, and then they ask for the soap. = Te sorprendería. La mayoría asiente y luego pide el jabón.
+> «Keeps me up» = me quita el sueño. Se une: «kiipsmiáp», con el golpe en «up».
+== C2 | The Case for Doing Nothing | En defensa de no hacer nada | uk
+A: As a surgeon, you've become known for the operations you don't perform. = Como cirujano, te has hecho conocido por las operaciones que no haces.
+B: It's not a reputation that one sets out to acquire. It doesn't look well on a plaque. = No es una fama que uno busque. No queda bien en una placa.
+A: Why is it so difficult for a doctor to do nothing? = ¿Por qué le cuesta tanto a un médico no hacer nada?
+B: Because if I act and it goes badly, I did my best. If I wait and it goes badly, I was negligent. = Porque si actúo y sale mal, hice lo que pude. Si espero y sale mal, fui negligente.
+A: Even where the odds favour waiting. = Incluso cuando las probabilidades favorecen esperar.
+B: Even then. Doing something has excellent lawyers. Doing nothing has to represent itself. = Incluso entonces. Hacer algo tiene excelentes abogados. No hacer nada tiene que defenderse solo.
+A: And the patients, do they thank you for it? = ¿Y los pacientes te lo agradecen?
+B: Some leave in a fury and find a man with a sharper knife. I can't say that I blame them. = Algunos se van furiosos y buscan a alguien con un cuchillo más afilado. No puedo culparlos.
+A: What do you offer instead, when somebody's frightened? = ¿Qué ofreces a cambio cuando alguien está asustado?
+B: An appointment in six weeks, and my telephone number. It turns out to be quite strong medicine. = Una cita en seis semanas y mi número de teléfono. Resulta ser una medicina bastante fuerte.
+A: Do they ring? = ¿Llaman?
+B: Hardly ever. What they wanted, I think, was for somebody to keep an eye on the thing with them. = Casi nunca. Lo que querían, creo, era que alguien vigilara el asunto con ellos.
+A: And have you ever waited when you ought to have cut? = ¿Y alguna vez esperaste cuando debías operar?
+B: Twice. I could tell you their names. = Dos veces. Podría decirte sus nombres.
+> «I can't say that I blame them»: forma elegante de decir «los entiendo». Cae en «blame».
+== C2 | The Chess Player's Last Game | La última partida | us
+B: You retired at the height of your powers, which nobody could understand. = Te retiraste en tu mejor momento, y nadie lo entendió.
+A: I'd won eleven games in a row, and I couldn't have told you what the weather was like on any of those days. = Había ganado once partidas seguidas, y no habría podido decirte qué clima hacía en ninguno de esos días.
+B: Is that the price of playing at that level? = ¿Es ese el precio de jugar a ese nivel?
+A: It's the entrance fee. The price comes later, and nobody mentions it beforehand. = Esa es la entrada. El precio viene después, y nadie te lo advierte.
+B: Was there a particular moment? = ¿Hubo un momento en particular?
+A: My father had been taken ill. I was told during a game, and I finished my calculation before I looked up. = Mi papá se había puesto mal. Me lo dijeron durante una partida, y terminé mi cálculo antes de levantar la vista.
+B: How long did that take you? = ¿Cuánto te tomó?
+A: Four minutes. I found the winning move, as it happens. I've never been able to look at it since. = Cuatro minutos. Encontré la jugada ganadora, por cierto. Nunca he podido volver a mirarla.
+B: You were doing what you'd been trained to do. = Estabas haciendo aquello para lo que te entrenaron.
+A: That's what alarmed me. It hadn't felt like discipline at all. It had felt like nothing. = Eso fue lo que me alarmó. No se sintió como disciplina. No se sintió como nada.
+B: Do you ever play now? = ¿Juegas alguna vez?
+A: With my niece, on Sundays. She moves the knights more or less as she pleases. = Con mi sobrina, los domingos. Mueve los caballos más o menos como le da la gana.
+B: And do you correct her? = ¿Y la corriges?
+A: I asked her once why the horse had gone backwards. She said that it had forgotten something. = Una vez le pregunté por qué el caballo había retrocedido. Dijo que se le había olvidado algo.
+B: There's no answer to that. = Contra eso no hay respuesta.
+A: None that I'd want to win with. = Ninguna con la que yo quisiera ganar.
+> «As it happens» = por cierto, casualmente. Va bajo y rápido, metido entre dos ideas.
+== C2 | A Town Without Mirrors | Un pueblo sin espejos | uk
+B: For one summer, an entire village agreed to cover its mirrors. = Durante un verano, un pueblo entero aceptó tapar sus espejos.
+A: It was billed as an experiment. I suspect that most of them did it for the free paint. = Lo presentaron como un experimento. Sospecho que la mayoría lo hizo por la pintura gratis.
+B: What were you hoping to establish? = ¿Qué esperabas comprobar?
+A: Whether people would think of themselves less often. They thought of themselves incessantly. = Si la gente pensaría menos en sí misma. Pensaba en sí misma sin parar.
+B: Worse than before? = ¿Más que antes?
+A: For the first fortnight, yes. They kept asking one another whether they had something on their faces. = Las dos primeras semanas, sí. Se preguntaban unos a otros si tenían algo en la cara.
+B: I find that rather touching. = Me parece más bien conmovedor.
+A: So did I, by the end. You see, they had to take somebody else's word for it. = A mí también, al final. Es que tenían que confiar en la palabra de otro.
+B: And did that alter the way they behaved? = ¿Y eso cambió su manera de comportarse?
+A: They grew kinder, or at any rate more careful. If you're a man's only mirror, you think before you speak. = Se volvieron más amables, o al menos más cuidadosos. Si eres el único espejo de un hombre, piensas antes de hablar.
+B: What happened when the covers came off? = ¿Qué pasó cuando destaparon los espejos?
+A: There was a good deal of laughter, and one or two people wept. = Hubo muchas risas, y una o dos personas lloraron.
+B: They'd grown older, I suppose. = Habían envejecido, supongo.
+A: By three months, like everybody else. But they'd been carrying a slightly younger face about with them. = Tres meses, como todos. Pero llevaban consigo una cara un poco más joven.
+B: And did they all uncover them? = ¿Y todos los destaparon?
+A: All but one. She said that she'd been better looked after the other way. = Todos menos una. Dijo que de la otra manera la habían cuidado mejor.
+> «At any rate» = al menos, en todo caso. «atenirréit»: corrige lo que acabas de decir.
+== C2 | The Lighthouse Algorithm | El algoritmo del faro | us
+A: You were the last human being to run that lighthouse. = Fuiste el último ser humano en manejar ese faro.
+B: They replaced me with a box the size of a loaf of bread. It has never once asked for leave. = Me reemplazaron por una caja del tamaño de un pan. Nunca ha pedido vacaciones.
+A: Do you hold it against them? = ¿Les guardas rencor?
+B: I'd be a hypocrite if I did. The box is better at it than I ever was. It doesn't nod off. = Sería un hipócrita. La caja lo hace mejor de lo que yo lo hice jamás. No cabecea.
+A: And yet you don't sound wholly persuaded. = Y aun así no suenas del todo convencido.
+B: Let me put it like this. The box guarantees that the light is on. It was never asked to wonder who's out there. = Déjame decirlo así. La caja garantiza que la luz está prendida. Nunca le pidieron preguntarse quién está allá afuera.
+A: Does that make any practical difference? = ¿Eso hace alguna diferencia práctica?
+B: To the ships, none at all. I've looked for one, believe me, and I've had to be honest about it. = Para los barcos, ninguna. La he buscado, créeme, y he tenido que ser honesto.
+A: Then what was lost? = ¿Entonces qué se perdió?
+B: Somebody used to be awake on your behalf. You'd never have met him, but you could count on it. = Antes alguien estaba despierto por ti. Nunca lo habrías conocido, pero podías contar con ello.
+A: Perhaps we never knew that we had it. = Quizá nunca supimos que lo teníamos.
+B: I didn't know it myself until one of the captains wrote to say goodbye. = Yo tampoco lo supe hasta que uno de los capitanes me escribió para despedirse.
+A: What did he write? = ¿Qué escribió?
+B: That for thirty years he'd said good night to the light as he went by. He asked whether he should carry on. = Que durante treinta años le había dado las buenas noches a la luz al pasar. Preguntaba si debía seguir haciéndolo.
+> «Hold it against them» = guardarles rencor. «Jóulditaguénst»: todo unido.
+== C2 | The Trouble With Heroes | El problema con los héroes | uk
+B: You've made something of a career out of pulling down statues. = Has hecho una especie de carrera derribando estatuas.
+A: On paper only. I've never so much as scratched one. = Solo en el papel. Jamás he rayado ni una.
+B: Your critics maintain that you can't judge the past by the standards of the present. = Tus críticos sostienen que no se puede juzgar el pasado con los criterios del presente.
+A: They have a point, as far as it goes. But it's curious how seldom they ask what the neighbours said at the time. = Tienen razón, hasta cierto punto. Pero es curioso qué pocas veces preguntan qué decían los vecinos de la época.
+B: Meaning that somebody always objected. = O sea que siempre hubo alguien que se opuso.
+A: Almost invariably, and in writing. We simply declined to keep the letters. = Casi siempre, y por escrito. Simplemente decidimos no guardar las cartas.
+B: So what ought we to do with our heroes? Melt them down? = ¿Y qué deberíamos hacer con nuestros héroes? ¿Fundirlos?
+A: I'd sooner give them company. Put the widow next to the general, and let them have it out. = Preferiría darles compañía. Pon a la viuda junto al general, y que discutan.
+B: It would make for a crowded square. = Quedaría una plaza muy llena.
+A: It was always crowded. We've merely been looking at one person in it. = Siempre estuvo llena. Solo que mirábamos a una sola persona.
+B: Is there nobody whom you admire without reservation? = ¿No hay nadie a quien admires sin reservas?
+A: My old piano teacher, and that's because I've taken care not to look into it. = Mi antigua profesora de piano, y porque he tenido el cuidado de no investigar.
+B: That's remarkably evasive, coming from a historian. = Es notablemente evasivo, viniendo de una historiadora.
+A: It's the most honest thing I've said all evening. = Es lo más honesto que he dicho en toda la noche.
+> «Never so much as scratched one» = ni siquiera he rayado una. Fuerza en «scratched».
+== C2 | The Art of Losing an Argument | El arte de perder una discusión | us
+A: You coached debating champions, and now you teach people how to lose. = Entrenabas campeones de debate y ahora enseñas a perder.
+B: There's more demand for it than you'd imagine, particularly among the married. = Hay más demanda de la que imaginas, sobre todo entre los casados.
+A: What's the first lesson? = ¿Cuál es la primera lección?
+B: To say "you're right" without adding anything to it. Most people can't manage it on the first attempt. = Decir «tienes razón» sin agregar nada. La mayoría no lo logra al primer intento.
+A: What do they add? = ¿Qué agregan?
+B: "You're right, as I was saying," or "You're right, in theory." The mouth simply refuses to close. = «Tienes razón, como yo decía» o «tienes razón, en teoría». La boca se niega a cerrarse.
+A: But surely there are arguments that one shouldn't lose. = Pero habrá discusiones que uno no debería perder.
+B: Undoubtedly, and far fewer than we enter. I'd put it at about one in twenty. = Sin duda, y muchas menos de las que empezamos. Yo diría que una de cada veinte.
+A: How do you recognise the one? = ¿Cómo reconoces esa?
+B: Ask yourself who'd be worse off if you kept quiet. If the answer is only you, let it go. = Pregúntate quién saldría perjudicado si te callas. Si la respuesta es solo tú, déjalo pasar.
+A: I'm not convinced. Isn't that just cowardice with good manners? = No me convences. ¿No es eso cobardía con buenos modales?
+B: You may well be right. = Es muy posible que tengas razón.
+A: You're doing it now, aren't you? = Lo estás haciendo ahora, ¿verdad?
+B: I couldn't possibly say. = Eso no te lo podría decir.
+A: It's infuriating. = Es exasperante.
+B: So my wife tells me. She's usually right. = Eso me dice mi esposa. Suele tener razón.
+> «You may well be right»: «may well» = es muy posible. Dilo tranquilo, sin ironía evidente.
+== C2 | The Cartographer's Dilemma | El dilema de la cartógrafa | uk
+B: You were commissioned to map a village that didn't wish to be mapped. = Te encargaron hacer el mapa de un pueblo que no quería aparecer en uno.
+A: They were perfectly courteous about it. They gave me lunch, and wrong directions. = Fueron de lo más corteses. Me dieron almuerzo e indicaciones equivocadas.
+B: What had they got against maps? = ¿Qué tenían contra los mapas?
+A: Experience, chiefly. The last time somebody had drawn one, a road had followed, and then a tax. = Experiencia, sobre todo. La última vez que alguien dibujó uno, llegó una carretera, y después un impuesto.
+B: And yet without a map, no ambulance could find them either. = Y sin mapa, tampoco los encontraría una ambulancia.
+A: Just so. That was the argument I'd brought with me, and I was rather pleased with it. = Precisamente. Ese era el argumento que yo llevaba, y estaba bastante satisfecha.
+B: How did they respond? = ¿Cómo respondieron?
+A: An old woman asked me how many ambulances there were. = Una anciana me preguntó cuántas ambulancias había.
+B: And how many were there? = ¿Y cuántas había?
+A: One, and it was ninety miles away, and it belonged to the man who wanted the road. = Una, a noventa millas, y era del hombre que quería la carretera.
+B: So did you draw it, or didn't you? = ¿Entonces lo dibujaste o no?
+A: I drew it beautifully, and I left it with them. = Lo dibujé hermoso, y se lo dejé a ellos.
+B: Your employers must have been livid. = Tus jefes debieron de ponerse furiosos.
+A: I told them that the village had moved. It was the only lie I've ever put my name to. = Les dije que el pueblo se había mudado. Es la única mentira que he firmado.
+B: And is it on any map today? = ¿Y hoy aparece en algún mapa?
+A: I've no idea what you're talking about. = No tengo idea de qué hablas.
+> «Just so» y «chiefly» son respuestas muy formales y cortas. Haz la pausa después, no antes.
+== C2 | Second Thoughts | Dudas de último minuto | us
+B: You voted to convict a man, and eleven years later you got him out. = Votaste por condenar a un hombre, y once años después lo sacaste.
+A: I helped. It took two lawyers, a retired policeman, and more stamps than I care to remember. = Ayudé. Hicieron falta dos abogados, un policía jubilado y más estampillas de las que quiero recordar.
+B: When did you begin to have doubts? = ¿Cuándo empezaste a dudar?
+A: In the car park, about ten minutes after the verdict. I told myself that it was tiredness. = En el estacionamiento, unos diez minutos después del veredicto. Me dije que era cansancio.
+B: What was it that had persuaded you in the first place? = ¿Qué te había convencido al comienzo?
+A: He didn't cry. We all remarked on it. It never crossed our minds that he might be too frightened to. = No lloró. Todos lo comentamos. Nunca se nos ocurrió que quizá estaba demasiado asustado para llorar.
+B: So you convicted him of the wrong expression. = Entonces lo condenaron por tener la expresión equivocada.
+A: I've never heard it put so bluntly, and I can't improve on it. = Nunca lo había oído dicho tan crudo, y no puedo mejorarlo.
+B: What was it like to meet him? = ¿Cómo fue conocerlo?
+A: I'd rehearsed a speech. He let me get as far as the second sentence, and then he asked whether I'd eaten. = Había ensayado un discurso. Me dejó llegar hasta la segunda frase y me preguntó si había comido.
+B: Has he forgiven you? = ¿Te ha perdonado?
+A: He says so. I've found that it's possible to be forgiven and still not be let off. = Dice que sí. Descubrí que es posible ser perdonada y, aun así, no quedar libre de culpa.
+B: By whom? = ¿Por quién?
+A: By the woman in the car park. She knew, you see, and she drove home. = Por la mujer del estacionamiento. Ella lo sabía, y se fue manejando a casa.
+> «It never crossed our minds» = ni se nos ocurrió. Fuerza en «never» y en «minds».
+== C2 | The Perfect Copy | La copia perfecta | uk
+A: The original chapel has been closed for good, and visitors are shown a replica. = La capilla original se cerró para siempre, y a los visitantes se les muestra una réplica.
+B: Down to the last crack. We were destroying the real one merely by breathing in it. = Hasta la última grieta. Estábamos destruyendo la verdadera solo con respirar dentro.
+A: And are people told beforehand? = ¿Y se les avisa antes?
+B: There's a notice at the door. It's extraordinary how many of them manage not to see it. = Hay un aviso en la puerta. Es extraordinario cuántos logran no verlo.
+A: Perhaps they'd prefer not to know. = Quizá prefieren no saberlo.
+B: I used to think that was a weakness. I've come round to seeing it as a kind of tact. = Antes lo veía como una debilidad. He llegado a verlo como una especie de tacto.
+A: If the copy is flawless, what exactly is missing? = Si la copia es impecable, ¿qué es exactamente lo que falta?
+B: That's the riddle, isn't it? You could measure for a century and never put your finger on it. = Ese es el acertijo, ¿no? Podrías medir un siglo y nunca dar con ello.
+A: Try, for my sake. = Inténtalo, por mí.
+B: Seven hundred years of people having stood there, I suppose, wanting something. = Setecientos años de gente parada ahí, supongo, deseando algo.
+A: But that isn't a property of the stone. = Pero eso no es una propiedad de la piedra.
+B: No, it's a property of us, which is why it keeps turning up in the replica. = No, es una propiedad nuestra, y por eso sigue apareciendo en la réplica.
+A: I'm sorry? = ¿Perdón?
+B: Somebody's been leaving candles. We clear them away each evening, and every morning there are more. = Alguien ha estado dejando velas. Las quitamos cada tarde, y cada mañana hay más.
+> «Put your finger on it» = dar con el punto exacto. Se une: «putiofíngaronit».
+== C2 | The Diplomat's Dinner | La cena del diplomático | us
+A: You've claimed that a whole peace treaty was saved by a bowl of soup. = Has dicho que un tratado de paz entero se salvó por un plato de sopa.
+B: It was saved by forty exhausted people. The soup merely gave them an excuse. = Lo salvaron cuarenta personas agotadas. La sopa solo les dio una excusa.
+A: How close had the talks come to collapsing? = ¿Qué tan cerca estuvieron las conversaciones de fracasar?
+B: Both sides had packed. One delegation was already arguing over who'd sit by the window on the plane. = Los dos bandos habían hecho las maletas. Una delegación ya discutía quién iría junto a la ventana del avión.
+A: And what was the sticking point? = ¿Y cuál era el punto muerto?
+B: A single adjective. We'd spent nine days on it, and I doubt that either side could have defined it. = Un solo adjetivo. Le habíamos dedicado nueve días, y dudo que alguno de los dos pudiera definirlo.
+A: So where does the soup come in? = ¿Y dónde entra la sopa?
+B: The kitchen had run out of everything else. It arrived in two enormous pots, without any bowls. = A la cocina no le quedaba nada más. Llegó en dos ollas enormes, sin platos.
+A: Without bowls? = ¿Sin platos?
+B: They were in a locked cupboard, and only the other delegation had the key. = Estaban en un armario cerrado, y solo la otra delegación tenía la llave.
+A: You can't have planned that. = No puedes haberlo planeado.
+B: I've been asked that before, and I've always found it best to look modest. = Ya me lo han preguntado, y siempre me ha parecido mejor poner cara de modestia.
+A: And what became of the adjective? = ¿Y qué fue del adjetivo?
+B: Nobody brought it up again. It's very hard to go to war with a man who's just handed you a spoon. = Nadie lo volvió a mencionar. Es muy difícil ir a la guerra con alguien que te acaba de dar una cuchara.
+> «Sticking point» = punto que traba un acuerdo. Un solo golpe fuerte: «STÍKing point».
+== C2 | The Last Word | La última palabra | uk
+B: You've spent your life compiling a dictionary that will never be finished. = Has dedicado la vida a compilar un diccionario que nunca se terminará.
+A: We published the letter A in nineteen eighty-one. By then, of course, it was out of date. = Publicamos la letra A en mil novecientos ochenta y uno. Para entonces, claro, ya estaba desactualizada.
+B: Doesn't that drive you to despair? = ¿Eso no te desespera?
+A: It did in my thirties. Nowadays I think of it as gardening. One doesn't ask when a garden will be finished. = A los treinta, sí. Hoy lo veo como jardinería. Nadie pregunta cuándo estará terminado un jardín.
+B: How far have you got? = ¿Hasta dónde han llegado?
+A: I'm in the middle of S, which goes on for ever. I don't expect to live to see T. = Estoy a la mitad de la S, que no se acaba nunca. No espero vivir para ver la T.
+B: You say that remarkably cheerfully. = Lo dices con una alegría notable.
+A: Somebody drew up the letter B, and died, and I've had his handwriting beside me for forty years. He's excellent company. = Alguien redactó la letra B y murió, y llevo cuarenta años con su letra a mi lado. Es una compañía excelente.
+B: Which word has given you the most trouble? = ¿Qué palabra te ha dado más trabajo?
+A: The tiny ones. I spent the best part of a year on "set", and I came out of it a different woman. = Las pequeñitas. Pasé casi un año con «set», y salí de ahí convertida en otra mujer.
+B: And is there one that you're sorry you won't reach? = ¿Y hay alguna a la que lamentes no llegar?
+A: I did cheat, once. I went ahead and wrote the entry for "yes". = Una vez hice trampa. Me adelanté y escribí la entrada de «yes».
+B: And how does it read? = ¿Y qué dice?
+A: You'll have to wait your turn, like everybody else. = Tendrás que esperar tu turno, como todo el mundo.
+> «The best part of a year» = casi un año entero, no «lo mejor». Error muy común.

@@ -6,7 +6,7 @@ const vzCan=()=>TL()==='en'&&!!(window.Worker&&window.WebAssembly&&window.caches
 const vzHas=()=>{try{return localStorage.getItem(VZ.LK)==='1'}catch(e){return false}},vzSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 function vzAsk(m,tr){return new Promise((ok,no)=>{const id=++VZ.n;VZ.q[id]=[ok,no];VZ.wk.postMessage(Object.assign({id},m),tr||[])})}
 function vzLoad(){if(VZ.ld)return VZ.ld;if(!vzCan())return Promise.reject(new Error('no'));VZ.st='baja';VZ.p=0;vzUI();
-  return VZ.ld=(async()=>{const w=VZ.wk=new Worker('voz/obrero.js?1');w.onmessage=e=>{const d=e.data;if(d.k==='pct'){VZ.p=d.p;vzUI();return}const q=VZ.q[d.id];delete VZ.q[d.id];if(q)d.err?q[1](new Error(d.err)):q[0](d)};w.onerror=e=>{Object.values(VZ.q).forEach(q=>q[1](new Error('hilo')));VZ.q={}};
+  return VZ.ld=(async()=>{const w=VZ.wk=new Worker('voz/obrero.js?2');w.onmessage=e=>{const d=e.data;if(d.k==='pct'){VZ.p=d.p;vzUI();return}const q=VZ.q[d.id];delete VZ.q[d.id];if(q)d.err?q[1](new Error(d.err)):q[0](d)};w.onerror=e=>{Object.values(VZ.q).forEach(q=>q[1](new Error('hilo')));VZ.q={}};
     await vzAsk({k:'carga'});VZ.st='ok';vzSet(VZ.LK,'1');if(!SR)SR=VzSR;vzUI(1)})().catch(e=>{VZ.st='mal';VZ.ld=null;try{VZ.wk.terminate()}catch(x){}VZ.wk=null;vzUI(1);throw e})}
 const vzGo=()=>vzLoad().then(()=>toast('Listo. Ya te escucho con el detector propio.')).catch(()=>toast('No se pudo descargar. Revisa tu conexión y prueba otra vez.'));
 /* si ya se descargó, se prepara solo al entrar donde se habla */

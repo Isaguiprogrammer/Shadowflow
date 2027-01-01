@@ -14,27 +14,42 @@ for x in open(R/'tools/content_src/shadowing.txt',encoding='utf8'):
     elif x[0]=='>':E[-1]['tip']=x[1:].strip()
     else:
         m=re.match(r'([AB]): (.*?) = (.*)$',x);E[-1]['L'].append([m[1],m[2],m[3]])
-k=None;old={}
+old={}
 p=R/'content/shadow_en.json'
 if p.exists():old={e['id']:e for v in json.loads(p.read_text())['levels'].values() for e in v}
+K=[None]
+def graba(e):
+    """voz de un podcast; deja el audio y los tiempos en TMP por si se corta a medias"""
+    c=TMP/f"{e['id']}.{e['h']}.json"
+    if c.exists() and (OUT/(e['id']+'.m4a')).exists():return json.loads(c.read_text())
+    if K[0] is None:
+        from kokoro_onnx import Kokoro;K[0]=Kokoro(os.environ.get('KKM','/tmp/kk/k.onnx'),'/tmp/kk/voices-v1.0.bin')
+    au=[np.zeros(6000,dtype=np.float32)];pos=6000;sr=24000;M=[]
+    for l in e['L']:
+        a,sr=K[0].create(l[1],voice=VOZ[e['ac']][l[0]],speed=VEL[e['lv']],lang='en-gb' if e['ac']=='uk' else 'en-us');a=np.asarray(a,dtype=np.float32)
+        i=np.flatnonzero(np.abs(a)>.01);a=a[max(0,i[0]-720):i[-1]+2400];rms=np.sqrt((a[np.abs(a)>.01]**2).mean());a=np.clip(a*(.09/rms),-.97,.97)
+        M.append([round(pos/sr,2),round((pos+len(a))/sr,2)]);au.append(a);pos+=len(a);g=int(GAP[e['lv']]*sr);au.append(np.zeros(g,dtype=np.float32));pos+=g
+    x=np.concatenate(au);w=TMP/(e['id']+'.wav');sf.write(w,x,sr,subtype='PCM_16')
+    m=int(len(x)*16000/sr);np.interp(np.linspace(0,len(x)-1,m),np.arange(len(x)),x).astype('<f4').tofile(TMP/(e['id']+'.f32'))
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',str(w),'-c:a','aac','-b:a','48k','-ac','1','-movflags','+faststart',str(OUT/(e['id']+'.m4a'))],check=True);w.unlink()
+    r={'d':round(len(x)/sr,2),'M':M};c.write_text(json.dumps(r));print(e['id'],r['d'],flush=True);return r
+N=[]
 for e in E:
     h=hashlib.md5(json.dumps([e['ac'],[l[:2] for l in e['L']],VEL[e['lv']]]).encode()).hexdigest()[:8];e['h']=h
     if old.get(e['id'],{}).get('h')==h and (OUT/(e['id']+'.m4a')).exists():
         for a,b in zip(e['L'],old[e['id']]['L']):a+=b[3:]
-        e['d']=old[e['id']]['d'];continue
-    if k is None:
-        from kokoro_onnx import Kokoro;k=Kokoro(os.environ.get('KKM','/tmp/kk/k.onnx'),'/tmp/kk/voices-v1.0.bin')
-    au=[np.zeros(6000,dtype=np.float32)];pos=6000;sr=24000
-    for l in e['L']:
-        a,sr=k.create(l[1],voice=VOZ[e['ac']][l[0]],speed=VEL[e['lv']],lang='en-gb' if e['ac']=='uk' else 'en-us');a=np.asarray(a,dtype=np.float32)
-        i=np.flatnonzero(np.abs(a)>.01);a=a[max(0,i[0]-720):i[-1]+2400];rms=np.sqrt((a[np.abs(a)>.01]**2).mean());a=np.clip(a*(.09/rms),-.97,.97)
-        l+=[round(pos/sr,2),round((pos+len(a))/sr,2)];au.append(a);pos+=len(a);g=int(GAP[e['lv']]*sr);au.append(np.zeros(g,dtype=np.float32));pos+=g
-    x=np.concatenate(au);e['d']=round(len(x)/sr,2);w=TMP/(e['id']+'.wav');sf.write(w,x,sr,subtype='PCM_16')
-    m=int(len(x)*16000/sr);np.interp(np.linspace(0,len(x)-1,m),np.arange(len(x)),x).astype('<f4').tofile(TMP/(e['id']+'.f32'))
-    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',str(w),'-c:a','aac','-b:a','64k','-ac','1','-movflags','+faststart',str(OUT/(e['id']+'.m4a'))],check=True);e['new']=1;print(e['id'],e['d'],flush=True)
-json.dump(E,open(TMP/'e.json','w'),ensure_ascii=False)
-subprocess.run(['node',str(R/'tools/content_src/shadowing_tiempos.js'),str(TMP)],check=True)
-E=json.load(open(TMP/'e.json'));D={}
-for e in E:e.pop('new',0);D.setdefault(e.pop('lv'),[]).append(e)
-p.write_text(json.dumps({'v':1,'levels':D},ensure_ascii=False,separators=(',',':')))
-print({l:(len(v),round(sum(x['d'] for x in v))) for l,v in D.items()},p.stat().st_size)
+        e['d']=old[e['id']]['d']
+    elif e['lv'] in os.environ.get('NIV',e['lv']).split(','):N.append(e)
+if __name__=='__main__':
+  from multiprocessing import Pool
+  with Pool(int(os.environ.get('PROC','2'))) as P:
+    for e,r in zip(N,P.imap(graba,N)):
+        e['d']=r['d'];e['new']=1
+        for l,t in zip(e['L'],r['M']):l+=t
+  if os.environ.get('NIV'):raise SystemExit('solo voz: '+str(len(N)))
+  json.dump(E,open(TMP/'e.json','w'),ensure_ascii=False)
+  subprocess.run(['node',str(R/'tools/content_src/shadowing_tiempos.js'),str(TMP)],check=True)
+  E=json.load(open(TMP/'e.json'));D={}
+  for e in E:e.pop('new',0);D.setdefault(e.pop('lv'),[]).append(e)
+  p.write_text(json.dumps({'v':1,'levels':D},ensure_ascii=False,separators=(',',':')))
+  print({l:(len(v),round(sum(x['d'] for x in v))) for l,v in D.items()},p.stat().st_size)

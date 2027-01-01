@@ -7,7 +7,7 @@ const hxS=()=>{const g=S.hx&&typeof S.hx==='object'&&!Array.isArray(S.hx)?S.hx:(
 SF_MERGE.push((m,cl,lo)=>{const a=(cl||{}).hx,b=(lo||{}).hx;if(!a&&!b)return;const A=a||{},B=b||{},o=Object.assign({},A,B),nw=(x,y)=>{const r=Object.assign({},x);Object.keys(y||{}).forEach(k=>{if(!r[k]||(y[k].ts||0)>=(r[k].ts||0))r[k]=y[k]});return r};
   ['w','dia'].forEach(k=>o[k]=nw(A[k],B[k]));o.q=nw(A.q,B.q);Object.keys(o.q).forEach(k=>{const x=(A.q||{})[k],y=(B.q||{})[k];if(x&&y)o.q[k]=Object.assign({},o.q[k],{b:Math.max(x.b||0,y.b||0),n:Math.max(x.n||0,y.n||0)})});
   ['his','c4'].forEach(k=>{o[k]={};[A[k],B[k]].forEach(z=>Object.keys(z||{}).forEach(i=>o[k][i]=Object.assign({},o[k][i],z[i])))});o.v=[...new Map([].concat(A.v||[],B.v||[]).map(x=>[x.d,x])).values()].sort((x,y)=>x.d-y.d).slice(-200);m.hx=o});
-const ejGet=f=>EJ.F[f]?Promise.resolve(EJ.F[f]):fetch('content/'+f+'.json?h7').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>EJ.F[f]=d);
+const ejGet=f=>EJ.F[f]?Promise.resolve(EJ.F[f]):fetch('content/'+f+'.json?h8').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>EJ.F[f]=d);
 const EJ_LV=['A1','A2','B1','B2','C1','C2'],ejLv=()=>{const l=hxS().lv;return EJ_LV.includes(l)?l:EJ_LV.includes(S.level)?S.level:'A1'};
 const ejLvs=()=>'<div class="dt-lv" role="group" aria-label="Nivel">'+EJ_LV.map(l=>'<button aria-pressed="'+(l===ejLv())+'" onclick="hxS().lv=\''+l+'\';save();ejDraw()">'+l+'</button>').join('')+'</div>';
 const ejHead=(t,d)=>'<div class="ej-hd"><h2 tabindex="-1">'+t+'</h2>'+(d?'<p class="msg">'+d+'</p>':'')+'</div>',ejQ=k=>hxS().q[k],ejPill=k=>{const q=ejQ(k);return q?'<span class="ej-n '+(q.b>=60?'ok':'')+'">'+Math.round(q.b/5)+'/20</span>':''};
