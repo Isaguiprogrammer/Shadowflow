@@ -10,7 +10,7 @@
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">Replay Me <small>Omega 12</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">Replay Me <small>Omega 13</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Hablar</span></button>
@@ -18,7 +18,7 @@
     <button class="tab" data-v="english" title="Gramática, vocabulario y formatos de examen"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4.5a2 2 0 1 1 4 0V6h3.5A1.5 1.5 0 0 1 19 7.5V11h.5a2 2 0 1 1 0 4H19v3.5a1.5 1.5 0 0 1-1.5 1.5H14v-1a2 2 0 1 0-4 0v1H6.5A1.5 1.5 0 0 1 5 18.500V15H4.500a2 2 0 1 1 0-4H5V7.5A1.500 1.500 0 0 1 6.500 6H10z"/></svg></span><span class="nvl">Gramática</span></button>
   </nav>
   <div class="nav-aux">
-    <button id="tlbtn" onclick="tlPicker()" title="Idioma que estudias">🇬🇧</button><select id="h-level" class="lvsel hlv" onchange="setLevel(this.value);if(!$('v-home').classList.contains('hide'))renderHome()" title="Tu nivel (se aplica a toda la app)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
+    <select id="h-level" class="lvsel hlv" onchange="setLevel(this.value);if(!$('v-home').classList.contains('hide'))renderHome()" title="Tu nivel (se aplica a toda la app)"><option>A1</option><option>A2</option><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select>
     <span id="hdr" class="hstat"></span>
     <button class="tab icon" data-v="progress" title="Perfil y estadísticas">👤</button>
     <button class="tab icon" data-v="settings" title="Ajustes">⚙</button>

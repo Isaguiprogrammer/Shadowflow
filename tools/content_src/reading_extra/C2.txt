@@ -271,3 +271,645 @@ r The railways were wrong to replace the local noon with a single national time 
 T Towns once kept slightly different times from one another. | Cada pueblo tenía su propio mediodía.
 F The grandfather often looked at the clock in the hall. | No lo consultó ni una vez en cuarenta años.
 N The writer's friends have complained about his early arrivals. | Solo dice que nadie se lo agradeció.
+
+## gossip | Over the Gate | Society
+When I moved to the village of Nether Callow, I was careful to tell nobody why. I said that I liked the air. Within a fortnight I was given to understand, by the woman who sells eggs, that I had left my wife for a trapeze artist, that it had ended badly, and that I was bearing up. I have never had a wife. I have never, to my knowledge, met a trapeze artist. But I had been bearing up, and until she said so I had supposed that it did not show.
+
+Gossip has few defenders, and those it has tend to lower their voices. Moralists of every school have been against it; it figures in sermons beside theft, and in office handbooks beside the misuse of the photocopier. The objection is twofold, that it is idle and that it is malicious, and I have long been struck by the fact that the two charges are brought by the same people, since malice, as anyone who has tried it will know, is hard work. A thing cannot very well be both a waste of effort and a conspiracy.
+
+Consider what is actually being done when two people lean together over a gate. They are discussing whether a man who has not visited his mother since Easter is a scoundrel or merely tired; whether she was right to forgive him; whether forgiveness, in the circumstances, was not a species of showing off. Put the same questions in a lecture hall, replace the man with a letter of the alphabet, and you have moral philosophy, for which people are given salaries. The gate has the advantage that somebody knows the mother. I would not press the point too far, but I have sat through whole seminars on duty at which no one, so far as I could tell, had ever owed anyone anything, and I have seldom come away from the egg stall without having changed my mind.
+
+It will be said that the absent party has no chance to reply. That is true, and it is also the source of the form's peculiar honesty. What is told to my face about myself has been washed and ironed. Only behind my back am I described in the language in which I am thought, and if I could bear to listen I should probably learn more from it in ten minutes than from a lifetime of birthday cards. That one cannot bear to is no argument against the information.
+
+There are limits, naturally, but they are not where the sermons place them. What disfigures gossip is not that it concerns other people's lives, for so do the novels that we press upon our children, but that it can be put to use. As long as a story is passed along for the pleasure of wondering at it, it is oddly gentle; each teller adds a motive, and motives, on the whole, are a form of mercy. It is when somebody writes it down, dates it and sends it to an employer that it turns into something else. The informer is not a gossip who has gone too far. He is a man who has no interest in the story at all, only in the ending.
+
+Nor should it be forgotten who has had most need of it. Those who command have always had official channels: minutes, bulletins, a man with a trumpet. It was in the kitchen and at the well that one learned which master was free with his hands, which lender could be trusted, and what had really become of the last maid. That such talk was called idle by the very people whom it discussed is a coincidence upon which I make no comment. A warning that cannot be signed must travel as a rumour, and it is seldom those in danger who complain of the want of evidence.
+
+And yet I should be a poor advocate if I concealed the casualties. Some years before my arrival, it had been said in Nether Callow that a schoolmaster named Pell drank. He did not; he had an affliction of the inner ear, and walked accordingly. By the time that this was known he had been gone a twelvemonth. Nobody had been malicious, and everybody, as they will tell you now, had been fond of him. They will tell you at some length. I have noticed that his is the one story in the village which is always told in the same words, without embroidery, as one might recite the number of a house that has burned down.
+
+I do not know how to weigh Pell against the maids who were warned, and I distrust anyone who does it quickly. What I can say is that the alternative is not, as its champions imagine, a community of discreet and charitable souls. I have lived in that community. It was a block of flats in the capital, where for nine years we respected one another's privacy so scrupulously that when the man below me died it was his milk that was eventually noticed. No one had spread a single falsehood about him. No one had anything to go on.
+
+I have been here for eleven winters now. The trapeze artist has acquired a name, Yolanda, and, I am told, a change of heart; there was a period when she was thought to be writing to me. I have given up denying her. The facts were wrong from start to finish, and yet someone had looked at a stranger buying eggs, seen that he was unhappy, and gone to the trouble of finding him a reason. Last Tuesday I heard that the new couple at the mill had taken the place in order to hide from the tax authorities. I said that I doubted it very much. It was obvious to me, I said, putting down my eggs, that she had once been a dancer.
+? What is the writer's attitude to gossip? | He defends it, with reservations: it helps people to judge, to warn and to notice one another, but he admits that it can also ruin an innocent person. | defend/defends/positive/favour/favourable/favorable/sympathetic/value/values/useful/necessary/good/helps/help/mixed/balanced/ambivalent/warn/warning/honest/notice/noticed/judge/care ; pell/schoolmaster/teacher/harm/harms/hurt/hurts/wrong/limit/limits/danger/dangerous/informer/ruin/ruined/casualties/victim/victims/innocent/reservations/but/damage
+? Why does the writer describe the block of flats? Give evidence. | To show that perfect discretion can be a kind of indifference: nobody lied about the dead man, but nobody knew or noticed him. | discretion/discreet/privacy/silence/alternative/indifference/indifferent/isolation/isolated/lonely/loneliness/alone/coldness/cold ; milk/died/dead/death/noticed/notice/knew/know/nobody/no one/neighbour/neighbours/man below
+Q inference 1 | What does the writer concede about the egg seller's story?
++ It had detected an unhappiness that he thought he had hidden | Él «aguantaba» y creía que no se notaba.
+c It was accurate in all but one or two unimportant particulars | Nunca tuvo esposa ni trapecista.
+r It had been confirmed by somebody from his former life | Nadie lo confirma: es inventada.
+o It had made him regret his decision to come to the village | No lo dice, y se quedó once inviernos.
+> until she said so I had supposed that it did not show
+Q inference 2 | Why does he find it odd that the same people bring both charges?
++ One implies exertion, and the other a lack of it | Ser malo cuesta trabajo; ser ocioso, no.
+r Such people have never themselves listened to gossip | No dice que no lo hayan hecho.
+c Each of the charges lends a great deal of support to the other | Según él, se contradicen.
+o Neither of them is to be found in the handbooks that they quote | Dice que allí sí aparece.
+> malice, as anyone who has tried it will know, is hard work
+Q implication 3 | What is the writer hinting at when he mentions the seminars?
++ Abstract ethics had lost touch with real obligations | Nadie parecía haberle debido nada a nadie.
+c Academic debate had changed his mind more often than village talk | Lo que lo hace cambiar es el puesto de huevos.
+r Most of the people who attended them were free of financial worries | «Owed» va de deberes, no de dinero.
+e Philosophers ought no longer to be paid for what they do | Es una broma, y dice que no quiere exagerar.
+> The gate has the advantage that somebody knows the mother.
+Q vocabulary 4 | "What is told to my face about myself has been washed and ironed." In this context, this means that it has been...
++ made presentable by tact | Delante de mí, todo se dice con cuidado.
+c exposed in every detail | Es lo contrario: se suaviza.
+r worn thin by repetition | No habla de repetirlo.
+o checked against the facts | No se trata de comprobarlo.
+> Only behind my back am I described in the language in which I am thought
+Q inference 5 | What, for the writer, sets the informer apart from the gossip?
++ He cares about the consequences and not about understanding | Solo le interesa el final.
+c He adds more motives to the story than anyone before him | Los motivos los añade el chismoso.
+r He is a gossip who has lost control of a harmless habit | Lo niega expresamente.
+o He is better informed about the lives of those he discusses | No se dice.
+> He is a man who has no interest in the story at all, only in the ending.
+Q tone 6 | How should we take "a coincidence upon which I make no comment"?
++ As irony: he thinks that it is no coincidence at all | Al llamarlo casualidad, lo está acusando.
+c As caution: he can see no link between the two facts | El vínculo es justo lo que insinúa.
+r As an apology: he regrets having raised the subject | No se disculpa: sigue con el tema.
+e As fury: he holds all employers to be equally guilty | El tono es seco, no furioso.
+> such talk was called idle by the very people whom it discussed
+Q implication 7 | Why, by implication, is Pell's story always told in the same words?
++ The villagers feel too guilty to embellish it | Con las demás historias sí juegan.
+c The villagers have long since ceased to care about it | Hablan de él largo rato.
+r The villagers learned it by heart from an official report | Nadie menciona un informe.
+o The villagers still suspect that there was some truth in it | Ya saben que era el oído.
+> without embroidery, as one might recite the number of a house that has burned down
+Q inference 8 | What is the force of "No one had anything to go on"?
++ Perfect discretion had turned out to be a form of neglect | Nadie mintió sobre él, y nadie lo conocía.
+c The neighbours had good reason to be proud of their conduct | El ejemplo es una crítica.
+r The authorities lacked the evidence to open an investigation | Habla de los vecinos, no de la policía.
+o The man had made it plain that he was not to be disturbed | No se dice.
+> it was his milk that was eventually noticed
+Q inference 9 | Why has the writer stopped denying Yolanda?
++ He has come to see the invention as a kind of sympathy | Alguien se molestó en darle un motivo.
+c He has begun to believe that the two of them once met | Sigue diciendo que todo era falso.
+r He is reluctant to offend the woman who writes to him | Las cartas también son un rumor.
+o He hopes that she will put an end to his loneliness | Yolanda no existe.
+> gone to the trouble of finding him a reason
+Q tone 9 | What is the effect of his remark about the dancer?
++ It shows him cheerfully practising what he has been defending | Él también inventa ahora una historia.
+c It shows him firmly putting a stop to an unfair accusation | Cambia un rumor por otro.
+r It reveals that he had known the woman in his previous life | Lo «obvio» es pura imaginación.
+o It hints that the trapeze artist has come to live at the mill | Es otra mujer, y Yolanda es inventada.
+> I said that I doubted it very much.
+Q synthesis 0 | Which statement best synthesises the argument?
++ Gossip can do grave harm, yet it is also how people judge, warn and notice one another | Une a Pell, las criadas y el piso.
+e Gossip is entirely harmless, and only the powerful have ever had any cause to fear it | El caso de Pell lo desmiente.
+c Gossip does such damage that a community of discreet neighbours is always to be preferred | Ya vivió en esa comunidad, y no la añora.
+r Gossip deserves our respect because the facts that it reports so often prove to be correct | Sobre él, todo era falso.
+> I do not know how to weigh Pell against the maids who were warned
+T Pell's way of walking had a medical cause. | Tenía un problema del oído interno.
+F The writer moved to the village because he had left his wife. | Nunca ha estado casado.
+N The couple at the mill have heard what is said about them. | No se dice.
+
+## green-vase | The Vase That Came Back | Giving
+It is eighteen inches high, it is the green of a pond in which something has happened, and from either side there emerges a handle in the form of a swan that appears to be trying to leave. My aunt Philippa gave it to my parents on their wedding day. They thanked her warmly, in writing, and placed it in the cupboard under the stairs, from which it was brought out twice a year, dusted, and stood upon the piano for the duration of her visit. I was nine before I understood that other families did not have a vase that lived in hiding.
+
+Of all the transactions of civilised life, the present is the one that we describe least truthfully. We say that it is free, that it is the thought that counts, that really you shouldn't have; and the last of these is quite frequently sincere. In reality a gift arrives with its invoice folded so discreetly into the wrapping that it would be a breach of manners to notice it. Something is now owed. It cannot be paid at once, for to hand back an object of equal value on the spot would be an insult, nor can it be left too long. One must wait, misremember the price, and get it slightly wrong.
+
+Anthropologists, who have travelled great distances to observe such customs, might have saved themselves the fare by spending Christmas with my mother. She kept a notebook. In it were entered, in two columns, all that we had received and all that we had sent, and she could tell at a glance that we were a box of soaps in arrears with the Hendersons. I used to think this cold. It was some time before I noticed that she never closed an account. If the two sides threatened to come level she would send a pot of jam, for no occasion, and so put somebody back in her debt; and if that somebody replied with a cake, so much the better. What she could not abide was a balance of nothing, because people who owe each other nothing, she said, have no reason to ring up.
+
+Philippa died when I was twenty-three, and the vase, released from its obligations, was given that same summer to a colleague of my father's, who was getting married and had done us no harm that I know of. One might have expected that to be the last of it. But an ugly object of evident value has a way of staying in circulation, like a banknote that everyone suspects to be forged. It is too good to throw away and too dreadful to keep; it can only be given. In the course of the next thirty years, so far as I have been able to reconstruct its career, the vase attended four weddings, a retirement, and the opening of a dental practice.
+
+I do not mean to sneer at these people, for I am one of them. There is a drawer in my house, as I dare say there is in yours, in which scented candles await their next posting. We are ashamed of the drawer, and I have begun to wonder why. What we pass on is not, after all, the candle, about which nobody has ever felt anything. It is the fact of having been thought of, and that does not appear to wear out with handling. If anything it is the keeping that kills it. A thing that has been given may be given again; a thing that has been put in a cupboard is merely owned.
+
+This is, I am aware, a convenient doctrine for a man with eleven candles. It leaves out of account the giver, who stood in a shop, and hesitated, and pictured our face. To be careless of the object is sometimes to be careless of that, and there are presents, a child's drawing, a bad scarf knitted in a bad year, that it would be a small crime to send upon their way. The difficulty is that they do not always announce themselves, and the one person who could tell us which kind we are holding is the one whom we can never ask.
+
+The vase came back on my sixtieth birthday. It was brought by a young couple from across the road, whom I scarcely knew, and who had had it from an uncle, who had had it from a dentist. I recognised the swans before the paper was off. I said that they really shouldn't have. And then, since it had occurred to me that in all the years of our acquaintance I had never done so, I turned it upside down, and found underneath, in pencil, in a hand that I knew from a great many birthday cards, the words: "From Mother, who was given it by hers. I never could stand it. P."
+
+I have thought a good deal about that "P". She might have told them. On any of those visits, sitting beside the piano, she might have caught my mother's eye, and between them they could have carried the thing out to the dustbin, and laughed until they wept. Instead she admired its position; they admired its handles; and for more than twenty years two parties who loathed the same vase protected one another from the news. It is usual to call such a thing a waste. I am inclined to think that it was the present.
+
+It stands upon my piano now, all the year round. I have not grown fond of it. The couple from across the road come to supper once a month or so, and look at it, and say how well it suits the room, and I watch them saying it with the greatest affection. I have, of course, added my initial to the base. My niece is getting married in the spring.
+? What, for the writer, is the real value of a gift? | Not the object, but the ties that it creates: the sense of being thought of, and the kindness with which people treat one another. | tie/ties/bond/bonds/relationship/relationships/link/links/connection/connections/thought/thought of/kindness/affection/care/tact/friendship/contact/courtesy/love/protect/protected ; object/vase/thing/candle/price/value/material/ugly/itself/debt/notebook/jam/money/cost
+? What is likely to happen to the vase next? Give evidence. | He will give it to his niece as a wedding present: he has already added his initial to the base, as his aunt did. | niece/wedding/married/marry/marrying/marries/spring ; give/gives/given/giving/pass/passes/passed/gift/present/initial/base/signed/sign/tradition/chain/circulation/continue/continues
+Q inference 1 | Why was the vase brought out twice a year?
++ To spare the aunt's feelings | Solo salía cuando ella venía de visita.
+c To show how proud they were of it | El resto del año vivía escondido.
+r To protect it from damp and dust | Lo limpiaban para la visita, no al revés.
+o To let the aunt examine its condition | No se dice que lo revisara.
+> stood upon the piano for the duration of her visit
+Q tone 2 | "And the last of these is quite frequently sincere." What is the joke?
++ Many presents really are unwelcome | «No debiste» a veces se dice en serio.
+c Most people mean it when they say thank you | La frase es «no debiste», no «gracias».
+r Most givers spend more than they can afford | No habla de lo que pueden pagar.
+o Many guests forget to bring a present at all | No se menciona.
+> really you shouldn't have
+Q inference 2 | Why must one "misremember the price, and get it slightly wrong"?
++ Exact repayment would look like settling a bill | Un regalo no debe parecer una cuenta.
+c Generous people take care to give back a good deal more | Basta con no acertar exactamente.
+r Nobody is able to recall what a present really cost | Lo olvida a propósito.
+o Shops are always altering the prices of what they sell | No se habla de tiendas aquí.
+> it would be a breach of manners to notice it
+Q implication 3 | Why did the writer's mother send the jam?
++ An unsettled debt kept a friendship alive | Quien no debe nada no llama.
+c A debt of any kind was more than she could bear | Lo que no soportaba era el saldo cero.
+r A gift of soap had not been properly acknowledged | El jabón solo ilustra sus cuentas.
+o A surplus of fruit had to be used up before it spoiled | No se dice.
+> people who owe each other nothing, she said, have no reason to ring up
+Q inference 4 | In what way is the vase like a suspect banknote?
++ Whoever holds it is anxious to hand it on | Nadie lo quiere, pero tampoco lo tira.
+c Whoever holds it thinks himself fortunate | Todos desean librarse de él.
+r Somebody had made an imitation of the original | La falsificación es solo una comparación.
+o Somebody could be punished for having accepted it | No habla de castigos.
+> It is too good to throw away and too dreadful to keep
+Q reference 5 | "That does not appear to wear out with handling." What does "that" refer to?
++ The knowledge that someone had us in mind | Es lo que se transmite, no la vela.
+r The scent that is given off by the candles | Las velas no provocan nada, dice.
+r The shame that we feel about the drawer | La vergüenza se menciona antes, y la cuestiona.
+o The paper in which a present is wrapped | No se habla de papel en ese párrafo.
+> about which nobody has ever felt anything
+Q tone 6 | What does the phrase "a convenient doctrine for a man with eleven candles" show?
++ He is wryly suspicious of his own reasoning | Su teoría le viene demasiado bien.
+c He is satisfied that his case is beyond dispute | Enseguida le pone una objeción.
+r He is hurt at having been given so many candles | El número es un chiste, no una queja.
+e He is sickened by the dishonesty of everyone who gives | Habla de sí mismo, y con humor.
+> It leaves out of account the giver
+Q inference 7 | What does the pencilled message reveal?
++ The aunt had passed on a present that she herself disliked | Ella tampoco lo soportaba.
+c The aunt had parted with an heirloom that she dearly loved | «I never could stand it».
+r The aunt's mother had chosen it specially for the wedding | Su madre se lo había dado a ella.
+o The aunt had expected the writer to find it when he was old | No hay nada que lo indique.
+> I never could stand it.
+Q implication 8 | "I am inclined to think that it was the present." What was "the present"?
++ The long forbearance that each side had shown the other | Se protegieron de la verdad durante años.
+r The sum that the vase would have fetched at a sale | No habla de dinero.
+c The laughter that they had shared beside the dustbin | Eso nunca llegó a ocurrir.
+e The honesty with which the family had always spoken | Nunca se dijeron la verdad.
+> protected one another from the news
+Q inference 9 | Why does he watch the couple "with the greatest affection"?
++ He recognises an old and generous lie in their praise | Hacen lo mismo que sus padres con la tía.
+c He has found people who share his love of the vase | Dice que no le ha tomado cariño.
+r He hopes that they will offer to take it home with them | Ya tiene otros planes para él.
+o He has discovered that they are related to his aunt | El jarrón les llegó por un tío y un dentista.
+> say how well it suits the room
+Q synthesis 0 | Which statement best synthesises the argument?
++ What matters in a gift is less the thing itself than the ties and courtesies that it sets in motion | Une el cuaderno, las velas y a la tía.
+e Since every present is a debt in disguise, we should all be happier if nobody gave anything | A su madre, esas deudas le servían para unir.
+c A present has no value unless the person who receives it is truly delighted with the object | Nadie quería el jarrón, y aun así valió.
+r Ugly things outlast beautiful ones, because their owners are afraid of breaking them | Circula porque nadie lo quiere, no por miedo.
+> What we pass on is not, after all, the candle
+T The writer keeps unwanted presents in order to give them away. | Tiene un cajón con once velas.
+F The writer's mother liked every account to be exactly settled. | No soportaba que quedaran a cero.
+N The young couple had read the message underneath the vase. | No se dice.
+
+## pitch-drop | Waiting for the Drop | Science
+In 1927 a professor of physics at the University of Queensland, wishing to persuade his students that things are not always what they seem, warmed a quantity of pitch, poured it into a glass funnel with a sealed stem, and left it to settle. Pitch is a tar-like substance that was once used for making boats watertight. At room temperature it has every appearance of a solid, and will shatter if you strike it with a hammer. The professor maintained that it was nothing of the kind. He allowed it three years to compose itself, which might be thought generous, and then in 1930 he cut the stem and invited the pitch to prove him right.
+
+It did so in its own time. The first drop fell in December 1938, by which date the students whom it was intended to enlighten had presumably reached their own conclusions about the nature of things. The second took until 1947. Further drops have followed at intervals of eight years or so, lengthening to twelve or thirteen after air conditioning was introduced, since pitch, like the rest of us, is less forthcoming in the cold. By the spring of 2014 there had been nine. From these it has been calculated that the stuff is a liquid some two hundred and thirty billion times as viscous as water, a figure that conveys very little to the mind, and which I have included chiefly because someone went to such trouble to obtain it.
+
+As a demonstration, then, the experiment succeeded long ago, and might with perfect propriety have been tidied away before the war. What has kept it on its shelf is something else, namely that for the better part of a century nobody managed to see it happen. A drop swells for years; the fall itself is over in a fraction of a second. In 1988 the physicist who had charge of the apparatus, judging that the moment was close, stood guard over it, went out to fetch himself something to drink, and came back to find that he had been away for the only part that mattered. In 2000, when he was obliged to be abroad, a camera had been trained on the funnel so that nothing should be left to chance. The drop fell. The camera, for technical reasons that must have been painful to explain, had not been recording.
+
+It is at this point, I find, that people to whom one tells the story begin to laugh, and I should like to know what it is that we are laughing at. Not at him, or not unkindly. He looked after that funnel for over fifty years, and died, in the August of 2013, some eight months before the next drop came down. I suspect that the laugh is one of recognition. Most of us have at some time kept watch beside a thing that would not happen and have stepped out for five minutes, and in that interval the child has spoken, the whale has surfaced or the telegram has come. We know very well that the universe is not waiting until our back is turned. We merely observe that it behaves, in this respect, exactly as it would if it were.
+
+There is a further humiliation, which I set down with reluctance. In Dublin, in the cupboard of another university, a second funnel of pitch had been dripping unregarded since the 1940s. Nobody had sat up with it, nobody had gone without a drink for its sake, and for long periods nobody was altogether certain who had put it there. In July 2013, not long after a webcam had been pointed in its direction, it obligingly let fall a drop in full view, and became the first in the world to be caught in the act. One would like to draw from this some moral about the vanity of devotion. The trouble is that it would not have occurred to anyone to point a camera at the Irish pitch had it not been for the decades of well-publicised disappointment in Australia.
+
+As for the ninth drop, which so many had waited for, it behaved worse than any of its predecessors. Having grown so long that it came to rest upon the eighth, it declined to detach itself at all. In April 2014, it was decided to change the beaker underneath; somebody lifted the glass cover, the wooden base wobbled, and the drop came away in the general commotion. Whether that counts as falling is a question over which I am told that sensible people have disagreed.
+
+It is customary to commend the experiment as a lesson in patience, and I suppose that it is one, though patience seems to me a poor name for what was on display. A patient man can endure the wait because he has his eye on what lies at the end of it. But what lay at the end of this was known in 1938. The pitch would fall, and then it would begin again. To go on watching in those circumstances is less like waiting for a train than like keeping up a friendship, in which nothing much is expected to occur, and in which one would nevertheless be very sorry to have been out of the room.
+
+A tenth drop is forming now. There are cameras on it, several of them, and anyone with a connection to the internet may look in at any hour of the day or night. I do so now and then, generally when I ought to be doing something else. It hangs there, black and glossy, with every appearance of a solid. Then the telephone rings, or the kettle boils, and I get up, and as I cross the room I notice that I am walking rather quickly.
+? What does the writer find moving or interesting about the experiment? | It is no longer a proof of anything, but the faithful attention of those who watch it, in spite of disappointment, resembles friendship. | watch/watching/attention/devotion/faithful/faithfulness/loyalty/care/dedication/patience ; disappointment/missed/miss/failure/friendship/friend/nothing/wait/waiting/human/recognition/affection
+? Does the writer think that the Australian effort was wasted, given what happened in Dublin? Give evidence. | No, because nobody would have filmed the Irish pitch without the famous disappointments in Australia. | no/not/wasn't/useful/necessary/valuable ; camera/filmed/film/point/pointed/webcam ; famous/disappointment/disappointments/publicised/publicized/australia/australian/decades
+Q inference 1 | What does the phrase "invited the pitch to prove him right" convey?
+o The formal language in which scientists used to record results | No se cita ningún informe.
+c The students' eagerness to take part in the experiment | Se trata de la brea, no de ellos.
+r The professor's doubts about whether he had chosen the right material | Él estaba seguro: «maintained».
++ A playful courtesy towards a substance that could not be hurried | Trata a la brea como a una invitada.
+> he cut the stem
+Q tone 2 | What is the writer's attitude to the figure of two hundred and thirty billion?
+r Suspicion that somebody has made an error in the calculation | No pone en duda la cuenta.
++ Amused respect for the labour, and doubt about the meaning | La incluye por el trabajo que costó.
+o Annoyance that it was not obtained a good deal earlier | No se dice.
+c Firm belief that it is the most important result of all | Dice que le transmite muy poco a la mente.
+> a figure that conveys very little to the mind
+Q inference 3 | Why might the experiment have been "tidied away before the war"?
++ The first drop had already established what it set out to show | En 1938 quedó demostrado que era un líquido.
+o The professor had lost interest and moved elsewhere | No se menciona.
+r The laboratory was needed for work of a military kind | La guerra solo sirve para fechar.
+c It had failed to produce any result by that time | La primera gota cayó en diciembre de 1938.
+> As a demonstration, then, the experiment succeeded long ago
+Q implication 3 | What is implied by saying that he had been away for "the only part that mattered"?
+r His employers would take a severe view of his absence | No se habla de sanciones.
+c The drop had been less important than he had supposed | Dice lo contrario.
+o He had left the room on purpose in order not to see it | No hay nada que lo indique.
++ Years of waiting had been undone by a few trivial minutes | Salió por una bebida y se perdió la caída.
+> went out to fetch himself something to drink
+Q inference 4 | How does the writer account for the laughter of listeners?
+c They consider the physicist to have been a fool | «Not at him, or not unkindly».
+o They are relieved that the experiment is over | Sigue en marcha.
++ They see in the story a misfortune of their own | Todos nos hemos perdido algo por cinco minutos.
+r They know that the whale and the telegram are invented | Son ejemplos de lo que nos pasa.
+> I suspect that the laugh is one of recognition.
+Q inference 4 | What distinction does the writer draw about the universe?
+r It can be understood only by those who have patience | El tema de la paciencia viene después.
+e It never allows anyone to witness what matters | En Dublín sí se vio.
++ It has no intentions, although it looks as if it had | Sabemos que no espera, pero parece que sí.
+c It takes pleasure in frustrating those who watch it | Dice que sabemos que no es así.
+> it behaves, in this respect, exactly as it would if it were
+Q inference 5 | Why does the writer refuse to draw a moral from Dublin?
++ The easy success there depended on the hard failure elsewhere | Sin la fama de Australia nadie habría puesto una cámara.
+o The two universities have asked that it should not be discussed | No se menciona.
+c The film made in Dublin later proved to be unreliable | Fue la primera caída registrada.
+r The Irish scientists had been more devoted than they admitted | Nadie le había prestado atención.
+> One would like to draw from this some moral about the vanity of devotion.
+Q detail 6 | What was unsatisfactory about the ninth drop?
+o It turned out to be much smaller than the eighth | Creció hasta tocarla.
++ It was detached by accident and not by its own weight | Se desprendió al tambalearse la base.
+c It came down while the camera was switched off | Eso ocurrió con la octava, en 2000.
+r It was lost when the beaker broke in somebody's hands | El vaso se iba a cambiar, no se rompió.
+> the drop came away in the general commotion
+Q inference 7 | Why does the writer reject the word "patience"?
+r Patience is needed by people who are waiting for trains | El tren es la comparación que descarta.
++ Patience looks forward to an outcome, and here none was in doubt | El resultado se sabía desde 1938.
+c Patience was the one quality that the watchers did not possess | Uno de ellos vigiló cincuenta años.
+e Patience has never been of the slightest use to science | No dice nada tan general.
+> he has his eye on what lies at the end of it
+Q implication 8 | What does the final detail about walking quickly reveal?
+c The writer has at last lost all interest in the experiment | Camina rápido justamente por interés.
++ The writer, too, has come to dread missing it | Se apura para volver antes de que caiga.
+o The writer has decided to travel to Australia | No se dice.
+r The writer is afraid that the kettle will boil over | La tetera es solo la interrupción.
+> as I cross the room I notice that
+Q synthesis 0 | Which statement best synthesises the essay?
++ The experiment endures not for what it proves but for the kind of attention that it has inspired | Une la prueba, los fracasos y la amistad.
+c The experiment ought to have been brought to an end as soon as the first drop had fallen | Le conmueve que haya seguido.
+e The experiment shows that devotion is always punished and that indifference is always rewarded | El autor se niega a sacar esa moraleja.
+r The experiment matters because its result is still uncertain after almost a hundred years | El resultado se conoce desde 1938.
+> To go on watching in those circumstances is less like waiting for a train than like keeping up a friendship
+T Cooler conditions have made the drops fall less often. | El intervalo pasó de ocho a doce o trece años.
+F The physicist in charge was in the building when the drop of 2000 fell. | Estaba en el extranjero.
+N The Dublin funnel was set up by a former student of the Queensland professor. | No se sabía bien quién la puso.
+
+## reference-letter | To Whom It May Concern | Letter
+Dear Sir or Madam,
+
+You ask for my candid opinion of Mr Julian Lyle, who has applied to you for the post of deputy director, and who worked under me, if that is the preposition, for a little over six years. I am delighted to give it. Seldom can a letter of this kind have been undertaken with so lively a hope that it would be successful.
+
+Let me say at once that Mr Lyle is a man of whom it is impossible to speak too highly, and that those who have tried have found as much. He joined us with an impressive account of his achievements, and left us with a still more impressive one. In the interval he was a familiar sight in the corridors. I do not think that I ever passed the coffee machine without deriving some benefit from his views, and I know of colleagues who went out of their way, sometimes by as much as two floors, on his account.
+
+You enquire about his capacity for work. I can only tell you that it has never, in my experience, been exhausted. He was not one of those narrow people who finish a thing and then can talk of nothing else. His desk bore witness to the breadth of his interests, and when at length we came to clear it, there emerged from the lower drawers a number of projects which the rest of us had supposed to be complete. He has a gift for delegation that I can only call absolute. I have known him entrust to others tasks that a lesser man would have felt obliged to understand.
+
+On punctuality I can be brief, which is more than could be said of some of the explanations. I shall merely observe that no meeting at which Mr Lyle was expected ever began without a certain suspense, and that his arrival was usually the signal for us to go back to the beginning and proceed with fresh eyes. He has strong opinions, loyally held until a more senior person has spoken. In discussion he is fearless. He once defended for forty minutes, with real passion, a proposal that turned out, when the papers were consulted, to have been the other one.
+
+You ask whether he works well in a team. The team worked better than it had for years on the occasion of his sabbatical, and I have always felt that the credit for this was due to him. His staff would do anything for him, and frequently had to. Three of them have since risen to positions of responsibility in other firms, in other cities and, in one case, on another continent, and every one of them has told me that it was Mr Lyle who gave them the determination to go.
+
+It would be wrong to conceal that there were episodes. There are in every career. The matter of the Lisbon conference was looked into at the time, and I am happy to confirm that nothing was proved. The fountain has been repaired. As to the customer who received, in place of our quotation for eleven lifts, a poem, I have read the poem, and will say only that it was not addressed to her, which I understand to have been the chief ground of her complaint.
+
+I should be giving you a false picture, however, if I left the impression that I did not like him. This is the part of the letter that I have found it hardest to write, and I have let it stand until the last because I am not sure that it is relevant. In the winter of the year before last my wife was in hospital for eleven weeks. People were extremely kind. They told me to take all the time that I needed, and then, as was only natural, they went back to their work, having a good deal of it. Mr Lyle had none that I was aware of. He came on the first Tuesday, with a game of draughts that had two pieces missing, and he came on every Tuesday after that, at what he was good enough to call half past six. He did not ask me how I was. He told me long stories about his cousins, in which I could detect neither a beginning nor a point, and it was some months before I realised that for an hour each week I had not been listening for the telephone.
+
+I do not know how one puts this in a reference. There is no heading for it on your form, which asks me to rate the candidate from one to five for initiative, and I have given him a two, as anyone would. I notice only that in the twenty-nine years for which I have been writing these letters, I have recommended to their future employers a great many people who finished things, and that it would not have occurred to me to miss a single one of them.
+
+You will therefore make your own decision, and you will, I am sure, make the sensible one. Should you nevertheless appoint him, I would advise you to put him near a window and to expect nothing in writing. You will be very lucky indeed if you get Mr Lyle to work for you. You will be lucky too, in a way for which I can offer you no evidence that would satisfy a committee, if you do not.
+
+Our own vacancy, I may add, was filled in the autumn by a young woman of outstanding efficiency. The corridors are quiet. I have bought two draughts pieces, which do not quite match, and should be obliged if you would send me his address.
+
+Yours faithfully,
+
+Edmund Farraday
+? How does the writer really rate Mr Lyle as an employee, and how does he communicate it? | He considers him lazy and unreliable, and he says so through irony and ambiguous praise. | lazy/unreliable/bad/poor/useless/incompetent/inefficient/hopeless/negative/late ; irony/ironic/ironically/ambiguous/ambiguity/double/sarcasm/sarcastic/praise/compliments/indirect/indirectly/humour/humor
+? How does the letter change near the end? Give evidence. | It becomes sincere: he admits that he liked him, because Mr Lyle visited him every Tuesday while his wife was in hospital. | sincere/serious/honest/tender/warm/affection/affectionate/grateful/gratitude/liked/like/personal/emotional ; wife/hospital/tuesday/draughts/visit/visited/visits/stories/company
+Q implication 2 | What does "so lively a hope" that the letter will succeed suggest at this stage?
+c That he is anxious for Mr Lyle to return to his old post | La vacante ya está ocupada.
+o That he expects to be rewarded by the new employer | No se dice.
+r That he rarely agrees to write letters of recommendation | Lleva veintinueve años escribiéndolas.
++ That he would be relieved to see Mr Lyle settled elsewhere | El «éxito» parece ser librarse de él.
+> Seldom can a letter of this kind have been undertaken
+Q inference 3 | What did colleagues do "on his account"?
+c They climbed the stairs for the pleasure of his company | Ese es el sentido aparente, no el real.
+r They made the coffee that he had forgotten to pay for | La máquina es donde él conversaba.
++ They took long detours in order to avoid him | Caminaban dos pisos más para no cruzárselo.
+o They helped him to carry his papers between offices | No se menciona.
+> sometimes by as much as two floors
+Q inference 4 | In what sense has his capacity for work "never, in my experience, been exhausted"?
+r He grew bored if he was given only one subject to study | No se trata de aburrimiento.
+o He refused to take any of the holidays that were due to him | No se dice.
+c He could go on working long after the others were tired | Es la lectura inocente; los cajones la desmienten.
++ He had made so little use of it that plenty remained | No se agotó porque no la usaba.
+> a number of projects which the rest of us had supposed to be complete
+Q inference 5 | What does the story of the forty-minute defence show?
+r He had hidden the papers so that nobody could contradict him | Los papeles se consultaron después.
+c He had persuaded his superiors by the force of his reasoning | Cambia de opinión según sus jefes.
++ He had been arguing for a proposal that he had confused with another | Defendió la propuesta equivocada.
+o He had been asked to speak for longer than he wished | No se menciona.
+> to have been the other one
+Q inference 6 | Why was the credit for the team's improvement "due to him"?
++ It came about because he was not there | Mejoró durante su sabático.
+r He had recruited three very able people | Esos tres se fueron para alejarse de él.
+o He had asked for its members to be better paid | No se dice.
+c He had trained it with exceptional care | La mejora coincide con su ausencia.
+> The team worked better than it had for years on the occasion of his sabbatical
+Q vocabulary 7 | "It would be wrong to conceal that there were episodes." In this context, "episodes" is...
++ a euphemism for embarrassing incidents | Lisboa, la fuente y el poema.
+c a term of praise for his successes | Son problemas que hubo que investigar.
+r a medical term for periods of illness | No se menciona ninguna enfermedad suya.
+r a reference to a series that he watched | No habla de televisión.
+> The fountain has been repaired.
+Q inference 8 | What had Mr Lyle's visits given the writer?
++ Distraction from his fear, with no demand that he should talk about it | Dejó de estar pendiente del teléfono.
+o Reliable news of what was going on at the office | No se dice.
+c Sound practical advice about how to look after his wife | Solo contaba historias sin fin.
+r An opportunity to improve his skill at draughts | Al juego le faltaban piezas.
+> I had not been listening for the telephone
+Q tone 9 | How should we take "I have given him a two, as anyone would"?
++ As a fair mark that the writer feels to be beside the point | La nota es justa, pero no mide lo importante.
+r As a generous mark that was meant to help the application | Dos de cinco no ayuda.
+c As a sign that he has forgotten what Mr Lyle did for him | Acaba de contarlo con detalle.
+o As a joke about a form that had been badly printed | No se dice.
+> I do not know how one puts this in a reference.
+Q implication 10 | What is the double meaning of "You will be very lucky indeed if you get Mr Lyle to work for you"?
+o He is expensive to employ, and he will ask for a window | La ventana es un consejo del autor.
+r He has other offers, and he may prefer to work for a rival | No se habla de otras ofertas.
++ Hiring him would be a fortune, and making him work would be a miracle | «Get him to work» es contratarlo o lograr que trabaje.
+c He is an excellent worker, and he is also an excellent friend | Lo segundo sí; lo primero, no.
+> expect nothing in writing
+Q implication 11 | What does the last paragraph imply?
+r The writer wants to return some things that Mr Lyle left behind | Las fichas las compró él.
++ The writer misses him and hopes to play again | Compró las dos fichas y pide la dirección.
+o The writer intends to warn Mr Lyle about the reference | No se dice.
+c The writer is satisfied that the office has improved | El silencio de los pasillos suena a pérdida.
+> I have bought two draughts pieces
+Q synthesis 0 | Which statement best synthesises the letter?
+c A glowing reference is spoiled at the last moment by the memory of a personal quarrel | Es al revés: el recuerdo es de gratitud.
+e A dishonest reference conceals from an employer everything that could count against the candidate | Lo dice casi todo, entre líneas.
+r A routine reference explains why efficient people are always to be preferred to likeable ones | Termina extrañando al ineficiente.
++ A damning reference turns, against its author's intention, into a tribute to what references cannot measure | Empieza con ironía y termina con cariño.
+> no evidence that would satisfy a committee
+T The writer found Mr Lyle's replacement to be highly efficient. | «Outstanding efficiency».
+F An investigation established that Mr Lyle was to blame in Lisbon. | No se probó nada.
+N Mr Lyle knew that his visits had been a comfort to the writer. | La carta no dice que él lo supiera.
+
+## modest-memoir | A Modest Man, in Two Volumes | Books
+Sir Lionel Crake informs us on the first page of his memoirs that he had no wish to write them. He was prevailed upon. Friends whose judgement he could not in conscience disregard had pressed him for years, and it was with a heavy heart that he sat down, in the summer of his retirement, to the eleven hundred pages that now lie in two volumes upon my desk, where they have already done some damage to the varnish. One can only admire a man who, when he does a thing against his will, does so much of it.
+
+"A Small Part in Things" is, as the title warns us, a modest book. Its modesty is of the industrious kind that leaves nothing to chance. Sir Lionel, who spent four decades in the administration of canals, disclaims all credit for the reform of the lock-keepers' pensions, and disclaims it again forty pages later in case we had missed it. He has never understood why people should have called him the father of the modern towpath. He mentions that they did so in 1971, in 1974, and repeatedly throughout the eighties, and it is clear that his bewilderment has grown with the years. When he is offered his knighthood, he goes for a long walk in the rain in order to decide whether he can possibly accept it, and we go with him, for nine pages, in wet shoes, though the word "Sir" on the jacket has somewhat reduced the tension.
+
+It would be easy to continue in this vein, and for the first three hundred pages I had every intention of doing so. I had filled the margins with small, happy marks. The reviewer's trade has few pleasures so reliable as a self-important man with a poor ear, and Sir Lionel, who can write without a tremor that "the canal was in my blood, and I in its", seemed to have been sent to me by a kindly providence. I had even composed my final sentence, and it was a good one. I mention this because honesty compels me to, and because I am not going to be able to use it.
+
+The difficulty begins with a footnote. On page 312, in the course of a dispute about dredging that I shall not attempt to summarise, he refers to a meeting that he missed in March 1968, and at the bottom of the page he explains in small type that this was the week in which "we lost Peter". That is all. There has been no mention of any Peter. I turned to the index, which is exhaustive, and in which Sir Lionel's views on herons occupy six lines. Peter was not there. I went back to the chapter on his marriage, and found that it did indeed record the birth of two daughters, and then, in a sentence about the purchase of a larger car, referred to "the three children".
+
+After that I read differently. I do not say that the book improved, for the prose remained what it was, but I had begun to hear it as one hears a man talking rather loudly in the next room. Why, for example, should the chapters on 1968 and 1969 be the longest in the work? They contain, as far as I can establish, nothing whatever but canals. We are told the depth of every lock between two cities of no great interest. We are given the minutes of meetings, and the weather. One begins by thinking that no one could possibly want to know all this, and it dawns on one only by degrees that wanting to know had nothing to do with it. He had needed somewhere to be.
+
+And so the nine wet pages came back to me, and I am sorry to say that I had misread them. I had taken them for vanity. On a second reading I noticed that what he is turning over, as he walks, is not whether he deserves the honour but who there is to tell. He goes, quite out of his way, past a school. He stands at the railings for some time, "sheltering", although he has been careful to inform us that there were no trees. Then he goes home and writes to accept. It is not a good passage. It is clumsy, evasive and far too long, and I have not been able to get it out of my head.
+
+Let me be clear that I cannot recommend these volumes. They cost more than a decent pair of boots, and their usefulness to the general reader is not easy to establish. A competent editor would have had them down to three hundred pages in a fortnight. He would have struck out the minutes, the herons and the rain, and he would certainly have queried the footnote, either asking the author to explain it or advising him to let it go. We should then have had a brisk, agreeable book about canals, and nobody would have known that there was anything missing from it.
+
+I have sometimes been asked what literature is for, generally at parties, and I have a number of answers that go down well. None of them covers the case of a bad book in which a reticent man, over eleven hundred pages and with the utmost reluctance, fails to mention something. His friends were quite right to press him. I should like to believe that one or two of them knew what they were asking for, and that, when the parcels arrived, they too began by looking in the index.
+
+The herons, incidentally, are very well described.
+? How does the reviewer's view of the book change, and what causes the change? | At first the reviewer mocks the author's false modesty, but a footnote about a dead son makes the reviewer read it with compassion. | mock/mocks/mocked/mocking/laugh/laughs/funny/ridicule/vanity/vain/ironic/irony/modesty/self-important ; footnote/peter/son/child/loss/lost/death/dead/grief ; compassion/sympathy/respect/moved/understanding/understands/pity/differently/sad/regret
+? Why does the reviewer say that a good editor would have harmed the book? Give evidence. | The editor would have removed the tedious details and the footnote, and nobody would have known that something was missing. | remove/removed/cut/struck/shorten/shortened/delete/deleted/short/shorter ; footnote/missing/peter/hidden/silence/rain/minutes/grief/known/secret
+Q tone 1 | What is the force of "does so much of it"?
+r It complains of the damage done to the reviewer's desk | El barniz es otra broma.
++ It casts doubt on the reluctance that the author claims | Mil cien páginas no parecen escritas a la fuerza.
+c It expresses simple admiration for his capacity for work | La admiración es irónica.
+o It suggests that his friends wrote part of the book | No se menciona.
+> with a heavy heart
+Q inference 2 | Why is Sir Lionel's "bewilderment" funny?
+r He was unaware that the towpaths had been modernised | Era su trabajo.
++ He records each of the compliments that he professes not to understand | Da las fechas exactas de los elogios.
+o He had been mistaken for a colleague with a similar career | No se dice.
+c He truly cannot remember who first called him by that name | Lo recuerda demasiado bien.
+> He mentions that they did so in 1971, in 1974, and repeatedly throughout the eighties
+Q inference 2 | Why has the tension been "somewhat reduced"?
+r The walk is described without any mention of the rain | Hay lluvia y zapatos mojados.
++ The cover has already given away what he decided | Dice «Sir»: aceptó el título.
+c The reader has no means of guessing the outcome | Se sabe desde la portada.
+o The reviewer had been present at the ceremony | No se menciona.
+> the word "Sir" on the jacket
+Q inference 3 | What does the reviewer confess in this paragraph?
+r To having admired the sentence about the canal | La cita como ejemplo de mal oído.
+o To having accepted the book as a present from a friend | No se dice.
+c To having written the last sentence before opening the book | La escribió tras leer varios cientos de páginas.
++ To having looked forward to ridiculing the author | Tenía las notas y la frase final listas.
+> The reviewer's trade has few pleasures so reliable
+Q inference 4 | How does the reviewer conclude that Peter was the author's son?
+o By consulting the public records for March 1968 | No se dice.
+c By reading the account of his birth in the chapter on marriage | Solo se cuentan dos nacimientos.
++ By comparing the children named with the number given elsewhere | Nacen dos hijas, pero luego son «three children».
+r By finding his name next to the herons in the index | Peter no aparece en el índice.
+> it did indeed record the birth of two daughters
+Q implication 5 | What is implied by "He had needed somewhere to be"?
+c He had been eager to inform readers about the locks | «Wanting to know had nothing to do with it».
+o He had been looking for a larger house for his family | No se menciona.
++ He had taken refuge in work, and then in writing about it | Los canales fueron su escondite del duelo.
+r He had been obliged to travel constantly between two cities | Habla de un refugio, no de un lugar.
+> They contain, as far as I can establish, nothing whatever but canals.
+Q inference 6 | Why does the detail that "there were no trees" matter?
+r It explains why his shoes became so wet on the way | El detalle importa por la excusa.
+c It proves that his memory of the walk was unreliable | Es cuidadoso al contarlo.
++ It gives away that shelter was not his reason for stopping | Se quedó mirando la escuela, no por la lluvia.
+o It shows that he was more interested in herons than in plants | No viene al caso.
+> He goes, quite out of his way, past a school.
+Q inference 7 | What is the irony in the reviewer's account of the "competent editor"?
+c A skilled editor would have drawn attention to the son's story | Habría quitado la nota o la habría explicado.
+o The editor would have charged more than the book could earn | No se dice.
+r The book had in fact been edited by somebody incompetent | No se habla de un editor real.
++ Every sensible correction would have destroyed what gives the book its value | Sería mejor libro y no diría nada.
+> nobody would have known that there was anything missing from it
+Q reference 8 | "One or two of them knew what they were asking for." What had those friends, perhaps, been asking for?
+c A book that could be read at parties | Las fiestas son del autor de la reseña.
+r An explanation of why he had accepted the title | La caminata es un capítulo, no el motivo.
+r A complete history of the canals in his charge | Eso es lo que recibieron en apariencia.
++ A way for him to speak of his son at last | Quizás querían que por fin lo contara.
+> they too began by looking in the index
+Q tone 4 | What is the effect of the last line?
+r It reveals that the herons were a code for the children | No hay nada que lo indique.
+e It recommends the book to everyone who loves birds | Acaba de decir que no puede recomendarlo.
+c It returns to the mockery with which the review began | El tono ya ha cambiado.
++ It offers a dry compliment in place of the joke that was given up | Sin burla, rescata algo bien hecho.
+> Sir Lionel's views on herons occupy six lines
+Q synthesis 0 | Which statement best synthesises the review?
++ What a clumsy book cannot bring itself to say may move us more than what a polished one says well | Une la nota, los canales y al editor.
+c A vain man is exposed by a reviewer who sees through his pretence of modesty to the end | La reseña admite que se había equivocado.
+e A memoir is worthless unless its author is prepared to reveal the whole of his private life | El silencio es lo que conmueve.
+r A long book about canals deserves to be read because the subject has been unjustly neglected | No recomienda el libro por el tema.
+> fails to mention something
+T The reviewer abandoned the ending that had been planned. | «I am not going to be able to use it».
+F The index of the book is short and careless. | Es exhaustivo: seis líneas para las garzas.
+N Sir Lionel's daughters encouraged him to publish his memoirs. | Solo se habla de amigos.
+
+## staircase-wit | What I Should Have Said | Conversation
+It was a quarter to two in the morning, some nine hours after the event, when I thought of the reply. I sat up in bed. It was perfect: eleven words, a subordinate clause, and a sting in the last syllable that would have left Dr Halloran, who had remarked in front of the whole committee that my report was "admirably short, considering", with nothing to do but collect his papers and retire to the country. I said it aloud. My wife, without opening her eyes, asked who Dr Halloran was, and then whether he was in the room.
+
+The French have a name for this, staircase wit, the brilliance that visits a guest when he has taken his leave and is already halfway down to the street. That one should need to borrow the term is curious, for the experience cannot be any rarer in countries where people live on the ground floor. I have been collecting specimens of my own for thirty years. I have crushed a headmaster, two landlords and a man who pushed in front of me at a cheese counter in 1994, all of them in their absence and some of them, by now, posthumously.
+
+What interests me is not the slowness, which is easily explained. Alarm is a poor stylist. In the moment itself, the blood goes to the legs, on the ancient assumption that we shall be running away, and the mind is left to manage on whatever remains, which in my case is generally enough for "Well, yes, I suppose so". The reply comes later because the peace comes later. What does call for explanation is why we should go on composing it, polishing it, and trying the verb in different positions, when the battle has been over since teatime and the enemy is asleep.
+
+One is tempted to say that it is vanity, and the temptation should be resisted only so far. We are restoring a picture that was damaged. Somewhere each of us keeps the portrait of a person who is never at a loss, and who bears our name; it has just been knocked off the wall, and we are up on a chair at two in the morning with a hammer. But I have noticed that the version I hang up again is never quite the one that fell. In the revised scene I am not only quicker than I was. I am calmer. I smile. I am taller, if it comes to that. The reply is merely the line that has been given to this agreeable stranger to speak, and it is he, I think, and not the line, whom I am so reluctant to leave.
+
+It should be said on the other side that such replies as do arrive on time are rarely worth having. I have a friend who possesses the gift. Nothing has ever been said to him that he did not improve upon at once, in front of witnesses, and the results are quoted all over the city, often by people who used to dine with him. He told me once, after a bottle and a half, that he would give the whole collection to have back a single silence that he had failed to keep with his brother in 1987. The remark was very funny. He repeated it to me, and I laughed, and he waited until I had finished.
+
+That story has altered my opinion of the staircase. I had always regarded it as the place where one arrives too late, and it had never struck me that it might be there to prevent one's arriving at all. Consider what would have happened if my eleven words had presented themselves at the proper time. Dr Halloran would have been wounded; the committee would have laughed, and then, being kind people on the whole, would have begun to wish that it had not; and I should have gone home with a victory, and lain awake over that instead. As it is, I lost by a single adverb, and nobody will remember it but me. It is not, when you look into it, such a very bad bargain.
+
+There is, moreover, a second species of afterthought, which gets less attention because it makes a worse anecdote. It too comes late, and it too is exactly right. It is the thing that one should have said at the station; or at the bedside, where one talked about the parking; or to an old teacher, met by chance in the rain, to whom one remarked that it was wet. Nobody sits up in bed with these and says them aloud. They have no sting in the tail, and they are seldom as long as eleven words. Three will often cover it. And whereas the crushing reply, once its moment has gone, is happily of no further use to anyone, I have observed that this other kind keeps remarkably well, and that in a good many cases the person for whom it was intended is still to be found at the same address. It is only our sense of timing that insists that the door is closed. We are on the stairs, after all. It is not very far to go back up.
+
+I ran into Dr Halloran this morning, as it happens, by the lift. I had the sentence ready. I had been rehearsing it in the car. He said that he hoped I had not been offended on Tuesday, that he had actually meant it as a compliment, that his own reports were a torment to everyone, himself included, and that the word had just slipped out.
+
+"Well, yes," I said. "I suppose so."
+? What is the writer's view of replies that come too late? | It is fortunate that the cruel ones come late, because they would only do harm, but the kind ones can still be said. | fortunate/lucky/good/better/harm/hurt/wound/wounded/bargain/useless/harmless/protect/prevent ; kind/kindness/love/affection/gratitude/thank/still/second/go back/late/say/said
+? What does the story of the witty friend show? Give evidence. | A quick reply can cost a relationship: he would give up all his jokes to have been silent with his brother. | cost/costs/lose/lost/loses/hurt/hurts/harm/regret/regrets/regretted/damage/lonely/relationship ; brother/silence/silent/1987/collection/dine/friends
+Q inference 1 | Why does the wife ask "whether he was in the room"?
+c To warn him that his enemy has entered the house | Lo pregunta sin abrir los ojos.
+r To show that she too is afraid of Dr Halloran | Ni siquiera sabe quién es.
+o To find out whether she ought to prepare another bed | No se menciona.
++ To mock gently a husband who is addressing somebody absent | Él habla en voz alta con alguien que no está.
+> My wife, without opening her eyes, asked who Dr Halloran was
+Q inference 2 | What makes the list of people he has "crushed" comic?
+c Each of them had deserved a much harsher punishment | No se habla de merecer.
++ None of them was ever aware of having been defeated | Los venció en ausencia, y algunos ya murieron.
+o Most of them had apologised before he could reply | No se dice.
+r All of them lived in buildings with a great many stairs | La escalera es una metáfora.
+> all of them in their absence
+Q vocabulary 3 | "Alarm is a poor stylist." What does the writer mean?
+o Nervous people tend to dress without much care | No habla de ropa.
+r An alarm clock is an unpleasant way to be woken | «Alarm» aquí es sobresalto.
++ Fear prevents us from expressing ourselves well | Con susto, la sangre va a las piernas.
+c Anxiety sharpens the language that we use | Dice lo contrario.
+> the mind is left to manage on whatever remains
+Q inference 4 | What does the portrait that has been "knocked off the wall" represent?
+r A likeness of the person who has insulted us | El retrato lleva nuestro nombre.
+o A family picture that was broken in an argument | Es una metáfora.
++ The flattering idea that we have of ourselves | Alguien con nuestro nombre que nunca se queda callado.
+c The honest view of us that our friends hold | Es una imagen mejorada por nosotros.
+> the portrait of a person who is never at a loss
+Q inference 4 | What is the writer really unwilling to give up, in his own view?
++ The better self who delivers the line | Más tranquilo, más alto y sonriente.
+c The line itself, because it is so well written | «And not the line».
+r The quarrel with the man who has offended him | Lo que disfruta es imaginarse distinto.
+o The hour of quiet that he enjoys every night | No se dice.
+> this agreeable stranger
+Q implication 5 | What is implied by "often by people who used to dine with him"?
+o His brother has forbidden them to visit him | No se menciona.
+r His stories are told mainly in restaurants | Es una pista de lo que perdió.
+c His friends are proud to be seen in his company | «Used to»: ya no van.
++ His wit has cost him the friends who admire it | Lo citan, pero ya no cenan con él.
+> Nothing has ever been said to him that he did not improve upon at once
+Q tone 5 | What is the significance of "he waited until I had finished"?
++ The friend finds no amusement in what makes others laugh | El autor ríe; para él es una herida.
+r The friend is hoping to be praised for his delivery | No busca elogios: se arrepiente.
+o The friend wants to finish the second bottle | No se dice.
+c The friend has already forgiven himself for the remark | Daría todo por haberse callado.
+> a single silence that he had failed to keep with his brother
+Q inference 6 | Why does the writer conclude that his defeat was not "such a very bad bargain"?
++ He has been spared the remorse that a victory would have brought | También habría pasado la noche en vela, pero con culpa.
+o He has been promised an easier report the next time | No se menciona.
+r He has persuaded Dr Halloran to withdraw the adverb | La disculpa llega después.
+c He has gained the admiration of the entire committee | Nadie recordará el asunto.
+> lain awake over that instead
+Q reference 7 | "Three will often cover it." What does "Three" refer to?
+r The number of visits that one ought to make | No se cuentan visitas.
+r The number of examples that have been given | Son tres ejemplos, pero «three» retoma «eleven words».
+r The number of people who should be told | Habla de la extensión de la frase.
++ The number of words that would be enough | Por ejemplo, un «te quiero» en inglés.
+> they are seldom as long as eleven words
+Q implication 7 | What is the writer urging with "It is not very far to go back up"?
+r That we should never leave a house without saying goodbye | La escalera es una imagen.
+o That we should choose to live on one of the lower floors | No viene al caso.
++ That we should still say the affectionate things that we left unsaid | La persona suele seguir en la misma dirección.
+c That we should return to settle the arguments that we have lost | Esas réplicas ya no sirven.
+> is still to be found at the same address
+Q inference 8 | What is the irony of the ending?
++ His lame first response now proves to be just what is needed | La frase floja del principio resulta amable.
+c His prepared sentence has the effect that he had hoped for | No llega a decirla.
+r His rival had insulted him on purpose and then denied it | Halloran parece sincero.
+o His wife had already spoken to Dr Halloran on his behalf | No se dice.
+> that he had actually meant it as a compliment
+Q synthesis 0 | Which statement best synthesises the essay?
+e The quick-witted are always unhappy, and the slow are always loved by those around them | Es una sola historia, no una regla.
++ The delay that robs us of our cruelties is a mercy, and it need not rob us of our kindnesses | Une las dos clases de frases tardías.
+c The perfect reply is worth waiting for, however long it may take to arrive | Concluye que es mejor no darla.
+r The French understand embarrassment better than nations that lack a word for it | Dice que la experiencia es igual en todas partes.
+> It is only our sense of timing that insists that the door is closed.
+T The writer had practised his reply before meeting Dr Halloran again. | La ensayó en el auto.
+F The writer's friend is proud of what he said to his brother. | Daría todo por haberse callado.
+N Dr Halloran's reports are longer than the writer's. | Dice que son un tormento, no que sean más largos.
+
+## asking-the-way | Left at Where the Mill Was | Place
+The best directions I was ever given took me to the wrong house. I had stopped in a village whose name I shall keep to myself, and had asked an old man on a bench for a family called Threlfall. He gave the question his full attention. I was to go on, he said, past the place where the mill had been, and bear left at the Hendersons', who had moved, until I came to a gate that stuck. After that I couldn't miss it. I thanked him, drove away with complete confidence, and was never seen in that part of the county again, or not by any Threlfalls.
+
+I thought of him last month, when my telephone, in the voice of a well-bred hostage, guided me without a single error to a dentist. In four hundred yards, turn right. Turn right. I turned. I could not have told you, on arriving, whether I had passed a cathedral. Not that I would be taken for one of those who hold that we were better off when we were lost; I have been lost, in sleet, with children, and have no wish to see it restored to the curriculum. The machine is a marvel. It does, however, answer the question that I put to it, and I have been wondering ever since what it was that the old man had answered.
+
+To tell a stranger the way is to be obliged, at a moment's notice, to see the place where one lives as it would look to somebody who does not know it, and almost no one can. The bench and the gate have been there so long that they have sunk below the level of things that might be noticed. What rises to the surface instead is whatever has changed. Hence the mill, and the Hendersons. It used to be thought merely comic that country people should steer by landmarks that are no longer there, and I have told such stories myself, to some applause. But a man who says "where the mill was" is not being unhelpful. He is telling you precisely where he is. It is just that he is not in the same village as you are.
+
+There are, one learns, schools. There are those who count, and who will give you three sets of lights and a roundabout, and watch your lips to see that you are counting too. There are those who point, with the whole arm, at a hillside. There is the couple, who ought never to be asked, since she would go by the bypass and he has never in his life gone by the bypass, and you are left standing with your map while something that began long before you wound down the window is carried one step further. And there are the kind, who are the most dangerous of all, because they cannot bear to tell you that they have no idea. I was once sent eleven miles in the wrong direction by a woman of such sweetness that I have never been able to regret a yard of it.
+
+For the exchange has always had less to do with geography than either of the parties lets on. Consider how rarely else, in the ordinary run of things, one may walk up to a stranger and ask to be helped, and how seldom a person of no particular consequence is treated as an authority. I have seen a boy of nine grow an inch in the course of a sentence beginning "You want to go down by the chip shop". For a minute and a half he was the only one who knew. Nobody, needless to say, has asked him since; or if anyone has, it was to inquire whether there was a signal.
+
+It may be objected that I am making a great deal of a small courtesy, and that the boy will find other ways to grow. No doubt he will. I note simply that we have been relieved, within a few years and with our enthusiastic consent, of nearly every occasion on which we needed to trouble someone we didn't know. We no longer ask the time, or for a light, or what the fish is like. Each of these was a nuisance. Each was also a thread, of the thinnest sort, and I suspect that one does not discover what a cloth was made of by admiring it, but only when somebody, for excellent reasons, has gone round removing the threads.
+
+Last week I went back. I had a good excuse, which was that I had none. The bench was there and the old man was not; I had hardly expected otherwise, as twenty-six years had gone by. I put the telephone in the glove compartment and drove on, past a row of new houses named, with a delicacy that I would not have looked for in a developer, Mill Rise. I bore left at somebody's. And there, at the end of a lane that I had certainly never tried before, was a gate, and I got out to open it, and it stuck.
+
+I should like to report that the Threlfalls came out to meet me. There was a woman hanging up sheets, who told me pleasantly that there had been nobody of that name in her time, and asked if I was lost. I said that I didn't think so. At that moment a van pulled up in the lane, and the driver leaned out, holding his telephone at arm's length, as if it had begun to smell. It had told him that he had arrived, he said, and he could see for himself that he hadn't. He was looking for Mill Rise.
+
+I am afraid that I gave the question my full attention. I told him to go back the way he had come, as far as the bench where the old man used to sit.
+? What, for the writer, is lost when people stop asking the way? | A small human contact between strangers, in which one person trusts another and the other feels important. | contact/connection/thread/threads/human/relationship/conversation/courtesy/bond/encounter ; stranger/strangers/people/trust/help/helped/important/authority/community/proud/boy
+? How does the ending connect with the beginning? Give evidence. | The writer gives directions like the old man, using a landmark that no longer exists: the bench where he used to sit. | same/like/become/becomes/repeat/repeats/imitates/circle/old man ; landmark/bench/longer/used to/gone/absent/past/mill
+Q inference 1 | In what sense were these the "best directions", although they failed?
+o They saved him from having to meet the Threlfalls | No se dice que quisiera evitarlos.
+r They enabled him to find the Hendersons' new address | Solo servían de referencia, y se habían mudado.
+c They were the most accurate that he had ever followed | Lo llevaron a la casa equivocada.
++ They gave the writer a sense of the place that outlasted the journey | No llegó, pero veintiséis años después aún las recuerda.
+> He gave the question his full attention.
+Q tone 2 | What does "a well-bred hostage" suggest about the voice of the telephone?
+r It belongs to somebody who has been kidnapped | Es una imagen humorística.
++ It is polite, correct and without any life of its own | Suena educada, pero como hablando a la fuerza.
+o It is so quiet that it is difficult to understand | No se menciona el volumen.
+c It is warm enough to make the driver feel at home | Un rehén no suena cálido.
+> I could not have told you, on arriving, whether I had passed a cathedral.
+Q inference 2 | Why does the writer mention having been lost "in sleet, with children"?
+c To argue that children ought to learn to find their way | No quiere que eso vuelva «al programa».
++ To make it clear that he does not idealise the past | Sabe que perderse era horrible.
+o To blame the weather for his failure to find the house | No se dice.
+r To explain why he had arrived late at the dentist | Son episodios distintos.
+> have no wish to see it restored to the curriculum
+Q inference 3 | Why do local people mention things that have disappeared?
+r They have not yet been told that the buildings have gone | Lo saben muy bien.
+c They enjoy confusing visitors who do not belong to the village | «Is not being unhelpful».
+o They would like the old buildings to be put up again | No se menciona.
++ They notice what has altered and overlook what has always been there | Lo de siempre deja de verse.
+> they have sunk below the level of things that might be noticed
+Q implication 4 | What is hinted at in the description of the couple?
+c The two of them have never travelled anywhere together | Discuten por dónde ir siempre.
+r The bypass was opened shortly before the writer arrived | Lo viejo es la discusión.
++ The stranger's question has revived an old private quarrel | Empezó mucho antes de que bajaras la ventanilla.
+o The husband has an unusually poor sense of direction | No se dice.
+> something that began long before you wound down the window
+Q inference 4 | Why are the kind "the most dangerous of all"?
++ They would sooner invent an answer than disappoint you | No soportan decir que no saben.
+c They refuse to help unless they are absolutely certain | Es al revés.
+o They talk for so long that you forget what you asked | No se menciona.
+r They insist on accompanying you for eleven miles | Once millas fue el error.
+> they cannot bear to tell you that they have no idea
+Q inference 5 | What did the boy gain from the exchange?
++ A moment of importance in the eyes of an adult | Por minuto y medio era el único que sabía.
+o A small sum of money to spend at the chip shop | No se dice.
+c A habit of talking to strangers that he has kept | Nadie le ha vuelto a preguntar.
+r A rise in height that surprised his parents | «Grow an inch» es una imagen.
+> how seldom a person of no particular consequence is treated as an authority
+Q vocabulary 6 | "Each was also a thread, of the thinnest sort." What does the image of the thread convey?
+c A problem that grew more complicated with time | Habla de unión, no de enredo.
++ A slight tie that helped to hold society together | La tela solo se nota cuando faltan los hilos.
+r A line of thought that the writer is unable to finish | «Thread» puede ser eso, pero aquí forma una tela.
+o A cheap material that was used in country clothes | Es una metáfora.
+> one does not discover what a cloth was made of by admiring it
+Q inference 7 | What does the writer appreciate in the name "Mill Rise"?
+c It shows that the mill has been rebuilt for visitors | Ahora hay casas nuevas.
++ It quietly preserves the memory of what had stood there | El nombre recuerda el molino desaparecido.
+r It makes the houses easier to find with a telephone | El teléfono del repartidor falla.
+o It was chosen by the old man before he died | No se dice.
+> with a delicacy that I would not have looked for in a developer
+Q implication 9 | What is implied by the writer's final instruction?
+c He wishes to take revenge for having been misled | Recuerda al anciano con cariño.
+r He believes that the old man is still to be found there | Dice «used to sit».
++ He now inhabits the village as the old man once did | También él usa como señal algo que ya no está.
+o He intends to buy one of the houses in Mill Rise | No se menciona.
+> as far as the bench where the old man used to sit
+Q synthesis 0 | Which statement best synthesises the essay?
+r Country people give poor directions because they have never had to leave their village | Explica otra causa: lo que dejan de ver.
+e Modern devices have made every form of human contact impossible in the countryside | Él mismo conversa al final.
++ Asking the way was an inefficient method of arriving and an excellent method of meeting | Une el error, el niño y los hilos.
+c Modern devices are so unreliable that we should go back to asking old men on benches | «The machine is a marvel».
+> the exchange has always had less to do with geography than either of the parties lets on
+T The writer did not find the Threlfalls on his first visit. | Llegó a la casa equivocada.
+F The woman with the sheets had once known the Threlfalls. | En su tiempo no hubo nadie con ese apellido.
+N The old man had worked at the mill when he was young. | Solo la usa como punto de referencia.

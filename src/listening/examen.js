@@ -255,7 +255,7 @@ function renderExQs(){
   });
   if(chk){
     const n=qs.length,ok=qs.filter((q,i)=>exOk(q,S.ex.ans[i])).length,pct=Math.round(ok/n*100);
-    h+='<div class="sheet"><div class="sh">Resultado</div><div class="row"><span class="big">'+ok+'<small>/'+n+'</small></span><span class="badge" style="font-size:1rem">'+(pct===100?'Excelente':pct>=80?'Muy bien':pct>=60?'Aceptable':'Necesitas repasar')+'</span><span class="msg">'+pct+'%</span></div><p class="msg">Activa "Mostrar transcripción" para ver dónde se dice cada respuesta y toca cualquier palabra para guardarla.</p></div>';
+    h+='<div class="sheet"><div class="sh">Resultado</div><div class="row"><span class="big">'+ok+'<small>/'+n+'</small></span><span class="badge" style="font-size:1rem">'+(pct===100?'Excelente':pct>=80?'Muy bien':pct>=60?'Aceptable':'Necesitas repasar')+'</span><span class="msg">'+n20(pct)+'</span></div><p class="msg">Activa "Mostrar transcripción" para ver dónde se dice cada respuesta y toca cualquier palabra para guardarla.</p></div>';
   }
   el.innerHTML=h;
 }

@@ -5,7 +5,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 ## ajustes
 - `src/ajustes/cel.css` · 7 líneas, 1 KB
 - `src/ajustes/pc.css` · 3 líneas, 1 KB
-- `src/ajustes/pantalla.html` · 86 líneas, 11 KB
+- `src/ajustes/pantalla.html` · 85 líneas, 10 KB
 - `src/ajustes/ajustes.js` · 80 líneas, 9 KB · 12. AJUSTES Y COPIAS
 
 ## aprender
@@ -47,7 +47,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/cuerpo.html` · 29 líneas, 4 KB
 - `src/base/pantallas-vacias.html` · 11 líneas, 1 KB
 - `src/base/pie.html` · 10 líneas, 1 KB
-- `src/base/almacen.js` · 98 líneas, 11 KB · puntos de unión entre módulos: tareas para «Para hoy», aviso de actividad terminada y unió
+- `src/base/almacen.js` · 100 líneas, 11 KB · puntos de unión entre módulos: tareas para «Para hoy», aviso de actividad terminada y unió
 - `src/base/audio-palabras.js` · 117 líneas, 12 KB · Audio integrado: ~30.000 palabras + todo el curso, en audio/*.bin (se guarda en el disposi
 - `src/base/datos-niveles.js` · 13 líneas, 361 KB · 2b. NIVELES CEFR INTEGRADOS (instantáneo, sin IA)
 - `src/base/navegacion.js` · 75 líneas, 13 KB · 3. NAVEGACIÓN
@@ -62,8 +62,8 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/pwa.js` · 11 líneas, 1 KB · 33. PWA (app instalable)
 - `src/base/cuenta.js` · 178 líneas, 20 KB · Cuentas y sincronización (Firebase)
 - `src/base/premium-examen.js` · 89 líneas, 17 KB · v32: marca, entrada, prueba de 5, límites y examen
-- `src/base/idiomas.js` · 63 líneas, 9 KB · v36: idiomas, intro con pose, rapidez y “qué se puede tocar”
-- `src/base/idiomas-2.js` · 142 líneas, 34 KB · v38: 5 idiomas más (español, coreano, italiano, hindi, árabe)
+- `src/base/idiomas.js` · 64 líneas, 9 KB · v36: idiomas, intro con pose, rapidez y “qué se puede tocar”
+- `src/base/idiomas-2.js` · 144 líneas, 34 KB · v38: 5 idiomas más (español, coreano, italiano, hindi, árabe)
 - `src/base/biblioteca.js` · 166 líneas, 35 KB · v39: biblioteca compartida, material ×3, niveles por idioma, vistas, tutoriales
 - `src/base/volver.js` · 32 líneas, 7 KB · RETROCEDER: un solo comportamiento en toda la app (botón, y atrás del celular)
 - `src/base/fin.html` · 3 líneas, 1 KB
@@ -77,11 +77,8 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 
 ## contenido
 - `src/contenido/clases-1.js` · 2025 líneas, 355 KB · 41b. CURSO COMPLETO A1→C2 (clases nuevas)
-- `src/contenido/cursos-idiomas.js` · 232 líneas, 52 KB · ---------- cursos de inicio por idioma (A1–A2) ----------
+- `src/contenido/cursos-idiomas.js` · 12 líneas, 2 KB · ---------- ayudas de idioma. Los cursos de otros idiomas están en la rama «copia-todos-los
 - `src/contenido/meses-en.js` · 1080 líneas, 265 KB · textos extra para los exámenes de M5 (lectura) y M6 (escucha) de cada nivel
-- `src/contenido/meses-pt.js` · 657 líneas, 202 KB · Portugués A1: 10 clases nuevas de gramática (v44.14)
-- `src/contenido/meses-zh.js` · 449 líneas, 156 KB · Chino A1: 10 clases nuevas de gramática (v44.19)
-- `src/contenido/meses-otros.js` · 278 líneas, 525 KB · FR A1: clases nuevas (generado por gen_cls_js.py)
 
 ## errores
 - `src/errores/estilos.css` · 13 líneas, 4 KB
@@ -114,7 +111,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/listening/examen.js` · 277 líneas, 22 KB · 19. EXAMEN · LISTENING (estilo Navigate)
 - `src/listening/audio-ia.js` · 598 líneas, 84 KB · 25. LISTENING: AUDIO GENERADO CON IA (speechSynthesis o Gemini TTS)
 - `src/listening/audios-locales.js` · 116 líneas, 24 KB · v33: Echo (mascota), reproductor propio y Audios locales
-- `src/listening/ruta-vieja.js` · 115 líneas, 16 KB · RUTA DE LISTENING
+- `src/listening/ruta-vieja.js` · 115 líneas, 17 KB · RUTA DE LISTENING
 - `src/listening/listening-en.js` · 241 líneas, 50 KB · módulo:listening
 
 ## perfil
@@ -127,14 +124,16 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/perfil/nivel.js` · 96 líneas, 17 KB · módulo:bienvenida
 
 ## practica
-- `src/practica/estilos.css` · 37 líneas, 11 KB
-- `src/practica/menu.css` · 21 líneas, 4 KB
-- `src/practica/base.js` · 70 líneas, 12 KB · PRÁCTICAS DE LAS CUATRO HABILIDADES: sitio común (#ej), guardado, audio y motor de pregunt
-- `src/practica/lectura.js` · 48 líneas, 14 KB · READING: historias por capítulos, palabras del texto, formatos de examen, trucos y velocid
-- `src/practica/oido.js` · 41 líneas, 14 KB · LISTENING: oído fino, completar notas, ¿quién lo dijo?, dictado y acentos
-- `src/practica/escribir.js` · 23 líneas, 8 KB · WRITING: diario sin nota y mensajes reales
-- `src/practica/imagenes.js` · 18 líneas, 6 KB · SPEAKING: describe una imagen (comparar dos escenas durante un minuto)
+- `src/practica/estilos.css` · 38 líneas, 11 KB
+- `src/practica/menu.css` · 22 líneas, 5 KB
+- `src/practica/base.js` · 72 líneas, 13 KB · PRÁCTICAS DE LAS CUATRO HABILIDADES: sitio común (#ej), guardado, audio y motor de pregunt
+- `src/practica/lectura.js` · 52 líneas, 15 KB · READING: historias por capítulos, palabras del texto, formatos de examen, trucos y velocid
+- `src/practica/oido.js` · 42 líneas, 14 KB · LISTENING: oído fino, completar notas, ¿quién lo dijo?, dictado y acentos
+- `src/practica/escribir.js` · 26 líneas, 9 KB · WRITING: diario sin nota y mensajes reales
+- `src/practica/imagenes.js` · 19 líneas, 6 KB · SPEAKING: describe una imagen (comparar dos escenas durante un minuto)
 - `src/practica/cuatro.js` · 21 líneas, 7 KB · UN TEXTO, CUATRO PASOS: el mismo capítulo se lee, se escucha, se cuenta y se escribe
+- `src/practica/metas-datos.js` · 2 líneas, 15 KB · Hecho por tools/metas.py: no editar
+- `src/practica/metas.js` · 32 líneas, 5 KB · METAS: cuánto hay y cuánto llevas en cada apartado de tu nivel ===================== Mínim
 
 ## reading
 - `src/reading/cel.css` · 3 líneas, 1 KB
@@ -159,7 +158,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/speaking/estilos.css` · 1 líneas, 1 KB
 - `src/speaking/cel.css` · 3 líneas, 1 KB
 - `src/speaking/pc.css` · 3 líneas, 1 KB
-- `src/speaking/speaking.js` · 858 líneas, 215 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
+- `src/speaking/speaking.js` · 864 líneas, 216 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
 - `src/speaking/frases.js` · 12 líneas, 4 KB · SPEAKING · DILO TÚ: las 36 frases base (la pantalla está en dilo.js)
 - `src/speaking/oido.js` · 48 líneas, 9 KB · DETECTOR DE VOZ PROPIO ===================== Comprueba en el aparato si se dijo lo que toc
 - `src/speaking/dilo.js` · 133 líneas, 29 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
@@ -187,17 +186,19 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/vocabulario/pc.css` · 3 líneas, 1 KB
 - `src/vocabulario/phrasal.css` · 27 líneas, 3 KB
 - `src/vocabulario/phrasal-metodo.css` · 38 líneas, 7 KB
+- `src/vocabulario/imagenes.css` · 16 líneas, 3 KB
 - `src/vocabulario/pantalla.html` · 5 líneas, 1 KB
 - `src/vocabulario/palabras.js` · 112 líneas, 12 KB · 9. VOCABULARIO, FRASES Y REPASO
 - `src/vocabulario/mis-clases.js` · 118 líneas, 21 KB · MIS CLASES: carpetas por fecha + traductor español ⇄ inglés
 - `src/vocabulario/juegos.js` · 386 líneas, 47 KB · 36. APRENDER · MINIJUEGOS DE VOCABULARIO
 - `src/vocabulario/phrasal.js` · 144 líneas, 25 KB · PHRASAL VERBS: tocar «look» o «up» abre «look up»; juntar palabras a mano; lista propia
 - `src/vocabulario/phrasal-metodo.js` · 134 líneas, 28 KB · PHRASAL VERBS · APRENDER: lecciones de 5 y repasos espaciados
+- `src/vocabulario/imagenes.js` · 38 líneas, 7 KB · PALABRAS CON IMAGEN ===================== content/imagenes_en.json (lo arma tools/content_
 
 ## writing
 - `src/writing/cel.css` · 3 líneas, 1 KB
 - `src/writing/pc.css` · 3 líneas, 1 KB
 - `src/writing/pantalla.html` · 35 líneas, 4 KB
 - `src/writing/writing.js` · 286 líneas, 37 KB · 14. WRITING
-- `src/writing/ruta.js` · 60 líneas, 8 KB · Ruta de escritura
+- `src/writing/ruta.js` · 62 líneas, 9 KB · Ruta de escritura
 - `src/writing/versiones.js` · 33 líneas, 9 KB · ESCRITURA: comparar versiones, errores repetidos y práctica corta

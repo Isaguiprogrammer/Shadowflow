@@ -158,3 +158,444 @@ e Every neighbour enjoys the lunch in the same way | Uno todavía no se sienta c
 c A street party ended because of complaints | Sigue cada mes, con cambios.
 o Cooking for a hundred people is too expensive | No se habla de costos.
 > It began with a broken oven.
+
+## potato-journey | The Long Journey of the Potato | Food
+If you ask people in Ireland, Germany or Russia for a traditional dish, there is a good chance that it contains potatoes. But until the sixteenth century nobody in Europe had ever seen one. The potato is a traveller, and its journey began high in the mountains of South America.
+
+About eight thousand years ago, people who lived near Lake Titicaca, between Peru and Bolivia, started to grow wild potatoes. These plants were small and bitter, and some of them were even poisonous. Over many generations, farmers chose the best ones and planted them again. Today there are thousands of varieties in the Andes. Some are purple, some are as long as a finger, and others look more like a flower than a vegetable.
+
+Life at four thousand metres is hard, and a bad harvest could mean hunger. So Andean families invented a clever way to keep potatoes. They leave them outside during the freezing nights and dry them in the strong sun during the day. They also walk on them to press out the water. The result is called chuño. It is light, easy to carry and can be stored for years. It is still eaten today.
+
+Spanish ships carried the first potatoes to Europe, where the welcome was cold. People didn't trust a food that grew under the ground, and for a long time many farmers gave it only to their animals. Little by little, however, they discovered its advantages. Potatoes grew quickly, filled the stomach and could stay hidden in the earth when soldiers passed through a village and took everything else.
+
+Success brought a new danger. In Ireland, millions of poor families ate almost nothing else, and they planted very few types. When a disease attacked the plants in the 1840s, nearly all of them were affected, and about a million people died. In the Andes, by contrast, farmers usually grow many varieties in the same field. If one fails, another may survive.
+
+That is why scientists in Lima keep thousands of kinds of potato in a special collection. The climate is changing, and nobody knows which of them we are going to need. The answer to a future problem may be a small, ugly, purple potato that most of us have never tasted.
+? What is the main idea of the text? | The potato travelled from the Andes to the whole world, and its many varieties are important for the future. | potato/potatoes/papa/papas/patata/patatas ; andes/andean/south america/peru/bolivia/mountains/titicaca/perú/sudamérica ; world/europe/varieties/variety/types/kinds/future/travelled/traveled/journey/history/mundo/europa/variedades/variedad/tipos/futuro/viajó/viaje/historia
+? Why is it dangerous to grow only one kind of potato? Give evidence. | If a disease attacks it, all the plants can die, as it happened in Ireland. | disease/fail/fails/die/died/affected/attack/attacks/survive/sick/enfermedad/falla/mueren/murió/murieron/plaga/afecta ; ireland/irish/1840s/million/hunger/andes/many varieties/few types/irlanda/millón/hambre/muchas variedades/pocos tipos
+Q inference 1 | Why is the potato called "a traveller"?
+o It grows better when it is moved | No se menciona.
++ It is now common far from its first home | Nació en los Andes y hoy es típica en Europa.
+c It moved from Europe to South America | Fue al revés.
+r It was the favourite food of sailors | Viajó en barco, pero no se dice eso.
+> its journey began high in the mountains of South America
+Q inference 2 | How did the first farmers improve the potato?
+r They grew it only under the strong sun | El sol sirve para secar el chuño.
+o They mixed it with other vegetables | No se habla de mezclas.
+c They brought better plants from Europe | En Europa todavía no había papas.
++ They kept planting the ones they preferred | Elegían las mejores y las volvían a sembrar.
+> Over many generations, farmers chose the best ones and planted them again.
+Q detail 3 | What is the main advantage of chuño?
++ It lasts for a very long time | Se guarda durante años.
+o It has a better flavour | No se habla del sabor.
+e It never needs to be cooked | No se dice nada de eso.
+c It is heavier than a fresh potato | Es ligero, porque pierde el agua.
+> It is light, easy to carry and can be stored for years.
+Q vocabulary 4 | "The welcome was cold." In this context, this means that Europeans...
+r ate their potatoes cold | No se habla de cómo la comían.
++ were not interested at first | Desconfiaban de la papa.
+r grew potatoes only in winter | «Cold» no habla del clima aquí.
+c were very happy to try it | Es lo contrario.
+> People didn't trust a food that grew under the ground
+Q inference 4 | Why were potatoes useful when soldiers came?
++ They were difficult to find and steal | Estaban bajo tierra y no se veían.
+o Soldiers refused to eat them | No se dice.
+o They could be used as a weapon | No se menciona.
+r They were given to the army's animals | Los campesinos las daban a sus propios animales.
+> could stay hidden in the earth when soldiers passed through a village
+Q inference 5 | What does the example of Ireland show?
++ Depending on very few types is a risk | La enfermedad afectó a casi todas.
+e Potatoes are always a dangerous crop | El problema era sembrar tan pocos tipos.
+c Andean farmers made the same mistake | En los Andes siembran muchas variedades.
+o Irish farmers worked too slowly | No se dice.
+> When a disease attacked the plants in the 1840s, nearly all of them were affected
+Q synthesis 0 | What is the best summary of the text?
+c The potato was important in the past, but it has no future | El final habla justamente del futuro.
++ A food from the Andes changed the world, and its variety can still protect us | Une la historia, Irlanda y la colección de Lima.
+r Scientists in Lima have invented a new purple potato | La conservan, no la inventaron.
+e European farmers were always the best at growing potatoes | Aprendieron tarde, y los andinos sabían más.
+> nobody knows which of them we are going to need
+
+## stolen-guitar | Stolen Guitar Comes Home in Better Condition | News
+A musician from Port Ellery got a surprise on Tuesday morning when she opened her front door. On the step there was a long black case, and inside it was the guitar that somebody had stolen from her nearly two years ago.
+
+Rosalind Achebe, 46, plays in hotels and at weddings. In March of the year before last, she left the guitar in her van for ten minutes while she was buying a sandwich. When she came back, the window was broken and the instrument had gone. It was not valuable, but it had belonged to her uncle, who taught her to play. "I cried for a week," she said. "Then I borrowed another one, because I had a wedding on the Saturday."
+
+The guitar that came back was not quite the same. An old hole in the wood had been repaired, the strings were new and the metal parts were shining. In the case there was also a letter of two pages without a name.
+
+The writer explained that he had taken the guitar because he needed money. He had tried to sell it, but the shop offered him so little that he kept it. One evening, because he was bored, he watched a lesson on the internet. "I am now quite good," the letter said. "I play every day, and I have found a job in a workshop where we repair furniture. I learned to fix wood because of your guitar. It was wrong to take it, and it is wrong to keep it."
+
+There was some money in the envelope too, to pay for the broken window.
+
+The police say that the case is still open, but Ms Achebe does not want them to look for the thief. "Of course I was angry, and he should have brought it back sooner," she said. "But my uncle used to teach people who couldn't pay. He would laugh a lot at this story."
+
+She has only one complaint. The writer did not leave an address, so she cannot answer him. For this reason she has put a notice in the window of the local music shop. It says: "To the person who returned my guitar. Thank you for the repair. I have an old one at home that I never use, and you need something to play. Ask for it here."
+
+On Thursday evening, the shop told this newspaper that the guitar had been collected.
+? What is the main idea of the article? | A thief returned a stolen guitar that he had repaired, and its owner forgave him. | guitar/instrument/guitarra/instrumento ; return/returned/returns/brought back/came back/gave back/back/devolvió/devuelve/regresó ; repair/repaired/fixed/forgive/forgave/forgives/letter/sorry/learned/reparó/reparada/arregló/perdonó/perdona/carta/aprendió
+? Is Rosalind still angry with the thief? Give evidence. | No, because she doesn't want the police to find him and she offers him another guitar. | no/not/isn't/forgive/forgave/forgives/perdona/perdonó/ya no ; police/offer/offers/gave/gives/another/old one/notice/thank/uncle/policía/ofrece/regala/otra/aviso/gracias/tío
+Q detail 2 | Why was the guitar important to Rosalind?
++ It reminded her of a member of her family | Era de su tío, que le enseñó a tocar.
+o It was a present from a hotel | No se dice.
+e It was the only one she could ever play | Tocó con otra prestada ese sábado.
+c It was worth a lot of money | Dice que no era valiosa.
+> it had belonged to her uncle, who taught her to play
+Q inference 3 | What was different when the guitar came back?
+r It was inside a different van | Estaba en la puerta de su casa.
+o It was painted black | Negro es el estuche.
+c It had a new hole in the wood | El hueco viejo estaba arreglado.
++ Somebody had taken good care of it | Tenía el hueco reparado y cuerdas nuevas.
+> An old hole in the wood had been repaired
+Q detail 4 | Why didn't the thief sell the guitar?
+o The shop knew the owner | No se menciona.
++ The price he was offered was too low | La tienda le ofreció muy poco.
+c He wanted to learn to play from the start | Empezó a tocar después, por aburrimiento.
+r He was afraid of the police | No lo dice en la carta.
+> the shop offered him so little that he kept it
+Q inference 4 | How did the guitar change the man's life?
+r It taught him to sell furniture | Repara muebles, no los vende.
+e It made him a famous musician | Solo dice que toca bastante bien.
++ It gave him a skill that led to work | Aprendió a arreglar madera y trabaja en eso.
+o It helped him to make new friends | No se dice.
+> I learned to fix wood because of your guitar.
+Q reference 6 | "He would laugh a lot at this story." Who is "He"?
+r The owner of the shop | La tienda aparece después.
+r The thief | Ella habla de su tío en la frase anterior.
++ Rosalind's uncle | Él enseñaba gratis a quien no podía pagar.
+r A police officer | La policía se menciona antes, en plural.
+> my uncle used to teach people who couldn't pay
+Q inference 7 | What does the last sentence suggest?
++ The man saw the notice and took the gift | Alguien recogió la guitarra que ella ofrecía.
+r The police took the guitar to the station | Ella no quería que la policía siguiera.
+c The first guitar was stolen again | Habla de la guitarra vieja que estaba en la tienda.
+o The shop sold the guitar to a customer | La recogieron, no la vendieron.
+> Ask for it here.
+Q synthesis 0 | Which sentence best describes the whole story?
++ Something bad ended in an unexpectedly good way | Un robo termina en reparación, trabajo y perdón.
+c The owner got her guitar back thanks to the police | La devolvió el propio ladrón.
+e People who steal always say sorry in the end | Es un caso, no una regla.
+o Musicians should never leave things in a van | Es un consejo posible, pero no el tema.
+> It was wrong to take it, and it is wrong to keep it.
+
+## house-letter | To Whoever Buys This House | Home
+Dear new owner,
+
+You don't know me, but tonight you are going to sleep in my bedroom. I have lived in this house for thirty-four years, and there are some things that the estate agent probably didn't tell you.
+
+First, the kitchen door. You will think that it is locked, but it isn't. You have to lift it a little and push with your left foot. My husband promised to repair it in 1998. Please don't change it. When the children were teenagers, it was the only way to know what time they came home.
+
+Second, the noise in the wall at about eleven at night is not a ghost. It is the hot water pipe, which we called Albert. Say good night to him, and you will stop being afraid of him. Our youngest did that for years.
+
+The third step of the stairs is higher than the others. Everybody falls there once, but after that your feet will remember, even in the dark.
+
+The neighbour on the right, Mr Dunne, looks angry, but he is only shy. He won't speak to you for about a month. Then one morning you will find a bag of beans outside your door. Don't knock to say thank you, because that makes him uncomfortable. Just return the bag, with something in it: he loves lemon cake, and he will never admit it.
+
+In the garden there is an apple tree that looks dead. Every winter I thought it was the end, and every April I was wrong. Be patient with it.
+
+You will see pencil lines on the wall inside the big cupboard, with names and dates. They show how tall our children were each year. I know that you will want to paint the house, and you should, because it is yours now and the yellow in the living room was a mistake. But if you could leave that one wall, I would be grateful. There is plenty of space next to our names for some new ones.
+
+I wanted to take a lot of things with me, but my new flat has only two rooms. So I am leaving you the big table. It is too heavy to move, and besides, it belongs here. Eleven people can sit at it, if they like each other.
+
+Be happy here. We were.
+
+With best wishes,
+
+Edith Lowell
+
+P.S. If Albert is silent, call the plumber.
+? What is the purpose of the letter? | She wants to help the new owner to understand the house and to say goodbye to it. | help/explain/explains/tell/advice/inform/welcome/ayudar/explicar/explica/contar/consejos/bienvenida ; house/home/owner/casa/hogar/dueño/dueña ; goodbye/secrets/problems/memories/remember/neighbour/door/noise/understand/know/despedirse/despedida/secretos/problemas/recuerdos/vecino/puerta/ruido/conocer/entender
+? How does Edith feel about the house? Give evidence. | She loves it, because she was happy there and she asks the owner to leave the wall with her children's names. | love/loves/loved/happy/sad/affection/misses/miss/nostalgic/quiere/ama/feliz/cariño/triste/extraña/nostalgia ; wall/names/children/pencil/thirty-four/34/table/albert/door/tree/pared/nombres/hijos/niños/lápiz/mesa/puerta/árbol
+Q inference 3 | Why did Edith like the problem with the kitchen door?
+o It was cheaper than buying a new one | No habla de dinero.
+c It reminded her to call her husband | Él solo prometió arreglarla.
++ It told her when her children arrived | No podían entrar sin hacer ruido.
+r It kept strangers out of the house | La puerta no está cerrada con llave.
+> it was the only way to know what time they came home
+Q detail 4 | Who or what is Albert?
+c A ghost that lives in the wall | Dice que no es un fantasma.
+r The youngest child of the family | El menor le daba las buenas noches.
+r A neighbour who comes at night | El vecino se llama Mr Dunne.
++ A pipe that makes a noise | Es el tubo del agua caliente.
+> It is the hot water pipe, which we called Albert.
+Q inference 6 | What should the new owner do after getting the beans?
+c Go to Mr Dunne's house and thank him | Eso lo hace sentir incómodo.
+o Cook the beans and invite Mr Dunne to dinner | No se dice.
++ Put a small gift in the bag and give it back | Así se agradece sin incomodarlo.
+c Wait a month before speaking to him | El mes pasa antes de los frijoles.
+> Just return the bag, with something in it
+Q inference 7 | What does Edith say about the apple tree?
+o It gives the best fruit in the street | No se habla de la fruta.
++ It looks worse than it really is | Parece muerto, pero cada abril revive.
+r It should be cut in April | En abril vuelve a tener vida.
+c It died last winter | Cada invierno lo creía, y se equivocaba.
+> Every winter I thought it was the end, and every April I was wrong.
+Q inference 8 | What does Edith hope the new family will do in the cupboard?
++ Mark the height of their own children | Hay espacio para nombres nuevos.
+c Remove the old pencil lines | Pide que dejen esa pared.
+o Keep their clothes and shoes | No se menciona.
+r Paint the wall yellow | El amarillo de la sala fue un error.
+> There is plenty of space next to our names for some new ones.
+Q inference 13 | Why should they call the plumber if Albert is silent?
+c A quiet pipe is a good sign | Entonces no haría falta llamar a nadie.
++ The hot water has probably stopped working | Si no suena, el agua no circula.
+r The noise will wake Mr Dunne | Habla de silencio, no de ruido.
+o The plumber is an old friend of hers | No se dice.
+> If Albert is silent, call the plumber.
+Q synthesis 0 | What is the best description of the letter?
+c A complaint about a house with too many problems | No se queja: dice que fueron felices.
+r A list of repairs that the buyer must pay for | Incluso pide que no arreglen la puerta.
++ A funny and loving guide to an imperfect home | Cuenta los defectos con humor y cariño.
+o An advertisement to sell the house for more money | La casa ya está vendida.
+> Be happy here. We were.
+
+## two-sizes | The Shoemaker with Two Sizes | Business
+When Ilse Marten was nine, she had an operation on her left foot. It stopped growing, but the right one didn't. By the time she was fifteen, she wore a size 36 on one foot and a size 40 on the other. Her parents had to buy two pairs of shoes every time and throw two shoes away.
+
+"We weren't rich," she told a radio programme many years later. "My mother kept the extra shoes in a box under the stairs. She thought that one day we would meet somebody with the opposite problem."
+
+Ilse studied accounting and worked in an office for eleven years. She wore long trousers to hide her feet, and she never talked about them. Then, at a friend's wedding, she noticed an old man who was dancing with one brown shoe and one black one. He had lost a leg in an accident, he explained, and he only needed the left shoe of each pair. He had a cupboard full of right ones. They were the same size as Ilse's right foot.
+
+That night she couldn't sleep. In the morning she wrote a small advertisement for a newspaper: "Do you have one shoe too many?" She expected five or six answers, but she received over four hundred.
+
+With her savings she rented a room behind a bakery and opened a shop called Odd. At first it only exchanged shoes. People sent the ones they didn't need, and Ilse found them a new owner. But she soon learned that most of her customers were tired of second-hand shoes. They wanted to choose the colour, like everybody else. So she visited eleven factories and asked them to sell her shoes one by one. Ten of them laughed at her. The eleventh belonged to a woman whose son had feet of different sizes.
+
+Odd grew slowly, and twenty years later it sent shoes to thirty countries. Ilse never became a millionaire, because she refused to charge more for a single shoe than for half a pair. When journalists asked her about the secret of her success, she always gave them the same answer: she had stopped wearing long trousers.
+
+She retired at seventy. In the entrance of the shop, customers can still see a cardboard box with her mother's handwriting on it. It is empty now. Every one of those shoes found a foot.
+? What is the main idea of the text? | Ilse used her own problem with her feet to start a business that sold single shoes. | feet/foot/size/sizes/problem/pie/pies/talla/tallas/problema/tamaño ; shop/business/company/odd/started/opened/start/tienda/negocio/empresa/abrió/creó ; shoe/shoes/single/zapato/zapatos
+? Why did ten factories laugh, and why did one agree? | They thought that selling one shoe was strange, but the last owner had a son with the same problem. | strange/silly/stupid/crazy/odd/one/single/pairs/pair/ridiculous/raro/extraño/absurdo/tonto/loco/uno/par/pares ; son/same/child/understood/different/hijo/mismo/igual/entendió/entendía/diferentes/distinto
+Q inference 1 | Why did the family throw shoes away?
+r Ilse's feet grew too quickly | Un pie dejó de crecer.
+o The shoes were of very poor quality | No se dice.
+c They were able to buy whatever they liked | Dice que no eran ricos.
++ One shoe from each pair didn't fit | Compraban dos pares y usaban uno de cada uno.
+> she wore a size 36 on one foot and a size 40 on the other
+Q inference 3 | What do the long trousers tell us about Ilse at that time?
+r She followed the rules of her office | No se menciona una regla.
++ She was ashamed of her feet | Los escondía y nunca hablaba de ellos.
+r She preferred dancing to working | El baile es en la boda, y baila el señor.
+o She was always cold at work | No se dice.
+> She wore long trousers to hide her feet, and she never talked about them.
+Q inference 4 | Why couldn't Ilse sleep after the wedding?
+c She had lost a shoe | El señor tenía zapatos de sobra.
++ She had had an idea | A la mañana siguiente escribió el anuncio.
+r She was worried about the old man's leg | Él solo le contó su historia.
+o She had danced too much | No se dice.
+> In the morning she wrote a small advertisement for a newspaper
+Q detail 5 | What did most customers want?
+e Shoes in only one colour | Querían elegir el color.
+o Shoes made by Ilse herself | Ella los pedía a fábricas.
++ New shoes that they could choose | Estaban cansados de los usados.
+c Cheaper second-hand shoes | Justamente estaban cansados de eso.
+> most of her customers were tired of second-hand shoes
+Q inference 6 | What did Ilse mean by her answer to the journalists?
++ Success began when she stopped hiding | Dejar los pantalones largos es mostrar sus pies.
+o Her customers preferred shorter clothes | No se dice.
+c Her success came from her work in the office | Fue dejar de esconderse lo que la ayudó.
+r She made more money by selling trousers | Solo vendía zapatos.
+> she had stopped wearing long trousers
+Q reference 7 | "Every one of those shoes found a foot." Which shoes are they?
+r The ones that Ilse wore at the wedding | La caja es de cuando ella era niña.
++ The extra ones that her mother saved | Son los de la caja bajo la escalera.
+r The ones that the old man kept | Los suyos estaban en un armario.
+r The ones that were made in the factories | La caja tiene la letra de su mamá.
+> a cardboard box with her mother's handwriting on it
+Q synthesis 0 | Which lesson fits the text best?
+c It is better to keep your problems secret | Su vida cambió cuando dejó de esconderse.
+r Selling expensive products is the key to success | Se negó a cobrar más.
++ A private problem can become a way to help others | Su propio problema la llevó a ayudar a miles.
+e Every good business idea starts at a wedding | Es solo lo que le pasó a ella.
+> She expected five or six answers, but she received over four hundred.
+
+## speak-in-public | How to Speak in Public Without Running Away | Education
+Many people say that they would rather visit the dentist than speak in front of an audience. If you are one of them, this guide is for you. I used to be so nervous that I once hid in a toilet until my own presentation was cancelled. Now I teach public speaking, and this is what I have learned.
+
+Know your first sentence. Don't learn the whole speech by heart, because if you forget one word, you may lose everything. But learn the beginning perfectly. The first thirty seconds are the worst, and after that your body starts to calm down.
+
+Talk about one thing, because beginners usually want to say too much. Ask yourself: what should people remember tomorrow? If you can't answer in one sentence, your talk isn't ready. Everything that doesn't help that sentence can go.
+
+Look at people, not at the wall. Some books say that you should imagine the audience in their underwear. I tried it once, and it was terrible, so it is much better to find three friendly faces in different parts of the room and talk to them. The others will think that you are looking at everybody.
+
+Don't be afraid of silence. When we are nervous, we speak faster and faster, so stop for two seconds after an important idea. To you it will feel like a year, but to the audience it will feel like confidence.
+
+Practise standing up, because reading your notes in bed isn't practice. Say the talk out loud at least three times, with shoes on, to your sister, your dog or a chair. You will find the sentences that are too long, because you will run out of air.
+
+Something will go wrong. The computer will die, or somebody's phone will ring. This is good news, because the audience is on your side. Nobody enjoys watching a person suffer. Make a small joke, drink some water and continue.
+
+And the fear? I am sorry to tell you that it doesn't go away completely. My hands still shake before every class. The difference is that now I know what it means: I care about what I am going to say. The day my hands stop shaking, I will probably look for another job.
+
+So breathe, smile and say your first sentence, because we are listening.
+? What are the three most useful ideas in the guide, in your opinion? | Learn the first sentence, talk about one thing and practise out loud. | first/beginning/sentence/one thing/one idea/primera/frase/principio/comienzo/inicio/una idea/una cosa ; practise/practice/practising/out loud/aloud/standing/faces/silence/stop/look/pause/practicar/voz alta/de pie/caras/silencio/pausa/mirar/broma
+? How does the writer feel about fear now? Give evidence. | She still feels it, but she accepts it because it shows that she cares. | still/accept/accepts/normal/positive/good/not bad/doesn't go away/sigue/todavía/aún/acepta/normal/positivo/bueno ; care/cares/hands/shake/shaking/important/importa/manos/tiemblan/temblar/interesa
+Q inference 1 | Why does the writer tell the story about the toilet?
+o To complain about the building | No se habla de eso.
+c To prove that hiding is a good solution | No lo recomienda: lo cuenta como ejemplo de su miedo.
++ To show that she has had the same problem | Ella también tenía mucho miedo.
+r To explain why she stopped teaching | Ahora justamente enseña a hablar.
+> I used to be so nervous
+Q inference 2 | Why is it a bad idea to memorise everything?
++ One small mistake can make you lose the rest | Si olvidas una palabra, te pierdes.
+o It takes more time than you have | No se habla del tiempo.
+r The audience will notice it at once | No dice eso.
+c The beginning is the easiest part | El comienzo es lo peor.
+> if you forget one word, you may lose everything
+Q detail 4 | What should you do with your eyes?
+c Imagine the people without their clothes | Lo probó y fue terrible.
+e Look at every person for the same time | Solo hace falta mirar a tres.
+c Keep them on the wall behind the audience | Dice que no mires la pared.
++ Choose a few kind faces around the room | Busca tres caras amables en distintos lugares.
+> find three friendly faces in different parts of the room
+Q inference 5 | How does a short silence seem to the audience?
+c It feels extremely long | Así lo siente el que habla, no el público.
+o It gives them time to ask questions | No se menciona.
++ It makes the speaker look sure of herself | Para ellos es señal de confianza.
+r It means that she has forgotten the words | No dice que el público piense eso.
+> to the audience it will feel like confidence
+Q vocabulary 6 | "You will run out of air." This means that you...
+c will breathe more easily | Es lo contrario.
+r will need to leave the room | No habla de correr ni de salir.
+r will practise outside | No se trata de estar al aire libre.
++ will have no breath left | «Run out of» es quedarse sin algo.
+> You will find the sentences that are too long
+Q inference 7 | Why are small problems "good news"?
+c The audience likes to see you suffer | A nadie le gusta ver sufrir a otro.
+o You can finish the talk earlier | Dice que continúes.
++ People feel sympathy for the speaker | El público está de tu lado.
+r The computer will do the work for you | La computadora es lo que falla.
+> the audience is on your side
+Q synthesis 0 | What is the writer's main message?
+c Only people without fear should be teachers | A ella todavía le tiemblan las manos.
++ You can speak well even if you are afraid | El miedo no se va, pero se puede trabajar con él.
+e You will never be nervous again if you practise | Dice que el miedo no desaparece del todo.
+o Technology is the key to a good presentation | Solo dice que puede fallar.
+> My hands still shake before every class.
+
+## harbour-game | Review: "Little Harbour" | Games
+I don't usually like board games. They take too long, somebody always gets angry, and at the end you find a piece under the sofa and realise that the game was never complete. So when my brother brought "Little Harbour" to our holiday house, I said that I had a headache.
+
+It rained for five days. On the second one, my headache disappeared.
+
+The idea is simple. Each player has a small fishing boat and must bring home enough fish before the winter comes. There are cards with good weather, storms, broken engines and, strangely, a very hungry seal. But here is the difference: you don't play against the others. You all live in the same village, and if one family doesn't have enough fish, everybody loses.
+
+This changes the conversation around the table completely. In other games, my brother hides his cards and smiles like a criminal. In this one, he spent ten minutes explaining to our grandmother how she could save his boat. She listened politely and then did something much better. Our daughter, who is eight, was the only one who remembered the seal.
+
+The pieces are made of wood, and they are lovely. The boats have tiny flags, and the board shows a village that you want to visit. A game takes about fifty minutes, which is perfect. We lost the first three, and nobody cried.
+
+It isn't perfect, however. The instructions are terrible. They are sixteen pages long, and they use four different words for the same card. We learned more from a video than from the book. Also, when one person in the family likes to give orders, he can easily decide everything for everybody. In our house we solved this with a new rule: my brother may speak only when it is his turn. I recommend it, and not only for games.
+
+The box says that it is for two to five players, but with two it is rather sad. It is at its best with four or five, a pot of tea and bad weather. It costs twenty-eight pounds, which is less than we spent at the cinema the week before, and nobody in my family has talked about that film since.
+
+On the last day the sun came out. We looked at the beach through the window, and then my grandmother asked whose turn it was.
+
+Four stars. The fifth one is waiting for better instructions.
+? What does the writer think of the game? | He likes it because the players help each other, but the instructions are bad. | like/likes/good/loves/recommends/recommend/positive/enjoys/enjoyed/gusta/gustó/bueno/recomienda/encantó/divertido ; help/together/same/cooperate/team/wood/pieces/family/against/ayudan/juntos/equipo/cooperan/madera/piezas/familia ; instructions/orders/two/confusing/long/rules/instrucciones/órdenes/dos/confusas/largas/reglas
+? Did the writer really have a headache? Give evidence. | No, it was an excuse, because he doesn't like board games and it disappeared on the second day of rain. | no/excuse/lie/lied/not/false/excusa/mentira/mintió/inventó ; like/likes/games/disappeared/rain/rained/bored/gustan/juegos/desapareció/lluvia/llovía/aburrido
+Q inference 1 | Why did the writer say that he had a headache?
+r He was angry with his brother | Dice que siempre alguien se enoja, no que fuera él.
+o He had travelled for many hours | No se dice.
++ He wanted to avoid playing | No le gustan los juegos de mesa.
+r He had lost a piece of the game | La pieza perdida es un ejemplo general.
+> I don't usually like board games.
+Q detail 3 | How do you win "Little Harbour"?
+o You must sell your fish in the village | No se habla de vender.
+r You must catch the hungry seal | La foca es un problema, no la meta.
+c You must catch more fish than your opponents | No se juega contra los demás.
++ All the families must get enough food | Si una familia no tiene, todos pierden.
+> if one family doesn't have enough fish, everybody loses
+Q inference 4 | What do we learn about the grandmother?
++ She played better than her grandson expected | Lo escuchó y luego hizo algo mejor.
+r She was the one who remembered the seal | Eso lo hizo la niña de ocho años.
+o She had played the game before | No se dice.
+c She needed a lot of help to understand | No lo necesitaba.
+> She listened politely and then did something much better.
+Q inference 6 | Why did the family make a new rule?
+c The game was too quiet | Querían que él hablara menos.
+r The instructions had pages missing | Eran largas y confusas, no incompletas.
+o The daughter was talking too much | No se dice.
++ One player was controlling the game | El hermano decidía por todos.
+> he can easily decide everything for everybody
+Q inference 7 | What does the writer suggest about the film?
+r It was shown on a rainy day | La lluvia fue en las vacaciones.
++ The family soon forgot it | Nadie ha vuelto a hablar de ella.
+c It was better value than the game | Costó más y no dejó recuerdo.
+o It was about a fishing village | No se dice.
+> nobody in my family has talked about that film since
+Q inference 8 | What does the grandmother's question show?
+o She wanted to go for a swim | No se dice.
+r She didn't understand the rules | Jugaba muy bien.
++ She preferred the game to the beach | Salió el sol, pero quería seguir jugando.
+c She was tired of the game | Preguntó de quién era el turno para seguir.
+> my grandmother asked whose turn it was
+Q synthesis 0 | Which sentence best describes the review?
++ A person who dislikes games is won over by one | Empieza con una excusa y termina jugando con sol.
+r A father explains how to teach children to win | Habla de toda la familia, no de enseñar a ganar.
+c A lover of games is disappointed by a new one | No le gustaban, y este lo convenció.
+e A critic says that this game has no problems | Critica las instrucciones.
+> On the second one, my headache disappeared.
+
+## photographer-wedding | Nobody Knew the Photographer | Story
+Pablo was late, and his phone was dead. He remembered only three things about the job: a white hotel, a big garden and a wedding at four o'clock. When he saw a white hotel with a big garden full of people in elegant clothes, he parked the car, took his cameras and ran.
+
+He was a good photographer, and he worked fast. He took pictures of the bride, who was laughing with her hand over her mouth, and of the groom, who kept looking for his glasses while he was wearing them. He photographed a little boy asleep under a table and two aunts who were dancing without music. Everybody smiled at him. Nobody asked him who he was.
+
+At six, a tall woman with a notebook came up to him. "Excuse me," she said, "but who are you?"
+
+"I'm the photographer," said Pablo.
+
+"We don't have a photographer," said the woman.
+
+She was the bride's sister. She explained that the couple had very little money, so they had decided to ask the guests to take photos with their phones. Pablo felt his face go hot. He asked her whether there was another white hotel in the town. There was. It was on the other side of the river, and the wedding there had started two hours ago.
+
+He drove so fast that he nearly hit a statue. At the second hotel, a hundred and fifty guests were waiting, and the bride's father was waiting too. He said several things that Pablo has never repeated to anyone. Luckily, lunch was late, because the cook had gone to the wrong hotel as well.
+
+A week later, Pablo sat at his computer. The pictures of the second wedding were correct. Everyone stood in a line, and everyone looked at the camera. Then he opened the others, and he stayed there until midnight.
+
+He didn't know the couple's names, so he phoned the first hotel and asked for the sister. "I have three hundred photos for you," he said. "They are a present. I wasn't invited, so it is the least I can do."
+
+There was a long silence. Then she told him that one of the two aunts who had danced without music had been very ill, and that they didn't have any other good picture of her.
+
+That photo is now on the wall of Pablo's studio. When clients ask him which wedding it was, he says: "The one I got wrong."
+? What happens in the story? Say it in two or three sentences. | Pablo goes to the wrong wedding by mistake and takes photos. Later he gives the pictures to the family as a present. | wrong/mistake/another/other/different/equivocada/equivocado/error/otra/otro/equivoca ; photo/photos/pictures/photographer/foto/fotos/fotógrafo ; present/gift/gives/gave/free/sister/family/regala/regaló/regalo/gratis/hermana/familia
+? Why is that photo on the wall of his studio? Give evidence. | It is important because it was the only good picture of the aunt, and it came from a mistake. | aunt/aunts/dancing/danced/only/family/ill/picture/tía/tías/bailando/única/enferma/familia ; important/mistake/wrong/special/proud/remember/beautiful/natural/importante/error/equivocó/especial/orgulloso/recuerda/hermosa
+Q inference 1 | Why did Pablo go to the wrong hotel?
+r The cook told him to go there | El cocinero cometió el mismo error.
+c He had never worked at a wedding | Era un buen fotógrafo y era su trabajo.
+o The sister gave him the wrong name | No hablaron antes de la boda.
++ He couldn't check the address | Su teléfono estaba sin batería.
+> Pablo was late, and his phone was dead.
+Q inference 2 | What kind of pictures did he take at the first wedding?
++ Natural moments that were a little funny | El novio busca los lentes que lleva puestos.
+c Serious pictures of people in a line | Así fueron las de la segunda boda.
+o Pictures of the garden and the food | No se dice.
+e Only pictures of the bride and groom | También el niño y las tías.
+> who kept looking for his glasses while he was wearing them
+Q detail 6 | Why did the couple not have a photographer?
+r Their guests had taken enough pictures already | El motivo era el dinero.
+r Their photographer had not arrived | Ese era el caso de la otra boda.
+o They didn't like photos | Los invitados iban a tomar fotos.
++ They couldn't afford one | Tenían muy poco dinero.
+> the couple had very little money
+Q inference 7 | What did the bride's father probably do at the second hotel?
+c He welcomed him warmly | Llevaban dos horas esperando.
+o He paid him more than they had agreed | No se dice.
+r He told him about the cook | El dato lo cuenta el narrador.
++ He shouted angrily at Pablo | Dijo cosas que Pablo nunca ha repetido.
+> He said several things that Pablo has never repeated to anyone.
+Q inference 8 | Why did Pablo stay at the computer until midnight?
+r He had to correct the second wedding | Dice que esas estaban correctas.
++ He enjoyed looking at the first wedding | Esas fotos tenían vida.
+c He was deleting the pictures he didn't need | Las guardó y las regaló.
+o He was looking for the couple's names | No los sabía, por eso llamó al hotel.
+> Then he opened the others, and he stayed there until midnight.
+Q reference 10 | "They didn't have any other good picture of her." Who is "her"?
++ An aunt who had been ill | Es una de las que bailaban sin música.
+r The bride's sister | Ella es quien lo cuenta.
+r The tall woman's daughter | No se menciona una hija.
+r The bride | De ella se habla al principio.
+> one of the two aunts who had danced without music had been very ill
+Q synthesis 0 | What is the best message of the story?
+e You should never trust your memory | Su memoria falló, pero el final es feliz.
+c Expensive weddings have the best pictures | Las mejores fueron las de la boda sencilla.
+o Photographers should work for free | Fue un regalo especial, no una regla.
++ A mistake can produce something valuable | De su error salió la mejor foto.
+> "The one I got wrong."

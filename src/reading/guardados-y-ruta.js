@@ -5,7 +5,7 @@ let RP={};
 const RP_LV={en:['A1','A2','B1','B2','C1','C2'],pt:['A1','A2','B1','B2','C1'],fr:['A1','A2','B1','B2','C1'],de:['A1','A2','B1','B2','C1'],ja:['A1','A2','B1','B2'],zh:['A1','A2','B1','B2']};
 function rpLvs(){return RP_LV[TL()]||['A1','A2','B1','B2']}
 function rpKey(lv){return TL()==='en'?lv:TL()+'_'+lv}
-async function rpLoad(){const k=TL();if(RP[k])return RP[k];try{const r=await fetch('content/rp_'+k+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)RP[k]=await r.json();else if(r.status===404)RP[k]={}}catch(e){}return RP[k]||null}
+async function rpLoad(){const k=TL();if(RP[k])return RP[k];try{const r=await fetch('content/rp_'+(TL_ACTIVE.includes(k)?k:'en')+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)RP[k]=await r.json();else if(r.status===404)RP[k]={}}catch(e){}return RP[k]||null}
 function rpProg(lv){S.rp=S.rp||{};const k=rpKey(lv);return S.rp[k]=S.rp[k]||{}}
 function rpSave(lv,i,ok,n,nt){const p=rpProg(lv),k='t'+i,pc=Math.round(ok/n*100),o=p[k]||{best:0,tries:0};p[k]={nota:Math.max(o.nota!=null?o.nota:Math.round((o.best||0)/5),nt!=null?nt:Math.round(pc/5)),best:Math.max(o.best||0,pc),last:pc,tries:(o.tries||0)+1,d:Date.now()};save()}
 function rpStat(lv){const p=rpProg(lv);let done=0,sum=0,cnt=0;for(let i=0;i<10;i++){const x=p['t'+i];if(x){cnt++;sum+=x.best;if(x.best>=70)done++}}return{done,avg:cnt?Math.round(sum/cnt):0,cnt}}

@@ -138,5 +138,7 @@ async function stSaveAll(btn){if(btn){btn.disabled=true;btn.textContent='Guardan
 /* ---------- español como idioma de estudio ---------- */
 {const _sw=tlSwitch;tlSwitch=function(code,quiet){_sw(code,quiet);if(code==='es'&&NAT()==='es')setTimeout(()=>toast('ℹ Para estudiar español, elige en Ajustes → “Idioma de las traducciones” tu idioma nativo (por ejemplo, English o Português).'),900)}}
 
+// Lo de cada idioma vive en IndexedDB: hay que esperar a que cargue antes de pasar a inglés, o se perdería
+if(!TL_ACTIVE.includes(TL())){const go=()=>{if(TL_ACTIVE.includes(TL()))return;try{tlSwitch('en',true)}catch(e){console.warn('idioma',e);S.tl='en'}persistNow(true)};idbReady.then(go,go)}
 tlInit();tlApplyGram();tlHdr();tlLibs();
 

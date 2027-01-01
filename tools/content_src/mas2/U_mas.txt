@@ -1,0 +1,405 @@
+@A1
+#A hor|⏳|La hora, los números y las fechas|It's half past six · on 3 May · first
+= la hora | It's ten past four. | Son las cuatro y diez.
+= menos cuarto / y media | quarter to five · half past five | 4:45 · 5:30
+= la fecha | the second of June | se escribe 2 June
+= orden | first · second · third | primero · segundo · tercero
+m|It's 3:30. It's ___.|half past three|half to three|three and half|half past four|Y media = half past + la hora.
+m|It's 7:45. It's quarter to ___.|eight|seven|nine|six|«Ocho menos cuarto» = quarter to eight.
+m|«What time is it?» «___ five o'clock.»|It's|They're|There's|Is|La hora siempre lleva it: It's five o'clock.
+m|March is the ___ month of the year.|third|three|thirth|second|3.º = third.
+g|My flat is on the ___ floor. (1st)|first|1st = first.
+g|It's ten ___ six in the morning. (6:10)|past/after|Minutos después de la hora: past.
+g|There are sixty ___ in an hour.|minutes|Una hora tiene sesenta minutos.
+f|My birthday is the twenty-two of May.|twenty-two|twenty-second/22nd|Las fechas usan números de orden: twenty-second.
+f|They are two o'clock.|They are|It is/It's|La hora siempre va con it is, no con they are.
+o|What time do you finish work?|What time + do + sujeto + verbo.
+#A adj|🎨|Adjetivos: lugar y orden|a small red car · very · too
+= antes del nombre | a cold drink | una bebida fría
+= tamaño + color | a big black dog | el tamaño va primero
+= very / too | very hot · too hot | muy / demasiado
+= sin plural | old shoes | el adjetivo no lleva s
+m|She has a ___ bag.|small green|green small|small greens|greens small|Primero el tamaño y luego el color.
+m|The coffee is ___ hot. I can't drink it.|too|to|much|many|No se puede beber: demasiado = too.
+m|These are my ___ shoes.|new|news|newer than|a new|El adjetivo no cambia en plural.
+m|The opposite of «expensive» is ___.|cheap|cold|short|heavy|Caro / barato = expensive / cheap.
+m|The soup ___ good.|is very|very is|has very|does very|be + very + adjetivo.
+g|This street isn't noisy. It's very ___.|quiet/silent|Lo contrario de noisy es quiet.
+g|He isn't tall. He's ___.|short|Lo contrario de tall es short.
+f|I have a cat white.|cat white|white cat|El adjetivo va antes del nombre.
+f|They are very beautifuls.|beautifuls|beautiful|El adjetivo nunca lleva s.
+o|We live in a little white house.|Tamaño + color + nombre.
+#A wld|💬|Want, need, would like|I'd like · I want to go · I need
+= cortés | I'd like a tea, please. | Quisiera un té.
+= + to + verbo | I want to go home. | Quiero ir a casa.
+= pregunta | Would you like some cake? | ¿Quieres torta?
+= like ≠ would like | I like tea. ≠ I'd like a tea. | me gusta ≠ quisiera
+m|«Can I help you?» «Yes, ___ a sandwich, please.»|I'd like|I like|I'm like|I do like to|Pides algo ahora: I'd like.
+m|I'm tired. I want ___ to bed.|to go|go|going|goes|want + to + verbo.
+m|___ you like some water?|Would|Do|Are|Have|Ofrecer algo: Would you like…?
+m|She ___ a new coat. Hers is very old.|needs|need|needing|is need|She → verbo con s: needs.
+g|What ___ you like to drink?|would|Ofrecer: What would you like…?
+g|«Would you like some soup?» «Yes, ___.»|please/thanks|Aceptar con cortesía: Yes, please.
+g|We need ___ buy some milk.|to|need + to + verbo.
+f|I want eat pizza.|want eat|want to eat|want + to + verbo.
+f|He would likes a coffee.|would likes|would like|Después de would, el verbo va sin s.
+o|Would you like to dance with me?|Would you like + to + verbo.
+#A lin|➕|And, but, or, so, because|unir dos frases cortas
+= sumar / oponer | and · but | y · pero
+= elegir | or | o
+= resultado / razón | so · because | así que · porque
+m|It's raining, ___ take your umbrella.|so|because|or|but|Resultado: así que = so.
+m|I'm happy ___ today is my birthday.|because|so|but|or|Da la razón: because.
+m|Is your sister older ___ younger than you?|or|and|but|so|Hay que elegir: or.
+m|He's very young, ___ he can read well.|but|or|so|because|Es una sorpresa o contraste: but.
+g|My name is Leo ___ I am ten years old.|and|Suma dos datos: and.
+g|The film is old, ___ it is very good.|but|Contraste: but.
+g|«___ are you late?» «Because the bus is slow.»|why|Because responde a Why.
+g|She's ill, ___ she's in bed today.|so/and|Resultado: so.
+f|I like it why it's funny.|why|because|«Porque» en la respuesta es because.
+o|I am hungry, so I want a sandwich.|Razón + coma + so + resultado.
+#A phr|🧩|Primeros phrasal verbs|get up · sit down · turn on · come in
+= levantarse / sentarse | get up · sit down | 
+= ponerse / quitarse ropa | put on · take off | 
+= encender / apagar | turn on · turn off | 
+= entrar / salir | come in · go out | 
+m|It's cold. ___ your coat.|Put on|Turn on|Get up|Sit down|Ponerse ropa = put on.
+m|I ___ at six every day and have a shower.|get up|sit down|come in|put on|Levantarse de la cama = get up.
+m|«Hello! Please ___ and have some tea.»|come in|turn off|take off|get up|Invitas a entrar: come in.
+m|It's very dark here. Can you turn ___ the light?|on|off|in|down|Encender = turn on.
+m|We ___ with our friends on Saturday night.|go out|turn off|put on|sit on|Salir a divertirse = go out.
+g|Good morning, class. Please sit ___.|down|Sentarse = sit down.
+g|Turn ___ the TV, please. I want to sleep.|off/down|Apagar = turn off.
+g|He takes ___ his shoes at the door.|off|Quitarse = take off.
+f|I get on at seven and have breakfast.|get on|get up|Levantarse = get up; get on = subir a un bus.
+o|Please turn off your phone.|turn off + objeto.
+#A mov|📍|Preposiciones de movimiento|into · out of · across · through · from … to
+= entrar / salir | into the room · out of the room | 
+= cruzar | across the street · through the park | de un lado a otro · por dentro
+= desde / hasta | from Lima to Cusco | de Lima a Cusco
+= subir / bajar | up the stairs · down the hill | 
+m|The cat jumps ___ of the box and runs away.|out|into|across|from|Salir de = out of.
+m|We walk ___ the bridge to the other side.|across|into|under of|between|De un lado al otro: across.
+m|The train goes ___ Madrid to Seville.|from|of|in|at|Desde… hasta = from … to.
+m|The lift is broken. We walk ___ the stairs to the fifth floor.|up|down|into|out|Subir las escaleras = up the stairs.
+g|I go ___ school by bike.|to|Hacia un lugar: to.
+g|The road goes ___ a tunnel in the mountain. (por dentro)|through|Por dentro de un túnel = through.
+g|The bank is on the left. Go ___ this street and turn left. (por)|along/down/up|Seguir una calle = along o down the street.
+f|She comes of Chile.|of|from|Origen = from.
+f|I go to home at five.|to home|home|go home va sin to.
+o|He walks across the street.|Verbo + across + lugar.
+#T Food and friends
+P1 My favourite café
+There is a small café {near;next;at the;far|cerca de = near.} my house. My cousin {works;work;working;is work|He / she → verbo con s.} there on Saturdays. It is very popular {because;but;or;so|Da la razón → because.} the cakes are great. I always {have;do;make;go|have + comida o bebida = tomar.} a hot chocolate and a piece of apple cake. It {costs;cost;is cost;costing|It → verbo con s.} four pounds. The café closes {at;on;in;to|Con la hora → at.} seven in the evening.
+P2 A message from Nico
+Hi Rosa! I'm {in/at|Estás dentro de un lugar: in o at.} the supermarket now. I want to {make/cook/prepare|make / cook dinner.} dinner for you and Sam tonight. Do {you|Pregunta: do + you.} like fish? We haven't got {any|Negativo → any.} rice at home, so I can buy some. {is|Una sola persona → is.} Sam hungry? Please call {me|Después del verbo → me.}.
+P4 Completa cada frase
+m|«Would you like a biscuit?» «___»|Yes, please.|Yes, I like.|Yes, I am.|Yes, I do it.|Aceptar con cortesía: Yes, please.
+g|There ___ a lot of food on the table.|is/was|food es incontable → is.
+g|How ___ eggs do we need?|many|eggs se cuenta → many.
+f|I am like vegetables.|am like|like|like es el verbo: no necesita am.
+g|We ___ pizza last Friday. (eat)|ate|eat → ate en pasado.
+o|Can I have a glass of water?|Can I have + cosa?
+#T School and sport
+P1 My school
+My school {is;has;are;does|The school = it → is.} in the centre of the town. We {start;starts;starting;are start|We → verbo sin s.} at eight o'clock and finish at two. There {are;is;have;has|25 students es plural → are.} twenty-five students in my class. My favourite teacher is Mr Lane. {His;He;Him;Her|Posesivo de un hombre + nombre → His.} lessons are never boring. We can't {use;to use;using;uses|can't + verbo base.} our phones in class, but we can use {them;it;they;their|phones, después del verbo → them.} at lunch.
+P2 The big match
+Last Saturday we {had/played|have a match / play a match en pasado.} a big match. It was very cold, so I wore a hat {and|Suma dos cosas.} gloves. My parents {were|My parents = they, pasado → were.} there, too. We {didn't|«No ganamos» = didn't win.} win, but we played well. After the match we went {to|go to + lugar.} a café. I got home {at|Con la hora → at.} eight o'clock.
+P4 Completa cada frase
+m|My sister is good ___ tennis.|at|in|on|for|good at = bueno en algo.
+g|She's the ___ girl in the team. Nobody is taller. (tall)|tallest|El más alto de todos: the tallest.
+g|___ do you play football? On Mondays.|when|Pregunta por el tiempo → When.
+f|He can to run very fast.|can to run|can run|can + verbo sin to.
+g|I'm ___ my homework now. (do)|doing|now → am + -ing.
+o|Where is your sports bag?|Where + is + sujeto.
+#T A new home
+P1 Moving day
+Today is a busy day. My family and I {are moving;move;is moving;moving|Pasa ahora → are + -ing.} to a new house. My father is {driving;drives;drive;drove|is + -ing.} a big white van. My mother and my aunt are {carrying;carry;carries;carried|are + -ing.} the boxes. The new house is {bigger;big;more big;biggest|Comparar con than → bigger.} than our old flat, and it has {a;an;some;any|garden empieza con consonante → a.} garden. I am very happy because now I have {my;me;mine;I|Posesivo antes del nombre → my.} own room!
+P2 My new room
+My room is upstairs. It {has|La habitación tiene → has.} two windows and a wooden floor. {there|«Hay» = There is.} is a desk under the big window. I put my books {on|Sobre el estante → on.} the shelf yesterday. I {like/love|Me gusta → like / love.} the colour of the walls: they {are|walls es plural → are.} light blue. I can see the park {from|Desde mi ventana → from.} my window.
+P4 Completa cada frase
+m|«Where are my keys?» «___ on the kitchen table.»|They're|It's|There's|Their|keys es plural → They're.
+g|We live here. This is ___ house.|our|Posesivo de we → our.
+g|My room is ___ the kitchen and the bathroom. (entre)|between|Entre dos cosas → between.
+f|We have three bedroom.|bedroom|bedrooms|Más de uno → plural con s.
+g|I'm going to ___ the walls green tomorrow.|paint|going to + verbo base.
+o|There is a tree behind the house.|There is + cosa + lugar.
+@A2
+#A ind|🔍|Someone, anything, nowhere|some- · any- · no- · every-
+= afirmativo | Someone is at the door. | alguien
+= negativo y pregunta | I can't see anything. | nada
+= no- con verbo afirmativo | Nobody knows. | nadie sabe
+= every- + singular | Everyone is here. | todos están aquí
+m|I'm hungry, but there isn't ___ to eat.|anything|nothing|something|everything|Verbo negativo → anything.
+m|___ is ready. We can start the party.|Everything|Anything|All things|Something else|Todo está listo = Everything is ready.
+m|There's ___ at the door. Can you open it?|someone|anyone|everyone else|no one|Afirmativo, una persona → someone.
+m|Let's go ___ quiet. I want to talk to you.|somewhere|something|someone|everywhere|Un lugar → somewhere.
+g|I called the office three times, but ___ answered.|nobody/no-one/no one|Verbo afirmativo con sentido negativo → nobody.
+g|Everyone in my family ___ glasses. (wear)|wears|Everyone + verbo en singular.
+g|Is there anything ___ you need from the shop? (más)|else|anything else = algo más. 
+f|I don't know nobody in this town.|nobody|anybody/anyone|No se usan dos negativos: don't … anybody.
+f|Everybody are happy with the new teacher.|are|is|Everybody + verbo en singular.
+o|Did anyone call me this morning?|Pregunta → anyone.
+#A ust|⏮️|Used to: antes y ahora|I used to live · Did you use to …?
+= antes sí, ahora no | I used to have a cat. | antes tenía un gato
+= negativo y pregunta | I didn't use to like tea. | sin d después de did
+= ahora | I usually walk. | suelo caminar
+= una sola vez → past simple | I went there once. |
+m|I ___ play chess, but now I don't have time.|used to|use to|usually|am used|Antes sí, ahora no → used to.
+m|Did you ___ have long hair?|use to|used to|used|using to|Después de did, sin d: use to.
+m|I ___ have lunch at one. It's the same every day.|usually|used to|use to|was used|Costumbre de ahora → usually.
+m|We ___ to Lima once, in 2019.|went|used to go|use to go|are going|Una sola vez, con fecha → past simple.
+g|There ___ to be a cinema here. Now it's a bank.|used|There used to be = antes había.
+g|My father didn't ___ to like vegetables.|use|Después de didn't, sin d: use.
+k|When I was a child, I drank milk every day.|I used ___ milk every day.|DRINK|to drink|used to + verbo base.
+k|She doesn't smoke now, but she did before.|She used ___, but she doesn't now.|SMOKE|to smoke|used to + verbo base.
+f|He used to worked in a shop.|worked|work|used to + verbo base.
+o|Where did you use to live?|Where did + sujeto + use to + verbo.
+#A tag|💬|So do I, neither do I y preguntas cortas|isn't it? · So do I.
+= yo también | «I like it.» «So do I.» | so + auxiliar + I
+= yo tampoco | «I can't swim.» «Neither can I.» | 
+= ¿verdad? | It's cold, isn't it? | afirmativa + negativa
+= al revés | You aren't ill, are you? | negativa + afirmativa
+m|It's a beautiful day, ___?|isn't it|is it|doesn't it|it isn't|Frase afirmativa con is → isn't it?
+m|You don't eat meat, ___?|do you|don't you|are you|you do|Frase negativa con don't → do you?
+m|«I love this song.» «So ___ I.»|do|am|love|like|love es presente simple → So do I.
+m|«I can't drive.» «___.»|Neither can I|So can I|Neither do I|I can't neither|Yo tampoco, con can → Neither can I.
+g|«I'm tired.» «So ___ I.»|am|Se repite el verbo be: So am I.
+g|Your sister lives in Chile, ___ she?|doesn't|Afirmativa, presente, she → doesn't she?
+g|«I went to bed late.» «So ___ I.»|did|Pasado simple → So did I.
+g|You were at the party, ___ you?|weren't|Afirmativa con were → weren't you?
+f|«I don't like snakes.» «So do I.»|So do I|Neither do I/Nor do I/I don't either/Me neither|«Yo tampoco» → Neither do I.
+o|You can play the guitar, can't you?|Frase afirmativa + can't you?
+#A coz|🤔|Palabras que confunden (A2)|say / tell · look / watch · bring / take
+= say algo / tell a alguien | He said hello. · He told me. | 
+= mirar | look at a photo · watch TV | watch = algo que se mueve
+= traer / llevar | bring it here · take it there | 
+= aprender / enseñar | learn from · teach someone | 
+m|She ___ me that the shop was closed.|told|said|spoke|talked|tell + persona.
+m|We ___ a great film last night.|watched|looked|looked at it|watched at|Películas → watch.
+m|Could you ___ me a glass of water, please?|bring|take|carry to|go|Hacia donde estoy yo → bring.
+m|My uncle is going to ___ me to drive.|teach|learn|know|study|Enseñar a alguien → teach.
+m|«What did he ___?» «He said no.»|say|tell|speak|talk|Sin persona después → say.
+g|___ your umbrella with you when you go out. (llevar)|take|Llevar contigo a otro lugar → take.
+g|Please ___ at this photo. Do you know her?|look|look at = mirar una foto.
+f|He said me his name.|said|told|tell + persona.
+f|I know him last summer at the beach.|know|met|Conocer por primera vez → meet, pasado met.
+o|Can you tell me the time?|tell + persona + cosa.
+#T Learning to cook
+P1 My first dinner
+I had never {cooked;cook;cooking;to cook|had never + participio.} for other people until last Saturday. My parents were away, so I invited two friends {for;to the;at;by|invite somebody for dinner.} dinner. I wanted {to make;make;making;made|want + to.} chicken with rice. While the chicken was in the oven, my friend Eva {phoned;was phoning;phones;has phoned|Acción corta que interrumpe → past simple.}. We talked for {too;so many;very;enough|too long = demasiado tiempo.} long, and the chicken burned! Luckily, there was a pizza in the freezer. It was the {funniest;funnier;most funny;funny|Superlativo con the → funniest.} dinner of the year.
+P2 Cooking classes
+Hi Paula, I've {just|Acción recién terminada → just.} finished my second cooking class. The teacher, {who|Persona → who.} is from Italy, is very patient. Yesterday we learnt how {to|how to + verbo.} make fresh pasta. It isn't as difficult {as|as … as.} it looks! You {should/must/could/can|Recomendar → should / must.} come with me next week. If you {like/want/prefer|Condición con if → presente.}, I can ask the teacher.
+P3 Palabras derivadas
+My aunt is an excellent {BAKE>baker|Persona que hornea: bake → baker.}. Her cakes are always {TASTE>tasty|taste → tasty.}, and she gives lessons to {BEGIN>beginners|Personas que empiezan: beginners.}.
+P4 Completa cada frase
+g|I'd like to learn how to cook, and ___ would my brother.|so|Mi hermano también → so would he.
+f|This recipe is more easy than the other one.|more easy|easier|easy → easier.
+g|We haven't got ___ eggs to make a cake. We need four and we have two.|enough|Suficientes → enough.
+k|The soup was too salty to eat.|The soup was ___ that we couldn't eat it.|SO|so salty|so + adjetivo + that.
+k|They sell fresh bread here.|Fresh bread ___ here.|SOLD|is sold|Pasiva en presente.
+#T Neighbours and friends
+P1 The new neighbours
+A new family {has moved;moves;is moved;has move|Resultado en el presente, a family → has moved.} into the flat above mine. They {used to live;use to live;used living;were used live|Antes vivían → used to live.} on a farm, so everything here is new for them. Yesterday their son asked me {if;that;what;for|Pregunta indirecta de sí o no → if.} I wanted to play football. He is a bit {older;oldest;more old;old as|Comparar → older.} than me, but he's very friendly. His mother is {interested;interesting;interest;interests|La persona siente → interested.} in plants, and the balcony is already full {of;with of;by;for|full of = lleno de.} flowers.
+P2 A note under the door
+Dear neighbour, I'm sorry {about/for|sorry about / for.} the noise last night. We {were|Past continuous → were having.} having a small party because my daughter has finished school. I hope it {didn't|Pasado negativo → didn't.} wake you up. If you need {anything/something|Algo en una frase con if → anything.}, please knock {on/at|knock on / at the door.} our door. We are always happy {to|happy to + verbo.} help.
+P3 Palabras derivadas
+Our street is usually {PEACE>peaceful|peace → peaceful.}. People are kind, and there is a lot of {FRIEND>friendship|Nombre: amistad.} between the families. {LUCK>Luckily|Adverbio al inicio → Luckily.}, nobody wants to move away.
+P4 Completa cada frase
+g|He's lived next door ___ ten years.|for|Duración → for.
+f|My neighbour don't have a car.|don't|doesn't|My neighbour = he / she → doesn't.
+g|The woman ___ lives upstairs is a pilot.|who/that|Persona → who.
+k|I last saw Tom in March.|I ___ Tom since March.|SEEN|haven't seen/have not seen|since + present perfect.
+k|Shall we visit them tomorrow?|___ we visit them tomorrow?|WHY|Why don't|Why don't we…? = sugerencia.
+@C2
+#A tns|⏱️|Tiempos verbales con matiz C2|was to have · would go on to · had been meaning to
+= plan que no se cumplió | We were to have met at noon. | íbamos a vernos, pero no
+= futuro visto desde el pasado | She would go on to win twice. | más tarde ganaría
+= intención pendiente | I've been meaning to call you. | hace tiempo que quiero llamarte
+= no hacía ni… cuando | We hadn't gone a mile when it broke down. | pasado perfecto + when
+m|He was ___ the speech himself, but he fell ill.|to have given|having given|to be given|giving to|was to have + participio: plan que no se cumplió.
+m|She left school at fifteen and ___ go on to run three companies.|would|used|was|had|would = futuro visto desde el pasado.
+m|I ___ meaning to thank you for the flowers.|have been|am|was being|would be|have been meaning to = hace tiempo que quiero.
+m|By the time the guests leave, we ___ for twelve hours without a break.|will have been cooking|will be cooking|have been cooking|are going to cook|By the time + for: future perfect continuous.
+g|We had barely sat down ___ the alarm went off.|when|had barely … when = apenas… cuando.
+g|He was on the ___ of leaving when she arrived. (a punto)|point/verge/brink|on the point of + -ing = a punto de.
+g|It will not be long ___ they find out.|before/until|It won't be long before = no tardarán en.
+k|The plan was for the bridge to open in May, but it did not.|The bridge ___ opened in May.|WAS|was to have been/was supposed to have been/was meant to have been|was to have been + participio.
+k|They will discover the truth soon.|It ___ before they discover the truth.|LONG|will not be long/won't be long|It will not be long before.
+k|I have wanted to write to you for weeks.|I ___ to you for weeks.|MEANING|have been meaning to write|have been meaning to + verbo.
+f|This is the third time she is losing her keys this week.|is losing|has lost|This is the third time + present perfect.
+#A cnd|🔀|Hipótesis y condiciones C2|were it to · suppose · given half a chance
+= if … were to | If it were to rain, we'd move indoors. | más remoto
+= condición escondida | A wiser man would have waited. | el sujeto lleva la condición
+= sin if | Given half a chance, he'd talk all day. | si lo dejaran
+= if + will (voluntad) | If you will wait here, I'll call her. | si es tan amable
+m|___ half a chance, she would spend all day in the garden.|Given|Giving|Had given|To give|Given half a chance = si la dejaran.
+m|If the dam ___ burst, the whole valley would be under water.|were to|would|was|should have|if + were to: hipótesis remota.
+m|A more careful driver ___ have seen the sign.|would|will|must to|had|La condición está en el sujeto: si fuera más cuidadoso.
+m|If you ___ follow me, I'll show you to your table.|will|would have|are|shall to|will en la parte con if = cortesía.
+m|You can borrow the car, ___ you bring it back by six.|provided|unless|otherwise|lest|provided = siempre que.
+g|Say you ___ to lose your job tomorrow: what would you do?|were/was|Say you were to… = supón que…
+g|Take your key; ___, you'll have to sleep on the step.|otherwise|otherwise = de lo contrario.
+g|He must be innocent; ___ else would he have come back? (¿por qué…?)|why|Why else would he…? = ¿por qué si no…?
+k|If they discovered the error, we would lose everything.|Were ___ the error, we would lose everything.|DISCOVER|they to discover|Were + sujeto + to + verbo.
+k|He would have drowned if she had not been so quick.|But for ___ would have drowned.|QUICKNESS|her quickness, he|But for + nombre = de no ser por.
+k|You can only succeed if you practise every day.|You cannot ___ every day.|WITHOUT|succeed without practising|without + -ing expresa la condición.
+f|If I would have known, I would have baked a cake.|would have known|had known|La parte con if va en pasado perfecto.
+#A psv|🏭|Pasiva y causativa C2|get caught · needs doing · is thought to have
+= get + participio | He got caught cheating. | a menudo, mala suerte
+= need / want + -ing | The roof needs mending. | sentido pasivo
+= rumor sobre el pasado | She is thought to have fled. | se cree que huyó
+= have + persona + verbo | I'll have him call you. | haré que te llame
+m|The windows want ___ before the guests arrive.|cleaning|to clean|cleaned|be cleaned|want + -ing = necesitan una limpieza.
+m|He got ___ driving without a licence.|caught|catching|to catch|being caught|get caught + -ing.
+m|The thieves are believed ___ through the roof.|to have entered|having entered|that they entered|to be entered|be believed to have + participio: pasado.
+m|I'll have my assistant ___ you the details.|send|to send|sent|sending to|have + persona + verbo base.
+m|She resented ___ like a child.|being treated|to be treated|treating|having treated|resent + -ing en pasiva.
+g|The house is said to ___ been built by pirates.|have|be said to have been + participio.
+g|He had his licence ___ away for speeding. (take)|taken|have something + participio = le quitaron.
+g|We were ___ to believe that the trip was free. (lead)|led|be led to believe = nos hicieron creer.
+k|They made him repeat the whole exam.|He ___ the whole exam.|MADE|was made to repeat|En pasiva, make lleva to.
+k|Someone ought to repair this gate.|This gate is in ___.|NEED|need of repair/need of repairing/need of being repaired|be in need of + nombre.
+k|People think the letter was lost in the fire.|The letter is ___ lost in the fire.|THOUGHT|thought to have been|be thought to have been + participio.
+f|The patients were let to go home early.|let|allowed|let no se usa en pasiva: be allowed to.
+#A rdc|✂️|Participios y cláusulas absolutas|all things being equal · weather permitting
+= sujeto propio + -ing | The meal being over, they left. | terminada la cena
+= fórmulas | weather permitting · all things considered | si el tiempo lo permite
+= with + nombre + participio | with his arms folded | con los brazos cruzados
+= that said | That said, I like him. | dicho esto
+m|The match will go ahead on Sunday, weather ___.|permitting|permitted|permits|to permit|weather permitting = si el clima lo permite.
+m|He sat there with his eyes ___, humming.|closed|closing them|close|were closed|with + nombre + participio.
+m|___ it or not, she climbed the tower in heels.|Believe|Believing|To believe|Believed|Believe it or not = aunque no lo creas.
+m|All things being ___, the cheaper option is better.|equal|same|level|fair to|all things being equal = en igualdad de condiciones.
+m|The guests ___ gone, we opened the last bottle.|having|have|had been|being have|Sujeto propio + having + participio.
+g|Strictly ___, whales are not fish. (speak)|speaking|Strictly speaking = en rigor.
+g|He walked in, his shoes ___ with mud. (cover)|covered|Nombre + participio: cubiertos de barro.
+g|There ___ no further questions, the meeting was closed.|being|There being no… = al no haber…
+k|Because there was no bus, we had to walk.|There ___ had to walk.|BEING|being no bus, we|There being no + nombre, + frase.
+k|When everything is considered, it was a good year.|___, it was a good year.|THINGS|all things considered|All things considered.
+k|He stood at the door and his hat was in his hand.|He stood at the door, ___ hand.|WITH|with his hat in his|with + nombre + lugar.
+f|Judged by his accent, he must be Scottish.|Judged|Judging|Judging by = a juzgar por.
+#A det|🔲|Determinantes y cantidades C2|many a · what little · no mean · such as it is
+= many a + singular | Many a sailor has drowned here. | más de un marinero
+= what little / few | We shared what little food we had. | la poca que teníamos
+= the + adjetivo | the rich · the unknown | los ricos · lo desconocido
+= a + apellido | There's a Mr Ruiz to see you. | un tal
+m|Many ___ has been lost in these woods.|a traveller|travellers|traveller|the travellers|many a + nombre en singular.
+m|He gave her ___ little money he had left.|what|as|which|how|what little = lo poco que.
+m|There is ___ Mrs Vega on the phone; I don't know her.|a|the|one of|this the|a + apellido = una tal.
+m|Scarcely ___ seats were left when we arrived.|any|some|no|none|scarcely any = casi ninguno.
+m|She has read every ___ one of his letters.|single|only|alone|sole|every single one = todos sin excepción.
+g|A good ___ of his stories are invented. (bastantes)|many/few/number|a good many / a good few of = bastantes de.
+g|He is not much ___ a cook, but he tries.|of|not much of a = no muy buen…
+g|Winning the cup with ten players was ___ mean feat.|no|no mean feat = toda una hazaña.
+k|The few friends he had abandoned him.|He was abandoned by ___ he had.|WHAT|what few friends|what few + plural = los pocos que.
+k|A lot of students have made that mistake.|Many ___ that mistake.|HAS|a student has made|many a + singular + verbo en singular.
+k|There was almost no wind.|There was ___ at all.|HARDLY|hardly any wind|hardly any = casi nada de.
+f|The poors suffer most in winter.|The poors|The poor/Poor people|the + adjetivo para un grupo: sin s.
+#A pc3|🧩|Phrasal verbs C2 (2)|tide over · gloss over · hanker after
+= pasar de puntillas | They glossed over the risks. | restar importancia
+= sacar de apuros | £50 will tide me over. | me alcanza por ahora
+= anhelar | He hankers after the old days. | 
+= contenerse, tardar en caer | The rain held off. | 
+m|Could you lend me ten pounds to ___ me over until Friday?|tide|flood|wave|stream|tide somebody over = sacar del apuro.
+m|The brochure ___ over the fact that the beach is an hour away.|glosses|glows|glides|grows|gloss over = pasar por alto.
+m|After years in the city, she still ___ after the mountains.|hankers|hangs|hinders|hovers|hanker after = añorar.
+m|He ___ off a list of excuses without taking a breath.|reeled|rolled|ran|rang|reel off = soltar de corrido.
+m|Dark clouds were gathering, but the rain held ___ until evening.|off|in|down|over|hold off = tardar en caer.
+g|She was so tired that she nodded ___ in the middle of the play.|off|nod off = quedarse dormido.
+g|The company is trying to claw ___ its losses.|back|claw back = recuperar con esfuerzo.
+g|Don't be taken ___ by his charm: he wants your money.|in|be taken in = dejarse engañar.
+k|The police think he invented the whole story.|The police think he made ___.|UP|the whole story up/up the whole story|make up = inventar.
+k|He finally agreed to sell after weeks of pressure.|He finally caved ___ sell.|AGREED|in and agreed to|cave in = ceder.
+k|I have no wish to quarrel with my neighbours over a tree.|I don't want to ___ my neighbours over a tree.|FALL|fall out with|fall out with = pelearse con.
+f|She takes her grandmother after, stubborn and funny.|takes her grandmother after|takes after her grandmother|take after no se separa.
+#A syn|🔬|Matices entre casi sinónimos C2|sensuous / sensual · disinterested / uninterested
+= imparcial ≠ sin interés | disinterested · uninterested | 
+= económico ≠ de la economía | economical · economic | que ahorra / del dinero
+= continuo ≠ repetido | continuous · continual | sin pausa / una y otra vez
+= dar a entender ≠ deducir | imply · infer | quien habla / quien escucha
+m|We need a ___ judge, with nothing to gain from the result.|disinterested|uninterested|uninteresting|disinteresting|disinterested = imparcial.
+m|This small car is very ___: it uses hardly any fuel.|economical|economic|economy|economics|economical = que gasta poco.
+m|From your silence I ___ that you disagree.|infer|imply|suggest|insinuate|infer = deducir, lo hace quien escucha.
+m|The castle is a ___ building, famous all over the country.|historic|historical|history|historian|historic = de gran importancia en la historia.
+m|He paid me a lovely ___ on my cooking.|compliment|complement|supplement|comment of|compliment = cumplido; complement = complemento.
+m|The medicine had no harmful ___.|effects|affects|affections|effectives|effect = efecto (nombre).
+g|The ___ of the school gave a speech. Her name is Mrs Ortiz. (directora: princip…)|principal|principal = directora; principle = principio moral.
+g|He refused to lie as a matter of ___. (princip…)|principle|as a matter of principle = por principio.
+k|Are you suggesting that I am lying?|Are ___ I am lying?|IMPLYING|you implying that|imply = insinuar.
+k|He had no interest whatsoever in the lesson.|He was ___ the lesson.|UNINTERESTED|completely uninterested in/totally uninterested in/utterly uninterested in/entirely uninterested in/wholly uninterested in|uninterested in = sin interés.
+f|The judge was uninterested, so both sides trusted him.|uninterested|disinterested/impartial|Aquí se necesita «imparcial»: disinterested.
+f|The two colours compliment each other perfectly.|compliment|complement|complement = complementar, combinar bien.
+#A cc3|🤝|Parejas fijas y colocaciones C2 (2)|wear and tear · part and parcel · tacit agreement
+= parejas inseparables | part and parcel · wear and tear · few and far between | 
+= adverbio + adjetivo | woefully inadequate · hopelessly lost | 
+= adjetivo + nombre | a tacit agreement · a glaring error | 
+= verbo + nombre | broach a subject · muster the courage | 
+m|Long hours are part and ___ of a chef's life.|parcel|packet|piece|post|part and parcel of = parte inseparable de.
+m|The insurance does not cover normal wear and ___.|tear|care|repair|share|wear and tear = desgaste por el uso.
+m|There was a ___ agreement never to mention the money.|tacit|mute|dumb|hushed|a tacit agreement = acuerdo tácito.
+m|The hospital's resources were ___ inadequate.|woefully|sorrily|mournfully|tearfully|woefully inadequate = lamentablemente insuficiente.
+m|He finally ___ the courage to ask her.|mustered|mastered|mounted|muttered|muster the courage = armarse de valor.
+m|I didn't know how to ___ the subject of his debts.|broach|break|approach to|brooch|broach a subject = sacar un tema delicado.
+g|Opportunities like this are few and ___ between.|far|few and far between = muy escasos.
+g|She explained the ins and ___ of the contract.|outs|the ins and outs = todos los detalles.
+g|The report contained a ___ error: the date was wrong on every page. (gl…)|glaring|a glaring error = error garrafal.
+k|The two firms are always arguing with each other.|The two firms are ___ each other.|LOGGERHEADS|always at loggerheads with/constantly at loggerheads with/forever at loggerheads with|at loggerheads with = enfrentados con.
+k|They have had some difficulties but they are still together.|They have had their ___ but they are still together.|DOWNS|ups and downs|ups and downs = altibajos.
+f|He is, by far and large, an honest man.|by far and large|by and large|by and large = en general.
+#T Examen 3 · Time and habit
+P1 The clockmaker's street
+Until quite recently, the street was home to eleven clockmakers; today it has {dwindled;lessened;lowered;shortened|The number has dwindled to one = ha ido mermando.} to one. Mr Salas, who took over the shop from his father, is under no {illusions;dreams;mirages;fantasies|be under no illusions = no hacerse ilusiones.} about the future. A telephone, he points out, keeps {better;finer;truer;straighter|keep good/better time = marcar bien la hora.} time than anything he could build. And yet business is far from {dead;ended;late;finished off|far from dead = nada de muerto.}. People bring him watches that have been in the family for generations, not because they need them but because they cannot {bear;carry;hold;suffer from|cannot bear to = no soportar.} to throw them away. He {attributes;explains;blames;thanks|attribute something to = atribuir a.} this to a growing weariness with objects that are made to be replaced. Whatever the reason, he has his work cut {out;up;off;down|have one's work cut out = tener mucho trabajo por delante.}: there is a waiting list of six months. Nobody complains. It would be rather absurd, when all is said and {done;finished;over;made|when all is said and done = al fin y al cabo.}, to be impatient with a man who mends time.
+P2 In praise of the queue
+Few things say as {much|say much about.} about a town as the way it queues. Where I grew up, nobody stood in line; one simply asked who was last, and {from|from then on = desde entonces.} then on that person was one's point of reference. It looked like chaos, but it was {anything|anything but = todo menos.} but. Everyone knew exactly {whose|whose turn = el turno de quién.} turn it was, and woe betide {anyone/anybody|woe betide anyone who = pobre de quien.} who pretended otherwise. In the city I live in now, by contrast, we stand one {behind/after|one behind the other.} the other in silence, and the system works perfectly {until|until somebody leaves a gap.} somebody leaves a gap. Is it a gap, or is it the end of the line? We would {sooner/rather|would sooner + verbo base = preferir.} miss our train than ask.
+P3 Creatures of routine
+We like to think of ourselves as {SPONTANEITY>spontaneous|Adjetivo: espontáneos.}, yet most of what we do each day is done without thought. Habits are {ECONOMY>economical|economical = que ahorran esfuerzo.}: they free the mind for other things. The {DRAW>drawback|drawback = inconveniente.} is that they are notoriously hard to break. Simple {RESOLVE>resolution|Nombre: determinación.} is rarely enough, as anyone who has tried to give up sugar will confirm. What works, it seems, is {SUBSTITUTE>substitution|Nombre: sustitución.}: an old habit must be replaced, not merely removed. It helps, too, to make the unwanted act {CONVENIENT>inconvenient|in- + adjetivo = incómodo.}. Put the biscuits on a high shelf, and your {CONSUME>consumption|consume → consumption.} will fall. It sounds {LAUGH>laughably|Adverbio ante adjetivo: ridículamente.} simple, but a chair is often stronger than willpower.
+P4
+k|I only understood the joke when I got home.|It was not ___ home that I understood the joke.|UNTIL|until I got/until I arrived|It was not until … that.
+k|He talks as if he owned the place.|Anyone ___ owned the place.|THINK|would think he/would think that he|Anyone would think = cualquiera diría.
+k|You should not trust a word she says.|Nothing ___ be trusted.|THAT|that she says should/that she says can|Nothing that she says + modal en pasiva.
+k|I find it hard to get up early.|I have ___ up early.|DIFFICULTY|difficulty getting/great difficulty getting/difficulty in getting|have difficulty (in) + -ing.
+k|The noise did not bother him in the slightest.|He was not ___ by the noise.|LEAST|in the least bothered/the least bit bothered|not in the least = en absoluto.
+k|We must accept that the shop will close.|We must resign ___ of the shop.|CLOSURE|ourselves to the closure|resign oneself to + nombre.
+#T Examen 4 · Food and memory
+P1 The secret ingredient
+My grandmother's soup was the {envy;jealousy;desire;wish|the envy of = la envidia de.} of the whole street, and she took great {pains;aches;pain;hurts|take pains to = esmerarse en.} to keep it that way. Neighbours who asked for the recipe were given one, but with a {crucial;critic;cruel;cautious|crucial step = paso clave.} step missing. When {confronted;faced up;fronted;opposed|be confronted with = ser enfrentado con.} with the results of her deception, she would look the {picture;image;photo;portrait|the picture of innocence = la viva imagen de la inocencia.} of innocence and suggest that perhaps their water was to {blame;fault;guilt;accuse|be to blame = tener la culpa.}. She let me in on the secret when I turned eighteen, having first {sworn;promised;vowed;cursed|swear somebody to secrecy = hacer jurar que guarde el secreto.} me to silence. I have kept my word. I will only say that it costs next to {nothing;zero;none;anything|next to nothing = casi nada.}, and that it is not, as one neighbour suspected, love.
+P2 Eating alone
+To eat alone in a restaurant is, for some reason, considered a little sad. Waiters remove the second glass with {such|such tact = tanto tacto.} tact that one feels obliged to explain oneself. Yet I can think of {few|few greater pleasures = pocos placeres mayores.} greater pleasures. With {nobody/none|with nobody to talk to.} to talk to, you actually taste the food. You may read, or eavesdrop, {or|or better still = o mejor aún.} better still, do nothing at {all|nothing at all.}. It is true that the first time takes courage. {once|Once you are seated = una vez sentado.} you are seated, however, you will find that the other diners, far {from|far from + -ing = lejos de.} pitying you, are glancing over in envy, {if|if only because = aunque solo sea porque.} only because you got the last piece of pie.
+P3 The salt roads
+Salt is so cheap today that we find it {CREDIBLE>incredible|in- + credible.} that wars were once fought over it. Before {REFRIGERATE>refrigeration|Nombre: refrigeración.}, it was the only reliable means of {PRESERVE>preserving|means of + -ing.} food, and whoever controlled the supply enjoyed {ENVY>enviable|Adjetivo: envidiable.} power. Towns grew {PROSPER>prosperous|Adjetivo: prósperos.} along the routes by which it travelled, and some still bear its name. Transporting it was a {HAZARD>hazardous|Adjetivo: peligroso.} business, for the roads were full of thieves, and a sudden {DOWN>downpour|downpour = aguacero.} could ruin an entire load. It is {HUMBLE>humbling|humbling = que da una lección de humildad.} to think that what we now shake over our chips was once counted like gold.
+P4
+k|I had no idea that the shop was closed on Mondays.|I was ___ the shop was closed on Mondays.|UNAWARE|completely unaware that/totally unaware that/quite unaware that/unaware that|be unaware that.
+k|Her cooking is much better than mine.|My cooking ___ hers.|PATCH|is not a patch on/isn't a patch on|not be a patch on = no llegar ni a los talones.
+k|You should have asked me before you used the oven.|You had ___ the oven without asking me.|BUSINESS|no business using/no business to use|have no business + -ing = no tener derecho a.
+k|It is pointless to complain about the bill.|There is ___ about the bill.|POINT|no point in complaining/no point complaining/little point in complaining|there is no point (in) + -ing.
+k|The restaurant suddenly became popular.|The restaurant became ___ sudden.|ALL|popular all of a|all of a sudden = de repente.
+k|He only ate the cake because he was being polite.|He ate the cake ___ politeness.|OUT|purely out of/only out of/simply out of/merely out of/out of|out of politeness = por cortesía.
+#T Examen 5 · Journeys on foot
+P1 Lost on purpose
+Ask a seasoned walker for advice and you will, as {often;frequent;many;usual|as often as not = la mitad de las veces.} as not, be told to leave the map at home. This flies in the {face;eye;nose;chin|fly in the face of = ir en contra de.} of common sense, and I would not recommend it on a mountain. In a strange city, however, there is a great deal to be {said;told;spoken;talked|there is a lot to be said for = tiene muchas ventajas.} for losing one's way. Guidebooks steer us towards the same ten sights; those who {stray;err;escape;slip|stray from = apartarse de.} from the route stumble {upon;into at;over by;against|stumble upon = toparse con.} the workshops, courtyards and quarrels that {make;do;cause;build|make up = componer.} up the real life of a place. You may waste an hour, it is true. But time that is pleasantly wasted is, to my {mind;head;brain;thought|to my mind = a mi parecer.}, seldom lost, and no one ever came home and {boasted;praised;flattered;admired|boast of = presumir de.} of having followed the signs.
+P2 The last ferry
+We missed the last ferry by {less|by less than a minute.} than a minute, and stood watching its lights shrink. There was nothing {for|there was nothing for it but to = no quedaba más que.} it but to wait until morning. The man in the ticket office, {to|to his credit = dicho sea en su honor.} his credit, did not laugh. He unlocked the waiting room, brought us two blankets {and|and went home.} went home. {what|What with … and.} with the cold and the seagulls, we hardly slept. And yet, were I asked to name the best night of the trip, it is that one I {would/should|Were I asked…, I would choose.} choose. We talked as we had not talked {in|in years = desde hacía años (negación).} years. When the first boat came in, neither of {us|neither of us.} was in any hurry to get on.
+P3 Stone by stone
+The path across the moor is marked only by piles of stones, some of them of {CERTAIN>uncertain|of uncertain age = de edad incierta.} age. Each passing walker adds one, a custom whose {ORIGINATE>origins/origin|Nombre: orígenes.} nobody can explain. In good weather they seem purely {DECORATE>decorative|Adjetivo: decorativo.}. In fog, when {VISIBLE>visibility|Nombre: visibilidad.} falls to a few metres, they become {DISPENSE>indispensable|in- + -able = imprescindible.}. Last year a local group proposed replacing them with metal posts, arguing that these would be easier to {MAINTENANCE>maintain|Verbo: mantener.}. The reaction was one of {UNANIMITY>unanimous|unanimous = unánime.} hostility. People who had never agreed on anything wrote {PASSION>passionately|Adverbio: apasionadamente.} in defence of the stones, and the posts are still in a warehouse.
+P4
+k|It was foolish of you to walk alone at night.|You ___ than to walk alone at night.|KNOWN|should have known better/ought to have known better|should have known better than to = debiste saberlo.
+k|We set off late, so we had to walk in the dark.|If we ___ late, we wouldn't have had to walk in the dark.|SET|had not set off so/hadn't set off so/had not set off/hadn't set off|Tercer condicional.
+k|He is so stubborn that he never asks for directions.|He is ___ for directions.|FAR|far too stubborn to ask/far too stubborn ever to ask|too + adjetivo + to.
+k|The view made us forget how tired we were.|The view took ___ tiredness.|MINDS|our minds off our|take one's mind off = hacer olvidar.
+k|No other path is as beautiful as this one.|This is by ___ path of all.|FAR|far the most beautiful|by far + superlativo.
+k|We were about to give up when we saw a light.|We were on ___ up when we saw a light.|GIVING|the point of giving/the verge of giving/the brink of giving|on the point of + -ing.
+#T Examen 6 · Truth and invention
+P1 The honest liar
+A novelist is somebody who tells lies for a {living;life;salary of;profit|for a living = para ganarse la vida.} and is praised for it. The arrangement is an odd one, but it {hinges;leans;holds;swings|hinge on = depender de.} on a simple understanding: the reader knows. Nobody {sues;judges;accuses;charges|sue somebody for damages = demandar por daños.} a writer for damages because the murderer did not exist. Trouble {arises;raises;rises up;arouses|arise = surgir.} only when the line is {blurred;stained;melted;dusted|blur the line = difuminar el límite.}, as when a supposed memoir turns out to have been made up from beginning to {end;finish line;close;final|from beginning to end = de principio a fin.}. Readers then feel cheated, even if the book itself has not changed by so much as a {comma;dot of;spot;letter of|by so much as a comma = ni una coma.}. What has been broken is not a fact but a promise, and promises, unlike plots, cannot be {revised;recited;rehearsed;reminded|revise = corregir un texto.}.
+P2 False memories
+I have a clear memory of falling into a river at the age of three. {there|There is only one problem.} is only one problem: it never happened, at {least|at least = al menos.} not to me. It was my brother who fell in, and I {who/that|it was I who.} stood on the bank. Having heard the story time and {again|time and again = una y otra vez.}, I must have moved myself into the water. Psychologists tell me this is {nothing|nothing out of the ordinary = nada raro.} out of the ordinary. Memory, they say, is less a photograph {than|less … than.} a play, staged afresh each time, with the actors changing parts. I accept this. And yet, close my eyes {as|close my eyes as I may = por más que los cierre.} I may, I still feel {how|how cold the water was.} cold the water was.
+P3 The forger's talent
+For ten years, museums bought his paintings in the {BELIEVE>belief|in the belief that = creyendo que.} that they were three centuries old. His {DECEIVE>deception|Nombre: engaño.} was discovered only by chance, when a student noticed an {ACCURATE>inaccuracy|in- + -cy = inexactitud.} in the lace of a collar. Experts who had declared the works to be of {QUESTION>unquestionable|un- + -able = indiscutible.} quality fell silent. The forger himself was {REPENT>unrepentant|un- + -ant = sin remordimiento.}. He had, he said, given {COUNT>countless|-less = innumerables.} people pleasure, and no one had been harmed but the {SELF>self-important|self-important = engreído.}. The argument is less {OUTRAGE>outrageous|Adjetivo: escandaloso.} than it sounds. After all, the paintings are exactly as beautiful today as they were before we knew who made them.
+P4
+k|I'm certain that he made up the story.|He ___ up the story.|MUST|must have made|must have + participio = seguro que.
+k|Nobody could tell which painting was the original.|It was ___ which painting was the original.|IMPOSSIBLE|impossible for anybody to tell/impossible for anyone to tell/impossible to tell|impossible (for somebody) to tell.
+k|He said that he had not copied the painting.|He ___ the painting.|DENIED|denied having copied/denied copying/denied that he had copied|deny + -ing.
+k|She believed everything he said, even though it was absurd.|However absurd it ___ everything he said.|WAS|was, she believed|However + adjetivo + sujeto + verbo.
+k|The truth will certainly be discovered.|The truth is ___ light.|COME|bound to come to/certain to come to/sure to come to|come to light = salir a la luz.
+k|The book is not at all like the film.|The book bears ___ the film.|SIMILARITY|no similarity whatsoever to/no similarity at all to/no similarity to|bear no similarity to.

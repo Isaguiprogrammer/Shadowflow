@@ -8,7 +8,7 @@
 Mismas reglas y formato que listen_build.py, pero sin número fijo de audios por nivel. Los ids empiezan por «lx-»:
 así su avance no choca con el de la ruta ni cuenta para aprobar el nivel. El contexto y las palabras clave van en contexto.txt.
 """
-import sys,json
+import sys,json,os
 import listen_build as LB
 class Src:   # listen_build lee de B/'listening'; aquí, de listening_extra
     def __init__(s,b):s.b=b
@@ -36,7 +36,7 @@ def audio(D,ids,oye):
                     import onnxruntime as rt
                     from kokoro_onnx import Kokoro
                     o=rt.SessionOptions();o.intra_op_num_threads=2;o.inter_op_num_threads=1
-                    m=Kokoro.from_session(rt.InferenceSession(LA.KK+'/kokoro-v1.0.int8.onnx',o,providers=['CPUExecutionProvider']),LA.KK+'/voices-v1.0.bin')
+                    m=Kokoro.from_session(rt.InferenceSession((LA.KK+'/k.onnx' if os.path.exists(LA.KK+'/k.onnx') else LA.KK+'/kokoro-v1.0.int8.onnx'),o,providers=['CPUExecutionProvider']),LA.KK+'/voices-v1.0.bin')
                 LA.make(m,lv,t)
 if __name__=='__main__':
     A=sys.argv[1:];D={lv:parse(lv) for lv in LB.RULE};C=context()

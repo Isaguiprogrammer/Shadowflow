@@ -108,3 +108,278 @@ Q detail 5 | What does Nina want Ben to do?
 o Send her a book | Ya tiene un libro.
 c Come to Wales | Le pide ir a la estación, no a Gales.
 > Can you meet us at the station?
+
+## library-notice | Welcome to Hill Street Library | Community
+Hill Street Library is open again! Our old building is clean now, and the walls are green. Come in and say hello.
+
+We open from Tuesday to Saturday, from ten o'clock to six o'clock. We close on Sunday and Monday. You don't pay to use the library. It is free for everybody.
+
+You can take six books home for three weeks. Do you like music? We have guitars too! You can take one guitar home for one week.
+
+Every Saturday at eleven, Mr Bello reads stories to small children. They sit on the big blue carpet near the window. Parents can drink coffee downstairs.
+
+Please don't eat in the library. And please don't bring your dog, but there is a place for him next to the front door.
+? What can people do at the library? Say two things. (Puedes responder en español.) | They can take books home and listen to stories on Saturday. | book/books/read/reading/libro/libros/leer ; guitar/guitars/music/story/stories/coffee/children/guitarra/guitarras/música/cuento/cuentos/historias/café/niños
+Q detail 2 | When can you visit the library?
+c On Monday at eleven | Los lunes cierra.
+c On Friday at eight in the evening | Cierra a las seis.
++ On Wednesday at noon | Abre de martes a sábado, de diez a seis.
+> We open from Tuesday to Saturday, from ten o'clock to six o'clock.
+Q vocabulary 2 | "It is free for everybody." This means that...
++ you pay nothing | «Free» aquí es «gratis».
+c children pay less | Nadie paga, ni niños ni adultos.
+r nobody is busy | «Free» también es «libre», pero aquí habla de pagar.
+> You don't pay to use the library.
+Q detail 3 | How long can you keep a guitar?
+r Three weeks | Tres semanas es para los libros.
+r Six weeks | Seis es el número de libros.
++ One week | La guitarra se presta una semana.
+> You can take one guitar home for one week.
+Q detail 4 | Who is Mr Bello?
+o He makes the coffee | No se dice quién hace el café.
+o He teaches the guitar | No se habla de clases.
++ He reads to children | Lee cuentos los sábados.
+> Every Saturday at eleven, Mr Bello reads stories to small children.
+Q inference 5 | Where can your dog wait?
++ Outside the library | Hay un lugar al lado de la puerta.
+c On the blue carpet | Ahí se sientan los niños, y el perro no entra.
+r With the parents downstairs | Abajo los padres toman café.
+> there is a place for him next to the front door
+
+## baby-brother-email | Meet My Baby Brother | Family
+Hi Yuki,
+
+I have big news! I have a brother now. His name is Tomás, and he is five days old. He is very small, and he has a lot of black hair. My dad has no hair, so we laugh about it.
+
+Tomás sleeps all day, but he doesn't sleep at night. He cries at two o'clock, at four o'clock and at six o'clock. My parents are very tired. Dad puts salt in his coffee!
+
+I help every day. I wash the small clothes, and I sing to Tomás. He likes my songs. My sister Julia can't sing, but she makes him funny hats.
+
+Do you want to meet him? Come to our house on Sunday. Please be quiet when you arrive, because he sleeps in the afternoon.
+
+Love,
+
+Carla
+? How does Carla help at home? (Puedes responder en español.) | She washes the baby's clothes and sings to him. | wash/washes/washing/clothes/lava/lavar/ropa ; sing/sings/singing/song/songs/canta/cantar/cantando/canción/canciones
+Q detail 2 | Why do they laugh about the baby's hair?
+o His hair is red | El pelo es negro.
++ His dad has no hair | El bebé tiene mucho pelo y el papá, nada.
+r His hats are funny | Los gorros son otra cosa, más abajo.
+> My dad has no hair, so we laugh about it.
+Q detail 3 | When does Tomás cry?
+c All day | De día duerme.
++ At night | Llora a las dos, a las cuatro y a las seis.
+o Before lunch | No se habla del almuerzo.
+> Tomás sleeps all day, but he doesn't sleep at night.
+Q inference 3 | Why does Dad put salt in his coffee?
+e He never likes sugar | No dice eso: es un error por cansancio.
+o He is a bad cook | No se habla de cocinar.
++ He is very tired | Tiene sueño y se confunde con el azúcar.
+> My parents are very tired.
+Q detail 4 | What does Julia do?
++ She makes hats | Le hace gorros divertidos.
+c She sings songs | Julia no sabe cantar; canta Carla.
+r She washes clothes | Eso lo hace Carla.
+> My sister Julia can't sing, but she makes him funny hats.
+Q inference 5 | What does Carla want Yuki to do?
+c Phone before the afternoon | No pide una llamada, solo que no haga ruido.
++ Visit the family on Sunday | La invita a conocer al bebé.
+r Sing to the baby at night | Quien canta es Carla.
+> Come to our house on Sunday.
+
+## emperor-penguins | The Coldest Dad in the World | Nature
+Emperor penguins live in Antarctica. They are black and white, with some yellow near the neck. They are very big penguins. An adult is more than one metre tall.
+
+Penguins are birds, but they can't fly. They walk slowly on the ice. In the water they are very fast, and they eat fish.
+
+In winter the mother has one egg. Then she goes back to the sea, because she is hungry. The father stays with the egg. He puts it on his feet, under his warm body. The ice is too cold for the egg.
+
+He stands there for about two months, and he doesn't eat. It is dark, and the wind is strong. The fathers stand together in a big group. This helps them to stay warm.
+
+After the long winter, the mother comes back with food for the baby.
+? What does the father do in winter? (Puedes responder en español.) | He stays with the egg and keeps it warm on his feet. | egg/baby/huevo/bebé/cría ; feet/warm/stay/stays/stand/stands/body/doesn't eat/two months/group/pies/patas/calor/caliente/calienta/queda/cuida/no come/dos meses/grupo
+Q detail 1 | How tall is an adult emperor penguin?
+c Under a metre | El texto dice «more than».
++ Over a metre | Mide más de un metro.
+e Over two metres | Eso es demasiado: no lo dice.
+> An adult is more than one metre tall.
+Q inference 2 | Where do penguins move fast?
+c In the sky | No pueden volar.
++ In the sea | En el agua son muy rápidos.
+c On the ice | Sobre el hielo caminan despacio.
+> In the water they are very fast, and they eat fish.
+Q detail 3 | Why does the mother go away?
+o She is cold | No se dice que tenga frío.
++ She needs food | Tiene hambre y va al mar.
+r She has a second egg | Solo tiene un huevo.
+> Then she goes back to the sea, because she is hungry.
+Q reference 3 | "He puts it on his feet." What is "it"?
++ The egg | El huevo va sobre sus patas.
+r The fish | El pez es comida, no lo guarda ahí.
+r The ice | El hielo está debajo y es muy frío.
+> The father stays with the egg.
+Q inference 4 | Why do the fathers stand in a group?
++ It is very cold there | Juntos conservan el calor.
+o They want to play | No se habla de jugar.
+c They eat together | No comen en dos meses.
+> This helps them to stay warm.
+
+## garage-band | Four Friends and a Drum | Music
+Hello! Welcome to my blog. My name is Dylan, and I play in a band. There are four people in the band: Ana, Kofi, Sam and me. Our name is The Cold Pizzas.
+
+We play in Kofi's garage every Friday evening. Ana sings, and Sam plays the piano. Kofi has a big red drum. It is very loud! I play the guitar, but I only know five songs.
+
+The neighbours don't like our music. Mrs Wood lives next door, and she closes all her windows on Friday. But her dog loves us. He sits in front of the garage and sings with Ana!
+
+Next month we have our first concert. It is at our school. We are happy, but Sam is a little afraid. Do you want to come? You don't need a ticket. Mrs Wood says she is busy that day.
+? What do you know about The Cold Pizzas? Say two things. (Puedes responder en español.) | It is a band with four friends, and they play in a garage on Fridays. | band/four/friend/friends/music/song/songs/banda/grupo/cuatro/amigos/música/canciones ; garage/friday/fridays/school/concert/ana/kofi/sam/dylan/drum/guitar/piano/loud/garaje/cochera/viernes/colegio/escuela/concierto/tambor/batería/guitarra
+Q detail 2 | Who plays the guitar?
+r Sam | Sam toca el piano.
+r Kofi | Kofi toca el tambor.
++ Dylan | Lo dice él mismo: «I play the guitar».
+> I play the guitar, but I only know five songs.
+Q vocabulary 2 | "It is very loud!" A loud drum makes...
+r a red light | Rojo es el color del tambor.
++ a big noise | «Loud» es «fuerte», «ruidoso».
+c a soft sound | Es lo contrario.
+> Kofi has a big red drum.
+Q inference 3 | Why does Mrs Wood close her windows?
++ She doesn't like the music | No quiere oír a la banda.
+r She is afraid of the dog | El perro es suyo.
+o She is always cold | No se habla del frío.
+> The neighbours don't like our music.
+Q detail 4 | Where is the concert?
+r In a garage | En el garaje solo practican.
+o In a park | No se menciona un parque.
++ At a school | Es en el colegio de ellos.
+> It is at our school.
+Q inference 4 | Is Mrs Wood really busy that day?
+c No, she wants to sing with Ana | Quien «canta» es su perro.
+o Yes, she has a concert too | No se dice.
++ Maybe not, she doesn't want to go | No le gusta su música: parece una excusa.
+> Mrs Wood says she is busy that day.
+
+## red-boots | My Red Rain Boots: A Review | Shopping
+I have new rain boots from a shop called Puddle. They are red, and they cost thirty pounds.
+
+First, the good things. My feet are always dry. I walk to work in the rain, and I don't need the bus. The boots are very light too. The colour is beautiful. People on the street look at them and smile.
+
+Now, the bad things. They are not good for long walks. After one hour, my feet hurt. And they make a funny noise. Squeak, squeak, squeak! My cat hears the noise and runs under the bed.
+
+Are they good boots? Yes, for the city. For the mountains, no. I give them four stars. My cat gives them one star.
+
+Lena, Glasgow
+? Does Lena like her boots? Why? (Puedes responder en español.) | Yes, because her feet are dry and the colour is beautiful, but they hurt on long walks. | yes/like/likes/good/four stars/sí/gustan/buenas/cuatro estrellas ; dry/rain/light/colour/color/beautiful/red/city/secos/lluvia/ligeras/bonito/bonitas/rojas/ciudad/hermoso
+Q detail 1 | How much are the boots?
+r £13 | «Thirteen» es 13, pero dice «thirty».
+r £4 | Cuatro es el número de estrellas.
++ £30 | Cuestan treinta libras.
+> They are red, and they cost thirty pounds.
+Q inference 2 | How does Lena go to work when it rains?
++ On foot | Camina con sus botas.
+o By bike | No se habla de bicicletas.
+c By bus | Dice que no necesita el bus.
+> I walk to work in the rain, and I don't need the bus.
+Q detail 3 | What happens after one hour?
+o The boots change colour | No se dice.
+c Her feet are wet | Sus pies siempre están secos.
++ She has a pain in her feet | «My feet hurt»: le duelen los pies.
+> After one hour, my feet hurt.
+Q inference 3 | Why does the cat run away?
+r It doesn't like the colour | El color les gusta a las personas.
+o It doesn't like the rain | La gata está en casa; no se habla de lluvia.
++ It doesn't like the sound | El ruido de las botas la asusta.
+> My cat hears the noise and runs under the bed.
+Q detail 4 | Where are the boots good?
++ In the city | Para la ciudad, sí.
+e In all places | Solo las recomienda para la ciudad.
+c In the mountains | Para la montaña dice que no.
+> Yes, for the city.
+
+## window-cleaner | Five Questions for a Window Cleaner | Work
+Ivan Petrov is a window cleaner. He works on tall buildings in Toronto.
+
+Is your job difficult?
+
+Yes, in winter. My hands get very cold, and the wind is strong. I don't work when there is snow.
+
+Are you afraid up there?
+
+No, I'm not. I have two strong ropes and a yellow hat. But I am afraid of spiders, and there are many spiders on the windows!
+
+What do you see?
+
+I see people in their offices. Some people say hello. One man always plays cards on his computer. He thinks nobody can see him!
+
+What do you like about your job?
+
+I like the mornings. The city is quiet, and the sun is on the lake.
+
+And are your windows at home clean?
+
+No! My wife is always angry about that.
+? Does Ivan like his job? Why? (Puedes responder en español.) | Yes, because he likes the quiet mornings and the sun on the lake. | yes/like/likes/happy/enjoys/sí/gusta/encanta/feliz ; morning/mornings/quiet/sun/lake/city/mañana/mañanas/tranquila/tranquilo/silencio/sol/lago/ciudad
+Q detail 3 | When does Ivan stay at home?
++ When it snows | No trabaja si hay nieve.
+o When it rains | No habla de la lluvia.
+e When it is cold | En invierno trabaja, aunque pasa frío.
+> I don't work when there is snow.
+Q detail 5 | What is Ivan afraid of?
+r Strong ropes | Las cuerdas lo protegen.
++ Spiders | Les tiene miedo a las arañas.
+c High places | Dice que allí arriba no tiene miedo.
+> But I am afraid of spiders
+Q inference 7 | What does the man in the office do?
+r He says hello to Ivan | Eso lo hacen otras personas.
+o He cleans his computer | No se dice.
++ He plays a game at work | Juega cartas y cree que nadie lo ve.
+> One man always plays cards on his computer.
+Q reference 7 | "He thinks nobody can see him!" Who is "he"?
+r Ivan | Ivan es quien mira.
++ The man with the cards | Es el que juega en la oficina.
+r The wife | Es «he», un hombre; y ella aparece después.
+> One man always plays cards on his computer.
+Q inference 11 | Why is Ivan's wife angry?
+o He comes home very late | No se habla de la hora.
++ Their own windows are dirty | Limpia los vidrios de otros, no los suyos.
+o His job is dangerous | Ella no dice nada del peligro.
+> My wife is always angry about that.
+
+## wrong-floor | The Key Doesn't Work | Home
+It is late, and Marco is tired. He goes up the stairs to his flat. He has a big bag of food in his arms.
+
+He puts his key in the door, but it doesn't open. He tries again. He pushes the door. Nothing! "My key is broken," he thinks.
+
+Then he hears music. There is somebody in his flat! Marco is afraid. "Who is there?" he shouts.
+
+The door opens. A little old woman looks at him. She has a cup of tea in her hand. "Good evening," she says. "You live on the fourth floor. This is the third floor."
+
+Marco's face is red. "I'm so sorry!" he says. The woman looks at his bag and smiles. "Is that bread? I have hot soup. Come in!"
+
+Now Marco has dinner with Mrs Lopes every Tuesday.
+? What is Marco's mistake? (Puedes responder en español.) | He is on the wrong floor, so it isn't his door. | floor/third/fourth/door/flat/house/apartment/piso/tercer/tercero/cuarto/puerta/departamento/apartamento/casa ; wrong/isn't/not/another/other/mrs lopes/woman/different/equivocado/equivocada/equivoca/otro/otra/no es/señora/vecina
+Q detail 1 | What does Marco have in his arms?
+o Some old books | No se habla de libros.
++ Food | Lleva una bolsa grande de comida.
+r A cup of tea | El té lo tiene la señora.
+> He has a big bag of food in his arms.
+Q inference 4 | Why doesn't the key work?
++ It is not his door | Está en otro piso.
+o It is a car key | No se dice.
+c It is broken | Eso cree Marco, pero no es verdad.
+> This is the third floor.
+Q inference 3 | Why is Marco afraid?
+r He sees an old woman on the stairs | Ella está detrás de la puerta.
++ He thinks a stranger is in his home | Oye música y cree que alguien entró.
+o He doesn't like loud music | No se habla de sus gustos.
+> There is somebody in his flat!
+Q vocabulary 5 | "Marco's face is red." How does he feel?
++ Embarrassed | Le da vergüenza su error.
+o Angry | Pide perdón: no está enojado.
+o Ill | No se habla de estar enfermo.
+> "I'm so sorry!" he says.
+Q inference 6 | What do we know about Marco and Mrs Lopes now?
++ They are friends | Cenan juntos cada martes.
+c They are angry | Ella sonríe y lo invita.
+o They are family | Solo son vecinos.
+> Now Marco has dinner with Mrs Lopes every Tuesday.

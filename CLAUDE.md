@@ -1,5 +1,5 @@
 # ShadowFlow: cómo trabajar aquí
-App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin framework. El dueño escribe en español, no programa y usa sobre todo el celular. Respóndele en español, corto y sin tecnicismos.
+App para aprender inglés (**solo inglés** desde Omega 13; los demás idiomas están en la rama `copia-todos-los-idiomas`), en JavaScript sin framework. Se llama Replay Me. El dueño escribe en español, no programa y usa sobre todo el celular. Respóndele en español, corto y sin tecnicismos.
 
 ## Regla principal: ir solo a lo que pide
 1. El código está en `src/`, una carpeta por pantalla. **`index.html` lo genera `tools/armar.py`: no se edita ni se lee.**
@@ -24,6 +24,9 @@ App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin frame
 | Perfil, nivel, estadísticas, plan; Mi Ruta y registro (`src/seguimiento/ruta.js`) | `src/perfil`, `src/seguimiento` |
 | Ajustes | `src/ajustes` |
 | Menús, «Volver», cuenta, IA, colores | `src/base` |
+
+| Palabras con imagen (`imagenes.js`), dibujos `wiH(palabra)` | `src/vocabulario` |
+| Metas por nivel, borradores que se guardan solos (`metas.js`) | `src/practica` |
 
 ## Celular y PC
 - «En el CEL se ve mal» → solo `src/<pantalla>/cel.css` (hasta 800 px). «En la PC» → solo `src/<pantalla>/pc.css` (desde 801 px). Lo de una no afecta a la otra. En video, `listas-cel.css` son las listas.
@@ -56,6 +59,9 @@ App para aprender inglés (también pt, fr, de, zh, ja), en JavaScript sin frame
 - Shadowing (`src/speaking/shadow.js`): 24 podcasts por nivel en `tools/content_src/shadowing.txt` (añadir siempre al final: el progreso va por posición) → `shadowing_build.py` (Kokoro; si se corta, sigue donde iba; mide el tiempo de cada palabra y avisa si el audio no dice el texto). Seis pasos; repasos cortos a los 3, 7 y 30 días; sesión del día (`shSes`) y meta de 4 días por semana. Datos en `S.sh`.
 - Mi Ruta (`src/seguimiento/ruta.js`, en Perfil): pisos por habilidad, lo siguiente, «antes no podía, ahora sí» (`rtHit(habilidad, clave, texto, %)`), registro y pruebas cortas `dxv`/`dxs`. Datos en `S.rt`; clases CSS `mru`. El Test de nivel empieza un piso por debajo. Prueba de Shadowing y Mi Ruta: `node tools/pruebas/ruta.js`.
 - `node tools/pruebas/audios-dicen.js [listening|reading|historias]` escucha todos los audios grabados y avisa si alguno no dice su texto (tarda; no va en `completas.sh`).
+- Contenido añadido en Omega 13: fuentes en `tools/content_src/mas/` y `mas2/` (los `*_build.py` ya las unen; añadir siempre al final, el progreso va por posición o id). **Después de añadir o quitar contenido: `python3 tools/metas.py`** (cuenta por apartado y nivel; `--tabla` solo la enseña).
+- Palabras con imagen: `mas2/imagenes.txt` (sets) y `imagenes_mapa.json` (cualquier palabra → dibujo) → `imagenes_build.py <EN de mulberry-symbols> <carpeta con sharp>`. Licencia CC BY-SA citada en `terminos.html`. Prueba: `node tools/pruebas/imagenes.js`.
+- Notas siempre sobre 20 (`n20(pct)`), nunca en porcentaje. Sin emojis nuevos a la vista: los del código se dibujan con la fuente de íconos (`DESIGN.md`).
 - Equilibrio: cada nivel A1–C2 lleva la misma cantidad en listening, lectura, Shadowing, historias, Dilo tú y mensajes. Si añades en uno, añade en los demás. Gramática C2: `tools/use_src/C2.txt`.
 - Prácticas de las cuatro habilidades (`src/practica`, sección `#ej`): cada una se registra con `ejDef` y se abre con `ejOpen`. Datos en `S.hx`. El menú (`mnDraw`) tiene lo de hoy (`MZ_H`) y cuatro bloques (`MZ`: Aprender, Practicar, Por gusto, Medirme); para añadir una opción: una línea en `MNU` y su clave en `MZ`.
   Contenido: `historias.txt` → `historias_build.py --voz`; `readx_mas.json` ya unido a `readx_en.json` (añadir siempre al final); `oido_en.json` → `oido_audio.py` (Kokoro); `escenas.js` → `escenas_en.json`; `trucos_en`, `diario_en` y `mensajes_en` se editan directo. Voz de Reino Unido de Dilo tú: `dilo_uk.py`. Prueba: `node tools/pruebas/habilidades.js [parte]`.

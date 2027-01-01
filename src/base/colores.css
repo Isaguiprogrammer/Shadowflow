@@ -44,7 +44,7 @@ html body .ms-sk b{color:var(--k-grammar)}
 html body .lvm-r[data-sk] .lvm-t :is(i.f,i b){background:var(--c)}
 
 /* pasos plegables, tareas y ondas */
-html body :is(#v-speak,#v-writing,#v-use,#v-learn) :is(.cl-head,.sp-crs){background:color-mix(in srgb,var(--c) 12%,var(--bg));border-color:color-mix(in srgb,var(--c) 40%,var(--bg))}
+html body :is(#v-speak,#v-writing,#v-use,#v-learn)  .sp-crs{background:color-mix(in srgb,var(--c) 12%,var(--bg));border-color:color-mix(in srgb,var(--c) 40%,var(--bg))}
 html body :is(#v-speak,#v-writing,#v-use,#v-learn) .cl-head :is(.cl-n,.ue-n,.pf-n){background:var(--c);color:var(--ci);border-color:var(--c)}
 .ms-now[data-sk] .ms-wv .now i{background:color-mix(in srgb,var(--c) 55%,var(--p3))}
 .ms-now[data-sk] .ms-wv .ok i::after{background:var(--c)}

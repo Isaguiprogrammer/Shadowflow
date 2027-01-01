@@ -7,7 +7,8 @@ const TLS={
  ja:{n:'Japonés',f:'🇯🇵',en:'Japanese',tts:'ja-JP',g:'ja',yt:'日本語',ex:'JLPT Japanese',sc:{A1:'N5',A2:'N4',B1:'N3',B2:'N2',C1:'N1',C2:'N1+'},use:'Anime, videojuegos y tecnología. Tres escrituras: hiragana, katakana y kanji.'},
  zh:{n:'Chino mandarín',f:'🇨🇳',en:'Mandarin Chinese',tts:'zh-CN',g:'zh-CN',yt:'中文',ex:'HSK Mandarin Chinese',sc:{A1:'HSK 1-2',A2:'HSK 3',B1:'HSK 4',B2:'HSK 5',C1:'HSK 6',C2:'HSK 7-9'},use:'El idioma más hablado del mundo. Comercio, negocios y viajes por Asia. Tiene tonos y caracteres.'}};
 /* Catálogo activo. Los demás idiomas de TLS siguen en el código y con sus datos: salen como «Próximamente». */
-const TL_ACTIVE=['en','pt','zh','fr','de','ja'],TL_PREP={};
+/* Omega 13: solo inglés. Lo avanzado en otro idioma se queda guardado en S.L y vuelve si se reactiva (audios y cursos: rama «copia-todos-los-idiomas») */
+const TL_ACTIVE=['en'],TL_PREP={};
 function tlOn(k){return TL_ACTIVE.includes(k)||k===TL()}
 function tlList(){return TL_ACTIVE.filter(k=>TLS[k]).concat(Object.keys(TLS).filter(k=>!TL_ACTIVE.includes(k)&&k===TL()))}
 function tlSoon(){return Object.keys(TLS).filter(k=>!tlOn(k))}

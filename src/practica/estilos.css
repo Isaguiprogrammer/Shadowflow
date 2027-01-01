@@ -35,3 +35,4 @@
 @media(min-width:900px){.ej-l{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.qu-s{gap:14px}.qu-s .dt-mc{width:52px;height:52px}.qu-b{gap:6px}.qu-b button{min-width:40px;padding:0 10px}.ej{gap:18px}.ej-hd h2{font-size:1.6rem}.hi-v{width:88px;font-size:2.4rem}#hi-t{font-size:1.12rem;line-height:1.75}.im-p{gap:8px}.im-p img{border-radius:16px}.im-h{grid-template-columns:1fr}.ej .vx-ft button{width:100%}.no-l{padding:10px 16px}.me-m{max-width:94%}.ac-l button{flex:1}.im-t b{font-size:2.4rem}}
 .ej h2:focus,.ej h3:focus{outline:none!important}
+.ej-ct{display:flex;align-items:center;gap:14px;margin:0;color:var(--m)}.ej-ct .vx-br{flex:0 1 220px}

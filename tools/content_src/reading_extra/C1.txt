@@ -237,3 +237,621 @@ r Pottery is better for the mind than baking, music or running | Los compara por
 T The writer attends a pottery class with other people. | Son nueve en total.
 F The writer denies that getting better can be enjoyable. | Admite que la destreza aumenta el placer.
 N The colleague earns more from bread than from the office. | No se habla de cuánto gana.
+
+## dummy-buttons | The Button That Does Nothing | Design
+For six winters I shared an office with eleven other people and a thermostat. It was a handsome little device, mounted beside the door, with a dial that clicked, and we fought over it as families fight over a will. Those who sat near the window turned it up; those who sat near the printer turned it down; and a man called Desmond, who felt the cold, was known to come in early. Only when the firm moved out did an electrician, unscrewing the thing from the wall, mention that it had never been connected to anything.
+
+I have since learned that ours was not a rare case. Heating engineers, once they trust you, will admit to having fitted a dummy or two in their time, and it is an open secret that many of the buttons we press in cities have little or no say in what follows. At some crossings the lights change when a timer tells them to, however urgently one leans on the box. In many lifts the button that promises to close the doors does nothing of the kind. We press it all the same, and a moment later the doors close, as they were about to do in any case.
+
+The obvious response is indignation, and I enjoyed several days of it. To be given a false control is, after all, to be treated like the child in the back seat whose plastic steering wheel allows him to believe that he is driving. Somebody had looked at twelve adults and concluded that what we needed was not warmth but the impression of being consulted. Worse still was the thought of Desmond, arriving in the dark to adjust a dial that governed nothing, and taking off his coat at half past nine, satisfied.
+
+It was that last detail, however, that began to trouble my indignation. He had taken off his coat. Ruta Kalnina, the engineer to whom I put the matter, told me that this was precisely the point. In her experience, complaints about temperature have surprisingly little to do with temperature. People will put up with a cold room if they believe that they could change it, and will suffer in a perfectly mild one if they believe that they cannot. "When I fit a real thermostat," she said, "I get a warmer office and the same number of phone calls. When I fit a false one, the phone stops ringing." She did not seem especially proud of this, but nor did she seem ashamed.
+
+One might reply that a comfort founded on a trick is no comfort at all. I am not so sure. Waiting is easier to bear when there is something to be done about it, and a button gives us, for a second or two, a task. The person who presses it at the kerb is no longer merely being delayed by the traffic; he has made a request, and is awaiting the result. Much of what we call patience may be nothing grander than this. Nor is it hard to think of other dials that we turn with great seriousness, from the strongly worded letter to the lucky shirt worn on the day of the match, without enquiring too closely into the wiring.
+
+Still, there is a line to be drawn, and it seems to me to run between the button that soothes and the button that silences. A lift that pretends to obey me has cost me nothing, since the doors would have closed at the same moment regardless. It is another matter when a company invites my opinion through a form that nobody reads, or when a council consults the public about a road for which it has already ordered the tarmac. There, the false dial does more than keep me calm. It uses up the energy with which I might have gone looking for the real one.
+
+That, I think, is the proper test. We need not ask of every button whether it works, which would be exhausting, but only what we might be doing if we knew that it did not. At the crossing, the answer is that I should be standing in the same place, slightly crosser. In the case of the road, I might be standing in the council chamber, and so might several hundred others, which is no doubt why the form was so attractively designed.
+
+I told Desmond about the thermostat last spring, when we met by chance outside a station. He thought about it for some time. Then he said that he had always suspected as much, because on the mornings when he was ill the room had been just as warm. I asked him why, in that case, he had gone on coming in early. "Well," he said, "somebody had to," and he pressed the button at the crossing, and we waited.
+? What is the writer's main argument about false controls? | They can be harmless, and even comforting, but they are wrong when they stop people from looking for a real way to change things. | harmless/comfort/comforting/comfortable/soothe/soothes/calm/calming/useful/help/helps/acceptable/patience/wait/waiting/better ; stop/stops/silence/silences/prevent/prevents/real/action/act/energy/distract/distracts/consultation/council/form/protest/change/power/manipulate/manipulates
+? Why does the engineer's experience make the writer less indignant? Give evidence. | She shows that the false thermostat works in its own way: people feel better when they believe that they are in control, so the complaints stop. | believe/belief/feel/feeling/think/control/change/impression/illusion/psychological ; phone/calls/complaints/complain/stop/stops/coat/desmond/cold/room/satisfied/comfortable/temperature
+Q inference 1 | What does the electrician's remark reveal about the quarrels in the office?
++ They had been pointless from the start | El aparato nunca estuvo conectado.
+c They had kept the room at a fair temperature | El dial no cambiaba nada.
+r They had damaged a delicate piece of equipment | No se rompió: nunca funcionó.
+o They had been the reason for the firm's departure | No se explica la mudanza.
+> it had never been connected to anything
+Q vocabulary 2 | "Many of the buttons we press in cities have little or no say in what follows." In this context, to have "no say" means to have...
++ no influence | El botón no decide lo que ocurre después.
+r no voice | No se trata de sonido.
+c no rival | Lo decide otra cosa: un temporizador.
+o no label | No habla de carteles.
+> the lights change when a timer tells them to
+Q tone 3 | "I enjoyed several days of it." What does this suggest about the writer's indignation?
++ It was something of a guilty pleasure | Se burla un poco de su propio enfado.
+c It has lasted until the present day | Duró unos días y luego dudó.
+r It was softened by the warmth of the office | «Enjoyed» se refiere al enfado, no al calor.
+o It was shared by everyone in the building | No cuenta la reacción de los demás.
+> The obvious response is indignation, and I enjoyed several days of it.
+Q inference 4 | Why does Desmond's coat matter to the argument?
++ The useless dial had given him genuine relief | Se sintió mejor, aunque nada había cambiado.
+c The room had in fact been too warm all along | La temperatura no dependía de él.
+r He had finally realised that nobody was being consulted | Se la quitaba satisfecho, no enfadado.
+o He had been told to set an example to his colleagues | No se dice.
+> He had taken off his coat.
+Q inference 4 | What has Kalnina learned from her work?
++ Believing oneself in control matters more than the actual conditions | Con el falso, el teléfono deja de sonar.
+c Installing equipment that works is the surest way to end complaints | Con el verdadero recibe las mismas llamadas.
+e Office workers are quite unable to tell a warm room from a cold one | No dice que no lo noten.
+o Most firms would rather pay for a dummy than repair a broken heater | No habla de costes.
+> complaints about temperature have surprisingly little to do with temperature
+Q implication 5 | What does the mention of the letter and the lucky shirt imply?
++ Plenty of our earnest efforts may be connected to nothing | No preguntamos «por el cableado».
+c A well-written complaint is far more effective than a superstition | Los pone al mismo nivel.
+r Football supporters are more patient than people who write letters | No compara a las personas.
+e Whatever we do, we are powerless to influence what happens to us | No llega tan lejos.
+> without enquiring too closely into the wiring
+Q inference 6 | Why does the writer object more to the council's consultation than to the lift?
++ It diverts people from steps that might have had some effect | Gasta la energía de buscar el mando de verdad.
+c It leaves people angrier than they would otherwise have been | Al contrario: los mantiene tranquilos.
+r It takes up a good deal more time than a journey in a lift does | No es cuestión de minutos.
+o It costs the public more money than the road is likely to be worth | No se habla del coste.
+> the button that soothes and the button that silences
+Q tone 7 | How should we read the comment that the form was "so attractively designed"?
++ As irony: its charm served to keep people out of the way | Así nadie iba a la sala del consejo.
+c As praise: it made it easier for people to have a say | La decisión ya estaba tomada.
+r As surprise: councils rarely spend money on design | «No doubt» indica que no le sorprende.
+o As envy: the writer would have liked to design it | No hay nada de eso.
+> which is no doubt why the form was so attractively designed
+Q implication 8 | What does the final scene suggest?
++ Seeing through an illusion does not free us from it | Desmond lo sospechaba, y aun así pulsa el botón.
+c Desmond had been completely deceived until that moment | Dice que siempre lo sospechó.
+r Desmond had kept the office warm by coming in early | La sala estaba igual de caliente sin él.
+e People who learn the truth never trust a button again | Él acaba de pulsar uno.
+> he had always suspected as much
+Q synthesis 0 | Which statement best synthesises the argument?
++ A false control may be a harmless comfort, unless it keeps us from seeking a real one | Une el termostato, el ascensor y el consejo.
+e Every false control is an insult, and none of them should be allowed in a public place | Acepta los que solo tranquilizan.
+c People are always happier once they have been told which of their buttons really work | El teléfono deja de sonar con el falso.
+r Offices would be more peaceful if every worker were given a thermostat that functioned | Kalnina cuenta que las quejas siguen igual.
+> There, the false dial does more than keep me calm.
+T Some heating engineers have installed controls that are not connected. | Lo admiten cuando hay confianza.
+F Kalnina gets fewer calls when she fits a thermostat that works. | Recibe las mismas.
+N Desmond found a new job after the firm moved. | No se menciona.
+
+## lost-apple | The Apple Nobody Missed | Food
+Bethan Pryce knocks on doors for a living, and the first thing that she has to establish is that she is not selling anything. She would simply like, she explains, to look at the tree. Most people had not realised that there was anything to look at. It is at the bottom of the garden, it drops things on the lawn in September, and the previous owners said that it was some sort of apple. "Some sort of apple," she told me, closing yet another gate behind her, "is the saddest phrase in the language."
+
+Pryce hunts for lost varieties. A century and a half ago, by her reckoning, the three valleys in which she works grew more than two hundred kinds of apple, each with a name, a season and a purpose. There were apples for cider, apples for pies, and apples that were inedible in October and delicious in March. Then came the railway, and after it the supermarket, which wanted one apple that was red, round and able to survive being dropped. The others were not banned, or even rejected. People merely stopped asking for them, and a tree that is asked for nothing tends, sooner or later, to make way for a garage.
+
+What is lost in this way cannot be brought back by planting a seed, which is what turns a hobby into an emergency. The pips of an apple do not produce the same apple; each is a new throw of the dice, and usually a poor one. A variety survives only as long as somebody takes a cutting from the old tree and joins it to the roots of a young one, which means that every true example is, in a sense, a piece of the original, handed from one pair of hands to the next. Let a single generation forget, and the chain is broken for good.
+
+For nine years the name at the top of her list was Marlow's Regret. She had come across it in the accounts of a country house, where it was ordered by the cartload, and again in the diary of a vicar, who had drawn its leaves in the margin and called it "an apple to be reckoned with". No one living had tasted it. Growers to whom she described it would shake their heads with the respect due to a vanished masterpiece, and over time it acquired, in the small world of people who mind about such things, a reputation that no fruit could have deserved.
+
+She found it in the car park of a furniture warehouse, between the recycling bins and a sign about parking fines. It had been spared because the workmen who laid the tarmac had gone to lunch and, on returning, could not be bothered to dig it up, or so the manager claims. I was there when she matched the last of its leaves to the vicar's drawing. She said nothing for a while. Then she picked two apples, polished them on her sleeve and handed one to me, and we bit into a hundred and thirty years of silence.
+
+It was disgusting. I do not mean that it was sharp, or old-fashioned, or an acquired taste; it was like chewing a damp envelope. Pryce went on chewing, out of what I took to be loyalty. Then she began to laugh, and had to sit down on the kerb. It had dawned on her that the name was not a poetic one. Marlow, whoever he was, had planted an entire hillside, and had been trying to tell us about it ever since. To be reckoned with, she pointed out, is not the same as to be enjoyed.
+
+I assumed that this would be the end of the matter, and said so. She looked at me with some pity. The apples we prize today, she said, are nearly all cousins, and what troubles one of them is likely to trouble the rest. Nobody can tell which quality will be needed fifty years from now, when the springs are warmer and some new disease has made its way up the valley. A tree that had been left unwatered, unpruned and regularly reversed into by vans, and had not so much as a spot on its leaves, clearly knew something. The cartloads, it later turned out, had been meant for the pigs.
+
+It would be pleasanter, I admit, if everything worth saving also tasted good. We are used to defending the past on the grounds that it was beautiful, and are a little embarrassed when it proves to have been merely tough. But to keep only what we already admire is to assume that we have finished learning what to admire. Forty young trees have now been raised from the one beside the bins, and Pryce gives them away to anybody who will promise to look after them. She does warn people about the flavour. I have one at the bottom of my garden, and when visitors ask me what it is, I take care to tell them its name.
+? What is the main argument of the text? | We should preserve old varieties even when they seem worthless, because we can't know which qualities we will need in the future. | save/saving/saved/preserve/preserving/keep/keeping/protect/protecting/conserve/worth/variety/varieties/diversity ; future/need/needed/know/predict/disease/tough/toughness/resistant/resistance/strong/quality/qualities/useful/climate/warmer/learn/learning/admire
+? Why is the discovery both a disappointment and a success? | The famous apple tastes horrible, but the tree is extraordinarily healthy and could be useful one day. | taste/tastes/tasted/disgusting/horrible/awful/bad/flavour/flavor/envelope/terrible/unpleasant ; healthy/tough/resistant/strong/survive/survived/survives/disease/leaves/useful/future/found/needed
+Q inference 1 | Why does Pryce find the phrase "some sort of apple" so sad?
++ It shows that the identity of the tree has been forgotten | Nadie sabe ya qué variedad es.
+c It proves that the owners have tried in vain to identify it | Ni sabían que hubiera algo que mirar.
+r It means that the fruit is no longer good enough to be eaten | No habla de su sabor.
+o It suggests that the tree will shortly be cut down and burned | No se dice.
+> the previous owners said that it was some sort of apple
+Q inference 2 | How, according to the text, did most of the old varieties disappear?
++ Through indifference rather than hostility | Nadie los prohibió: dejaron de pedirlos.
+c Through a ban imposed by the supermarkets | «Not banned, or even rejected».
+r Through the laying of railway lines across the orchards | El tren cambió el comercio, no los huertos.
+o Through a disease that spread across all three valleys | La enfermedad es un temor para el futuro.
+> People merely stopped asking for them
+Q reference 3 | "Each is a new throw of the dice, and usually a poor one." What does "each" refer to?
++ Every pip that is planted | De cada semilla sale un manzano distinto.
+r Every branch that is cut | El corte sí conserva la variedad.
+r Every old tree that is lost | Habla de lo que nace, no de lo que muere.
+o Every grower who takes a risk | No se habla de cultivadores ahí.
+> The pips of an apple do not produce the same apple
+Q implication 4 | What does the writer suggest about the fame of Marlow's Regret?
++ It had grown in the absence of any evidence | Nadie vivo la había probado.
+c It had been confirmed by growers who knew the taste | Solo la conocían de oídas.
+r It had been harmed by what the vicar had written | Su frase sonaba a elogio.
+e It had spread to every corner of the country | Solo en un mundo muy pequeño.
+> No one living had tasted it.
+Q inference 5 | To what, apparently, did the tree owe its survival?
++ The workmen's reluctance to make an effort | Volvieron de comer y les dio pereza.
+c The manager's fondness for old fruit trees | Él solo cuenta la historia.
+r The sign that kept vehicles at a safe distance | El cartel es de multas, y las furgonetas lo golpeaban.
+o The vicar's request that it should be protected | Solo lo dibujó en su diario.
+> could not be bothered to dig it up
+Q tone 6 | What is the effect of "I do not mean that it was sharp, or old-fashioned, or an acquired taste"?
++ It rules out the kind excuses that a reader might offer | Era mala, sin más disculpas.
+c It softens the blow for those who had hoped for a delicacy | Hace el golpe más fuerte.
+r It lists the flavours that the two of them could detect | Dice justo lo que no era.
+o It suggests that the writer is ignorant about cooking | No se sugiere.
+> it was like chewing a damp envelope
+Q inference 6 | What had Pryce suddenly understood about the name?
++ It had been meant as an honest warning | Marlow se arrepintió de verdad.
+c It had been chosen for its poetic sound | Eso es lo que descartó.
+r It recorded Marlow's grief at losing his land | Se arrepentía de haberlos plantado.
+o It belonged to a different apple altogether | Las hojas coincidían con el dibujo.
+> the name was not a poetic one
+Q inference 7 | Why does Pryce look at the writer "with some pity"?
++ The writer has judged the tree by its flavour alone | No ve lo que vale su resistencia.
+c The writer has shown more sympathy for the pigs than for her | Lo de los cerdos se supo después.
+r The writer has been made unwell by the taste of the apple | La pena es por su idea, no por su estómago.
+o The writer has admitted to knowing nothing about leaves | No dice eso.
+> Nobody can tell which quality will be needed fifty years from now
+Q implication 8 | Why does the writer "take care" to tell visitors the name of the tree?
++ So that it will not sink back into being anonymous | Evita la frase triste del principio.
+c So that they will be tempted to try one of the apples | El sabor es de cartón mojado.
+r So that Marlow will at last be thanked for his hillside | No busca agradecérselo.
+o So that they will order trees of their own from Pryce | Los regala, y no habla de pedidos.
+> when visitors ask me what it is
+Q synthesis 0 | Which statement best synthesises the argument?
++ What looks worthless today may deserve saving, since we cannot foresee what we shall value | Une el mal sabor y la resistencia.
+e Everything that has come down to us should be preserved, whatever it costs and whoever pays | No habla de guardarlo todo a cualquier precio.
+c Old varieties should be rescued because they taste so much better than those in the shops | Esta sabe a sobre mojado.
+r Modern supermarkets are to blame for the diseases that now threaten our favourite apples | Solo cambiaron lo que se pedía.
+> to keep only what we already admire is to assume that we have finished learning what to admire
+T A variety of apple cannot be reproduced from its seeds. | Hay que injertar un trozo del árbol.
+F Pryce hides the truth about the taste from those who take a tree. | Les avisa.
+N The warehouse manager has accepted one of the young trees. | No se menciona.
+
+## bristol-time | When Bristol Was Ten Minutes Late | History
+On the front of the old Corn Exchange in Bristol there is a clock that most visitors take to be broken. It has one hour hand, like any other, but two minute hands, one of them trailing some ten minutes behind its companion. Nothing is wrong with the mechanism. The clock is merely being fair to both sides in an argument that ended more than a century ago, and which the city, strictly speaking, lost.
+
+Until the railways came, noon was a local affair. It arrived when the sun stood highest above your own church tower, and since the earth turns from west to east, it arrived a little later the further west you happened to live. Bristol, two and a half degrees from London, had its midday about ten minutes after the capital did. Nobody regarded this as an inconvenience, still less as an error. A coach took the best part of a day to cover the distance, and the guard simply carried a timepiece that could be set to gain or lose a little along the way. Noon in London and noon in Bristol were no more in competition than the weather in the two places.
+
+A railway cannot be run on such terms. A timetable that left each station to consult its own sun would have been unintelligible to passengers and, on a single line with trains approaching from both ends, a good deal worse than that. In November 1840, therefore, the Great Western Railway ordered that London time should be kept throughout its network. Other companies followed, and by the early 1850s the correct hour could be sent down the telegraph wires from the observatory at Greenwich to any town that cared to receive it.
+
+Not every town did. It is tempting to smile at the resistance, but it was not as foolish as it may look. To adopt railway time was to accept that the hour was no longer something one could verify by looking up; it came down a wire, from elsewhere, on the authority of people one had never met. In Exeter the cathedral clock, by which the rest of the city set itself, went on keeping the sun's time for years after the trains had ceased to. Travellers who trusted it missed their connections. Bristol held out until 1852, and in the meantime gave its clock the second hand, so that citizens could see at a glance both what time it was and what time it was said to be.
+
+The law, as is its habit, was slower than either. In 1858 a man in Dorset lost a dispute over land because he had not appeared in court by ten o'clock. He had arrived after ten by the clock in the courtroom, which kept Greenwich time, but before ten by the sun of the town in which the court was sitting. He appealed, and won: ten o'clock, the judges decided, meant ten o'clock there. For another twenty-two years, then, it remained possible to be late for a train and early for a trial at one and the same moment. Only in 1880 did Parliament establish a single legal time for the whole of Great Britain.
+
+What had been given up was not accuracy, though it was often described in those terms. By the standard that everyone had used until then, railway time was wrong in Bristol, and it is wrong there still: the sun crosses the sky above the Corn Exchange exactly as late as it ever did. What had changed was the purpose of the hour. It had once described where a place stood in relation to the sky. Now it described where a place stood in relation to other places, and its value lay entirely in being shared. A clock that is right on its own is of no use to anybody who has an appointment.
+
+We have since grown so accustomed to this arrangement that we notice it only when it is disturbed, twice a year, or at an airport. Yet something of the older view survives in ordinary speech. We say that we are running late, as though the time were ours and somehow out of breath. We talk of what our stomach thinks the time is. Anyone who has lain awake in a hotel room eight hours from home knows that the body, for one, has never recognised the act of 1880.
+
+I like to think that the Bristol clock is making this point, although it is more likely that nobody has ever got round to removing the second hand. Office workers hurry beneath it without raising their eyes, each with the correct time in a pocket, accurate to a fraction of a second and supplied from somewhere else. Now and then a tourist stops, compares the dial with his telephone, and shakes his head. He is looking at the only public clock in the city that admits that there are two answers to the question, and he walks away under the impression that it is out of order.
+? What is the main idea of the text? | The railways replaced local time, which followed the sun, with a single shared time, which was useful although it was not more accurate. | railway/railways/train/trains/timetable ; local/sun/noon/own ; shared/single/standard/common/uniform/same/london/greenwich/useful/agreement/convention
+? Does the writer think that the towns that resisted were foolish? Give evidence. | No, the writer says that it was not as foolish as it may look, because they had to accept an hour that they could not verify and that came from strangers. | no/not/reasonable/understandable/understands/sympathetic/sympathises/sympathizes/respects ; verify/check/authority/wire/strangers/elsewhere/foolish/control/sky/looking
+Q detail 1 | Why does the clock have an additional minute hand?
++ To display two rival versions of the hour | Una aguja marca la hora de la ciudad y otra, la de Londres.
+o To remind visitors of a famous accident | No se menciona ninguno.
+r To show the arrival time of the next train | El tren es la causa del cambio, no lo que marca.
+c To make up for a fault in the mechanism | Dice que el mecanismo está bien.
+> The clock is merely being fair to both sides in an argument
+Q inference 2 | Why did nobody mind the difference before the railways?
+o Clocks were too expensive for most families | No se habla de precios.
+r Coaches travelled only when the weather was good | El clima es una comparación.
++ Travel was too slow for it to matter | El viaje duraba casi un día.
+c People in Bristol were unaware that it existed | El guarda ajustaba su reloj: se sabía.
+> A coach took the best part of a day to cover the distance
+Q inference 3 | What does "a good deal worse than that" hint at?
+o The bankruptcy of the railway company | No se menciona el dinero.
+r Complaints from confused passengers | Eso ya es lo «ininteligible»; habla de algo peor.
+c Delays of several minutes at each station | Sería algo menor, no mucho peor.
++ Collisions between trains | Trenes de ambos lados en una sola vía.
+> on a single line with trains approaching from both ends
+Q inference 4 | What was at the heart of the towns' resistance, in the writer's view?
+e A total rejection of everything that came from London | No llega tan lejos: el reloj mostraba las dos horas.
++ An unwillingness to take the hour on trust from outsiders | La hora venía por un cable, de gente desconocida.
+r A lack of interest in modern inventions like the telegraph | No es contra el aparato, sino contra la autoridad.
+o A fear that clocks would become more difficult to repair | No se dice.
+> on the authority of people one had never met
+Q tone 4 | How should we read "what time it was and what time it was said to be"?
+r As a literal description of a clock that made announcements | El reloj no habla: es una ironía.
++ As a wry echo of the citizens' point of view | Para ellos, la hora real era la del sol.
+c As proof that the writer considers both hands wrong | El autor trata bien a los dos lados.
+o As criticism of citizens who could not read a clock | No se dice nada de eso.
+> Bristol held out until 1852
+Q detail 5 | On what grounds did the man in Dorset win his appeal?
++ The local hour was the one that counted | «Ten o'clock» era el de ese pueblo.
+o He had not been told the date of the hearing | No se menciona.
+c The clock in the courtroom had stopped | Funcionaba, pero con la hora de Greenwich.
+r His train had been delayed on the way to the court | El tren es un ejemplo del autor.
+> ten o'clock, the judges decided, meant ten o'clock there
+Q inference 6 | According to the writer, what gives modern time its value?
+c The fact that it follows the sun more closely | En Bristol, según el sol, está mal.
+o The fact that it is protected by international law | No se dice.
+r The fact that it is measured more precisely than before | Dice que no fue cuestión de exactitud.
++ The fact that everybody has agreed on it | Su valor está en ser compartido.
+> its value lay entirely in being shared
+Q inference 7 | "The body, for one, has never recognised the act of 1880." What is meant?
++ Our inner rhythm ignores official time | Es el desfase horario: el cuerpo no cambia por ley.
+c Travellers adapt to a new hour immediately | Están despiertos en el hotel.
+r Most people have never heard of that law | No habla de conocimiento, sino del cuerpo.
+o The law did not apply to hotels | No se menciona.
+> Anyone who has lain awake in a hotel room eight hours from home
+Q inference 8 | What is ironic about the tourist's reaction?
++ He takes the most truthful clock for a faulty one | Es el único que admite dos respuestas.
+o He asks an office worker for the right time | No se dice.
+r He finds that his telephone is ten minutes late | El teléfono marca la hora oficial.
+c He realises at last how the clock works | Se va creyendo que está malogrado.
+> he walks away under the impression that it is out of order
+Q synthesis 0 | Which statement best synthesises the text?
+c Standard time was accepted at once, because local time had always been known to be inaccurate | Hubo años de resistencia, y no era inexacta.
+e Standard time was a mistake that the railways imposed on towns which had been perfectly happy without it | El autor reconoce que era necesaria.
+r Standard time was invented by Parliament, which then obliged the railway companies to adopt it | La ley llegó cuarenta años después.
++ Standard time was a triumph of coordination, not of truth, and the old clock quietly records the cost | Une el ferrocarril, la ley y el reloj de dos agujas.
+> What had been given up was not accuracy
+T The Great Western Railway adopted London time before Parliament made it law. | 1840 frente a 1880.
+F Exeter's cathedral clock changed as soon as the trains did. | Siguió con la hora del sol durante años.
+N The second minute hand in Bristol has been repaired several times. | No se habla de reparaciones.
+
+## interpreters-pause | The Interpreter's Pause | Story
+In twenty-six years Vera Lindt had interpreted for fishermen, surgeons, a boxing champion and a man who bred ornamental carp, and she had arrived at the view that the most important part of her profession was the breath before the sentence. It lasted a second, perhaps less. In it she decided not what had been said, which was usually plain enough, but what had been meant, and how much of that the other party could be expected to survive.
+
+The matter that morning was a wall. It ran between two vineyards, one on either side of a border that had been drawn through the valley by people who had presumably never visited it, and it had fallen down in the March rains. Mr Hollo, who spoke only the language of the east bank, wanted it rebuilt where it had stood. Mr Szarvas, who spoke only that of the west, wanted it rebuilt two metres to the left. They had been to school together for a single year, before the border closed, and each had told Vera in the corridor that the other was a thief.
+
+They sat at opposite ends of a table in the customs house, with a jug of water between them which neither would be the first to touch.
+
+"Tell him," said Mr Hollo, "that his father was a donkey, and that the son has inherited everything but the ears."
+
+Vera breathed. "Mr Hollo," she said, "feels that this disagreement goes back to your father's time."
+
+"It does," said Mr Szarvas, a little taken aback. "Tell that old goat that my father carried the stones for that wall on his own back, while his sat under a tree and sang."
+
+"Mr Szarvas recalls that your fathers built it together. He remembers the singing."
+
+There was a silence. It was not strictly a mistranslation. She had turned it over in the instant before she spoke, and had been able to find nothing in it that was false. It had simply been taken out of the coat it arrived in.
+
+"He remembers that?" said Mr Hollo. He looked at the jug. "My father knew only three songs. He sang them in the wrong order."
+
+She gave him this one exactly as it stood, and for the next half-hour she had scarcely any work to do. The donkey and the goat withdrew. They were replaced by a well, a flood, a schoolmistress with a glass eye and a dog that had belonged, depending on the year, to both families. By noon the two men were drawing on the back of a customs form. The wall, it emerged, had moved already, once, in 1951, and by precisely two metres; the fathers had done it in a night, in order to save a walnut tree, and had told no one, since in that year one could be imprisoned for shifting a frontier. Each son had been defending half of the same secret.
+
+It was then that Mr Szarvas poured out the water and, pushing one glass across the table, addressed her directly for the first time.
+
+"I understood the donkey, you know," he said.
+
+Vera set down her pen.
+
+"One year at that school," he said. "You don't learn the grammar, but you learn the animals. He called me that every day when I was seven." He nodded towards the other man, who was adding leaves to the walnut tree with great concentration. "And he understood the goat. I saw his ears go red."
+
+"Then why," said Vera, "did you let me go on?"
+
+He considered the question with the thoroughness of somebody who had been asked to price a field. "Because you were making us sound like the kind of men who could settle it," he said. "I wanted to see how it would come out."
+
+On the drive home she thought about a conference in her first year, when a minister had said something unforgivable, and she, being young and proud of her accuracy, had rendered it perfectly. She had been congratulated. The talks had ended that afternoon. For a long time she had told the story to her students as an example of integrity, and then for some years she had not told it at all.
+
+She had been asked to supply a written record of the meeting. That evening she typed out everything that had been said, donkey and goat included, because a record is a record, and a breath cannot be put on paper. Then, under the heading "Remarks", where she generally wrote "none", she added that both parties had displayed an excellent command of the other's language.
+
+The wall was rebuilt in May. It goes round the walnut tree, on the left or on the right, according to which bank you ask.
+? How does Vera influence the meeting? | She softens the insults and turns them into shared memories, so that the two men begin to talk. | soften/softens/softened/soften/change/changes/polite/politely/diplomatic/leaves/omits/insult/insults/transform/transforms/turns ; memory/memories/talk/agree/agreement/peace/together/calm/fathers/songs/singing/conversation/settle
+? Why is the conference from her first year important? Give evidence. | It shows that perfect accuracy can do harm: she translated an insult exactly and the talks ended that afternoon. | accuracy/accurate/exact/exactly/perfect/perfectly/literal/faithful ; ended/failed/harm/harmed/damage/minister/unforgivable/talks/regret/regrets/insult
+Q inference 1 | What does Vera use the pause for?
+o To look up the terms that she does not know | No se menciona.
++ To judge how much of the meaning should be passed on | Decide qué se quiso decir y cuánto aguantará el otro.
+c To give the speakers time to change their minds | Dura un segundo y es para ella.
+r To remember the exact words that she has heard | Lo dicho suele estar claro.
+> how much of that the other party could be expected to survive
+Q tone 2 | What attitude to the border does the narrator convey?
+c Respect for the officials who designed it | Los trata con ironía.
+r Regret that it was opened again so soon | Se habla de cuándo se cerró.
++ Mild scorn for the way in which it was imposed | La trazó gente que no conocía el valle.
+o Certainty that it will shortly be abolished | No se dice.
+> by people who had presumably never visited it
+Q reference 8 | "It had simply been taken out of the coat it arrived in." What does the "coat" stand for?
+r The song that his father used to sing | Eso lo conservó: «He remembers the singing».
++ The contempt with which the remark was made | Quitó el insulto y dejó el hecho.
+r The language in which the remark was expressed | No es la lengua: habla de lo que eligió quitar.
+r The stones that his father had carried | Las piedras son parte de lo dicho.
+> had been able to find nothing in it that was false
+Q inference 9 | Why does Mr Hollo look at the jug at this point?
+o He has noticed a mark on the glass | No se dice.
++ His hostility has begun to give way | Nadie quería ser el primero en tocarla.
+c He suspects that the water is not clean | No hay nada que lo sugiera.
+r He is offended by the mention of his father | Al contrario, responde con un recuerdo.
+> "He remembers that?" said Mr Hollo.
+Q detail 10 | Why had the fathers said nothing about moving the wall?
+o They had been paid to keep quiet about it | No se menciona.
+c They had quarrelled about it that same night | Lo hicieron juntos.
+r They were ashamed of having damaged a tree | Lo hicieron para salvar el nogal.
++ It was a crime that could have sent them to prison | En 1951, mover la frontera se castigaba.
+> in that year one could be imprisoned for shifting a frontier
+Q inference 12 | What does "You don't learn the grammar, but you learn the animals" tell us?
++ He had followed the insults all along | De niño aprendió «donkey» y «goat» como insultos.
+o He had always wanted to become an interpreter | No se dice.
+r He had studied farming at the same school | Los animales son los apodos.
+c He had been unable to follow any of the meeting | Entendió lo principal: el insulto.
+> "I understood the donkey, you know," he said.
+Q inference 16 | Why did Mr Szarvas not correct Vera?
+e He no longer cared what became of the wall | Quería ver cómo terminaba.
+c He was afraid that she would be dismissed | No lo menciona.
++ He liked the version of themselves that she offered | Los hacía parecer capaces de arreglarse.
+r He had not realised that she was changing anything | Sabía muy bien lo que hacía.
+> "Because you were making us sound like the kind of men who could settle it,"
+Q inference 17 | Why had she stopped telling her students about the minister?
+c She had been punished for what she did | La felicitaron.
+r The students had heard it too many times | No se dice eso.
+o The minister had asked her to keep it secret | No se menciona.
++ She no longer believed that it did her credit | Dejó de verlo como ejemplo de integridad.
+> For a long time she had told the story to her students as an example of integrity
+Q tone 18 | How should we take her entry under "Remarks"?
++ As a discreet joke that happens to be true | Los dos entendían muy bien los insultos del otro.
+r As an admission that she had not been needed | Fue ella quien los hizo hablar.
+o As an attempt to hide the insults from her superiors | Los dejó escritos en el acta.
+c As a complaint about the men's behaviour | No se queja.
+> both parties had displayed an excellent command of the other's language
+Q synthesis 0 | Which statement best captures the meaning of the story?
+e An interpreter should always invent whatever is needed to keep the peace | Ella cuida de no decir nada falso.
++ Fidelity to what people could mean may serve them better than fidelity to their words | Une el muro con el caso del ministro.
+c Two enemies can be reconciled only by somebody who hides the facts from them | Ellos sabían lo que ella hacía.
+r A border is harmless as long as the people on each side speak both languages | El tema es lo que se dice y se calla.
+> what had been meant
+T Vera's written record included the insults. | Escribió todo, «donkey and goat included».
+F Vera passed on the remark about the three songs in a modified form. | La dio «exactly as it stood».
+N The two men met again after the wall had been rebuilt. | No se dice.
+
+## empty-frames | An Exhibition of Nothing Much | Art
+The first thing to be said about "Frames", which opened last week on the upper floor of the Corvin Gallery, is that the man in front of me in the queue asked for his money back. The second is that he was given it, politely and in full, out of a small tin box which the gallery keeps for the purpose. By the time I left, the sum in the tin had become, to my mind, the most interesting figure in the building.
+
+"Frames" consists of sixty-two picture frames, and no pictures. There are Baroque monsters heavy with gilded fruit, thin black modern things, and a child's effort in lolly sticks that has been lit as if it were a crown jewel. They hang at the proper height, with labels, and what they enclose is wall. The curator, Odile Brandt, has explained in the catalogue that she wished to draw our attention to "the grammar of looking". I read the sentence twice and was prepared, I admit, to have a thoroughly bad time.
+
+It took about four rooms for my mood to change. One begins by inspecting the frames themselves, dutifully, as one might admire the cutlery at a dinner where the food has failed to arrive. Then, somewhere around number twenty, the eye gives up and slides inside. I found myself in front of a large walnut rectangle, studying a hairline crack in the plaster, which ran down from the left, hesitated, and divided. I studied it for some time. I have lived for eleven years with a far better crack above my own bed, and have never given it a thought except to wonder what it would cost.
+
+This, needless to say, is the trick, and once one has seen how it is done it is hard to be indignant about it. A frame is an instruction. It says that what lies within has been chosen, and we are such obedient animals that we set about finding the reason. In the fifth room somebody had left a cleaner's yellow cloth on the floor, and there were three of us around it, hands behind our backs, before the cleaner came to collect it. She looked at us, I thought, with a certain compassion.
+
+Where the exhibition falters is in its reluctance to trust its own joke. Recordings of "ambient silence" are played in the last two rooms, at a volume that makes conversation difficult. A panel informs us that the empty frame "interrogates absence", which is precisely the kind of thing that the empty frame, left to itself, so gracefully avoids saying. And I could have done without the gift shop, which sells, at twelve pounds, a postcard of nothing. It is possible to be amused by this and still feel that one's pocket is being picked by somebody with a doctorate.
+
+The labels, by contrast, are a triumph, and I suspect that they will be overlooked. They give neither dates nor artists, but tell us, as far as is known, what each frame used to hold. Number 31 contained a portrait of a merchant's wife, sold separately because the buyer already had enough frames. Number 40 held a mirror in a military hospital until it was thought kinder to remove the glass. Number 58, a cheap brass oval, came from a family who had kept it on the piano, empty, for forty years, awaiting a photograph that a son had promised to send. Nothing else in the gallery is half so eloquent, and nobody has had to interrogate anything. I noticed that visitors who had been giggling in the earlier rooms grew quiet at that one, and that several of them took out their phones, not to photograph it, but apparently to ring someone.
+
+Is it art? I have been asked this three times since Thursday, always by people who have already decided. All I can report is that on leaving the gallery I walked to the station by my usual street and saw that a window on the second floor of the post office, in which I had taken no interest whatever in two decades, had a woman in it, watering a plant, in a yellow light, with the dark brick all around her. The whole thing lasted perhaps ten seconds. I had been charged nine pounds to be able to see it, and that strikes me as reasonable.
+
+On the way out I had asked the attendant how many people claimed their money back. About one in eight, he said, and then he lowered his voice. Most of them, it seems, are gone for less than an hour. They come up the stairs again, rather pink, and put it back in the tin.
+? What is the reviewer's overall opinion of the exhibition? | Favourable with some reservations: it teaches visitors to look again, but the sound, the panels and the shop spoil it a little. | favourable/favorable/positive/good/likes/liked/enjoyed/recommends/mixed/convinced/approves/worth ; look/looking/see/seeing/notice/attention/observe/eye ; sound/silence/recordings/panel/panels/shop/postcard/reservations/faults/pretentious/explain/explains
+? Why does the reviewer describe the window of the post office? Give evidence. | To show that the exhibition had changed the way he or she looked at ordinary things: in two decades the reviewer had never noticed it. | changed/change/effect/learned/learnt/works/worked/influence/taught ; ordinary/daily/everyday/noticed/notice/interest/decades/attention/look/looked/woman/window
+Q inference 1 | What does the reviewer suggest about the sum in the tin?
+c It was the largest amount ever collected there | No se habla de un récord.
+o It was going to be given to a charity | No se dice.
++ It measured how visitors were responding to the show | La cifra dice cuántos se arrepienten o vuelven.
+r It proved that the gallery was losing money | Muchos devuelven el dinero.
+> the most interesting figure in the building
+Q tone 2 | How did the reviewer feel after reading the catalogue?
++ Resigned to being bored and irritated | Esperaba pasarla muy mal.
+o Surprised by how short the text was | No se menciona.
+r Ashamed of not having understood the grammar | «Grammar» es una metáfora de la curadora.
+c Eager to see what the curator had done | Dice lo contrario.
+> prepared, I admit, to have a thoroughly bad time
+Q inference 3 | What is the point of comparing the two cracks?
+r The gallery is in urgent need of repair | No es una crítica al edificio.
+c The crack in the gallery was the finer of the two | La de su cuarto es «far better».
++ We overlook at home what we would study in a gallery | La grieta de su cuarto es mejor y nunca la miró.
+o The reviewer intends to have the bedroom painted | Solo se pregunta cuánto costaría.
+> have never given it a thought except to wonder what it would cost
+Q inference 4 | Why did the cleaner look at the visitors with compassion?
+c They had been waiting for her for a long time | No la esperaban.
+r They had their hands tied behind their backs | Es la postura de quien mira arte.
++ They had mistaken her cloth for an exhibit | Tres personas contemplaban un trapo.
+o They had paid too much for their tickets | No se dice que lo pensara.
+> there were three of us around it, hands behind our backs
+Q inference 5 | What is the reviewer's objection to the explanatory panel?
+r It was written by the owner of the gift shop | La tienda es otra queja.
+o It contains several errors of fact | No se menciona.
+c It gives too little information about the frames | El problema es que explica de más.
++ It spells out what the frames convey better on their own | El marco vacío evita decirlo con tanta gracia.
+> precisely the kind of thing that the empty frame, left to itself, so gracefully avoids saying
+Q vocabulary 5 | "Where the exhibition falters is in its reluctance to trust its own joke." Here, "falters" means...
+r comes to an end | Todavía quedan elogios y salas.
++ loses its sureness | Es donde la muestra flaquea.
+c reaches its peak | Habla de un defecto.
+o becomes dangerous | No es el sentido.
+> its reluctance to trust its own joke
+Q inference 6 | Why was the glass removed from frame number 40?
+r To sell it separately to a collector | Eso pasó con el retrato del número 31.
+o To prevent accidents during the night | No se dice.
++ To spare wounded men the sight of themselves | Era un hospital militar: «it was thought kinder».
+c To allow the patients to see each other better | Era un espejo.
+> until it was thought kinder to remove the glass
+Q inference 6 | What do the visitors' phone calls at number 58 imply?
++ The frame had reminded them of somebody they had neglected | El hijo prometió una foto que nunca llegó.
+o They wished to find out the price of the oval | No se menciona.
+c They were bored and wanted to arrange to leave | Se quedaron callados.
+r They were telling friends how funny the exhibition was | La risa era en las salas anteriores.
+> awaiting a photograph that a son had promised to send
+Q inference 8 | What does the attendant's information suggest?
+c Most of the visitors leave without paying | Solo uno de cada ocho pide el dinero.
+e Everybody who asks for a refund later regrets it | Dice «most of them», no todos.
++ Many sceptics discover that the exhibition has worked on them | Vuelven colorados y devuelven el dinero.
+r The gallery puts pressure on people to come back | Regresan por su cuenta.
+> They come up the stairs again, rather pink
+Q synthesis 0 | Which statement best sums up the review?
++ Behind its pretentious packaging, the show really does teach us to see | Critica los paneles y cuenta la ventana del correo.
+e The show is a fraud that no intelligent visitor could take seriously | Le parece razonable haber pagado.
+r The show matters because the frames are of great historical value | Uno es de palitos de helado.
+c The show is saved by its learned explanations, not by its frames | Las explicaciones son lo que sobra.
+> A frame is an instruction.
+T The gallery returns the money of dissatisfied visitors. | Hay una caja para eso.
+F The labels name the artist who made each frame. | No dan fechas ni artistas.
+N The son finally sent the photograph to his family. | No se sabe; estuvo vacío cuarenta años.
+
+## whose-pen | Who Owns a Pen? | Society
+I have before me eleven pens, of which I can remember buying one. The others came to me by the usual route, which is to say that I do not know what it was. Two bear the names of hotels, one that of a dentist in a town where I have never had a tooth, and a fourth belonged, until about a quarter past three on Wednesday, to my colleague Ines. She lent it to me so that I could sign for a parcel. I signed for it, said thank you with real warmth, and put the pen in my jacket. Neither of us has referred to the matter since.
+
+I consider myself an honest person. I have run after strangers with their gloves. I once drove nine miles to pay for a cabbage. Yet I feel no remorse about the pen, and, what is more curious, I doubt whether Ines feels any resentment, for I have a distinct memory of seeing it, some months ago, in the hand of our accountant.
+
+It would appear, then, that there is a class of objects to which the ordinary rules do not apply. Pens belong to it, and so do lighters, hair clips, teaspoons in offices, plastic boxes with lids, and, in rainy countries, umbrellas. In law they are property like any other. In practice they behave more like weather: they come over us, stay for a while and move on. One says "has anybody seen my pen?" in the tone in which one might ask whether the rain had stopped, without expecting that anyone should be held to account.
+
+Price offers a tempting explanation, but it will not do. A biscuit costs less than a decent pen, and the person who takes the last one from a colleague's packet is remembered for years. Nor is it a question of usefulness, since few things are more useful than a pen at the moment when one is asked for. What these objects have in common, I think, is that they are wanted intensely and very briefly. We do not need a pen; we need to have signed. Once the signature is there, the thing that made it drops out of sight so completely that the hand puts it away without consulting anybody. It is theft committed by a pocket.
+
+Money, by contrast, never drops out of sight. Had Ines lent me the value of the pen in coins, I should have lain awake until it was returned. This is worth pondering, because it suggests that our conscience does not weigh the loss to the other person, as we like to suppose. It weighs something closer to our own awareness of taking. People who would never touch a colleague's purse will carry off an entire drawer of stationery over the course of a career, and be given a clock when they retire.
+
+There are those who refuse to take part. Our accountant, oddly enough, has become one of them. His present pen is fastened to the desk by a chain of the sort that one sees in banks, and it must be said that it has never been lost. It must also be said that nobody talks to him very much. A pen on a chain is a perfectly reasonable precaution and a faintly insulting remark, and one cannot make the one without the other. He has not misjudged us. That, perhaps, is what we hold against him.
+
+For I have come to believe that the traffic in pens, disreputable as it is, does a certain amount of good. Every loan of something that one does not really expect to see again is a small vote of confidence, and a cheap one, which is why we can afford to cast it daily. If the office worked as the law imagines, with each pen going home to its owner at night, we should be more correct and, I suspect, rather less fond of one another. As things are, we are all slightly in debt, no one knows to whom, and the uncertainty keeps us civil.
+
+I am aware that an argument of this kind is exactly what one would expect from a man with eleven pens. I am aware, too, that it stops some way short of the umbrella, and that a person who stands on a doorstep in a downpour, looking at an empty stand, is not to be consoled with talk of votes of confidence. I have been that person. I said a number of things about the human race. Then I noticed that there was one umbrella left, a good one, with a wooden handle, and that it was nearly the same colour as mine.
+
+I still have it. It is by the door, in case anybody asks.
+? What is the writer's main argument? | Some small objects, such as pens, circulate without guilt because we need them only for a moment, and this exchange creates a kind of trust. | pen/pens/small/objects/things/umbrella/umbrellas ; guilt/guilty/remorse/theft/steal/stealing/property/rules/conscience/briefly/moment/aware/awareness ; trust/confidence/fond/friendly/civil/good/together/debt
+? Is the writer a completely reliable defender of this idea? Give evidence. | No, he admits that a man with eleven pens has an interest in the argument, and he also took somebody's umbrella. | no/not/interest/biased/unreliable/self-interested/excuse/ironic/irony/hypocrite/hypocritical ; eleven/umbrella/took/kept/keeps/has/ines/wooden
+Q inference 1 | What does "the usual route" humorously avoid saying?
++ That he had kept other people's property | No recuerda cómo llegaron: se los quedó.
+c That he had paid too much for most of them | Solo recuerda haber comprado uno.
+r That he had travelled a great deal for his work | Los hoteles son pistas, pero no el tema.
+o That they had been presents from his colleagues | Ines se lo prestó, no se lo regaló.
+> I do not know what it was
+Q inference 2 | Why does he think that Ines is not resentful?
+r She has received a parcel in exchange | El paquete era de él.
+c She has told him that he may keep it | Ninguno ha hablado del tema.
+o She is known to be a generous person | No se dice.
++ The pen had probably not been hers in the first place | Meses antes lo tenía el contador.
+> in the hand of our accountant
+Q inference 3 | What is suggested by comparing pens with the weather?
+o They tend to stop working in the cold | No se menciona.
++ Nobody is thought responsible for their comings and goings | Se pregunta sin esperar culpables.
+r They are needed most often in rainy countries | Eso se dice de los paraguas.
+c They cause more annoyance than they are worth | Se acepta con calma que vengan y se vayan.
+> without expecting that anyone should be held to account
+Q detail 4 | Why does the writer mention the biscuit?
+o To show that his colleagues are often hungry | No se trata de eso.
+c To show that cheap things are quickly forgiven | Demuestra lo contrario.
++ To show that low cost is not the explanation | Cuesta menos y, sin embargo, se recuerda por años.
+r To show that food is the most useful thing in an office | La utilidad es otra hipótesis que descarta.
+> Price offers a tempting explanation, but it will not do.
+Q inference 5 | What does the example of the coins reveal about conscience?
++ It responds to how conscious we are of taking something | Con monedas, del mismo valor, no dormiría.
+c It measures exactly how much the other person has lost | Dice que eso es lo que nos gusta creer.
+r It disappears completely when people retire | El reloj de regalo es una ironía.
+e It never troubles those who work in an office | Nadie tocaría una cartera.
+> It weighs something closer to our own awareness of taking.
+Q inference 6 | Why do the accountant's colleagues hold the chain against him?
+r It makes it impossible to sign their parcels | No es un problema práctico.
+o It was paid for with money from the company | No se dice.
++ It tells them a truth about themselves | No se equivocó con ellos: eso les molesta.
+c It shows that he has misunderstood them | «He has not misjudged us».
+> a faintly insulting remark
+Q vocabulary 7 | "The traffic in pens, disreputable as it is, does a certain amount of good." The phrase "disreputable as it is" means...
+r when it is not respectable | No habla de un momento.
++ although it is not respectable | Concede que está mal visto.
+c since it is highly respected | «Disreputable» es lo contrario.
+r because it is not respectable | No es la causa: es una concesión.
+> does a certain amount of good
+Q inference 7 | What would be lost if every pen went home to its owner?
++ A sense of mutual indebtedness that makes people kinder | Deber algo a alguien nos mantiene amables.
+o The opportunity to write letters by hand | No se menciona.
+c A good deal of money for the company | No habla del costo.
+r The confidence that the law protects everybody | El voto de confianza es entre colegas.
+> we are all slightly in debt, no one knows to whom
+Q tone 8 | What is the effect of the last two sentences?
+r They threaten the person who took his own umbrella | Nadie es amenazado.
+c They show that he has decided to return the umbrella | «I still have it».
+o They prove that the umbrella had been his all along | Era «nearly» del mismo color.
++ They undermine the writer with cheerful self-mockery | Él también se llevó un paraguas ajeno.
+> it was nearly the same colour as mine
+Q synthesis 0 | Which statement best synthesises the essay?
+c Honest people can be recognised by the care with which they return a pen | Él se cree honesto y no lo devuelve.
++ Our petty thefts are less innocent than we claim, yet they help to bind us together | Une la confianza con la burla de sí mismo.
+r The law ought to be changed so that small objects are shared by everybody | No propone cambiar la ley.
+e Private property is an outdated idea that offices would be wise to abandon | No generaliza a toda la propiedad.
+> I am aware that an argument of this kind is exactly what one would expect from a man with eleven pens.
+T The accountant's pen has never gone missing since he chained it. | «It has never been lost».
+F The writer paid for most of his pens. | Solo recuerda haber comprado uno.
+N Ines has asked the writer to replace her pen. | No han hablado del tema; no se dice nada de reemplazarlo.
+
+## ghostwriter | I Have Written Eleven Autobiographies | Interview
+The woman who opens the door has been, at various times, a racing driver, a famous chef and a mountaineer with nine toes. Her own name, which appears on none of these books, will not appear here either. She makes excellent coffee, asks more questions than she answers, and has been a ghostwriter for twenty-two years.
+
+Let us start with the obvious question. Isn't it a kind of fraud?
+
+People adore that question, and they generally ask it while wearing a suit that they didn't sew. Nobody supposes that a president writes every line of his speeches. What troubles us, I think, is the word "I", because we feel that it ought to be the one thing a person can't send out to be done. But these are people who have spent thirty years learning to drive a car round a corner at a speed that would kill you, and it would be strange if they had also found the time to learn what to do with a paragraph. They have the life, and I have the commas.
+
+How does one begin to sound like somebody else?
+
+By letting them be boring. In the first sessions they give me the stories they have told a hundred times, which are as smooth as pebbles and about as informative. I nod and wait, and around the third afternoon they run out, and there is an awkward gap, and into the gap comes something like, "My father never saw me race, you know. He said that he had something on the stove." There's your book, and everything else is a matter of working out why he was cooking.
+
+And the voice itself?
+
+I listen for what they avoid, because everyone has a word that they walk around. The chef never once said "hungry"; she would say "when things were tight", or "in the early days". So I kept it out for two hundred pages, and then, in the chapter about her mother, I used it, once. She rang me at midnight to ask how I had known that she would say that. She never had said it, and by the end of the call she was quite sure that she remembered writing it herself.
+
+Doesn't that worry you?
+
+It ought to worry everybody, for I have had clients quote my sentences back to me in later interviews, with tears in their eyes, as things that had come to them on a glacier. I used to find it funny. But I've begun to suspect that it is merely a visible case of what goes on in all of us. You tell a story well one evening, people laugh, and by the next year you remember the telling and not the event. I am only a professional version of that one good evening.
+
+Have you ever refused to write something?
+
+I don't write what I know to be false, and I don't write what will hurt a person who can't answer back. In between there is a wide and rather muddy field. The mountaineer wanted to say that he had felt no fear. I had his diaries, in which the word occurs on every second page, in capitals. I didn't argue. I wrote the chapter with no fear in it, as requested, and I read it aloud to him, slowly. At the end he was silent for a while, and then he said, "He sounds like an idiot, doesn't he?" We did it again from the diaries.
+
+Is it hard to see the book in a shop with someone else's face on the cover?
+
+It was, the first time. I stood there like a mother at a school gate, and I believe I actually moved it to the front of the table. Now what I feel is more like what a tailor must feel at a wedding: I look at the shoulders, and if they sit well, I have a drink. The difficulty is at parties. Someone tells me that they have just read a marvellous book, so honest, you could hear him talking, and I have to ask what it's about.
+
+Would you write your own?
+
+I tried. A publisher offered me rather a lot of money for it, which is to say about a third of what the mountaineer got for his toe, and I sat down in January with all my techniques and full of confidence. By March I had forty pages, and they were perfectly good, and I didn't believe a word of them. I caught myself nodding and waiting for the third afternoon.
+
+And did it come?
+
+[She gets up at this point to see to something in the kitchen, and is gone for some time.]
+
+I'm so sorry, where were we? I had something on the stove.
+? How does the ghostwriter find the real story of her clients? | She lets them tell their usual stories and waits until they say something unprepared, and she listens for the words that they avoid. | wait/waits/patient/patience/silence/gap/nod/nods/let/lets/boring ; avoid/avoids/word/words/unprepared/unexpected/spontaneous/secret/hidden/third/listen/listens
+? What is the significance of the end of the interview? Give evidence. | She avoids the question about her own book with the same excuse that the driver's father used, so she reveals more than she intends. | avoid/avoids/avoided/escape/evade/evades/hide/hides/excuse/refuses/reveal/reveals ; stove/kitchen/father/cooking/same/driver/repeats/echo
+Q inference 3 | Why does she mention the suit?
++ To suggest that we accept hidden helpers in other fields | Nadie cose su traje, y a nadie le parece un fraude.
+o To explain that she used to work as a tailor | Más tarde solo se compara con uno.
+r To complain that interviewers are badly dressed | El traje es una analogía.
+c To admit that she feels like a criminal | Se defiende de esa acusación.
+> Nobody supposes that a president writes every line of his speeches.
+Q inference 3 | What does she mean by "They have the life, and I have the commas"?
+o She envies the adventures of the people she meets | No se dice.
+c Her part of the work is the more important one | No compara la importancia.
+r Her clients make too many mistakes in punctuation | Las comas representan toda la escritura.
++ Each side contributes what the other lacks | Ellos tienen la experiencia; ella, el oficio de escribir.
+> it would be strange if they had also found the time to learn what to do with a paragraph
+Q inference 5 | What is wrong with the stories told in the first sessions?
+c They are so shocking that she cannot use them | Son aburridas, no escandalosas.
++ Repetition has worn away whatever was revealing in them | Son lisas «como guijarros».
+r They are about cooking and not about racing | El padre y la cocina salen después.
+o They have usually been copied from other books | No se menciona.
+> as smooth as pebbles and about as informative
+Q inference 7 | Why did she use the word "hungry" only once?
+r The chef used it too often in conversation | Justamente nunca lo decía.
+c The chef had asked her not to use it at all | La clienta nunca lo pidió.
+o The publisher considered it unsuitable for a cookbook | No se dice.
++ Its long absence would give it greater force | Lo evitó doscientas páginas para que doliera.
+> So I kept it out for two hundred pages
+Q inference 9 | What conclusion does she draw from clients who quote her?
+r Glaciers inspire people to speak beautifully | Las frases eran de ella.
+c Famous people are less honest than everybody else | Dice que nos pasa a todos.
++ All memory is shaped by the way in which it has been told | Recordamos el relato y no el hecho.
+o Her contracts ought to forbid them to do it | No se menciona.
+> you remember the telling and not the event
+Q inference 11 | How did she persuade the mountaineer to change his mind?
+c She argued with him until he gave in | «I didn't argue».
++ She let him hear how his own version sounded | Se la leyó en voz alta, despacio.
+r She threatened to publish his diaries | Solo los usó cuando él aceptó.
+o She asked his family to speak to him | No se dice.
+> I read it aloud to him, slowly
+Q vocabulary 11 | "In between there is a wide and rather muddy field." What is this field?
+c Rules that every ghostwriter is obliged to follow | Ahí justamente no hay reglas claras.
+o Subjects that readers find too dull to read about | No habla de eso.
+r Places that her clients have had to cross on foot | Es una metáfora moral.
++ Cases in which right and wrong are hard to tell apart | Entre lo falso y lo dañino hay muchos casos dudosos.
+> I don't write what I know to be false
+Q inference 13 | Why does she have to ask what the "marvellous book" is about?
+c She has forgotten most of what she has written | No es olvido: es discreción.
+r She is not interested in books about other people | Vive de escribirlos.
+o She wants to know whether they have really read it | No se dice.
++ She must hide the fact that she wrote it | Su trabajo es secreto y debe fingir.
+> you could hear him talking
+Q implication 17 | What does her last remark imply?
+r She is the daughter of the racing driver's father | Es un eco, no un parentesco.
+c She has burned the meal that she was preparing | La frase importa por su eco, no por la comida.
++ She has given away the heart of a story that she cannot write | Repite la excusa del padre: ahí está su propio tema.
+o She wants the interviewer to stay for dinner | No lo invita.
+> is gone for some time
+Q synthesis 0 | Which statement best brings the interview together?
+r She believes that only professional writers have interesting lives | La vida la tienen sus clientes.
++ She can uncover everyone's evasions except, at first sight, her own | Encuentra lo que otros callan y luego calla lo suyo.
+e She has proved that no autobiography has ever contained any truth | No generaliza: no escribe lo que sabe falso.
+c She is bitter because her clients have received all the credit | Hoy lo vive como un sastre en una boda.
+> I listen for what they avoid, because everyone has a word that they walk around.
+T The mountaineer's diaries contradicted his claim that he had felt no fear. | La palabra salía en una de cada dos páginas.
+F The chef had used the word "hungry" in her conversations with the writer. | Nunca lo dijo: lo evitaba.
+N The ghostwriter's own book will be published next year. | Solo sabemos que lo intentó.

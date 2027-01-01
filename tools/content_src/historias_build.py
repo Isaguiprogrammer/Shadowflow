@@ -2,7 +2,7 @@
 """historias.txt -> content/historias_en.json. Después, la voz: python3 tools/content_src/historias_build.py --voz (Piper; deja content/audio/rm/<id>-<capítulo>.m4a y .json)"""
 import json,pathlib,re,sys,subprocess,os
 B=pathlib.Path(__file__).resolve().parent;R=B.parents[1];o={'v':1,'levels':{}};h=c=None;er=[]
-for n,l in enumerate((B/'historias.txt').read_text(encoding='utf-8').splitlines(),1):
+for n,l in enumerate([l for f in('historias.txt','mas/historias_mas.txt','mas2/historias_mas2.txt') if (B/f).exists() for l in (B/f).read_text(encoding='utf-8').splitlines()],1):
     l=l.strip()
     if not l:continue
     if l.startswith('## '):

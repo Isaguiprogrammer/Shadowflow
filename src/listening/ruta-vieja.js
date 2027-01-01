@@ -1,6 +1,6 @@
 /* ===================== RUTA DE LISTENING ===================== */
 const LSD={};
-async function lsLoad(){const k=TL();if(LSD[k])return LSD[k];try{const r=await fetch('content/lp_'+k+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)LSD[k]=await r.json();else if(r.status===404)LSD[k]={}}catch(e){}return LSD[k]||null}
+async function lsLoad(){const k=TL();if(LSD[k])return LSD[k];try{const r=await fetch('content/lp_'+(TL_ACTIVE.includes(k)?k:'en')+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)LSD[k]=await r.json();else if(r.status===404)LSD[k]={}}catch(e){}return LSD[k]||null}
 const lsKey=lv=>TL()+'|'+lv;
 function lsProg(lv){S.lsp=S.lsp||{};return S.lsp[lsKey(lv)]||(S.lsp[lsKey(lv)]={})}
 function lsView(v){const el=$('v-search');el.classList.toggle('lsp',v==='path');S.lsview=v;if(!$('v-search').classList.contains('hide'))renderVbar('search');if(v==='path')lsHome();else{lsStop()}}
@@ -17,7 +17,7 @@ async function lsHome(lv){
   h+='<div class="sheet"><div class="row"><b class="grow">Nivel '+lv+' · '+done+' de '+arr.length+' audios aprobados</b></div><div style="height:8px;border-radius:6px;background:var(--p2);margin-top:8px;overflow:hidden"><div style="height:100%;width:'+Math.round(done/Math.max(1,arr.length)*100)+'%;background:var(--a)"></div></div></div>';
   let rec=false;
   vis.forEach(([t,i],n)=>{const x=pg['t'+i],ok=x&&x.best>=70,r=!ok&&!rec;if(r)rec=true;
-    h+='<button class="sheet ls-card" onclick="lsOpen(\''+lv+'\','+i+')"><div class="row"><b class="grow">'+(n+1)+'. '+esc(t.title)+'<span class="ls-kind">'+esc({dialogue:'Diálogo',monologue:'Monólogo',announcement:'Anuncio',interview:'Entrevista',real:'🎙 Audio real'}[t.kind]||t.kind)+'</span></b>'+(ok?'<span class="badge" style="background:#4ade80;color:#000">✔ '+x.best+'%</span>':x?'<span class="badge">Mejor '+x.best+'%</span>':r?'<span class="badge" style="background:var(--a);color:var(--on)">Siguiente</span>':'')+'</div><span class="msg">'+esc(t.topic||'')+(x?' · '+x.tries+' intento'+(x.tries>1?'s':''):'')+'</span></button>'});
+    h+='<button class="sheet ls-card" onclick="lsOpen(\''+lv+'\','+i+')"><div class="row"><b class="grow">'+(n+1)+'. '+esc(t.title)+'<span class="ls-kind">'+esc({dialogue:'Diálogo',monologue:'Monólogo',announcement:'Anuncio',interview:'Entrevista',real:'🎙 Audio real'}[t.kind]||t.kind)+'</span></b>'+(ok?'<span class="badge" style="background:#4ade80;color:#000">✔ '+n20(x.best)+'</span>':x?'<span class="badge">Mejor '+n20(x.best)+'</span>':r?'<span class="badge" style="background:var(--a);color:var(--on)">Siguiente</span>':'')+'</div><span class="msg">'+esc(t.topic||'')+(x?' · '+x.tries+' intento'+(x.tries>1?'s':''):'')+'</span></button>'});
   el.innerHTML=h;
 }
 function lsHash(str){let h=0;for(let i=0;i<str.length;i++)h=(h*31+str.charCodeAt(i))|0;return Math.abs(h)}

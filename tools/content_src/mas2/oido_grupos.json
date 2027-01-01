@@ -1,0 +1,1129 @@
+{
+ "grupos": [
+  {
+   "t": "can o can't",
+   "e": "✅",
+   "d": "Una sola letra cambia todo: «can» se dice corto y débil; «can't» se dice fuerte, aunque la t casi no se oiga.",
+   "lv": "A1",
+   "s": [
+    {
+     "w": "I can help you.",
+     "y": "I c'n help you.",
+     "d": [
+      "I can't help you.",
+      "I came to help you."
+     ],
+     "es": "Puedo ayudarte.",
+     "n": "«can» suena «kn», casi sin vocal. La fuerza va en «help».",
+     "ac": "us"
+    },
+    {
+     "w": "I can't hear you.",
+     "y": "I CAN' hear you.",
+     "d": [
+      "I can hear you.",
+      "I can't hurt you."
+     ],
+     "es": "No te oigo.",
+     "n": "«can't» se oye fuerte y largo: «káan». La t casi no suena.",
+     "ac": "us"
+    },
+    {
+     "w": "She can drive.",
+     "y": "She c'n drive.",
+     "d": [
+      "She can't drive.",
+      "She can dry it."
+     ],
+     "es": "Ella sabe manejar.",
+     "n": "La fuerza va en «drive»; «can» pasa volando.",
+     "ac": "us"
+    },
+    {
+     "w": "We can't go today.",
+     "y": "We CAN' go today.",
+     "d": [
+      "We can go today.",
+      "We can't go Tuesday."
+     ],
+     "es": "Hoy no podemos ir.",
+     "n": "Si oyes fuerte «káan», es que no se puede.",
+     "ac": "us"
+    },
+    {
+     "w": "Can you see the bus?",
+     "y": "C'n you see the bus?",
+     "d": [
+      "Can't you see the bus?",
+      "Can you sell the bus?"
+     ],
+     "es": "¿Ves el bus?",
+     "n": "Al empezar una pregunta, «can» también es débil: «kn-yu».",
+     "ac": "us"
+    },
+    {
+     "w": "He can't eat fish.",
+     "y": "He CAN' eat fish.",
+     "d": [
+      "He can eat fish.",
+      "He can't eat this."
+     ],
+     "es": "Él no puede comer pescado.",
+     "n": "«can't» lleva fuerza, igual que «fish».",
+     "ac": "us"
+    },
+    {
+     "w": "You can sit here.",
+     "y": "You c'n sit here.",
+     "d": [
+      "You can't sit here.",
+      "You can see it here."
+     ],
+     "es": "Puedes sentarte aquí.",
+     "n": "«can» dura un instante: «yu-kn-SIT».",
+     "ac": "us"
+    },
+    {
+     "w": "Yes, I can.",
+     "y": "Yes, I CAN.",
+     "d": [
+      "Yes, I am.",
+      "No, I can't."
+     ],
+     "es": "Sí, puedo.",
+     "n": "Al final de la frase, «can» sí se dice completo y fuerte.",
+     "ac": "us"
+    }
+   ]
+  },
+  {
+   "t": "¿13 o 30? Precios, horas y fechas",
+   "e": "🕐",
+   "d": "-teen lleva la fuerza al final; -ty la lleva al principio. Escucha dónde cae el golpe.",
+   "lv": "A1",
+   "s": [
+    {
+     "w": "The ticket is thirteen dollars.",
+     "y": "The ticket is thirTEEN dollars.",
+     "d": [
+      "The ticket is thirty dollars.",
+      "The ticket is three dollars."
+     ],
+     "es": "El boleto cuesta trece dólares.",
+     "n": "«thirteen» termina largo: «ther-TÍIN».",
+     "ac": "us"
+    },
+    {
+     "w": "The bus leaves at four forty.",
+     "y": "The bus leaves at four FORdy.",
+     "d": [
+      "The bus leaves at four fourteen.",
+      "The bus leaves at five forty."
+     ],
+     "es": "El bus sale a las cuatro y cuarenta.",
+     "n": "«forty» empieza fuerte y acaba corto: «FÓR-ri».",
+     "ac": "us"
+    },
+    {
+     "w": "My son is sixteen.",
+     "y": "My son is sixTEEN.",
+     "d": [
+      "My son is sixty.",
+      "My son is six."
+     ],
+     "es": "Mi hijo tiene dieciséis.",
+     "n": "Al final de la frase, «-teen» se oye muy claro: «siks-TÍIN».",
+     "ac": "us"
+    },
+    {
+     "w": "I live at number eighty.",
+     "y": "I live at number AYdy.",
+     "d": [
+      "I live at number eighteen.",
+      "I live at number eight."
+     ],
+     "es": "Vivo en el número ochenta.",
+     "n": "«eighty» suena «ÉI-ri», con una t casi como r suave.",
+     "ac": "us"
+    },
+    {
+     "w": "It's the nineteenth of May.",
+     "y": "It's the nineTEENTH of May.",
+     "d": [
+      "It's the ninetieth of May.",
+      "It's the ninth of May."
+     ],
+     "es": "Es el diecinueve de mayo.",
+     "n": "La fuerza está en «-TÍINTH».",
+     "ac": "us"
+    },
+    {
+     "w": "I have fifty minutes.",
+     "y": "I have FIFty minutes.",
+     "d": [
+      "I have fifteen minutes.",
+      "I have five minutes."
+     ],
+     "es": "Tengo cincuenta minutos.",
+     "n": "«fifty» es FÍF-ti: corto al final.",
+     "ac": "us"
+    },
+    {
+     "w": "We need seventeen eggs.",
+     "y": "We need sevenTEEN eggs.",
+     "d": [
+      "We need seventy eggs.",
+      "We need seven eggs."
+     ],
+     "es": "Necesitamos diecisiete huevos.",
+     "n": "Cuenta los golpes: «se-ven-TÍIN».",
+     "ac": "us"
+    },
+    {
+     "w": "Turn to page ninety.",
+     "y": "Turn to page NINEdy.",
+     "d": [
+      "Turn to page nineteen.",
+      "Turn to page nine."
+     ],
+     "es": "Ve a la página noventa.",
+     "n": "«ninety» suena «NÁIN-di», con el final breve.",
+     "ac": "us"
+    }
+   ]
+  },
+  {
+   "t": "to, for, at y from, muy cortas",
+   "e": "🪶",
+   "d": "Estas palabras pequeñas pierden su vocal. Suenan «te», «fr», «et» y «frem».",
+   "lv": "A2",
+   "s": [
+    {
+     "w": "I'm going to the store.",
+     "y": "I'm going t' the store.",
+     "d": [
+      "I'm going through the store.",
+      "I'm going in the store."
+     ],
+     "es": "Voy a la tienda.",
+     "n": "«to» queda en «te», casi pegada a «the».",
+     "ac": "us"
+    },
+    {
+     "w": "This is for you.",
+     "y": "This is f'r you.",
+     "d": [
+      "This is from you.",
+      "These are for you."
+     ],
+     "es": "Esto es para ti.",
+     "n": "«for» suena «fr», sin la o.",
+     "ac": "us"
+    },
+    {
+     "w": "I'm from a small town.",
+     "y": "I'm fr'm a small town.",
+     "d": [
+      "I'm in a small town.",
+      "I'm for a small town."
+     ],
+     "es": "Soy de un pueblo pequeño.",
+     "n": "«from» suena «frem»: escucha la m al final.",
+     "ac": "us"
+    },
+    {
+     "w": "She's at the office.",
+     "y": "She's 't the office.",
+     "d": [
+      "She's in the office.",
+      "She has the office."
+     ],
+     "es": "Ella está en la oficina.",
+     "n": "«at» se queda en «et», y la t casi no se oye.",
+     "ac": "us"
+    },
+    {
+     "w": "I work from nine to five.",
+     "y": "I work fr'm nine t' five.",
+     "d": [
+      "I work for nine to five.",
+      "I work from nine to nine."
+     ],
+     "es": "Trabajo de nueve a cinco.",
+     "n": "Lo fuerte son los números; «from» y «to» pasan rápido.",
+     "ac": "us"
+    },
+    {
+     "w": "Wait for me at the door.",
+     "y": "Wait f'r me 't the door.",
+     "d": [
+      "Wait for me by the door.",
+      "Wait with me at the door."
+     ],
+     "es": "Espérame en la puerta.",
+     "n": "Solo «wait», «me» y «door» se oyen claras.",
+     "ac": "us"
+    },
+    {
+     "w": "I got an email from Ana.",
+     "y": "I got an email fr'm Ana.",
+     "d": [
+      "I got an email for Ana.",
+      "I got a mail for Ana."
+     ],
+     "es": "Recibí un correo de Ana.",
+     "n": "¿De Ana o para Ana? La m de «from» te lo dice.",
+     "ac": "us"
+    },
+    {
+     "w": "Can I talk to you for a minute?",
+     "y": "C'n I talk t' you f'r a minute?",
+     "d": [
+      "Can I talk to you in a minute?",
+      "Can I talk for you for a minute?"
+     ],
+     "es": "¿Puedo hablar contigo un minuto?",
+     "n": "«to you» suena «te-yu» y «for a», «fra».",
+     "ac": "us"
+    }
+   ]
+  },
+  {
+   "t": "of → a, want a → wanna",
+   "e": "🧃",
+   "d": "«of» pierde la v y queda en una «a»; «want a» se dice igual que «wanna».",
+   "lv": "B1",
+   "s": [
+    {
+     "w": "I have a lot of work.",
+     "y": "I have a lotta work.",
+     "d": [
+      "I have a lot at work.",
+      "I had a lot of work."
+     ],
+     "es": "Tengo mucho trabajo.",
+     "n": "«lot of» suena «lára», con una t casi como r suave.",
+     "ac": "us"
+    },
+    {
+     "w": "Get out of the car.",
+     "y": "Get outta the car.",
+     "d": [
+      "Get out the car.",
+      "Get her to the car."
+     ],
+     "es": "Sal del carro.",
+     "n": "«out of» suena «áura».",
+     "ac": "us"
+    },
+    {
+     "w": "Do you want a sandwich?",
+     "y": "Do you wanna sandwich?",
+     "d": [
+      "Do you want the sandwich?",
+      "Do you want this sandwich?"
+     ],
+     "es": "¿Quieres un sándwich?",
+     "n": "«want a» suena «uána». Después viene una cosa, no un verbo.",
+     "ac": "us"
+    },
+    {
+     "w": "I need a couple of days.",
+     "y": "I need a coupla days.",
+     "d": [
+      "I need a couple more days.",
+      "I needed a couple of days."
+     ],
+     "es": "Necesito un par de días.",
+     "n": "«couple of» suena «kápla».",
+     "ac": "us"
+    },
+    {
+     "w": "Most of the time, I walk.",
+     "y": "Mosta the time, I walk.",
+     "d": [
+      "Most of the time, I work.",
+      "Must have the time to walk."
+     ],
+     "es": "La mayor parte del tiempo voy a pie.",
+     "n": "«most of» suena «móusta».",
+     "ac": "us"
+    },
+    {
+     "w": "We're out of milk.",
+     "y": "We're outta milk.",
+     "d": [
+      "We're out with Mick.",
+      "We ordered milk."
+     ],
+     "es": "Se nos acabó la leche.",
+     "n": "«out of» aquí quiere decir «sin». Suena «áura».",
+     "ac": "us"
+    },
+    {
+     "w": "She wants a piece of cake.",
+     "y": "She wants a piece a cake.",
+     "d": [
+      "She wants a piece or a cake.",
+      "She wants to bake a cake."
+     ],
+     "es": "Ella quiere un pedazo de torta.",
+     "n": "«piece of» suena «píisa».",
+     "ac": "us"
+    },
+    {
+     "w": "Do you want a hand with that?",
+     "y": "Do you wanna hand with that?",
+     "d": [
+      "Do you want a hat with that?",
+      "Do you want to hand me that?"
+     ],
+     "es": "¿Quieres que te ayude con eso?",
+     "n": "«want a hand» es «¿te ayudo?», no «¿quieres una mano?».",
+     "ac": "us"
+    }
+   ]
+  },
+  {
+   "t": "¿are o our?",
+   "e": "🏠",
+   "d": "En el habla rápida, «our» suena «ar», igual que «are». El resto de la frase te dice cuál es.",
+   "lv": "B1",
+   "s": [
+    {
+     "w": "Our train is late.",
+     "y": "Ar train is late.",
+     "d": [
+      "Her train is late.",
+      "Are trains late?"
+     ],
+     "es": "Nuestro tren está atrasado.",
+     "n": "Aquí «our» suena «ar», no «áuer».",
+     "ac": "us"
+    },
+    {
+     "w": "Where are our seats?",
+     "y": "Where're ar seats?",
+     "d": [
+      "Where are your seats?",
+      "Where are the seats?"
+     ],
+     "es": "¿Dónde están nuestros asientos?",
+     "n": "Son dos «ar» seguidos: «uér-ar-ar».",
+     "ac": "us"
+    },
+    {
+     "w": "Are our keys on the table?",
+     "y": "Ar ar keys on the table?",
+     "d": [
+      "Are your keys on the table?",
+      "Are the keys on the table?"
+     ],
+     "es": "¿Nuestras llaves están en la mesa?",
+     "n": "El primer «ar» pregunta; el segundo es «nuestras».",
+     "ac": "us"
+    },
+    {
+     "w": "Our kids are at school.",
+     "y": "Ar kids 'r at school.",
+     "d": [
+      "Her kids are at school.",
+      "Our kids had a school."
+     ],
+     "es": "Nuestros hijos están en la escuela.",
+     "n": "«our» y «are» suenan casi igual en la misma frase.",
+     "ac": "us"
+    },
+    {
+     "w": "We sold our old car.",
+     "y": "We sold ar old car.",
+     "d": [
+      "We sold your old car.",
+      "We saw the old car."
+     ],
+     "es": "Vendimos nuestro carro viejo.",
+     "n": "«our old» se une: «a-róuld».",
+     "ac": "us"
+    },
+    {
+     "w": "These are our best photos.",
+     "y": "These 'r ar best photos.",
+     "d": [
+      "These are your best photos.",
+      "These are the best photos."
+     ],
+     "es": "Estas son nuestras mejores fotos.",
+     "n": "Después de «these» hay dos sonidos cortos: «are» y «our».",
+     "ac": "us"
+    },
+    {
+     "w": "Is that our bill?",
+     "y": "Is that ar bill?",
+     "d": [
+      "Is that your bill?",
+      "Is that a bill?"
+     ],
+     "es": "¿Esa es nuestra cuenta?",
+     "n": "«that our» suena «dára».",
+     "ac": "us"
+    },
+    {
+     "w": "Our neighbors are on vacation.",
+     "y": "Ar neighbors 'r on vacation.",
+     "d": [
+      "Your neighbors are on vacation.",
+      "Our neighbors want a vacation."
+     ],
+     "es": "Nuestros vecinos están de vacaciones.",
+     "n": "En «neighbors are», el segundo es «er», aún más corto.",
+     "ac": "us"
+    }
+   ]
+  },
+  {
+   "t": "him y them → 'im y 'em",
+   "e": "🫥",
+   "d": "«them» pierde la th y queda «em». Se parece mucho a «him», que queda «im»: fíjate en la vocal y en de quién se habla.",
+   "lv": "C1",
+   "s": [
+    {
+     "w": "I told them their food was getting cold.",
+     "y": "I told 'em their food was getting cold.",
+     "d": [
+      "I told him his food was getting cold.",
+      "I told her her food was getting cold."
+     ],
+     "es": "Les dije que se les enfriaba la comida.",
+     "n": "«told them» suena «tóuldem»; «their» lo confirma.",
+     "ac": "us"
+    },
+    {
+     "w": "Let them figure it out themselves.",
+     "y": "Let 'em figure it out themselves.",
+     "d": [
+      "Let him figure it out himself.",
+      "Let me figure it out myself."
+     ],
+     "es": "Deja que lo resuelvan solos.",
+     "n": "«let them» suena «lérem». «themselves», al final, lo confirma.",
+     "ac": "us"
+    },
+    {
+     "w": "I've known him since he was born.",
+     "y": "I've known 'im since he was born.",
+     "d": [
+      "I've known them since they were born.",
+      "I've known her since she was born."
+     ],
+     "es": "Lo conozco desde que nació.",
+     "n": "«known him» suena «nóunim».",
+     "ac": "us"
+    },
+    {
+     "w": "Get them to sign it before they leave.",
+     "y": "Get 'em to sign it before they leave.",
+     "d": [
+      "Get him to sign it before he leaves.",
+      "Get me to sign it before they leave."
+     ],
+     "es": "Haz que lo firmen antes de irse.",
+     "n": "«get them» suena «guérem».",
+     "ac": "us"
+    },
+    {
+     "w": "You can't just leave them hanging.",
+     "y": "You can't just leave 'em hanging.",
+     "d": [
+      "You can't just leave her hanging.",
+      "You can't just leave the hanger."
+     ],
+     "es": "No puedes dejarlos esperando así.",
+     "n": "«leave them» suena «líivem».",
+     "ac": "us"
+    },
+    {
+     "w": "Some of them never got the memo.",
+     "y": "Some of 'em never got the memo.",
+     "d": [
+      "Some of him never got the memo.",
+      "Some men never got the memo."
+     ],
+     "es": "Algunos nunca se enteraron.",
+     "n": "«some of them» suena «sámevem», todo junto.",
+     "ac": "us"
+    },
+    {
+     "w": "I wouldn't put it past him.",
+     "y": "I wouldn't put it past 'im.",
+     "d": [
+      "I wouldn't put him past it.",
+      "I wouldn't put it past her."
+     ],
+     "es": "Lo creo muy capaz de hacerlo.",
+     "n": "«past him» suena «pástim».",
+     "ac": "us"
+    },
+    {
+     "w": "Give them the benefit of the doubt.",
+     "y": "Give 'em the benefit of the doubt.",
+     "d": [
+      "Give her the benefit of the doubt.",
+      "Give me the benefit of the doubt."
+     ],
+     "es": "Dales el beneficio de la duda.",
+     "n": "«give them» suena «guívem», con una sola m.",
+     "ac": "us"
+    }
+   ]
+  },
+  {
+   "t": "kinda, sorta, lemme, gimme, dunno",
+   "e": "🛋",
+   "d": "Se oyen a diario entre amigos. Apréndelas de oído, pero no las escribas en un texto formal.",
+   "lv": "C1",
+   "s": [
+    {
+     "w": "It's kind of expensive.",
+     "y": "It's kinda expensive.",
+     "d": [
+      "It's kindly expensive.",
+      "It can't be expensive."
+     ],
+     "es": "Es un poco caro.",
+     "n": "«kind of» suena «káinda» y significa «un poco».",
+     "ac": "us"
+    },
+    {
+     "w": "Let me think about it.",
+     "y": "Lemme think about it.",
+     "d": [
+      "Let him think about it.",
+      "Let me sing about it."
+     ],
+     "es": "Déjame pensarlo.",
+     "n": "«let me» pierde la t: «lémi».",
+     "ac": "us"
+    },
+    {
+     "w": "Give me a second.",
+     "y": "Gimme a second.",
+     "d": [
+      "Give him a second.",
+      "Give me the second."
+     ],
+     "es": "Dame un segundo.",
+     "n": "«give me» pierde la v: «guími».",
+     "ac": "us"
+    },
+    {
+     "w": "I don't know what happened.",
+     "y": "I dunno what happened.",
+     "d": [
+      "I don't know what happens.",
+      "I didn't know what happened."
+     ],
+     "es": "No sé qué pasó.",
+     "n": "«don't know» suena «deNÓU».",
+     "ac": "us"
+    },
+    {
+     "w": "I sort of expected it.",
+     "y": "I sorta expected it.",
+     "d": [
+      "I sort of accepted it.",
+      "I sort out the exit."
+     ],
+     "es": "En cierto modo me lo esperaba.",
+     "n": "«sort of» suena «sórra», parecido a «kinda».",
+     "ac": "us"
+    },
+    {
+     "w": "Let me give you a hand.",
+     "y": "Lemme give you a hand.",
+     "d": [
+      "Let me give him a hand.",
+      "Let me get you a hat."
+     ],
+     "es": "Déjame ayudarte.",
+     "n": "«lemme» va pegado al verbo: «lémi-guiv».",
+     "ac": "us"
+    },
+    {
+     "w": "I kind of want to stay home.",
+     "y": "I kinda wanna stay home.",
+     "d": [
+      "I can't wait to stay home.",
+      "I kind of went to stay home."
+     ],
+     "es": "Como que prefiero quedarme en casa.",
+     "n": "Dos reducciones juntas: «káinda uána».",
+     "ac": "us"
+    },
+    {
+     "w": "Give me a call when you get there.",
+     "y": "Gimme a call when you get there.",
+     "d": [
+      "Give him a call when you get there.",
+      "Give me a call when they get there."
+     ],
+     "es": "Llámame cuando llegues.",
+     "n": "«give me a» suena «guímia».",
+     "ac": "us"
+    }
+   ]
+  },
+  {
+   "t": "La -ed que casi no se oye",
+   "e": "👻",
+   "d": "La -ed se pierde cuando la palabra que sigue empieza con consonante. Búscala en el resto de la frase.",
+   "lv": "C1",
+   "s": [
+    {
+     "w": "We talked to the manager last week.",
+     "y": "We talk' t' the manager las' week.",
+     "d": [
+      "We talk to the manager every week.",
+      "We took the manager out last week."
+     ],
+     "es": "Hablamos con el gerente la semana pasada.",
+     "n": "En «talked to» se oye una sola t. Quien avisa del pasado es «last week».",
+     "ac": "us"
+    },
+    {
+     "w": "She asked them to wait outside.",
+     "y": "She ast them to wait outside.",
+     "d": [
+      "She has to wait outside.",
+      "She'll ask them to wait outside."
+     ],
+     "es": "Les pidió que esperaran afuera.",
+     "n": "«asked» suena «ast»: la k desaparece.",
+     "ac": "us"
+    },
+    {
+     "w": "They fixed the problem overnight.",
+     "y": "They fix' the problem overnight.",
+     "d": [
+      "They fix the problem every night.",
+      "They faced the problem overnight."
+     ],
+     "es": "Arreglaron el problema de un día para otro.",
+     "n": "Entre la x y la th, la -ed es apenas un golpecito.",
+     "ac": "us"
+    },
+    {
+     "w": "He finished the report on his own.",
+     "y": "He finish' the report on his own.",
+     "d": [
+      "He finishes the report on his own.",
+      "He'll finish the report on his own."
+     ],
+     "es": "Terminó el informe él solo.",
+     "n": "Sin la «iz» de «finishes», tiene que ser pasado.",
+     "ac": "us"
+    },
+    {
+     "w": "I used to live around here.",
+     "y": "I use' t' live around here.",
+     "d": [
+      "I used it to live around here.",
+      "I usually live around here."
+     ],
+     "es": "Antes vivía por aquí.",
+     "n": "«used to» suena «iústa», con una sola t.",
+     "ac": "us"
+    },
+    {
+     "w": "She worked through the night.",
+     "y": "She work' through the night.",
+     "d": [
+      "She works through the night.",
+      "She walked through the night."
+     ],
+     "es": "Trabajó toda la noche.",
+     "n": "Si fuera presente, oirías la s de «works».",
+     "ac": "us"
+    },
+    {
+     "w": "He moved to the coast in March.",
+     "y": "He move' t' the coast in March.",
+     "d": [
+      "He moves to the coast in March.",
+      "He'll move to the coast in March."
+     ],
+     "es": "Se mudó a la costa en marzo.",
+     "n": "No hay s ni «'ll»: queda el pasado, aunque la d se pierda.",
+     "ac": "us"
+    },
+    {
+     "w": "They cancelled the trip at the last minute.",
+     "y": "They cancel' the trip at the las' minute.",
+     "d": [
+      "They can't sell the trip at the last minute.",
+      "They'll cancel the trip at the last minute."
+     ],
+     "es": "Cancelaron el viaje a último momento.",
+     "n": "La d se pierde delante de la t de «trip».",
+     "ac": "us"
+    }
+   ]
+  },
+  {
+   "t": "whatcha, howdja, dontcha, ain't",
+   "e": "🏎",
+   "d": "Preguntas que salen de un solo golpe, como una palabra. «ain't» es coloquial: entiéndelo, pero no lo uses en el trabajo.",
+   "lv": "C2",
+   "s": [
+    {
+     "w": "What are you getting at?",
+     "y": "Whatcha getting at?",
+     "d": [
+      "What are you getting?",
+      "What did you get at?"
+     ],
+     "es": "¿Qué estás insinuando?",
+     "n": "«what are you» suena «uácha».",
+     "ac": "us"
+    },
+    {
+     "w": "How did you pull that off?",
+     "y": "Howdja pull that off?",
+     "d": [
+      "How do you pull that off?",
+      "How did he pull that off?"
+     ],
+     "es": "¿Cómo lo lograste?",
+     "n": "«how did you» suena «háudya». «pull off» es lograr algo difícil.",
+     "ac": "us"
+    },
+    {
+     "w": "Don't you think it's a bit much?",
+     "y": "Dontcha think it's a bit much?",
+     "d": [
+      "Don't they think it's a bit much?",
+      "Do you think it's a bit much?"
+     ],
+     "es": "¿No te parece un poco exagerado?",
+     "n": "«don't you» suena «dóuncha».",
+     "ac": "us"
+    },
+    {
+     "w": "Why didn't you speak up sooner?",
+     "y": "Why didn'tcha speak up sooner?",
+     "d": [
+      "Why don't you speak up sooner?",
+      "Why didn't he speak up sooner?"
+     ],
+     "es": "¿Por qué no lo dijiste antes?",
+     "n": "«didn't you» suena «dídncha».",
+     "ac": "us"
+    },
+    {
+     "w": "It ain't over till it's over.",
+     "y": "It ain't over till it's over.",
+     "d": [
+      "It went over till it's over.",
+      "It can't be over till it's over."
+     ],
+     "es": "Esto no se acaba hasta que se acaba.",
+     "n": "«ain't» suena «éint»: aquí es «isn't».",
+     "ac": "us"
+    },
+    {
+     "w": "What have you got to lose?",
+     "y": "Whatcha got to lose?",
+     "d": [
+      "What did you have to lose?",
+      "What have they got to lose?"
+     ],
+     "es": "¿Qué tienes que perder?",
+     "n": "«what have you» también se reduce a «uácha».",
+     "ac": "us"
+    },
+    {
+     "w": "Where did you get that idea?",
+     "y": "Where'dja get that idea?",
+     "d": [
+      "Where do you get that idea?",
+      "Where did he get that idea?"
+     ],
+     "es": "¿De dónde sacaste esa idea?",
+     "n": "De «did you» queda «dya», pegado a «where».",
+     "ac": "us"
+    },
+    {
+     "w": "You've got a nerve, haven't you?",
+     "y": "You've got a nerve, haven'tcha?",
+     "d": [
+      "You've got a nerve, have you?",
+      "You've got a nerve, haven't they?"
+     ],
+     "es": "Qué descaro el tuyo, ¿no?",
+     "n": "«haven't you» suena «jávencha». No es una pregunta: es un reproche.",
+     "ac": "us"
+    }
+   ]
+  },
+  {
+   "t": "La t británica que se traga",
+   "e": "🥤",
+   "d": "En buena parte de Reino Unido, la t entre vocales o al final se corta en la garganta, como una pausa muy breve.",
+   "lv": "C2",
+   "s": [
+    {
+     "w": "I've got a bit of a situation.",
+     "y": "I've go' a bi' of a situation.",
+     "d": [
+      "I've got a big old situation.",
+      "I've caught a bit of the situation."
+     ],
+     "es": "Tengo un pequeño problema.",
+     "n": "Dos cortes seguidos: «go'-a bi'-ov».",
+     "ac": "uk"
+    },
+    {
+     "w": "It's not what it looks like.",
+     "y": "I's no' wha' i' looks like.",
+     "d": [
+      "It's not what he looks like.",
+      "It's now what it looks like."
+     ],
+     "es": "No es lo que parece.",
+     "n": "Cuatro t, y ninguna se oye completa.",
+     "ac": "uk"
+    },
+    {
+     "w": "Put it in the water.",
+     "y": "Pu' i' in the wa'er.",
+     "d": [
+      "Put it in the warmer.",
+      "Pull it in the water."
+     ],
+     "es": "Ponlo en el agua.",
+     "n": "«water» suena «uóo-a», con un corte en medio.",
+     "ac": "uk"
+    },
+    {
+     "w": "He couldn't get a better deal.",
+     "y": "He couldn' ge' a be'er deal.",
+     "d": [
+      "He could get a better deal.",
+      "He couldn't get a bigger deal."
+     ],
+     "es": "No pudo conseguir un trato mejor.",
+     "n": "«better» suena «bé-a». La n de «couldn't» es la que niega.",
+     "ac": "uk"
+    },
+    {
+     "w": "That's a totally different matter.",
+     "y": "Tha's a to'ally differen' ma'er.",
+     "d": [
+      "That's a totally different manner.",
+      "That's the total of a different matter."
+     ],
+     "es": "Eso es un asunto muy distinto.",
+     "n": "«matter» suena «má-a». Compara: «manner» tiene una n clara.",
+     "ac": "uk"
+    },
+    {
+     "w": "I might have left it at the office.",
+     "y": "I migh' 've lef' i' a' the office.",
+     "d": [
+      "I may have left at the office.",
+      "I might have lived at the office."
+     ],
+     "es": "Puede que lo haya dejado en la oficina.",
+     "n": "«might» acaba en un corte y «it at» casi desaparece.",
+     "ac": "uk"
+    },
+    {
+     "w": "What a brilliant little gadget.",
+     "y": "Wha' a brillian' li'le gadget.",
+     "d": [
+      "What a brilliant middle gadget.",
+      "What a brilliant litter gadget."
+     ],
+     "es": "Qué aparatito tan genial.",
+     "n": "«little» suena «lí-ol», con el corte en lugar de las dos t.",
+     "ac": "uk"
+    },
+    {
+     "w": "Let's cut it out, shall we?",
+     "y": "Le's cu' i' ou', shall we?",
+     "d": [
+      "Let's cut her out, shall we?",
+      "Let's carry it out, shall we?"
+     ],
+     "es": "Dejemos ya eso, ¿sí?",
+     "n": "«cut it out» suena «ka'-i'-au'»: tres cortes en tres palabras.",
+     "ac": "uk"
+    }
+   ]
+  },
+  {
+   "t": "¿Dónde empieza la palabra?",
+   "e": "🔍",
+   "d": "La consonante final salta a la palabra que sigue, y una frase puede oírse como otra. Aquí decide el sentido.",
+   "lv": "C2",
+   "s": [
+    {
+     "w": "She gave me an ice pack for my knee.",
+     "y": "She gave me a-nice pack for my knee.",
+     "d": [
+      "She gave me a nice pack for my knee.",
+      "She gave me a nice pat on my knee."
+     ],
+     "es": "Me dio una bolsa de hielo para la rodilla.",
+     "n": "«an ice» y «a nice» suenan casi igual: la rodilla te dice que es hielo.",
+     "ac": "us"
+    },
+    {
+     "w": "Put some more ice in my drink.",
+     "y": "Put some mo-rice in my drink.",
+     "d": [
+      "Put some more rice in my drink.",
+      "Put some more spice in my drink."
+     ],
+     "es": "Ponle más hielo a mi bebida.",
+     "n": "«more ice» suena casi como «more rice»: en una bebida, lo lógico es el hielo.",
+     "ac": "us"
+    },
+    {
+     "w": "That's the reason I stayed.",
+     "y": "That's the rea-so-nai stayed.",
+     "d": [
+      "That's the recent high state.",
+      "That's the reason I'd stay."
+     ],
+     "es": "Por eso me quedé.",
+     "n": "«reason I» suena «rii-se-nái».",
+     "ac": "us"
+    },
+    {
+     "w": "We all ended up at an uncle's house.",
+     "y": "We a-len-de-du-pa-ta-nuncle's house.",
+     "d": [
+      "We all ended up at my uncle's house.",
+      "We're landed up at an uncle's house."
+     ],
+     "es": "Todos terminamos en la casa de un tío.",
+     "n": "Una cadena: «en-de-da-pa-ra-NÁN-kl».",
+     "ac": "us"
+    },
+    {
+     "w": "I can't stand it any longer.",
+     "y": "I can't stan-di-ta-ny longer.",
+     "d": [
+      "I can't stand a tiny longer.",
+      "I can understand it no longer."
+     ],
+     "es": "No lo soporto más.",
+     "n": "«stand it any» suena «stán-di-ré-ni».",
+     "ac": "us"
+    },
+    {
+     "w": "He takes after his aunt.",
+     "y": "He tay-ksaf-ter hi-zant.",
+     "d": [
+      "He takes after his son.",
+      "He takes half to his aunt."
+     ],
+     "es": "Se parece a su tía.",
+     "n": "«his aunt» suena «ji-SÁNT»: la s pasa a la vocal.",
+     "ac": "us"
+    },
+    {
+     "w": "An awful lot of it is old news.",
+     "y": "A-naw-ful lo-to-vi-ti-zold news.",
+     "d": [
+      "A waffle out of it is old news.",
+      "An awful lot of it is sold news."
+     ],
+     "es": "Gran parte de eso ya se sabía.",
+     "n": "«of it is old» suena «o-vi-ri-SÓULD»: la s de «is» se pega a «old».",
+     "ac": "us"
+    },
+    {
+     "w": "It was an honest mistake.",
+     "y": "It wa-za-no-nest mistake.",
+     "d": [
+      "It was a nice mistake.",
+      "It was the honest mistake."
+     ],
+     "es": "Fue un error sin mala intención.",
+     "n": "La h de «honest» no suena, así que la n se une: «a-NÓ-nest».",
+     "ac": "us"
+    }
+   ]
+  }
+ ],
+ "lvViejos": {
+  "wanna, gonna, gotta": "A2",
+  "did you → didja": "B1",
+  "Palabras que casi no se oyen": "A2",
+  "Dos palabras que suenan como una": "A2",
+  "La t y la d que desaparecen": "B1",
+  "Los cortos: 'll, 've, 'd": "B2",
+  "should have → shoulda": "B2",
+  "La h que se cae": "B2",
+  "Números y finales que confunden": "A1"
+ },
+ "vozConW": [
+  "¿13 o 30? Precios, horas y fechas",
+  "¿Dónde empieza la palabra?"
+ ],
+ "ip": {
+  "'em": "əm",
+  "'r": "ɚ",
+  "'t": "ət",
+  "'ve": "əv",
+  "ar": "ˌɑɹ",
+  "ast": "ˈæst",
+  "can'": "kˈæn",
+  "cancel'": "kˈænsəl",
+  "coupla": "kˈʌplə",
+  "didn'tcha": "dˈɪdntʃə",
+  "dunno": "dənˈoʊ",
+  "finish'": "fˈɪnɪʃ",
+  "fix'": "fˈɪks",
+  "fr'm": "fɹəm",
+  "gimme": "ɡˈɪmi",
+  "haven'tcha": "hˈævəntʃə",
+  "howdja": "hˈaʊdʒə",
+  "kinda": "kˈaɪndə",
+  "lemme": "lˈɛmi",
+  "lotta": "lˈɑɾə",
+  "mosta": "mˈoʊstə",
+  "move'": "mˈuv",
+  "outta": "ˈaʊɾə",
+  "sorta": "sˈɔɹɾə",
+  "talk'": "tˈɔk",
+  "use'": "jˈus",
+  "whatcha": "wˈʌtʃə",
+  "where're": "wˈɛɹɚ",
+  "work'": "wˈɜɹk",
+  "a'": "əʔ",
+  "be'er": "bˈɛʔə",
+  "bi'": "bˈɪʔ",
+  "brillian'": "bɹˈɪljənʔ",
+  "couldn'": "kˈʊdnʔ",
+  "cu'": "kˈʌʔ",
+  "differen'": "dˈɪfɹənʔ",
+  "ge'": "ɡˈɛʔ",
+  "go'": "ɡˈɒʔ",
+  "i'": "ɪʔ",
+  "i's": "ɪʔs",
+  "le's": "lˈɛʔs",
+  "lef'": "lˈɛfʔ",
+  "li'le": "lˈɪʔəl",
+  "ma'er": "mˈæʔə",
+  "migh'": "mˈaɪʔ",
+  "no'": "nˈɒʔ",
+  "ou'": "ˈaʊʔ",
+  "pu'": "pˈʊʔ",
+  "tha's": "ðˈæʔs",
+  "to'ally": "tˈəʊʔəli",
+  "wa'er": "wˈɔːʔə",
+  "wha'": "wˈɒʔ"
+ }
+}

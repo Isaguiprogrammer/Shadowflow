@@ -111,3 +111,497 @@ c Waiting would soon disappear if companies were better organised | No propone e
 e People only ever behave well when nobody is in charge of them | No generaliza tanto.
 r Ordinary shops should copy the clever methods used by airports | Esos métodos le parecen siniestros.
 > I know where I stand, quite literally
+
+## corpse | Playing Dead | Acting | interview | guion F=bf_lily M=bm_fable
+F: Owen Tranter has been on television for nineteen years, and you've almost certainly seen him. He's been found in a canal, in a library and, I think twice, in a freezer. Owen, you play corpses.
+M: I do. I'm lying down in all my best work.
+F: How does anyone get into that?
+M: By accident. I was meant to have a line. I was a butler, and I was supposed to say, "Dinner is served, my lady." They changed the script over lunch, and by two o'clock I was under the dining table. But I was, er, I was very good under there. The director said that he'd completely forgotten about me.
+F: And you took that as a compliment?
+M: In my line of work, there isn't a higher one. A bad corpse is one that you notice. You're watching the detective, she's just worked out who did it, and your eye goes to my chest, because you want to catch me breathing. At that point I've ruined the scene, and I haven't moved.
+F: So what's the trick? Do you hold your breath?
+M: Everybody thinks that. If you hold it, you go red, and then you're the healthiest-looking man in the room. No, you breathe very low, down in the stomach, and you wait until the detective speaks. People look at whoever's speaking. It isn't about keeping still. It's about choosing your moment.
+F: It must get rather dull, though.
+M: You'd think so, but I hear everything. Actors are terribly careful around a microphone, and they're terribly careful around each other, but nobody's careful around a body. I've heard two marriages end. In one case, the husband hadn't been informed.
+F: Do you ever pass these things on?
+M: I'm dead. It makes one very discreet.
+F: And what does your family make of it?
+M: My mother kept a scrapbook. She used to tell the neighbours that I was "in crime". But there was one film where they pull a sheet up over my face, and she could never watch it. She'd go and put the kettle on. Every single time, and I was generally sitting next to her on the sofa.
+F: Has it changed how you feel about the real thing?
+M: It's made me less worried about being dead, and a good deal more worried about the people standing round. They never know what to do with their hands.
+F: And is there a role that you still dream of?
+M: Oh, the butler. I've been practising that line for nineteen years.
+? Why was the director's remark a compliment? | Because a good corpse goes unnoticed: if viewers look at him, he spoils the scene. | notice/noticed/unnoticed/forget/forgot/forgotten/invisible/attention/look/looking/see/seen ; corpse/body/dead/scene/good/job/job's/role/part/work/spoil/ruin/distract
+? Why does he hear so many secrets at work? | People forget that he's there, so they talk freely in front of him, as if he were really dead. | forget/careful/ignore/notice/there/dead/body/corpse/invisible ; talk/say/speak/secret/secrets/private/marriage/marriages/freely/hear/open/openly
+Q tone 2 | How does he speak about his career here?
++ With dry humour at his own expense | Su mejor trabajo es estar tumbado.
+c With bitterness at his lack of success | Se ríe de ello, no se queja.
+r With pride in his most energetic roles | Habla de estar tumbado, no de acción.
+o With envy of the better-known actors | No menciona a otros actores.
+> I'm lying down in all my best work.
+Q inference 4 | What did the director's remark show?
++ That he'd blended into the set perfectly | Hacía de muerto tan bien que nadie lo notó.
+r That his line had been cut by mistake | Cambiaron el guion a propósito.
+c That he'd been a disappointment on the day | Dice que lo hizo muy bien.
+o That the director was overworked that week | No se habla de eso.
+> he'd completely forgotten about me
+Q inference 6 | How can he ruin a scene without moving?
++ By making viewers curious about him | Miran si respira y olvidan a la detective.
+r By giving away the murderer's name | Eso lo descubre la detective.
+c By being too dull to be noticed at all | Que no lo noten es lo ideal.
+o By forgetting what he's meant to say | Un muerto no tiene texto.
+> A bad corpse is one that you notice.
+Q detail 8 | When does he take a breath?
++ While someone else has the viewers' attention | Todos miran a quien habla.
+c As soon as the camera has been switched off | Respira durante la escena.
+r Whenever his face is starting to turn red | Rojo se pone quien aguanta el aire.
+o After the detective has given him a signal | No hay ninguna señal.
+> People look at whoever's speaking.
+Q implication 10 | What does he imply about one of the marriages?
++ He learned that it was over before the husband did | El marido todavía no lo sabía.
+c The husband had told him about it in confidence | El marido no sabía nada.
+r The couple had been married in secret on the set | Oyó un final, no una boda.
+e Everyone in the studio had known about it for years | Solo cuenta lo que oyó él.
+> In one case, the husband hadn't been informed.
+Q inference 14 | Why did his mother go and put the kettle on?
++ The image upset her, even though she knew it was false | Lo tenía vivo a su lado, y aun así sufría.
+c She'd grown bored of seeing the same scene again and again | No era aburrimiento: no podía mirarlo.
+r She disapproved of a son who was involved in crime | «In crime» son las series policíacas.
+o She wanted to offer something to drink to the neighbours | Los vecinos no estaban allí.
+> she could never watch it
+Q synthesis 18 | What does his last answer suggest?
++ For all his skill at being ignored, he'd still like to be heard | Sueña con su única frase.
+e He regrets every hour that he has ever spent on a studio floor | Habla de su trabajo con cariño.
+c He's about to be given the part that he lost all those years ago | Es un sueño, no un plan.
+r He's thinking of leaving television to work in a grand house | Quiere el papel, no el empleo.
+> I've been practising that line for nineteen years.
+
+## gerald | A Bridge Called Gerald | Local politics | dialogue | guion M=bm_lewis F=bf_isabella
+M: Tell me that it isn't true.
+F: It's true, Councillor. We've counted them twice. Eleven thousand votes, and just over nine thousand were for Gerald.
+M: Gerald's a goose.
+F: He was a goose. He passed away in the spring, which I think gave him a certain momentum.
+M: We've spent six million pounds on that bridge. There's a duchess coming to open it. I am not asking a duchess to cut a ribbon on Gerald.
+F: With respect, it was your idea to let the public decide.
+M: I wanted them to decide from the list! There were some perfectly good names on the list.
+F: There were four. Unity Bridge, Progress Bridge, Riverside Bridge and, er, yours.
+M: That was a suggestion from the committee.
+F: It was a suggestion from you, to the committee. I took the minutes.
+M: Be that as it may. Why on earth would anybody name a bridge after a bird that bit people?
+F: He bit two joggers and an inspector. He was rather fond of everyone else. Look, the old bridge was shut for eleven years. We promised a new one at every meeting, in every leaflet. And all that time, people stood on the bank in the rain, waiting for a ferry, and the only one who ever turned up when he was supposed to was Gerald.
+M: So it's a protest.
+F: That's what I thought, to begin with. Then I read the comments. One woman says that her little boy didn't speak for months after they moved here, and that the first word he said was "goose".
+M: Oh, for heaven's sake.
+F: I'm only telling you what's in the box.
+M: Couldn't we, I don't know, discover an irregularity?
+F: We could. And then we'd be the people who stole a bridge from a dead goose, three months before an election.
+M: Well, when you put it like that.
+F: The way I see it, you've got two speeches. In one of them, you explain to nine thousand people why they're wrong. In the other, you tell them that you knew him personally.
+M: I did know him personally. He had hold of my trousers for ten minutes at the opening of the car park.
+F: There you are, then. That's your first line.
+M: And what am I supposed to say to the duchess?
+F: I rang her office this morning. She'd like to know if there's going to be a statue.
+? Why did so many people vote for Gerald? | He was always there while they waited years for the bridge, so they were fond of him, and perhaps tired of the council's promises. | there/fond/love/loved/liked/affection/reliable/company/turned up/always/popular/sympathy/died ; bridge/years/wait/waited/waiting/ferry/promise/promises/council/boy/protest/bank
+? Why does she advise him not to cancel the result? | It would look ridiculous and dishonest just before an election, and he'd lose votes. | election/votes/vote/voters/lose/popular/unpopular ; stole/steal/stealing/bad/ridiculous/dishonest/unfair/angry/look/goose/image/cheat/cheating
+Q inference 4 | What does she mean by "a certain momentum"?
++ His death had won him sympathy | Murió en primavera, antes de la votación.
+r He'd moved fast for an old bird | No habla de su velocidad.
+c His supporters had lost interest | Sacó más de nueve mil votos.
+o Someone had cheated on his behalf | Contaron los votos dos veces.
+> He passed away in the spring
+Q implication 10 | Why does she mention the minutes?
++ To hint that she can prove whose idea it was | Lo dejó escrito en el acta.
+r To complain that the meeting went on too long | «Minutes» aquí es el acta.
+c To accept her share of the blame for the list | Le recuerda que la idea fue de él.
+o To ask for a more important job on the committee | No pide nada.
+> It was a suggestion from you, to the committee.
+Q inference 12 | Why does she bring up the years without a bridge?
++ To explain how a goose came to seem more dependable than the council | Gerald aparecía; el puente, no.
+c To argue that the council deserves some credit for having been so patient | Más bien critica sus promesas.
+r To show that the ferry had been a better service than any bridge could be | La gente esperaba bajo la lluvia.
+o To remind him that the new bridge had cost far more than it should have | Del precio habló él.
+> We promised a new one at every meeting, in every leaflet.
+Q inference 14 | What did the comments teach her?
++ That real affection lay behind the vote | Lo del niño no es una burla.
+c That the whole thing had been a protest | Eso pensaba antes de leerlos.
+o That children had been allowed to take part | El voto parece ser de la madre.
+e That nobody had cared about the other names | Solo cambia lo que ella creía del motivo.
+> That's what I thought, to begin with.
+Q inference 17 | What is the councillor really proposing?
++ Finding an excuse to throw out the result | Quiere «descubrir» un fallo que le convenga.
+r Having the bridge checked for dangerous faults | La irregularidad sería del voto.
+c Counting again, so that the result is beyond doubt | Quiere anularlo, no confirmarlo.
+o Asking the police to look into the goose's death | No habla de eso.
+> Couldn't we, I don't know, discover an irregularity?
+Q tone 20 | What is she doing when she describes the two speeches?
++ Steering him, tactfully, to the only sensible choice | Una opción suena absurda a propósito.
+c Warning him that he'll be unpopular whichever he picks | La segunda le ganaría simpatías.
+r Asking him to rehearse them both before the ceremony | No son discursos ya escritos.
+o Offering to stand up and speak to the crowd in his place | Hablaría él.
+> you explain to nine thousand people why they're wrong
+Q synthesis 24 | What is the irony of the ending?
++ The guest whom he was afraid of offending is delighted | La duquesa hasta pregunta por una estatua.
+c The guest whom he was so keen to impress won't be coming | Nada indica que no venga.
+r The guest has understood that the statue will be of her | La estatua sería del ganso.
+o The guest had secretly voted for the goose several times | No se dice.
+> She'd like to know if there's going to be a statue.
+
+## plum-cake | Cook Until Done | Cooking | monologue | guion M=bm_george v=1.0
+M: My grandmother's recipe for plum cake is eleven words long. I have it here, on the back of an electricity bill. "Butter, sugar, eggs, flour, the plums. Not too hot. Until done." I've been making it for twenty years, and I still couldn't tell you what it says.
+M: For a long time, I thought that she was hiding something. People do, you know. There's an aunt in every family who'll hand you the recipe with great ceremony, and forget to mention the lemon. But my grandmother wasn't secretive. She simply couldn't imagine a person who didn't know how much butter. It would've been like giving someone directions to the door, and starting with how to stand up.
+M: Now, modern recipes have gone the other way. They give you grams, they give you minutes, they give you a photograph, so that you can see how badly it's going. And they lie. They all tell you that onions will turn golden in five minutes. I've cooked in restaurants for half my life, and I've never met that onion. It takes forty. Every cook knows it, and so does every editor, but nobody's going to print it, because you'd shut the book and order a pizza.
+M: But the onions aren't the serious lie. The serious one is that if you do as you're told, you'll get the cake. You won't. You'll get a cake. Your oven isn't my oven. Your plums have had a different summer. All that a recipe can tell you is what somebody did once, on one particular afternoon. It can't stand beside you and say, "Wait. Smell that. Now."
+M: And that, of course, is how it used to be done. Nobody learned it from the back of a bill. You learned it by being in the way. I was about seven, I was on a stool, and I was mainly there for the plums. If you'd asked me what I was learning, I'd have said, "Nothing."
+M: Last month, my niece asked me for the recipe. So I sat down to do it properly: weights, temperatures, the lot. It came to four pages. I read it through, and there wasn't a thing wrong with it, and there wasn't a cake in it anywhere. So I tore it up, and I sent her the eleven words. And underneath, I wrote down the times of the trains.
+? Why did he tear up the four pages? | They were correct, but they couldn't teach her what matters: that is learned by cooking beside someone. | correct/right/wrong/accurate/detail/details/exact/weights/instructions/written/words/pages/recipe ; teach/learn/learned/together/beside/person/show/smell/feel/experience/watch/watching/practice/cake
+? According to him, how do modern recipes lie? | They give false cooking times, and they promise that anyone who follows the steps will get the same result. | time/times/minutes/five/forty/onion/onions/long/quick ; same/result/follow/promise/cake/oven/different/guarantee/instructions/steps/pizza/readers
+Q inference 2 | Why did his grandmother leave out the quantities?
++ She took that knowledge for granted | No concebía que alguien no lo supiera.
+c She meant to protect a family secret | Él lo pensó, pero no era reservada.
+r She'd forgotten them in her old age | No habla de su memoria.
+o She thought that measuring was vulgar | No dice nada parecido.
+> She simply couldn't imagine a person who didn't know how much butter.
+Q tone 3 | How does he regard the photographs in recipe books?
++ With amusement: they mostly show us our own failures | Sirven para ver lo mal que te sale.
+c With gratitude: they've saved him from many a disaster | Es una broma, no un elogio.
+r With anger: they're often pictures of a different dish | No dice que sean falsas.
+o With envy: they're far better than any that he's taken | No habla de sus fotos.
+> so that you can see how badly it's going
+Q inference 3 | Why is the truth about onions never printed?
++ It would put people off cooking | Cerrarías el libro y pedirías una pizza.
+c It hasn't been noticed by editors | Todos los editores lo saben.
+r It's only true of restaurant kitchens | Lo ha visto siempre, en cualquier cebolla.
+o It would make the books too expensive | No se habla del precio.
+> you'd shut the book and order a pizza
+Q implication 4 | What is the point of "Your plums have had a different summer"?
++ No two cooks ever start from the same place | Ni el horno ni la fruta son iguales.
+r Fruit should only be picked late in the year | No da consejos de cosecha.
+c Good fruit will make up for a bad recipe | Habla de diferencias, no de calidad.
+o His own plums are superior to everyone else's | No presume de sus ciruelas.
+> Your oven isn't my oven.
+Q inference 5 | How did children learn, according to him?
++ By hanging around while others worked | Estaba en medio, en un banquito.
+r By annoying the cook until she gave in | «In the way» es estorbar sin querer.
+c By following the instructions on the bill | Nadie aprendía del papel.
+o By being given small jobs from an early age | Él solo iba a comer ciruelas.
+> I was mainly there for the plums
+Q implication 6 | What do the times of the trains amount to?
++ An invitation to come and learn beside him | Lo importante se aprende en persona.
+c A polite refusal to share what he knows | Quiere enseñárselo, pero en la cocina.
+r A rough guide to how long it should bake | Son horarios, no minutos de horno.
+o A reminder that he'll soon be going away | No dice que vaya a viajar.
+> there wasn't a cake in it anywhere
+Q synthesis 0 | Which idea holds the whole talk together?
++ Some knowledge has to be handed on in person, however well it's written down | Lo que falta es alguien al lado.
+e Written recipes have never been of any use, and they ought not to be printed | Él mismo usa y envía uno.
+c A recipe that's detailed enough can take the place of even the best teacher | Las cuatro páginas no bastaron.
+r Families should be more open about the secrets of their favourite dishes | Su abuela no guardaba secretos.
+> It can't stand beside you and say
+
+## nobodys-fault | The Vampire List | Work | dialogue | guion F=bf_isabella M=bm_daniel v=0.98
+F: Thanks for making the time, Owen. Before we start, this isn't a disciplinary meeting. I'm just trying to find out how eleven thousand customers were wished a happy hundred-and-fiftieth birthday on Tuesday.
+M: I pressed the button. You can write that down, and we can all go to lunch.
+F: I could, but then it'd happen again in June, with somebody else's finger. Talk me through the afternoon.
+M: Well, I'd been asked to tidy up the customer list. Some of the dates of birth were blank, and the system won't accept a blank. So it fills in the earliest date it's got, which is a hundred and fifty years ago.
+F: And who knew that?
+M: Everyone on the second floor. It's a bit of a running joke. We call them the vampires.
+F: So there's a known fault, with a nickname, and nobody had reported it.
+M: It had been reported. Twice, I think. It was marked "low priority", because at that point the birthday emails didn't exist. Marketing added them in the spring.
+F: And did anyone tell marketing about the vampires?
+M: You'd have to ask them. I imagine they'd say that nobody told them there was anything to be told.
+F: You see why I'm not terribly interested in your finger.
+M: I do, and it's decent of you. But, with respect, I was the last person who could have stopped it. There was a box on the screen that said, "Are you sure?" And I clicked "yes".
+F: How many times a day do you see that box?
+M: Forty? Fifty?
+F: And how often have you clicked "no"?
+M: I'm not sure I knew that you could.
+F: Then it isn't a safeguard. It's a ritual. What would have made you stop?
+M: A number. If it had said, "You're about to write to eleven thousand people," I'd have gone and fetched someone.
+F: That's the most useful sentence I've heard all week. It's going at the top of the report.
+M: And my name?
+F: Under "recommendations". Not under "causes".
+M: People will still call me the vampire guy.
+F: Oh, for years, I should think. For what it's worth, we had four hundred replies. It's the most popular email we've ever sent. The director would like to know whether we could do it again on purpose.
+? Why isn't she interested in blaming Owen? | The real cause was a known fault that nobody had fixed, so anyone could have made the same mistake. | fault/system/known/process/problem/cause/communication/nobody ; anyone/again/somebody/else/fixed/happen/mistake/repeat/prevent
+? What is wrong with the "Are you sure?" box? | People see it so often that they always click "yes" without thinking. | often/many/times/forty/always/automatic/automatically/habit/ritual/routine ; click/yes/thinking/reading/read/think/stop/useless/warning
+Q inference 2 | What is Owen doing when he says that they can all go to lunch?
++ Offering to take the blame and end the matter | Asume la culpa para acabar rápido.
+c Suggesting that somebody else was responsible | Dice que el botón lo apretó él.
+r Inviting her to discuss the problem over a meal | El almuerzo es una forma de decir «listo».
+o Complaining that the meeting has run too long | La reunión acaba de empezar.
+> I pressed the button. You can write that down
+Q inference 3 | Why does she mention "somebody else's finger"?
++ Changing the person wouldn't solve the problem | La falla seguiría ahí en junio.
+r She suspects that a colleague helped him | No busca a otro culpable.
+c She believes that he should be replaced | Dice que no es un asunto disciplinario.
+o She's planning to press the button herself | No habla de hacerlo ella.
+> then it'd happen again in June
+Q inference 8 | Why was the fault marked "low priority"?
++ It did no harm at the time | Aún no existían los correos de cumpleaños.
+c It hadn't been noticed by anybody | Lo reportaron dos veces.
+o It would've been too expensive to fix | No habla de costos.
+r It only affected the marketing team | Ellos llegaron después, en primavera.
+> because at that point the birthday emails didn't exist
+Q tone 10 | What does Owen's remark about marketing imply?
++ Each team could claim that it hadn't been warned | Nadie avisó que había algo que avisar.
+c Marketing had been told and chose to ignore it | Él cree que nadie les dijo nada.
+e Marketing is to blame for everything that happened | Él mismo reconoce su parte.
+o Each team would rather work without the other | No habla de eso.
+> nobody told them there was anything to be told
+Q vocabulary 17 | "It isn't a safeguard. It's a ritual." What is her point?
++ People do it without its protecting anyone | Nadie lee ya ese aviso.
+c People take it far too seriously | Es al revés: nadie le hace caso.
+r People perform it together every morning | «Ritual» aquí es un gesto vacío.
+o People believe that it brings them luck | No habla de suerte.
+> Then it isn't a safeguard.
+Q inference 21 | What does she mean to do with Owen's name?
++ Give him credit for a good idea | Irá en la parte de las recomendaciones.
+c Leave it out of the report altogether | Sí va a aparecer.
+r List him among the reasons for the error | «Not under causes».
+o Put him in charge of the second floor | No habla de ascensos.
+> Under "recommendations". Not under "causes".
+Q synthesis 23 | What is ironic about the outcome?
++ The blunder pleased people more than any planned message | Hasta el director quiere repetirlo.
+c The customers were so offended that they left | Fue el correo más popular.
+r The director had wanted the emails to go out | Se enteró después.
+o The replies all came from real vampires | Es solo el apodo de la lista.
+> It's the most popular email we've ever sent.
+
+## handwritten | Thirty Pages | Communication | monologue | guion F=bf_emma v=0.97
+F: Last month, I was asked to sign a birthday card at work, and I discovered that I'd forgotten how to write. I don't mean spelling. I mean that my hand, which can type a thousand words before breakfast, produced something that looked like the record of a minor earthquake.
+F: So I set myself a modest task. For thirty days, I'd write one page by hand, to one person, and post it. I expected it to be charming. I hadn't expected to feel so exposed. On a screen, I delete my way towards sounding clever. On paper, every change of heart is there for all to see, crossed out but perfectly legible. My brother rang to ask what I'd been about to call his new kitchen.
+F: Then there's the pace. A pen moves far more slowly than a thought, and for the first week I found that maddening. After a while, I noticed that the delay was doing something for me. By the time I'd reached the end of a sentence, I'd often stopped believing it, and the next one was better for it.
+F: I should be careful here. There's a certain sort of article that claims that the pen is noble and the keyboard is ruining our souls, and it's invariably been typed. I've no wish to go back to copying out invoices. My grandmother, who did precisely that for thirty years, thinks that my experiment is hilarious. She's eighty-eight, and she sends me voice messages.
+F: But the replies told me something. Of the thirty people I wrote to, nineteen answered, and only four did so by hand. The rest sent a photograph, and it was nearly always the same photograph: my letter, on a fridge, or a desk, or, in one case, in a frame. Nobody, as far as I'm aware, has ever framed an email of mine, and some of them have been rather good.
+F: I suspect that what they'd kept wasn't what I'd said, which was mostly about the weather. It was the evidence that, for twenty minutes, I hadn't been doing anything else. That used to be simply the cost of writing to someone. Now that it isn't, it's turned into the message.
+F: As for the birthday card, my colleague thanked me warmly. She couldn't make out a word of it, she said, but she could tell that I'd made an effort.
+? Why did people keep her letters? | They showed that she'd spent time thinking only about that person. | time/twenty/minutes/effort/attention/thinking ; person/them/only/else/someone/care/cared/evidence/proof/showed
+? What did writing slowly do for her? | It gave her time to question what she was writing, so her sentences improved. | time/slow/slowly/delay/pace/slower ; better/improved/improve/think/question/believing/reconsider/change
+Q inference 1 | What does the "minor earthquake" describe?
++ How shaky her handwriting had become | Su letra parecía un registro de temblores.
+r How surprised her colleagues were | Habla de su letra, no de ellos.
+o How quickly she's able to type | Solo dice que teclea mucho.
+c How badly she'd spelled the words | «I don't mean spelling».
+> produced something that looked like the record of a minor earthquake
+Q inference 2 | Why did her brother ring?
++ He was curious about something she'd crossed out | Se notaba que iba a decir otra cosa.
+c He was unable to read a single word of her letter | Lo tachado se leía perfectamente.
+r He wanted to thank her for praising his kitchen | Sospechaba que no era un elogio.
+o He needed some advice on decorating his home | No pidió consejo.
+> crossed out but perfectly legible
+Q inference 3 | How did her view of the slow pace change?
++ It went from an annoyance to a help | Primero la desesperaba, luego mejoraba sus frases.
+c It went from a pleasure to a burden | Es justo al revés.
+o It went from a game to a serious job | No lo ve como trabajo.
+r It went from a habit to a distant memory | El experimento era nuevo.
+> for the first week I found that maddening
+Q tone 4 | What is she mocking when she says "it's invariably been typed"?
++ Writers who don't live by what they preach | Alaban la pluma, pero usan el teclado.
+c Writers who refuse to use a computer | Todos la usan, y esa es la gracia.
+r People who still copy invoices by hand | Eso lo hacía su abuela por trabajo.
+o People who make too many typing errors | No habla de errores.
+> the pen is noble and the keyboard is ruining our souls
+Q implication 4 | What does her grandmother's example suggest?
++ Those who had to write by hand don't romanticise it | Lo hizo treinta años y hoy manda audios.
+c Older people find new technology hard to accept | Ella la usa con gusto.
+r Older people are offended by modern habits | El experimento le da risa.
+o Those who write by hand live longer than others | No se insinúa eso.
+> She's eighty-eight, and she sends me voice messages.
+Q inference 6 | "It's turned into the message." What has?
++ The time that a letter takes | Hoy el tiempo dedicado dice más que el texto.
+r The news that a letter contains | Solo hablaba del clima.
+o The price of sending a letter | «Cost» aquí no es dinero.
+c The speed with which we reply | Lo valioso es la lentitud.
+> for twenty minutes, I hadn't been doing anything else
+Q synthesis 7 | How does the last anecdote support her argument?
++ The gesture was valued even though the words were lost | No entendió nada y aun así lo agradeció.
+c The card was a failure because nobody could read it | La colega se lo agradeció mucho.
+r Her handwriting had become much clearer by then | Nadie pudo leer la tarjeta.
+o Her colleague preferred the card to the present | No se habla de regalos.
+> she could tell that I'd made an effort
+
+## tree-rings | Ask the Timber | Science | interview | guion F=bf_alice M=bm_george
+F: My guest can look at a plank of wood and tell you not merely how old it is, but what the weather was like while it was growing. Doctor Hale, how does one begin to read a tree?
+M: Patiently. Each year, a tree adds a ring. In a generous year it's wide, and in a dry one it's narrow. So, over a century, you get a sequence, rather like a barcode, and the trees in any one region carry much the same one.
+F: And if the tree's been a roof beam for five hundred years?
+M: All the better. You take the pattern in the beam and slide it along the patterns that you already know, until it locks into place. When it fits, it fits to the year.
+F: That must make you popular with people who own old houses.
+M: Only until I've finished. Last year, I was called to a pub that claimed to be the oldest in the county. It was on the sign, on the menus, on the beer mats. I took a sample from the main beam, and that tree turned out to have been cut down a good hundred and sixty years after the date on the sign.
+F: How did the landlord take it?
+M: He was silent for a bit, and then he asked me whether I'd like lunch, and whether I was absolutely obliged to publish.
+F: And were you?
+M: I was. I put it in a journal that's read by about two hundred people, none of whom, I suspect, drink there. The sign's still up. I had the pie, incidentally. It was excellent.
+F: Does it bother you, spoiling a good story?
+M: I'd say that I swap one story for another. There were holes in that beam that made no sense in a building. It had been part of a ship, you see. So his pub's younger than he'd hoped, but its ceiling has been to sea. I thought he'd be delighted.
+F: Wasn't he?
+M: He said that it wouldn't fit on a beer mat.
+F: Is there anything that the rings can't tell you?
+M: Why. They'll tell me that for eleven years, three centuries ago, nothing grew as it should. They won't tell me who went hungry. For that, I have to walk down the corridor and talk to a historian, which does me good. A ring is a wonderful witness, but it only ever answers the one question.
+? How can he find out the age of a beam? | He compares the pattern of its rings with patterns that are already dated. | ring/rings/pattern/patterns/sequence/barcode ; compare/compares/match/matches/known/know/dated/slide/fits/fit
+? Why does he need historians? | The rings show what happened to the trees, but not how it affected people. | rings/ring/trees/weather/when/what ; people/why/hungry/affected/human/reason/reasons/explain/consequences
+Q detail 2 | Why can trees from the same area be compared?
++ They've lived through the same good and bad years | Por eso sus anillos se parecen.
+c They've all grown at exactly the same speed every year | El ancho cambia según el clima.
+o They were planted by the same people | No habla de quién los plantó.
+r They were used in the same kind of buildings | Lo que importa es el clima.
+> the trees in any one region carry much the same one
+Q inference 6 | What does "Only until I've finished" suggest?
++ His findings often disappoint the owners | A veces la casa es más nueva de lo que dicen.
+o His work tends to damage their homes | No habla de daños.
+c His visits are never very welcome | Al principio sí lo reciben bien.
+r His research takes far too long for them | El problema es el resultado.
+> Only until I've finished.
+Q inference 8 | What was the landlord hinting at?
++ He'd rather the truth stayed quiet | Le ofrece almuerzo y pregunta si debe publicarlo.
+r He'd like to be named in the article | Quiere que no se publique.
+c He didn't believe the result at all | No discute la fecha.
+o He expected to be paid for his time | No habla de dinero.
+> whether I was absolutely obliged to publish
+Q tone 10 | Why does he mention how few people read the journal?
++ To show that the pub's reputation was quite safe | Nadie del pub se va a enterar.
+c To complain that his work deserves more attention | Lo cuenta con humor, no con queja.
+r To explain why he decided against publishing | Sí lo publicó.
+o To encourage listeners to buy a copy | No lo recomienda.
+> none of whom, I suspect, drink there
+Q detail 12 | How did he know that the beam had come from a ship?
++ Certain marks had no purpose in a house | Los agujeros no servían en un edificio.
+c The landlord had heard the story as a boy | El dueño no lo sabía.
+r The rings were wider than they should be | La pista fueron los agujeros.
+o The wood still smelled of salt | No menciona el olor.
+> There were holes in that beam that made no sense in a building.
+Q inference 14 | What does the landlord's reply reveal?
++ He wanted a slogan rather than a better story | Lo del barco es largo para un posavasos.
+c He was thrilled by what he'd found out | No le entusiasmó.
+r He was having new beer mats printed | Es una forma de decir que no le sirve.
+o He'd always suspected that it was a ship | Nada lo indica.
+> it wouldn't fit on a beer mat
+Q implication 16 | What does he admit about his own field?
++ It establishes facts but not their human meaning | Dice cuándo, no quién pasó hambre.
+e It's of little value to anybody else | Lo llama «a wonderful witness».
+c It's made the work of historians unnecessary | Él mismo va a preguntarles.
+o It's often mistaken about the exact dates | Dice que acierta al año.
+> They won't tell me who went hungry.
+
+## auction | Before the Bidding Begins | Auctions | announcement | guion N=bm_fable
+N: Good morning, ladies and gentlemen, and welcome to what I'm told is our four-hundredth sale. A few words before we begin, most of them intended to save you from yourselves.
+N: If you haven't registered, please do so now. You'll be given a card with a number on it, and you raise it when you want to bid. Contrary to popular belief, you won't buy a wardrobe by scratching your nose. In thirty-one years I've only misread a gesture twice, and one of the gentlemen concerned grew very fond of the piano.
+N: The price at which the hammer falls is not the price that you'll pay. We add twenty per cent, and it says so on page two, in letters that I've personally insisted on making larger. Each year, somebody tells me that they weren't warned. You have now been warned.
+N: Everything is sold as seen. That assumes, of course, that you've looked. The viewing room was open for three days, and I noticed that most of you spent them photographing the chandelier. I'd gently encourage you to think about the legs of the dining chairs, which our catalogue describes as showing "some evidence of age". Our catalogue is written by a very tactful young man.
+N: There are two changes to the programme. Lot sixty-two, the portrait of an unknown admiral, has been withdrawn, because a lady rang last night to say that he isn't unknown at all. He's her great-grandfather, and she'd like him back. And lot ninety, described as a pair of vases, is now a vase. We'd rather not discuss it.
+N: A word about nerves. Decide on your limit before we start, write it down, and show it to whoever you came with. The most expensive words in this room are "just one more". They've paid for a good part of my roof.
+N: Finally, please remember that every one of these things belonged to somebody who, at some point, carried it home feeling pleased. It doesn't much matter whether it makes four pounds or four thousand. What matters is that it isn't going back in the van with me. Now, if the gentleman in the third row has quite finished waving to his wife, we'll start with lot one.
+? What advice does he give about limits, and why? | Write down your limit before you start, because it's easy to get carried away and spend too much. | limit/write/decide/before/show/maximum ; spend/much/more/money/expensive/carried/nerves/excited/pay
+? Why has the portrait been withdrawn? | A woman recognised the man as her great-grandfather, and she wants the picture back. | great-grandfather/grandfather/family/relative/ancestor/admiral ; back/recognised/recognized/wants/known/claimed/belongs/lady/woman
+Q inference 2 | What does the story of the piano suggest?
++ A man once bought it without meaning to | Un gesto suyo se tomó como oferta.
+c A man once refused to pay for it | Dice que le tomó cariño.
+r A man once played it during a sale | No habla de tocarlo.
+o A man once sold it to the auctioneer | El que compró fue él.
+> I've only misread a gesture twice
+Q detail 3 | What does he want to make clear about the price?
++ A charge is added to the winning bid | Se suma un veinte por ciento.
+c The winning bid is all that you owe | Dice que no es el precio final.
+r The charge depends on how big the object is | Lo que es más grande es la letra.
+o The charge can be avoided by paying early | No ofrece esa opción.
+> We add twenty per cent
+Q tone 4 | What does he imply by calling the young man "very tactful"?
++ The chairs are in worse shape than the catalogue admits | «Some evidence of age» es una forma amable.
+c The catalogue is too harsh about the furniture | Es demasiado amable.
+r The young man was too shy to speak to buyers | Habla de cómo escribe.
+o The chairs are more valuable than they appear | Aconseja revisar las patas.
+> I'd gently encourage you to think about the legs of the dining chairs
+Q inference 5 | What has probably happened to lot ninety?
++ One of the vases has been broken | Era un par, y ahora queda uno.
+r One of the vases has been sold early | No querría callarlo si fuera eso.
+c A second vase has been added to it | Ahora hay menos, no más.
+o Both vases turned out to be copies | No habla de falsificaciones.
+> described as a pair of vases, is now a vase
+Q inference 6 | How have the words "just one more" paid for his roof?
++ People who bid too much increase his earnings | Gana más cuando la gente se entusiasma.
+c He saved money by setting himself a limit | El límite es para los compradores.
+r He once bought a roof at a sale like this | No lo compró ahí.
+o He charges people who speak during the sale | No existe ese cobro.
+> The most expensive words in this room
+Q implication 7 | What does his remark about the van show?
++ His sympathy has a practical side | Recuerda a los dueños, pero quiere vender todo.
+c His main aim is to get high prices | Dice que eso importa poco.
+r His own furniture is among the lots | Lleva lo que no se vende.
+o His van is too small for so many things | No habla del tamaño.
+> What matters is that it isn't going back in the van with me.
+Q synthesis 7 | What makes his comment about the man in the third row funny?
++ It contradicts what he said about stray gestures | Dijo que nadie compra por un gesto, y avisa.
+c It proves that the man has already bought lot one | La subasta aún no empieza.
+r It shows that he knows the man's family well | Solo lo vio saludar.
+o It suggests that the man's wife is selling the lot | Nada lo insinúa.
+> if the gentleman in the third row has quite finished waving to his wife
+
+## flat-viewing | Deceptively Spacious | Property | dialogue | guion M=bm_lewis F=bf_lily v=0.96
+M: So, this is the hall. As you can see, it's deceptively spacious.
+F: Deceptive in which direction?
+M: Well. If you'd like to breathe in, we can go through to the kitchen.
+F: The advert said that it was "full of original features".
+M: That's the cooker.
+F: I see. And what's that noise?
+M: What noise?
+F: That low, rhythmic sort of thudding.
+M: Ah. That'll be the "vibrant neighbourhood". There's a dance school upstairs. They do stop at nine. Most nights. On Thursdays, it's tap.
+F: You're being remarkably frank, Mr Ellery.
+M: It's my last week. I'm retraining as a gardener, and I've discovered that, with nothing to lose, I rather enjoy it.
+F: Then may I ask you something straight out? Why has this flat been on the market for fourteen months?
+M: Officially, because the owner's "in no hurry to sell". Between ourselves, she's turned down three perfectly good offers. She grew up here. She sometimes comes along to the viewings, pretending to be another buyer, and asks people what they'd do with the back bedroom. Once, she wore a hat.
+F: And what's the right answer?
+M: I've never worked it out. One couple said, "A gym," and she made me take the advert down for a month. Another man said that he'd fill it with model trains, and she very nearly sold it to him on the spot.
+F: Could I see it?
+M: It's just through here. Mind the step.
+F: Oh. Oh, that's lovely. You don't expect the light. And somebody's marked the children's heights on the door frame.
+M: I was told to have that painted over before the photographs. I forgot. I've forgotten about six times now.
+F: It goes up to nineteen seventy-one, and then it just stops.
+M: Yes. I've never liked to ask.
+F: I wouldn't touch this room, you know. I'd put a chair by the window and read, and I'd leave that door exactly as it is.
+M: Would you be prepared to say that slightly louder?
+F: Why?
+M: Because the lady who came in behind us, the one who's been looking at the cooker for ten minutes, isn't a buyer.
+? Why hasn't the flat been sold? | The owner grew up there, and she only wants to sell it to someone who'll respect it. | owner/grew/childhood/family/attached/memories/home ; offers/refuses/refused/turned/respect/right/someone/change/gym/care
+? Why does the agent ask the woman to speak louder? | The owner is listening in the kitchen, and she'd like what the woman said about the room. | owner/lady/she/kitchen/behind/cooker ; hear/listening/listen/heard/like/please/sell/accept/room
+Q tone 2 | What is the woman doing when she asks, "Deceptive in which direction?"
++ Poking fun at the language of the advert | Sugiere que engaña, porque es más chico.
+r Asking the way to the next room | No pregunta por el camino.
+c Admitting that the hall is larger than she'd thought | Da a entender lo contrario.
+o Accusing him of hiding something illegal | Es una broma, no una acusación.
+> Deceptive in which direction?
+Q inference 3 | What does "if you'd like to breathe in" tell us?
++ It's a tight squeeze to the next room | Hay que meter la barriga para pasar.
+c There's a pleasant smell from the kitchen | No habla de olores.
+r The air in the flat isn't very fresh | No se trata del aire.
+o He's worried that she may be nervous | No dice que esté nerviosa.
+> we can go through to the kitchen
+Q inference 5 | What does he mean when he says, "That's the cooker"?
++ It's extremely old | «Original features» suena mejor que «vieja».
+c It's brand new | Sería lo contrario de «original».
+r It's the source of the noise | Del ruido hablan después.
+o It's not included in the price | No habla del precio.
+> That's the cooker.
+Q detail 11 | Why is he so honest with her?
++ He's about to change careers | Es su última semana: será jardinero.
+c He's hoping for a quick sale | No tiene nada que perder ni que ganar.
+o He's an old friend of hers | Lo trata de «Mr Ellery».
+r He's been told to by the owner | La dueña da versiones oficiales.
+> I'm retraining as a gardener
+Q inference 15 | Why did the couple's answer upset the owner?
++ They'd have swept away what the room meant to her | Era su casa de niña, y querían un gimnasio.
+r They'd offered her much less than the flat was worth | Las ofertas eran buenas.
+o They'd recognised her while she was pretending | No se dice.
+c They'd wanted to leave the room just as it was | Querían convertirla en gimnasio.
+> she made me take the advert down for a month
+Q implication 19 | What should we understand by "I've forgotten about six times now"?
++ He's been quietly protecting the marks | No se olvida: no quiere borrarlas.
+c He's become careless in his final weeks | Lo hace a propósito.
+r He's been too busy to call a painter | «Forgotten» es una excusa.
+o He's lost the owner's instructions | Las recuerda muy bien.
+> I was told to have that painted over before the photographs.
+Q synthesis 25 | What does the agent hope will happen?
++ The owner will decide that she's found the right person | Por eso pide que lo repita más fuerte.
+c The owner will leave before the viewing is over | Quiere que escuche.
+r The other buyer will make a higher offer | No hay otra compradora.
+o The woman will buy the old cooker as well | La cocina es solo el pretexto.
+> the one who's been looking at the cooker for ten minutes, isn't a buyer

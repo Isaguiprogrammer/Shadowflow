@@ -26,8 +26,8 @@ o|Let me know if you can come.|Let me know if = avísame si.
 #A wpu2|✍️|Mayúsculas, comas y orden|I · Monday · English · orden SVO
 = siempre mayúscula | I · Monday · July · English · Peru | también idiomas y meses
 = orden | I like football very much. | very much al final
-f|My birthday is in july.|july|July|Los meses van con mayúscula.
-f|I speak english and Spanish.|english|English|Los idiomas van con mayúscula.
+m|Always with a capital letter: ___.|July|summer|morning|birthday|Los meses van con mayúscula; las estaciones, no.
+m|Always with a capital letter, too: ___.|English|language|teacher|lesson|Los idiomas van con mayúscula.
 f|I like very much this song.|like very much this song|like this song very much|very much va después del objeto.
 f|Yesterday went I to the park.|went I|I went|Sujeto antes del verbo.
 f|She has a car red.|car red|red car|El adjetivo va antes del nombre.

@@ -117,3 +117,360 @@ e Shops should be made to leave their doors open | Lo lamenta, pero no lo exige.
 r We ought to visit the half of town we don't know | «Media ciudad» no es un barrio.
 o Everybody should walk to work for their health | No habla de la salud.
 > You've been walking through half a city.
+
+## hotel-guest | An Ordinary Guest | Work | interview | guion M=bm_lewis F=bf_isabella
+M: My guest tonight can't give us her real name, so we'll call her Alice. Alice, you get paid to sleep in hotels. How do I apply?
+F: Everybody asks me that. It sounds like a permanent holiday, but I usually have about ninety things to check before I can take my shoes off.
+M: Ninety? Such as?
+F: How long it takes somebody to answer the phone. Whether the light in the wardrobe works. I also leave a coin under the bed, near the wall. If it's still there the next day, I know how carefully they clean.
+M: That's rather sneaky.
+F: It is, but it isn't a trap. Nobody loses their job over a coin. I tell the owner that the cleaners have twelve minutes per room, and that perhaps they need twenty. More often than not, what looks like laziness turns out to be a lack of time.
+M: Do you ever complain on purpose?
+F: At every hotel. It's the most revealing part. I'll say, for example, that my room's noisy, and then I watch. Anyone can be charming when things are going well. In a good hotel, the person at the desk believes you, apologises once and actually does something. In a bad one, they send you a fruit basket and leave you in the same room.
+M: And do they ever guess who you are?
+F: It happened once, in a tiny place by the sea. The owner brought me breakfast and whispered, "The coin was a nice touch." I'd been so careful! It turned out that I'd never asked about the price, which real guests always do.
+M: Did you still write the report?
+F: Of course. I gave him full marks for observation, and four out of ten for the shower.
+M: Has the job spoiled holidays for you?
+F: Completely. I went away with my sister in May, and on the first night I caught myself counting the towels. She's banned me from bringing a notebook. These days we go camping. There's nothing to inspect in a field, although I have to admit that the grass was uneven.
+? Why does Alice complain on purpose? | She wants to see how the staff behave when there's a problem. | staff/hotel/desk/people/workers/they ; problem/react/reaction/behave/solve/respond/do/wrong/complaint
+? What effect has the job had on her private life? | She can't relax in hotels any more, because she keeps checking everything. | relax/holiday/holidays/enjoy/hotels/camping/spoiled/stop ; checking/check/checks/inspect/inspecting/counting/towels/notices/work
+Q inference 2 | What does Alice want to correct about her job?
++ The idea that it's relaxing | Tiene noventa cosas que revisar.
+o The idea that it's badly paid | No habla de su sueldo.
+r The idea that it's dangerous | Nadie dice eso.
+c The idea that it's hard work | Justamente dice que da trabajo.
+> It sounds like a permanent holiday
+Q inference 6 | What does she often conclude when a room isn't clean?
++ The staff are being rushed | Doce minutos por cuarto no alcanzan.
+c The staff don't care about their work | Dice que parece pereza, pero no lo es.
+e The cleaners ought to be replaced | Nadie pierde el trabajo por eso.
+o The owner hasn't been told the truth | Ella misma se lo explica.
+> what looks like laziness turns out to be a lack of time
+Q inference 8 | What is wrong with sending a fruit basket?
++ It doesn't solve the guest's problem | El huésped sigue en el cuarto con ruido.
+o It costs the hotel too much money | No habla del costo.
+r It shows that they know who she is | Lo harían con cualquiera.
+c It means that nobody has apologised | La canasta ya es una disculpa.
+> they send you a fruit basket and leave you in the same room
+Q detail 10 | How did the owner realise who she was?
++ She'd shown no interest in the cost | Un huésped real siempre pregunta.
+r She'd left a coin in an obvious place | La encontró, pero no fue lo que la delató.
+o She'd written down her real name | No dice nada del registro.
+c She'd complained too much about breakfast | No se quejó del desayuno.
+> I'd never asked about the price, which real guests always do
+Q inference 12 | What does her report about that hotel suggest?
++ She stayed fair although she'd been discovered | Premió lo bueno y anotó lo malo.
+c She refused to write it after being recognised | «Of course» que lo escribió.
+r She gave it top marks for everything | La ducha sacó cuatro de diez.
+o She wanted to punish the owner for guessing | Le puso la nota más alta en observación.
+> I gave him full marks for observation, and four out of ten for the shower.
+Q detail 14 | Why does she go camping now?
++ There's less for her to examine | En un campo no hay nada que revisar.
+o It's cheaper than staying in hotels | No menciona el dinero.
+c Her sister refuses to travel with her | Van juntas.
+r She's writing a report about campsites | Su hermana le prohibió la libreta.
+> There's nothing to inspect in a field
+Q tone 14 | What is funny about her last remark?
++ She's still judging, even in a field | Hasta al pasto le pone un «pero».
+c She's finally learned to ignore details | Nota que el pasto no está parejo.
+r She's blaming her sister for a bad holiday | No culpa a nadie.
+o She's planning to open her own campsite | No dice eso.
+> I have to admit that the grass was uneven
+
+## soap-name | The Name on the Box | Business | dialogue | guion F=bf_emma M=bm_daniel
+F: Right, we need a name for this soap by the end of today. The printer wants the design tomorrow morning. What's left on the list?
+M: Three. "Pure", "Morning Rain" and "Bob".
+F: Who put "Bob" on there?
+M: I did, and I'd like to defend it. I went to the supermarket at lunchtime and photographed the shelf. There are eleven soaps with the word "pure" in the name. If we're number twelve, nobody will ever see us.
+F: OK, so "Pure" is out. What's wrong with "Morning Rain"?
+M: Nothing, it's pretty. But we tested the names on forty people, and when we rang them two days later, only five could remember it. Several said, "Something to do with the weather." Thirty-four remembered Bob.
+F: They remembered it because it's ridiculous.
+M: They remembered it, full stop. And when we asked what sort of soap Bob would be, they said honest, simple and cheap. That's exactly what we've been trying to say for six months, in much longer words.
+F: "Cheap" worries me. We're charging four pounds fifty.
+M: Fair point. Then what about "Robert"?
+F: Ha! Actually, wait. Don't laugh. What if there are two? "Bob" is the everyday bar. "Robert" is from the same family, but with the expensive oils, in a nicer box. People could give it as a present.
+M: I was joking, but that's brilliant.
+F: It only works if the boss agrees, and she hates anything that looks like a joke. We'll need more than forty people.
+M: I can ring another hundred this afternoon, if Sam helps me.
+F: Do it. And find out whether anybody else has already registered the name. I don't want to fall in love with Robert and then discover that he belongs to somebody else.
+M: That happened to my cousin, actually.
+F: With a soap?
+M: No, with a Robert.
+? Why does he think that "Bob" is a better name than the other two? | Most people remembered it, and no other soap sounds like it. | remember/remembered/memorable/memory/forget ; people/other/soaps/different/thirty/simple/honest/test/shelf
+? What is the plan for "Robert"? | It'll be a more expensive soap from the same family, which people can give as a present. | expensive/oils/better/luxury/quality/price ; present/gift/box/family/second/two
+Q inference 4 | What's the problem with "Pure"?
++ It would get lost among similar names | Ya hay once jabones así.
+c It was forgotten by most of the testers | Eso pasó con «Morning Rain».
+o It makes the soap sound too expensive | Nadie dice eso.
+r It was registered by another company | Eso está por averiguarse con «Robert».
+> If we're number twelve, nobody will ever see us.
+Q detail 6 | What did the test show about "Morning Rain"?
++ It was hard to recall | Solo cinco lo recordaron.
+c It was unpleasant to hear | Él dice que es bonito.
+r It was popular with older people | No habla de edades.
+c It was the clear favourite | Ganó «Bob».
+> only five could remember it
+Q inference 8 | What does he mean by "They remembered it, full stop"?
++ The reason doesn't matter to him | Lo importante es que se acuerden.
+c The reason proves that she's right | No le da la razón.
+o The test should be stopped at once | «Full stop» aquí es «y punto».
+r The name should have a full stop in it | No habla de cómo se escribe.
+> They remembered it, full stop.
+Q inference 9 | Why is she worried about the word "cheap"?
++ It doesn't match the price | Costará cuatro libras con cincuenta.
+o It was the boss's own idea | La jefa aún no sabe nada.
+r It's used by eleven other soaps | Esos usan «pure».
+o It would offend their customers | No habla de ofender a nadie.
+> We're charging four pounds fifty.
+Q implication 12 | Where did the idea of two soaps come from?
++ A remark that wasn't meant seriously | Él lo dijo en broma.
+r A suggestion from one of the forty people | Ellos solo hablaron de «Bob».
+o A product he'd seen in the supermarket | Ahí solo vio los «pure».
+c A plan they'd been discussing for months | Se le acaba de ocurrir.
+> I was joking, but that's brilliant.
+Q inference 13 | Why do they need to ask more people?
++ To convince somebody who won't like the idea | A la jefa no le gustan las bromas.
+c To choose between "Pure" and "Morning Rain" | Esos dos ya quedaron fuera.
+r To find out how much they should charge | El precio ya está decidido.
+o To give Sam something useful to do | Sam solo ayudaría a llamar.
+> she hates anything that looks like a joke
+Q tone 18 | What is the joke at the end?
++ His cousin fell for a man who was already taken | «Robert» era una persona.
+r His cousin had the same problem with a product | «No, with a Robert».
+c His cousin married somebody from the company | No dice que se casara.
+o His cousin invented the name before them | No habla de eso.
+> No, with a Robert.
+
+## talk-wrong | Nine Seconds of Silence | Public speaking | monologue | guion M=bm_george
+M: Four years ago, I stood on a stage a good deal bigger than this one, in front of six hundred people, and forgot everything. I don't mean that I lost my place for a second. I mean that I couldn't have told you my own name.
+M: I'd prepared for weeks. In fact, that was the trouble. I'd learned the whole speech by heart, word for word, and I'd repeated it to the bathroom mirror until my family begged me to stop. So when somebody dropped a glass at the back and I missed one sentence, the rest of it fell down like a row of dominoes.
+M: There was a silence. People who were there tell me that it lasted about nine seconds. To me, it felt long enough to grow a beard. Then I did the only thing I could think of. I said, "I'm terribly sorry, I've forgotten what comes next. Does anyone have a question?"
+M: A woman in the third row asked why I'd become an engineer. I told her about my grandfather's radio, which I'd taken apart when I was seven and never managed to put back together. That led to another question, and another. Half an hour later, they had to ask us to leave the room.
+M: Afterwards, I received more messages than I had for any other talk. Not one of them mentioned the silence. What they remembered was the radio, which wasn't even in my speech.
+M: I'm not suggesting that you shouldn't prepare. I prepare more than ever, but differently. I no longer memorise sentences. I learn three ideas and one story, and I trust myself to find the words. If I get lost, I've only lost some words, and there are plenty more where those came from.
+M: So if you're nervous about speaking, remember that the audience hasn't got a copy of your script. They don't know what you've left out. They're not waiting for you to fail. Most of them are simply relieved that it's you up here and not them.
+? Why did he forget the whole speech? | He'd memorised it word for word, so when he missed one sentence, he lost the rest. | memorised/memorized/learned/heart/word/words/memory ; sentence/missed/lost/rest/noise/glass/interrupted/dominoes
+? How does he prepare his talks now? | He learns three ideas and a story, and then he finds the words as he speaks. | ideas/three/story ; words/memorise/memorize/trust/freely/speaks/natural/sentences
+Q inference 2 | According to the speaker, what was wrong with his preparation?
++ It had left him no room for surprises | Un solo ruido lo derrumbó todo.
+c It hadn't been nearly long enough | Se preparó durante semanas.
+r It had been interrupted by his family | Solo le pidieron que parara.
+o It had focused on the wrong subject | No dice que el tema fuera malo.
+> I'd learned the whole speech by heart, word for word
+Q inference 3 | What does he mean by "long enough to grow a beard"?
++ The pause seemed endless to him | Fueron nueve segundos, pero parecieron eternos.
+c The pause was in fact several minutes | Duró unos nueve segundos.
+o The audience had started to look bored | No describe sus caras.
+r The speech was much longer than planned | Habla del silencio, no del discurso.
+> To me, it felt long enough to grow a beard.
+Q detail 4 | What happened after he asked for questions?
++ The conversation went on for a long time | Media hora después tuvieron que echarlos.
+c Nobody in the audience wanted to speak | Una mujer preguntó enseguida.
+o He found his notes and continued the speech | No volvió al discurso.
+r He was asked to leave because he'd failed | Salieron porque se acabó el tiempo.
+> Half an hour later, they had to ask us to leave the room.
+Q inference 5 | What did the messages show him?
++ People value a personal story | Lo que recordaban era la radio.
+r People had felt sorry for him | Nadie mencionó el silencio.
+o People wanted a copy of his speech | No dice que la pidieran.
+c People remember mistakes above all | Nadie habló del error.
+> What they remembered was the radio, which wasn't even in my speech.
+Q reference 6 | "There are plenty more where those came from." What are "those"?
++ Words | Si pierde unas, encuentra otras.
+r Ideas | Solo aprende tres ideas.
+o People | No habla del público ahí.
+r Stories | Aprende una sola historia.
+> If I get lost, I've only lost some words
+Q inference 7 | Why does it help that the audience has no script?
++ They won't notice if something is missing | No saben qué se saltó el orador.
+r They'll have to listen more carefully | No es lo que él destaca.
+c They'll be hoping that the speaker fails | Dice que no esperan eso.
+o They can ask for a copy when it ends | No habla de copias para el público.
+> They don't know what you've left out.
+Q main_idea 0 | What is the main idea of the talk?
++ Knowing your ideas matters more than knowing your lines | Ahora aprende ideas, no frases.
+e Preparing a talk is a waste of time | Dice que se prepara más que nunca.
+c A good speaker never loses his place | A él le pasó, y salió bien.
+r Questions should come before the speech | Fue un recurso de emergencia.
+> I learn three ideas and one story, and I trust myself to find the words.
+
+## old-kitchen | Stop Seven: The Kitchen | History | announcement | guion N=bf_alice
+N: You are now at stop seven. If you can see a very large table and a very small window, you're in the right place. This is the kitchen of Ashcombe House, and it's the room that the family visited least.
+N: In eighteen eighty, nineteen people worked down here. The day began at five, when the youngest maid lit the fires. Her name was Ada Finch, and she was thirteen. We know quite a lot about Ada, because she did something unusual for a servant. She kept a diary, on the backs of old menus.
+N: Look at the row of bells above the door. Each one had a slightly different sound, so the staff knew which room was calling without having to look up. Ada wrote that she heard the dining-room bell in her dreams, and that, for years after she'd left, she would jump to her feet whenever a bicycle went past.
+N: Now turn round and find the narrow opening in the wall. Food was sent upstairs through here by rope. It was designed to keep the meals hot, but it had an unintended effect. Voices travelled down it as clearly as dishes went up. The servants knew about a marriage, a debt and a sale of land long before any of the neighbours. Lady Ashcombe never discovered how.
+N: You may have noticed that there are no chairs. That isn't because they've been lost. In one entry, Ada explains that the cook had them removed, since she believed that anyone who sat down would never get up again.
+N: Ada left in eighteen eighty-six and opened a tea room in the town. According to her daughter, it had the most comfortable chairs in the county. You can see one of them by the exit, and, unlike everything else in this house, you're welcome to sit on it.
+N: When you're ready, go up the stairs on your left and press eight. Please mind your head. The family never had to use these stairs, so it never occurred to anyone to raise the ceiling.
+? How did the servants learn the family's secrets? | They could hear the voices from upstairs through the opening in the wall. | hear/heard/voices/voice/listen/listened/talking ; opening/wall/hole/food/upstairs/kitchen
+? Why did Ada have such comfortable chairs in her tea room? | She'd worked for years in a kitchen where nobody was allowed to sit down. | sit/sat/chairs/standing/stand ; kitchen/cook/worked/allowed/removed/servant/years/house
+Q detail 2 | How do we know so much about Ada's life?
++ She wrote about it herself | Llevaba un diario en menús viejos.
+r Her daughter wrote a book | La hija solo contó lo de las sillas.
+c The family kept notes on her | Las notas eran de ella.
+o The cook spoke to a journalist | No se menciona a ningún periodista.
+> She kept a diary, on the backs of old menus.
+Q inference 3 | Why did Ada jump up when a bicycle went past?
++ Its bell reminded her of her old job | Le sonaba a la campana del comedor.
+o She was afraid of being knocked down | No habla de accidentes.
+c She'd always dreamed of owning one | Con lo que soñaba era con la campana.
+r She thought that a customer had arrived | Era la costumbre de cuando era criada.
+> she heard the dining-room bell in her dreams
+Q vocabulary 4 | What is an "unintended effect"?
++ A result that nobody had planned | Nadie pensó que se oirían las voces.
+c A result that everybody was hoping for | Es justo lo contrario.
+r A result that only appears much later | No tiene que ver con el tiempo.
+o A result that costs a lot of money | No habla de dinero.
+> It was designed to keep the meals hot, but it had an unintended effect.
+Q inference 4 | What was Lady Ashcombe unable to explain?
++ How the staff knew her private affairs | Se oía todo por el hueco de la comida.
+r Why the meals were always cold | El hueco servía para que llegaran calientes.
+o Who had sold the family's land | La venta la sabían ellos mismos.
+c How the neighbours found out first | Los criados lo sabían antes.
+> Lady Ashcombe never discovered how.
+Q inference 5 | What does the detail about the chairs tell us?
++ The cook expected people to keep working | Sentarse era perder tiempo.
+c The cook cared about people's comfort | Las quitó para que no descansaran.
+r The chairs were sold to pay a debt | La deuda era de la familia.
+o The kitchen was too small for furniture | Había una mesa muy grande.
+> anyone who sat down would never get up again
+Q detail 6 | What is special about the chair by the exit?
++ Visitors are allowed to use it | Todo lo demás no se puede tocar.
+r It belonged to Lady Ashcombe | Era del salón de té de Ada.
+c It's the oldest thing in the house | No dice que sea antigua.
+o It was made by Ada's daughter | La hija solo habló de las sillas.
+> you're welcome to sit on it
+Q implication 7 | What does the final remark about the ceiling suggest?
++ The servants' comfort was simply never considered | A nadie se le ocurrió.
+c The family had complained about it for years | La familia no usaba esa escalera.
+e The house was badly built from top to bottom | Solo habla de esa escalera.
+o The stairs were added for today's visitors | Son las del personal de antes.
+> The family never had to use these stairs
+
+## two-boxes | Two Boxes, Dad | Family | dialogue | guion F=bf_lily M=bm_fable
+F: OK, Dad. The new flat has one cupboard. One. So this garage has to become two boxes by Sunday.
+M: Two boxes? I've got two boxes of cables alone.
+F: Let's start there, then. What does this one do?
+M: It's for a printer.
+F: Which printer?
+M: We don't have it any more. But you never know.
+F: Dad, I think we do know. Right, the cables are going. What about these? There must be fifty jam jars.
+M: They're for screws. I was going to sort them by size.
+F: When was that?
+M: Around the time you started school.
+F: I'm thirty-six.
+M: Well, I've been busy. No, put that down, please. Not that one.
+F: It's a broken kite.
+M: It's your kite. You flew it every evening, the summer we moved here. You cried when it hit that tree, and I promised I'd mend it.
+F: I don't even remember that.
+M: No. I do, though. Every time I came in for a hammer, I'd see it and think, I must do that at the weekend.
+F: Oh, Dad. You don't have to keep something for thirty years because you feel guilty about it.
+M: It isn't guilt. Well, perhaps ten per cent. The rest is that I like remembering you at that age. You used to think I could mend anything.
+F: I still do. Who did I ring when my boiler broke?
+M: You rang a plumber.
+F: I rang you first! You said, "Ring a plumber."
+M: That was good advice.
+F: It was. Look, here's what we'll do. The cables and the jars are going. The kite's coming with me.
+M: To your house? You'll never mend it.
+F: No, we will. Saturday, after you move in. You bring the glue, and I'll bring the boys, because they've never flown one.
+M: Then I'd better keep one or two of the jars.
+F: Why on earth?
+M: For the glue, love.
+? Why has the father kept the kite for so long? | He'd promised to mend it, and it reminds him of his daughter when she was little. | promise/promised/mend/repair/fix/guilty/guilt ; daughter/child/little/remember/remembering/memory/memories/reminds/age/young
+? What does the daughter decide to do with the kite? | She'll take it home, and they'll mend it together so that her boys can fly it. | mend/repair/fix/together/take/keep ; boys/sons/children/grandchildren/father/dad/fly/saturday
+Q inference 1 | Why does the garage have to be emptied?
++ The father is moving to a smaller home | En el nuevo solo hay un armario.
+o The daughter wants to park her car there | No habla de estacionar.
+c The daughter is coming to live with him | Ella tiene su propia casa.
+r The father is opening a shop in town | No habla de negocios.
+> The new flat has one cupboard.
+Q tone 7 | What does she mean by "I think we do know"?
++ The cable will never be needed | La impresora ya no existe.
+c The cable might be useful one day | Eso piensa él.
+r The printer is in another box | Ya no la tienen.
+o The cable belongs to a neighbour | No se habla de vecinos.
+> Dad, I think we do know.
+Q inference 11 | Why does she say that she's thirty-six?
++ To show how long he's put the job off | Lo iba a hacer cuando ella era niña.
+r To remind him that he forgot her birthday | No habla de cumpleaños.
+o To explain that she's too old for kites | La cometa aún no ha salido.
+c To prove that she can sort them herself | Quiere botarlos, no ordenarlos.
+> I'm thirty-six.
+Q inference 14 | How did the kite get broken?
++ It flew into something | Chocó contra un árbol.
+o It was left in the rain | No habla de lluvia.
+r It was hit by a hammer | El martillo es lo que él iba a buscar.
+o It fell out of a box | No dice eso.
+> You cried when it hit that tree
+Q inference 18 | What does he miss most?
++ Being his little girl's hero | Ella creía que él arreglaba todo.
+c Having time to repair old things | Tuvo treinta años y no lo hizo.
+o Living near the place where he grew up | No habla de su infancia.
+r Flying the kite with his own father | La cometa era de su hija.
+> You used to think I could mend anything.
+Q inference 21 | What does the boiler story really show?
++ She still turns to him for help | Lo llamó a él antes que a nadie.
+c He's an expert at mending boilers | Le dijo que llamara al plomero.
+r She doesn't trust his advice | Dice que fue un buen consejo.
+o She can't afford a good plumber | No habla de dinero.
+> I rang you first!
+Q synthesis 28 | Why is the father's last answer amusing?
++ He's found an excuse to hold on to his jars | Ya logró salvar algunos frascos.
+c He's finally agreed to throw everything out | Se queda con uno o dos.
+r He's forgotten where he put the glue | No dice que lo perdiera.
+o He's decided to keep the cables as well | Los cables se van.
+> For the glue, love.
+
+## own-voice | Is That Really Me? | Science | monologue | guion F=bf_emma
+F: Try a small experiment after this programme. Record yourself reading a shopping list and then play it back. I can predict your reaction, because almost everyone has it: "I don't really sound like that, do I?" I'm sorry to tell you that you do.
+F: The explanation begins inside your head, quite literally. When other people speak, their voice reaches you through the air. When you speak, you hear yourself in two ways at once. Part of the sound travels through the air, but part of it goes through the bones of your skull, and bone is particularly good at carrying low notes. So the voice you know is deeper and richer than the one everybody else hears.
+F: A recording takes the bones away, so to speak. What's left is thinner and higher, and it feels like a stranger doing a poor impression of you.
+F: That's only half the story, however. In one study, people listened to a series of voices and had to say how attractive they were. Their own voice was among them, but nobody had told them so. They tended to give it a higher mark than other listeners did. In other words, we don't dislike the voice. We dislike finding out that it's ours.
+F: Why should that be? One theory is that a recording lets us hear things we never meant to reveal: that we were nervous, or bored, or trying slightly too hard to be liked. Our friends have known all of this for years, of course, and they invite us to dinner anyway.
+F: The good news is that the feeling fades. The first time I heard myself on the radio, I asked the producer whether the machine was broken. Now I hardly notice. The same is true of anyone who's learning a language. Record yourself regularly, and after a while you'll stop worrying about who is speaking and start to hear what you're saying. That's when you improve.
+F: So keep that recording of the shopping list, and listen to it again next month. You still won't love it, but you might at least be on speaking terms.
+? Why does our voice sound different on a recording? | When we speak, we also hear the sound through our bones, which makes it deeper. | bone/bones/skull/head ; deeper/low/lower/richer/higher/thinner/air/different
+? How can recordings help a language learner? | After a while, you stop worrying about your voice and listen to what you say. | stop/worry/worrying/used/fades/notice/regularly/accustomed ; listen/hear/improve/mistakes/say/saying/attention
+Q detail 2 | What effect do our bones have on our voice?
++ They make it seem lower to us | El hueso lleva bien los sonidos graves.
+c They make it seem louder to others | Solo lo notamos nosotros.
+r They make it reach us more slowly | No habla de velocidad.
+c They make it seem thinner to us | Así suena en la grabación.
+> bone is particularly good at carrying low notes
+Q inference 3 | "A stranger doing a poor impression of you." What is she describing?
++ The odd feeling of hearing yourself recorded | Parece alguien que te imita mal.
+r The way actors learn to copy a voice | No habla de actores.
+o The mistakes made by cheap machines | La máquina no tiene la culpa.
+c The pleasure of recognising your own voice | La sensación es desagradable.
+> What's left is thinner and higher
+Q inference 4 | What was important about the study?
++ People didn't know that they were judging themselves | Nadie les avisó que su voz estaba ahí.
+c People recognised their own voice immediately | No sabían que estaba entre las otras.
+r People were asked to read a shopping list | Ese es el experimento de la locutora.
+o People had been trained to speak on the radio | No se dice nada de eso.
+> Their own voice was among them, but nobody had told them so.
+Q implication 5 | Why does she mention our friends and dinner?
++ To reassure us that our flaws don't put people off | Ya nos conocen y nos quieren igual.
+c To warn us that our friends may be laughing at us | El tono es de consuelo.
+o To suggest that we record a family meal | No propone eso.
+r To show that we're more relaxed when we eat | No habla de la comida.
+> Our friends have known all of this for years
+Q inference 6 | Why did she think that the machine was broken?
++ She didn't believe that it was her real voice | Le pasó lo mismo que a todos.
+r She couldn't hear anything at all | Sí se oyó, y no le gustó.
+o She'd pressed the wrong button | No habla de botones.
+c She'd been told so by the producer | Ella se lo preguntó a él.
+> The first time I heard myself on the radio
+Q detail 6 | What happens if you record yourself often?
++ You begin to focus on your words | Dejas de pensar en tu voz.
+c You begin to hate your voice more | La sensación se va.
+r You begin to speak in a deeper voice | La voz no cambia.
+o You begin to sound like a presenter | No promete eso.
+> start to hear what you're saying
+Q vocabulary 7 | What does "be on speaking terms" mean here?
++ Get on well enough | Es llevarse lo bastante bien para hablarse.
+c Have a serious argument | Es casi lo contrario.
+r Speak more clearly | Habla de la relación con tu voz.
+e Become close friends | Es menos que eso: «at least».
+> You still won't love it

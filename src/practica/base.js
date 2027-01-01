@@ -7,9 +7,11 @@ const hxS=()=>{const g=S.hx&&typeof S.hx==='object'&&!Array.isArray(S.hx)?S.hx:(
 SF_MERGE.push((m,cl,lo)=>{const a=(cl||{}).hx,b=(lo||{}).hx;if(!a&&!b)return;const A=a||{},B=b||{},o=Object.assign({},A,B),nw=(x,y)=>{const r=Object.assign({},x);Object.keys(y||{}).forEach(k=>{if(!r[k]||(y[k].ts||0)>=(r[k].ts||0))r[k]=y[k]});return r};
   ['w','dia'].forEach(k=>o[k]=nw(A[k],B[k]));o.q=nw(A.q,B.q);Object.keys(o.q).forEach(k=>{const x=(A.q||{})[k],y=(B.q||{})[k];if(x&&y)o.q[k]=Object.assign({},o.q[k],{b:Math.max(x.b||0,y.b||0),n:Math.max(x.n||0,y.n||0)})});
   ['his','c4'].forEach(k=>{o[k]={};[A[k],B[k]].forEach(z=>Object.keys(z||{}).forEach(i=>o[k][i]=Object.assign({},o[k][i],z[i])))});o.v=[...new Map([].concat(A.v||[],B.v||[]).map(x=>[x.d,x])).values()].sort((x,y)=>x.d-y.d).slice(-200);m.hx=o});
-const ejGet=f=>EJ.F[f]?Promise.resolve(EJ.F[f]):fetch('content/'+f+'.json?h8').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>EJ.F[f]=d);
+const ejGet=f=>EJ.F[f]?Promise.resolve(EJ.F[f]):fetch('content/'+f+'.json?h10').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>EJ.F[f]=d);
 const EJ_LV=['A1','A2','B1','B2','C1','C2'],ejLv=()=>{const l=hxS().lv;return EJ_LV.includes(l)?l:EJ_LV.includes(S.level)?S.level:'A1'};
 const ejLvs=()=>'<div class="dt-lv" role="group" aria-label="Nivel">'+EJ_LV.map(l=>'<button aria-pressed="'+(l===ejLv())+'" onclick="hxS().lv=\''+l+'\';save();ejDraw()">'+l+'</button>').join('')+'</div>';
+/* listas largas: cuántos van y cuál sigue (el primero sin aprobar después del actual) */
+const ejCt=(n,t)=>'<p class="ej-ct" role="status"><span class="vx-br"><i style="width:'+Math.round(n/t*100)+'%"></i></span>'+(n===t?'Hiciste los '+t:n+' de '+t)+'</p>',ejSig=(t,c,ok)=>{for(let k=1;k<=t;k++){const i=(c+k)%t;if(!ok(i))return i}return -1};
 const ejHead=(t,d)=>'<div class="ej-hd"><h2 tabindex="-1">'+t+'</h2>'+(d?'<p class="msg">'+d+'</p>':'')+'</div>',ejQ=k=>hxS().q[k],ejPill=k=>{const q=ejQ(k);return q?'<span class="ej-n '+(q.b>=60?'ok':'')+'">'+Math.round(q.b/5)+'/20</span>':''};
 /* nota guardada y aviso a Inicio, racha y progreso; pct null = sin nota */
 function ejDone(k,sk,pct,t){const g=hxS(),o=g.q[k]||{b:0,n:0};g.q[k]={b:Math.max(o.b||0,pct==null?100:pct),l:pct==null?100:pct,n:(o.n||0)+1,ts:Date.now()};save();sfDone({sk,pct,pass:pct==null||pct>=60,id:k,t})}

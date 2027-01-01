@@ -70,3 +70,224 @@ Q tone 12 | How does Sam feel at the end?
 c Angry with Nina | Está bromeando con ella.
 r Tired of running | Todavía no han empezado.
 > Come on, Nina, you're too slow!
+
+## no-tent | Eight Bars of Chocolate | Camping | dialogue | guion M=bm_daniel F=bf_lily v=0.84
+M: Ella, are you ready? The bus leaves in an hour.
+F: Almost. I've got the sleeping bags, the torch and the map.
+M: Good. I've packed the food. We've got pasta, apples and eight bars of chocolate.
+F: Eight? We're only going for two nights!
+M: It's going to be cold up there.
+F: OK. And where's the tent? You said you had one.
+M: No, I said my brother had one. I thought you were going to call him!
+F: I didn't call anybody! So we're going camping without a tent.
+M: Wait, I'll phone him now. Jack? Hi! Can we borrow your tent? Oh. Oh, really?
+F: What did he say?
+M: He's using it this weekend. He's going to the same lake as us!
+F: No! What are we going to do?
+M: It's fine. His tent is big enough for four people, so we can sleep there.
+F: Great! But he'll want half the chocolate.
+? Why don't they have a tent? (Puedes responder en español.) | Each of them thought that the other one was going to bring it. | thought/think/pensó/pensaba/pensaban/creía/creyó/other/otro/otra/misunderstood/malentendido/call/called/llamar/llamó ; brother/jack/hermano/tent/carpa/tienda/bring/traer/borrow/prestar/pedir
+Q detail 2 | What has Ella got?
++ A map | Tiene el mapa, la linterna y los sacos.
+r Some pasta | La comida la lleva él.
+c A tent | Nadie tiene la carpa.
+> I've got the sleeping bags, the torch and the map.
+Q detail 4 | How long is their trip?
++ Two nights | Ella dice que son solo dos noches.
+r Four nights | Cuatro es para cuántos es la carpa.
+r Eight nights | Ocho son los chocolates.
+> We're only going for two nights!
+Q inference 5 | Why does he want so much chocolate?
++ Because of the weather | Dice que va a hacer frío.
+o Because it was cheap | No habla del precio.
+r Because his brother likes it | Aún no sabe que va su hermano.
+> It's going to be cold up there.
+Q detail 11 | Where is Jack going this weekend?
++ To the same place as them | Va al mismo lago.
+c To his brother's house | Él también se va de campamento.
+o To a music festival | No se habla de ningún festival.
+> He's going to the same lake as us!
+Q detail 13 | What are they going to do about the problem?
++ Share Jack's tent | Caben cuatro personas.
+o Buy a new tent | No hablan de comprar una.
+c Stay at home | Van a ir de todas formas.
+> His tent is big enough for four people, so we can sleep there.
+
+## octopus | Meet Doris | Animals | announcement | guion N=bf_isabella v=0.82
+N: Hello, everybody, and welcome to Bay Aquarium. Please stand behind the blue line, and don't touch the glass. This is Doris, our octopus.
+N: Doris is three years old. She has eight arms and three hearts, and she can change colour in a second. At the moment she's brown, so she's probably relaxed.
+N: She's also very clever. Last year, we lost some crabs every night, and nobody knew why. So we put a camera in the room. Every evening, Doris climbed out of her tank, ate a crab next door and went home again!
+N: Now there's a heavy lid on her tank. In ten minutes, you can watch her have lunch. After that, we'll visit the penguins. Any questions? Oh, look! She's turning red. I think she heard the word "lunch".
+? What was happening to the crabs? (Puedes responder en español.) | Doris was getting out of her tank at night and eating them. | doris/octopus/pulpo/she/ella ; ate/eat/eating/comía/comer/comió/come/climbed/out/salía/salió/escaped/escapaba
+Q detail 1 | What can't visitors do?
++ Touch the glass | Pide no tocar el vidrio.
+c Ask questions | Ella misma pregunta si hay dudas.
+o Take photos | No habla de fotos.
+> don't touch the glass
+Q detail 2 | What does her brown colour probably mean?
++ She's relaxed | Así está cuando está tranquila.
+r She's hungry | Se pone roja al oír «lunch».
+o She's old | Solo tiene tres años.
+> At the moment she's brown, so she's probably relaxed.
+Q detail 3 | How did they discover the problem?
++ With a camera | La pusieron en la sala.
+o With a new lock | No habla de cerraduras.
+r With a blue line | La línea es para los visitantes.
+> So we put a camera in the room.
+Q inference 4 | Why is there a heavy lid on the tank?
++ To keep Doris inside | Antes se escapaba cada noche.
+o To keep the water warm | No habla de la temperatura.
+c To keep the crabs in there | Los cangrejos están al lado.
+> Now there's a heavy lid on her tank.
+Q detail 4 | What are the visitors going to see after Doris's lunch?
++ The penguins | Van después del almuerzo.
+r The crabs | Los cangrejos son de la historia.
+o The sharks | No habla de tiburones.
+> After that, we'll visit the penguins.
+
+## garage-call | A Call from the Garage | Cars | monologue | guion M=bm_lewis v=0.8
+M: Hello, Mrs Patel. This is Steve from the garage. I'm calling about your car.
+M: The engine is fine, so don't worry. You only need a new battery. It costs seventy pounds, and I can change it this afternoon.
+M: You told me about a strange noise when you turned left. Well, I found it! There was a tin of soup under the back seat. When you turned, it rolled across the floor.
+M: I also found a glove, three pens and a library book. I looked inside the book, and I'm sorry to say it's two years late!
+M: The soup is on my desk. You can collect the car any time after four, but we close at half past five. Thank you. Bye!
+? What was making the strange noise? (Puedes responder en español.) | A tin of soup was rolling under the back seat. | soup/sopa/tin/can/lata ; seat/asiento/floor/piso/suelo/rolled/rolling/rodaba/rodando/under/debajo/turned/giraba/car/carro/auto
+Q detail 2 | What does the car need?
++ A battery | Es lo único que hay que cambiar.
+c An engine | El motor está bien.
+r A back seat | Debajo del asiento estaba la lata.
+> You only need a new battery.
+Q reference 3 | "Well, I found it!" What did he find?
++ The cause of the noise | Era una lata que rodaba.
+r The library book | De eso habla después.
+o The car keys | No menciona las llaves.
+> You told me about a strange noise when you turned left.
+Q inference 4 | What does Mrs Patel probably need to do?
++ Take a book back | El libro lleva dos años de retraso.
+r Buy some pens | Los lapiceros estaban en el carro.
+o Make some soup | La sopa ya está en lata.
+> I'm sorry to say it's two years late!
+Q detail 5 | Where is the soup now?
++ On Steve's desk | La sacó del carro.
+c Under the back seat | Ahí estaba antes.
+o In Steve's kitchen | No habla de su cocina.
+> The soup is on my desk.
+Q detail 5 | When can she collect the car?
++ At five o'clock | Puede ir entre las cuatro y las cinco y media.
+c At three o'clock | Tiene que ser después de las cuatro.
+c At six o'clock | A las cinco y media cierran.
+> You can collect the car any time after four, but we close at half past five.
+
+## giant-pumpkin | The Biggest Pumpkin | Competitions | interview | guion F=bf_alice M=bm_george v=0.84
+F: I'm at the village show with Oscar Webb. Oscar, congratulations! How heavy is your pumpkin?
+M: Thank you! It's two hundred and ten kilos. That's heavier than me, my wife and our dog together.
+F: Amazing! How did you do it?
+M: I gave it sixty litres of water every day. And I played music to it in the evenings.
+F: Music? Does that really work?
+M: I don't know, but my neighbour didn't play any music, and his pumpkin came second!
+F: And how did you bring it here?
+M: That was the hardest part. Six friends helped me to put it on a lorry. We drove very slowly. It took an hour, and I live five minutes away!
+F: What are you going to do with it now?
+M: We're going to make soup. I think we'll have soup until next summer.
+? What did Oscar do to grow such a big pumpkin? (Puedes responder en español.) | He gave it a lot of water every day and played music to it. | water/agua/litres/litros ; music/música/musica/played/sing/evening/noche
+Q detail 2 | What is heavier than Oscar, his wife and the dog?
++ The pumpkin | Pesa doscientos diez kilos.
+r The lorry | El camión solo la llevó.
+o The dog's house | No se menciona.
+> That's heavier than me, my wife and our dog together.
+Q inference 6 | Who came second in the competition?
++ His neighbour | Su calabaza no escuchó música.
+o His wife | Ella no compite.
+r One of his friends | Los amigos ayudaron con el camión.
+> my neighbour didn't play any music, and his pumpkin came second
+Q detail 8 | What was the most difficult thing?
++ Moving the pumpkin | Hicieron falta seis amigos.
+r Giving it water | Lo hacía cada día sin problema.
+o Choosing the music | No habla de eso.
+> That was the hardest part.
+Q inference 8 | Why did the drive take an hour?
++ They went slowly | Iban con mucho cuidado.
+c He lives far away | Vive a cinco minutos.
+o They got lost | No dice que se perdieran.
+> We drove very slowly.
+Q detail 10 | What are they going to do with the pumpkin?
++ Eat it | Van a hacer sopa.
+o Sell it | No habla de venderla.
+o Show it again | No dice nada de otro concurso.
+> We're going to make soup.
+
+## haircut | Just a Little, Please | At the hairdresser's | dialogue | guion F=bf_emma M=bm_fable v=0.86
+F: Hi, Adam. Take a seat. What would you like today?
+M: Just a little shorter, please. I've got a job interview tomorrow.
+F: Good luck! What's the job?
+M: It's in a bank. I want to look serious.
+F: No problem. Did you see the match last night?
+M: No, I was studying. Was it good?
+F: It was incredible! We were losing, and then we scored three goals in five minutes! I was jumping on the sofa, and my cat ran away, and ...
+M: Er, Donna? There's a lot of hair on the floor.
+F: Oh. Oh dear. It's a bit shorter than we planned.
+M: How much shorter?
+F: Look in the mirror. You look very serious now!
+M: I look like my grandfather!
+F: And what was his job?
+M: Well, he worked in a bank for forty years.
+F: You see? The job is yours!
+? Why did Donna cut too much hair? (Puedes responder en español.) | She was talking about the match and wasn't looking at his hair. | talking/talk/talked/hablando/hablaba/hablar/excited/emocionada/emocionó/distracted/distraída/distrajo/attention/atención ; match/football/partido/game/fútbol/futbol/goals/goles
+Q detail 2 | Why does Adam want a haircut?
++ He has an interview | Es mañana, en un banco.
+o He has a party | No habla de ninguna fiesta.
+r He has a football match | El partido lo vio Donna en casa.
+> I've got a job interview tomorrow.
+Q detail 6 | What was Adam doing last night?
++ Studying | Por eso no vio el partido.
+c Watching football | Eso lo hizo Donna.
+r Working in a bank | Todavía no tiene ese trabajo.
+> No, I was studying.
+Q detail 7 | What did Donna do during the match?
++ She jumped on the sofa | Estaba muy emocionada.
+c She ran away from her cat | El que se fue corriendo fue el gato.
+r She scored a goal | Los goles los hizo su equipo.
+> I was jumping on the sofa
+Q inference 9 | How does Donna feel when she looks at the floor?
++ Worried | «Oh dear» se dice cuando algo sale mal.
+c Proud | Sabe que cortó demasiado.
+o Bored | Hace un momento estaba emocionada.
+> Oh. Oh dear.
+Q detail 14 | Where did Adam's grandfather work?
++ In a bank | Trabajó ahí cuarenta años.
+o In a school | No se menciona ninguna escuela.
+r At a hairdresser's | Ahí trabaja Donna.
+> he worked in a bank for forty years
+
+## no-sugar | My Week Without Sugar | Food | monologue | guion F=bf_lily v=0.8
+F: Hi, I'm Nina, and this is "One Small Change". Every week, I try something new. This week, I stopped eating sugar.
+F: Monday was easy. I had eggs for breakfast, and I felt great. Tuesday was harder. I had a headache, and I was angry with everybody.
+F: On Wednesday, I started to read the labels in the supermarket. There's sugar in bread, in soup and even in ham! It took me an hour to buy five things.
+F: On Friday, something nice happened. I ate an orange, and it was the sweetest orange in the world. Of course, it was a normal orange. I was different!
+F: So, am I going to continue? Not every day. On Saturday, my grandmother made an apple cake, and I can't say no to her. But I don't put sugar in my coffee any more!
+? What did Nina learn in the supermarket? (Puedes responder en español.) | There is sugar in a lot of food, like bread, soup and ham. | sugar/azúcar/azucar ; bread/pan/soup/sopa/ham/jamón/jamon/many/lot/mucho/muchos/muchas/food/comida/everything/todo/productos
+Q detail 2 | How did she feel on Tuesday?
++ Angry | También le dolía la cabeza.
+c Great | Así se sintió el lunes.
+o Tired | No dice que tuviera sueño.
+> I had a headache, and I was angry with everybody.
+Q inference 3 | Why was she in the supermarket for an hour?
++ She was reading the labels | Buscaba qué cosas tenían azúcar.
+o She was waiting to pay | No habla de una fila.
+c She was buying a lot of food | Solo compró cinco cosas.
+> I started to read the labels in the supermarket
+Q inference 4 | Why was the orange so sweet?
++ Her taste was different | La que cambió fue ella.
+c It was a special orange | Era una naranja normal.
+o It had sugar on it | Esa semana no comía azúcar.
+> I was different!
+Q detail 5 | What did she eat on Saturday?
++ Some cake | La hizo su abuela con manzana.
+r Some eggs | Los huevos fueron el lunes.
+r An orange | La naranja fue el viernes.
+> my grandmother made an apple cake, and I can't say no to her
+Q detail 5 | What is she going to do now?
++ Drink coffee without sugar | Es el cambio que mantiene.
+c Stop eating sugar every day | Dice que no todos los días.
+o Stop drinking coffee | Lo sigue tomando.
+> I don't put sugar in my coffee any more

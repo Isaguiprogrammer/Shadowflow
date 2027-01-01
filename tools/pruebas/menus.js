@@ -24,5 +24,5 @@ await p.evaluate(()=>{SP.ei=esL()[0].id;show('speak')});await p.waitForTimeout(3
 await p.evaluate(()=>show('progress'));await p.waitForTimeout(400);await p.screenshot({path:out+'/'+nm+'_perfil.png',fullPage:true});await p.locator('#pnav .ue-it').first().click();await p.waitForTimeout(300);ck(nm+' plan sin pestañas',await p.evaluate(()=>!$('ptab-plan').classList.contains('hide')&&$('pnav').classList.contains('hide')));await p.evaluate(()=>nvBack());await p.waitForTimeout(300);ck(nm+' vuelve al resumen',await p.evaluate(()=>!$('ptab-res').classList.contains('hide')));
 // directo sin historial y otro idioma
 await p.evaluate(()=>{NV.st=[];NV.cur=null;show('vocab');NV.st=[]});await p.evaluate(()=>nvBack());ck(nm+' sin historial sube al menú',await p.evaluate(()=>window._mg==='english'&&!$('v-menu').classList.contains('hide')));
-await p.evaluate(()=>{S.tl='fr';show('english')});await p.waitForTimeout(200);console.log(nm,'fr',(await p.locator('#mnv').innerText()).replace(/\n+/g,' | ').slice(0,300));await p.evaluate(()=>{show('output')});console.log(nm,'fr',(await p.locator('#mnv').innerText()).replace(/\n+/g,' | '));
+
 ck(nm+' errores',!er.length,er);await c.close()}await b.close();console.log('FALLOS',bad)})()

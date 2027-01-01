@@ -1,0 +1,774 @@
+@A1
+#A wcp1|✍️|Mayúsculas básicas|I · Ana · Peru · Monday
+= primera palabra | My name is Ana. | toda frase empieza con mayúscula
+= personas y lugares | Carlos · Lima · Chile | nombres propios
+= «yo» | My sister and I | I siempre va en mayúscula
+= días, meses e idiomas | Monday · May · English | en español van en minúscula; en inglés, no
+m|Which word needs a capital letter? → ___|sunday|summer|sister|school|Los días van con mayúscula: Sunday.
+m|Which word needs a capital letter? → ___|french|teacher|winter|morning|Los idiomas van con mayúscula: French.
+m|Which word does NOT need a capital letter? → ___|doctor|april|brazil|maria|doctor es un nombre común; los otros son un mes, un país y una persona.
+m|Which sentence is correct? → ___|We study English on Mondays.|we study French on Fridays.|We study german at school.|We study Spanish on tuesdays.|Mayúscula al inicio, en el idioma y en el día.
+m|«my friend carlos lives in chile.» How many capital letters does it need? → ___|three|one|two|four|My, Carlos y Chile: tres.
+m|My brother and ___ play tennis.|I|me|my|mine|«Yo» como sujeto es I, siempre en mayúscula.
+g|Today is Monday. Tomorrow is ___.|Tuesday|Después de Monday viene Tuesday, con mayúscula.
+g|The first month of the year is ___.|January|Los meses van con mayúscula: January.
+g|My friend is from Spain. She speaks ___.|Spanish|El idioma de España es Spanish, con mayúscula.
+f|My birthday is in the July.|in the July|in July|Con los meses no se usa the: in July.
+o|My best friend is from Mexico.|Sujeto + is + from + país.
+#A wpt1|✅|Punto, pregunta y coma|. · ? · ,
+= punto al final | I live in Lima. | la frase termina con punto
+= una sola señal de pregunta | Where are you? | el inglés no usa ¿ al inicio
+= coma en listas | eggs, milk and bread | coma entre cosas; and antes de la última
+m|Which question is correct? → ___|Where do you live?|¿Where do you live?|Where do you live.|Where do you live|En inglés solo va el signo del final.
+m|Which sentence is correct? → ___|I like rice, fish and eggs.|I like rice fish and eggs.|I like, rice, fish and eggs.|I like rice fish, and, eggs.|La coma separa las cosas de la lista.
+m|«What time is it» needs ___ at the end.|a question mark|a full stop|a comma|a capital letter|Es una pregunta, así que termina con question mark (?).
+m|«My dog is big» needs ___ at the end.|a full stop|a question mark|a comma|a capital letter|Es una afirmación: termina con full stop (.).
+m|Which text has two correct sentences? → ___|I am Leo. I am ten.|I am Leo I am ten.|I am Leo, i am ten|I am. Leo I am ten.|Una idea, un punto; luego otra con mayúscula.
+m|Which one is correct? → ___|Yes, I do.|Yes I, do.|Yes. i do|¡Yes, I do!|Después de yes o no va una coma.
+g|We have apples, bananas ___ oranges.|and|Antes de la última cosa de la lista va and.
+g|___ is your teacher? He is Mr Brown.|who|Pregunta por una persona: Who.
+f|How old you are?|you are|are you|En la pregunta, el verbo va antes del sujeto.
+o|Where is the train station?|Palabra de pregunta + is + lugar.
+o|How old is your brother?|How old + is + persona, con ? al final.
+#A wor1|🧱|El orden de la frase|Quién + verbo + qué + dónde + cuándo
+= quién + verbo + qué | Ana eats fruit. | siempre en ese orden
+= dónde y cuándo al final | I study at home in the evening. | primero el lugar, luego el tiempo
+= el verbo y su objeto juntos | I like music a lot. | no «I like a lot music»
+m|Which sentence is correct? → ___|I play football in the park.|I play in the park football.|Play I football in the park.|Football I play in the park.|Quién + verbo + qué + dónde.
+m|Which sentence is correct? → ___|She likes cats very much.|She likes very much cats.|Likes she cats very much.|She very much cats likes.|very much va después del objeto.
+m|We have English ___.|at school on Fridays|on Fridays school at|at Fridays on school|school on Fridays at|Primero el lugar y después el tiempo.
+m|___ every day.|I drink water|Drink I water|Water drink I|I water drink|Sujeto + verbo + objeto.
+g|My father ___ the newspaper every morning. (read)|reads|He → verbo con s: reads.
+g|They ___ to school by bus every day. (go)|go|They → verbo sin s: go.
+f|I speak very well English.|very well English|English very well|El objeto va pegado al verbo; very well va al final.
+f|Works my mother in a bank.|Works my mother|My mother works|Primero quién y después el verbo.
+o|My sister plays the piano at school.|Quién + verbo + qué + dónde.
+o|My parents work at a big hospital.|Quién + verbo + lugar.
+o|He drinks coffee in the kitchen.|Verbo + objeto + lugar.
+#A wln1|➕|Unir dos ideas|and · but · or · because
+= sumar | I sing and I dance. | y
+= oponer | It is small, but it is nice. | pero
+= elegir | Tea or coffee? | o
+= dar la razón | I am happy because it is Friday. | porque
+m|I have a brother ___ two sisters.|and|but|or|because|Suma dos cosas: and.
+m|The house is old, ___ it is beautiful.|but|or|because|and or|Son ideas opuestas: but.
+m|Do you want juice ___ water?|or|but|because|so|Elegir entre dos cosas: or.
+m|I am tired ___ I work a lot.|because|but|or|and but|Da la razón: because.
+g|I like dogs, ___ I don't like cats.|but|Una idea positiva y otra negativa: but.
+g|She is at home today ___ she is sick.|because|La segunda parte explica por qué: because.
+g|My father ___ my mother are teachers.|and|Son dos personas juntas: and.
+k|He is rich. He is not happy.|He is rich, ___ not happy.|BUT|but he is/but he's|Une las dos ideas opuestas con but.
+k|I drink water. I am thirsty.|I drink water ___ thirsty.|BECAUSE|because I am/because I'm|because + sujeto + verbo.
+f|I like this phone because is cheap.|because is|because it is/because it's|Después de because también hace falta el sujeto: it is.
+o|It is cold, but I am happy.|Coma antes de but para unir dos ideas.
+#A wsj1|👥|No olvides el sujeto|It is · They are · There is
+= siempre hay sujeto | It is cold today. | en español: «Hace frío»
+= cosa o animal = it | This is my bag. It is new. | es nueva
+= hay | There is a bank here. | «hay» no es have
+= sin sujeto doble | My mother is a nurse. | no «My mother she is»
+m|___ very hot today.|It is|Is|Has|There|El clima lleva it: It is hot.
+m|This is my bike. ___ is red.|It|She|He|They|Una cosa = it.
+m|___ two beds in my room.|There are|They are|Have|It has|«Hay» + plural = There are.
+m|Which sentence is correct? → ___|My uncle is a driver.|My uncle he is a driver.|Is a driver my uncle.|My uncle a driver is.|Un solo sujeto: My uncle o he, no los dos.
+g|I have a cat. ___ name is Luna. (the cat's)|its/her|El nombre del gato: its; si es hembra, también her.
+g|Is it late? Yes, ___ is ten o'clock.|it|La hora lleva it: It is ten o'clock.
+g|My parents are at work. ___ are doctors.|they|My parents = they.
+f|Is raining now.|Is raining|It is raining/It's raining|El clima necesita it como sujeto.
+f|My brother he likes music.|My brother he likes|My brother likes/He likes|No se repite el sujeto.
+f|Have a big park in my city.|Have|There is/There's|«Hay» = There is.
+o|There is a garden behind my house.|There is + cosa + lugar.
+#A wad1|🎨|Describir con adjetivos|a big house · She is tall
+= adjetivo + nombre | a blue car | al revés que en español
+= después de be | The car is blue. | igual que en español
+= sin plural | two blue cars | el adjetivo nunca lleva s
+= con very | a very old tree | muy
+m|I live in a ___.|small town|town small|smalls town|town is small|El adjetivo va antes del nombre.
+m|She has ___.|long black hair|hair long black|longs black hair|hair black long|Adjetivos primero y hair al final.
+m|They are ___ children.|happy|happies|happys|happily|El adjetivo no cambia en plural.
+m|My bedroom is ___ and quiet.|clean|a clean|cleans|the clean|Después de be va el adjetivo solo.
+g|The opposite of «big» is ___.|small/little|Lo contrario de grande: small o little.
+g|My grandmother is ninety. She is ___ old.|very|very + adjetivo = muy.
+g|This is ___ old car. Its colour is green.|an|old empieza con vocal: an old car.
+f|I have two dogs blacks.|dogs blacks|black dogs|Adjetivo antes del nombre y sin s.
+f|It is a city very beautiful.|city very beautiful|very beautiful city|very + adjetivo + nombre.
+o|My teacher is a very kind woman.|a + very + adjetivo + nombre.
+o|We have a big kitchen with two windows.|big va antes de kitchen y two antes de windows.
+#A wap1|🔗|El apóstrofo|I'm · don't · Ana's · its
+= forma corta | I am → I'm · do not → don't | reemplaza una letra
+= de alguien | Ana's bag | el bolso de Ana
+= it's / its | It's a dog. Its name is Max. | es / su
+= plural sin apóstrofo | two cats | no «two cat's»
+m|___ my favourite song.|It's|Its|Its'|Is|Es = It is → It's.
+m|The bird is in ___ house.|its|it's|it is|he's|«Su» casa, sin apóstrofo: its.
+m|I have three ___.|books|book's|books'|book is|Plural normal: sin apóstrofo.
+m|This is ___ room.|Pablo's|Pablos|Pablo|Pablo is|Posesión: nombre + 's.
+m|The short form of «they are» is ___.|they're|their|there|theyr'e|they are → they're.
+g|My mother's brother is my ___.|uncle|El hermano de mi mamá: uncle.
+g|Write the long form: «She's here» = She ___ here.|is|She's here = She is here.
+f|This is the phone of Lucia.|the phone of Lucia|Lucia's phone|Con personas se usa 's: Lucia's phone.
+f|The cat drinks it's milk.|it's|its|Posesivo: its, sin apóstrofo.
+f|Their my best friends.|Their|They're/They are|«Ellos son» = They're; their = su.
+o|My sister's bag is under the chair.|La posesión con 's va antes del objeto.
+#A wsp1|🔤|Ortografía que más falla|friend · because · beautiful · which
+= letras mudas | friend · write · know · answer | no suenan, pero se escriben
+= plurales | city → cities · box → boxes | y → ies · x, ch, sh → es
+= dobles | swim → swimming · run → running | se dobla la última letra
+m|My best ___ is Julia.|friend|freind|frend|frien|Se escribe friend: primero i y después e.
+m|I like English ___ it is easy.|because|becouse|becaus|beacause|Se escribe because.
+m|Your garden is ___.|beautiful|beautifull|beutiful|beatiful|beau- y una sola l al final.
+m|We ___ a letter to the school every year.|write|wright|writte|rite|write lleva una w muda y una sola t.
+m|I ___ up at six on Monday.|got|gott|goet|gat|El pasado de get es got.
+g|I have one baby. She has two ___. (baby)|babies|Consonante + y → ies.
+g|There are two ___ on the floor. (box)|boxes|Después de x, el plural es -es.
+g|He is ___ in the park now. (run)|running|run dobla la n: running.
+f|I have to classes today.|to|two|El número 2 se escribe two.
+f|I no the answer.|no|know|«Saber» = know, con k muda.
+o|The children know the right answer.|Sujeto + verbo + objeto.
+#A wnt1|✉️|Notas y mensajes cortos|Hi · Thanks · See you
+= saludo | Hi Ana, | con el nombre y una coma
+= mensaje corto | I'm at the shop. Do you need milk? | una idea por frase
+= despedida | See you soon, · Love, · Thanks! | y tu nombre al final
+m|___ Tom, how are you?|Hi|Bye|Thanks|Please|Para empezar: Hi.
+m|«___ for the lovely present!»|Thanks|Please|Sorry|Hello|Thanks for = gracias por.
+m|You are late. You write: «___, the bus is very slow today.»|Sorry|Thanks|Welcome|Bye|Para pedir disculpas: Sorry.
+m|Which note is for your mother? → ___|I'm at the park. Back at six. Love, Leo|Dear Sir, I am at the park.|I want information about the park.|Park closed. No dogs, please.|Es corta, cariñosa y dice dónde estás.
+m|Which is a good ending for a message? → ___|See you tomorrow!|How are you?|Hello, Marta!|My name is Leo.|See you… sirve para despedirse.
+g|See you ___ Saturday!|on/this/next|Con los días se usa on.
+g|Can you ___ me, please? My number is 555 0147. (teléfono)|call/phone/ring/text/message|Pide que te llamen: call me.
+g|Dinner ___ in the fridge. See you at nine. Love, Mum|is|Aunque sea una nota corta, el verbo no se quita: is.
+f|Thank you for you help.|you help|your help|«Tu ayuda» = your help.
+f|Please to buy some bread.|to buy|buy|Please + verbo sin to.
+o|Thank you for the birthday present.|Thank you for + cosa.
+#A wfo1|📜|Llenar un formulario|First name · Address · Date of birth
+= First name / Surname | Rosa / Díaz | nombre / apellido
+= Address | 24 River Street | dirección: primero el número
+= Date of birth | 5 May 2010 | fecha de nacimiento
+= Nationality | Peruvian | no es el país: es el adjetivo
+m|Surname: ___|Torres|Lucia|Peruvian|12 May|Surname = apellido.
+m|Nationality: ___|Colombian|Colombia|Bogotá|Spanish class|La nacionalidad es el adjetivo: Colombian.
+m|Address: ___|15 Lake Street|lake@mail|15 years old|15 May 2009|Address = dirección de la casa.
+m|Date of birth: ___|3 June 2011|3 o'clock|Three years|Every June|Date of birth = el día en que naciste.
+m|Occupation: ___|nurse|tall|Chilean|tennis|Occupation = trabajo: nurse.
+g|First ___: Diego|name|First name = nombre de pila.
+g|I'm from Peru. Nationality: ___|Peruvian|De Peru → Peruvian.
+g|Phone ___: 555 0182|number|Phone number = número de teléfono.
+f|I have 14 years.|have 14 years|am 14/am 14 years old|La edad va con be: I am 14.
+f|I live in the 30 Hill Road.|in the 30|at 30|Calle con número: at, sin the.
+o|My date of birth is 2 April 2010.|Día + mes + año.
+@A2
+#A wsq2|⏳|Contar una historia en orden|One day · Suddenly · In the end
+= empezar | One day, … · Last summer, … | un día · el verano pasado
+= seguir | After that, … · Later, … | después de eso · más tarde
+= sorpresa | Suddenly, … | de repente
+= terminar | In the end, … | al final; no «at the final»
+m|We were sleeping. ___, the phone rang.|Suddenly|Usually|Finally|Always|Algo inesperado interrumpe: Suddenly.
+m|___, when I was six, I got lost in a market.|One day|In the end|After that|At last|Abre la historia: One day.
+m|First we put up the tent. ___ we made a fire.|After that,|Before|At first,|Last year,|El segundo paso: After that.
+m|We looked for the dog all day. ___, we found him in the kitchen.|In the end|At the beginning|First of all|Every day|Cierra la historia: In the end.
+g|___ first, I was nervous, but then I relaxed.|at|At first = al principio.
+g|They left on Monday. Three days ___, on Thursday, they came back.|later/after|Three days later = tres días después.
+g|We had lunch and ___ we went swimming.|then/afterwards/later|Sigue en orden: then.
+k|He finished his homework. Then he went out.|He went out ___ his homework.|AFTER|after he finished/after finishing/after he had finished|after + sujeto + verbo, o after + -ing.
+k|We had dinner. First, we washed our hands.|We washed our hands ___ dinner.|BEFORE|before we had/before having|before + sujeto + verbo, o before + -ing.
+f|At the final, everybody was happy.|At the final|In the end/At the end/Finally|«Al final» de una historia = In the end.
+o|After that, we walked back to the hotel.|After that + coma + sujeto + verbo.
+#A wcm2|✍️|La coma en A2|listas · When …, · …, but
+= listas | I bought rice, eggs and milk. |
+= frase de tiempo al inicio | When I got home, I had a shower. | coma en medio
+= si va al final, sin coma | I had a shower when I got home. |
+= antes de but y so | It was late, so we left. |
+m|Which sentence is correct? → ___|When it rains, I stay at home.|When, it rains I stay at home.|When it rains I, stay at home.|When it rains I stay, at home.|La coma separa las dos partes de la frase.
+m|Which sentence is correct? → ___|I was tired, but I went to the party.|I was tired but, I went to the party.|I, was tired but I went to the party.|I was tired but I, went to the party.|La coma va antes de but.
+m|Which sentence is correct? → ___|My aunt, my uncle and my cousins came.|My aunt my uncle, and my cousins, came.|My aunt, my uncle and, my cousins came.|My, aunt my uncle and my cousins came.|La coma separa los elementos de la lista.
+m|«I call my mum when I arrive.» This sentence needs ___.|no comma|a comma after «mum»|a comma after «when»|two commas|when va en la segunda parte: no hace falta coma.
+m|Which sentence is correct? → ___|Last night, we watched a film.|Last, night we watched a film.|Last night we, watched a film.|Last night we watched, a film.|Tiempo al inicio + coma.
+g|If you are cold, ___ on your jacket.|put|put on = ponerse. Tras la parte con if va una coma.
+g|The museum was closed, ___ we went to a café.|so|Resultado: coma + so.
+k|I was young. I lived in a village.|___ young, I lived in a village.|WHEN|When I was|Parte con when al inicio y luego coma.
+f|When I will arrive, I'll call you.|will arrive|arrive/get there|Después de when (futuro) va el presente.
+o|If it is sunny, we can go to the lake.|La coma marca el fin de la parte con if.
+o|When the film ended, everybody clapped.|When + sujeto + verbo + coma.
+#A wsp2|🔤|Ortografía A2: dobles y -y|stopped · studied · tomorrow · restaurant
+= dobla la consonante | stop → stopped · plan → planning | una vocal + una consonante
+= y → i | study → studied · happy → happier | consonante + y
+= e que desaparece | write → writing · use → using |
+= palabras difíciles | tomorrow · address · restaurant · different |
+m|See you ___ at ten.|tomorrow|tommorow|tomorow|tommorrow|Una m y dos r: tomorrow.
+m|We had lunch in a small ___.|restaurant|restaurante|restorant|restaurent|Se escribe restaurant, sin e final.
+m|Please write your ___ here.|address|adress|addres|adres|Doble d y doble s: address.
+m|The two brothers are very ___.|different|diferent|differrent|diffrent|Doble f y una sola r: different.
+m|Which word is spelled correctly? → ___|comfortable|confortable|comfortible|confortible|En inglés es con m: comfortable.
+g|The bus ___ in front of my house. (stop, past)|stopped|stop dobla la p: stopped.
+g|He ___ all night for the exam. (study, past)|studied|Consonante + y → ied.
+g|We are ___ a trip to the mountains. (plan)|planning|plan dobla la n: planning.
+f|She is writting a postcard.|writting|writing|write pierde la e y no dobla la t.
+f|I'm more happyer in my new school.|more happyer|happier|happy → happier, sin more.
+f|He tryed to open the door.|tryed|tried|try → tried.
+o|My sister works in a different restaurant.|a + adjetivo + nombre.
+#A wdt2|🎨|Añadir detalles|who · which · with · really
+= cómo es | a quiet street with old trees | with = con
+= cuál | a shop which sells toys | que vende
+= más fuerza | really good · quite big | muy · bastante
+= cambia nice y good | friendly · delicious · comfortable | más preciso
+m|«The food was good.» A better word is: «The food was ___.»|delicious|friendly|comfortable|interested|Para comida: delicious.
+m|«The people were nice.» A better word is: «The people were ___.»|friendly|delicious|sunny|cheap|Para personas: friendly.
+m|We stayed in a hotel ___ a swimming pool.|with|which|who|by|with = con.
+m|Which sentence gives more detail? → ___|I saw an old man with a red umbrella.|I saw a man and he was there.|I saw a person in that place one day.|I saw a man and then I saw him again.|Dice la edad y qué llevaba.
+m|It was a ___ cold night.|really|much|lot|many|really + adjetivo = muy.
+g|I have a friend ___ speaks four languages.|who/that|Persona: who.
+g|They live in a village ___ is near the sea.|which/that|Lugar como sujeto del verbo: which o that.
+k|My room has a big window.|I have a room ___ big window.|WITH|with a|with a = con una.
+k|I know a girl. She plays the violin.|I know a girl ___ the violin.|WHO|who plays|who + verbo.
+f|It was a day very hot.|day very hot|very hot day|a + very + adjetivo + nombre.
+o|She lives in a white house with two gardens.|Nombre + with + detalle.
+#A wrp2|♻️|No repitas: usa pronombres|it · them · one · there
+= cosa / personas | it · him · her · them | después del verbo
+= uno de varios | a red one · the big ones | el rojo · los grandes
+= lugar ya dicho | I love Cusco. I went there in May. | allí
+m|I bought a book and I read ___ in one day.|it|them|one|there|the book = it.
+m|I like those shoes, but the black ___ are cheaper.|ones|one|them|it|Plural (shoes): ones.
+m|My cousins live in Quito. I visit ___ every summer.|them|they|their|it|Después del verbo: them.
+m|We went to the beach and stayed ___ all day.|there|it|here it|them|Lugar ya mencionado: there.
+m|Which ending is correct and repeats no words? «I have a dog. ___»|I walk it every day.|I walk the dog every day.|I walk them every day.|I walk one every day.|it reemplaza a «a dog» y evita repetirlo.
+g|I need a pen. Have you got ___?|one|a pen → one.
+g|Ana is my sister. I love ___ very much.|her|Después del verbo: her.
+g|My keys! I can't find ___.|them|keys es plural: them.
+f|I like this jacket, but I prefer the blue.|the blue|the blue one|Falta one para no repetir jacket.
+f|My parents are great. I love they.|they|them|Después del verbo va them.
+o|We found a small café and had lunch there.|there al final reemplaza el lugar.
+#A wiv2|💬|Invitar, aceptar y decir que no|Would you like to …? · I'd love to · I'm afraid
+= invitar | Would you like to come? · How about + -ing? |
+= aceptar | I'd love to! · That sounds great. |
+= decir que no | I'm sorry, but I can't. · I'm afraid I'm busy. | da una razón corta
+m|«___ you like to have dinner with us on Friday?»|Would|Do|Are|Will|Would you like to…? = ¿te gustaría…?
+m|Which reply says yes? → ___|That sounds great!|I'm afraid I can't.|Maybe another time.|Sorry, I have to work.|That sounds great = suena genial.
+m|Which reply says no politely? → ___|I'd love to, but I have an exam.|No. I don't want.|Your party is boring.|I'd love to! What time?|Agradece y da una razón.
+m|How about ___ at the cinema at seven?|meeting|meet|to meet|we meeting|How about + -ing.
+m|«I'm ___ I can't come on Sunday.»|afraid|fear|scared of|worry|I'm afraid I can't = me temo que no puedo.
+g|Thank you for ___ me to your wedding. (invite)|inviting|for + -ing: inviting.
+g|Let me ___ if you can come.|know|Let me know = avísame.
+k|Do you want to play tennis on Sunday?|___ to play tennis on Sunday?|LIKE|Would you like|Would you like to…? es más amable.
+k|Let's go to the museum.|___ going to the museum?|ABOUT|How about/What about|How about + -ing.
+f|I'd love come to your party.|love come|love to come|would love + to + verbo.
+o|Would you like to come to my house?|Would you like + to + verbo.
+#A wpr2|📜|Un párrafo sencillo|idea · razón · ejemplo · cierre
+= primera frase: la idea | My favourite sport is swimming. |
+= razón | I like it because it is relaxing. |
+= ejemplo | For example, I swim every Saturday. |
+= cierre | That's why I love it. | por eso me encanta
+m|Which is a good first sentence for a paragraph about your city? → ___|Arequipa is a great place to live.|For example, the food is very good.|That's why I love my city.|Also, it has many parks.|La primera frase presenta la idea general.
+m|Which sentence does NOT belong in a paragraph about breakfast? → ___|My brother drives a blue car.|I usually have eggs and toast.|On Sundays we make pancakes.|I never drink coffee before school.|El auto no tiene que ver con el desayuno.
+m|I love autumn. ___, I like the colours of the trees.|For example|In the end|But|Suddenly|Da un ejemplo: For example.
+m|Reading helps me relax. ___ I read every night.|That's why|Because|For example|Although|That's why = por eso.
+g|Cooking is fun, and it is ___ good for your health. (también)|also|also = también, antes del adjetivo.
+g|I like my job ___ I meet a lot of people.|because/as/since|Da la razón: because.
+g|There are many things to do here. ___ example, you can visit the zoo.|for|For example = por ejemplo.
+f|I like to swim. Too I like to run.|Too I like|I also like|too no va al inicio: I also like…
+f|My favourite season it is spring.|season it is|season is|No se repite el sujeto.
+o|There are three reasons why I love my neighbourhood.|Frase que presenta el párrafo.
+o|That is why I want to learn English.|That is why = por eso.
+@B1
+#A wts3|🎯|Oración tema y apoyo|una idea por párrafo
+= oración tema | Living in the country has several advantages. | dice de qué trata el párrafo
+= apoyo | First of all, the air is cleaner. | razón, dato o ejemplo
+= ejemplo concreto | For instance, my cousin no longer has asthma. |
+= fuera lo que no apoya | Una frase que no habla del tema se quita. |
+m|Which is the best topic sentence? → ___|Cycling to work has clear benefits.|My bicycle is red and has two bags.|For instance, it costs almost nothing.|As a result, I arrive in a good mood.|Es general y anuncia lo que sigue.
+m|Topic: «Pets make people less lonely.» Which sentence supports it? → ___|My neighbour talks to her cat every evening.|Some pets need expensive food.|Many flats do not allow animals.|My parents have never had a pet.|Es un ejemplo de compañía.
+m|Topic: «Our school needs a new library.» Which sentence does NOT belong? → ___|The sports teacher is very popular.|The present room has only ten chairs.|Most of the books are thirty years old.|Students have nowhere quiet to read.|El profesor de deportes no tiene que ver con la biblioteca.
+m|«Learning to cook saves money. ___, a home-made soup costs half as much as a tinned one.»|For instance|However|In conclusion|Instead|Da un caso concreto: For instance.
+g|There are several reasons ___ I prefer small classes.|why|reasons why = razones por las que.
+g|The main advantage ___ living here is the silence.|of|advantage of + -ing.
+g|Another ___ is the price: it is much cheaper. (punto a favor)|advantage/benefit|Añade otro punto a favor: advantage o benefit.
+k|Studying in a group is good because you can share ideas.|One advantage ___ in a group is that you can share ideas.|STUDYING|of studying|advantage of + -ing.
+k|Sport improves your mood. It also helps you sleep.|Besides ___ mood, sport helps you sleep.|IMPROVING|improving your|besides + -ing = además de.
+f|One of the biggest problem is the traffic.|problem|problems|one of the + plural.
+o|The second reason is that it saves time.|The second reason is that + frase completa.
+#A wcs3|🔗|No unas frases con una coma|coma splice · so · because · .
+= error común | I was late, I took a taxi. | dos frases completas no se unen solo con coma
+= arreglo 1: punto | I was late. I took a taxi. |
+= arreglo 2: conector | I was late, so I took a taxi. |
+= arreglo 3: subordinar | As I was late, I took a taxi. |
+m|Which sentence is correct? → ___|The shop was closed, so we went home.|The shop was closed, we went home.|The shop was closed we went home.|The shop, was closed we went home.|Coma + so une bien las dos frases.
+m|Which sentence has a comma mistake? → ___|I love this song, it reminds me of home.|I love this song because it reminds me of home.|As it reminds me of home, I love this song.|I love this song, and it reminds me of home.|Dos frases completas unidas solo con una coma.
+m|«She called me, ___ I didn't hear the phone.»|but|however|then|therefore|Tras una coma puede ir but; however necesita punto antes.
+m|Which pair is punctuated correctly? → ___|It was raining. However, we went out.|It was raining, however we went out.|It was raining however, we went out.|It was raining, however, we went out.|However empieza una frase nueva y lleva coma después.
+m|The best way to correct «He was hungry, he ate two sandwiches» is to ___.|write «so» after the comma|take out the comma|put the comma after «ate»|write another comma|Añade un conector: He was hungry, so he ate…
+g|The road was icy, ___ we drove slowly.|so|Resultado: coma + so.
+g|___ the lift was broken, we used the stairs. (porque)|as/because/since|Razón al inicio: As, Because o Since.
+k|The museum was full, we couldn't get in.|The museum was ___ we couldn't get in.|SO|so full that/so full|so + adjetivo + that une causa y efecto.
+k|I missed the bus, I walked home.|I walked home ___ the bus.|BECAUSE|because I missed/because I had missed|because + sujeto + verbo corrige el error.
+f|I like the sea, however, I can't swim.|however,|but|En una sola frase se usa but, no however.
+o|Although we were tired, we kept walking.|Although + frase, coma y segunda frase.
+#A wsp3|🔤|Palabras que suenan igual|their / there · your / you're · whose / who's
+= their · there · they're | su · allí · ellos son | se escriben distinto
+= your · you're | your idea · you're right | tu · tú eres
+= whose · who's | Whose is it? · Who's that? | de quién · quién es
+= lose · loose | lose a match · loose trousers | perder · suelto
+m|The students left ___ bags on the bus.|their|there|they're|them|Posesivo: their.
+m|I think ___ going to love this place.|you're|your|yours|you|you are → you're.
+m|If we ___ this match, we're out.|lose|loose|lost it|loss|Verbo «perder»: lose, con una o.
+m|Do you know ___ jacket this is?|whose|who's|who|whom|De quién: whose.
+m|The ___ was lovely, so we ate outside.|weather|whether|wether|wheather|Clima = weather.
+g|I don't know ___ to laugh or cry. (si)|whether|whether to … or = si… o.
+g|The film was better ___ I expected.|than|Comparación: than, no then.
+f|Its too late to change the plan.|Its|It's/It is|It is → It's.
+f|We stayed for too weeks.|too|two|Número 2 = two.
+f|He walked passed the bank.|passed|past|walk past = pasar por delante; past es preposición.
+f|I would of helped you.|would of|would have/would've|Suena parecido, pero es would have.
+o|They're waiting for their parents over there.|They're = ellos están; their = sus; there = allí.
+#A wrf3|♻️|Referirse a algo sin repetir|this · such · both · the same
+= this + idea anterior | He lied. This made me angry. | esto
+= both / neither | I tried two cafés. Both were full. | los dos / ninguno de los dos
+= do / so | I think so. · Ana did, too. | evita repetir la frase
+= one / ones | the first one · new ones |
+m|The bus was cancelled. ___ meant that we arrived late.|This|It which|Those|Such|This retoma toda la idea anterior.
+m|I looked at two flats. ___ were too small.|Both|Either|Each one|All|Dos cosas + verbo plural: Both.
+m|«Will it rain?» «I hope ___.»|not|no|don't|it not|I hope not = espero que no.
+m|I didn't like the film, but my sister ___.|did|liked|does|was|did reemplaza a liked it.
+m|These glasses are broken. We need new ___.|ones|one|them|some ones|glasses es plural: new ones.
+g|My old phone was slow, but this ___ is really fast. (sin repetir phone)|one|this one = este.
+g|I asked two people, but ___ of them knew the answer. (ninguno de los dos)|neither|neither of them = ninguno de los dos.
+g|«Is the shop open?» «I think ___.»|so|I think so = creo que sí.
+k|Tom passed the test and Ana passed it, too.|___ Ana passed the test.|BOTH|Both Tom and|both … and = tanto… como.
+k|He didn't call. That worried me.|He didn't call, ___ me.|WHICH|which worried|, which retoma toda la idea.
+f|I lost my keys and it was in my pocket all day.|it was|they were|keys es plural: they were.
+o|These shoes are too small, so I need new ones.|new ones evita repetir shoes.
+#A wnr3|🎬|Narrar: ambiente, acción, diálogo|It was getting dark when …
+= ambiente | The wind was blowing. | past continuous
+= acción | I opened the door. | past simple
+= lo anterior | Someone had taken my coat. | past perfect
+= diálogo | 'Come in,' she said. | la coma va dentro de las comillas
+m|Which opening creates atmosphere? → ___|The lights were going out one by one.|There was a street with some houses.|I am going to tell you a story.|My story is about a street at night.|Muestra una escena en movimiento.
+m|When I got home, I saw that someone ___ the window.|had broken|was broken|has broken|breaks|Ocurrió antes de llegar: past perfect.
+m|Which dialogue is punctuated correctly? → ___|'Wait for me,' said Leo.|'Wait for me' said, Leo.|'Wait for me', said Leo,|Wait for me, 'said Leo.'|La coma va antes de cerrar las comillas.
+m|«'Be quiet,' she ___. 'The baby is asleep.'»|whispered|shouted|laughed|sang|Habla bajito porque el bebé duerme: whisper.
+m|Which ending is the most effective? → ___|The box was empty. It had always been empty.|That is the end of my story about a box.|And then a lot of other things happened.|I hope you liked my story very much.|Cierra con una sorpresa sin explicarla.
+g|I ___ walking home when I heard a strange noise.|was|Acción de fondo: was walking.
+g|We were about ___ leave when the door opened.|to|be about to = estar a punto de.
+k|During our dinner, the lights went out.|The lights went out while ___ dinner.|HAVING|we were having|while + past continuous.
+k|I left the house. Then I remembered the keys.|I remembered the keys after ___ the house.|LEFT|I had left/I left|after + past perfect o past simple.
+f|Suddenly, the dog was starting to bark.|was starting|started|Acción repentina: past simple.
+o|As soon as I saw her, I knew the truth.|As soon as + frase, coma y resultado.
+#A wgv3|💡|Dar razones y ejemplos|because of · such as · so that
+= because of + nombre | because of the rain | because + frase
+= such as + ejemplos | sports such as rugby | como, por ejemplo
+= so that + frase | I spoke slowly so that they understood. | para que
+= thanks to | thanks to my teacher | gracias a (algo bueno)
+m|We stayed in ___ the storm.|because of|because|so that|such as|Antes de un nombre: because of.
+m|Green vegetables, ___ spinach, are full of iron.|such as|so as|as such|such that|such as = como, por ejemplo.
+m|I wrote it down ___ I wouldn't forget it.|so that|because of|such as|in order|so that = para que.
+m|I passed the course ___ my sister's help.|thanks to|so that|instead of|in case|Algo positivo: thanks to.
+m|Which reason is the strongest? → ___|It reduces traffic by a third.|It is a very good thing.|I like it and that is all.|Everybody knows it is true.|Da un dato concreto en vez de una opinión vaga.
+g|I agree with you ___ two reasons.|for|for two reasons = por dos razones.
+g|One example ___ this is the new cycle path.|of|example of.
+k|We didn't swim because the water was cold.|We didn't swim ___ the cold water.|BECAUSE|because of|because of + nombre.
+k|She left early to avoid the traffic.|She left early in ___ avoid the traffic.|ORDER|order to|in order to = para.
+f|I was late because the traffic.|because|because of|Antes de un nombre: because of.
+f|I like outdoor sports, such climbing and surfing.|such|such as|such as = como, por ejemplo.
+o|That is the main reason why I changed schools.|the main reason why + frase.
+#A wem3|✉️|Correos: pedir, disculparse, sugerir|Could you …? · I'm sorry for · Why don't we
+= pedir | Could you send me the address? | más amable que «Send me»
+= disculparse | I'm sorry for being late. · I apologise for … | for + -ing
+= sugerir | Why don't we meet at six? · I suggest meeting … |
+= responder | Thanks for getting back to me. | gracias por contestar
+m|Which request is the most polite? → ___|Could you send me the photos, please?|Send me the photos today.|I want the photos you have.|You have to send me the photos.|Could you…, please? es lo más amable.
+m|I'm really sorry for ___ your birthday.|forgetting|forget|to forget|forgot|sorry for + -ing.
+m|___ don't we go to the market together?|Why|How|What|When|Why don't we…? sugiere algo.
+m|I ___ meeting outside the theatre.|suggest|want|invite|say|suggest + -ing.
+m|Your friend writes: «I failed my exam.» You answer: «___»|I'm so sorry to hear that.|I apologise for your exam.|Congratulations on that!|I look forward to it.|Para malas noticias: I'm sorry to hear that.
+g|Thanks for getting ___ to me so quickly.|back|get back to somebody = responder.
+g|I'm writing to apologise ___ my behaviour last night.|for|apologise for.
+g|Would you ___ sending me the address again? (molestarte)|mind|Would you mind + -ing?
+k|Can you help me with my project?|Would it be ___ to help me with my project?|POSSIBLE|possible for you|Would it be possible for you to…?
+k|Let's take the train.|Why ___ the train?|TAKE|don't we take|Why don't we + verbo base?
+f|I suggest you to take a taxi.|you to take|you take/taking/that you take|suggest no lleva persona + to.
+o|Let me know if you need any help.|Let me know if = avísame si.
+@B2
+#A wpa4|🧱|Paralelismo|both … and · either … or · listas iguales
+= lista con la misma forma | I like cooking, reading and hiking. | no «cooking, reading and to hike»
+= parejas equilibradas | both cheap and healthy · either by phone or by email |
+= comparar lo mismo | Living here is easier than living there. |
+= efecto | The plan is simple, cheap and effective. | ritmo claro
+m|The course teaches you to plan, to draft and ___.|to revise|revising|revision|you revise|Tres infinitivos con to.
+m|Which sentence is parallel? → ___|She is clever, patient and kind.|She is clever, patient and has kindness.|She is clever, with patience and kind.|She is clever, patience and kindness.|Tres adjetivos seguidos.
+m|The job requires both speed ___.|and accuracy|and to be accurate|but also accuracy|and being accurate|both + nombre + and + nombre.
+m|You can pay either in cash ___.|or by card|or using a card|nor by card|or you pay by card|either + preposición… or + preposición.
+m|I would rather walk ___.|than drive|than driving|than to drive|that drive|would rather + verbo base + than + verbo base.
+g|The hotel was neither clean ___ comfortable.|nor|neither … nor.
+g|Good writing is not about using long words ___ about being clear.|but|not about … but about: dos partes iguales.
+k|He can sing and he is also able to dance.|He can ___ dance.|BOTH|both sing and|both + verbo + and + verbo.
+k|It is quicker to cycle than driving.|Cycling ___ driving.|QUICKER|is quicker than|Compara dos formas en -ing.
+f|Our aims are to cut costs, save time and improving quality.|improving|improve/to improve|Tras to cut y save corresponde improve.
+f|She enjoys swimming, cycling and to run.|to run|running|enjoy + -ing en toda la lista.
+m|«Choosing a flat», «Signing the contract», «___»: which heading matches the others?|Moving in|How to move in|The big move|You move in|Los otros títulos empiezan con -ing.
+#A wcn4|✂️|Concisión: di más con menos|because · now · can · although
+= fórmulas largas | due to the fact that → because · at this moment in time → now |
+= dobles inútiles | return back · final result · free gift | sobra una palabra
+= verbo directo | make a decision → decide · have a discussion → discuss |
+= sin relleno | There are many people who think → Many people think |
+m|«Due to the fact that it was late» = «___ it was late»|Because|Despite|In case|Unless|Una sola palabra dice lo mismo.
+m|Which version is the most concise? → ___|Many students work part-time.|There are many students who work part-time.|A large number of the students do work part-time.|It is a fact that many students work part-time.|Conserva la idea sin relleno.
+m|«in the near future» can be replaced by «___».|soon|lately|once|already|en un futuro cercano = soon.
+m|Which phrase repeats an idea? → ___|return back|come back|move on|look ahead|return ya significa «volver»: back sobra.
+m|«He has the ability to solve problems» = «He ___ solve problems»|can|must|should|would|has the ability to = can.
+k|The committee made a decision to close the pool.|The committee ___ the pool.|DECIDED|decided to close|Verbo directo en vez de make a decision.
+k|There are a lot of people who dislike flying.|A lot ___ flying.|DISLIKE|of people dislike|Sin There are … who.
+g|«In spite of the fact that it was raining» = «___ it was raining»|although/though|Una palabra con frase detrás: Although.
+g|«In the event that you get lost, call me» = «___ you get lost, call me»|if/should|In the event that = if.
+f|We need to plan in advance before the trip.|plan in advance before|plan/plan before/plan in advance for|in advance y before dicen lo mismo.
+f|The reason I left is because of the fact that I was bored.|is because of the fact that|is that/was that|The reason is that: corto y correcto.
+o|Most people prefer a clear answer.|Frase corta: sujeto + verbo + objeto.
+#A wrl4|✍️|Comas con which, who e incisos|, which · , who · , however,
+= dato extra → comas | My father, who is 60, still runs. | sin él, la frase se entiende
+= dato necesario → sin comas | The man who called was rude. | dice cuál
+= that nunca va tras coma | the book that I lost |
+= incisos | The result, however, was poor. | coma antes y después
+m|Which sentence is correct? → ___|My mother, who is a vet, loves animals.|My mother who is a vet, loves animals.|My mother, who is a vet loves animals.|My mother, that is a vet, loves animals.|Dato extra entre dos comas y con who.
+m|Which sentence is correct? → ___|People who smoke pay more for insurance.|People, who smoke, pay more for insurance.|People who smoke, pay more for insurance.|People, who smoke pay more for insurance.|who smoke dice qué personas: sin comas.
+m|Lake Titicaca, ___ lies between two countries, is very deep.|which|that|what|where|Dato extra sobre una cosa: , which.
+m|Which sentence is correct? → ___|The plan, however, has one weakness.|The plan, however has one weakness.|The plan however, has one weakness.|The plan however has, one weakness.|however en medio va entre dos comas.
+m|«My sister, who lives in Cuenca, is a nurse.» The commas suggest that the writer has ___.|only one sister|several sisters|no sisters|two sisters in Cuenca|El dato es extra: no hace falta para saber cuál hermana.
+g|The hotel, ___ owner speaks five languages, is always full.|whose|cuyo dueño = whose owner.
+g|We arrived at midnight, by ___ time the kitchen had closed.|which|by which time = y para entonces.
+k|The bridge was built in 1890. It is still used.|The bridge, ___ 1890, is still used.|BUILT|which was built in/built in|El dato extra va entre comas.
+k|He didn't apologise. That surprised me.|He didn't apologise, ___ a surprise.|CAME|which came as|come as a surprise = ser una sorpresa.
+f|The Andes, that run along the coast, are spectacular.|that run|which run|Tras coma no va that: which.
+o|My boss, who hates meetings, left early.|El inciso va entre dos comas.
+#A wsc4|🧵|Punto y coma, dos puntos y guion|; · : · well-known
+= punto y coma | It was late; we went home. | une dos frases completas muy relacionadas
+= dos puntos | I need three things: time, money and luck. | anuncian una lista o explicación
+= guion | a well-known actor · a ten-year-old girl | adjetivo compuesto antes del nombre
+m|Which sentence is correct? → ___|Some like tea; others prefer coffee.|Some like tea; and others coffee.|Some like; tea others prefer coffee.|Some like tea: and others, coffee.|Dos frases completas y relacionadas: punto y coma.
+m|Which sentence is correct? → ___|Bring three things: a hat, water and a map.|Bring: three things a hat, water and a map.|Bring three things; a hat, water and a map.|Bring three things, a hat: water and a map.|Los dos puntos anuncian la lista.
+m|She has a ___ daughter.|six-year-old|six-years-old|six years old|six year's old|Antes del nombre: guiones y year en singular.
+m|The train was late; ___, we caught our flight.|nevertheless|but|although|despite|Tras punto y coma: conector + coma.
+m|«There is one problem: ___»|we have no money.|and no money.|because money.|which is money.|Después de los dos puntos viene la explicación completa.
+m|Which word needs a hyphen? «It is a ___ restaurant.»|well known|really good|very small|newly opened|well-known antes del nombre; con adverbios en -ly no hay guion.
+g|He gave us a five-___ tour of the office. (5 minutos)|minute|Como adjetivo va en singular: five-minute.
+k|The walk took two hours.|It was a ___.|WALK|two-hour walk|Número + guion + singular + nombre.
+k|The lake is famous and many people know it.|It is a ___.|KNOWN|well-known lake|Adjetivo compuesto antes del nombre.
+f|We had a three-days holiday.|three-days|three-day|En el adjetivo compuesto, day va en singular.
+o|The result was clear: nobody wanted to leave.|Los dos puntos introducen la explicación.
+#A whd4|🎚️|Matizar lo que afirmas|tend to · may · generally · seems
+= frecuencia | Teenagers tend to sleep late. | suelen
+= posibilidad | This may cause delays. |
+= cantidad | most · many · some, no «all» |
+= distancia | It seems that … · It is likely that … |
+m|Which claim is the most careful? → ___|Exercise may reduce stress.|Exercise always ends stress.|Exercise is the only cure for stress.|Everyone knows exercise ends stress.|may deja espacio para excepciones.
+m|People who live in cities ___ to walk more.|tend|prove|always|likely|tend to = suelen.
+m|It is ___ that prices will rise next year.|likely|probably|surely|maybe|It is likely that; probably es adverbio.
+m|___, women live longer than men.|On average|In all cases|Without exception|At once|On average = en promedio.
+m|The results ___ that the method works.|suggest|invent|order|apologise|suggest es prudente con los datos.
+g|The new road is ___ to increase traffic. (es probable que)|likely|be likely to.
+g|There seems to ___ a link between noise and poor sleep.|be|There seems to be = parece haber.
+k|Perhaps the figures are wrong.|The figures ___ wrong.|MAY|may be/may well be|may + be expresa posibilidad.
+k|Young drivers usually have more accidents.|Young drivers ___ more accidents.|TEND|tend to have|tend to + verbo base.
+k|It seems that the plan is working.|The plan ___ working.|APPEARS|appears to be|appear to be + -ing.
+f|All the teenagers are addicted to their phones.|All the teenagers are|Many teenagers are/Some teenagers are/Most teenagers are|No todos: Many o Some es más exacto.
+o|It is likely that the price will fall.|It is likely that + frase.
+#A wps4|🔦|Escribir para convencer|Not only · Imagine · by + -ing
+= pregunta que hace pensar | Who would not want cleaner air? |
+= beneficio para el lector | You will save two hours a week. |
+= cómo lograrlo | By sharing cars, we can cut costs. | by + -ing
+= llamada a la acción | Join us on Saturday! · It is time to act. |
+m|Which opening is the most persuasive? → ___|Would you pay for air? One day, we might.|In this text I will talk about clean air.|Clean air is a topic about the air.|I do not know very much about clean air.|Una pregunta sorprendente engancha al lector.
+m|___ planting trees, we can cool our streets.|By|With|For|From|by + -ing = mediante.
+m|Which argument speaks to the reader's interests? → ___|You could halve your heating bill.|The company would be pleased.|Our office has designed the plan.|The machine was made last year.|Explica qué gana el lector.
+m|If we do not act now, it will ___ too late.|be|get to|do|go|be too late = ser demasiado tarde.
+m|The best closing for a petition is ___.|«Sign today and help us save the pool.»|«That is all I know about the pool.»|«Some people like pools, others don't.»|«Thank you for reading about water.»|Pide una acción concreta.
+g|It is high ___ we did something about litter.|time|It's high time + pasado.
+g|I urge you ___ support this project.|to|urge somebody to do something.
+k|If we work together, we can change this.|By ___, we can change this.|WORKING|working together|by + -ing = mediante.
+k|The plan is cheap and, what is more, it is quick.|___ is the plan cheap, but it is also quick.|ONLY|Not only|Not only + inversión … but also.
+f|I strongly recommend to visit the exhibition.|to visit|visiting/that you visit/you visit|recommend + -ing.
+o|Imagine a street without a single car.|Imagine + cosa invita al lector.
+#A wvr4|🎨|Variar el comienzo de la frase|Having … · Despite … · Exhausted, …
+= participio | Opening the door, he smiled. | el mismo sujeto en las dos partes
+= adjetivo | Tired but happy, we got home. |
+= preposición | Despite the noise, she slept. · Without a word, he left. |
+= lugar o tiempo | At the end of the street stood a café. |
+m|Which sentence starts with an adjective? → ___|Nervous and pale, he waited outside.|He waited outside, nervous and pale.|Outside, he waited and looked pale.|Waiting outside, he was nervous.|Nervous and pale son adjetivos al inicio.
+m|___ the letter twice, she put it in a drawer.|Having read|Having been read|To have read|She read|Primero leyó y después guardó: Having read.
+m|___ a word, he picked up his coat and left.|Without|Despite|Unless|Except|Without a word = sin decir nada.
+m|Three sentences begin with «I». What should you do? → ___|Begin one with a time or place|Begin all of them with «And»|Make every sentence longer|Write them in capital letters|Cambiar el inicio rompe la monotonía.
+g|___ exhausted, we finally reached the top. (aunque)|although/though|Although + adjetivo, sin repetir el sujeto.
+g|On ___ the news, she burst into tears. (hear)|hearing|on + -ing = al oír.
+k|He was afraid of the dark, so he left the light on.|___ the dark, he left the light on.|BEING|Being afraid of|Being + adjetivo = como tenía miedo.
+k|She finished the race and then she collapsed.|Having ___, she collapsed.|RACE|finished the race|Having + participio = después de terminar.
+k|The task was difficult, but we enjoyed it.|Despite ___ the task, we enjoyed it.|DIFFICULTY|the difficulty of|Despite + nombre.
+f|Despite the film was long, nobody left.|Despite|Although/Though/Even though|Con sujeto + verbo va Although.
+f|Walked along the beach, we found a bottle.|Walked|Walking/While walking|Acción en curso del sujeto: Walking.
+o|Tired but happy, we reached the village.|Adjetivos + coma + frase principal.
+@C1
+#A wpu5|🧵|Puntuación C1|; · : · — · comillas
+= punto y coma en listas largas | We visited Cusco, the old capital; Puno, on the lake; and Ica. | separa elementos que ya llevan comas
+= dos puntos | The answer was simple: money. | lo de la izquierda es una frase completa
+= raya | She had one fear — silence. | énfasis o aclaración
+= coma tras la parte inicial | Although costly, the scheme worked. |
+m|Which sentence is punctuated correctly? → ___|The verdict was unanimous: the plan had failed.|The verdict was: unanimous the plan had failed.|The verdict was unanimous, the plan had failed.|The verdict: was unanimous; the plan had failed.|Frase completa + dos puntos + explicación.
+m|«The ingredients are: flour, eggs and butter.» The colon is unnecessary because ___.|«The ingredients are» is incomplete|the list has only three items|the nouns are uncountable|a dash must always be used|Antes de los dos puntos debe haber una frase completa.
+m|«We invited Ana, the director ___ Luis, the editor; and Eva, the designer.»|;|,|:|—|Los elementos ya llevan comas: se separan con punto y coma.
+m|«The critics hated it ___ the public, however, adored it.»|;|,|:,|and,|Dos frases completas en contraste: punto y coma.
+m|Which pair of dashes is used correctly? → ___|The film — all four hours of it — is superb.|The film — all four — hours of it is superb.|The film all four hours — of it — is superb.|The film is — all four hours — of it superb.|Las rayas encierran un inciso que se puede quitar.
+g|There is only one word ___ it: extraordinary.|for|there is only one word for it.
+g|He had everything: money, fame, talent. What he lacked, however, ___ friends.|was/were|What he lacked was…; el inciso however va entre comas.
+k|The museum is free and it is always crowded.|The museum is free; ___, it is always crowded.|RESULT|as a result|Conector tras punto y coma, seguido de coma.
+k|The shop sold only one thing, which was buttons.|There was only ___: buttons.|SOLD|one thing the shop sold/one thing that the shop sold|La parte antes de los dos puntos es completa.
+f|The rules are clear; there is no exceptions.|there is|there are|Tras el punto y coma va una frase completa; exceptions es plural.
+o|Their message was clear: change now, or lose everything.|Dos puntos + explicación con coma.
+#A wem5|🔦|Dar énfasis al escribir|What matters is · It is … that · Only then
+= cleft con what | What matters is the outcome. | lo que importa es…
+= cleft con it | It is habit that shapes us. | es la costumbre la que…
+= adverbio al inicio | Only then did they react. | con inversión
+= lo importante al final | One thing was missing: trust. |
+m|___ the report fails to mention is the cost.|What|That|Which|It|What … is destaca lo que sigue.
+m|It was not until 1950 ___ the road was paved.|that|when|which|than|It was not until … that.
+m|Only by listening ___ solve this.|can we|we can|we could|could be|Only by + -ing + inversión.
+m|Which version stresses the speaker's surprise? → ___|Not once did he thank us.|He did not thank us once more.|He didn't ever say thanks to us.|We were not thanked by him.|La inversión al inicio da más fuerza.
+m|___ did the public realise how serious it was.|Little|Few|Small|Hardly any|Little did … realise = no imaginaban.
+g|It is precisely this uncertainty ___ makes the novel gripping.|that/which|It is … that.
+g|Under no circumstances ___ the door be left open.|should/must/may/can|Under no circumstances + auxiliar + sujeto.
+k|We need patience more than money.|What ___ patience rather than money.|NEED|we need is|What we need is…
+k|They understood the danger only when the alarm rang.|Only when the alarm rang ___ the danger.|DID|did they understand|Only when … + inversión en la segunda parte.
+k|Teachers can inspire children. Computers can't.|It is teachers, not computers, ___ children.|WHO|who can inspire|It is … who + verbo destaca a los profesores.
+f|Never before the city had seen such crowds.|the city had seen|had the city seen|Never before + inversión.
+o|What surprised me most was the silence.|What + verbo + was + idea destacada.
+#A wct5|🔀|Conceder y refutar|Admittedly · While it is true that · even so
+= conceder | Admittedly, the plan is costly. | es cierto que
+= girar | Even so, it will pay for itself. | aun así
+= en una frase | While it is true that …, this ignores … |
+= refutar | This argument overlooks / does not hold up. | no se sostiene
+m|___, the scheme is expensive. Even so, it will save money in time.|Admittedly|Consequently|Likewise|Namely|Reconoce un punto en contra: Admittedly.
+m|Critics claim the exam is unfair, but this view does not ___ up to scrutiny.|stand|sit|come|look|stand up to scrutiny = resistir un análisis.
+m|Which sentence concedes and then refutes? → ___|Though slow, trains are far less polluting.|Trains are slow and also pollute a little.|Trains are slow, so we should avoid them.|Trains are clean, and they are cheap too.|Reconoce un defecto y opone una ventaja mayor.
+m|The argument rests on the ___ that everyone owns a car.|assumption|resumption|consumption|presume|assumption = supuesto.
+m|While the author makes a valid ___, she ignores the cost.|point|dot|spot|reason why|make a valid point.
+g|This may be true in theory; in ___, however, few people comply.|practice/reality|in theory … in practice.
+g|There is some truth ___ this claim, but it is exaggerated.|in/to|There is some truth in…
+k|Although tourism creates jobs, it damages the coast.|Tourism may well create jobs, ___ the coast.|DAMAGES|but it damages/but it also damages/yet it damages/yet it also damages|may well … but = conceder y girar.
+k|The writer does not consider rural areas.|The writer fails to ___ account.|TAKE|take rural areas into|take something into account.
+k|Despite what people think, bats are harmless.|Contrary ___, bats are harmless.|POPULAR|to popular belief/to popular opinion|Contrary to popular belief.
+f|Despite it is true that prices fell, wages fell too.|Despite|While/Although/Though|Con sujeto + verbo va While o Although.
+o|Even so, the benefits clearly outweigh the risks.|Even so + coma + postura.
+#A wdm5|🔍|Modificadores mal puestos|Walking home, I … · only · almost
+= el sujeto debe coincidir | Walking home, I saw a fox. | quien camina soy yo
+= error | Walking home, a fox appeared. | parece que el zorro camina a casa
+= only junto a lo que limita | She eats only fruit. |
+= which junto a su nombre | the bag, which was full |
+m|Which sentence is correct? → ___|Looking up, she noticed a crack in the ceiling.|Looking up, a crack was noticed in the ceiling.|Looking up, the ceiling had a crack in it.|Looking up, there was a crack in the ceiling.|Quien mira es ella: she debe ser el sujeto.
+m|Having missed the train, ___.|we took a taxi|a taxi was taken|the taxi was expensive|there was a taxi|Quien perdió el tren debe ser el sujeto: we.
+m|Which one means that he ate nothing else? → ___|He ate only the soup.|Only he ate the soup.|He had only just eaten the soup.|The only soup was eaten by him.|only va delante de lo que limita: the soup.
+m|Which sentence is unintentionally funny? → ___|She served cake to the guests on paper plates.|She served the guests cake on paper plates.|On paper plates, she served the guests cake.|Cake was served on paper plates to the guests.|Parece que los invitados están sobre los platos.
+m|«I nearly spent £50» means that ___.|in the end, I did not spend it|I spent a little under £50|I spent exactly £50|I spent a little over £50|nearly modifica a spent: estuve a punto, pero no.
+g|Born in Quito, ___ moved to Madrid at the age of ten. (la autora, pronombre)|she|Quien nació y se mudó es ella.
+g|When ___ about the delay, the manager apologised. (ask)|asked|When asked = cuando le preguntaron; el sujeto coincide.
+k|After I finished the book, the film disappointed me.|Having ___ disappointed by the film.|FINISHED|finished the book, I was|El sujeto I debe aparecer tras la coma.
+k|As it was written in haste, the letter had many mistakes.|Written ___ had many mistakes.|LETTER|in haste, the letter|Lo que se escribió es the letter: debe ser el sujeto.
+f|Driving through the valley, the mountains were seen by us.|the mountains were seen by us|we saw the mountains|Quienes conducen somos nosotros.
+f|Being a rainy day, we stayed in.|Being|It being/As it was/Since it was/Because it was|Nosotros no somos el día: hace falta it.
+o|Opening the drawer, he found a photograph.|Participio + coma + el mismo sujeto.
+#A wre5|🗨️|Citar y atribuir ideas|claim · contend · point out · according to
+= neutro | states · notes · points out | sin tomar partido
+= distancia | claims · alleges · would have us believe | dudas de lo que dice
+= apoyo | demonstrates · shows · confirms | lo das por probado
+= fuente | According to the survey, … | sin «says» después
+m|Which verb suggests that the writer has doubts? → ___|claims|demonstrates|confirms|establishes|claim = afirma (sin que esté probado).
+m|The author ___ out that the sample was small.|points|says|makes|shows that|point out = señalar.
+m|According to the survey, ___.|one in three people sleeps badly|it says that one in three sleeps badly|that one in three sleeps badly|which shows one in three sleeps badly|According to ya atribuye: no se repite says.
+m|The study ___ light on how children learn to lie.|sheds|puts|gives out|opens|shed light on = aclarar.
+m|She ___ doubt on the official version.|casts|drops|makes|lends|cast doubt on = poner en duda.
+g|As the author rightly ___ out, the data are incomplete.|points/pointed|point out = señalar.
+g|The report draws attention ___ the lack of funding.|to|draw attention to.
+k|The scientist says she did not invent the data.|The scientist denies that ___ data.|INVENTED|she invented the/she ever invented the/she had invented the/she has invented the|deny that + frase afirmativa.
+k|The article says the mayor is to blame.|The article puts ___ the mayor.|BLAME|the blame on/the blame squarely on/all the blame on|put the blame on.
+k|Experts believe the painting is a copy.|The painting is ___ a copy.|BELIEVED|believed to be|be believed to be.
+f|According to the critic, he says the play is too long.|he says the play|the play|According to ya dice quién habla.
+o|The author argues that silence has become a luxury.|argue that + idea completa.
+#A wda5|📏|Describir datos y tendencias|rose by · peaked at · accounted for
+= cuánto cambió / hasta dónde | rose by 10% · rose to 50% | by = diferencia; to = punto final
+= ritmo | steadily · sharply · marginally | constante · brusco · apenas
+= proporciones | account for a third · the vast majority |
+= máximo y pausa | peaked at 90 · levelled off | tocó techo · se estabilizó
+m|Sales went from 100 to 120: they rose ___ 20.|by|to|at|of|by = la diferencia.
+m|Visits rose until May and then ___ off at around 3,000.|levelled|cut|called|put|level off = estabilizarse.
+m|From 50.1 to 50.3: the figure rose ___.|marginally|dramatically|sharply|considerably|marginally = apenas.
+m|Exports ___ for almost half of the total.|accounted|counted|amounted|summed|account for = representar.
+m|Which sentence interprets the data instead of just repeating it? → ___|The fall suggests that prices put buyers off.|Sales fell from 90 to 60 between May and June.|In May the figure was 90; in June it was 60.|The table shows the sales for May and June.|Explica una posible causa.
+g|The number of visitors peaked ___ 9,000 in August.|at|peak at + cifra.
+g|There was a sharp drop ___ temperature overnight.|in|a drop in + lo que baja.
+g|Two thirds of those surveyed were women, ___ only a tenth were under 25. (mientras que)|whereas/while|Contrasta dos datos.
+k|The price of bread has doubled since 2010.|Bread costs ___ it did in 2010.|TWICE|twice as much as|twice as much as.
+k|The population grew steadily.|There was a ___ the population.|GROWTH|steady growth in|Verbo + adverbio → adjetivo + nombre + in.
+f|The amount of students has fallen slightly.|The amount of students|The number of students|students es contable: number.
+o|The figures remained stable throughout the decade.|remain stable = mantenerse estable.
+#A wto5|💬|Tono diplomático|I'm afraid · perhaps · a little · not entirely
+= suavizar lo negativo | not entirely convincing | en vez de «wrong»
+= preguntar en vez de mandar | Might it be worth checking? |
+= quitar el «you» acusador | The figures seem to be missing. | no «You forgot»
+= reconocer primero | I appreciate your effort. That said, … |
+m|Which version is the most diplomatic? → ___|The report doesn't seem to include the figures.|You forgot to include the figures in the report.|Your report is useless without the figures.|Why on earth are there no figures in here?|No acusa a nadie y suaviza con seem.
+m|«Your idea is bad» → «I have some ___ about your idea.»|reservations|reserves|bookings|restrictions|have reservations = tener dudas.
+m|I see where you're coming from; ___, I think we need more time.|that said|that is|as such|in that|That said = dicho esto.
+m|Would you be ___ to reconsider the deadline?|willing|likely|agree|able for|be willing to = estar dispuesto a.
+m|«We ___ to inform you that the post has been filled.»|regret|repent|refuse|deny|regret to inform = lamentamos informarle.
+g|We would appreciate ___ if you could reply by Friday.|it|would appreciate it if.
+g|With all ___ respect, I see the matter differently.|due|With all due respect.
+k|You sent the wrong file.|There seems ___ mix-up with the files.|BEEN|to have been a|There seems to have been a mix-up: no culpa a nadie.
+k|You should check the figures again.|It might ___ the figures again.|WORTH|be worth checking/be well worth checking/be worth you checking|might be worth + -ing sugiere sin ordenar.
+k|I don't agree with this at all.|I'm afraid we do not ___ this.|EYE|see eye to eye on|see eye to eye = estar de acuerdo.
+f|I would appreciate if you could call me.|appreciate if|appreciate it if|would appreciate it if.
+o|Perhaps we could look at this from another angle.|Perhaps we could… propone sin imponer.
+#A wcl5|🚪|Introducciones y cierres C1|tesis · gancho · volver al inicio
+= gancho | For every tree we plant, we cut down three. | un dato o una paradoja
+= tesis | This essay argues that … | tu postura y su alcance
+= cierre que abre | The question is no longer whether, but when. |
+= volver al inicio | The tree outside my window is still there. | retoma la primera imagen
+m|Which is the most precise thesis? → ___|Free museums benefit schools more than tourists.|Museums are a very interesting topic today.|This essay is going to be about museums.|There are good and bad things about museums.|Toma una postura concreta y discutible.
+m|Which opening creates a paradox? → ___|We have never been so connected, nor so alone.|Nowadays, many people use the internet daily.|The internet was created in the last century.|In this essay I will discuss the internet.|Une dos ideas que parecen contradecirse.
+m|A conclusion that begins «Another important point is…» is weak because it ___.|opens a new argument|is far too formal|repeats the title|sums up the essay|El cierre no abre argumentos nuevos.
+m|All ___ all, the advantages prevail.|in|for|of|on|All in all = en conjunto.
+m|The question is no longer whether to act ___ how quickly.|but|and|than|or|no longer whether … but how.
+g|This essay will ___ that homework should be optional. (sostener)|argue/contend/maintain|This essay will argue that…
+g|What follows is an attempt ___ explain why.|to|an attempt to + verbo.
+g|In the final ___, it is a matter of trust.|analysis|In the final analysis = en última instancia.
+k|I am going to examine three causes.|This essay sets ___ three causes.|EXAMINE|out to examine|set out to = proponerse.
+k|When we consider everything, the reform was a success.|Taking ___, the reform was a success.|CONSIDERATION|everything into consideration/all things into consideration|take into consideration.
+f|As a conclusion, I believe that the law should change.|As a conclusion|In conclusion/To conclude|In conclusion, no «as a».
+o|Only time will tell whether the gamble was justified.|Only time will tell = el tiempo lo dirá.
+@C2
+#A wir6|💬|Ironía y atenuación|not exactly · hardly · a little less than ideal
+= litotes | It was no small achievement. | negar lo contrario para afirmar
+= atenuar con ironía | The plan was less than perfect. | fue un desastre
+= elogio que hiere | He is never troubled by doubt. |
+= marca sutil | so-called · supposedly · of all people |
+m|«The meeting was not exactly a triumph» implies that it ___.|went badly|went quite well|never took place|ended in a draw|not exactly = atenuación irónica: fue un fracaso.
+m|Which sentence is ironic praise? → ___|He has a rare gift for stating the obvious.|He has a rare gift for languages and music.|He explains difficult things very clearly.|He rarely says anything that is obvious.|Parece un elogio, pero critica.
+m|The ___ expert could not answer a single question.|so-called|well-known|much-loved|highly-paid|so-called = supuesto.
+m|«It is no mean feat» means that it is ___.|an impressive achievement|an unkind thing to do|a rather average result|a task of little value|no mean feat = toda una hazaña.
+m|Her reply was not ___ a hint of malice.|without|missing|except|free|not without = con algo de (litotes).
+g|He was, to ___ it mildly, annoyed.|put|to put it mildly = por decirlo suavemente.
+g|The speech left something to be ___.|desired|leave something to be desired = dejar que desear.
+k|The food was terrible.|The food was a ___ edible.|LESS|little less than/good deal less than/great deal less than|less than + adjetivo atenúa con ironía.
+k|She is very intelligent.|She is ___ unintelligent.|NO|by no means|by no means + adjetivo negativo = litotes.
+k|It was ironic that the dentist ate the most sweets.|It was the dentist, ___ who ate the most sweets.|PEOPLE|of all people,|of all people = precisamente él; subraya la ironía.
+f|His cooking is nothing to write house about.|house|home|nothing to write home about = nada del otro mundo.
+o|He has never knowingly bought anyone a drink.|never knowingly atenúa la crítica: es un tacaño.
+#A wrh6|🧱|Recursos retóricos|tres partes · contraste · repetición
+= tríada | They came, they argued, they left. | tres golpes, el último cierra
+= antítesis | We wanted answers; we got excuses. | dos ideas opuestas, misma forma
+= anáfora | No maps. No guides. No way back. | repetir el inicio
+= pregunta retórica | And for what? | no espera respuesta
+m|Which sentence uses antithesis? → ___|He promised much and delivered little.|He promised much, and much was delivered.|He promised to deliver it on Monday.|He promised, promised and promised again.|Opone much / little con la misma estructura.
+m|«It was cheap, it was ugly and ___.» Which ending best completes the three-part rhythm?|it was ours|we had bought it some years before|ugliness, too|also being cheap|Repite it was y guarda la sorpresa para el final.
+m|Which sentence uses a rhetorical question? → ___|Who, after all, reads the small print?|He asked who had read the small print.|Who read the contract on Monday, Ana or Leo?|I wonder who will read the small print.|No busca respuesta: afirma que nadie lo lee.
+m|«The office had no heat, no light, ___.»|no hope|and it was without hope|nor there was hope|hopelessly|Repite la forma no + nombre.
+m|In «He lost his keys, his temper and his job», the verb «lost» ___.|governs three very different nouns|is repeated for emphasis|has one literal meaning throughout|should be in the passive|Un verbo con sentido literal y figurado: efecto cómico.
+g|It was not courage that saved him ___ luck.|but|not … but: antítesis.
+g|The more he explained, the ___ we understood. (menos)|less|the more … the less.
+k|They had expected gratitude but received complaints.|Where they ___ complaints.|GRATITUDE|had expected gratitude, they received/expected gratitude, they received/had expected gratitude, they got|Where… they… opone dos frases iguales.
+k|He could neither read nor write, and he could not count.|He could not read, he could not ___ count.|WRITE|write, he could not/write and he could not|La repetición de he could not marca el ritmo.
+k|Nobody cares about this.|Who ___ about this?|EARTH|on earth cares/on earth really cares|La pregunta retórica sustituye a la negación.
+f|She came, she saw and then leaving.|then leaving|she left/then she left/then left|La tercera parte repite la forma: she left.
+o|We asked for bread, and they gave us speeches.|Dos frases iguales con final opuesto.
+#A wav6|🔬|Palabra exacta y connotación|frugal / stingy · slender / scrawny
+= positivo / negativo | frugal · stingy | ahorrador · tacaño
+= neutro / cargado | ask · interrogate | preguntar · interrogar
+= grado | annoyed < angry < livid |
+= registro | begin · commence · kick off | neutro · formal · coloquial
+m|Which word praises someone who spends little? → ___|frugal|stingy|miserly|tight-fisted|frugal es positivo; los demás critican.
+m|She is not stubborn, she insists; she is ___.|determined|pig-headed|obstinate|wilful|determined ve la misma cualidad como virtud.
+m|The smell of fresh bread: a wonderful ___.|aroma|stench|reek|stink|aroma es positivo; los demás son malos olores.
+m|He didn't just walk in; he ___ in, chest out, like a champion.|strutted|shuffled|limped|crept|strut = pavonearse.
+m|Which is the strongest? → ___|livid|cross|irritated|displeased|livid = furioso.
+g|There is a fine ___ between confidence and arrogance.|line|a fine line between = una línea muy delgada.
+g|He is thrifty, not to ___ mean.|say|not to say = por no decir.
+k|The word «old-fashioned» suggests criticism.|The word «old-fashioned» has ___.|NEGATIVE|a negative connotation/negative connotations/a slightly negative connotation/a rather negative connotation/some negative connotations/negative overtones|connotation = lo que una palabra sugiere.
+k|I would call him careful rather than slow.|He is not ___ careful.|SO|so much slow as|not so much … as.
+k|«Childish» and «childlike» do not mean the same.|«Childish» is ___ «childlike».|SYNONYMOUS|not synonymous with/by no means synonymous with/not at all synonymous with/in no way synonymous with|synonymous with.
+f|Her childish wonder at the stars moved us all.|childish|childlike|childlike = con la inocencia de un niño; childish critica.
+o|Words carry more than their dictionary meaning.|La connotación va más allá del diccionario.
+#A wnm6|✂️|Menos nombres, más verbos|an investigation into → investigate
+= prosa pesada | The implementation of the plan was carried out. |
+= prosa viva | They implemented the plan. | quién hace qué
+= verbos vacíos | make · do · give · carry out + nombre | busca el verbo escondido
+= pasiva sin autor | Mistakes were made. | ¿por quién?
+m|Which version is the most direct? → ___|The council rejected the proposal.|Rejection of the proposal was made by the council.|The proposal met with rejection from the council.|There was a council rejection of the proposal.|Sujeto real + verbo con acción.
+m|«Mistakes were made» is often criticised because it ___.|hides who was responsible|is grammatically wrong|sounds too informal|uses an irregular verb|La pasiva sin agente esconde al responsable.
+m|«We conducted an analysis of the soil» = «We ___ the soil»|analysed|analytical|were analysed by|did the analysis|El verbo estaba escondido en analysis.
+m|Which sentence hides its action in a noun? → ___|There was a reduction in noise.|The noise fell after midnight.|We cut the noise by half.|They reduced the noise at once.|reduction esconde el verbo reduce.
+g|«The discovery of the error was made by Ana» = «Ana ___ the error»|discovered|discovery → discovered.
+g|«They reached an agreement on the date» = «They ___ on the date»|agreed|agreement → agreed on.
+k|There was considerable resistance to the change from staff.|Staff ___ change.|RESISTED|strongly resisted the/fiercely resisted the/stubbornly resisted the/vigorously resisted the|Sujeto real + adverbio + verbo.
+k|The failure of the pump was the cause of the flood.|The flood happened ___ failed.|BECAUSE|because the pump|Frase con sujeto y verbo en vez de dos nombres.
+k|It is our intention to open in May.|We ___ in May.|INTEND|intend to open/fully intend to open|Verbo directo en vez de It is our intention.
+f|The team gave consideration to the offer.|gave consideration to|considered|Un verbo en lugar de verbo vacío + nombre.
+o|The board discussed the budget for three hours.|Sujeto + verbo directo + objeto.
+#A wpc6|🧵|Puntuación con intención|— · ( ) · : · .
+= raya: golpe | He opened the box — empty. | pausa dramática
+= paréntesis: susurro | My uncle (never a punctual man) arrived last. |
+= dos puntos: promesa | One thing was certain: she knew. | genera expectativa
+= punto: peso | She left. She did not look back. | frases cortas, tensión
+m|Which version builds the most suspense before the last word? → ___|Behind the door stood one person: herself.|She herself stood behind the door.|Behind the door she stood herself.|The person behind the door was herself, standing.|Los dos puntos retrasan la revelación.
+m|Brackets in «The chef (a vegetarian) recommended the steak» create ___.|a quiet, ironic aside|a loud interruption|a formal definition|a list of two items|El paréntesis baja la voz y añade ironía.
+m|Which sentence suffers from too much punctuation? → ___|He came — finally! — at nine; or ten: who knows?|He came at last, some time after nine.|He came at nine. Nobody had waited.|He finally came: it was almost ten.|Demasiadas señales se anulan entre sí.
+m|«I have read your novel; it is long ___ The final mark adds weight.»|.|,|:|—|El punto cierra con sequedad.
+m|In fiction, a deliberate fragment such as «Nothing. Not a sound.» is ___.|an acceptable stylistic choice|always a serious error|suitable only for reports|a type of comma splice|En narrativa, el fragmento es un recurso válido.
+g|She had two rules: never apologise, ___ never explain. (y)|and|Tras los dos puntos, dos reglas paralelas.
+g|The house — or ___ was left of it — stood on a hill.|what|or what was left of it = o lo que quedaba.
+k|There was only one thing he feared, and that was being forgotten.|He feared only ___ forgotten.|THING|one thing: being|Los dos puntos reemplazan and that was.
+k|My aunt, and she was never a patient woman, hung up.|My aunt — ___ woman — hung up.|NEVER|never a patient/never the most patient|El inciso entre rayas se acorta.
+k|He was rich, famous and, above all, bored.|He was rich, famous and — ___ — bored.|IMPORTANT|most important of all/more important still|Las rayas resaltan el inciso.
+f|The answer, was obvious: nobody cared about it's origin.|it's|its|Posesivo its. (Además, sobra la coma entre sujeto y verbo.)
+o|He had one regret: the letter he never sent.|Los dos puntos anuncian la revelación.
+#A wad6|🎚️|Voz académica C2|it would seem · insofar as · with the caveat that
+= cautela | The data would seem to suggest … | dos matices, no cinco
+= alcance | insofar as · in so small a sample | hasta dónde vale
+= advertencia | with the caveat that … | con la salvedad de que
+= autoridad | This much is clear: … | afirma cuando puedas
+m|Which claim is calibrated best for a study of 20 people? → ___|The findings hint at a link worth exploring.|The findings prove the link beyond doubt.|The findings could perhaps possibly hint at a link.|The findings show what all people do.|Una muestra pequeña permite insinuar, no probar.
+m|The theory holds only ___ as the data are reliable.|insofar|inasfar|so much|as such|insofar as = en la medida en que.
+m|We accept the figures, with the ___ that they are provisional.|caveat|cavity|excuse|warrant|with the caveat that = con la salvedad de que.
+m|«It may perhaps possibly be somewhat true» is weak because it ___.|hedges too many times|is far too aggressive|lacks any verb|claims too much|Acumular matices borra la idea.
+m|The evidence, such as it ___, points to human error.|is|was it|does|has|such as it is = la poca que hay.
+g|This is not to ___ that the method is worthless.|say|This is not to say that = esto no quiere decir que.
+g|The question lies ___ the scope of this paper.|outside/beyond|beyond the scope of = fuera del alcance de.
+k|The results cannot be applied to all countries.|The results do not ___ other countries.|LEND|lend themselves to being applied to/lend themselves to being applied in/lend themselves to application in/lend themselves to application to|lend itself to = prestarse a.
+k|We know very little about its origins.|Little ___ its origins.|KNOWN|is known about/is known of/is really known about|Little is known about: impersonal y académico.
+k|More research is needed before we can decide.|It would be ___ further research.|PREMATURE|premature to decide without/premature to conclude without/premature to draw conclusions without|It would be premature to…
+f|The datas would seem to support this view.|datas|data|data ya es plural: no lleva s.
+o|This is not to say that the theory is useless.|This is not to say that matiza lo anterior.
+#A wrv6|🖋️|Reseña crítica C2|tour de force · falls flat · by turns … and …
+= elogio con matiz | a flawed but fascinating debut | imperfecto pero fascinante
+= reparo elegante | The ending feels rushed. | no «It is bad»
+= juicio + prueba | The dialogue sparkles: not one line is wasted. |
+= evita el resumen | La trama en dos frases; el resto, tu lectura. |
+m|Which sentence evaluates rather than summarises? → ___|The plot creaks under its own cleverness.|The plot follows two sisters in a hotel.|The story begins on a winter morning.|The book has three parts and a prologue.|Da un juicio; los otros solo cuentan.
+m|The comic scenes fall ___: nobody in the theatre laughed.|flat|down|apart|through|fall flat = no hacer gracia.
+m|The novel is ___ turns tender and savage.|by|in|at|with|by turns = ahora… ahora…
+m|Her performance is a ___ de force.|tour|turn|trick|show|a tour de force = una proeza.
+m|For all its faults, the film is ___ worth seeing.|well|too|good|much|well worth + -ing.
+g|The author never quite lives up ___ the promise of the first chapter.|to|live up to = estar a la altura de.
+g|The pace flags in the middle, but the ending more than makes ___ for it.|up|make up for = compensar.
+k|The film is too long, but that is its only fault.|The film's ___ length.|FAULT|only fault is its/only real fault is its/one real fault is its|Nombre + is + nombre: juicio conciso.
+k|I could not stop reading the book.|I found the book ___ down.|IMPOSSIBLE|impossible to put/almost impossible to put/quite impossible to put|impossible to put down = adictivo.
+k|The ending did not convince me at all.|I was left ___ the ending.|UNCONVINCED|completely unconvinced by/wholly unconvinced by/utterly unconvinced by/totally unconvinced by/entirely unconvinced by|be left unconvinced by.
+f|The book is worth to read for the dialogue alone.|worth to read|worth reading|worth + -ing.
+o|Rarely has a first novel felt so assured.|Rarely + inversión para elogiar.
+#A wnr6|🎬|Narrar sin explicar|mostrar · punto de vista · detalle que revela
+= mostrar | She folded the letter in half, then in half again. | en vez de «She was nervous»
+= punto de vista | He was late. Of course he was late. | la voz del personaje dentro del narrador
+= detalle que revela | two plates, one of them dusty |
+= verbo fuerte | trudged, no «walked slowly and sadly» |
+m|Which sentence shows, rather than tells, that he is poor? → ___|He counted the coins twice and bought one egg.|He was a very poor man with no money at all.|He felt sad because he was extremely poor.|Everybody in the town knew that he was poor.|Un gesto concreto deja que el lector deduzca.
+m|Which sentence lets us hear the character's own thoughts? → ___|She checked the clock. Surely he wasn't coming now.|She checked the clock at exactly half past nine.|She told her sister that he was not coming.|The narrator knew that he would not come.|La duda es de ella, sin «she thought».
+m|He ___ up the hill, every step heavier than the last.|trudged|skipped|strolled|darted|trudge = caminar con esfuerzo.
+m|Which detail hints that the couple has separated? → ___|one toothbrush in a glass for two|two cups of hot tea on the table|a wedding photograph on the wall|a noisy dinner with all the family|Un objeto cotidiano sugiere la ausencia.
+m|Cutting «she felt that» from «She felt that the room was shrinking» brings the reader ___.|closer to the character|away from the scene|back to the beginning|nearer to the author|Sin el filtro, el lector vive la sensación.
+g|The kitchen smelled ___ burnt sugar and regret.|of|smell of = oler a.
+g|He opened his mouth ___ if to speak, then closed it.|as|as if to = como si fuera a.
+k|She was so angry that she slammed the door.|She left, ___ behind her.|SLAMMING|slamming the door|Participio: la acción muestra el enfado.
+k|He did not look at her while he lied.|He lied ___ her eye.|MEETING|without once meeting/without ever meeting/without meeting|meet somebody's eye = mirar a los ojos.
+k|The street was silent, and no dog barked.|The street was silent, ___ barking.|SO|without so much as a dog/with not so much as a dog|not so much as = ni siquiera.
+f|He shrugged his shoulders and laid on the sofa until dark.|laid|lay|lie – lay = tumbarse; laid es de lay (poner).
+o|Somewhere below, a door closed very softly.|Lugar al inicio y un sonido: atmósfera.

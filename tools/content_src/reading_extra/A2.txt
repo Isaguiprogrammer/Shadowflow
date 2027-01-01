@@ -123,3 +123,312 @@ Q inference 5 | What does the coffee on the balcony show?
 e He isn't afraid of anything now | Dice que todavía tiene un poco de miedo.
 c His sister has a new flat | Es el mismo balcón.
 > Last weekend he visited his sister, and they had coffee on her balcony.
+
+## bus-painter | The Woman Who Painted Buses | People
+Olga Brandt was born in 1938 in a small town near the sea. Her father was a bus driver, and every summer she travelled with him. The buses were all grey. "They looked like rain," she said later.
+
+Olga wanted to be an artist, but her family didn't have much money. At sixteen she started to work in the bus garage, where she cleaned the floors. One night she painted a big yellow fish on the side of an old bus. In the morning her boss was very angry, and he told her to clean it.
+
+But she didn't have time, because the bus had to leave at seven. That day the children on the street shouted and waved. People waited for "the fish bus" and didn't take the other ones. A week later, her boss gave her ten tins of paint.
+
+Olga painted buses for forty-one years. She painted birds, fruit, clouds and once her own grandmother. She never signed her work, but everybody knew it was hers.
+
+She died in 2019. The town kept one of her buses, and it is now a small café for children. It is the one with the fish.
+? Why did the boss change his mind about Olga's painting? (Puedes responder en español.) | People loved the fish bus and waited for it. | people/children/everybody/town/passengers/gente/niños/todos/pasajeros/pueblo ; love/loved/like/liked/wait/waited/shout/shouted/wave/waved/popular/happy/gustó/gustaba/encantó/esperaban/esperaba/gritaban/saludaban/querían/famoso
+Q detail 1 | What was Olga's opinion of the grey buses?
++ They were sad | Dice que parecían lluvia.
+c They were pretty | «Parecían lluvia» no es un elogio.
+o They were slow | No habla de la velocidad.
+> "They looked like rain," she said later.
+Q detail 2 | What was Olga's first job at the garage?
+r She was a driver | El chofer era su padre.
++ She was a cleaner | Limpiaba los pisos.
+c She was a painter | Pintó en secreto; eso fue después su trabajo.
+> she started to work in the bus garage, where she cleaned the floors
+Q inference 3 | Why did the fish stay on the bus that day?
++ The bus left too early | Salía a las siete y no alcanzó a limpiarlo.
+c The boss liked it at once | Al principio se enojó mucho.
+r The children asked for it | Los niños lo vieron después, en la calle.
+> But she didn't have time, because the bus had to leave at seven.
+Q inference 3 | What did the ten tins of paint mean?
++ She could paint more buses | El jefe le da permiso para seguir.
+c She had to cover the fish | El pez gustó: se quedó.
+o She had to buy her own paint | Se las dio el jefe.
+> A week later, her boss gave her ten tins of paint.
+Q reference 5 | "It is the one with the fish." What is "the one"?
+r The town near the sea | El pez estaba en un bus.
+r The garage where she worked | No se dice que el garaje tenga un pez.
++ The bus that is a café | El pueblo guardó ese bus.
+> The town kept one of her buses, and it is now a small café for children.
+
+## phone-photos | Better Photos with Your Phone | Technology
+You don't need an expensive camera to take good pictures. Your phone is enough. Here are five simple ideas.
+
+First, clean the camera. Your phone lives in your pocket or your bag, so the glass gets dirty. A soft cloth is all you need.
+
+Second, look for the light. Stand with the sun behind you, not behind your friends. If the sun is behind them, their faces will be dark. Early morning and late afternoon are the best times, because the light is softer.
+
+Third, move your feet. Many people use the zoom, but the picture often becomes less clear. It is better to walk closer.
+
+Fourth, go down. Children and animals look much better when the camera is at the same height as their eyes. Yes, your knees will get dirty!
+
+Finally, take fewer photos. Some people take fifty pictures of one sandwich and never look at them again. Take three, choose the best one and delete the others.
+
+And remember: sometimes the best idea is to put the phone away. You will enjoy the sunset more with your own eyes.
+? Which two ideas from the text can help you? (Puedes responder en español.) | I can clean the camera and walk closer. | clean/cloth/glass/light/sun/morning/afternoon/limpiar/limpio/paño/luz/sol/mañana/tarde ; closer/walk/move/zoom/down/height/eyes/knees/fewer/three/delete/less/acercarme/acercar/caminar/cerca/mover/agacharme/bajar/altura/ojos/menos/tres/borrar
+Q inference 2 | Why does the camera on a phone get dirty?
++ You carry it in pockets and bags | Ahí el vidrio se ensucia.
+r You clean it with a cloth | Eso es la solución, no la causa.
+o You use it in the rain | No se habla de lluvia.
+> Your phone lives in your pocket or your bag, so the glass gets dirty.
+Q detail 3 | Where should the sun be?
+e Always high in the sky | Prefiere la mañana temprano o el final de la tarde.
+c Behind the people in the picture | Así las caras salen oscuras.
++ Behind the person with the phone | Así la luz da en las caras.
+> Stand with the sun behind you, not behind your friends.
+Q detail 4 | What does the writer say about the zoom?
+c It is better than walking | Dice lo contrario: acércate caminando.
+o It uses a lot of battery | No se habla de batería.
++ It can make the photo worse | La foto pierde claridad.
+> Many people use the zoom, but the picture often becomes less clear.
+Q inference 5 | Why will your knees get dirty?
++ You have to get down low | Te arrodillas para estar a su altura.
+r You have to clean the floor | Lo que se limpia es la cámara.
+o You have to run after the animals | No habla de correr.
+> Children and animals look much better when the camera is at the same height as their eyes.
+Q detail 6 | How many photos of the same thing should you keep?
+r Fifty | Cincuenta es el ejemplo de lo que no hay que hacer.
++ One | Tomas tres y te quedas con la mejor.
+r Three | Tres son las que tomas, pero borras dos.
+> Take three, choose the best one and delete the others.
+Q inference 7 | What does the writer think about sunsets?
+c It is important to photograph them | Aconseja mirarlos con tus ojos.
+o It is difficult to find a good one | No se dice.
++ It is nicer just to watch them | A veces es mejor guardar el teléfono.
+> You will enjoy the sunset more with your own eyes.
+
+## ducks-traffic | Ducks Stop the Traffic in Milbrook | News
+Drivers in Milbrook were late for work yesterday morning, but nobody was angry. The reason was small, brown and very slow.
+
+At about half past eight, a duck started to cross Station Road with eleven babies behind her. The road is one of the busiest in the town. A taxi driver, Mr Adil Khan, saw them first. He stopped his car and turned on all its lights. Then he got out and raised his hands, like a police officer.
+
+More than sixty cars waited. Some people got out to take photos. A woman from the bakery brought bread, but a boy told her that bread isn't good for ducks.
+
+The family needed nine minutes to reach the other side. One baby couldn't get onto the pavement because it was too high, so Mr Khan lifted it carefully with his hat.
+
+The ducks walked through the gate of the park and went straight into the lake. "They didn't say thank you," said Mr Khan, "but it was the best part of my week."
+
+The town is now going to put up a new road sign there. Children from the local school will draw it.
+? What did Mr Khan do to help the ducks? (Puedes responder en español.) | He stopped the cars and lifted one baby duck with his hat. | stop/stopped/lights/hands/cars/traffic/paró/detuvo/luces/manos/carros/autos/tráfico ; lift/lifted/hat/baby/pavement/levantó/subió/sombrero/gorra/patito/bebé/vereda/cargó
+Q inference 1 | Why were the drivers late?
+r The police closed the road | Mr Khan solo actuó «como» un policía.
++ Some animals were on the road | Una pata cruzaba con sus crías.
+o There was an accident | No hubo ningún choque.
+> The reason was small, brown and very slow.
+Q detail 2 | How many ducks crossed the road?
+r Eleven | Once son solo las crías.
++ Twelve | La madre más once crías.
+r Nine | Nueve son los minutos.
+> a duck started to cross Station Road with eleven babies behind her
+Q detail 3 | What did the boy explain?
+c Ducks love bread | Dijo lo contrario.
++ Ducks shouldn't eat bread | El pan no es bueno para los patos.
+o Ducks can't see cars | No se dice.
+> a boy told her that bread isn't good for ducks
+Q detail 4 | What was the problem for one of the babies?
+o It was hurt by a car | Nadie lo golpeó.
+o It was lost in the park | Aún no habían llegado al parque.
++ It was too small to climb up | La vereda era muy alta para él.
+> One baby couldn't get onto the pavement because it was too high
+Q reference 4 | "Mr Khan lifted it carefully with his hat." What is "it"?
++ The little duck | El patito que no podía subir.
+r The bread | El pan aparece antes, con otra persona.
+r The pavement | La vereda no se puede levantar.
+> One baby couldn't get onto the pavement because it was too high
+Q inference 6 | What will the new sign probably show?
++ Ducks | Avisará que por ahí cruzan patos.
+r A taxi | El taxi es de Mr Khan, pero no es el peligro.
+o A school | Los niños la dibujan, pero es por los patos.
+> The town is now going to put up a new road sign there.
+
+## forty-plants | Order Number 4471 | Shopping
+Dear Green Corner,
+
+I'm writing about my order, number 4471. Last week I bought one small plant from your website for my kitchen. It cost six pounds. This morning a big lorry stopped outside my house, and the driver gave me forty plants.
+
+I told him there was a mistake, but he was in a hurry. He put the boxes in my hall and drove away. Now I can't open my front door, so I have to use the window. There are plants on the stairs, in the bath and on my bed. My son thinks we live in a jungle, and he is very happy. I am not.
+
+I checked my email, and I asked for one plant, not forty. Please don't take any more money from my bank account. And please send somebody to collect the other thirty-nine before Friday, because my mother is coming to stay and she needs the bed.
+
+The plants are beautiful, and I am giving them water every day. But I only have one watering can and two hands.
+
+Thank you for your help.
+
+Best wishes,
+
+Hannah Osei
+
+P.S. My son wants to keep three. How much do they cost?
+? What is the problem, and what does Hannah want? (Puedes responder en español.) | She received forty plants, not one, and she wants the shop to collect them. | forty/plants/too many/mistake/wrong/cuarenta/plantas/demasiadas/error/equivocación ; collect/take/send/somebody/thirty-nine/friday/recoger/recojan/llevar/lleven/devolver/viernes/treinta y nueve
+Q detail 2 | How many plants did Hannah order?
+r Forty | Cuarenta son las que llegaron.
+r Six | Seis es el precio en libras.
++ One | Pidió una planta pequeña.
+> Last week I bought one small plant from your website for my kitchen.
+Q inference 3 | Why does Hannah use the window?
++ The boxes are in front of the door | El chofer los dejó en la entrada.
+o She has lost her key | No se habla de llaves.
+r She wants to see the lorry | El camión ya se fue.
+> Now I can't open my front door, so I have to use the window.
+Q inference 3 | How does her son feel?
+o He is afraid of the plants | No se dice.
+c He is as angry as his mother | Él está feliz; ella no.
++ He is enjoying the situation | Cree que vive en una selva y está contento.
+> My son thinks we live in a jungle, and he is very happy.
+Q detail 4 | Why must the shop come before Friday?
+o Hannah is moving to another house | No se dice.
+r Hannah is going to see her mother | Es la mamá quien viene.
++ Hannah will have a visitor | Viene su mamá y necesita la cama.
+> because my mother is coming to stay and she needs the bed
+Q vocabulary 4 | "Please send somebody to collect the other thirty-nine." Here, "collect" means...
++ take away | Quiere que vengan a llevárselas.
+r look after | Cuidarlas ya lo hace ella.
+c pay for | No le pide dinero a nadie por ellas.
+> please send somebody to collect the other thirty-nine
+Q inference 9 | What do we learn from the P.S.?
+c They want to return every plant | Quieren quedarse con algunas.
++ They may buy a few more plants | El hijo quiere quedarse con tres y pregunta el precio.
+e They want to keep all the plants | Solo tres, no todas.
+> My son wants to keep three.
+
+## octopus-facts | Three Hearts and Eight Arms | Nature
+What has three hearts, blue blood and no bones? It sounds like an animal from another planet, but it lives in our seas. It is the octopus.
+
+An octopus has eight arms with many small round suckers. It uses them to walk, to open shells and to taste its food. Yes, an octopus can taste things with its arms! Its favourite meals are crabs and other small sea animals.
+
+Because it has no bones, an octopus can go through very small holes. The only hard part of its body is its mouth. If the mouth can pass, the rest can usually follow. Some octopuses have escaped from aquariums in this way.
+
+An octopus can also change its colour in less than a second. It can look like a rock or like sand, so big fish don't see it. If this doesn't work, it throws a dark cloud of ink into the water and swims away.
+
+Octopuses are very intelligent. They can open jars and remember the way out of a maze. But their lives are short. Many of them live for only one or two years.
+? Say two surprising things about the octopus. (Puedes responder en español.) | It has three hearts and it can change its colour. | three/hearts/heart/blue/blood/bones/bone/eight/arms/taste/tres/corazones/azul/sangre/huesos/ocho/brazos/saborea/prueba ; colour/color/change/ink/intelligent/jar/jars/hole/holes/escape/escaped/short/mouth/arms/taste/blood/bones/cambia/tinta/inteligente/frasco/frascos/agujeros/huecos/escapa/boca/brazos/sangre/huesos
+Q detail 2 | What can an octopus do with its arms?
+o Breathe air | No se dice.
++ Taste food | Siente el sabor con los brazos.
+o Make sounds | No se habla de sonidos.
+> Yes, an octopus can taste things with its arms!
+Q inference 3 | How can an octopus leave an aquarium?
+o Through an open door | No se menciona una puerta.
++ Through a little hole | Al no tener huesos, pasa por huecos pequeños.
+r Through a cloud of ink | La tinta es para huir de los peces.
+> Some octopuses have escaped from aquariums in this way.
+Q inference 3 | When is a hole too small for an octopus?
+r When its arms are too long | Los brazos son blandos y pasan.
+o When it has just eaten | No se dice.
++ When its mouth can't go through | La boca es lo único duro.
+> If the mouth can pass, the rest can usually follow.
+Q inference 4 | Why does an octopus look like a rock?
++ To hide from danger | Así los peces grandes no lo ven.
+o To find a friend | No se menciona.
+r To keep warm | No se habla de temperatura.
+> It can look like a rock or like sand, so big fish don't see it.
+Q detail 5 | What is the sad fact in the last paragraph?
+e Octopuses are disappearing | No dice que estén en peligro.
+c Octopuses forget quickly | Recuerdan el camino de un laberinto.
++ Octopuses don't live long | Muchos viven uno o dos años.
+> Many of them live for only one or two years.
+
+## zoo-cook | Dinner for Four Hundred Animals | Work
+Beatriz Salas is a cook, but her customers never say thank you. She prepares the food at a zoo.
+
+What time do you start?
+
+At five in the morning. We have about four hundred animals, and they all want breakfast at the same time.
+
+What do you cook?
+
+I don't really cook much, but I wash and cut all morning. Every day we use two hundred kilos of vegetables. The gorillas love onions, but when we give them tomatoes, they throw them back at us!
+
+Who is the most difficult customer?
+
+An old tortoise called Duke, who is ninety. He only eats if the food is red or yellow. So I put a flower on his salad.
+
+Do the animals ever get treats?
+
+On hot days the bears get ice with fish inside. It takes them an hour to eat it, and visitors love watching.
+
+What was your worst day?
+
+Once I mixed two boxes, and the monkeys got the food for the penguins. They looked at the fish, and then they looked at me. I have never felt so bad!
+
+And what do you have for dinner at home?
+
+Toast. After ten hours with food, I don't want to see another carrot.
+? What is special about Beatriz's job? (Puedes responder en español.) | She prepares food for four hundred animals at a zoo. | food/breakfast/cook/cooks/prepare/prepares/vegetables/wash/cut/comida/desayuno/cocina/cocinera/prepara/verduras ; animal/animals/zoo/gorillas/tortoise/bears/monkeys/penguins/animales/zoológico/gorilas/tortuga/osos/monos/pingüinos
+Q detail 3 | Why does Beatriz start so early?
++ The animals are all hungry together | Todos quieren desayunar a la misma hora.
+o The zoo opens at six | No se dice a qué hora abre.
+r The vegetables arrive at night | No se habla de eso.
+> they all want breakfast at the same time
+Q detail 5 | What do the gorillas do with tomatoes?
++ They throw them | No les gustan y los devuelven por el aire.
+o They hide them | No se dice.
+c They eat them first | No les gustan; les encantan las cebollas.
+> when we give them tomatoes, they throw them back at us!
+Q inference 7 | Why does Duke get a flower on his salad?
+r It is his birthday | Dice su edad, no que sea su cumpleaños.
++ The colour makes him eat | Solo come si la comida es roja o amarilla.
+o He smells better than he sees | No se habla del olfato.
+> He only eats if the food is red or yellow
+Q detail 9 | When do the bears get ice with fish?
+e Every afternoon | Solo los días calurosos.
++ In hot weather | Es para los días de calor.
+r When visitors pay for it | A los visitantes les gusta mirar, no pagan por eso.
+> On hot days the bears get ice with fish inside.
+Q inference 11 | What was Beatriz's mistake?
++ She gave fish to the monkeys | Confundió dos cajas.
+c She forgot the monkeys' food | Recibieron comida, pero no la suya.
+r She gave fruit to the penguins | Solo sabemos qué recibieron los monos.
+> the monkeys got the food for the penguins.
+Q inference 13 | Why does she have toast for dinner?
+c She doesn't have enough time | No habla de falta de tiempo.
+o She doesn't like vegetables | No quiere verlos después del trabajo; no dice que no le gusten.
++ She is tired of preparing food | Después de diez horas no quiere ver más comida.
+> After ten hours with food, I don't want to see another carrot.
+
+## lift-story | Forty Minutes Between Floors | People
+The lift stopped between the sixth and the seventh floor, and the light went out. There were three people inside: a man in a suit, a girl with a violin and Mrs Park, who was carrying a birthday cake.
+
+"I have a meeting in five minutes!" said the man. He pressed all the buttons, but nothing happened. The girl used the emergency phone. "Somebody will come in forty minutes," she told them.
+
+At first nobody spoke. Then Mrs Park sat down on the floor. "My knees are old," she said, and the others sat down too. The man's name was Victor. He was going to ask for a better job, and he was so nervous that he couldn't remember his speech. The girl was called Ada. She had a concert that night, and she was nervous too.
+
+"Then practise," said Mrs Park. So Victor gave his speech in the dark, and Ada played her music. It was beautiful, and Victor forgot to look at his watch.
+
+When the lift door opened, two workers looked in. They saw three people with chocolate on their hands. "Are you all right?" asked one of them. "Yes," said Victor, "but there isn't any cake left."
+? How did Mrs Park help the others? (Puedes responder en español.) | She told them to practise, and she shared her cake. | practise/practice/speech/music/play/played/calm/sit/sat/practicar/practicaran/ensayar/discurso/música/calma/sentó/tranquilizó ; cake/share/shared/chocolate/together/talk/nervous/listened/pastel/torta/compartió/juntos/nerviosos/escuchó
+Q detail 2 | How did Ada get help?
+r She pressed every button | Eso lo hizo Victor.
++ She phoned from the lift | Usó el teléfono de emergencia.
+o She shouted very loudly | No se dice.
+> The girl used the emergency phone.
+Q inference 3 | Why did Mrs Park sit down?
+r She wanted to eat on the floor | Habla de sus rodillas, no del pastel.
++ She couldn't stand for a long time | Dice que sus rodillas son viejas.
+o She was afraid of the dark | No se dice que tuviera miedo.
+> "My knees are old," she said
+Q detail 3 | Why was Victor nervous?
+r He had a concert that evening | El concierto era de Ada.
+c He had forgotten his meeting | La recordaba muy bien.
++ He wanted to ask for a new position | Iba a pedir un trabajo mejor.
+> He was going to ask for a better job
+Q inference 4 | What shows that Victor became calm?
+r He played music with Ada | Solo tocaba ella.
++ He stopped thinking about the time | Ya no miraba el reloj.
+c He left the lift before the others | Salieron todos juntos.
+> Victor forgot to look at his watch
+Q inference 5 | What happened to the birthday cake?
+r They gave it to the workers | Ya no quedaba nada para ellos.
+o They dropped it in the dark | No se cayó.
++ They ate it in the lift | Tienen chocolate en las manos y ya no queda.
+> They saw three people with chocolate on their hands.

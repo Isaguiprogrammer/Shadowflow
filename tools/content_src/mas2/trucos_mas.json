@@ -1,0 +1,1010 @@
+{
+ "nuevos": [
+  {
+   "t": "Parte las palabras largas",
+   "e": "✂",
+   "d": "Muchas palabras largas son una palabra corta que ya conoces, con piezas delante o detrás.",
+   "p": [
+    "Busca la palabra corta que está en el medio.",
+    "Mira lo de delante (un-, re-, over-) y lo de detrás (-less, -ful, -er).",
+    "Junta las piezas y comprueba si la frase tiene sentido."
+   ],
+   "x": [
+    {
+     "t": "Our cat is very friendly, but our dog is unfriendly. He barks at the postman, at the neighbours and at the rain. When my friends come to my house, the cat sits on their legs, and the dog goes under the bed.",
+     "q": "¿Qué significa «unfriendly»?",
+     "o": [
+      "Sin amigos aquí.",
+      "Poco amistoso.",
+      "Muy amistoso."
+     ],
+     "a": 1,
+     "w": "friend (amigo) + -ly = amistoso. Con un- delante, es lo contrario: poco amistoso.",
+     "lv": "A2"
+    },
+    {
+     "t": "My father is a careful driver. He goes slowly, and he always looks twice. My aunt is careless. She drives fast, she talks on the phone, and she never knows where she is going. I like my aunt, but I go to school with my father.",
+     "q": "¿Cómo es la tía cuando maneja?",
+     "o": [
+      "Cuidadosa.",
+      "Lenta.",
+      "Descuidada."
+     ],
+     "a": 2,
+     "w": "care (cuidado) + -less (sin) = sin cuidado. El padre es lo contrario: «careful», con cuidado.",
+     "lv": "A2"
+    },
+    {
+     "t": "I underestimated that mountain. The guide told us to bring four litres of water each, and I brought one. I thought that the walk would take two hours, and it took six. When we got to the top, I had no water, no food and a lot of respect for the guide.",
+     "q": "¿Qué le pasó al autor con la montaña?",
+     "o": [
+      "La subió muchas veces antes.",
+      "Le pareció más bonita de lo que pensaba.",
+      "Creyó que sería más fácil."
+     ],
+     "a": 2,
+     "w": "under (debajo) + estimate (calcular) = calcular de menos. Llevó poca agua y pensó en dos horas, no en seis.",
+     "lv": "B1"
+    },
+    {
+     "t": "The show was sold out, so we had to stand at the back. I had never seen the band before, and I expected two hours of fun. But the singer forgot the words, the lights went off twice, and they played for only thirty minutes. It was a disappointing and overpriced evening.",
+     "q": "¿Qué significa «overpriced»?",
+     "o": [
+      "Más caro de lo que vale.",
+      "Más largo de lo normal.",
+      "Con entradas agotadas."
+     ],
+     "a": 0,
+     "w": "over- (de más) + price (precio) = con un precio de más. Pagaron mucho por media hora de concierto malo.",
+     "lv": "B1"
+    },
+    {
+     "t": "The bridge had been weakened by years of heavy traffic, and engineers argued for months about what to do. Some wanted to knock it down. Others believed that it could be strengthened with steel cables. In the end, the second group won, and the bridge reopened in the autumn, looking exactly as it had before.",
+     "q": "¿Qué se hizo finalmente con el puente?",
+     "o": [
+      "Lo reforzaron.",
+      "Lo derribaron.",
+      "Lo cerraron para siempre."
+     ],
+     "a": 0,
+     "w": "strong → strength (fuerza) + -en (hacer) = hacer más fuerte. Y «reopened» es re- (otra vez) + open.",
+     "lv": "B2"
+    },
+    {
+     "t": "The committee's report is a masterpiece of evenhandedness. It finds that the accident was regrettable, that the warnings were unheeded, and that responsibility is, as it were, evenly spread among people who have since retired. No one is named, and nothing is recommended except a further report.",
+     "q": "¿Qué pasó con las advertencias?",
+     "o": [
+      "Nadie las había dado.",
+      "Nadie les hizo caso.",
+      "Llegaron demasiado tarde."
+     ],
+     "a": 1,
+     "w": "heed es «hacer caso». un- + heed + -ed = no atendidas. Aunque no conozcas «heed», las piezas un- y -ed te dicen que algo no se hizo con ellas: existían, pero nadie las escuchó.",
+     "lv": "C1"
+    }
+   ]
+  },
+  {
+   "t": "Ordena los hechos en el tiempo",
+   "e": "⏳",
+   "d": "El texto no siempre cuenta las cosas en el orden en que pasaron. Las palabras de tiempo te ayudan a ordenarlas.",
+   "p": [
+    "Marca before, after, until, while, by the time y had + verbo.",
+    "Pregúntate: ¿qué pasó primero de verdad?",
+    "Cuenta la historia en orden, con tus palabras."
+   ],
+   "x": [
+    {
+     "t": "Before breakfast, Nina goes for a run. After breakfast, she takes a shower, and then she walks to work. She reads the news at work, when she has her first coffee.",
+     "q": "¿Qué hace Nina primero?",
+     "o": [
+      "Se ducha.",
+      "Sale a correr.",
+      "Desayuna."
+     ],
+     "a": 1,
+     "w": "«Before breakfast» pone la carrera antes del desayuno, y la ducha viene «After breakfast».",
+     "lv": "A2"
+    },
+    {
+     "t": "Yesterday, I made a cake for my brother. I put it on the table and went to the shop to buy candles. While I was out, the dog ate half of it. When my brother came home, I gave him the other half and a big smile.",
+     "q": "¿Cuándo se comió el perro el pastel?",
+     "o": [
+      "Cuando el autor estaba en la tienda.",
+      "Antes de que estuviera listo.",
+      "Después de que llegó el hermano."
+     ],
+     "a": 0,
+     "w": "«While I was out» significa «mientras yo estaba fuera», o sea, comprando las velas.",
+     "lv": "A2"
+    },
+    {
+     "t": "When we arrived at the theatre, the play had already started. We waited outside until the first break, and then a woman showed us to our seats. We understood almost nothing. On the bus home, we found out that we had read the wrong date on the tickets, and that it was a different play.",
+     "q": "¿Qué pasó antes de que llegaran al teatro?",
+     "o": [
+      "Empezó la obra.",
+      "Se sentaron en sus asientos.",
+      "Supieron que la fecha estaba mal."
+     ],
+     "a": 0,
+     "w": "«Had already started»: had + verbo marca lo que pasó antes. Lo de la fecha lo descubrieron al final, en el bus.",
+     "lv": "B1"
+    },
+    {
+     "t": "Mr Costa didn't open his restaurant until he was sixty. Before that, he drove a lorry for thirty years. He learned to cook from the people he met on the road, and he wrote their recipes in a small notebook. After a magazine wrote about him last spring, people began to wait in line outside his door.",
+     "q": "¿Cuál es el orden correcto?",
+     "o": [
+      "Salió en la revista, abrió el restaurante, manejó un camión.",
+      "Abrió el restaurante, aprendió a cocinar, salió en la revista.",
+      "Manejó un camión, abrió el restaurante, salió en la revista."
+     ],
+     "a": 2,
+     "w": "«Didn't open… until he was sixty» y «Before that, he drove a lorry» ponen el camión primero. La revista fue «last spring», lo más reciente.",
+     "lv": "B1"
+    },
+    {
+     "t": "The painting was sold in 1950 for the price of a bicycle. By the time anyone realised who had painted it, it had changed hands four times and spent a decade behind a wardrobe. The present owner, who had bought it mainly for the frame, learned the truth from a plumber who happened to have studied art.",
+     "q": "¿Cuándo se supo quién era el pintor?",
+     "o": [
+      "Justo antes de que se vendiera en 1950.",
+      "Después de que pasara por varios dueños.",
+      "Mientras estaba detrás de un ropero."
+     ],
+     "a": 1,
+     "w": "«By the time anyone realised… it had changed hands four times»: cuando se supo, los cambios de dueño ya habían ocurrido.",
+     "lv": "B2"
+    },
+    {
+     "t": "It was only on rereading her diaries, decades later, that Lise understood why she had turned down the post in Geneva. At the time, she had blamed the salary, and before long she had come to believe it. Yet there it was, in her own hand, three days before the offer even reached her: \"If they ask me, I shall say no. I can't leave the garden now.\"",
+     "q": "¿Qué ocurrió primero?",
+     "o": [
+      "Lise recibió la oferta de Ginebra.",
+      "Lise creyó que la culpa era del sueldo.",
+      "Lise decidió en su diario decir que no."
+     ],
+     "a": 2,
+     "w": "La clave es «three days before the offer even reached her». Ya lo había decidido antes de recibir la oferta. La excusa del sueldo vino después.",
+     "lv": "C1"
+    }
+   ]
+  },
+  {
+   "t": "Encuentra la causa y el efecto",
+   "e": "🎯",
+   "d": "Entender por qué pasa algo es media comprensión. Hay palabras que conectan la causa con lo que provoca.",
+   "p": [
+    "Busca because, so, due to, as a result, lead to.",
+    "Pregunta «¿por qué?» y busca la respuesta cerca.",
+    "Cuidado: que dos cosas pasen juntas no quiere decir que una cause la otra."
+   ],
+   "x": [
+    {
+     "t": "I was late for work today. My alarm didn't ring because my phone had no battery. I ran to the station and took the next train. My boss wasn't angry. She was late too, and we had a coffee together.",
+     "q": "¿Por qué no sonó la alarma?",
+     "o": [
+      "Porque el celular no tenía batería.",
+      "Porque el tren hizo mucho ruido.",
+      "Porque el autor la apagó."
+     ],
+     "a": 0,
+     "w": "Después de «because» está la causa: «my phone had no battery».",
+     "lv": "A2"
+    },
+    {
+     "t": "The little shop near my house sold only bread and milk, so many people went to the supermarket. Then the owner began to make hot soup every day. Now there is a long line at lunchtime, and she needs two more people to help her.",
+     "q": "¿Por qué hay ahora una fila larga?",
+     "o": [
+      "Porque la tienda es muy pequeña.",
+      "Porque la dueña vende sopa caliente.",
+      "Porque el supermercado cerró."
+     ],
+     "a": 1,
+     "w": "Antes la gente se iba. El cambio fue la sopa («began to make hot soup»), y «Now» presenta el efecto.",
+     "lv": "A2"
+    },
+    {
+     "t": "The village had no doctor for two years. As a result, people drove forty kilometres for every small problem, and some of them simply stopped going. Last month, a young doctor moved in. She came because the village had offered her a free house, and because she likes fishing.",
+     "q": "¿Cuál fue una consecuencia de no tener doctor?",
+     "o": [
+      "Algunas personas dejaron de ir al médico.",
+      "Mucha gente del pueblo se mudó a la ciudad.",
+      "El pueblo ofreció clases de pesca a todos."
+     ],
+     "a": 0,
+     "w": "«As a result» presenta las consecuencias: manejar cuarenta kilómetros o, en algunos casos, dejar de ir («stopped going»).",
+     "lv": "B1"
+    },
+    {
+     "t": "Since we put a clock without numbers in the classroom, the students have stopped watching it. They don't know exactly how long is left, so they forget about it and work. I bought it by mistake. I thought that the numbers would be inside the box.",
+     "q": "¿Por qué trabajan mejor los estudiantes?",
+     "o": [
+      "Porque tienen más tiempo para cada tarea.",
+      "Porque el profesor les quitó el reloj.",
+      "Porque no saben cuánto falta para terminar."
+     ],
+     "a": 2,
+     "w": "«They don't know exactly how long is left, so they forget about it and work»: lo que va antes de «so» es la causa.",
+     "lv": "B1"
+    },
+    {
+     "t": "In towns where more ice cream is sold, more people are treated for sunburn. Nobody would suggest that ice cream burns the skin: both figures rise when the sun comes out. Yet newspapers make the same kind of mistake every week, when they announce that coffee drinkers live longer, or that owning a piano makes children better at maths.",
+     "q": "¿Qué error critica el autor?",
+     "o": [
+      "Publicar cifras inventadas sobre la salud y la educación.",
+      "Comer demasiado helado y no protegerse bien del sol.",
+      "Creer que una cosa causa otra porque ocurren juntas."
+     ],
+     "a": 2,
+     "w": "El helado y las quemaduras suben juntos por una tercera causa, el sol: «both figures rise when the sun comes out». Los periódicos hacen «the same kind of mistake».",
+     "lv": "B2"
+    },
+    {
+     "t": "The harbour owes its decline less to the storms of that winter than to the insurance companies, which, having paid out once, declined to do so again. Uninsured, the fleet stayed in port; idle, the younger men drifted inland. The storms took eleven boats. The letters that followed took the rest.",
+     "q": "Según el autor, ¿qué causó sobre todo la decadencia del puerto?",
+     "o": [
+      "Que las tormentas hundieron casi toda la flota.",
+      "Que las aseguradoras dejaron de cubrir a los barcos.",
+      "Que los jóvenes ya no querían ser pescadores."
+     ],
+     "a": 1,
+     "w": "«Owes its decline less to the storms… than to the insurance companies» pone la causa principal en segundo lugar. Que los jóvenes se fueran es un efecto, no la causa.",
+     "lv": "C1"
+    }
+   ]
+  },
+  {
+   "t": "Capta el tono del autor",
+   "e": "🎭",
+   "d": "No basta con saber qué dice: importa cómo lo dice. Puede estar en serio, de broma, molesto o admirado.",
+   "p": [
+    "Mira los adjetivos: ¿son buenos, malos o exagerados?",
+    "Pregúntate si alguien diría eso en serio en esa situación.",
+    "Ponle una palabra al tono: alegre, molesto, irónico, triste."
+   ],
+   "x": [
+    {
+     "t": "We did it! After three years of English classes, my mother spoke to a tourist in the street today. She told him how to get to the station, and he understood everything! She called me, she called my sister, and then she called all her friends. What a wonderful day!",
+     "q": "¿Cómo es el tono del texto?",
+     "o": [
+      "Preocupado y nervioso.",
+      "Aburrido y cansado.",
+      "Orgulloso y alegre."
+     ],
+     "a": 2,
+     "w": "Los signos de exclamación, «We did it!» y «wonderful» muestran alegría y orgullo.",
+     "lv": "A2"
+    },
+    {
+     "t": "Please don't put your bike in front of my door. I told you on Monday, and I told you again on Wednesday. Today I fell over it with two bags of eggs. This is the last time that I am going to write a note.",
+     "q": "¿Cómo se siente quien escribe?",
+     "o": [
+      "Asustado.",
+      "Molesto.",
+      "Agradecido."
+     ],
+     "a": 1,
+     "w": "Ya lo pidió dos veces, se cayó y avisa que es «the last time». Aunque dice «please», está molesto.",
+     "lv": "A2"
+    },
+    {
+     "t": "I love my neighbour's trumpet. I love it at seven in the morning, and I love it even more at eleven at night. He has been learning the same song since March, and I am sure that one day he will reach the end. I have bought him a present: a very long book about the joy of silence.",
+     "q": "¿Qué siente de verdad por la trompeta?",
+     "o": [
+      "Le encanta la música del vecino.",
+      "Está harto de ella.",
+      "Quiere aprender a tocarla también."
+     ],
+     "a": 1,
+     "w": "Lo dice con humor: nadie ama una trompeta a las once de la noche. El regalo, un libro sobre «the joy of silence», descubre la ironía.",
+     "lv": "B1"
+    },
+    {
+     "t": "My old school closed last week. They took down the sign and sold the desks. I walked through the empty rooms, and I could still see my drawing of a horse on the wall, next to the window. It was a very bad horse. Nobody had ever painted over it.",
+     "q": "¿Cuál es el tono del texto?",
+     "o": [
+      "Nostálgico y tierno.",
+      "Enojado con la escuela.",
+      "Divertido y burlón."
+     ],
+     "a": 0,
+     "w": "El edificio vacío, el recuerdo del dibujo y el detalle de que nadie lo tapó transmiten cariño y algo de pena, no enojo.",
+     "lv": "B1"
+    },
+    {
+     "t": "The airline wishes to inform us that our comfort is its priority. This explains the seats, which have been carefully designed for people without knees, and the sandwich, which costs eleven euros and tastes of the box. I look forward to finding out what the airline would do if our comfort came second.",
+     "q": "¿Cuál es el tono del autor?",
+     "o": [
+      "Agradecido: destaca el buen servicio.",
+      "Neutral: informa sobre un vuelo.",
+      "Irónico: se burla de la aerolínea."
+     ],
+     "a": 2,
+     "w": "Repite la frase de la aerolínea («our comfort is its priority») junto a ejemplos que la desmienten. Ese contraste es ironía.",
+     "lv": "B2"
+    },
+    {
+     "t": "Sir Edmund's memoirs run to nine hundred pages, and one cannot fault his stamina. He has met everyone, and everyone, it appears, was greatly struck by him. He is generous to his enemies, whom he forgives by name, in alphabetical order. The index is excellent. I read it with unfeigned pleasure.",
+     "q": "¿Qué piensa el crítico del libro?",
+     "o": [
+      "Le parece vanidoso y pesado, y lo dice con elegancia.",
+      "Lamenta que sea tan corto y que no tenga más nombres.",
+      "Lo admira, sobre todo por su generosidad."
+     ],
+     "a": 0,
+     "w": "Solo elogia de verdad el índice y la resistencia del autor. Alabar lo menos importante es una forma educada de decir que lo demás no le gustó.",
+     "lv": "C1"
+    }
+   ]
+  },
+  {
+   "t": "Desarma las frases largas",
+   "e": "🧱",
+   "d": "Una frase larga es una frase corta con adornos. Encuentra quién hace qué, y lo demás cae en su sitio.",
+   "p": [
+    "Busca el verbo principal y pregunta: ¿quién lo hace?",
+    "Salta lo que va entre comas o después de who, which, that.",
+    "Lee la frase corta que queda y luego agrega los detalles."
+   ],
+   "x": [
+    {
+     "t": "The woman who lives next to my grandmother has a big black dog. The dog, which is very old, sleeps all day in front of her door. My grandmother says good morning to the dog every day, and he opens one eye.",
+     "q": "¿Quién tiene un perro?",
+     "o": [
+      "El autor del texto.",
+      "La abuela.",
+      "La vecina de la abuela."
+     ],
+     "a": 2,
+     "w": "Quita «who lives next to my grandmother» y queda la frase corta: «The woman has a big black dog».",
+     "lv": "A2"
+    },
+    {
+     "t": "The boy with the red hat and the two little sisters was waiting for the bus. He had a guitar on his back. When the bus came, his sisters got on first, and he gave them their lunch through the window. Then he walked home and played his guitar.",
+     "q": "¿Quién no subió al bus?",
+     "o": [
+      "El niño.",
+      "Las hermanas.",
+      "El chofer."
+     ],
+     "a": 0,
+     "w": "«The boy… was waiting», pero al final «he walked home». Quienes suben son «his sisters».",
+     "lv": "A2"
+    },
+    {
+     "t": "The letter that my brother found inside the piano we bought from an old music teacher was written in 1932. It was from a soldier to a girl called Edith, and it asked only one question. We are now trying to find Edith's family, because nobody knows if she ever answered.",
+     "q": "¿Qué se escribió en 1932?",
+     "o": [
+      "Una canción para piano.",
+      "Un libro de música.",
+      "Una carta."
+     ],
+     "a": 2,
+     "w": "La frase corta es «The letter… was written in 1932». Todo lo del medio (el hermano, el piano, la profesora) son detalles.",
+     "lv": "B1"
+    },
+    {
+     "t": "People who work at night and sleep during the day, like nurses, bakers and some drivers, often say that the hardest thing is not being tired. It is eating dinner alone. In our town, a café that opens at six in the morning now offers them soup, steak and company.",
+     "q": "¿Qué es lo más difícil para quienes trabajan de noche?",
+     "o": [
+      "Estar cansados.",
+      "Cenar solos.",
+      "Encontrar un café abierto."
+     ],
+     "a": 1,
+     "w": "La base es «the hardest thing is not being tired. It is eating dinner alone». Los ejemplos entre comas se pueden saltar.",
+     "lv": "B1"
+    },
+    {
+     "t": "The decision to move the statue, which had stood in the square since before the war and which most residents, if asked, would have struggled to name, caused more anger than anything that the council had done in twenty years. Hundreds of people signed a letter demanding that it should stay where it was.",
+     "q": "¿Qué causó tanto enojo?",
+     "o": [
+      "La guerra.",
+      "La decisión de mover la estatua.",
+      "El nombre que le pusieron a la estatua."
+     ],
+     "a": 1,
+     "w": "Salta todo lo que va entre «which» y la última coma: «The decision to move the statue… caused more anger».",
+     "lv": "B2"
+    },
+    {
+     "t": "That the manuscript, which three publishers had returned unread and a fourth had used, according to her secretary, to level a desk, should have gone on to sell a million copies is a story that its author tells with more good humour than most of us could manage.",
+     "q": "¿Cuál es la idea central de la frase?",
+     "o": [
+      "Que el autor cuenta con buen humor cómo triunfó su libro.",
+      "Que cuatro editoriales leyeron el libro y lo rechazaron.",
+      "Que la secretaria salvó el manuscrito de la basura."
+     ],
+     "a": 0,
+     "w": "El esqueleto es «That the manuscript… should have gone on to sell a million copies is a story that its author tells with… good humour». Ojo: lo devolvieron «unread», sin leerlo.",
+     "lv": "C1"
+    }
+   ]
+  },
+  {
+   "t": "Descubre para qué se escribió",
+   "e": "📌",
+   "d": "Todo texto quiere algo: informar, convencer, quejarse, invitar o divertir. Si sabes qué quiere, lo entiendes mejor.",
+   "p": [
+    "Pregúntate: ¿quién escribe y a quién?",
+    "Busca lo que pide: una orden, una fecha, un «please».",
+    "Resume en un verbo: informa, vende, se queja, invita."
+   ],
+   "x": [
+    {
+     "t": "Hi Paula! It's my birthday on Saturday, and I'm making pizza for everybody. Come at seven! You don't need to bring anything, but if you have your guitar, bring it. My address is Nine Park Road. Tell me if you can come. Hugs, Emma.",
+     "q": "¿Para qué escribe Emma?",
+     "o": [
+      "Para pedir una receta.",
+      "Para invitar a Paula a su cumpleaños.",
+      "Para dar las gracias por un regalo."
+     ],
+     "a": 1,
+     "w": "«Come at seven!» y «Tell me if you can come» son frases típicas de una invitación.",
+     "lv": "A2"
+    },
+    {
+     "t": "Are your feet tired at the end of the day? Try Cloud Shoes! They are light and soft, and they come in ten colours. This week, if you buy one pair, you get a second pair for half the price. Your feet will say thank you!",
+     "q": "¿Qué quiere este texto?",
+     "o": [
+      "Que compres unos zapatos.",
+      "Contar la historia de una marca.",
+      "Explicar por qué duelen los pies."
+     ],
+     "a": 0,
+     "w": "La pregunta del principio, «Try» y el descuento son señales de publicidad.",
+     "lv": "A2"
+    },
+    {
+     "t": "Dear Sir or Madam, I bought a kettle from your website on 3 March. It arrived with no lid, and when I called your office, I waited for forty minutes and then the line went dead. I have attached a photo and my receipt. I would like a new kettle or my money back by the end of the month.",
+     "q": "¿Para qué se escribió esta carta?",
+     "o": [
+      "Para preguntar cómo se usa un producto.",
+      "Para quejarse y pedir una solución.",
+      "Para recomendar una tienda en internet."
+     ],
+     "a": 1,
+     "w": "Cuenta un problema, da pruebas y termina con lo que pide: «a new kettle or my money back».",
+     "lv": "B1"
+    },
+    {
+     "t": "Put the beans in cold water the night before. In the morning, throw away the water and cook the beans slowly for an hour. Don't add salt until the end, or they will stay hard. My grandmother added one leaf from her lemon tree. She never told anyone why, and I still don't know.",
+     "q": "¿Cuál es el objetivo principal del texto?",
+     "o": [
+      "Contar la vida de la abuela.",
+      "Avisar de un peligro en la cocina.",
+      "Explicar cómo preparar frijoles."
+     ],
+     "a": 2,
+     "w": "Los verbos en forma de orden («Put», «throw away», «Don't add») son propios de las instrucciones. La abuela es solo un detalle.",
+     "lv": "B1"
+    },
+    {
+     "t": "Every evening, about nine hundred swifts return to the chimney of the old brick factory. They have done so for longer than anyone here has been alive. The factory is to be demolished in June, in the middle of the nesting season. Waiting until September would cost the builders three months. Not waiting would cost us the birds. The council votes on Tuesday, and the meeting is open to all.",
+     "q": "¿Qué busca el autor?",
+     "o": [
+      "Convencer a los vecinos de defender a las aves.",
+      "Enseñar cómo viven estas aves.",
+      "Informar sobre la larga historia de la fábrica de ladrillos."
+     ],
+     "a": 0,
+     "w": "Parece solo informativo, pero compara los costos a favor de las aves y acaba recordando la votación: «the meeting is open to all». Quiere que vayas.",
+     "lv": "B2"
+    },
+    {
+     "t": "I have been asked to say a few words in support of Mr Dale's application. He was with us for two years, and I can confirm that he was nearly always in the building. His handwriting is legible. He left of his own accord, and the department gave him a party, which was very well attended. I am sure that his next employer will remember him just as we do.",
+     "q": "¿Qué logra en realidad esta carta de recomendación?",
+     "o": [
+      "Apoyar al candidato destacando sus mejores logros.",
+      "Explicar por qué el departamento lo despidió.",
+      "Advertir con cortesía que el candidato no era bueno."
+     ],
+     "a": 2,
+     "w": "Solo elogia cosas mínimas, como la letra o que solía estar en el edificio. Y «will remember him just as we do» suena amable, pero no dice cómo lo recuerdan.",
+     "lv": "C1"
+    }
+   ]
+  }
+ ],
+ "mas": {
+  "Anticipa con el título": [
+   {
+    "t": "Title: \"Lost: One Green Parrot\"\n\nOur parrot, Kiwi, flew out of the kitchen window on Friday morning. He is small and green, and he can say \"good night\" and \"more cake.\" If you see him, please don't run after him. Call this number, and we will come quickly. There is a prize of fifty dollars.",
+    "q": "Solo con el título, ¿para qué crees que se escribió el texto?",
+    "o": [
+     "Para explicar cómo se cuida un loro.",
+     "Para vender un loro de color verde.",
+     "Para pedir ayuda y encontrar un loro."
+    ],
+    "a": 2,
+    "w": "«Lost» es la palabra clave de los avisos de cosas o mascotas perdidas: alguien la busca y pide ayuda.",
+    "lv": "A2"
+   },
+   {
+    "t": "Title: \"I Lived Without a Fridge for a Month\"\n\nIt began when my old fridge died in the middle of July. I decided to wait before buying another. At first, I went to the market every day and complained a lot. By the third week, I was wasting less food and talking to the people who sold it. I have a fridge again now, but it is half the size.",
+    "q": "¿Qué puedes esperar antes de leer?",
+    "o": [
+     "La experiencia personal de alguien.",
+     "La historia de cómo se inventó la nevera.",
+     "Una comparación de modelos y precios."
+    ],
+    "a": 0,
+    "w": "«I Lived» y «for a Month» anuncian a alguien que cuenta en primera persona algo que probó durante un tiempo.",
+    "lv": "B1"
+   },
+   {
+    "t": "Title: \"Open Offices: A Good Idea at the Time\"\n\nWhen companies first knocked down their walls, they promised that people would talk more and share ideas. Several studies have since found the opposite: surrounded by noise, workers put on headphones and send messages to colleagues two metres away. Some firms are now quietly putting the walls back.",
+    "q": "¿Qué sugiere el título sobre la opinión del autor?",
+    "o": [
+     "Que la idea parecía buena, pero no dio buen resultado.",
+     "Que hace falta más tiempo para saber si funcionan.",
+     "Que las oficinas abiertas siguen siendo la mejor opción."
+    ],
+    "a": 0,
+    "w": "«At the time» quiere decir «en ese momento»: se usa para algo que parecía buena idea y luego no lo fue. El texto lo confirma.",
+    "lv": "B2"
+   },
+   {
+    "t": "Title: \"The Experts Will See You Now. Should You Listen?\"\n\nMost of us would not dream of repairing our own teeth, yet we happily overrule economists and nutritionists on the strength of a headline. The author of this essay does not ask us to obey specialists blindly. She suggests, rather, that we learn to tell an honest \"we don't know yet\" from a confident guess, and that we give more credit to the first.",
+    "q": "¿Qué tipo de texto anuncia la pregunta del título?",
+    "o": [
+     "Un ataque contra todos los que se dicen expertos.",
+     "Una reflexión sobre cuándo confiar en los expertos.",
+     "Una guía para pedir cita con un especialista."
+    ],
+    "a": 1,
+    "w": "«Should You Listen?» abre un debate, no da una orden. Por eso esperas una reflexión con matices, no un ataque ni instrucciones.",
+    "lv": "C1"
+   }
+  ],
+  "Lee rápido para la idea general": [
+   {
+    "t": "My brother Luis never liked vegetables. Last year, he got a small garden at his school. He planted carrots, tomatoes and onions, and he watered them every day. In June, he brought home a big bag of carrots. He ate three of them on the way. Now he asks for salad every night.",
+    "q": "¿De qué trata el texto?",
+    "o": [
+     "De una escuela que vende sus verduras.",
+     "De un niño que empezó a comer verduras.",
+     "De cómo se prepara una buena ensalada."
+    ],
+    "a": 1,
+    "w": "Compara la primera y la última frase: antes no le gustaban y ahora pide ensalada. Ese cambio es la idea general.",
+    "lv": "A2"
+   },
+   {
+    "t": "Learning to juggle will not make you rich, and it may break a few cups. But it is a good way to rest your mind. You cannot think about your emails while three balls are in the air. People who practise for ten minutes a day often say that they feel calmer afterwards. You don't need talent. You only need to be ready to pick things up from the floor.",
+    "q": "¿Cuál es la idea principal?",
+    "o": [
+     "Hacer malabares ayuda a despejar la mente.",
+     "Hacer malabares es más difícil de lo que parece.",
+     "Hacer malabares sirve para ganar dinero extra."
+    ],
+    "a": 0,
+    "w": "La idea está después de «But»: «it is a good way to rest your mind». Lo demás son ejemplos y bromas.",
+    "lv": "B1"
+   },
+   {
+    "t": "Every few years, somebody announces that libraries are finished. The figures tell a more complicated story. It is true that people borrow fewer books than they did twenty years ago. But they come to use the computers, to get help with forms, to attend classes, or simply to sit somewhere warm without having to buy anything. Libraries are not dying. They are changing jobs, and most of their critics haven't visited one lately.",
+    "q": "¿Cuál es la idea principal?",
+    "o": [
+     "Las bibliotecas prestan menos libros que hace veinte años.",
+     "Los críticos de las bibliotecas tienen razón.",
+     "Las bibliotecas no desaparecen: cambian de función."
+    ],
+    "a": 2,
+    "w": "El final lo resume: «Libraries are not dying. They are changing jobs». Que se presten menos libros es solo un dato que el autor admite por el camino.",
+    "lv": "B2"
+   },
+   {
+    "t": "We tend to speak of memory as though it were a storeroom, from which the past can be fetched intact. Laboratory work suggests something closer to a theatre company. Each time we recall an event, we stage it again, with the props and the mood available that day, and it is the new performance that gets filed away. This explains why two honest witnesses may disagree, and why our most vivid memories, being the ones we have revived most often, are not necessarily the most accurate.",
+    "q": "¿Qué frase resume mejor el texto?",
+    "o": [
+     "Los recuerdos más vivos son también los más exactos.",
+     "Recordar es reconstruir, así que los recuerdos cambian.",
+     "Los testigos suelen mentir cuando no están de acuerdo."
+    ],
+    "a": 1,
+    "w": "La comparación con el teatro lo dice: «we stage it again». Las otras dos opciones contradicen el texto: habla de «two honest witnesses» y de recuerdos que no siempre son «the most accurate».",
+    "lv": "C1"
+   }
+  ],
+  "Busca un dato sin leer todo": [
+   {
+    "t": "Welcome to Green Lake Campsite! The office is open from 8:00 to 20:00. A tent costs twelve dollars a night, and a cabin costs forty. Showers are free. You can rent a bike for five dollars a day or a boat for fifteen. Please be quiet after 22:00. Dogs are welcome, but they can't go in the lake.",
+    "q": "¿Cuánto cuesta alquilar un bote?",
+    "o": [
+     "Cinco dólares.",
+     "Quince dólares.",
+     "Doce dólares."
+    ],
+    "a": 1,
+    "w": "Busca «boat» y mira el número que está al lado: «a boat for fifteen». Cinco es la bicicleta y doce, la carpa.",
+    "lv": "A2"
+   },
+   {
+    "t": "Dear parents, the school trip to the Science Park will be on Thursday 14 May, not on Tuesday 12 as we said last month. The bus leaves at 8:15, so please be at the gate by 8:00. We will be back at about 16:30. Each child needs a packed lunch and a raincoat. Please return the form to Mr Ellis before Friday 8 May.",
+    "q": "¿Qué día es el paseo?",
+    "o": [
+     "El martes 12 de mayo.",
+     "El viernes 8 de mayo.",
+     "El jueves 14 de mayo."
+    ],
+    "a": 2,
+    "w": "Hay tres fechas, así que lee la frase completa: «will be on Thursday 14 May, not on Tuesday 12». El 8 es el límite para entregar el formulario.",
+    "lv": "B1"
+   },
+   {
+    "t": "Members may borrow up to eight items at a time. Books can be kept for three weeks and renewed twice, unless another reader has requested them. Films and board games must be returned within seven days and cannot be renewed. Items from the local history collection may be consulted in the reading room only. Late returns cost ten pence per item per day, up to a maximum of four pounds.",
+    "q": "¿Por cuánto tiempo puedes llevarte un juego de mesa?",
+    "o": [
+     "Nada: solo se usa en la sala.",
+     "Tres semanas, renovables.",
+     "Siete días como máximo."
+    ],
+    "a": 2,
+    "w": "Busca «board games» y lee hasta el punto: «must be returned within seven days and cannot be renewed». Las tres semanas son para los libros.",
+    "lv": "B2"
+   },
+   {
+    "t": "The deposit, which amounts to one fifth of the total, is payable on booking and is non-refundable. The balance falls due thirty days before departure. Should you cancel after that date but more than a week in advance, we will retain half of the balance; within the final week, no refund can be made. Changes of name are accepted free of charge up to forty-eight hours before departure, and for a fee of twenty-five pounds thereafter.",
+    "q": "Faltan diez días para el viaje y cancelas. ¿Qué pasa con el saldo que pagaste?",
+    "o": [
+     "Te devuelven la mitad.",
+     "Te lo devuelven entero, menos el depósito.",
+     "No te devuelven nada."
+    ],
+    "a": 0,
+    "w": "Diez días es después de la fecha límite (30), pero «more than a week in advance»: la empresa se queda con «half of the balance» y te devuelve la otra mitad.",
+    "lv": "C1"
+   }
+  ],
+  "Adivina palabras por el contexto": [
+   {
+    "t": "It was very cold, and the children were shivering. Their hands were red, and their teeth made a little noise. Their mother gave them blankets and hot soup. After ten minutes, they were warm again, and they stopped shivering and started to laugh.",
+    "q": "¿Qué significa «shivering»?",
+    "o": [
+     "Cantando en voz baja.",
+     "Temblando de frío.",
+     "Durmiendo."
+    ],
+    "a": 1,
+    "w": "Hace mucho frío, los dientes suenan y, cuando entran en calor, paran. Solo «temblando» encaja.",
+    "lv": "A2"
+   },
+   {
+    "t": "The instructions were so convoluted that three of us read them and nobody understood a thing. One sentence had six commas and went on for half a page. In the end, my daughter drew four simple pictures on a piece of paper, and we built the whole wardrobe in twenty minutes.",
+    "q": "¿Qué significa «convoluted»?",
+    "o": [
+     "Cortas e incompletas.",
+     "Escritas en otro idioma.",
+     "Enredadas y confusas."
+    ],
+    "a": 2,
+    "w": "«Nobody understood a thing» y una frase de media página muestran que eran enredadas. «Simple pictures» es lo contrario.",
+    "lv": "B1"
+   },
+   {
+    "t": "For weeks, the committee dithered. They asked for one report, and then for another. They voted to choose a date and, a day later, voted to postpone the choice. Meanwhile, the roof was still leaking. Finally, the caretaker, who was not known for her patience, climbed up with a hammer and settled the matter in an afternoon.",
+    "q": "¿Qué significa «dithered»?",
+    "o": [
+     "Trabajó sin descanso.",
+     "Discutió a gritos.",
+     "Dudó sin decidirse."
+    ],
+    "a": 2,
+    "w": "Todo lo que hacen es aplazar: piden informes, votan y se echan atrás. El contraste con la conserje, que lo arregla en una tarde, lo confirma.",
+    "lv": "B2"
+   },
+   {
+    "t": "Nobody had ever accused Professor Lund of being garrulous. He answered letters with a single line and questions with a nod, and it was said that he had once conducted an entire job interview by raising his eyebrows. So when he stood up at the dinner and spoke, warmly and without notes, for twenty-five minutes, several of his colleagues wondered whether he was ill.",
+    "q": "¿Qué significa «garrulous»?",
+    "o": [
+     "Muy hablador.",
+     "Orgulloso y distante.",
+     "Enfermizo o débil."
+    ],
+    "a": 0,
+    "w": "Ojo con «Nobody had ever accused»: él era lo contrario de «garrulous». Como casi no hablaba, la palabra significa «hablador».",
+    "lv": "C1"
+   }
+  ],
+  "Sigue los pronombres": [
+   {
+    "t": "Tom has two sisters, Amy and Kate. Amy is a nurse, and Kate is a teacher. On Saturday, they bought a present for their mother. It was a red scarf. She put it on and wore it all day, even in the house.",
+    "q": "¿Quién usó la bufanda todo el día?",
+    "o": [
+     "Kate, la que enseña.",
+     "Amy, la enfermera.",
+     "La madre."
+    ],
+    "a": 2,
+    "w": "El regalo era para «their mother». Por eso «She put it on» habla de ella, no de las hermanas.",
+    "lv": "A2"
+   },
+   {
+    "t": "The hotel keeps the old keys on a wall behind the desk. Guests often ask about them, because they are very large and have animals instead of numbers. Children love this. They choose the bear or the fox, and then their parents have to carry it in their pocket for a whole week.",
+    "q": "¿A qué se refiere «it» en «carry it in their pocket»?",
+    "o": [
+     "Al número del cuarto.",
+     "Al hotel.",
+     "A la llave elegida."
+    ],
+    "a": 2,
+    "w": "Los niños eligen el oso o el zorro, que son las llaves. Lo que va en el bolsillo es esa llave grande.",
+    "lv": "B1"
+   },
+   {
+    "t": "The council offered the market traders a new building outside the centre. The former argued that it would be cleaner and easier to reach by car. The latter were not convinced: they said that their customers came on foot, and that nobody would walk two kilometres for a kilo of onions. In the end, it was turned into a skating rink.",
+    "q": "¿Quiénes no estaban convencidos?",
+    "o": [
+     "Los clientes del mercado.",
+     "Los vendedores del mercado.",
+     "Las autoridades de la ciudad."
+    ],
+    "a": 1,
+    "w": "«The former» es el primero que se nombró (the council) y «the latter», el segundo: «the market traders».",
+    "lv": "B2"
+   },
+   {
+    "t": "Critics have praised the novel's final chapter for its restraint, and its opening for its energy. The long middle section has fared less well, and it is this that the author defends in a recent essay. Readers who find it slow, she argues, are feeling precisely what the narrator feels while he waits. That may be so. It does not, however, make the waiting any shorter.",
+    "q": "¿A qué se refiere «this» en «it is this that the author defends»?",
+    "o": [
+     "A la parte central de la novela.",
+     "Al ensayo que acaba de publicar.",
+     "Al último capítulo de la novela."
+    ],
+    "a": 0,
+    "w": "«This» recoge lo último que se nombró en la frase: «The long middle section», la parte que recibió peores críticas.",
+    "lv": "C1"
+   }
+  ],
+  "Atento a las palabras que giran": [
+   {
+    "t": "My new phone takes very good photos, and the music sounds great. It was cheap too. But the battery is terrible. It is empty after three hours, and I have to charge it at work, on the bus and in cafés. I am going to take it back to the shop tomorrow.",
+    "q": "¿Qué piensa del celular al final?",
+    "o": [
+     "Está contento con él.",
+     "No lo quiere.",
+     "Le parece muy caro."
+    ],
+    "a": 1,
+    "w": "Lo bueno está antes de «But». Después viene lo que pesa: la batería es mala y lo va a devolver.",
+    "lv": "A2"
+   },
+   {
+    "t": "Everybody told me that the city was dangerous, noisy and grey. I packed my bag and expected the worst. Instead, I found quiet streets, gardens on every roof, and strangers who walked with me when I got lost. It rained a lot, though, so bring a good coat.",
+    "q": "¿Cómo fue su experiencia en la ciudad?",
+    "o": [
+     "Mejor de lo que esperaba.",
+     "Tal como se la habían descrito.",
+     "Mala, porque llovió mucho."
+    ],
+    "a": 0,
+    "w": "«Instead» gira la idea: esperaba lo peor y encontró lo contrario. «Though» solo agrega un detalle pequeño, la lluvia.",
+    "lv": "B1"
+   },
+   {
+    "t": "The company's profits rose by nine per cent last year, and its director was named Manager of the Year. Nevertheless, a third of its engineers have left since January, and two of its biggest customers are said to be looking elsewhere. Visitors to the head office still admire the fountain in the entrance.",
+    "q": "¿Qué quiere que entiendas el autor?",
+    "o": [
+     "Que la empresa gastó demasiado en su oficina.",
+     "Que la empresa tiene problemas detrás de sus buenas cifras.",
+     "Que la empresa va mejor que nunca gracias a su director."
+    ],
+    "a": 1,
+    "w": "Lo importante viene después de «Nevertheless»: se van ingenieros y quizá clientes. Las buenas noticias iban antes del giro.",
+    "lv": "B2"
+   },
+   {
+    "t": "Granted, the exhibition is badly lit, and the captions appear to have been written by a committee. The café, moreover, charges a shocking amount for soup. None of this matters in the slightest once you have turned the corner into the last room, where a single drawing, no bigger than a postcard, hangs alone on a white wall. I stayed for an hour.",
+    "q": "¿Qué opina el autor de la exposición?",
+    "o": [
+     "No vale la pena por sus muchos fallos.",
+     "Solo la recomienda a los expertos en dibujo.",
+     "Vale la pena a pesar de sus fallos."
+    ],
+    "a": 2,
+    "w": "«Granted» admite primero los defectos, y «None of this matters» es el giro: lo que cuenta es el último cuarto, donde se quedó una hora.",
+    "lv": "C1"
+   }
+  ],
+  "Separa hecho de opinión": [
+   {
+    "t": "Our town has two bakeries. Gino's opens at six in the morning, and Lola's opens at seven. Gino's has twelve kinds of bread. Lola's bread is much better. Both shops are closed on Mondays.",
+    "q": "¿Qué frase es una opinión?",
+    "o": [
+     "Las dos cierran todos los lunes.",
+     "Gino abre a las seis.",
+     "El pan de Lola es mucho mejor."
+    ],
+    "a": 2,
+    "w": "«Much better» depende del gusto de cada uno. Las horas y los días se pueden comprobar.",
+    "lv": "A2"
+   },
+   {
+    "t": "The film lasts two hours and ten minutes and was made in Chile. It won three prizes last year. The music is far too loud, and the ending makes no sense. The main actor learned to ride a horse for the part. Everybody should see it at least once, if only for the landscapes.",
+    "q": "¿Qué frase es un hecho que se puede comprobar?",
+    "o": [
+     "El actor aprendió a montar a caballo.",
+     "Todo el mundo debería verla al menos una vez.",
+     "La música está demasiado alta."
+    ],
+    "a": 0,
+    "w": "«Far too loud» y «should» dan una opinión. Lo del caballo pasó o no pasó: se puede comprobar.",
+    "lv": "B1"
+   },
+   {
+    "t": "Since the square was closed to traffic in 2019, the number of cafés has risen from four to eleven. Noise levels have fallen by a third. It is obvious to anyone with eyes that the square has lost its soul. On Saturdays, about six thousand people now cross it on foot, twice as many as before.",
+    "q": "¿Qué frase es una opinión, aunque suene muy segura?",
+    "o": [
+     "Que el ruido bajó un tercio.",
+     "Que la plaza perdió su alma.",
+     "Que pasa el doble de gente."
+    ],
+    "a": 1,
+    "w": "«It is obvious to anyone with eyes» suena a certeza, pero «lost its soul» no se puede medir. Las otras dos llevan datos.",
+    "lv": "B2"
+   },
+   {
+    "t": "According to its critics, the new timetable was a mistake from the very start. The operator's own records show that 91 per cent of services arrived on time in the past year, against 88 per cent before the change. Admittedly, those records count a train as punctual if it is up to ten minutes late, a definition that only a railway could love.",
+    "q": "¿Cuál de estas ideas del texto es un hecho comprobable?",
+    "o": [
+     "Que un tren con nueve minutos de retraso cuenta como puntual.",
+     "Que el nuevo horario fue un error desde el principio.",
+     "Que la definición de «puntual» que usan en los registros es ridícula."
+    ],
+    "a": 0,
+    "w": "La regla de «up to ten minutes late» está en los registros y se puede comprobar. Que el horario sea «a mistake» es el juicio de los críticos, y «that only a railway could love» es la burla del autor.",
+    "lv": "C1"
+   }
+  ],
+  "Lee entre líneas": [
+   {
+    "t": "Ana came home at ten in the evening. Her shoes were wet, and her umbrella was broken. She didn't say hello. She put a letter on the table, went to her room and closed the door hard. Her dinner was still on the table in the morning.",
+    "q": "¿Cómo estaba Ana?",
+    "o": [
+     "Molesta o triste.",
+     "Muy contenta.",
+     "Con mucha hambre."
+    ],
+    "a": 0,
+    "w": "No saluda, cierra fuerte la puerta y no cena. Las pistas juntas muestran que algo malo pasó.",
+    "lv": "A2"
+   },
+   {
+    "t": "\"Of course you can stay with us,\" said my uncle. \"Two nights, or even three.\" He looked at my four suitcases, my guitar and my fish tank, and then he looked at my aunt. \"The sofa is quite small,\" she said. \"And the bus to the city stops right outside. It runs every day.\"",
+    "q": "¿Qué quieren decir los tíos?",
+    "o": [
+     "Que no quieren que se quede mucho tiempo.",
+     "Que les gustaría que viviera con ellos.",
+     "Que el bus es la mejor forma de pasear."
+    ],
+    "a": 0,
+    "w": "Dan un límite («Two nights, or even three»), se quejan del sofá y recuerdan que hay bus todos los días. Nadie lo dice, pero la pista es clara.",
+    "lv": "B1"
+   },
+   {
+    "t": "The new manager thanked everybody for coming in on a Sunday. She said that the company was like a family, and that difficult times brought families closer. She asked us not to speak to journalists. When someone asked about the summer party, she smiled and said that she admired people who thought so far ahead. On Monday, half the plants had gone from reception.",
+    "q": "¿Qué está pasando probablemente?",
+    "o": [
+     "La jefa nueva no quiere organizar fiestas.",
+     "La empresa tiene problemas graves.",
+     "La empresa se muda a un local más grande."
+    ],
+    "a": 1,
+    "w": "Una reunión en domingo, «difficult times», silencio con la prensa y nada seguro para el verano: todas las pistas apuntan a problemas serios.",
+    "lv": "B2"
+   },
+   {
+    "t": "My grandfather always said that he had given up the sea for my grandmother, and he said it lightly, as one mentions giving up sugar. He was a devoted husband, and he kept a tidy shop for forty years. But the clock in the hall was set to ship's time, and every window of the house, including the one in the bathroom, had been built to face the harbour.",
+    "q": "¿Qué nos da a entender el texto sobre el abuelo?",
+    "o": [
+     "Que se arrepentía de haberse casado.",
+     "Que pensaba volver a trabajar en un barco.",
+     "Que siguió extrañando el mar toda su vida."
+    ],
+    "a": 2,
+    "w": "El reloj y las ventanas hacia el puerto muestran que lo extrañaba. Que se arrepintiera sería inventar de más: fue «a devoted husband».",
+    "lv": "C1"
+   }
+  ],
+  "Descarta las trampas del examen": [
+   {
+    "t": "Marco works in a restaurant from Tuesday to Saturday. He washes the plates, and sometimes he helps the cook. On Sundays, he plays football with his cousins. He doesn't work on Mondays either, so he sleeps until eleven.",
+    "q": "¿Cuál es correcta?",
+    "o": [
+     "Marco juega fútbol todos los lunes.",
+     "Marco es cocinero en un restaurante.",
+     "Marco tiene dos días libres."
+    ],
+    "a": 2,
+    "w": "No trabaja ni domingo ni lunes: dos días libres. A veces ayuda a cocinar, pero no es el cocinero, y el fútbol es el domingo.",
+    "lv": "A2"
+   },
+   {
+    "t": "Visitors can take photos in most rooms of the castle, but not in the chapel. Guided tours in English start every hour and are included in the ticket. Audio guides cost three euros. Last summer, the tower was closed for repairs. It opened again in April, and now you can climb to the top if you are over eight years old.",
+    "q": "¿Cuál es correcta?",
+    "o": [
+     "Se pueden tomar fotos en todo el castillo.",
+     "La visita guiada no se paga aparte.",
+     "La torre está cerrada por reparaciones."
+    ],
+    "a": 1,
+    "w": "«Are included in the ticket» lo prueba. «Todo» exagera («but not in the chapel»), y lo de la torre ya pasó: abrió en abril.",
+    "lv": "B1"
+   },
+   {
+    "t": "Researchers asked two hundred people to keep a diary of their sleep. Those who read a paper book before bed fell asleep, on average, eleven minutes sooner than those who used a screen. The researchers warn, however, that the people who chose books may have been calmer to begin with, and that a larger study is needed.",
+    "q": "¿Qué dice el texto?",
+    "o": [
+     "Los de papel se durmieron antes, pero la causa no es segura.",
+     "Se demostró que las pantallas son la causa de dormir mal.",
+     "Los que usaron pantallas durmieron once minutos menos."
+    ],
+    "a": 0,
+    "w": "«May have been calmer to begin with» deja la causa en duda. Once minutos es lo que tardaron de más en dormirse, no lo que durmieron de menos: una trampa con el mismo número.",
+    "lv": "B2"
+   },
+   {
+    "t": "It would be wrong to say that the reform has failed. Waiting times have come down in the larger hospitals, and staff turnover has stabilised. Yet the smaller clinics, for whose benefit it was largely designed, report little change, and some say that the extra paperwork has cost them the very hours the reform was meant to save.",
+    "q": "¿Cuál es correcta según el texto?",
+    "o": [
+     "La reforma fracasó en todos los sentidos.",
+     "Las clínicas pequeñas ahorran horas gracias a ella.",
+     "Ayudó menos a quienes más quería ayudar."
+    ],
+    "a": 2,
+    "w": "Las clínicas pequeñas, «for whose benefit it was largely designed», notan pocos cambios. El texto niega que haya fracasado, y el papeleo les quitó horas en lugar de ahorrárselas.",
+    "lv": "C1"
+   }
+  ],
+  "Lee por grupos de palabras": [
+   {
+    "t": "Every morning / at half past six / my neighbour / takes his old dog / to the park. / The dog walks / very slowly, / so they stop / at every tree. / They come home / an hour later / with fresh bread / and the newspaper.",
+    "q": "Lee cada grupo de un solo vistazo. ¿Por qué se detienen tanto?",
+    "o": [
+     "Porque el perro camina despacio.",
+     "Porque el vecino lee el periódico.",
+     "Porque hay una panadería en el camino."
+    ],
+    "a": 0,
+    "w": "«The dog walks / very slowly, / so they stop»: tres grupos seguidos te dan la causa y el efecto.",
+    "lv": "A2"
+   },
+   {
+    "t": "The first time / I cooked for my wife's parents / I forgot / to turn on the oven. / We sat / at the table / for an hour and a half / and talked / about everything. / When I finally understood / what had happened, / her father / took out his phone / and ordered pizza. / It is still / our favourite story.",
+    "q": "Lee por grupos y sin volver atrás. ¿Qué salió mal?",
+    "o": [
+     "Los invitados llegaron tarde.",
+     "Se le quemó la comida.",
+     "No encendió el horno."
+    ],
+    "a": 2,
+    "w": "Está en dos grupos: «I forgot / to turn on the oven». Lo demás cuenta lo que pasó después.",
+    "lv": "B1"
+   },
+   {
+    "t": "By the time / the rescue team / reached the hut, / the three climbers / had been waiting / for almost two days. / They had eaten / the last of the chocolate, / burned two chairs / to keep warm, / and invented / a card game / so complicated / that they refused / to leave / until they had finished it.",
+    "q": "Lee por grupos. ¿Por qué no quisieron salir enseguida?",
+    "o": [
+     "Porque estaban muy débiles.",
+     "Porque querían terminar un juego.",
+     "Porque todavía hacía demasiado frío."
+    ],
+    "a": 1,
+    "w": "Lee juntos los últimos grupos: «they refused / to leave / until they had finished it». «It» es el juego de cartas.",
+    "lv": "B2"
+   },
+   {
+    "t": "What surprised me most / about the silence / of the monastery / was not / how deep it was, / but how busy. / Within a day or two / I had learned / to tell the monks apart / by the sound / of their sandals, / and to know, / from the far end / of a corridor, / whether the cook / was in a good mood.",
+    "q": "Lee por grupos. ¿Qué le sorprendió del silencio?",
+    "o": [
+     "Que fuera tan profundo.",
+     "Que estuviera lleno de pequeños sonidos.",
+     "Que los monjes lo rompieran a menudo."
+    ],
+    "a": 1,
+    "w": "La clave está en el par «was not / how deep it was, / but how busy»: un silencio «ocupado», donde se oían hasta las sandalias.",
+    "lv": "C1"
+   }
+  ]
+ }
+}

@@ -225,3 +225,537 @@ r Collectors are the customers that keep the hospital open | Rechaza casi todo e
 F Vidal wore the white coat from her first day. | Se negó durante mucho tiempo.
 T Captain's new ear does not match exactly. | Es de un marrón un poco distinto.
 N Captain's owner had kept him since she was born. | Solo se sabe la edad del oso.
+
+## aeroplane-taste | Why Food Gives Up at Ten Thousand Metres | Science
+Complaining about aeroplane food is one of the few pleasures that every passenger can share. The chicken tastes of nothing, the bread tastes of slightly less, and somebody in row 23 always remarks that it must be cardboard. Yet if the same tray were served to you at ground level, you would probably find it perfectly acceptable, and perhaps rather too salty. The cook, it turns out, is not entirely to blame. Part of the problem is you.
+
+More precisely, it is your nose. Most of what we call taste is really smell: the tongue can recognise only a handful of basic qualities, while the details that separate a strawberry from a raspberry are supplied by the nose. In order to work well, the nose needs to be moist, and the air in a cabin is often drier than that of many deserts. After an hour or two, you are in much the same situation as somebody with a bad cold.
+
+Pressure plays a part as well. The cabin is not kept at the pressure we enjoy at sea level but at something closer to that of a mountain town. To find out what this does to dinner, German researchers put volunteers into a section of a real aircraft that never left the ground, lowered the pressure and served them meals. The results were striking. Salt seemed between 20 and 30 per cent weaker than it did outside, and sugar between 15 and 20 per cent. Sour tastes and fruity smells, by contrast, were hardly affected.
+
+And then there is the noise. It may seem odd that our ears should have an opinion about soup, but the senses are less independent than we imagine. When American scientists asked people to taste different liquids while listening to a recording of a cabin at 85 decibels, the sweet ones seemed less intense. One taste, however, grew stronger: umami, the deep, savoury quality that we find in mushrooms, mature cheese, soy sauce and ripe tomatoes.
+
+This may help to solve a small mystery of aviation. For years airlines had noticed that passengers who would never dream of ordering tomato juice in a café asked for it with enthusiasm in the sky. Volunteers on the ground tended to describe it as earthy or stale. In the low-pressure cabin, the same juice was suddenly judged to be fresh and pleasant. It had not changed, of course. Everything around it had.
+
+Airlines have drawn their own conclusions. Recipes that will be eaten in the air are often tested under similar conditions, and they tend to include more herbs and spices than they would in a restaurant on the ground. Dishes that rely on delicate flavours, such as plain white fish, are a risky choice, whereas a curry survives the journey remarkably well. It is a strange kind of cooking, in which a chef has to prepare something that tastes wrong in the kitchen so that it will taste right above the clouds.
+
+What can a passenger do? Drinking plenty of water helps, and so, according to some researchers, might a pair of headphones that reduce the noise. You could also choose the pasta with tomato sauce rather than the chicken. But perhaps the most useful thing is simply to know. The next time you push away a tray with a sigh, you might consider that the meal is doing its best, and that it has been let down by its audience.
+? Why does food taste different on a plane? | The dry air affects our nose, and low pressure and noise make salt and sugar seem weaker. | dry/drier/air/nose/smell/humidity/moist ; pressure/noise/loud/sound/decibels ; salt/sugar/sweet/weaker/less/taste/flavour/flavor
+? Why do many passengers enjoy tomato juice in the air? Give evidence. | Tomatoes have umami, a taste that grows stronger with noise, and in low pressure the juice seemed fresh instead of earthy. | umami/savoury/savory/deep ; stronger/noise/pressure/fresh/pleasant/earthy/stale/grew
+Q inference 1 | What does the writer suggest about the food on planes?
++ It is better than passengers believe | En tierra te parecería aceptable.
+o It is made from the cheapest ingredients | No se habla de ingredientes baratos.
+c It would seem tasteless anywhere | En tierra hasta parecería muy salada.
+e It is never the fault of the cook | Dice que el cocinero no es «entirely» culpable.
+> you would probably find it perfectly acceptable
+Q inference 2 | Why does the writer mention a bad cold?
+c A cold makes flavours easier to recognise | Es al revés.
+o The cabin is usually kept at a low temperature | No se habla de temperatura.
++ Both situations prevent us from smelling properly | La nariz seca funciona como con un resfriado.
+r Passengers often catch a cold on long flights | Es una comparación, no un contagio.
+> In order to work well, the nose needs to be moist
+Q detail 3 | What did the German experiment involve?
++ Eating in an aircraft cabin that stayed on the ground | Bajaron la presión en un avión que no despegó.
+o Comparing the menus of different airlines | No se menciona.
+r Living for some time in a mountain town | El pueblo de montaña es solo una comparación.
+c Serving meals during several real flights | La sección nunca dejó el suelo.
+> a section of a real aircraft that never left the ground
+Q detail 3 | Which flavour would probably change least in the air?
++ That of a lemon | Lo ácido y lo frutal casi no cambian.
+c That of a salted biscuit | La sal se siente entre un 20 y un 30 % menos.
+c That of a spoonful of sugar | El azúcar también se siente menos.
+r That of plain white fish | El texto la llama una opción arriesgada.
+> Sour tastes and fruity smells, by contrast, were hardly affected.
+Q inference 4 | What is surprising about the American study?
+o People preferred to eat without any sound | No se dice.
+c All tastes became weaker in the noise | El umami se hizo más fuerte.
++ What we hear can alter what we taste | El ruido cambió los sabores.
+r The liquids made a noise of 85 decibels | El ruido era una grabación de cabina.
+> the senses are less independent than we imagine
+Q reference 5 | "It had not changed, of course. Everything around it had." What does "it" refer to?
+r The café on the ground | Es donde nadie pide el jugo.
+r The low-pressure cabin | La cabina es lo que estaba alrededor.
++ The tomato juice | El jugo era el mismo; cambió el entorno.
+r The mystery of aviation | El misterio es la pregunta, no lo que se probó.
+> the same juice was suddenly judged to be fresh and pleasant
+Q inference 6 | Why is cooking for airlines "strange"?
++ A good dish must seem too strong before the flight | En la cocina sabe «mal» para que arriba sepa bien.
+c The recipes must have as little flavour as possible | Llevan más hierbas y especias.
+r The chefs have to work above the clouds | Arriba se come, no se cocina.
+o The chefs are not allowed to taste the food | No se dice.
+> something that tastes wrong in the kitchen
+Q tone 7 | What is the tone of the final sentence?
+c Angry: it accuses the airlines of cheating | No acusa a nadie.
+r Worried: it warns passengers about their health | No habla de salud.
++ Playful: it treats the meal as an unlucky performer | La comida «hace lo que puede» y le falla el público.
+o Formal: it gives the official advice of scientists | Es una broma del autor.
+> it has been let down by its audience
+Q synthesis 0 | Which sentence best summarises the article?
+e It is impossible to eat well on a plane, whatever the cook does | El curry y el tomate resisten bien.
++ The conditions on a plane alter our senses more than the food itself | El aire seco, la presión y el ruido cambian cómo sentimos.
+c Airlines have ignored what science tells them about flavour | Prueban sus recetas con esas condiciones.
+r Passengers would enjoy their meals if they drank more tomato juice | El jugo es un ejemplo, no la solución.
+> Part of the problem is you.
+T A curry is a safer choice on a plane than plain white fish. | El curry resiste bien el viaje.
+F Umami seems weaker when there is a lot of noise. | Es el único que creció con el ruido.
+N Tomato juice is the most popular drink on planes. | Solo dice que se pide con entusiasmo.
+
+## humming-bridge | The Bridge That Learned to Hum | News
+It began on a Tuesday night in November, and most people in Farrow's Crossing assumed that it was coming from somebody else's television. The sound was low, steady and not unpleasant, like a very large person humming while doing the washing-up. By Thursday, the local police had received sixty-one calls. One resident reported a helicopter, and another was convinced that it was her late husband.
+
+The true source was discovered by a boy on a bicycle. Crossing the town's new footbridge on his way home from school, he noticed that the sound grew stronger towards the middle and that his handlebars were trembling. The bridge, which had been opened by the mayor three weeks earlier at a cost of four million pounds, was singing.
+
+Engineers who were sent to examine it found nothing dangerous. To save weight, the sides of the bridge had been fitted with hundreds of thin metal strips. When the wind blows from the north-west at a certain speed, the strips vibrate, rather as a blade of grass does if you hold it between your thumbs and blow. The effect had not appeared in any of the computer models. "It is a perfectly safe bridge," the chief engineer told a crowded public meeting. "It just has something to say."
+
+Not everyone was charmed. The families in the twelve houses closest to the river have hardly slept on windy nights, and one of them has moved in with relatives. They would like the strips to be removed at once. The construction company has offered to do so, but the job would cost around ninety thousand pounds, and it has not yet been agreed who would pay.
+
+In the meantime, something else has happened. People have started to come. A music teacher established that the note was a slightly flat E, and wrote a piece for choir in which the bridge has the lowest part. The first performance, in January, had to be postponed twice because there was no wind, and when it finally took place, four hundred people stood on the river bank in their coats and listened in complete silence. A café that had been about to close now opens until ten, and it checks the weather forecast before ordering its bread.
+
+The town is therefore divided, although not in the way one might have expected. Some of the bridge's strongest defenders are people who signed a petition against its construction, on the grounds that it was ugly and unnecessary. "I still think it's ugly," says Norman Tate, 78, who organised that petition. "But it's ours now. You don't throw a child out because it makes a noise." His neighbour, who has not slept properly since November, points out that Mr Tate takes out his hearing aids at nine o'clock.
+
+Last week a compromise was suggested. If only a third of the strips were replaced, and the others were covered by panels that could be opened by hand, the bridge would be silent at night and could be allowed to sing on special occasions. The engineers believe that it would work. The families are willing to try it, provided that somebody trustworthy keeps the key.
+
+The council will vote in April. Until then, a notice has been put up at each end of the bridge, asking visitors to respect the residents and not to sing along after dark. It is widely ignored. On the last windy evening, this reporter counted eleven people in the middle of the river at half past ten, their hands on the rail, all of them humming a slightly flat E.
+? Why does the bridge make a sound, and why didn't the engineers expect it? | The wind makes thin metal strips vibrate, and the computer models hadn't shown this effect. | wind/blow/blows/air ; strip/strips/metal/vibrate/vibrates/vibration ; model/models/computer/predict/predicted/expected/unexpected/appear
+? How is the town divided? Give evidence. | The families near the river can't sleep and want silence, while others enjoy the music and the visitors. | sleep/slept/families/houses/noise/silence/quiet/night ; music/choir/visitors/people/café/cafe/enjoy/love/like/proud/business/tate
+Q inference 1 | What does the first paragraph show about the residents?
+o They blamed the mayor for the problem | No se dice.
+c They knew immediately where it came from | Lo descubrió un niño días después.
++ They explained the noise in very different ways | Televisión, helicóptero y hasta un esposo muerto.
+e They were all terrified by what they heard | El sonido no era desagradable.
+> One resident reported a helicopter, and another was convinced that it was her late husband.
+Q inference 2 | How did the boy work out the cause?
++ He felt and heard it increase as he crossed | El sonido crecía hacia el centro y el manubrio temblaba.
+c He saw that one of the strips was broken | Nada estaba roto.
+r He read about it in the local newspaper | No se menciona.
+o He had studied bridges at school | Solo volvía del colegio.
+> the sound grew stronger towards the middle and that his handlebars were trembling
+Q detail 3 | Why had the metal strips been used?
+c They were meant to produce a musical note | Nadie esperaba el sonido.
+r They protected people from the wind | El viento es lo que las hace vibrar.
+o They were cheaper than wooden ones | No se habla de madera.
++ They made the structure lighter | Se pusieron para ahorrar peso.
+> To save weight, the sides of the bridge had been fitted
+Q inference 4 | Why have the strips not been removed yet?
++ Nobody has accepted responsibility for the bill | No se ha acordado quién paga.
+r The residents near the river are against it | Ellos son los que lo piden.
+o The engineers think that it would be dangerous | No se dice.
+c The company has refused to do the work | La empresa se ofreció a hacerlo.
+> it has not yet been agreed who would pay
+Q inference 5 | Why does the café check the weather forecast?
+r Bread does not keep well in wet weather | El pan depende de cuántos clientes vendrán.
+o Its tables are outside on the river bank | No se dice.
++ Windy evenings bring more customers | Con viento el puente suena y llega gente.
+c It closes when strong winds are expected | Ahora abre hasta las diez.
+> it checks the weather forecast before ordering its bread
+Q inference 6 | What is the neighbour implying about Mr Tate?
+o He secretly wants the bridge to be closed | Lo defiende en público.
+r He is too old to take part in the debate | No habla de su edad, sino de los audífonos.
+c He suffers from the noise more than anyone else | Él no lo oye de noche.
++ It is easy to defend a noise that you cannot hear | Se quita los audífonos a las nueve.
+> Mr Tate takes out his hearing aids at nine o'clock
+Q vocabulary 7 | "Provided that somebody trustworthy keeps the key." In this context, "provided that" means...
++ on condition that | Aceptan, pero solo si se cumple eso.
+r because | No es la causa, es la condición.
+r given to | «Provide» es dar, pero aquí es una expresión.
+c even if | Cambiaría el sentido: la condición importa.
+> The families are willing to try it
+Q tone 8 | What is amusing about the final scene?
+c The visitors are complaining about the bridge | Tararean con él.
+o The singers are all members of the council | No se dice.
+r The reporter has fallen into the river | «In the middle of the river» es sobre el puente.
++ People are doing exactly what the sign forbids | El cartel pide no cantar de noche.
+> asking visitors to respect the residents and not to sing along after dark
+Q synthesis 0 | Which sentence best captures the article?
++ A design error has become both a nuisance and a source of pride | Une a las familias sin dormir y a los visitantes.
+c An expensive bridge has proved to be of no use to anybody | Atrae gente y ayuda al café.
+e A dangerous bridge has been loved by the whole town from the start | Es seguro, y muchos firmaron en contra.
+r A music teacher has persuaded the council to keep the bridge | La votación es en abril.
+> The town is therefore divided, although not in the way one might have expected.
+T Norman Tate was originally opposed to the bridge. | Organizó la petición en contra.
+F The choir performed on the first date that was planned. | Se aplazó dos veces por falta de viento.
+N The council is expected to vote for the compromise. | Solo se sabe que votará en abril.
+
+## tenth-chair | Review: "The Tenth Chair" | Books
+There was a moment, about forty pages into "The Tenth Chair", when I put the book down and went to count the chairs in my own kitchen. I mention this because it is the best thing I can say about Marguerite Osei's third novel: it makes the furniture look suspicious.
+
+The story takes place during a single dinner. A retired judge invites eight guests to her house in the country, and when they sit down, they discover that the table has been laid for ten. Nobody can explain the empty place. The judge, who has recently begun to forget things, insists that she invited nine people, but she cannot remember the name of the last one. Each guest is then certain, for a different reason, that he or she knows exactly who is missing.
+
+In the hands of another writer this would be the beginning of a murder mystery, and for a while Osei lets us believe that it is. There is a storm, there is a locked study, and a knife disappears between the soup and the fish. But no one dies. The knife, when it is found, has been used to cut a cake. What is being investigated here is not a crime but the past, and every guest fills the chair with the person he or she has treated worst.
+
+It is a simple idea, and it works because Osei is so good at conversation. Her characters rarely say what they mean, and hardly ever listen. Two brothers argue for six pages about the right way to cook a potato, and by the end we know everything about their father's will. I laughed aloud at the doctor, who corrects other people's grammar whenever he feels guilty, and by the last course I could hardly bear to hear him speak.
+
+The novel is not without faults. The youngest guest, a student called Io, seems to have been invited only so that somebody can ask the questions that the reader is asking. Whenever the plot needs to be explained, there she is, with her big eyes and her glass of water. The middle section, in which the electricity fails and everyone tells a story in the dark, would have been twice as powerful if it had been half as long. I also suspect that some readers will feel cheated by the ending, and since the publisher has begged reviewers not to reveal it, I will say only that the doorbell rings.
+
+I was not cheated. On the contrary, I thought that the last page was the only possible one, although I had not seen it coming, and I immediately went back to the beginning to see how it had been done. It was all there. The judge had told us the answer on the first evening, in front of everybody, while the guests were too busy admiring her curtains to pay attention. So was I.
+
+Osei's earlier books were admired by critics and bought by almost nobody, which is a fate that she has described as "like being given a prize in an empty room". I doubt that it will happen again. "The Tenth Chair" is short, funny and cruel, and it can be read on a long train journey. I would not, however, recommend it as a present for anyone who is about to give a dinner party, or for a friend to whom you owe an apology.
+
+As for me, I have four chairs, and I know perfectly well who ought to be sitting in the last one. I rang him on Sunday.
+? What is the reviewer's general opinion of the novel? | Very positive: it is funny and cleverly written, although the student is a weak character and the middle is too long. | positive/good/excellent/recommends/recommend/likes/liked/enjoyed/admires/favourable/favorable/praises ; funny/clever/cleverly/dialogue/conversation/ending/idea/cruel/short ; student/io/middle/long/longer/faults/fault/weak/explain
+? How did the book affect the reviewer's own life? Give evidence. | It made the reviewer think of a person who had been treated badly, and he or she phoned him. | think/thought/remember/remembered/reflect/guilty/regret/apologise/apologize/apology/sorry ; phone/phoned/rang/call/called/ring/chair/chairs/sunday
+Q inference 1 | Why did the reviewer count the kitchen chairs?
+c The book was so dull that it was easy to stop reading | Es su mayor elogio.
+r Some guests were coming to dinner that evening | La cena es la de la novela.
+o One of the chairs had been stolen | No se dice.
++ The novel had made an ordinary object disturbing | El libro hace que los muebles parezcan sospechosos.
+> it makes the furniture look suspicious
+Q detail 2 | What is the mystery at the dinner?
+r The reason why the judge is retired | No es lo que se investiga.
+o The place where the judge has hidden some money | No se menciona.
+c The death of one of the eight guests | Nadie muere.
++ The identity of a person who has not come | Hay un lugar vacío y nadie sabe de quién.
+> Nobody can explain the empty place.
+Q inference 3 | What do the guests reveal when they name the missing person?
++ Whom they feel guilty about | Cada uno piensa en quien trató peor.
+r Who took the knife from the table | El cuchillo cortó un pastel.
+c Whom they love the most | Es a quien peor trataron.
+o Who has been writing to the judge | No se dice.
+> every guest fills the chair with the person he or she has treated worst
+Q inference 4 | What does the argument about the potato show?
+c The author wastes too many pages on details | Lo pone como ejemplo de su talento.
++ People can discuss one thing while meaning another | Hablan de papas y entendemos la herencia.
+o The dinner was badly prepared | No se dice.
+r The brothers care a great deal about cooking | El tema real es el testamento del padre.
+> Her characters rarely say what they mean, and hardly ever listen.
+Q detail 5 | What is wrong with the character of Io?
+r She tells a story that is far too long | La parte larga es la de todos en la oscuridad.
++ She exists mainly to make explanations possible | Pregunta lo que el lector quiere saber.
+o She leaves the dinner before the end | No se dice.
+c She is too similar to the doctor | No se comparan.
+> somebody can ask the questions that the reader is asking
+Q reference 6 | "So was I." What does the reviewer admit?
++ To having been distracted like the guests | También miraba las cortinas y no oyó la pista.
+r To having guessed the answer on the first evening | Dice que no lo vio venir.
+r To having been invited to the dinner | Es una novela.
+r To having admired the last page | Lo admira, pero «so was I» remite a estar distraído.
+> the guests were too busy admiring her curtains to pay attention
+Q inference 7 | What did Osei mean by "a prize in an empty room"?
+r A novel about a person who is alone | Habla de su carrera, no de un argumento.
+o A ceremony that had been cancelled | No se habla de una ceremonia real.
+c Popular books that critics dislike | Es al revés.
++ Critical success without any readers | Los críticos la admiraban y nadie la compraba.
+> Osei's earlier books were admired by critics and bought by almost nobody
+Q inference 8 | Why does the reviewer finish with a phone call?
+o To invite the author to dinner | No se dice.
+c To prove that the novel had no effect | Demuestra lo contrario.
++ To show that the book led to a real act of repair | Llamó a quien debía una disculpa.
+r To tell readers how to order the novel | No es una llamada comercial.
+> I know perfectly well who ought to be sitting in the last one
+Q synthesis 0 | Which sentence best sums up the review?
+r A famous judge tells the true story of her last dinner | Es una ficción de Osei.
+e A perfect novel has finally been written about a dinner party | La reseña señala varios defectos.
+c A promising idea is ruined by a disappointing ending | Para quien reseña, el final es el único posible.
++ A false murder mystery turns out to be a sharp story about guilt | Parece un crimen, pero investiga el pasado.
+> What is being investigated here is not a crime but the past
+T The publisher asked reviewers to keep the ending secret. | Les rogó que no lo contaran.
+F The reviewer guessed the ending in advance. | Dice que no lo había visto venir.
+N The novel is going to be made into a film. | No se menciona ninguna película.
+
+## legal-burglar | Paid to Break In | Interview
+Last year Dominic Farr entered two banks, a museum store and the offices of an insurance company, none of which had given him a key. He was not arrested, because all of them had hired him. His job is to get into buildings, write down how he did it and hand the result to the people who were sure that it was impossible.
+
+What do you actually carry with you? Ropes? Special tools?
+
+People are always disappointed by this, but what I carry is a ladder. Nobody has ever stopped a man with a ladder. If I add a bad mood, somebody will hold the door open for me. I once walked into a building behind a birthday cake that I had bought myself, and three people sang.
+
+So the weak point is not the lock?
+
+The lock is usually excellent. Companies love buying locks, because a lock is something that you can show to your boss. The problem is that on a warm afternoon someone will keep the door open with a fire extinguisher. I have seen a steel door that cost more than my car, and there was a plant pot holding it open, because the staff were tired of looking for their cards.
+
+Do you feel bad about deceiving people who are only being kind?
+
+Every time, and I would be worried about myself if I didn't. It was a receptionist in Leeds who changed the way I work. She had let me in because I was wet and said that my daughter was ill, although I don't have a daughter. When I delivered my report, her manager wanted to dismiss her, and I understood that I had used the best thing about her as if it were a fault. Since then my contract has said that no names will be given. If I get in, the system failed, not the person.
+
+Isn't that just a polite way of avoiding the truth?
+
+I don't think so. If one person makes a mistake, you can blame the person. If I do the same thing in nine offices out of ten and it works in all nine, you have to ask what those offices are teaching people. Most of them tell their staff to be friendly to visitors on Monday and to trust nobody on Tuesday, and nobody explains how you are supposed to do both.
+
+And how are you supposed to do both?
+
+You make suspicion boring. In the one office where I failed, a young man at the desk said, with a lovely smile, that he was sure I was telling the truth, that everybody had to be checked, even the director, and would I like a coffee while I waited? There was nothing to argue with, so I drank the coffee and went home. In my report I wrote one line: "Give him a raise."
+
+Have you ever been caught by the police?
+
+Once, on a roof, at two in the morning. I had a letter from the client in my pocket, which is meant to explain everything, but the client's phone number was wrong by one digit. The officers rang a very angry dentist. I spent the night in a cell and was, I must say, extremely impressed by the lock.
+
+Does the job follow you home?
+
+Constantly. I can't enjoy hotels, and my wife says that going to a museum with me is like going to a restaurant with a health inspector. On the other hand, last winter I locked myself out of our own house in my slippers. I had all my experience, and it still took me fifty minutes. In the end my neighbour let me in, because I had once given him a key and forgotten about it. That is the whole profession in one story: sooner or later, somebody always has the key.
+? What does Dominic do, and what is usually the real weakness of a building? | Companies pay him to break into their buildings, and the weak point is usually people's habits, not the locks. | companies/company/clients/hired/hire/paid/pay/test/tests ; people/habit/habits/staff/human/kind/kindness/trust/behaviour/behavior/door/open ; lock/locks/building/buildings/security/break
+? Why does his contract say that no names will be given? Give evidence. | Because a kind receptionist nearly lost her job after he deceived her, and he thinks that the system fails, not the person. | receptionist/leeds/dismiss/dismissed/job/manager/kind/daughter ; system/person/blame/fault/responsible/responsibility/teaching
+Q inference 3 | Why does he say "Nobody has ever stopped a man with a ladder"?
+r He can climb in through a high window | Entra por la puerta, que le abren.
++ People assume that he is there to work | Una escalera hace que parezca un trabajador.
+c Ladders make the guards suspicious | Le sujetan la puerta.
+o He threatens anyone who gets in his way | No se dice.
+> somebody will hold the door open for me
+Q inference 5 | What does the plant pot illustrate?
+r Dominic had put it there to get in later | Lo puso el personal.
++ Expensive security is useless if it annoys the staff | Dejan la puerta abierta por comodidad.
+o Offices would be safer without any decoration | No se trata de decoración.
+c Companies do not spend enough on their doors | La puerta costó más que su auto.
+> because the staff were tired of looking for their cards
+Q inference 7 | What did he regret about the receptionist in Leeds?
+c She had refused to let him in from the rain | Lo dejó entrar.
++ He had turned her kindness against her | Usó lo mejor de ella como si fuera un defecto.
+o He had forgotten to write her name in the report | No se dice.
+r He had told her the truth about his daughter | No tiene hija: mintió.
+> I had used the best thing about her as if it were a fault
+Q inference 9 | What is his point about "nine offices out of ten"?
+o Most companies refuse to read his reports | No se menciona.
+c People in most offices are not very intelligent | No culpa a las personas.
+r One office in ten has better locks than the others | La diferencia fue el joven de la recepción.
++ A mistake that is so common must have a deeper cause | Si pasa casi siempre, el problema es lo que se enseña.
+> you have to ask what those offices are teaching people
+Q inference 11 | Why did the young man's approach succeed?
+e He never allowed anyone to enter the building | Los revisaba, no los echaba.
+r He offered him coffee so that he could call the police | El café era para esperar.
++ He applied the same rule to everyone in a pleasant way | Amable y firme: hasta al director lo revisan.
+c He accused the visitor of lying to him | Dijo que estaba seguro de que era verdad.
+> everybody had to be checked, even the director
+Q tone 13 | How does he describe his night in the cell?
++ With professional humour | Le impresionó la cerradura.
+c With bitterness towards the police | No se queja de ellos.
+r With fear of being arrested again | Lo cuenta como broma.
+o With shame in front of his wife | Ella no aparece aquí.
+> extremely impressed by the lock
+Q vocabulary 15 | "I locked myself out of our own house." This means that he...
+r changed the lock | No se habla de cambiarla.
++ could not get in | Cerró la puerta con él afuera y sin llave.
+r forgot to lock the door | La puerta sí quedó cerrada.
+c could not get out | Estaba afuera, en pantuflas.
+> it still took me fifty minutes
+Q synthesis 0 | Which statement best reflects Dominic's view of security?
+r It requires staff who are unfriendly to every visitor | El mejor guardia fue el más amable.
++ It depends on sensible habits more than on equipment | Las cerraduras son buenas; lo demás falla.
+e It is a waste of money, because every building can be entered | En una oficina no pudo entrar.
+c It works best when employees are afraid of losing their jobs | No quiere que se castigue a nadie.
+> You make suspicion boring.
+T Dominic once bought a cake in order to enter a building. | Entró detrás de un pastel que él mismo compró.
+F The client's letter solved his problem with the police at once. | El número estaba mal y pasó la noche preso.
+N The receptionist in Leeds lost her job. | El jefe quería despedirla; no se dice qué pasó.
+
+## group-chat | Forty-Three Unread Messages | Technology
+I switched off my phone at ten o'clock last night, and when I switched it on again this morning, I had forty-three messages. Nobody had died. Nobody had been born. My cousin had asked whether anyone had a large saucepan.
+
+The family group chat was created four years ago in order to organise my grandmother's ninetieth birthday. The party lasted an afternoon, but the chat is still going strong, and it will probably outlive us all. It has twenty-six members, including an uncle who has never written a word and somebody called Steve, whom none of us can identify. We are all too embarrassed to ask.
+
+I don't wish to sound ungrateful. There is something wonderful about a tool that lets an aunt in Lisbon, a nephew on a ship and a grandmother with two thumbs and no glasses share a picture of the same cat. My mother says that she used to write eleven letters every Christmas, and that it took her until February to find out who was ill. Now she knows by breakfast. In times of real trouble, moreover, the chat is magnificent. When my brother's flat was flooded, he had three beds, a car and a pump within an hour.
+
+But most days are not times of trouble, and it is on those days that the thing becomes peculiar. In a conversation around a table, silence is natural. You can listen, nod, eat your potatoes and say nothing for ten minutes, and no one will accuse you of being cold. In the chat, silence is visible. Two small marks show that you have read the message, and from that moment you are a person who has seen the saucepan question and has chosen not to care.
+
+So we have invented the minimum reply. Somebody writes that she has bought new curtains, and eleven people send a small yellow face. None of them has anything to say about the curtains. They are not really answering; they are signing an attendance sheet. And since each face makes twenty-five telephones vibrate, the polite thing to do and the annoying thing to do have become exactly the same.
+
+What worries me more is the way in which disagreements develop. My two aunts can argue across a table for an hour about how to cook rice and then wash the dishes together, because each can hear in the other's voice that it is only rice. Written down, without the voice, "If that is how you prefer to do it" looks like a declaration of war. Last spring they didn't speak for three weeks. My grandmother, who had followed the whole affair without her glasses, believed that they were planning a holiday.
+
+One solution would be to leave. Technically this takes a second. Socially, it is like standing up in the middle of dinner, putting on your coat and walking out without a word, while a machine announces to the entire room that you have left. My cousin Theo tried it. He was back within two days, having received nineteen private messages asking whether he was getting divorced.
+
+I have therefore made rules of my own. I look at the chat once a day, after dinner. If something is urgent, people can ring me, and it has turned out that almost nothing is. When somebody has real news, I don't send a yellow face; I telephone, and we talk for a quarter of an hour about things that would never fit in a message. I miss a great many curtains, and I know my family rather better than before.
+
+There was one more message this morning, at the very bottom. It was from Steve. He wrote that he had a large saucepan, and that we had all been very kind to him these last four years.
+? What is the writer's opinion of group chats? | They are very useful in emergencies, but on normal days they create pressure to reply and cause misunderstandings. | useful/good/wonderful/magnificent/help/helpful/emergency/emergencies/trouble/connect/contact ; pressure/reply/silence/annoying/misunderstanding/misunderstandings/argue/arguments/disagreements/obligation/peculiar
+? What has the writer changed, and what is the result? Give evidence. | The writer reads the chat only once a day and phones people who have real news, and now knows the family better. | once/day/dinner/rules/less ; phone/phones/telephone/telephones/call/calls/talk/talks/ring ; better/know/knows/closer/urgent/relationship
+Q inference 1 | What is the effect of mentioning the saucepan?
+c It shows that there was an emergency in the night | Nadie murió ni nació.
+r It shows that the family loves to cook | El tema no es la cocina.
+o It shows that the writer has an unusual cousin | No dice eso.
++ It shows how unimportant most of the messages were | Cuarenta y tres mensajes por una olla.
+> Nobody had died. Nobody had been born.
+Q detail 2 | Why was the group created?
++ To plan a celebration for a relative | Era para los noventa años de la abuela.
+r To help a brother whose flat was flooded | Eso pasó después.
+r To find out who Steve was | Nadie lo sabe todavía.
+o To share photographs of the family's pets | Lo hacen, pero no se creó para eso.
+> in order to organise my grandmother's ninetieth birthday
+Q inference 3 | Why does the writer mention the mother's letters?
+r To explain why she dislikes the chat | Ahora ella lo sabe todo en el desayuno.
++ To admit that communication used to be slower | Tardaba hasta febrero en saber quién estaba enfermo.
+o To show that her handwriting was difficult to read | No se dice.
+c To suggest that we should go back to writing them | Aquí reconoce la ventaja del chat.
+> it took her until February to find out who was ill
+Q inference 4 | What is the difference between silence at a table and in the chat?
+c At a table, silence is considered rude | Ahí es natural.
+o At a table, people prefer not to talk about food | No se dice.
+r In the chat, nobody knows who has read a message | Se ve con las dos marcas.
++ In the chat, others can see that you have ignored them | Las dos marcas muestran que ya leíste.
+> In the chat, silence is visible.
+Q inference 5 | What does the writer mean by "signing an attendance sheet"?
++ People reply only to show that they are present | No tienen nada que decir de las cortinas.
+c People reply because they are truly interested | Dice lo contrario.
+o The family meets regularly to choose curtains | No se menciona.
+r Members have to sign up before they can write | Es una metáfora.
+> None of them has anything to say about the curtains.
+Q inference 6 | Why are written arguments worse, according to the text?
+c They last a shorter time than spoken ones | La pelea duró tres semanas.
++ The tone that softens the words is missing | Sin la voz, una frase neutra suena a guerra.
+r They are read by people without glasses | Es una broma sobre la abuela.
+o They are usually about more serious subjects | El tema era el arroz.
+> each can hear in the other's voice that it is only rice
+Q inference 7 | What happened when Theo left the group?
++ His relatives imagined that something was wrong | Creyeron que se divorciaba.
+o He created a new group without the family | No se dice.
+r He discovered that his wife wanted a divorce | Era solo lo que otros suponían.
+c Nobody realised that he had gone | La máquina lo anuncia a todos.
+> asking whether he was getting divorced
+Q inference 9 | What is surprising about Steve's message?
+o He wants to sell them a saucepan | Solo dice que tiene una.
+c He is angry because nobody has spoken to him | Les agradece.
++ A stranger has been enjoying the family's company | Nadie sabía quién era, y se sentía bien tratado.
+r He turns out to be the silent uncle | El tío es otro miembro.
+> we had all been very kind to him these last four years
+Q synthesis 0 | Which sentence best summarises the writer's position?
+e The chat has destroyed every relationship in the family | Ayudó cuando se inundó el departamento.
+c The chat should be closed because it has no advantages | Reconoce que es magnífico en los problemas.
++ The chat is a good tool as long as it does not replace real conversation | La usa una vez al día y llama cuando hay noticias.
+r The chat works well because nobody takes it seriously | Las tías dejaron de hablarse por él.
+> I know my family rather better than before
+T The writer's brother received practical help through the chat. | En una hora tenía camas, auto y bomba.
+F The grandmother understood the argument about rice perfectly. | Creyó que planeaban unas vacaciones.
+N The writer's uncle dislikes the other members of the group. | Solo se sabe que nunca ha escrito.
+
+## moss-artist | Forty Years of Drawing Moss | Art
+When Philippa Grange died in 1997, the contents of her cottage were sold in a single morning. A table went for fifteen pounds and a clock for eight. In the last box, under some curtains, the auctioneer found four thousand small paintings of what he took to be lettuce.
+
+They were mosses. For four decades, in a damp valley where it rains on more than two hundred days a year, Grange had been painting the plants that everyone else wiped off their boots. She had used a brush with three hairs and a magnifying glass that had belonged to a jeweller. None of the pictures was larger than a playing card. On the back of each, in pencil, were a date, a place and, now and then, a remark such as "cold, but worth it".
+
+She was born in 1921, the daughter of a postman, and she left school at fourteen to work in a laundry. Nothing suggests that she ever had a drawing lesson. During the war she was employed by a hospital to label medicines, and it was there that a doctor noticed her handwriting, which was so small and regular that it seemed to have been printed. He lent her a microscope for a weekend. She returned it, according to his diary, eleven months later.
+
+Why moss? In the only letter in which she explained herself, she wrote that roses had "enough friends already". She seems to have been attracted by things that did not ask to be looked at. Moss has no flowers and no scent, and most people could not name a single kind, although there are about twelve thousand in the world. Some can dry out until they look completely dead and turn green again within minutes of the first rain. Grange painted one of them every day through the dry summer of 1976, and the series, in which nothing whatever happens for sixty-three pictures, is now considered her masterpiece. The sixty-fourth is a green so bright that visitors often step back.
+
+It would be easy to turn her into a lonely eccentric, and several newspaper articles have done so. Her neighbours disagree. They remember a cheerful woman who played the accordion, was banned from the village quiz for winning too often and sold eggs from her kitchen window. They all knew that she "did her little pictures". It simply had not occurred to anyone to ask how many, and she did not think that it was polite to mention it.
+
+The paintings might have been thrown away if the auctioneer had not had a daughter who was studying biology. She recognised three species that were believed to have disappeared from the region before 1950. Grange had painted them in the seventies and eighties, with the exact position written on the back. Botanists went to the places she had noted, and at the foot of a wet wall behind a petrol station, they found one of them still growing.
+
+Since then the collection has been looked after by a university, where it is used by two groups of people who seldom meet. The scientists come for the pencil notes, which record how a valley changed over forty years. The art lovers come for the colour. Each group tends to regard the other side of the card as less important, and the librarian, who has to keep turning them over, says that she has given up taking sides.
+
+Last year, one of the cards was sold for more than the cottage. What Grange would have made of this is anybody's guess. But among her papers there is a note to the milkman, written in 1988 on the back of a failed painting of a very common moss. It asks for two pints instead of one, and adds: "Look at the wall by your gate, when you have a minute. You have something rather special there."
+? Who was Philippa Grange, and why are her paintings important? | She painted mosses for forty years, and her work is valuable both as art and as scientific information. | moss/mosses/plants ; paint/painted/painter/artist/drew/pictures/paintings/forty ; science/scientific/scientists/species/record/information/botanists/art/colour/color/beautiful
+? Was she a lonely person? Give evidence. | No, her neighbours remember a cheerful woman who played the accordion and won the village quiz. | no/not/wasn't/cheerful/sociable/happy/friendly ; neighbour/neighbours/neighbors/accordion/quiz/eggs/village/milkman
+Q inference 1 | What does the auctioneer's mistake tell us?
+o He intended to keep the best ones himself | No se dice.
+r He thought that the box contained food | Vio pinturas de lechuga, no lechugas.
+c He had been looking for the paintings | Estaban en la última caja, bajo unas cortinas.
++ He had no idea what he had found | Creyó que eran lechugas.
+> what he took to be lettuce
+Q detail 2 | What could be found on the back of the cards?
+c The signature of a well-known jeweller | La lupa era de un joyero.
+o The price that Grange wanted for each | No se menciona.
+r A second painting of the same plant | Había notas a lápiz.
++ Information about when and where the moss was seen | Fecha, lugar y a veces un comentario.
+> were a date, a place and, now and then, a remark
+Q inference 3 | What does the detail about the microscope suggest?
+o She broke it and was afraid to say so | No se dice.
+c She found it too difficult to use | Lo habría devuelto pronto.
+r She needed it to label the medicines | El trabajo de etiquetas era aparte.
++ She became completely absorbed in using it | Se lo prestaron un fin de semana y lo tuvo once meses.
+> She returned it, according to his diary, eleven months later.
+Q inference 4 | What did she mean when she wrote that roses had "enough friends already"?
++ They received plenty of attention without her | Prefería lo que nadie mira.
+r They always grew close to other plants | «Friends» son los admiradores.
+c They deserved to be painted more often | Dice que ya tenían bastante.
+o They were given as presents to her friends | No se menciona.
+> attracted by things that did not ask to be looked at
+Q inference 4 | Why is the sixty-fourth picture so effective?
+r It was painted in the driest week of the summer | Muestra el musgo después de la lluvia.
+c It shows the moment when the moss dies | Es cuando vuelve a la vida.
++ It comes after weeks in which nothing changes | Tras 63 cuadros secos, el verde sorprende.
+o It is much larger than all the others | Ninguno era mayor que un naipe.
+> in which nothing whatever happens for sixty-three pictures
+Q inference 5 | Why did the neighbours not tell anyone about the paintings?
+r She had asked them to keep it a secret | A ella no le parecía educado mencionarlo.
+o They thought that the paintings were ugly | No se dice.
++ They had never realised how much she had done | Sabían que pintaba, pero no cuánto.
+c They had no idea that she painted at all | Todos sabían de sus «little pictures».
+> It simply had not occurred to anyone to ask how many
+Q reference 7 | "Each group tends to regard the other side of the card as less important." What does this mean?
++ Scientists prefer the notes, and art lovers the image | Cada grupo mira una cara de la tarjeta.
+r Each group wants to own the whole collection | La cuida una universidad.
+c Both groups come for the same reason | Unos van por las notas y otros por el color.
+r The librarian prefers the scientists | Ya no toma partido.
+> The art lovers come for the colour.
+Q inference 8 | What does the note to the milkman reveal?
+r She wanted to buy the wall from him | Solo le pide que la mire.
++ She wanted others to enjoy what she saw | Le señala algo especial junto a su puerta.
+o She had decided to stop painting moss | No se dice.
+c She was ashamed of her failed paintings | Usó una como papel sin problema.
+> You have something rather special there.
+Q synthesis 0 | Which sentence best summarises the text?
+c A famous painter was forgotten after a long career | Nunca fue famosa en vida.
++ Careful attention to something ordinary can prove precious | Del musgo que nadie miraba salió arte y ciencia.
+r A scientist discovered by accident that she could paint | No era científica: trabajó en una lavandería.
+e Great artists are always ignored until they die | Es el caso de una artista, no una regla.
+> the plants that everyone else wiped off their boots
+T One of the mosses that were thought to have vanished was found again. | Crecía detrás de una gasolinera.
+F Grange studied art after leaving school. | Nada indica que tuviera una clase de dibujo.
+N The university paid a high price for the collection. | No se dice cómo la obtuvo.
+
+## good-complaint | How to Complain and Be Thanked for It | Communication
+For nine years I answered the telephone in the complaints department of a company that sold washing machines. I have been shouted at by a bishop. I have been threatened with lawyers, with newspapers and, on one occasion, with a goose. During that time I learned something that I wish somebody had taught me at school: there is an art to complaining, and hardly anybody has mastered it. What follows is the advice of a person who was on the other end of the line.
+
+Begin by deciding what you want. This sounds obvious, but at least half of the people who rang me had no idea. They told me what had happened, how they felt about it and what kind of company we were, and when I asked what I could do for them, there was a long pause. Do you want your money back, a repair, a new machine or simply an apology? Say so in the first minute. I can't give you something if you don't know what it is.
+
+Next, collect the facts. An order number, a date and a photograph are worth more than any adjective. "Your machine is a disgrace" gave me nothing to work with. "I bought it on the third of May, and since the tenth it has been walking across my kitchen" allowed me to act, and it also made my day.
+
+Remember that the person you are talking to didn't build the machine. In all probability he or she is badly paid, has a headache and has just been speaking to the man with the goose. I am not asking you to be nice because it is good for your soul, although it may be. I am asking because it works. We had a certain amount of freedom: a free delivery here, an extra year of guarantee there. Nobody ever told us whom to give it to. I can assure you that it didn't go to the bishop.
+
+Being polite, however, doesn't mean being vague. Some callers were so afraid of causing trouble that I had to guess there was a problem at all. "It's probably my fault" is a generous sentence, but a company will be only too happy to agree with it. You can be friendly and firm at the same time. Try something like this: "I know that this isn't your fault, but I'm not going to end the call until we have found a solution."
+
+If the first person can't help, don't get louder; go higher. Ask calmly who has the power to decide, and write down every name. There is something about the question "And how do you spell that?" that encourages people to keep their promises. Put the agreement in an email on the same day, in three lines. Long letters are read by nobody, and letters in capital letters are read aloud to the whole office, for the wrong reasons.
+
+Finally, know when to stop. I spoke every month to a gentleman who had been fighting us since before I was hired. The sum was four pounds. He had spent far more than that on stamps, and he told me once that his wife no longer asked him how his day had been. He was completely in the right. I have often thought about him, and I am not sure that it did him any good.
+
+And one last thing, which costs nothing. In nine years I received about forty thousand complaints and six calls from people who only wanted to say that everything had gone well. I remember the names of all six. One of them, a Mrs Abara, needed a new door for her machine some years later. It arrived the next morning, on a Sunday, and I carried it up the stairs myself.
+? What advice does the writer give about complaining? | Decide what you want, collect the facts and be polite but firm. | want/decide/goal/solution/know ; fact/facts/date/number/photograph/photo/details/evidence ; polite/friendly/nice/calm/calmly/firm/kind
+? Why does the writer tell the story of Mrs Abara? Give evidence. | To show that gratitude is remembered: she had called to say thank you, and years later she got special help. | gratitude/grateful/thank/thanks/thanked/praise/positive/well/kind/kindness/polite ; help/helped/door/sunday/carried/next/fast/quickly/service/remembered
+Q inference 1 | Why does the writer mention the bishop and the goose?
+o To warn readers against keeping animals | No se trata de eso.
+c To prove that important people complain politely | El obispo le gritó.
+r To explain who bought the most washing machines | Son anécdotas de quejas.
++ To show the strange variety of angry customers | Son ejemplos divertidos de quienes lo llamaban.
+> I have been shouted at by a bishop.
+Q detail 2 | What was the problem with many callers?
+o They spoke too quickly to be understood | No se dice.
+r They refused to explain what had happened | Eso sí lo contaban, con detalles.
++ They could not say what result they expected | Al preguntarles, había una larga pausa.
+c They asked for too many things at once | No pedían nada concreto.
+> when I asked what I could do for them, there was a long pause
+Q inference 3 | Why was the sentence about the kitchen helpful?
+o It proved that the customer had paid in full | No habla del pago.
++ It gave precise information that the writer could use | Da fechas y describe la falla.
+r It made the writer feel sorry for the machine | Lo hizo reír, pero sirvió por los datos.
+c It described the customer's feelings in detail | Da hechos, no sentimientos.
+> An order number, a date and a photograph are worth more than any adjective.
+Q inference 4 | What is implied about the extras that the staff could offer?
+e Every caller was offered at least one of them | Solo algunos los recibían.
+c They were given to those who shouted loudest | «It didn't go to the bishop».
+r The company decided exactly who should get them | Nadie les decía a quién dárselos.
++ Pleasant customers were more likely to receive them | El obispo no recibió nada.
+> Nobody ever told us whom to give it to.
+Q inference 5 | What is the danger of saying "It's probably my fault"?
+c The company may think that you are being rude | Suena demasiado amable, no grosero.
+o The employee may end the call too early | No se dice.
++ The company may use it to avoid responsibility | Estará feliz de darte la razón.
+r The employee may feel responsible for the problem | La culpa pasaría al cliente.
+> a company will be only too happy to agree with it
+Q inference 6 | Why is it useful to ask how a name is spelled?
+o People enjoy talking about their family | No se dice.
+r People will read your letter aloud | Eso pasa con las cartas en mayúsculas.
++ People feel that they can be held responsible | Si anotas su nombre, cumplen lo que prometen.
+c People become angry and call their boss | Los anima a cumplir.
+> encourages people to keep their promises
+Q inference 7 | What does the writer think of the man with the four pounds?
+c He was wrong, and he should have apologised | Tenía toda la razón.
++ He was right, but the fight had cost him too much | Gastó más en sellos y se alejó de su esposa.
+r He was clever, because he got his money in the end | No se dice que lo lograra.
+o He was poor, so he really needed the money | No se menciona.
+> He was completely in the right.
+Q synthesis 0 | Which sentence best summarises the writer's message?
+r It is better to write a long letter than to telephone | Las cartas largas no las lee nadie.
++ Clear, calm and human complaints get better results | Une los hechos, la cortesía y a la señora Abara.
+c Companies only listen to customers who are aggressive | Dice que gritar no ayuda.
+e Complaining is always a waste of time and energy | Enseña a hacerlo bien.
+> I am asking because it works.
+T The writer worked in the complaints department for nine years. | Lo dice al comenzar.
+F Mrs Abara called because her machine had broken down twice. | La primera vez llamó para decir que todo iba bien.
+N The man with the goose finally got his money back. | No se dice cómo terminó.

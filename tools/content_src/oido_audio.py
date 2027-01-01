@@ -12,6 +12,7 @@ SPEED={'A1':.85,'A2':.92,'B1':1.0,'B2':1.0,'C1':1.05,'C2':1.08};LV=list(SPEED);A
 ac=lambda v:'us' if v[0]=='a' else 'uk'
 # reducciones que se dan ya en fonemas
 IP={"wanna":"wˌɑːnə","gonna":"ɡˌʌnə","gotta":"ɡˌɑːɾə","d'you":"djʊ","what're":"wˌʌɾɚ","didja":"dˌɪdʒə","wouldja":"wˌʊdʒə","couldja":"kˌʊdʒə","whatdja":"wˌʌdɪdʒə","where'dja":"wˌɛɹdʒə","dontcha":"dˌoʊntʃə","letcha":"lˌɛtʃə","meetcha":"mˈiːtʃə","cuppa":"kˈʌpə","c'n":"kən","'n'":"ən","f'r":"fɚ","t'":"tə","'v":"əv","las'":"lˈæs","nex'":"nˈɛks","mus'":"mʌs","bes'":"bˈɛs","tol'":"tˈoʊl","hol'":"hˈoʊl","don'":"dˌoʊn","jus'":"dʒˌʌs","miss'":"mˈɪst","shoulda":"ʃˈʊɾə","coulda":"kˈʊɾə","woulda":"wˈʊɾə","musta":"mˈʌstə","might've":"mˈaɪɾəv","shouldn'ta":"ʃˈʊdəntə","not've":"nˈɑːɾəv","'im":"ɪm","'er":"ɚ","'is":"ɪz","'e":"i","'dja":"dʒə"}
+MG=json.loads((B/'mas2/oido_grupos.json').read_text(encoding='utf-8'));MX=json.loads((B/'mas2/acentos.json').read_text(encoding='utf-8'));IP.update(MG['ip'])
 def build():
     o={'v':1,'g':[],'n':{},'q':{},'x':[]};J=[]   # J: (archivo, texto, voz, velocidad, tipo)
     for i,(t,e,d,b) in enumerate(S.G):
@@ -19,7 +20,12 @@ def build():
         for j,l in enumerate(b.strip().split('\n')):
             w,y,a,c,es,n=[z.strip() for z in l.split('|')];k=f'o{i}_{j}';v=AM[(i+j)%4];L.append({'id':k,'w':w,'y':y,'d':[a,c],'es':es,'n':n,'ac':'us'})
             red=i not in(3,5,8);J+=[(k,y if red else w,v,1.1 if red else 1.15,'y' if red else 't'),(k+'s',w,v,.8,'t')]
-        o['g'].append({'t':t,'e':e,'d':d,'s':L})
+        o['g'].append({'t':t,'e':e,'d':d,'lv':MG['lvViejos'][t],'s':L})
+    for i,g in enumerate(MG['grupos'],len(S.G)):   # grupos de mas2: siempre al final, el progreso va por posición
+        L=[]
+        for j,s in enumerate(g['s']):
+            k=f'o{i}_{j}';uk=s.get('ac')=='uk';v=['bf_emma','bm_george','bf_isabella','bm_lewis'][j%4] if uk else AM[(i+j)%4];rd=g['t'] not in MG['vozConW'];L.append(dict(s,id=k));J+=[(k,s['y'] if rd else s['w'],v,1.1 if rd else 1.15,'y' if rd else 't'),(k+'s',s['w'],v,.8,'t')]
+        o['g'].append({'t':g['t'],'e':g['e'],'d':g['d'],'lv':g['lv'],'s':L})
     for lv in LV:
         o['n'][lv]=[]
         for i,(t,c,v,p,n,a) in enumerate(S.N[lv]):
@@ -29,6 +35,8 @@ def build():
             k=f'q-{lv.lower()}-{i}';o['q'][lv].append({'id':k,'t':t,'s':[{'v':v,'ac':ac(v),'x':x} for v,x in s],'o':O,'a':a,'w':w});J+=[(f'{k}_{z}',[x],v,SPEED[lv],'p') for z,(v,x) in enumerate(s)]
     for i,l in enumerate(S.X.strip().split('\n')):
         w,es,us,uk,n=[z.strip() for z in l.split('|')];o['x'].append({'id':f'x{i}','w':w,'es':es,'us':us,'uk':uk,'n':n});J+=[(f'x{i}us',w,['af_heart','am_michael'][i%2],.85,'x'),(f'x{i}uk',w,['bf_emma','bm_george'][i%2],.85,'x')]
+    for i,x in enumerate(MX,len(o['x'])):
+        o['x'].append(dict(x,id=f'x{i}'));J+=[(f'x{i}us',x['w'],['af_heart','am_michael'][i%2],.85,'x'),(f'x{i}uk',x['w'],['bf_emma','bm_george'][i%2],.85,'x')]
     return o,J
 def valid(o):
     er=[];ids=[]
@@ -47,15 +55,17 @@ def valid(o):
         for t in o['q'][lv]:
             ids.append(t['id'])
             if not(len(t['s'])==len(t['a'])==len(t['w'])==len(set(t['a']))==4 and len(t['o'])==5):er.append(t['id'])
-    if len(o['x'])!=24:er.append('x')
+    if len(o['x'])!=60:er.append('x')
     if len(ids)!=len(set(ids)):er.append('ids repetidos')
     return er
-def red(k,y):
+# espeak no distingue bien estas palabras entre los dos países
+FX=[('us','ˌɔːɹɪɡˈɑːnoʊ','ɔːɹˈɛɡənˌoʊ'),('us','bˈʌfɪt','bəfˈeɪ'),('uk','bˈʌfɪt','bˈʊfeɪ'),('uk','kafˈeɪ','kˈafeɪ'),('us','ɐdɹˈɛs','ˈædɹɛs'),('us','sˌɛmɪfˈ','sˌɛmaɪfˈ'),('us','ˌæntɪvˈ','ˌæntaɪvˈ'),('us','fɹʌstɹˈeɪ','fɹˈʌstɹeɪ'),('us','doʊnˈeɪt','dˈoʊneɪt'),('us','məstˈæʃ','mˈʌstæʃ'),('uk','məstˈaʃ','məstˈɑːʃ'),('us','ˈeɪpɹɪkˌɑːt','ˈæpɹɪkˌɑːt'),('uk','ɡlˈeɪʃə','ɡlˈasiə'),('us','kwˈɑːsɑ̃','kɹəsˈɑːnt'),('uk','kwˈɑːsɑ̃','kwˈasɒn'),('us','ʃˈɑːn','ʃˈoʊn'),('us','bɹoʊʃˈʊɹr','bɹoʊʃˈʊɹ'),('uk','klˈas','klˈɑːs')]
+def red(k,y,lang='en-us'):
     """fonemas de la forma reducida: las palabras de IP van fijas y el resto lo pone espeak"""
     o='';buf=[]
     def fl():
         nonlocal o
-        if buf:o+=' '+k.tokenizer.phonemize(' '.join(buf),'en-us').strip();buf.clear()
+        if buf:o+=' '+k.tokenizer.phonemize(' '.join(buf),lang).strip();buf.clear()
     for w in y.split():
         c=w.rstrip(',.?!').lower();p=w[len(c):]
         if c in IP:
@@ -83,16 +93,18 @@ def work(J):
                 A.append(np.asarray(a,dtype=np.float32))
             a=np.concatenate(A)
         else:
-            ph=red(k,t) if m=='y' else k.tokenizer.phonemize(t,lang)
+            ph=red(k,t,lang) if m=='y' else k.tokenizer.phonemize(t,lang)
             if m=='x':
                 if lang=='en-gb':ph=ph.replace('ˈaftə','ˈɑːftə').replace('bˈaθ','bˈɑːθ').replace('ɡlˈas','ɡlˈɑːs')
                 elif 'twenty' in t:ph=ph.replace('twˈɛnt','twˈɛn')
+                for q,x,z in FX:
+                    if q==('us' if lang=='en-us' else 'uk'):ph=ph.replace(x,z)
                 if not ph[-1] in '.?!':ph+='.'
             a,sr=k.create(ph,voice=v,speed=sp,lang=lang,is_phonemes=True);a=np.asarray(a,dtype=np.float32)
         z=np.flatnonzero(np.abs(a)>.008);a=a[max(0,z[0]-int(.12*sr)):z[-1]+int(.12*sr)];a=np.concatenate([np.zeros(int(.12*sr),dtype=np.float32),a,np.zeros(int(.25*sr),dtype=np.float32)])
         rms=float(np.sqrt(np.mean(a[np.abs(a)>.01]**2)));a=np.clip(a*(.11/max(rms,1e-4)),-.97,.97)
         with tempfile.TemporaryDirectory() as d:
-            sf.write(d+'/a.wav',a,sr);subprocess.run(['ffmpeg','-v','error','-nostdin','-y','-i',d+'/a.wav','-af','alimiter=limit=0.9','-ar','24000','-ac','1','-c:a','aac','-b:a','48k','-movflags','+faststart',str(OUT/(f+'.m4a'))],check=True)
+            sf.write(d+'/a.wav',a,sr);subprocess.run(['ffmpeg','-v','error','-nostdin','-y','-i',d+'/a.wav','-af','alimiter=limit=0.9','-ar','24000','-ac','1','-c:a','aac','-b:a','36k','-movflags','+faststart',str(OUT/(f+'.m4a'))],check=True)
         print(f,flush=True)
 W=lambda s:re.findall(r"[a-z0-9']+",re.sub('[-–—]',' ',s.lower().replace('’',"'")))
 def chk(J):

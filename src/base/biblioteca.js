@@ -39,10 +39,10 @@ const LIBK=['g','x','v','e'];
 function libObj(c){return {g:(S.gcls||{})[c]||{},x:(S.gx||{})[c]||{},v:(S.gvoc||{})[c]||{},e:(S.gexl||{})[c]||{}}}
 function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[root]=S[root]||{};const d=(S[root][c]=S[root][c]||{});Object.keys(src||{}).forEach(id=>{if(list){const a=d[id]||(d[id]=[]),seen=new Set(a.map(x=>x.read&&x.read.t));(src[id]||[]).forEach(p=>{if(!seen.has(p.read&&p.read.t)){a.push(p);n++}})}else if(!d[id]){d[id]=src[id];n++}})};
   put('gcls','g',o.g);put('gx','x',o.x);put('gvoc','v',o.v);put('gexl','e',o.e,true);return n}
-async function libStatic(c){try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
+async function libStatic(c){if(!/_/.test(c)||!TL_ACTIVE.includes(c.split('_').pop()))return null;try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='omega12';
+const LIBCV='omega13';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();

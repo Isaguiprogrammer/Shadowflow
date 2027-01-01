@@ -6,7 +6,7 @@ import json,pathlib,re,sys,unicodedata,warnings;warnings.filterwarnings('ignore'
 B=pathlib.Path(__file__).resolve().parent;R=B.parents[1];sys.argv=[sys.argv[0]]
 from piper.phonemize_espeak import EspeakPhonemizer
 E=EspeakPhonemizer();o={'v':1,'w':{},'f':{},'p':[]};cur=None;er=[]
-for n,l in enumerate((B/'dilo.txt').read_text(encoding='utf-8').splitlines(),1):
+for n,l in enumerate(((B/'dilo.txt').read_text(encoding='utf-8')+'\n'+(B/'mas2/dilo_mas.txt').read_text(encoding='utf-8')).splitlines(),1):
     l=l.strip()
     if not l:continue
     m=re.match(r'^# ([wf]) (A1|A2|B1|B2|C1|C2) (\S+) (.+)$',l)

@@ -17,7 +17,7 @@ const LVM_L=['A1','A2','B1','B2','C1','C2'],LVM_X={A2:'B12',B1:'I06',B2:'I12',C1
 const lvmO=x=>x&&typeof x==='object'?x:{},lvmI=l=>LVM_L.indexOf(l),lvmPl=(n,a,b)=>n+' '+(n===1?a:b),lvmCy=l=>['01','02','03','04','05','06'].map((n,i)=>({A1:'B0'+(i+1),A2:'B'+String(i+7).padStart(2,'0'),B1:'I0'+(i+1),B2:'I'+String(i+7).padStart(2,'0'),C1:'AD0'+(i+1)})[l]);
 /* Level Check: los id empiezan por su nivel (a1-…, b1p-… es B1+) */
 function lvmLc(P,lv){const h=lv.toLowerCase().replace('+','p')+'-',T=Object.keys(lvmO(P)).filter(k=>k.startsWith(h)).map(k=>lvmO(P[k]).l).filter(Boolean),L=T.filter(x=>x.ok),hi=L.filter(x=>x.b>85).length;return {n:L.length,t:T.length,hi,ok:L.length>=3||hi>=2,p:Math.max(L.length/3,hi/2)}}
-const lvmLcT=(z,l)=>!z.n?'Aprueba 3 Level Checks de '+l+', o 2 con más de 85 %.':z.n===1?(z.hi?'Aprueba 1 Level Check más de '+l+' con más de 85 %, u otros 2 con menos.':'Aprueba 2 Level Checks más de '+l+'.'):'Aprueba 1 Level Check más de '+l+'.';
+const lvmLcT=(z,l)=>!z.n?'Aprueba 3 Level Checks de '+l+', o 2 con más de 17/20.':z.n===1?(z.hi?'Aprueba 1 Level Check más de '+l+' con más de 17/20, u otros 2 con menos.':'Aprueba 2 Level Checks más de '+l+'.'):'Aprueba 1 Level Check más de '+l+'.';
 /* avance de un ciclo de Speaking, de 0 a 1: el reto (3 dificultades) o sus prácticas, lo que vaya más adelantado */
 function lvmCyP(id){const s=lvmO(S.spk),st=lvmO(lvmO(lvmO(s.pf)[id]).st),r=['e','m','h'].filter(d=>st[d]).length;let p=0;try{const L=ES.d[id]||[],Q=(ES.L[id]||{q:[]}).q,e=lvmO(s.es),n=L.length+Q.length;if(n)p=(L.filter(x=>lvmO(e[id+x.id]).b>=OK_N).length+Q.filter((q,i)=>lvmO(e['L'+id+i]).b>=pfMin()).length)/n}catch(e){}return {r,p,v:r===3||p===1?1:Math.max(r/3,p)*.9}}
 function lvSkill(sk){const R={lv:null,pct:0,next:null,why:'',any:0,ev:[],go:null};if(TL()!=='en'||!LVM.sk.some(x=>x[0]===sk))return R;
@@ -27,12 +27,12 @@ function lvSkill(sk){const R={lv:null,pct:0,next:null,why:'',any:0,ev:[],go:null
   if(pt.lv&&sk!=='writing'){if(lvmI(pt.lv)>=0)win(pt.lv,'Test de nivel: '+pt.lv);else see('A1',0,'Test de nivel: todavía por debajo de A1')}
   if(sk==='reading'||sk==='listening'){const rd=sk==='reading',P=rd?lvmO(S.rm).p:lvmO(S.lt).p;
     (rd?RM_LV:LVM_L).forEach(l=>{const z=lvmLc(P,l),b=l.slice(0,2);if(z.ok)win(b,'Level Check de '+l+': '+(rd?lvmPl(z.n,'texto aprobado','textos aprobados'):lvmPl(z.n,'audio aprobado','audios aprobados')));else if(z.n)see(l==='B1+'?'B2':l,z.p*(l==='B1+'?.4:1),'Level Check de '+l+': '+z.n+' de 3 aprobados');else if(z.t)see(l==='B1+'?'B2':l,0,'Level Check de '+l+': '+lvmPl(z.t,'intento','intentos')+', ninguno aprobado');if(l==='B1+'&&z.ok)pr.B2=Math.max(pr.B2||0,.4)});
-    if(rd)LVM_L.forEach(l=>{const x=lvmO(lvmO(S.rpx)[l]);if(x.passed)win(l,'Examen de lectura de '+l+': '+x.best+' %')});
+    if(rd)LVM_L.forEach(l=>{const x=lvmO(lvmO(S.rpx)[l]);if(x.passed)win(l,'Examen de lectura de '+l+': '+n20(x.best))});
     else LVM_L.forEach(l=>{const o=lvmO(lvmO(S.lsp)['en|'+l]),n=Object.values(o).filter(x=>x&&x.best>=70).length;if(n>=5)win(l,'Ruta de Listening, '+l+': '+n+' audios aprobados');else if(n)see(l,n/5,'Ruta de Listening, '+l+': '+n+' de 5 audios aprobados')});
     const lc=rd||LVM.lc||!!S.lt;need=l=>lc?lvmLcT(lvmLc(P,l),l):(n=>n?'Te '+(n===4?'falta 1 audio':'faltan '+(5-n)+' audios')+' por aprobar en '+l+'.':'Aprueba los 5 audios de '+l+'.')(Object.values(lvmO(lvmO(S.lsp)['en|'+l])).filter(x=>x&&x.best>=70).length);
     go=l=>rd?['Ir a la Ruta de lectura',()=>{S.rpLv=l;mnGo('reading','path')}]:['Ir a la Ruta de Listening',()=>{LS.lv=l;mnGo('study','path')}]}
-  else if(sk==='writing'){const W=l=>lvmO(lvmO(S.wp)[l]),dn=l=>[...Array(10).keys()].filter(i=>lvmO(W(l)['t'+i]).best>=12).length;
-    LVM_L.forEach(l=>{const x=lvmO(W(l).x).best||0,n=dn(l);if(x>=14)win(l,'Examen final de '+l+': '+x+'/20');else if(x)see(l,Math.max(x/14*.9,n/10),'Examen final de '+l+': '+x+'/20, se aprueba con 14');if(n&&x<14)see(l,n/10,lvmPl(n,'tarea aprobada','tareas aprobadas')+' de 10 en '+l)});
+  else if(sk==='writing'){const W=l=>lvmO(lvmO(S.wp)[l]),dn=l=>[...Array(16).keys()].filter(i=>lvmO(W(l)['t'+i]).best>=12).length;
+    LVM_L.forEach(l=>{const x=lvmO(W(l).x).best||0,n=dn(l);if(x>=14)win(l,'Examen final de '+l+': '+x+'/20');else if(x)see(l,Math.max(x/14*.9,n/16),'Examen final de '+l+': '+x+'/20, se aprueba con 14');if(n&&x<14)see(l,n/16,lvmPl(n,'tarea aprobada','tareas aprobadas')+' de 16 en '+l)});
     if(pt.lv)R.ev.push([0,'Test de nivel: '+pt.lv+'. Solo orienta: ahí no se corrige la calidad del texto']);
     need=l=>{const x=lvmO(W(l).x).best||0;return 'Aprueba el examen final de '+l+' con 14/20'+(x?' (tu mejor nota es '+x+').':'.')};go=l=>['Ir a Tareas y examen',()=>{S.wpLv=l;mnGo('writing','path');wtGo('tar')}]}
   else if(sk==='speaking'){max='C1';const xm=lvmO(lvmO(S.spk).xm);LVM_L.slice(0,5).forEach(l=>{const C=lvmCy(l).map(lvmCyP),e=lvmO(xm[LVM_X[l]]);let k=-1;C.forEach((c,i)=>{if(c.v===1)k=i});const b=Math.max(0,...C.slice(k+1).map(c=>c.v));
@@ -42,11 +42,11 @@ function lvSkill(sk){const R={lv:null,pct:0,next:null,why:'',any:0,ev:[],go:null
     go=l=>{const z=lvmCy(l).slice(0,5).every((c,i)=>i<4||lvmCyP(c).v===1);return z&&LVM_X[l]?['Ir al examen '+LVM_X[l],()=>{spS().xs=SP.xs=LVM_X[l];mnGo('speak','exa')}]:z?['Ir al reto',()=>mnGo('speak','ret')]:['Ir a mi ciclo',()=>mnGo('speak','esq')]}}
   else{const u=lvmO(S.ue),g=lvmO(S.gram),xl=l=>{let i=({A1:2,A2:3,B1:4,B2:6,C1:6,C2:2})[l];try{i=UE.d[l].t.findIndex(t=>t.x)}catch(e){}return lvmO(lvmO(u.x)[l+'_'+i])};
     LVM_L.forEach(l=>{const x=xl(l),ex=Math.max(0,...(g.ex||[]).filter(e=>e.lv===l).map(e=>e.score||0)),mo=[1,2,3,4,5,6].filter(m=>lvmO(lvmO(g.mex)[l+':'+m]).pass).length;let a=0,an=0,T=GRAM.filter(t=>t.lv===l),c=T.filter(t=>lvmO(lvmO(g.p)[t.id]).stars>=2).length;try{an=UE.d[l].a.length;a=UE.d[l].a.filter(z=>lvmO(lvmO(u.a)[z.id]).b>=70).length}catch(e){}
-      if(x.b>=60)win(l,'Prueba de Use of English de '+l+': '+x.b+' %');else if(x.b)see(l,0,'Prueba de Use of English de '+l+': '+x.b+' %, se aprueba con 60');
-      if(ex>=70)win(l,'Examen de gramática de '+l+': '+ex+' %');else if(ex)see(l,0,'Examen de gramática de '+l+': '+ex+' %, se aprueba con 70');
+      if(x.b>=60)win(l,'Prueba de Use of English de '+l+': '+n20(x.b));else if(x.b)see(l,0,'Prueba de Use of English de '+l+': '+n20(x.b)+', se aprueba con 12');
+      if(ex>=70)win(l,'Examen de gramática de '+l+': '+n20(ex));else if(ex)see(l,0,'Examen de gramática de '+l+': '+n20(ex)+', se aprueba con 14');
       if(mo===6)win(l,'Los 6 exámenes mensuales de '+l);else if(mo)see(l,mo/6,'Exámenes mensuales de '+l+': '+mo+' de 6');
-      if(a)see(l,a/an,'Temas de práctica de '+l+': '+a+' de '+an+' con 70 % o más');if(c)see(l,c/T.length,'Clases de '+l+': '+c+' de '+T.length+' dominadas')});
-    need=l=>{const b=xl(l).b;return 'Aprueba la prueba final de '+l+' con 60 %'+(b?' (tu mejor nota es '+b+').':'.')};
+      if(a)see(l,a/an,'Temas de práctica de '+l+': '+a+' de '+an+' con 14/20 o más');if(c)see(l,c/T.length,'Clases de '+l+': '+c+' de '+T.length+' dominadas')});
+    need=l=>{const b=xl(l).b;return 'Aprueba la prueba final de '+l+' con 12/20'+(b?' (tu mejor nota es '+b+').':'.')};
     go=l=>['Ir a la práctica de '+l,()=>{ueS().lv=l;mnGo('use','use')}]}
   R.lv=LVM_L.filter(l=>top[l]).pop()||null;const i=lvmI(R.lv);
   /* de lo ya superado solo interesan las pruebas; de lo demás, lo que falta */

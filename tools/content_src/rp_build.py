@@ -1,6 +1,6 @@
 import json,sys,importlib,os
 sys.path.insert(0,os.path.dirname(__file__))
-for lang in ['en','de','fr','pt','zh','ja']:
+for lang in ['en']:
     out={}
     for lv in ['A1','A2','B1','B2','C1','C2']:
         try: m=importlib.import_module('rp_%s_%s'%(lang,lv.lower()))
@@ -12,7 +12,7 @@ for lang in ['en','de','fr','pt','zh','ja']:
         json.dump(out,open(os.path.join(os.path.dirname(__file__),'..','..','content','rp_%s.json'%lang),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
         print(lang,{k:len(v) for k,v in out.items()})
 
-for lang in ['en','de','fr','pt','zh','ja']:
+for lang in ['en']:
     try: m=importlib.import_module('rpx_%s'%lang)
     except ModuleNotFoundError: continue
     for lv,t in m.EXAMS.items(): t['id']='%s_%s_X'%(lang,lv)

@@ -1,0 +1,16 @@
+/* dibujos de palabras: siempre sobre tarjeta clara, porque el trazo es negro */
+.wi{display:block;width:72px;height:72px;object-fit:contain;box-sizing:border-box;padding:7%;border-radius:18px;background:#fff}
+.wi.xl{width:min(240px,62vw);height:min(240px,62vw);border-radius:32px;margin:0 auto 14px}.wi.s{width:44px;height:44px;border-radius:12px;flex:none}.wi.m{width:112px;height:112px;border-radius:22px;margin:0 auto 10px}
+.pwh .wi{width:92px;height:92px;order:-1}.pwh:has(.wi){display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.vi>summary .wi{display:inline-block;vertical-align:middle;width:38px;height:38px;border-radius:10px;margin-right:4px}
+.mc .wi{margin:0 auto 4px}
+.fg-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:18px}
+html body .fg-l>button{display:block;margin:0;padding:12px 12px 14px;border:0;border-radius:24px;background:var(--p);box-shadow:none;text-align:left;white-space:normal;color:var(--t)}html body .fg-l>button:hover{background:var(--p2)}
+.fg-m{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:12px;padding:8px;border-radius:16px;background:#fff}.fg-m .wi{width:100%;height:auto;aspect-ratio:1;padding:0;border-radius:0}
+.fg-l b{display:block;font-size:1.05rem}.fg-l small{display:block;margin-top:3px;color:var(--m);font-size:.9rem}
+.fg-v{text-align:center;max-width:520px;margin:8px auto}.fg-v h3{font:700 2rem/1.15 var(--fd);margin:6px 0 2px}.fg-v h3.vx-t{font-size:1.35rem;margin-bottom:14px}.fg-e{margin:0 0 12px;color:var(--m);font-size:1.15rem}.fg-x{margin:18px 0 4px;font-size:1.2rem;line-height:1.5}
+.fg-v input{width:100%;max-width:340px;box-sizing:border-box;margin:0 auto 14px;display:block;text-align:center;font-size:1.35rem;min-height:56px;border-radius:18px}.fg-v .row{justify-content:center}.fg-v .vx-fb{text-align:left;margin-bottom:14px}
+#ej button.fg-s{width:84px;height:84px;border-radius:50%;display:inline-grid;place-items:center;padding:0;background:var(--c,var(--ac));color:var(--ci,var(--on));border:0}
+#ej .vx-o:has(.wi){grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px;margin-inline:auto}#ej .vx-o:has(.wi) button{padding:10px;border-radius:24px}#ej .vx-o .wi{width:100%;height:auto;aspect-ratio:1;max-width:160px;margin:0 auto}
+#ej .vx-b:has(.wi.xl,.fg-s) :is(h3.vx-t,p:has(.fg-s)){text-align:center;margin-bottom:14px}
+@media(max-width:800px){.fg-l{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.fg-v h3{font-size:1.7rem}}

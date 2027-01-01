@@ -1,0 +1,719 @@
+@A1|frutas|Frutas
+apple|manzana|apple|I eat an apple every morning.|Como una manzana todas las mañanas.
+banana|plátano|banana|The banana is yellow.|El plátano es amarillo.
+orange|naranja|orange|This orange is very sweet.|Esta naranja está muy dulce.
+lemon|limón amarillo|lemon|I put lemon in my tea.|Le pongo limón a mi té.
+pear|pera|pear|She has a green pear.|Ella tiene una pera verde.
+strawberry|fresa|strawberry|The strawberry is small and red.|La fresa es pequeña y roja.
+pineapple|piña|pineapple|We buy a pineapple on Saturdays.|Compramos una piña los sábados.
+grapes|uvas|grapes|My son likes green grapes.|A mi hijo le gustan las uvas verdes.
+watermelon|sandía|watermelon|Watermelon is good in summer.|La sandía es rica en verano.
+cherry|cereza|cherry|There is a cherry on the cake.|Hay una cereza en la torta.
+
+@A1|comida|Comida de todos los días
+bread|pan|bread|I want some bread, please.|Quiero un poco de pan, por favor.
+cheese|queso|cheese|He doesn't like cheese.|A él no le gusta el queso.
+egg|huevo|egg|I have an egg for breakfast.|Desayuno un huevo.
+rice|arroz|rice|We eat rice every day.|Comemos arroz todos los días.
+soup|sopa|soup|The soup is hot.|La sopa está caliente.
+sandwich|sándwich|sandwich|She eats a sandwich at school.|Ella come un sándwich en el colegio.
+pizza|pizza|pizza|This pizza is for two people.|Esta pizza es para dos personas.
+salad|ensalada|salad|I make a salad for lunch.|Preparo una ensalada para el almuerzo.
+chicken|pollo|chicken|We have chicken on Sundays.|Los domingos comemos pollo.
+cake|torta, pastel|cake|The chocolate cake is for you.|La torta de chocolate es para ti.
+
+@A1|mesa|En la mesa
+water|agua|water|Can I have some water?|¿Me das un poco de agua?
+milk|leche|milk|The milk is in the fridge.|La leche está en la refrigeradora.
+coffee|café|coffee|My mother drinks black coffee.|Mi mamá toma café negro.
+tea|té|tea|I drink tea in the afternoon.|Tomo té en la tarde.
+orange juice|jugo de naranja|orange_juice|Orange juice is my favorite drink.|El jugo de naranja es mi bebida favorita.
+plate|plato|plate|Put the rice on the plate.|Pon el arroz en el plato.
+fork|tenedor|fork|I need a clean fork.|Necesito un tenedor limpio.
+knife|cuchillo|knife|Be careful with that knife.|Ten cuidado con ese cuchillo.
+spoon|cuchara|spoon|I eat soup with a spoon.|Tomo la sopa con cuchara.
+bowl|tazón|bowl|There is fruit in the bowl.|Hay fruta en el tazón.
+
+@A1|casa|Mi casa
+house|casa|house|My house is small.|Mi casa es pequeña.
+bed|cama|single_bed|The cat sleeps on my bed.|El gato duerme en mi cama.
+chair|silla|chair|This chair is not comfortable.|Esta silla no es cómoda.
+table|mesa|table_2|The keys are on the table.|Las llaves están en la mesa.
+door|puerta|door|Please close the door.|Por favor, cierra la puerta.
+window|ventana|window|My room has a big window.|Mi cuarto tiene una ventana grande.
+lamp|lámpara|lamp|The lamp is next to the bed.|La lámpara está al lado de la cama.
+sofa|sofá|settee_1|We sit on the sofa.|Nos sentamos en el sofá.
+clock|reloj de pared|clock|The clock says three o'clock.|El reloj marca las tres.
+mirror|espejo|mirror_1|There is a mirror in the bathroom.|Hay un espejo en el baño.
+
+@A1|ropa|Ropa
+shirt|camisa|shirt|His blue shirt is new.|Su camisa azul es nueva.
+T-shirt|camiseta, polo|t-shirt|I wear a T-shirt at home.|En casa uso camiseta.
+jeans|jeans|jeans|These jeans are too long.|Estos jeans son muy largos.
+dress|vestido|dress|She has a beautiful dress.|Ella tiene un vestido hermoso.
+skirt|falda|skirt|Her skirt is light blue.|Su falda es celeste.
+shoe|zapato|shoe_-_mans|Where is my other shoe?|¿Dónde está mi otro zapato?
+hat|sombrero|hat_-_mans|My grandfather has a brown hat.|Mi abuelo tiene un sombrero marrón.
+coat|abrigo|coat|It's cold. Take your coat.|Hace frío. Lleva tu abrigo.
+socks|medias, calcetines|socks|My socks are blue.|Mis medias son azules.
+shorts|pantalón corto, short|shorts|He wears shorts in summer.|Él usa short en verano.
+
+@A1|cuerpo|El cuerpo
+head|cabeza|head|The hat is on his head.|El sombrero está en su cabeza.
+eye|ojo|eye|My left eye is red.|Tengo rojo el ojo izquierdo.
+ear|oreja|ear|The cat has one black ear.|El gato tiene una oreja negra.
+mouth|boca|mouth|Open your mouth, please.|Abre la boca, por favor.
+neck|cuello|neck|The giraffe has a long neck.|La jirafa tiene el cuello largo.
+arm|brazo|arm|My arm is tired.|Tengo el brazo cansado.
+leg|pierna|leg|The dog has a bad leg.|El perro tiene una pata mala.
+foot|pie|foot|This shoe is for my left foot.|Este zapato es para mi pie izquierdo.
+finger|dedo de la mano|finger|She has a ring on her finger.|Ella tiene un anillo en el dedo.
+knee|rodilla|knee|I can't run because my knee hurts.|No puedo correr porque me duele la rodilla.
+
+@A1|animales|Animales que conoces
+dog|perro|dog|Our dog is brown.|Nuestro perro es marrón.
+cat|gato|cat|The cat is under the table.|El gato está debajo de la mesa.
+bird|pájaro|bird|A bird sings in the tree.|Un pájaro canta en el árbol.
+fish|pez, pescado|fish|The blue fish is very small.|El pez azul es muy pequeño.
+horse|caballo|horse|The horse runs fast.|El caballo corre rápido.
+cow|vaca|cow|A cow gives us milk.|La vaca nos da leche.
+pig|cerdo, chancho|piglet|The pig lives on a farm.|El cerdo vive en una granja.
+rabbit|conejo|rabbit|The rabbit eats carrots.|El conejo come zanahorias.
+lion|león|lion|The lion sleeps all day.|El león duerme todo el día.
+elephant|elefante|elephant|An elephant has big ears.|El elefante tiene orejas grandes.
+
+@A1|transporte|Cómo nos movemos
+car|carro, auto|car|My father has a blue car.|Mi papá tiene un carro azul.
+bus|bus|bus_single_decker|I go to work by bus.|Voy al trabajo en bus.
+train|tren|train|The train is very fast.|El tren es muy rápido.
+plane|avión|aeroplane|The plane goes to Lima.|El avión va a Lima.
+bicycle|bicicleta|bicycle|She goes to school by bicycle.|Ella va al colegio en bicicleta.
+boat|bote, barco|boat|The boat is on the lake.|El bote está en el lago.
+truck|camión|lorry|He drives a big truck.|Él maneja un camión grande.
+motorcycle|motocicleta|motorcycle|His motorcycle is in the street.|Su moto está en la calle.
+ambulance|ambulancia|ambulance|The ambulance is at the hospital.|La ambulancia está en el hospital.
+helicopter|helicóptero|helicopter|I can see a helicopter.|Puedo ver un helicóptero.
+
+@A1|familia|Mi familia
+family|familia|family|There are four people in my family.|Hay cuatro personas en mi familia.
+baby|bebé|baby|The baby is asleep.|El bebé está dormido.
+mother|madre, mamá|mum_parent|My mother works in a bank.|Mi mamá trabaja en un banco.
+father|padre, papá|dad_parent|Her father is a doctor.|El papá de ella es doctor.
+brother|hermano|brother|I have one brother.|Tengo un hermano.
+sister|hermana|sister|My sister is fifteen years old.|Mi hermana tiene quince años.
+son|hijo|son|Their son is very tall.|El hijo de ellos es muy alto.
+daughter|hija|daughter|Our daughter loves music.|A nuestra hija le encanta la música.
+grandmother|abuela|grandmother|My grandmother lives with us.|Mi abuela vive con nosotros.
+grandfather|abuelo|grandfather|My grandfather tells good stories.|Mi abuelo cuenta buenas historias.
+
+@A1|acciones|Lo que hago cada día
+eat|comer|eat_,_to|We eat at one o'clock.|Comemos a la una.
+drink|beber, tomar|drink_3_,_to|I drink milk in the morning.|Tomo leche en la mañana.
+sleep|dormir|sleep_female_,_to|I sleep eight hours.|Duermo ocho horas.
+read|leer|read_,_to|They read a story every night.|Ellos leen un cuento cada noche.
+write|escribir|write_,_to|Write your name here.|Escribe tu nombre aquí.
+run|correr|run_,_to|I run in the park.|Corro en el parque.
+walk|caminar|walk_,_to|We walk to school together.|Caminamos juntos al colegio.
+swim|nadar|swim_,_to|Can you swim?|¿Sabes nadar?
+sing|cantar|sing_,_to|The children sing in English.|Los niños cantan en inglés.
+dance|bailar|dance_3_,_to|My parents dance at parties.|Mis papás bailan en las fiestas.
+
+@A1|escuela|En el salón de clases
+pen|lapicero|pen|Can I use your pen?|¿Puedo usar tu lapicero?
+pencil|lápiz|pencil|The pencil is on the floor.|El lápiz está en el piso.
+notebook|cuaderno|notebook|My notebook is in my bag.|Mi cuaderno está en mi bolso.
+paper|papel|paper|I need some paper.|Necesito papel.
+scissors|tijeras|scissors|These scissors are for children.|Estas tijeras son para niños.
+desk|escritorio|desk|Her desk is always clean.|Su escritorio siempre está limpio.
+school|colegio, escuela|school|The school is near my house.|El colegio está cerca de mi casa.
+backpack|mochila|school_bag|His backpack is very big.|Su mochila es muy grande.
+calculator|calculadora|calculator|We don't use a calculator in class.|No usamos calculadora en clase.
+glue|goma, pegamento|glue|Is there any glue?|¿Hay goma?
+
+@A1|comoestas|Cómo estás hoy
+happy|feliz, contento|happy_man|I am happy today.|Hoy estoy feliz.
+sad|triste|sad_lady|Why are you sad?|¿Por qué estás triste?
+angry|enojado, molesto|angry_man|My boss is angry.|Mi jefe está molesto.
+sick|enfermo, con malestar|vomit_,_to|He is sick today.|Él está enfermo hoy.
+hungry|con hambre|hungry|The children are hungry.|Los niños tienen hambre.
+thirsty|con sed|thirsty|I'm thirsty. I need water.|Tengo sed. Necesito agua.
+busy|ocupado|busy|He is busy at work.|Él está ocupado en el trabajo.
+strong|fuerte|strong|My brother is very strong.|Mi hermano es muy fuerte.
+quiet|callado, en silencio|quiet|Please be quiet.|Silencio, por favor.
+lost|perdido|lost|Excuse me, I'm lost.|Disculpe, estoy perdido.
+
+@A2|clima|Clima y estaciones
+rain|lluvia, llover|rain|The rain stopped an hour ago.|La lluvia paró hace una hora.
+snow|nieve, nevar|snow|There was a lot of snow in the mountains.|Había mucha nieve en las montañas.
+cloudy|nublado|cloudy|It was cloudy, but it didn't rain.|Estaba nublado, pero no llovió.
+storm|tormenta|thunder_storm|The storm started during the night.|La tormenta empezó durante la noche.
+rainbow|arcoíris|rainbow|We saw a rainbow after the rain.|Vimos un arcoíris después de la lluvia.
+sun|sol|sun|Don't look directly at the sun.|No mires directamente al sol.
+spring|primavera|spring|The trees are beautiful in spring.|Los árboles se ven hermosos en primavera.
+summer|verano|summer|Last summer we went to the coast.|El verano pasado fuimos a la costa.
+autumn|otoño (en EE. UU. también «fall»)|autumn|The leaves change color in autumn.|Las hojas cambian de color en otoño.
+winter|invierno|winter|It gets dark early in winter.|En invierno oscurece temprano.
+
+@A2|verduras|Verduras
+tomato|tomate|tomato|Cut the tomato into small pieces.|Corta el tomate en trozos pequeños.
+potato|papa|potato|I need one more potato for the soup.|Necesito una papa más para la sopa.
+onion|cebolla|onion|This onion is making me cry.|Esta cebolla me está haciendo llorar.
+carrot|zanahoria|carrot|She added a carrot to the salad.|Ella le puso una zanahoria a la ensalada.
+mushroom|champiñón, hongo|mushroom|He ordered mushroom soup.|Él pidió sopa de champiñones.
+corn|maíz, choclo|sweetcorn|We cooked corn on the grill.|Cocinamos maíz a la parrilla.
+lettuce|lechuga|lettuce|Wash the lettuce before you eat it.|Lava la lechuga antes de comerla.
+cucumber|pepino|cucumber|I'd like cucumber in my sandwich.|Quisiera pepino en mi sándwich.
+garlic|ajo|garlic|My aunt puts garlic in everything.|Mi tía le pone ajo a todo.
+bell pepper|pimiento|pepper|A green bell pepper is cheaper than a red one.|Un pimiento verde es más barato que uno rojo.
+
+@A2|cocina|La cocina
+fridge|refrigeradora|fridge|There's nothing to eat in the fridge.|No hay nada de comer en la refrigeradora.
+microwave|microondas|microwave|You can heat it in the microwave.|Lo puedes calentar en el microondas.
+oven|horno|cooker|The chicken is still in the oven.|El pollo todavía está en el horno.
+kettle|hervidor|kettle|Fill the kettle and make some tea.|Llena el hervidor y prepara té.
+toaster|tostadora|toaster|Our toaster stopped working yesterday.|Nuestra tostadora dejó de funcionar ayer.
+frying pan|sartén|frying_pan|Put a little oil in the frying pan.|Pon un poco de aceite en la sartén.
+sink|fregadero, lavadero|sink_2|He left the dirty cups in the sink.|Él dejó las tazas sucias en el fregadero.
+dishwasher|lavavajillas|dishwasher|The dishwasher is full, so turn it on.|El lavavajillas está lleno, así que enciéndelo.
+tray|bandeja|tray|The waiter carried six glasses on a tray.|El mesero llevaba seis vasos en una bandeja.
+jar|frasco|jar|She keeps the sugar in a jar.|Ella guarda el azúcar en un frasco.
+
+@A2|bano|En el baño
+towel|toalla|towel|Can you give me a clean towel?|¿Me das una toalla limpia?
+soap|jabón|soap|Wash your hands with soap.|Lávate las manos con jabón.
+toothbrush|cepillo de dientes|toothbrush|I forgot my toothbrush at the hotel.|Olvidé mi cepillo de dientes en el hotel.
+toothpaste|pasta de dientes|toothpaste|We need to buy toothpaste.|Tenemos que comprar pasta de dientes.
+comb|peine|comb|He always has a comb in his pocket.|Él siempre tiene un peine en el bolsillo.
+shampoo|champú|shampoo|This shampoo smells like coconut.|Este champú huele a coco.
+shower|ducha|shower|The shower in my room doesn't work.|La ducha de mi habitación no funciona.
+toilet|inodoro, baño|toilet|Please clean the toilet today.|Por favor, limpia el inodoro hoy.
+hairdryer|secadora de pelo|hairdryer|Can I borrow your hairdryer?|¿Me prestas tu secadora de pelo?
+sponge|esponja|sponge|I washed the car with a yellow sponge.|Lavé el carro con una esponja amarilla.
+
+@A2|trabajos|Trabajos
+doctor|doctor, médico|doctor_1b|The doctor told him to rest.|El doctor le dijo que descansara.
+teacher|profesor, maestro|teacher_2a|Our teacher gives us a lot of homework.|Nuestra profesora nos deja mucha tarea.
+farmer|agricultor|farmer_1a|The farmer gets up at four.|El agricultor se levanta a las cuatro.
+chef|chef, cocinero|cook_chef_1b|The chef prepared a special menu.|El chef preparó un menú especial.
+pilot|piloto|pilot_2a|The pilot said we were going to land soon.|La piloto dijo que íbamos a aterrizar pronto.
+police officer|policía|police_1a|A police officer helped us find the station.|Un policía nos ayudó a encontrar la estación.
+dentist|dentista|dentist_2a|I see the dentist twice a year.|Voy al dentista dos veces al año.
+mechanic|mecánico|car_mechanic_1b|The mechanic fixed my car in an hour.|El mecánico arregló mi carro en una hora.
+gardener|jardinero|gardener_2a|The gardener is cutting the grass.|La jardinera está cortando el pasto.
+musician|músico|musician_1b|Her uncle is a musician in a band.|Su tío es músico en una banda.
+
+@A2|salvajes|Animales salvajes
+tiger|tigre|tiger|The tiger walked slowly through the trees.|El tigre caminó lentamente entre los árboles.
+bear|oso|bear|A bear came near our tent last night.|Anoche un oso se acercó a nuestra carpa.
+giraffe|jirafa|giraffe|The giraffe is the tallest animal in the world.|La jirafa es el animal más alto del mundo.
+zebra|cebra|zebra|A zebra looks like a horse with stripes.|La cebra parece un caballo con rayas.
+crocodile|cocodrilo|crocodile_2|The crocodile was hiding in the river.|El cocodrilo estaba escondido en el río.
+snake|serpiente, culebra|snake|Be careful, there's a snake in the grass.|Cuidado, hay una serpiente en el pasto.
+camel|camello|camel|We crossed the desert on a camel.|Cruzamos el desierto en camello.
+kangaroo|canguro|kangaroo|A kangaroo can jump very far.|El canguro puede saltar muy lejos.
+penguin|pingüino|penguin|A penguin can swim, but it can't fly.|El pingüino puede nadar, pero no volar.
+frog|rana|frog|The frog jumped into the water.|La rana saltó al agua.
+
+@A2|deportes|Deportes
+tennis|tenis|tennis|They play tennis every Thursday.|Ellos juegan tenis todos los jueves.
+basketball|básquet|basketball|He's tall, so he's good at basketball.|Es alto, así que es bueno en básquet.
+volleyball|vóley|volleyball|We played volleyball on the beach.|Jugamos vóley en la playa.
+golf|golf|golf|My boss plays golf on Sundays.|Mi jefe juega golf los domingos.
+judo|judo|judo|She started judo when she was seven.|Ella empezó judo a los siete años.
+baseball|béisbol|baseball_player|Baseball is more popular there than here.|El béisbol es más popular allá que acá.
+bowling|boliche, bowling|bowling|Do you want to go bowling tonight?|¿Quieres ir a jugar bowling esta noche?
+boxing|boxeo|box_,_to|He goes to boxing classes after work.|Él va a clases de boxeo después del trabajo.
+skiing|esquí|ski_,_to|We went skiing in Chile last year.|El año pasado fuimos a esquiar a Chile.
+cycling|ciclismo|cycle_,_to|Cycling is good for your heart.|El ciclismo es bueno para el corazón.
+
+@A2|rutina|Rutina y tareas de la casa
+wake up|despertarse|wake_up_,_to|I usually wake up before my alarm.|Normalmente me despierto antes de la alarma.
+brush your teeth|cepillarse los dientes|brush_teeth_,_to|Brush your teeth before you go to bed.|Cepíllate los dientes antes de acostarte.
+shave|afeitarse|shave_,_to|My dad shaves every two days.|Mi papá se afeita cada dos días.
+get dressed|vestirse|get_dressed_,_to|Get dressed quickly, we're late!|¡Vístete rápido, estamos tarde!
+make the bed|tender la cama|make_the_bed_,_to|I never have time to make the bed.|Nunca tengo tiempo de tender la cama.
+cook|cocinar|cook_,_to|I'm going to cook dinner tonight.|Esta noche voy a cocinar la cena.
+set the table|poner la mesa|set_the_table_,_to|Can you set the table for six?|¿Puedes poner la mesa para seis?
+wash the dishes|lavar los platos|wash_up_,_to|It's your turn to wash the dishes.|Te toca lavar los platos.
+iron|planchar; plancha|iron_,_to|I have to iron this shirt for tomorrow.|Tengo que planchar esta camisa para mañana.
+water the plants|regar las plantas|water_plants_,_to|Don't forget to water the plants.|No te olvides de regar las plantas.
+
+@A2|viajes|De viaje
+passport|pasaporte|passport|I couldn't find my passport at the airport.|No encontraba mi pasaporte en el aeropuerto.
+suitcase|maleta|suitcase_1|Your suitcase is heavier than mine.|Tu maleta pesa más que la mía.
+camera|cámara|camera_compact|She bought a new camera for the trip.|Ella compró una cámara nueva para el viaje.
+beach|playa|beach|The beach was empty in the morning.|La playa estaba vacía en la mañana.
+mountains|montañas|mountains|We're going to hike in the mountains.|Vamos a hacer caminata en las montañas.
+sunglasses|lentes de sol|sunglasses|I left my sunglasses on the bus.|Dejé mis lentes de sol en el bus.
+sunscreen|bloqueador solar|sunscreen|Put on sunscreen before you go out.|Ponte bloqueador antes de salir.
+umbrella|paraguas|umbrella|Take an umbrella, it's going to rain.|Lleva un paraguas, va a llover.
+wallet|billetera|wallet|He lost his wallet at the market.|Él perdió su billetera en el mercado.
+key|llave|key_2|The hotel gave us only one key.|El hotel nos dio solo una llave.
+
+@A2|tecnologia|Tecnología
+computer|computadora|computer_2|My computer is slower than yours.|Mi computadora es más lenta que la tuya.
+laptop|laptop|laptop|She works on her laptop in a café.|Ella trabaja con su laptop en un café.
+cell phone|celular|mobile_phone|Turn off your cell phone during the movie.|Apaga tu celular durante la película.
+keyboard|teclado|computer_keyboard|I spilled juice on the keyboard.|Derramé jugo en el teclado.
+printer|impresora|printer|The printer needs more paper.|La impresora necesita más papel.
+headphones|audífonos|headphones|He wears headphones on the train.|Él usa audífonos en el tren.
+remote control|control remoto|remote_control|The remote control was under the sofa.|El control remoto estaba debajo del sofá.
+battery|pila, batería|battery_2a|This toy needs a new battery.|Este juguete necesita una pila nueva.
+charger|cargador|charger_electric|Did you bring your charger?|¿Trajiste tu cargador?
+TV|televisor, tele|flatscreen_tv|They bought a bigger TV.|Ellos compraron una tele más grande.
+
+@A2|comoson|Cómo son las cosas
+full|lleno|full|The glass is full, so be careful.|El vaso está lleno, así que ten cuidado.
+empty|vacío|empty|The bottle was already empty.|La botella ya estaba vacía.
+wet|mojado|wet|My clothes got wet in the rain.|Mi ropa se mojó con la lluvia.
+dry|seco|dry|Is your jacket dry now?|¿Ya está seca tu chaqueta?
+dirty|sucio|dirty|He put his dirty T-shirt on the chair.|Él puso su camiseta sucia en la silla.
+clean|limpio|clean_dishes|All the plates are clean.|Todos los platos están limpios.
+broken|roto|broken|Who left this broken vase here?|¿Quién dejó aquí este florero roto?
+tall|alto|tall|She's as tall as her father.|Ella es tan alta como su papá.
+open|abierto|open|The door was open when I arrived.|La puerta estaba abierta cuando llegué.
+heavy|pesado|heavy|This box is too heavy for me.|Esta caja es demasiado pesada para mí.
+
+@A2|donde|¿Dónde está?
+in|en, dentro de|in|There are three keys in the box.|Hay tres llaves en la caja.
+on|sobre, encima de|on|I left the book on the table.|Dejé el libro sobre la mesa.
+under|debajo de|under_1|We found the cat under the car.|Encontramos al gato debajo del carro.
+behind|detrás de|behind|There's a garden behind the house.|Hay un jardín detrás de la casa.
+between|entre (dos cosas)|between|The café is between the bank and the school.|El café está entre el banco y el colegio.
+in front of|delante de|in_front|A man was standing in front of the door.|Un hombre estaba parado delante de la puerta.
+next to|al lado de|beside_next_to|Can I sit next to you?|¿Puedo sentarme a tu lado?
+around|alrededor de|around|We walked around the lake.|Caminamos alrededor del lago.
+through|a través de, por|through|The train goes through a long tunnel.|El tren pasa por un túnel largo.
+outside|afuera|outside|The children are playing outside.|Los niños están jugando afuera.
+
+@B1|muebles|Muebles y detalles de la casa
+wardrobe|ropero|wardrobe|My winter coats take up half the wardrobe.|Mis abrigos de invierno ocupan medio ropero.
+drawer|cajón|drawer|The scissors should be in the top drawer.|Las tijeras deberían estar en el cajón de arriba.
+armchair|sillón|arm_chair|Grandpa fell asleep in his armchair again.|El abuelo se quedó dormido otra vez en su sillón.
+curtains|cortinas|curtains|Close the curtains if the light bothers you.|Cierra las cortinas si te molesta la luz.
+rug|alfombra pequeña, tapete|rug|The dog has chewed the corner of the rug.|El perro ha mordido la esquina del tapete.
+blanket|manta, frazada|blanket|I always keep an extra blanket for guests.|Siempre guardo una manta extra para las visitas.
+stairs|escaleras|stairs|She slipped on the stairs while carrying a box.|Se resbaló en las escaleras mientras cargaba una caja.
+vase|florero|vase|The vase was a present from my neighbor.|El florero fue un regalo de mi vecina.
+fireplace|chimenea (donde se prende el fuego)|fireplace|We spent the evening in front of the fireplace.|Pasamos la noche frente a la chimenea.
+stool|banquito|stool|If you can't reach it, stand on the stool.|Si no lo alcanzas, súbete al banquito.
+
+@B1|salud|En el médico
+headache|dolor de cabeza|headache|I've had a headache since this morning.|Tengo dolor de cabeza desde la mañana.
+toothache|dolor de muelas|toothache|Her toothache got worse during the flight.|Su dolor de muelas empeoró durante el vuelo.
+stomachache|dolor de estómago|stomach_ache|He got a stomachache after eating too fast.|Le dio dolor de estómago por comer muy rápido.
+sneeze|estornudar|sneeze_cold|Cover your nose when you sneeze.|Cúbrete la nariz cuando estornudes.
+thermometer|termómetro|thermometer|The thermometer says you have a fever.|El termómetro dice que tienes fiebre.
+crutches|muletas|crutches|She had to use crutches for six weeks.|Tuvo que usar muletas durante seis semanas.
+pills|pastillas|tablets|Take these pills twice a day with food.|Toma estas pastillas dos veces al día con comida.
+syringe|jeringa|syringe|The nurse prepared the syringe carefully.|La enfermera preparó la jeringa con cuidado.
+X-ray|radiografía|xray|The X-ray showed that nothing was broken.|La radiografía mostró que no había nada roto.
+wheelchair|silla de ruedas|wheelchair|The museum is easy to visit in a wheelchair.|El museo es fácil de visitar en silla de ruedas.
+
+@B1|herramientas|Herramientas
+hammer|martillo|hammer|I hit my thumb with the hammer.|Me golpeé el pulgar con el martillo.
+screwdriver|destornillador, desarmador|screwdriver|You only need a screwdriver to build this shelf.|Solo necesitas un destornillador para armar este estante.
+handsaw|serrucho|saw|He cut the old table in half with a handsaw.|Cortó la mesa vieja por la mitad con un serrucho.
+screw|tornillo|screw|There's a screw missing from the chair.|Le falta un tornillo a la silla.
+drill|taladro|drill_electric|My neighbor lent me his drill for the weekend.|Mi vecino me prestó su taladro para el fin de semana.
+wrench|llave de tuercas|wrench|You'll need a wrench to change that pipe.|Necesitarás una llave de tuercas para cambiar esa tubería.
+pliers|alicate|pliers|She used pliers to pull out the wire.|Usó un alicate para sacar el alambre.
+tape measure|cinta métrica, wincha|tape_measure|Bring a tape measure so we can check the size.|Trae una cinta métrica para que podamos revisar el tamaño.
+paintbrush|brocha, pincel|paint_brush_2|Wash the paintbrush before the paint dries.|Lava la brocha antes de que se seque la pintura.
+bucket|balde|bucket|Put a bucket under the leak until it's fixed.|Pon un balde bajo la gotera hasta que la arreglen.
+
+@B1|jardin|En el jardín
+shovel|pala|spade|He used a shovel to clear the snow.|Usó una pala para quitar la nieve.
+rake|rastrillo|rake|Grab a rake and help me with these leaves.|Agarra un rastrillo y ayúdame con estas hojas.
+hose|manguera|hose|The children cooled down with the garden hose.|Los niños se refrescaron con la manguera del jardín.
+watering can|regadera|watering_can|The watering can is too heavy when it's full.|La regadera pesa demasiado cuando está llena.
+wheelbarrow|carretilla|wheelbarrow|We moved the stones in a wheelbarrow.|Llevamos las piedras en una carretilla.
+lawnmower|cortadora de césped|lawnmower|The noise of the lawnmower woke me up.|El ruido de la cortadora de césped me despertó.
+seeds|semillas|seeds|If you plant the seeds now, they'll grow by spring.|Si siembras las semillas ahora, crecerán para la primavera.
+hedge|seto, cerco de arbustos|hedge|The hedge has grown taller than the wall.|El seto ha crecido más que el muro.
+scarecrow|espantapájaros|scarecrow|The birds weren't afraid of the scarecrow at all.|Los pájaros no le tenían nada de miedo al espantapájaros.
+flowerpot|maceta|pot|The wind knocked a flowerpot off the balcony.|El viento tumbó una maceta del balcón.
+
+@B1|oficina|En la oficina
+stapler|engrapadora|stapler|Somebody has borrowed my stapler without asking.|Alguien se llevó mi engrapadora sin preguntar.
+paper clip|clip|paperclip|A paper clip is enough to keep the pages together.|Un clip basta para mantener juntas las hojas.
+envelope|sobre|envelope|She opened the envelope with shaking hands.|Abrió el sobre con las manos temblando.
+folder|carpeta|computer_folder_open|I saved the photos in the wrong folder.|Guardé las fotos en la carpeta equivocada.
+calendar|calendario|calendar|The meeting isn't on my calendar.|La reunión no está en mi calendario.
+dictionary|diccionario|dictionary|He tried to read the novel without a dictionary.|Intentó leer la novela sin diccionario.
+pencil sharpener|tajador, sacapuntas|pencil_sharpener|Has anyone seen the pencil sharpener?|¿Alguien ha visto el tajador?
+sticky note|nota adhesiva|post-it|I left you a sticky note on the screen.|Te dejé una nota adhesiva en la pantalla.
+clipboard|tablero con clip|clipboard|The manager walked around with a clipboard.|La gerente daba vueltas con un tablero en la mano.
+photocopier|fotocopiadora|photocopier|The photocopier breaks down whenever we're in a hurry.|La fotocopiadora se descompone cada vez que tenemos prisa.
+
+@B1|cocinar|Verbos para cocinar
+chop|picar, cortar en trozos|chop_,_to|Chop the onions while I heat the oil.|Pica las cebollas mientras caliento el aceite.
+peel|pelar|peel_,_to|You don't need to peel the potatoes first.|No necesitas pelar las papas primero.
+stir|remover, mover|stir_mix_,_to|Stir the sauce so that it doesn't burn.|Remueve la salsa para que no se queme.
+pour|verter, servir (líquido)|pour_,_to|Pour the milk slowly into the bowl.|Vierte la leche despacio en el tazón.
+fry|freír|fry_,_to|My grandmother used to fry fish on Fridays.|Mi abuela solía freír pescado los viernes.
+bake|hornear|bake_,_to|We could bake a cake instead of buying one.|Podríamos hornear una torta en vez de comprarla.
+grill|asar a la parrilla|grill_,_to|If it doesn't rain, we'll grill some meat.|Si no llueve, asaremos carne a la parrilla.
+grate|rallar|grate_,_to|Grate some cheese and add it at the end.|Ralla un poco de queso y agrégalo al final.
+mash|aplastar, hacer puré|mash_,_to|Mash the bananas before adding the eggs.|Aplasta los plátanos antes de agregar los huevos.
+spread|untar; extender|spread_,_to|He likes to spread butter on both sides.|Le gusta untar mantequilla por los dos lados.
+
+@B1|movimiento|Verbos de movimiento
+climb|trepar, escalar|climb_tree_,_to|We used to climb that tree when we were kids.|De niños solíamos trepar ese árbol.
+jump|saltar|jump_,_to|The water was so cold that nobody wanted to jump in.|El agua estaba tan fría que nadie quería saltar.
+crawl|gatear|crawl_,_to|The baby has just learned to crawl.|El bebé acaba de aprender a gatear.
+dive|lanzarse de cabeza, bucear|dive_,_to|Don't dive here because the pool isn't deep.|No te lances aquí porque la piscina no es honda.
+push|empujar|push_2_,_to|We had to push the car to the gas station.|Tuvimos que empujar el carro hasta la gasolinera.
+pull|jalar|pull_2_,_to|Pull the rope as hard as you can.|Jala la soga lo más fuerte que puedas.
+catch|atrapar|catch_2_,_to|If I throw it, will you catch it?|Si la lanzo, ¿la atraparás?
+carry|cargar, llevar|carry_books_,_to|Let me help you carry those books.|Déjame ayudarte a cargar esos libros.
+kick|patear|kick_ball_1_,_to|She can kick the ball with either foot.|Ella puede patear la pelota con cualquiera de los dos pies.
+fall|caerse|fall_over_,_to|Be careful or you'll fall.|Ten cuidado o te vas a caer.
+
+@B1|ciudad|Por la ciudad
+traffic lights|semáforo|traffic_lights|Turn left when you get to the traffic lights.|Dobla a la izquierda cuando llegues al semáforo.
+crosswalk|cruce peatonal (EE. UU.)|zebra_crossing|Drivers must stop if someone is on the crosswalk.|Los conductores deben parar si hay alguien en el cruce peatonal.
+elevator|ascensor|lift|We got stuck in the elevator for ten minutes.|Nos quedamos atrapados diez minutos en el ascensor.
+escalator|escalera mecánica|escalator|The escalator is out of order again.|La escalera mecánica está descompuesta otra vez.
+bench|banca|bench|They sat on a bench and watched the people go by.|Se sentaron en una banca a ver pasar a la gente.
+ATM|cajero automático|cash_point|The ATM didn't give me my card back.|El cajero no me devolvió la tarjeta.
+road|carretera, camino|road|The road was closed because of an accident.|La carretera estaba cerrada por un accidente.
+signpost|poste con señales|signpost|We missed the signpost and went the wrong way.|No vimos el poste con las señales y nos fuimos por el camino equivocado.
+castle|castillo|castle|The castle has been a museum since 1960.|El castillo es un museo desde 1960.
+playground|parque infantil, juegos|play_area|A new playground has opened near the library.|Han abierto un parque infantil cerca de la biblioteca.
+
+@B1|musica|Música y juegos
+guitar|guitarra|guitar|I've been learning the guitar for two years.|Llevo dos años aprendiendo guitarra.
+piano|piano|piano|The piano was too big for the elevator.|El piano era demasiado grande para el ascensor.
+drum|tambor|drum|Someone was playing a drum in the square.|Alguien tocaba un tambor en la plaza.
+flute|flauta|flute|She gave up the flute and took up singing.|Dejó la flauta y empezó a cantar.
+microphone|micrófono|microphone|Speak closer to the microphone, please.|Habla más cerca del micrófono, por favor.
+puppet|títere, marioneta|puppet|The teacher told the story with a puppet.|La profesora contó el cuento con un títere.
+kite|cometa|kite|It's too windy to fly a kite today.|Hoy hay demasiado viento para volar cometa.
+doll|muñeca|doll|She has kept that doll since she was four.|Ella guarda esa muñeca desde los cuatro años.
+jigsaw puzzle|rompecabezas|jigsaw_puzzle|We finished the jigsaw puzzle, but one piece was missing.|Terminamos el rompecabezas, pero faltaba una pieza.
+teddy bear|oso de peluche|teddy_bear|He still sleeps with his old teddy bear.|Todavía duerme con su viejo oso de peluche.
+
+@B1|naturaleza|Naturaleza
+leaf|hoja de planta|leaf|A dry leaf landed on my coffee.|Una hoja seca cayó en mi café.
+branch|rama|branch|The branch broke because of the snow.|La rama se rompió por la nieve.
+roots|raíces|roots|The roots of this tree have damaged the sidewalk.|Las raíces de este árbol han dañado la vereda.
+cactus|cactus|cactus|My cactus survived three months without water.|Mi cactus sobrevivió tres meses sin agua.
+grass|pasto, césped|grass|You aren't allowed to walk on the grass.|No está permitido pisar el pasto.
+stone|piedra|stone|He threw a stone into the river.|Él lanzó una piedra al río.
+pond|estanque|pond|The pond freezes every January.|El estanque se congela cada enero.
+log|tronco cortado|log|We sat on a log and ate our sandwiches.|Nos sentamos en un tronco y comimos nuestros sándwiches.
+petal|pétalo|petal|She put a petal between the pages of her diary.|Puso un pétalo entre las páginas de su diario.
+tree trunk|tronco del árbol|tree_trunk|Someone had written their names on the tree trunk.|Alguien había escrito sus nombres en el tronco del árbol.
+
+@B1|bichos|Bichos y aves
+butterfly|mariposa|butterfly|A butterfly landed on my hand for a second.|Una mariposa se posó un segundo en mi mano.
+bee|abeja|bee_honey|If you stay calm, the bee won't sting you.|Si te quedas tranquilo, la abeja no te picará.
+spider|araña|spider|There was a spider the size of a coin in the bath.|Había una araña del tamaño de una moneda en la tina.
+ant|hormiga|ant|An ant can carry things much heavier than itself.|La hormiga puede cargar cosas mucho más pesadas que ella.
+snail|caracol|snail|This bus is as slow as a snail.|Este bus es lento como un caracol.
+caterpillar|oruga|caterpillar|The caterpillar will turn into something beautiful.|La oruga se convertirá en algo hermoso.
+worm|lombriz, gusano|earthworm|The bird pulled a worm out of the ground.|El pájaro sacó una lombriz de la tierra.
+owl|búho, lechuza|owl|We heard an owl while we were camping.|Escuchamos un búho mientras acampábamos.
+parrot|loro|parrot|Their parrot has learned to say "good night".|Su loro ha aprendido a decir «buenas noches».
+duck|pato|duck|A duck was crossing the road with its babies.|Una pata cruzaba la calle con sus crías.
+
+@B1|accesorios|Ropa y accesorios
+belt|correa, cinturón|belt|I need a belt because these pants are loose.|Necesito una correa porque este pantalón me queda suelto.
+scarf|bufanda|scarf|She knitted this scarf herself.|Ella misma tejió esta bufanda.
+gloves|guantes|gloves|I've lost three pairs of gloves this winter.|He perdido tres pares de guantes este invierno.
+tie|corbata|tie|You don't have to wear a tie at this office.|En esta oficina no tienes que usar corbata.
+sandals|sandalias|sandals|Those sandals look comfortable but they hurt.|Esas sandalias parecen cómodas, pero lastiman.
+sneakers|zapatillas (EE. UU.)|trainers|These sneakers were on sale last week.|Estas zapatillas estaban en oferta la semana pasada.
+raincoat|impermeable|raincoat|If I had a raincoat, I'd walk home.|Si tuviera un impermeable, me iría caminando a casa.
+earrings|aretes|earrings|He gave her silver earrings for their anniversary.|Él le regaló aretes de plata por su aniversario.
+ring|anillo|ring|The ring is too small for my finger.|El anillo es muy chico para mi dedo.
+pajamas|pijama (EE. UU.; en R. Unido «pyjamas»)|pyjamas|I worked in my pajamas all day.|Trabajé en pijama todo el día.
+
+@B2|utensilios|Utensilios de cocina
+colander|colador grande, escurridor|colander|Tip the pasta into the colander before it overcooks.|Echa la pasta en el escurridor antes de que se pase.
+grater|rallador|grater|I scraped my knuckles on the grater, as usual.|Me raspé los nudillos con el rallador, como siempre.
+whisk|batidor de mano|whisk|A cheap whisk works just as well as an electric one.|Un batidor barato funciona tan bien como uno eléctrico.
+ladle|cucharón|ladle|She filled each bowl with a single ladle of soup.|Llenó cada plato con un solo cucharón de sopa.
+rolling pin|rodillo de cocina|rolling_pin|An empty bottle will do if you don't own a rolling pin.|Una botella vacía sirve si no tienes un rodillo.
+tongs|pinzas de cocina|tongs|Turn the meat with tongs so you don't lose the juices.|Voltea la carne con pinzas para no perder los jugos.
+funnel|embudo|funnel|Without a funnel, most of the oil ended up on the floor.|Sin embudo, casi todo el aceite terminó en el piso.
+chopping board|tabla de picar (EE. UU.: «cutting board»)|chopping_board|Never use the same chopping board for raw chicken and salad.|Nunca uses la misma tabla para el pollo crudo y la ensalada.
+spatula|espátula|spatula_2|Slide the spatula under the pancake and flip it quickly.|Mete la espátula bajo el panqueque y voltéalo rápido.
+lid|tapa|lid_2|Keep the lid on, otherwise the rice will dry out.|Deja puesta la tapa; si no, el arroz se secará.
+
+@B2|manos|Verbos con las manos
+sprinkle|espolvorear|sprinkle_,_to|Sprinkle a little salt over the tomatoes just before serving.|Espolvorea un poco de sal sobre los tomates justo antes de servir.
+squeeze|apretar, exprimir|squeeze_,_to|You have to squeeze the bottle to get the last drops out.|Hay que apretar la botella para sacar las últimas gotas.
+crumple|arrugar (papel)|crumple_paper_,_to|Try not to crumple the contract; I still have to sign it.|Trata de no arrugar el contrato; todavía tengo que firmarlo.
+rip|romper, rasgar|tear_,_to|He was so annoyed that he threatened to rip up the letter.|Estaba tan molesto que amenazó con romper la carta.
+stretch|estirar|stretch_,_to|This fabric will stretch if you wash it in hot water.|Esta tela se estirará si la lavas con agua caliente.
+tighten|ajustar, apretar|tighten_,_to|Tighten the cap properly or it will leak in your bag.|Ajusta bien la tapa o se va a derramar en tu bolso.
+sharpen|afilar; tajar|sharpen_,_to|It's safer to sharpen your knives than to use blunt ones.|Es más seguro afilar los cuchillos que usarlos sin filo.
+knit|tejer|knit_,_to|He learned to knit while he was recovering from surgery.|Aprendió a tejer mientras se recuperaba de una operación.
+sew|coser|sew_,_to|I can sew a button on, but that's about it.|Sé coser un botón, pero hasta ahí llego.
+scrub|restregar|scrub_,_to|We had to scrub the walls for hours to remove the stains.|Tuvimos que restregar las paredes por horas para quitar las manchas.
+
+@B2|cuerpofino|El cuerpo al detalle
+ankle|tobillo|ankle|She twisted her ankle getting off the bus.|Se torció el tobillo al bajar del bus.
+wrist|muñeca (de la mano)|wrist|Typing all day has given me a pain in my wrist.|Teclear todo el día me ha dado dolor en la muñeca.
+elbow|codo|elbow|He gave me a gentle push with his elbow to keep me awake.|Me empujó suavemente con el codo para que no me durmiera.
+eyebrow|ceja|eyebrow|She raised an eyebrow, clearly unconvinced.|Levantó una ceja, claramente poco convencida.
+thumb|pulgar|thumb|The toddler fell asleep with his thumb in his mouth.|El pequeño se quedó dormido con el pulgar en la boca.
+chin|mentón, barbilla|chin|He rested his chin on his hands and sighed.|Apoyó el mentón en las manos y suspiró.
+cheek|mejilla, cachete|cheek|A single tear ran down her cheek.|Una sola lágrima le corrió por la mejilla.
+fist|puño|fist|The boy was hiding a coin in his fist.|El niño escondía una moneda en el puño.
+shoulder|hombro|shoulder|He glanced over his shoulder to check that nobody was following.|Miró por encima del hombro para ver que nadie lo siguiera.
+forearm|antebrazo|forearm|The burn on his forearm took weeks to heal.|La quemadura del antebrazo tardó semanas en sanar.
+
+@B2|pordentro|Por dentro del cuerpo
+brain|cerebro|brain|The brain uses far more energy than you would expect.|El cerebro usa mucha más energía de lo que uno esperaría.
+lungs|pulmones|lungs|Clean air is essential for healthy lungs.|El aire limpio es esencial para tener pulmones sanos.
+kidneys|riñones|kidneys|Drinking enough water helps your kidneys do their job.|Tomar suficiente agua ayuda a que los riñones hagan su trabajo.
+stomach|estómago|stomach|I never exercise on a full stomach.|Nunca hago ejercicio con el estómago lleno.
+heart|corazón|heart|Her heart was beating so loudly that she couldn't think.|El corazón le latía tan fuerte que no podía pensar.
+intestines|intestinos|intestine|Most nutrients are absorbed in the intestines.|La mayoría de los nutrientes se absorbe en los intestinos.
+muscles|músculos|muscles|My muscles ached for days after the move.|Me dolieron los músculos varios días después de la mudanza.
+skeleton|esqueleto|skeleton|The adult skeleton is made up of about 206 bones.|El esqueleto adulto tiene unos 206 huesos.
+skull|cráneo|skull|The archaeologists uncovered a skull that was perfectly preserved.|Los arqueólogos hallaron un cráneo perfectamente conservado.
+spine|columna vertebral|spine|Poor posture puts extra pressure on your spine.|La mala postura le pone más presión a la columna.
+
+@B2|partesanimales|Partes de los animales
+feather|pluma|feather|The suitcase was as light as a feather.|La maleta era ligera como una pluma.
+wing|ala|wing|The bird had injured its wing and couldn't take off.|El ave se había lastimado el ala y no podía alzar vuelo.
+claw|garra|claw|The eagle held the fish firmly in one claw.|El águila sujetaba el pez con firmeza en una garra.
+paw|pata (con almohadillas)|paw_1|The dog lifted a muddy paw onto my white pants.|El perro me puso una pata embarrada en el pantalón blanco.
+beak|pico|beak|The shape of a beak tells you what the bird eats.|La forma del pico te dice qué come el ave.
+horns|cuernos|horns|Keep your distance, because those horns aren't just for show.|Mantén la distancia, porque esos cuernos no son solo de adorno.
+hoof|casco, pezuña|hoof|The vet found a stone stuck in the horse's hoof.|El veterinario encontró una piedra atascada en el casco del caballo.
+tail|cola|wag_tail_2_,_to|The cat's tail was the only thing sticking out of the box.|La cola del gato era lo único que sobresalía de la caja.
+fin|aleta|fin|A dark fin appeared above the water, and everyone fell silent.|Una aleta oscura apareció sobre el agua y todos se callaron.
+whiskers|bigotes (de animal)|whiskers|Cats rely on their whiskers to judge tight spaces.|Los gatos dependen de sus bigotes para medir espacios estrechos.
+
+@B2|espacio|El espacio
+satellite|satélite|satellite|The satellite sends back images of the coast every six hours.|El satélite envía imágenes de la costa cada seis horas.
+rocket|cohete|rocket|The rocket launch was postponed because of strong winds.|El lanzamiento del cohete se aplazó por los fuertes vientos.
+spaceship|nave espacial|spaceship|The film is set on a spaceship that has lost all contact with home.|La película transcurre en una nave espacial que perdió todo contacto con casa.
+moon|luna|Moon|The moon was so bright that we didn't need a flashlight.|La luna brillaba tanto que no necesitamos linterna.
+comet|cometa (del espacio)|comet|The comet won't be visible again for another seventy years.|El cometa no volverá a verse hasta dentro de setenta años.
+galaxy|galaxia|Milky_Way|Our galaxy contains more stars than anyone could count.|Nuestra galaxia tiene más estrellas de las que alguien podría contar.
+planets|planetas|planets|Scientists keep discovering planets outside our solar system.|Los científicos siguen descubriendo planetas fuera de nuestro sistema solar.
+star|estrella|star|That bright star is actually a planet.|Esa estrella brillante es en realidad un planeta.
+Earth|la Tierra|Earth|From up there, Earth looks surprisingly fragile.|Desde allá arriba, la Tierra se ve sorprendentemente frágil.
+atmosphere|atmósfera|Earths_atmosphere|Most small rocks burn up as they enter the atmosphere.|La mayoría de las rocas pequeñas se quema al entrar en la atmósfera.
+
+@B2|taller|Taller y construcción
+chisel|cincel, formón|chisel|He shaped the handle with a chisel and a lot of patience.|Le dio forma al mango con un formón y mucha paciencia.
+clamp|prensa, sargento|clamp|Use a clamp to hold the pieces together until the glue sets.|Usa una prensa para sujetar las piezas hasta que seque el pegamento.
+crane|grúa|crane|A crane lifted the beams onto the tenth floor.|Una grúa subió las vigas al décimo piso.
+sandpaper|lija|sandpaper|Finish the edges with fine sandpaper before you paint.|Termina los bordes con lija fina antes de pintar.
+bolt|perno|bolt|The whole structure depends on one rusty bolt.|Toda la estructura depende de un perno oxidado.
+safety goggles|lentes de seguridad|safety_goggles|Nobody is allowed in without safety goggles.|No se permite entrar a nadie sin lentes de seguridad.
+hard hat|casco de obra|hard_hat|Visitors must wear a hard hat at all times.|Los visitantes deben usar casco en todo momento.
+cement mixer|mezcladora de cemento|cement_mixer|The cement mixer had been running since dawn.|La mezcladora de cemento llevaba funcionando desde el amanecer.
+drill bit|broca|drill_bit|You'll need a longer drill bit to get through that wall.|Necesitarás una broca más larga para atravesar esa pared.
+forklift|montacargas|fork_lift_truck|You need a license to operate a forklift.|Necesitas una licencia para manejar un montacargas.
+
+@B2|vehiculos|Vehículos y sus partes
+tractor|tractor|tractor|We were stuck behind a tractor for twenty minutes.|Estuvimos veinte minutos atascados detrás de un tractor.
+van|camioneta cerrada, furgoneta|van|They traveled around the country in a converted van.|Recorrieron el país en una furgoneta adaptada.
+ferry|ferry, transbordador|ferry|The last ferry leaves at nine, so we can't stay for dessert.|El último ferry sale a las nueve, así que no podemos quedarnos al postre.
+canoe|canoa|canoe|The canoe tipped over as soon as he stood up.|La canoa se volteó apenas él se puso de pie.
+hot-air balloon|globo aerostático|hot_air_balloon|Flying in a hot-air balloon is far quieter than I imagined.|Volar en globo es mucho más silencioso de lo que imaginaba.
+parachute|paracaídas|parachute|The parachute opened later than expected, which was terrifying.|El paracaídas se abrió más tarde de lo esperado, lo cual fue aterrador.
+seat belt|cinturón de seguridad|seat_belt|The driver refused to start until everyone had fastened their seat belt.|El conductor se negó a arrancar hasta que todos se pusieran el cinturón.
+engine|motor|engine|The engine has been making a strange noise since Monday.|El motor hace un ruido extraño desde el lunes.
+handlebars|manubrio, timón de bicicleta|handle_bars|She hung the shopping bags on the handlebars.|Ella colgó las bolsas de compras en el manubrio.
+flat tire|llanta desinflada (R. Unido: «flat tyre»)|flat_tyre|A flat tire made us miss the beginning of the ceremony.|Una llanta desinflada hizo que nos perdiéramos el comienzo de la ceremonia.
+
+@B2|mar|Vida marina
+dolphin|delfín|dolphin|A dolphin swam alongside the boat for nearly an hour.|Un delfín nadó junto al bote por casi una hora.
+seal|foca|seal|The young seal was released once it had recovered.|Soltaron a la foca joven una vez que se recuperó.
+jellyfish|medusa|jellyfish|Being stung by a jellyfish is painful but rarely dangerous.|Que te pique una medusa duele, pero rara vez es peligroso.
+starfish|estrella de mar|starfish|If a starfish loses an arm, it can grow a new one.|Si una estrella de mar pierde un brazo, puede crecerle otro.
+crab|cangrejo|crab|The crab disappeared into the sand before I could take a photo.|El cangrejo desapareció en la arena antes de que pudiera tomarle una foto.
+seahorse|caballito de mar|seahorse|The male seahorse carries the eggs until they hatch.|El caballito de mar macho lleva los huevos hasta que eclosionan.
+walrus|morsa|walrus|A walrus uses its tusks to pull itself onto the ice.|La morsa usa los colmillos para subirse al hielo.
+turtle|tortuga marina|turtle|The turtle returned to the very beach where it was born.|La tortuga regresó a la misma playa donde nació.
+shrimp|camarón, langostino|shrimp|I can't eat shrimp because I'm allergic to seafood.|No puedo comer camarones porque soy alérgico a los mariscos.
+goldfish|pez dorado|goldfish|The goldfish has outlived two of our cats.|El pez dorado ha vivido más que dos de nuestros gatos.
+
+@B2|texturas|Texturas y aspecto
+striped|a rayas|striped|You can't miss him: he's wearing a striped shirt.|Es imposible no verlo: lleva una camisa a rayas.
+spotted|con manchas o lunares|spotty|She tied a spotted ribbon around the box.|Ella amarró una cinta de lunares alrededor de la caja.
+wrinkled|arrugado|wrinkled|His wrinkled face lit up when he saw the photo.|Su rostro arrugado se iluminó al ver la foto.
+curly|rizado, crespo|curly_hair|My curly hair becomes impossible when it's humid.|Mi pelo crespo se vuelve imposible cuando hay humedad.
+sharp|afilado|sharp|Wrap anything sharp in newspaper before throwing it away.|Envuelve en periódico todo lo afilado antes de botarlo.
+slippery|resbaloso|slippery|The steps are slippery, so hold on to the rail.|Los escalones están resbalosos, así que agárrate de la baranda.
+sticky|pegajoso|sticky|Somebody spilled juice, and now the whole floor is sticky.|Alguien derramó jugo y ahora todo el piso está pegajoso.
+waterproof|impermeable, a prueba de agua|waterproof|The label claims the jacket is waterproof, but I have my doubts.|La etiqueta dice que la chaqueta es impermeable, pero tengo mis dudas.
+hollow|hueco|hollow|The wall sounds hollow when you knock on it.|La pared suena hueca cuando la golpeas.
+pointed|puntiagudo|pointed|She drew a witch with a long nose and a pointed hat.|Dibujó una bruja de nariz larga y sombrero puntiagudo.
+
+@B2|laboratorio|En el laboratorio
+microscope|microscopio|microscope|Under the microscope, a grain of salt looks like a perfect cube.|Bajo el microscopio, un grano de sal parece un cubo perfecto.
+magnet|imán|magnet|The magnet wasn't strong enough to hold the sign.|El imán no era lo bastante fuerte para sostener el letrero.
+test tube|tubo de ensayo|test_tube|Label every test tube before you start the experiment.|Etiqueta cada tubo de ensayo antes de empezar el experimento.
+beaker|vaso de laboratorio|beaker_2|Heat the liquid in a beaker until it changes color.|Calienta el líquido en un vaso de laboratorio hasta que cambie de color.
+pipette|pipeta, gotero|dropper_pipette|She added the acid drop by drop with a pipette.|Agregó el ácido gota a gota con una pipeta.
+atom|átomo|atom|Most of an atom is, in fact, empty space.|La mayor parte de un átomo es, en realidad, espacio vacío.
+globe|globo terráqueo|globe|He spun the globe and pointed at a random country.|Hizo girar el globo terráqueo y señaló un país al azar.
+circuit|circuito|circuit|The light won't come on unless the circuit is complete.|La luz no se encenderá a menos que el circuito esté completo.
+light bulb|foco, bombilla|lightbulb|This light bulb uses a fraction of the electricity.|Este foco usa una fracción de la electricidad.
+scales|balanza|scales_2|According to the scales, the sample weighs less than it should.|Según la balanza, la muestra pesa menos de lo debido.
+
+@B2|auxilios|Primeros auxilios
+stethoscope|estetoscopio|stethoscope|The doctor warmed the stethoscope before using it.|La doctora calentó el estetoscopio antes de usarlo.
+first-aid kit|botiquín|first_aid_box|Check the first-aid kit before every long trip.|Revisa el botiquín antes de cada viaje largo.
+oxygen mask|máscara de oxígeno|oxygen_mask|Put on your own oxygen mask before helping others.|Ponte tu propia máscara de oxígeno antes de ayudar a los demás.
+inhaler|inhalador|inhaler|He never leaves the house without his inhaler.|Nunca sale de casa sin su inhalador.
+sling|cabestrillo|sling|Her arm was in a sling, yet she insisted on driving.|Tenía el brazo en cabestrillo, pero insistió en manejar.
+hearing aid|audífono para oír mejor|hearing_aid_1|Since he got a hearing aid, he joins in every conversation.|Desde que tiene audífono, participa en todas las conversaciones.
+eye drops|gotas para los ojos|eye_drops|These eye drops may blur your vision for a few minutes.|Estas gotas pueden nublarte la vista unos minutos.
+rash|sarpullido|rash|The rash appeared soon after she changed soap.|El sarpullido apareció poco después de que cambió de jabón.
+walking stick|bastón|walking_stick|He uses a walking stick on bad days, though he hates admitting it.|Usa bastón en los días malos, aunque odia admitirlo.
+blood pressure|presión arterial|blood_pressure|My blood pressure always goes up at the clinic.|La presión siempre me sube en la clínica.
+
+@C1|gestos|Gestos y movimientos
+crouch|ponerse en cuclillas|crouch_,_to|We had to crouch behind the wall so as not to be seen.|Tuvimos que agacharnos tras el muro para que no nos vieran.
+nod|asentir con la cabeza|nod_,_to|She gave a brief nod, which I took as permission to continue.|Asintió brevemente, lo que tomé como permiso para continuar.
+yawn|bostezar|yawn_,_to|He tried to stifle a yawn halfway through my presentation.|Intentó contener un bostezo a mitad de mi presentación.
+whisper|susurrar|whisper_,_to|There's no need to whisper; they've already heard the rumor.|No hace falta susurrar; ya escucharon el rumor.
+blink|parpadear|blink_,_to|The offer vanished so fast that if you blinked, you missed it.|La oferta desapareció tan rápido que, si parpadeabas, te la perdías.
+sneak|moverse a escondidas|sneak_,_to|I managed to sneak out of the meeting without anyone noticing.|Logré escabullirme de la reunión sin que nadie se diera cuenta.
+hop|saltar en un pie|hop_,_to|With one shoe missing, he was forced to hop across the parking lot.|Como le faltaba un zapato, tuvo que cruzar el estacionamiento saltando en un pie.
+tickle|hacer cosquillas|tickle_,_to|The label in this sweater tickles the back of my neck.|La etiqueta de este suéter me hace cosquillas en la nuca.
+daydream|soñar despierto|daydream_,_to|I caught myself starting to daydream while the lawyer read out the clauses.|Me sorprendí soñando despierto mientras el abogado leía las cláusulas.
+beckon|llamar con un gesto del dedo|attract_,_to|The receptionist beckoned me over as if she had a secret to share.|La recepcionista me llamó con el dedo como si tuviera un secreto que contar.
+
+@C1|cocinafina|Verbos finos de cocina
+dice|cortar en cubitos|dice_,_to|Dice the vegetables finely so that they cook evenly.|Corta las verduras en cubitos para que se cocinen parejo.
+strain|colar|strain_,_to|Strain the stock twice if you want it completely clear.|Cuela el caldo dos veces si lo quieres totalmente claro.
+dip|mojar, sumergir un momento|dip_food_,_to|Dip the cookies briefly, or they will fall apart in the coffee.|Moja las galletas apenas un momento o se desharán en el café.
+scoop|sacar con cuchara o cucharón|scoop_,_to|She scooped the flour straight from the bag without measuring it.|Sacó la harina directo de la bolsa sin medirla.
+flip|voltear (en el aire)|flip_,_to|Resist the urge to flip the omelet until the edges come loose.|Aguanta las ganas de voltear la tortilla hasta que se suelten los bordes.
+crush|machacar, triturar|crush_,_to|Crush the seeds just before using them to release their aroma.|Machaca las semillas justo antes de usarlas para que suelten su aroma.
+carve|trinchar; tallar|carve_meat_,_to|It fell to my father-in-law to carve the bird in front of everyone.|A mi suegro le tocó trinchar el ave delante de todos.
+melt|derretir(se)|melt_,_to|The cheese should melt rather than brown.|El queso debe derretirse, no dorarse.
+refrigerate|refrigerar|refridgerate_,_to|Refrigerate the dough overnight; the wait is well worth it.|Refrigera la masa toda la noche; la espera vale mucho la pena.
+sift|tamizar, cernir|sieve_,_to|Sift the cocoa with the flour unless you enjoy lumps.|Cierne el cacao con la harina, a menos que te gusten los grumos.
+
+@C1|bosque|Plantas del bosque y del campo
+acorn|bellota|acorn|It is hard to believe such an enormous oak grew from a single acorn.|Cuesta creer que un roble tan enorme haya salido de una sola bellota.
+pine cone|piña de pino|pine_cone|A pine cone closes its scales when rain is on the way.|La piña del pino cierra sus escamas cuando se acerca la lluvia.
+ivy|hiedra|ivy_2|Ivy had crept over the walls until the windows all but disappeared.|La hiedra había trepado por los muros hasta casi hacer desaparecer las ventanas.
+clover|trébol|clover|She spent the whole afternoon searching for a four-leaf clover.|Pasó toda la tarde buscando un trébol de cuatro hojas.
+seedling|plántula, plantita recién nacida|seedling|Each seedling must be hardened off before it is moved outdoors.|Cada plantita debe aclimatarse antes de sacarla al aire libre.
+weeds|malas hierbas|weeds|Turn your back for a week and the weeds take over.|Te descuidas una semana y las malas hierbas lo invaden todo.
+bud|capullo, brote|bud|A late frost killed every bud on the plum tree.|Una helada tardía mató todos los brotes del ciruelo.
+vine|enredadera, vid|vine|They trained the vine along the fence to provide some shade.|Guiaron la enredadera por la cerca para tener algo de sombra.
+daffodil|narciso|daffodil|The first daffodil is, for many, the true end of winter.|Para muchos, el primer narciso es el verdadero fin del invierno.
+holly|acebo|holly|Holly may look festive, but its berries are poisonous.|El acebo se ve festivo, pero sus frutos son venenosos.
+
+@C1|fauna|Aves y otros animales
+heron|garza|heron|A heron stood motionless in the shallows, biding its time.|Una garza estaba inmóvil en el agua poco profunda, esperando su momento.
+pelican|pelícano|pelican|The pelican has worked out exactly when the fishermen come in.|El pelícano ya descubrió a qué hora exacta llegan los pescadores.
+ostrich|avestruz|ostrich|Contrary to popular belief, an ostrich does not bury its head in the sand.|En contra de lo que se cree, el avestruz no entierra la cabeza en la arena.
+peacock|pavo real|peacock|He strutted into the office like a peacock in his new suit.|Entró a la oficina como un pavo real con su traje nuevo.
+vulture|buitre|vulture|By feeding on dead animals, the vulture prevents the spread of disease.|Al alimentarse de animales muertos, el buitre evita que se propaguen enfermedades.
+hedgehog|erizo|hedgehog|When threatened, a hedgehog curls up into a tight ball.|Cuando se siente amenazado, el erizo se enrolla como una bola.
+badger|tejón|badger|The badger is so elusive that most locals have never seen one.|El tejón es tan esquivo que la mayoría de los lugareños nunca ha visto uno.
+skunk|zorrillo, mofeta|skunk|It took the dog weeks to live down its encounter with a skunk.|Al perro le tomó semanas superar su encuentro con un zorrillo.
+chameleon|camaleón|chameleon|Politically, he is a chameleon who adapts to whoever is listening.|En política es un camaleón que se adapta a quien lo escucha.
+ram|carnero|ram|The old ram lowered its head, and we took the hint.|El viejo carnero bajó la cabeza y captamos la indirecta.
+
+@C1|costura|Detalles de la ropa
+buckle|hebilla|buckle|The buckle had been polished so often that the pattern had worn away.|Habían pulido tanto la hebilla que el diseño se había borrado.
+zipper|cierre, cremallera (R. Unido: «zip»)|zip|The zipper jammed just as the taxi pulled up.|El cierre se trabó justo cuando llegó el taxi.
+button|botón|button|A missing button was all it took to undermine his confidence.|Bastó que le faltara un botón para minar su confianza.
+collar|cuello de la prenda|collar_1|He turned up his collar against the wind and walked on.|Se levantó el cuello del abrigo contra el viento y siguió caminando.
+pocket|bolsillo|pocket|I found a ticket from 2009 in the lining of the pocket.|Encontré un boleto de 2009 en el forro del bolsillo.
+brooch|broche, prendedor|brooch|The brooch, though worthless, had been in the family for generations.|El prendedor, aunque no valía nada, llevaba generaciones en la familia.
+patch|parche|patch_on_clothes|Rather than hide the hole, she covered it with a bright patch.|En vez de ocultar el hueco, lo cubrió con un parche llamativo.
+hood|capucha|hood_hoodie|With his hood up, he was barely recognizable.|Con la capucha puesta, apenas se le reconocía.
+ribbon|cinta|ribbon|The letters were tied together with a faded ribbon.|Las cartas estaban atadas con una cinta descolorida.
+safety pin|imperdible|safety_pin|The entire costume was held together by a single safety pin.|Todo el disfraz se sostenía con un solo imperdible.
+
+@C1|hogar|Objetos del hogar
+chandelier|araña de luces|chandelier|An enormous chandelier dominated the otherwise modest dining room.|Una enorme araña de luces dominaba el comedor, por lo demás modesto.
+blinds|persianas|blinds|He peered through the blinds to see who was making such a racket.|Miró por entre las persianas para ver quién hacía tanto escándalo.
+bunk beds|camarotes, literas|bunk_beds|The bunk beds freed up enough floor space for a small desk.|El camarote dejó espacio suficiente para un escritorio pequeño.
+headboard|cabecera de la cama|headboard|The headboard bangs against the wall every time one of us turns over.|La cabecera golpea la pared cada vez que uno de los dos se voltea.
+hanger|colgador, gancho de ropa|clothes_hanger|Put your jacket on a hanger, or it will lose its shape.|Cuelga tu saco en un colgador o perderá la forma.
+clothes peg|gancho para tender ropa (R. Unido; EE. UU.: «clothespin»)|clothes_peg|He sealed the open packet with a clothes peg.|Cerró el paquete abierto con un gancho de ropa.
+ironing board|tabla de planchar|ironing_board|For years the ironing board doubled as my standing desk.|Durante años la tabla de planchar me sirvió también de escritorio alto.
+rocking chair|mecedora|rocking_chair|The rocking chair creaks, but nobody has the heart to replace it.|La mecedora cruje, pero a nadie le da el corazón para cambiarla.
+mop|trapeador|mop|Armed with a mop and sheer stubbornness, she tackled the flooded hall.|Armada con un trapeador y pura terquedad, se enfrentó al pasillo inundado.
+crib|cuna (EE. UU.; en R. Unido «cot»)|cot|The crib has since been passed on to three different cousins.|Desde entonces la cuna ha pasado por tres primos distintos.
+
+@C2|oficios|Herramientas de oficio
+trowel|palita de jardín o de albañil|trowel|Give her a trowel and a patch of soil, and the rest of the world ceases to exist.|Dale una palita y un pedazo de tierra, y el resto del mundo deja de existir.
+hoe|azadón|hoe|He leaned on his hoe with the air of a man who had no intention of using it.|Se apoyaba en el azadón con el aire de quien no piensa usarlo.
+vise|tornillo de banco (R. Unido: «vice»)|vice|His handshake was less a greeting than a vise.|Su apretón de manos era menos un saludo que un tornillo de banco.
+lathe|torno|wood_lathe|Decades at the lathe had left him slightly deaf and immensely patient.|Décadas en el torno lo dejaron algo sordo e inmensamente paciente.
+set square|escuadra|square_setsquare|She distrusted any wall that had not been checked with a set square.|Desconfiaba de toda pared que no se hubiera revisado con escuadra.
+shears|tijeras de podar grandes|hedge_cutters|He went at the bush with the shears as though it had insulted him.|Arremetió contra el arbusto con las tijeras como si este lo hubiera insultado.
+varnish|barniz|varnish|Beneath the yellowed varnish lay colors nobody had seen for a century.|Bajo el barniz amarillento había colores que nadie había visto en un siglo.
+hand truck|carretilla de carga|delivery_trolley|Two flights of stairs and no hand truck: so much for free delivery.|Dos pisos de escaleras y sin carretilla de carga: vaya con la entrega gratis.
+dust mask|mascarilla contra el polvo|mask_dustmask|A flimsy dust mask was the company's sole concession to safety.|Una endeble mascarilla era la única concesión de la empresa a la seguridad.
+extension cord|extensión eléctrica (R. Unido: «extension lead»)|extension_lead|The entire festival, it transpired, hung on one aging extension cord.|Resultó que todo el festival dependía de una vieja extensión eléctrica.
+
+@C2|menaje|Menaje de cocina con nombre fino
+pestle and mortar|mortero con su mano|pestle_and_mortar|Purists insist on a pestle and mortar; the rest of us own a blender.|Los puristas exigen mortero; los demás tenemos licuadora.
+gravy boat|salsera|gravy_boat|The gravy boat made its annual appearance and was promptly chipped.|La salsera hizo su aparición anual y al instante se desportilló.
+pepper mill|molinillo de pimienta|pepper_mill|The waiter brandished a pepper mill roughly the size of a baseball bat.|El mesero blandía un molinillo de pimienta casi del tamaño de un bate de béisbol.
+garlic press|prensa de ajos|garlic_crusher|Mention a garlic press to a certain kind of cook and watch them wince.|Menciónale una prensa de ajos a cierto tipo de cocinero y verás su mueca.
+egg cup|huevera, copita para huevo|egg_cup|He decapitated the boiled egg in its egg cup with surgical calm.|Decapitó el huevo duro en su huevera con calma de cirujano.
+saucer|platito de la taza|saucer|She set down the cup without so much as a rattle of the saucer.|Dejó la taza sin que el platito hiciera el menor ruido.
+sieve|colador, tamiz|sieve|I have a memory like a sieve, so do put it in writing.|Tengo una memoria de colador, así que mejor ponlo por escrito.
+potato masher|prensa para hacer puré|masher|The drawer refused to open, blocked as ever by the potato masher.|El cajón se negaba a abrirse, trabado como siempre por la prensa de puré.
+tin foil|papel aluminio|tin_foil|He covered the leftovers in tin foil with the solemnity of a man wrapping treasure.|Cubrió las sobras con papel aluminio con la solemnidad de quien envuelve un tesoro.
+place mat|individual (mantelito)|place_mat|The stain on the place mat was, she conceded, older than the marriage.|La mancha del individual, admitió ella, era más antigua que el matrimonio.
+
+@C2|huerto|Del huerto menos conocido
+artichoke|alcachofa|artichoke|Like an artichoke, the novel rewards those willing to peel it layer by layer.|Como una alcachofa, la novela premia a quien la deshoja capa por capa.
+asparagus|espárragos|asparagus|The asparagus season is so brief that locals treat it as a holiday.|La temporada de espárragos es tan corta que los lugareños la tratan como fiesta.
+leek|poro, puerro|leek|Few vegetables are as quietly indispensable as the humble leek.|Pocas verduras son tan discretamente indispensables como el humilde poro.
+parsnip|chirivía|parsnip|The parsnip only comes into its own after the first hard frost.|La chirivía solo luce de verdad después de la primera helada fuerte.
+fennel|hinojo|fennel|Shaved raw, fennel lends an otherwise dull salad a hint of aniseed.|Crudo y en láminas, el hinojo le da un toque de anís a una ensalada por lo demás aburrida.
+rhubarb|ruibarbo|rhubarb|Rhubarb is unforgivingly sour until sugar talks it round.|El ruibarbo es ácido sin piedad hasta que el azúcar lo convence.
+radish|rabanito|radish|A lone radish, carved into a rose, sat on the plate like an apology.|Un rabanito solitario, tallado como rosa, estaba en el plato como una disculpa.
+fig|higo|fig|He split the fig open with his thumbs, oblivious to the conversation.|Abrió el higo con los pulgares, ajeno a la conversación.
+gooseberry|grosella espinosa|gooseberry|The gooseberry has fallen out of fashion, much to my grandmother's disgust.|La grosella espinosa ha pasado de moda, para gran indignación de mi abuela.
+butternut squash|calabaza de cuello largo|butternut_squash|Peeling a butternut squash is an exercise in humility.|Pelar una calabaza de estas es un ejercicio de humildad.
+
+@C2|verbosfinos|Verbos muy precisos
+squirt|lanzar un chorro|squirt_,_to|He managed to squirt ketchup on the one tie that mattered.|Logró echarse un chorro de kétchup en la única corbata que importaba.
+smear|embarrar, untar manchando|smear_,_to|Don't rub at the ink; you'll only smear it further.|No frotes la tinta; solo la vas a embarrar más.
+trim|recortar|trim_,_to|The editor offered to trim the speech and returned half of it.|El editor se ofreció a recortar el discurso y devolvió la mitad.
+pluck|arrancar de un tirón (pelos, plumas)|pluck_,_to|She would pluck out a gray hair as though it were a personal affront.|Se arrancaba una cana como si fuera una afrenta personal.
+skid|patinar, derrapar|skid_,_to|The van began to skid, and for a moment time seemed to lose its grip as well.|La furgoneta empezó a derrapar y, por un instante, también el tiempo pareció perder agarre.
+drip|gotear|drip_,_to|All night the faucet continued to drip, with what I can only call malice.|Toda la noche el grifo siguió goteando, con lo que solo puedo llamar maldad.
+hatch|salir del huevo; tramar|hatch_,_to|The chicks had barely begun to hatch when the power failed.|Los pollitos apenas empezaban a salir del huevo cuando se fue la luz.
+plough|arar (EE. UU.: «plow»)|plough_,_to|They continued to plough the same exhausted field out of sheer habit.|Seguían arando el mismo campo agotado por pura costumbre.
+wrestle|luchar cuerpo a cuerpo|wrestle_,_to|He had to wrestle with his conscience, and his conscience was out of shape.|Tuvo que luchar con su conciencia, y su conciencia estaba fuera de forma.
+prop up|sostener, apuntalar|prop_up_,_to|No amount of optimism could prop up a plan that flimsy.|Ningún optimismo podía sostener un plan tan endeble.
+
+@C2|rasgos|Rasgos de una persona
+shin|espinilla, canilla|shin|I located the coffee table, as one does, with my shin.|Encontré la mesa de centro como suele hacerse: con la espinilla.
+nostril|fosa nasal|nostril|A faint flare of one nostril was the only sign of her displeasure.|Una leve dilatación de una fosa nasal fue la única señal de su disgusto.
+windpipe|tráquea|windpipe|A crumb went down his windpipe and brought the toast to an undignified halt.|Una miga se le fue por la tráquea e interrumpió el brindis sin la menor dignidad.
+freckles|pecas|freckles|Her freckles, long the bane of her youth, had become her trademark.|Sus pecas, durante años la cruz de su juventud, se habían vuelto su sello.
+scar|cicatriz|scar|He never explained the scar, and the explanations multiplied accordingly.|Nunca explicó la cicatriz, y por eso mismo las explicaciones se multiplicaron.
+stubble|barba de pocos días|stubble|Three days of stubble lent him a ruggedness he had done nothing to earn.|Tres días sin afeitarse le daban un aire rudo que no se había ganado.
+pigtails|dos colitas, coletas|hair_bunches|In the photograph she glowers at us from between two lopsided pigtails.|En la foto nos mira con mala cara entre dos colitas chuecas.
+braids|trenzas (EE. UU.; en R. Unido «plaits»)|hair_plaits|Her braids had been pulled so tight that she looked permanently astonished.|Le habían apretado tanto las trenzas que parecía siempre asombrada.
+eyelashes|pestañas|eyelash|She fluttered her eyelashes with such irony that nobody was fooled.|Batió las pestañas con tal ironía que no engañó a nadie.
+wig|peluca|wig_1|The wind made off with his wig, and with it went the gravity of the occasion.|El viento se llevó su peluca y, con ella, la solemnidad del momento.
+
+@C2|faunapequena|Fauna menuda y poco conocida
+moth|polilla|moth|He is drawn to controversy like a moth to a flame.|La polémica lo atrae como la llama a la polilla.
+earwig|tijereta|earwig|The earwig owes its dreadful reputation to a myth about human ears.|La tijereta le debe su pésima fama a un mito sobre los oídos humanos.
+centipede|ciempiés|centipede|No centipede has exactly a hundred legs, whatever its name may suggest.|Ningún ciempiés tiene exactamente cien patas, sugiera lo que sugiera su nombre.
+dragonfly|libélula|dragonfly|A dragonfly hung over the water, as if weighing up its options.|Una libélula flotaba sobre el agua, como si sopesara sus opciones.
+slug|babosa|slug|By morning a single slug had laid waste to the seedbed.|Por la mañana, una sola babosa había arrasado el almácigo.
+shrew|musaraña|shrew|A shrew must eat almost incessantly merely to stay alive.|La musaraña debe comer casi sin parar tan solo para seguir viva.
+stoat|armiño|stoat|The stoat is reputed to mesmerize its prey by dancing.|Se dice que el armiño hipnotiza a su presa bailando.
+quail|codorniz|quail|A startled quail shot out of the undergrowth, closely followed by its dignity.|Una codorniz asustada salió disparada de la maleza, seguida de cerca por su dignidad.
+toad|sapo|toad|The toad surveyed us with the weary contempt of an old landlord.|El sapo nos examinó con el desprecio cansado de un viejo casero.
+anteater|oso hormiguero|ant_eater|Nature, in designing the anteater, seems to have had a deadline to meet.|La naturaleza, al diseñar al oso hormiguero, parece haber tenido un plazo que cumplir.

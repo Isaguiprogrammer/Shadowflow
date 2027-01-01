@@ -174,3 +174,476 @@ e Parents should be banned from children's sport | Siguen yendo; solo se les pid
 c Learning the rules is the hardest part of refereeing | Ella descubrió que no lo era.
 r A knee injury ended Aisha's interest in football | Dejó de jugar, pero volvió como árbitra.
 > What has changed, in her opinion, is that people now notice the noise.
+
+## seed-vault | A Freezer for the World's Farms | Science
+On a cold island about halfway between Norway and the North Pole, a narrow concrete door sticks out of the side of a mountain. There are no farms here, and hardly any plants taller than your shoe. Yet behind that door, more than a hundred metres inside the rock, lies the largest collection of its kind in the world: over a million packets of seeds.
+
+The Svalbard Global Seed Vault was opened in 2008, and its job is rather like that of the copy you keep of your photos in case your phone falls into the sea. Around the world there are many smaller seed banks, where scientists keep different kinds of wheat, rice, beans and other crops. These banks can be damaged by floods, fires, wars or simply a lack of money. If one of them loses its seeds, it can ask for the copies that it sent to the island.
+
+The place was chosen carefully. The entrance is well above the sea, the area is quiet, and the ground is frozen all year round. Machines keep the rooms at minus eighteen degrees, but if the electricity failed, the rock itself would keep the seeds cold for a long time. At that temperature, many of them can stay alive for decades, and some for much longer.
+
+People often imagine that the vault is a secret store for the end of the world, but the truth is less dramatic and more useful. In 2015 a research centre that had kept its collection in Syria could no longer use it because of the war. It asked for its seeds back, planted them in other countries and later returned fresh ones to the mountain. It was the first time that anyone had taken something out, and the system worked exactly as it was supposed to.
+
+Nobody can simply walk in and help themselves. The boxes belong to the banks that sent them, and only the owner can open them. Not even the people who look after the building are allowed to see what is inside.
+
+Why do we need so many kinds of wheat or beans, when supermarkets sell only a few? The answer is that we don't know what the future will bring. A plant that gives a small harvest today may be the only one that survives a new disease or a much drier summer. Once a variety has disappeared completely, no scientist can bring it back.
+
+So the packets wait in the dark, in a place that most of us will never visit. With a bit of luck, the majority of them will never be needed by anybody. That, after all, is what we hope about every copy we make.
+? What is the purpose of the vault? | It keeps copies of seeds from other banks, in case the originals are lost. | copy/copies/backup/store/stores/keep/keeps/protect/protects/save/saves/copia/copias/guarda/guardar/proteger/protege/respaldo ; seed/seeds/plants/crops/semilla/semillas/plantas/cultivos ; lost/lose/loses/damaged/destroyed/war/fire/future/disaster/disappear/perder/pierden/pierde/dañan/guerra/futuro/desastre/desaparecen
+? Did the system work in 2015? Give evidence. | Yes, because a centre recovered its seeds after losing access to its collection in a war, and later returned new ones. | yes/worked/success/successful/sí/funcionó/éxito ; war/syria/recovered/planted/returned/back/guerra/siria/recuperó/plantó/sembró/devolvió
+Q inference 1 | Why is the position of the vault surprising?
++ Almost nothing grows around it | Guarda semillas donde casi no hay plantas.
+c It is surrounded by busy farms | Dice que no hay ninguna granja.
+o It is very close to a large city | No se menciona una ciudad.
+r It was built on top of a mountain | Está dentro de la montaña.
+> There are no farms here, and hardly any plants taller than your shoe.
+Q inference 2 | Why does the writer mention copies of photos?
++ To explain the idea with something familiar | Es una comparación con una copia de seguridad.
+c To show that the vault is not important | Al contrario: muestra para qué sirve.
+r To warn readers to protect their phones | El teléfono es solo un ejemplo.
+o To say that the seeds are photographed | No se dice.
+> its job is rather like that of the copy you keep of your photos
+Q detail 3 | What would happen if the electricity stopped?
++ The seeds would still be safe for some time | La roca congelada los mantendría fríos.
+o The doors would close automatically | No se menciona.
+c The rooms would become warm at once | La montaña conserva el frío.
+r The seeds would be sent to other banks | Eso ocurre si un banco pierde los suyos.
+> the rock itself would keep the seeds cold for a long time
+Q inference 4 | What do many people believe about the vault?
+r That it was closed during a war | La guerra afectó al centro en Siria.
+c That it is used quite regularly | La gente cree algo más dramático.
++ That it was built for a global disaster | Lo imaginan como un almacén para el fin del mundo.
+o That it has never really existed | No se dice.
+> a secret store for the end of the world
+Q detail 5 | Who is allowed to open a box?
+o The government of the nearest country | No se menciona.
+c The staff who look after the building | Ni siquiera ellos pueden ver lo que hay.
+e Any scientist who needs seeds | Solo el dueño puede.
++ The bank that it came from | Las cajas siguen siendo de quien las envió.
+> only the owner can open them
+Q inference 6 | Why keep a plant that gives a small harvest?
+r It can be brought back if it disappears | Si desaparece, nadie puede recuperarla.
+c It is already the favourite of supermarkets | Ellos venden pocos tipos.
+o It is cheaper to store than other plants | No se habla de precios.
++ It may have a quality that we will need one day | Quizás resista una enfermedad o la sequía.
+> may be the only one that survives a new disease or a much drier summer
+Q reference 7 | "That, after all, is what we hope about every copy we make." What does "That" refer to?
+r Being able to visit it | Dice que casi nadie lo visitará.
++ Not having to use it | Ojalá nunca haga falta la copia.
+r Keeping it in the dark | La oscuridad es solo el lugar.
+r Having a lot of luck | La suerte ayuda, pero no es lo que esperamos de la copia.
+> the majority of them will never be needed by anybody
+Q synthesis 0 | Which sentence best summarises the text?
+c The vault is a secret place that has never been useful | Ya se usó en 2015.
++ The seeds on the island are a practical insurance for our food | Es una copia útil, no un misterio.
+r The vault was built because of the war in Syria | Se abrió antes, en 2008.
+e The vault will solve every problem that farmers have | Solo protege variedades de semillas.
+> the system worked exactly as it was supposed to
+
+## footstep-artist | The Woman Who Walks for Other People | Cinema
+When an actor crosses a room in a film, the steps you hear are often not his. They may belong to Renata Voss, who has spent nineteen years making sounds for the cinema in a cellar full of shoes, doors and old vegetables. We asked her about her unusual profession.
+
+Why don't films simply use the real sounds?
+
+Because the microphones are there to record the actors' voices. Everything else, such as steps, clothes, cups and keys, is either too quiet or hidden by traffic, so afterwards somebody has to add it again, and that somebody is me. I watch the scene on a screen and do the movements at exactly the same time.
+
+How do you walk like somebody else?
+
+You look at the shoulders, not at the feet. A person who is sad puts the whole foot down, as if the floor were further away than it is. A person who is lying walks a little too regularly. I have about three hundred pairs of shoes, and I can be a soldier in the morning and a nervous bride after lunch.
+
+Is it true that you use food?
+
+All the time, and my kitchen suffers for it. If you bend a stick of celery next to the microphone, it sounds exactly like a breaking bone. Walking on snow is a bag of flour that I press with my hands, because real snow melts and makes the wrong noise. My neighbours see me come home with twelve cabbages and think that I have a very healthy family.
+
+What is the hardest sound?
+
+A kiss, without any doubt. If it is too loud, the audience laughs, and if you can't hear it, the scene feels cold. I do it on the back of my own hand, in the dark, with two engineers watching me, but you stop being shy after the first year.
+
+Do you ever get bored of sounds?
+
+On the contrary, I can't switch them off. I was at a very elegant dinner last month, and the man beside me was telling me about his divorce. All I could think was that his chair was perfect for a pirate ship. I asked the restaurant if I could buy it. He hasn't called me since.
+
+Don't you mind that nobody knows your work?
+
+If people notice me, I have failed. Once, a student told me that she loved a certain film because it had no special effects at all. I had recorded four hundred sounds for it, so I went home and opened a bottle of wine, because it was the best review I had ever had.
+
+And could a computer do your job?
+
+It already does some of it, and it can give you a perfect step. But people don't walk perfectly, especially when they have just received bad news. For the moment, somebody still has to put on the shoes and feel a bit sad.
+? What does Renata do, and why is it necessary? | She makes the sounds of steps and objects for films, because the microphones only record the voices well. | sound/sounds/noise/noises/steps/sonido/sonidos/ruidos/pasos ; film/films/cinema/movie/movies/scene/película/películas/cine/escena ; microphone/microphones/voice/voices/quiet/real/record/micrófono/micrófonos/voces/bajo/reales/grabar
+? Why was the student's comment "the best review"? | The student didn't notice any effects, and that means that Renata's sounds seemed real. | notice/noticed/nobody/invisible/didn't/not/natural/notó/nota/nadie/no ; real/natural/effects/effect/work/sounds/believe/reales/naturales/efectos/trabajo/sonidos/creyó
+Q inference 3 | Why are the real steps in a film usually replaced?
+r The actors refuse to wear the right shoes | Los zapatos son de Renata.
+o The actors make too much noise when they walk | No dice eso: son sonidos demasiado bajos.
++ The recording concentrates on what people say | Los micrófonos están ahí para las voces.
+c The real steps are louder than the voices | Son demasiado bajos o los tapa el tráfico.
+> the microphones are there to record the actors' voices
+Q detail 5 | What does Renata watch in order to copy a person's walk?
+o The expression on the face | No lo menciona.
+c The position of the feet | Dice justamente que no.
+r The type of shoes | Tiene muchos, pero no mira eso.
++ The upper part of the body | Mira los hombros («shoulders»).
+> You look at the shoulders, not at the feet.
+Q inference 7 | Why doesn't she use real snow?
++ It doesn't sound like snow when it is recorded | Se derrite y suena mal.
+r It damages her shoes and the microphone | No se dice.
+c It makes the same noise as flour | La harina suena mejor que la nieve real.
+o It is too expensive to bring to the studio | No se habla del precio.
+> real snow melts and makes the wrong noise
+Q inference 11 | What does the story about the dinner show?
+o She wants to work in a restaurant | No se dice.
++ She thinks about her work all the time | Pensaba en el sonido de la silla.
+r She used to sail on old ships | El barco pirata es para una película.
+c She is a very good listener | No escuchaba al señor.
+> his chair was perfect for a pirate ship
+Q tone 11 | "He hasn't called me since." How does Renata say this?
+r With sadness about her divorce | El divorcio es de él.
+o With surprise about the price | No se habla de dinero.
++ With humour about her own behaviour | Se ríe de haber ofendido al señor.
+c With great anger towards the man | No lo culpa.
+> I asked the restaurant if I could buy it.
+Q inference 15 | What is Renata's opinion of computers?
++ They are useful, but they miss human imperfection | Dan un paso perfecto, y la gente no camina así.
+c They do the whole job better than she does | Todavía hace falta una persona.
+e They will never be able to make any sounds | Dice que ya hacen una parte.
+o They are too expensive for small studios | No se menciona.
+> people don't walk perfectly
+Q synthesis 0 | Which idea connects the whole interview?
+r Cinema was better before special effects existed | Lo dijo una estudiante, y se equivocaba.
++ Good work can be the work that nobody notices | Si la notan, ha fallado.
+e All the sounds in films are made with vegetables | Es solo un recurso entre varios.
+c Artists are only happy when they become famous | Ella celebra que no la noten.
+> If people notice me, I have failed.
+
+## good-morning-blog | Thirty Days of Good Morning | Blog
+I have lived in the same building for six years, and until last month I knew the name of only one neighbour. He was a parrot, so I decided to try an experiment: for thirty days I would say good morning to every person I met between my front door and my office. These are my notes.
+
+Days 1 to 5. It is much harder than I had expected. In a village people say hello without thinking, but in a city of two million, a stranger who smiles at you usually wants money or a signature. A man with a briefcase checked whether his wallet was still in his pocket. A teenager took off her headphones, looked at me with real worry and asked whether I was all right.
+
+Days 6 to 12. I have learned some technique. If you say it too early, people have time to be afraid, and if you say it too late, they have already passed. Three metres is about right. About half of them answer now. The woman who sweeps the steps of the bank doesn't only answer but corrects me: according to her, it is not a good morning until the sun has reached the second window.
+
+Day 13. Nobody answered, because it was raining, and everyone was looking at their shoes. I arrived at work feeling that the whole city was angry with me, which is ridiculous, because two weeks earlier I had been one of those people.
+
+Days 14 to 22. Something has changed, and I don't think it's only me. The man with the briefcase said it first, in a very low voice, as if he were telling me a secret, but he said it. At the bus stop I found out that the lady in the green coat is a retired pilot, and that the two brothers from the bakery haven't spoken to each other since 2016. They both say good morning to me, though, one from each side of the shop.
+
+Day 27. I was ill and stayed at home. At eleven o'clock somebody knocked at the door. It was the boy from the third floor, whom I had greeted in the lift perhaps ten times. His mother had sent him, because she hadn't heard me that morning and wanted to know if everything was fine. He had brought soup. I have to admit that I needed a minute before I could say thank you.
+
+Day 30. The experiment is over, and I have counted: 1,140 good mornings, 702 answers, eleven names, one soup. I haven't made eleven friends, and I don't want to exaggerate. Most of these people will never come to my house. But the walk to work, which used to be twenty minutes of nothing, is now a street with people in it.
+
+This morning I told myself that I could stop. Then I saw the woman on the steps of the bank. The sun hadn't reached the second window yet, so we waited.
+? How did the experiment change the writer's life? | The writer now knows some of the neighbours, and the walk to work is no longer empty. | know/knows/met/names/neighbour/neighbours/neighbor/neighbors/people/conoce/conoció/nombres/vecinos/gente/personas ; walk/street/work/city/less/lonely/alone/empty/answer/friendly/camino/calle/trabajo/ciudad/solo/sola/vacío/responden/saludan
+? Why was the soup important? Give evidence. | It showed that somebody noticed the writer's absence, because the boy's mother hadn't heard the usual greeting. | notice/noticed/care/cared/cares/worried/absence/attention/notó/preocupó/preocupada/importaba/ausencia/cuidó ; mother/boy/neighbour/neighbours/heard/ill/sick/third/madre/mamá/niño/vecina/vecino/oyó/escuchó/enfermo/enferma
+Q inference 1 | What does the joke about the parrot tell us?
+o The neighbours weren't allowed to have animals | No se dice.
++ The writer didn't know the people in the building | El único nombre que sabía era el de un loro.
+r The writer used to live with a noisy pet | El loro era de otro: era el «vecino».
+c The writer had a lot of friends next door | Justo lo contrario.
+> until last month I knew the name of only one neighbour
+Q inference 2 | Why did the man check his wallet?
+c He had just found it in the street | La tenía en el bolsillo.
+r He wanted to give the writer some money | Revisó si todavía la tenía.
+o He needed to pay for his bus | No se menciona.
++ He thought that the writer could be a thief | En la ciudad se desconfía de un extraño amable.
+> a stranger who smiles at you usually wants money or a signature
+Q detail 3 | What is the secret of a good greeting, according to the writer?
+r Standing on the steps of a building | Ahí trabaja la señora que barre.
++ Choosing the right distance | Unos tres metros: ni antes ni después.
+c Speaking as early as possible | Si es muy pronto, la gente se asusta.
+o Using the person's name | No habla de eso aquí.
+> Three metres is about right.
+Q inference 4 | Why does the writer call the feeling on day 13 "ridiculous"?
++ The writer had behaved in the same way until recently | Hacía poco tampoco saludaba a nadie.
+o The weather was better than the forecast | No se dice.
+r The experiment had already finished | Era el día 13 de 30.
+c The people in the street really were angry | Solo miraban al suelo por la lluvia.
+> two weeks earlier I had been one of those people
+Q inference 5 | What is strange about the brothers at the bakery?
+c They never say a word to anyone | Saludan al autor.
++ They greet a customer but not each other | No se hablan desde 2016.
+o They refuse to sell bread to the writer | No se dice.
+r They work in two different shops | Están en la misma tienda.
+> They both say good morning to me, though, one from each side of the shop.
+Q reference 6 | "She hadn't heard me that morning." In the text, "she" is...
+r the teenager with the headphones | Aparece en los primeros días.
+r the woman who sweeps the steps | Trabaja frente al banco.
++ the mother from the third floor | La mamá envió a su hijo con sopa.
+r the retired pilot | Ella espera en la parada del bus.
+> His mother had sent him, because she hadn't heard me that morning
+Q inference 8 | What does the ending suggest?
+o The writer has found a new job | No se dice.
+r The writer is going to be late because of the rain | Esperan el sol, no que deje de llover.
+c The writer is glad that it is over | Se detuvo con la señora, no siguió de largo.
++ The writer is going to continue | Podía parar, pero se queda a esperar el sol.
+> The sun hadn't reached the second window yet, so we waited.
+Q synthesis 0 | Which sentence best sums up the blog?
+r It is healthier to walk to work than to take the bus | No compara esas cosas.
++ A small habit made a big city feel more human | El camino ahora tiene personas.
+c People in cities never answer when you greet them | Respondieron 702 veces.
+e Saying hello turns all strangers into close friends | Dice que no quiere exagerar.
+> is now a street with people in it
+
+## juggling-teacher | The Juggler Who Taught Mathematics | Education
+Nobody who saw Anselmo Ruiz at the age of twelve would have said that he was going to teach mathematics. He had failed the subject twice. His teachers wrote that he was polite but absent, and they were right, because in his head he was usually at the circus where his parents worked.
+
+Anselmo was born in 1949 in a caravan, somewhere between two towns. His mother rode horses and his father was a clown who suffered from terrible headaches. The family never stayed anywhere for more than three weeks, so by the age of fifteen Anselmo had attended thirty-one schools. What he did learn was how to juggle. He started with three oranges, moved on to five bottles, and could eventually keep seven balls in the air while he argued with his sister.
+
+The change came because of an accident. At twenty-two he broke his wrist, and for two months he couldn't perform. To pass the time he tried to write down his tricks on paper, using a number for the height of each throw. After a few days he noticed something strange. When the numbers followed certain rules, the trick was possible, and when they didn't, two balls crashed. He could even invent tricks that nobody had ever tried, just by adding and dividing. "I had been doing mathematics for ten years," he wrote later, "and no one had told me."
+
+He went back to school among students who were ten years younger, and at thirty-one he became a teacher in the port of San Telmo. His first class was not a success. He spoke too fast, the pupils yelled, and somebody threw an orange at him. Anselmo caught it. Then he asked for two more.
+
+From that day on, every new subject began with something in the air. He explained averages with plates and angles with a rope. He was never an easy teacher, and some parents complained that the lessons looked like a party. They stopped complaining when they saw the exam results. However, he always insisted that the tricks were not the secret. "A trick wakes them up," he used to say, "but then you need to have something to tell them."
+
+He refused two offers to appear on television, since he believed that mathematics on a screen was like soup in a photograph. He did accept one invitation: each summer he taught in the circus of his childhood, where the children still changed school every three weeks. He wrote a small book for them that could be started on any page.
+
+Anselmo retired in 2014 and died six years later. At his funeral, a former pupil, who is now an engineer, stood up to speak, but she was too sad to begin. So she took three oranges out of her bag instead. By the end, more than forty people were juggling in the street, most of them rather badly. He would have corrected every one of them.
+? How did Anselmo discover that he liked mathematics? | He broke his wrist and wrote his juggling tricks with numbers, and he saw that they followed rules. | juggle/juggling/trick/tricks/balls/malabares/malabarismo/trucos/pelotas ; number/numbers/rules/write/wrote/paper/números/reglas/escribió/papel ; wrist/accident/broke/time/perform/muñeca/accidente/rompió/tiempo
+? Did Anselmo think that tricks were enough to teach well? Give evidence. | No, he said that a trick wakes pupils up, but the teacher needs something to tell them. | no/not/weren't/aren't/insuficiente/insuficientes ; wake/wakes/something to tell/content/secret/explain/knowledge/despierta/despiertan/contenido/secreto/explicar/decir/enseñar/contar
+Q inference 1 | What did "polite but absent" mean in his case?
+r He often stayed at home to help his parents | «Absent» aquí es distraído, no que faltara.
+o He was too ill to follow the lessons | No se dice.
++ He was in class, but he was thinking of something else | Su cabeza estaba en el circo.
+c He was rude to the teachers who failed him | Dicen que era educado.
+> in his head he was usually at the circus where his parents worked
+Q detail 2 | Why did he go to so many schools?
+r He was sent away because of his marks | Reprobó, pero no lo expulsaron.
+o His parents didn't trust the teachers | No se dice.
+c He wanted to study in the best ones | No los elegía él.
++ His family was always travelling | No pasaban más de tres semanas en un sitio.
+> The family never stayed anywhere for more than three weeks
+Q inference 3 | What did he realise while his wrist was broken?
+o He would never work in a circus again | No lo dice, y luego volvió cada verano.
+c Juggling had nothing to do with numbers | Descubrió lo contrario.
+r He could juggle with only one hand | Los anotaba porque no podía actuar.
++ His old hobby was full of mathematics | Las reglas de los números explicaban los trucos.
+> "I had been doing mathematics for ten years," he wrote later
+Q inference 4 | What did Anselmo do after he caught the orange?
++ He won the class's attention by juggling | Pidió dos más: con tres se hace malabares.
+r He punished the pupil who had thrown it | No hubo castigo.
+o He shared the fruit with the class | No se dice.
+c He left the room because he was offended | Se quedó y pidió dos más.
+> Then he asked for two more.
+Q vocabulary 6 | "Mathematics on a screen was like soup in a photograph." He meant that it...
+r was useful for teaching people to cook | Es solo una comparación.
++ looked good but didn't feed anybody | La sopa en foto no alimenta.
+c was the best way to reach many people | Por eso rechazó la televisión.
+o was too expensive to produce | No se habla de dinero.
+> He refused two offers to appear on television
+Q inference 6 | Why could his book be started on any page?
+c The pupils were expected to read it only once | No se menciona.
++ The circus children kept changing school | Cada tres semanas estaban en otro colegio.
+o The pages had been printed in the wrong order | No se dice.
+r The television company had asked for it | Rechazó la televisión.
+> where the children still changed school every three weeks
+Q tone 7 | How does the text end?
+r With doubts about his methods | Sus alumnos lo homenajean.
+c With anger about his difficult life | El tono es cariñoso.
++ With affection and a little humour | Lo recuerdan haciendo malabares, y él los corregiría.
+o With advice for young engineers | No hay consejos.
+> He would have corrected every one of them.
+Q synthesis 0 | What is the main idea of the biography?
++ What he loved outside school became his way of teaching | El circo lo llevó a las matemáticas.
+e Every bad student becomes a great teacher in the end | Es la historia de una sola persona.
+r An accident prevented him from doing what he wanted | El accidente le abrió un camino.
+c Serious lessons always give better results than games | Sus exámenes salieron bien.
+> From that day on, every new subject began with something in the air.
+
+## giant-flower | A Town Waits for a Flower | News
+For most of the year, the glasshouse in Ashcombe's public garden is visited by pensioners who want to get out of the rain. This week the queue goes around the car park twice. People have brought chairs, sandwiches and, in some cases, something to put over their noses.
+
+They have come to see a plant that gardeners call Gerald. It is a titan arum, which grows in the wild only on the Indonesian island of Sumatra and produces one of the largest flowering structures in the world. In nature it can reach three metres. Gerald measured two metres and ten centimetres yesterday evening, and it had grown eight centimetres since breakfast.
+
+The problem is that nobody knows when it will open. The plant can spend many years storing energy under the ground before it flowers, and when it finally does, the show lasts for only a day or two. It also smells like meat that has been left in the sun. In the forest, this attracts the flies and beetles that carry its pollen from one plant to another. In Ashcombe, it has attracted four television cameras and a man who sells lemonade.
+
+"I've looked after Gerald for eleven years, and for much of that time he was a pot of earth," says the head gardener, Winifred Cole, who has been sleeping in the glasshouse since Sunday. "People used to ask me why I was watering nothing. I have missed two weddings and a dentist's appointment for this plant, so he had better be worth it."
+
+The council, which had planned to close the glasshouse next spring to save money, seems to have been surprised by the crowds. More than nine thousand visitors have come in six days, which is more than in the whole of last year. A spokesman said that the decision was now "being looked at again". He was holding a balloon in the shape of a flower at the time.
+
+Not everybody is delighted. Residents of Garden Road have complained about the parking, and the owner of a nearby restaurant is afraid of what the wind may bring to his tables. He has asked whether the windows of the glasshouse could stay shut on Saturday, when he is expecting a large wedding party.
+
+Those who can't come are able to follow Gerald on the internet, where a camera shows the plant day and night. So far, almost nothing has happened, and two hundred thousand people have watched it. One viewer in Canada wrote that it was the most relaxing programme she had seen in years.
+
+Yesterday evening, just before the doors closed, a little girl on her father's shoulders asked what everyone was waiting for. "For something to smell terrible," he told her. She thought about it for a moment and said that they could have stayed at home with her brother.
+
+The glasshouse will remain open until midnight for the rest of the week.
+? Why has the town become so busy? | Many people want to see a rare giant flower that opens for only a day or two. | flower/plant/gerald/titan arum/flor/planta ; rare/large/largest/giant/big/day or two/short/open/opens/smell/smells/rara/grande/gigante/enorme/uno o dos días/poco/abre/abrirse/olor/huele
+? What effect may the plant have on the future of the glasshouse? Give evidence. | It may save it, because the council wanted to close it but is now thinking again after nine thousand visits. | save/saved/stay/open/remain/not close/salvar/salvarlo/abierto/seguir/no cerrar ; council/visitors/visits/nine thousand/crowds/again/decision/ayuntamiento/municipio/municipalidad/visitantes/visitas/nueve mil/decisión
+Q inference 1 | What is the glasshouse normally like?
++ Quiet, with visitors who want to stay dry | Van jubilados para escapar de la lluvia.
+o Expensive, so only older people can go | No se habla de entradas.
+r Closed, because the council has no money | Pensaban cerrarlo la próxima primavera.
+c Crowded, with long queues of tourists | Eso solo pasa esta semana.
+> is visited by pensioners who want to get out of the rain
+Q detail 3 | Why does the plant smell so bad?
+o To protect itself from hungry animals | No se menciona.
++ To bring insects that help it to reproduce | Atrae moscas y escarabajos que llevan el polen.
+c Because it is ill after so many years in a pot | Es su olor natural.
+r Because it has been left in the sun too long | Huele «como» carne al sol.
+> this attracts the flies and beetles that carry its pollen
+Q inference 4 | "Why I was watering nothing." Why did people think that?
+r The glasshouse had been empty since Sunday | Desde el domingo ella duerme allí.
+o Winifred had forgotten to put a plant there | No se dice.
++ There was nothing to see above the ground | Mucho tiempo fue solo una maceta con tierra.
+c The plant had died several years before | Estaba guardando energía bajo tierra.
+> for much of that time he was a pot of earth
+Q inference 5 | What does the detail of the balloon suggest about the council?
+r It is angry about the people who came | Está sorprendida, no enojada.
+o It is planning to sell balloons to children | No se dice.
++ It is starting to enjoy the plant's success | El vocero ya lleva un globo de flor.
+c It is still determined to close the building | La decisión se está revisando.
+> A spokesman said that the decision was now "being looked at again".
+Q inference 6 | What is the restaurant owner worried about?
+o The plant could be stolen on Saturday | No se dice.
+c The wedding guests could visit his rivals | No se menciona.
++ The smell could spoil his customers' meal | Teme lo que pueda traer el viento.
+r The wind could break the windows | Quiere las ventanas cerradas por el olor.
+> afraid of what the wind may bring to his tables
+Q tone 8 | What is the effect of the girl's answer?
+c It proves that the flower has already opened | Todavía están esperando.
+e It criticises everyone who came to the garden | Es solo una broma sobre su hermano.
+r It shows that she is frightened of the plant | No tiene miedo.
++ It ends the article with a family joke | Insinúa que su hermano huele igual de mal.
+> they could have stayed at home with her brother
+Q synthesis 0 | Which sentence best summarises the article?
+r A rare plant has been brought from Sumatra this week | Lleva once años con Winifred.
+c A town has lost interest in its oldest garden | Hay más visitas que en todo el año pasado.
+e A smelly flower has made life impossible for the residents | Solo algunos se quejan.
++ A plant that does almost nothing has woken up a whole town | Nadie sabe cuándo abrirá, y todos van a verla.
+> So far, almost nothing has happened, and two hundred thousand people have watched it.
+
+## no-surprises | Please Don't Shout "Surprise!" | Opinion
+On my fortieth birthday I came home from work with a cold, a broken umbrella and a bag of dirty football clothes. I had been looking forward to soup and silence. When I opened the door, thirty-two people jumped out from behind my furniture and screamed at me.
+
+There is a photograph of that moment. My friends say that I look happy. I look like a man who has just been told that his house is on fire.
+
+I know that a surprise party is an act of love. Somebody spent weeks making secret phone calls, hiding a cake in a neighbour's fridge and inventing a reason why I couldn't go to the cinema that evening. I am grateful for all that work, and I would like it never to happen again.
+
+My first objection is simple. A celebration has three parts: looking forward to it, enjoying it and remembering it. A surprise takes away the first one, which in my opinion is the best of the three. Children understand this perfectly. Ask any six-year-old how many days are left until her birthday, and she will give you the answer in hours. Who would steal that from her and expect a thank you?
+
+My second objection is about honesty. To organise a surprise, the people who love you have to lie to you, and they have to do it well. For three weeks, my wife left the room whenever her phone rang. My best friend told me that he would be abroad. By the day of the party, I had decided that either I was very ill or nobody liked me any more. The cake was excellent, but it didn't completely repair those three weeks.
+
+Then there is the question of who the party is really for. Look at the faces in the photograph. Thirty-two people are having a wonderful time, because they have shared a secret and the secret has worked. They have had the preparation, the excitement and the joke. The only person who hasn't is the one with the wet shoes.
+
+Of course, some people adore surprises. My sister is one of them, and when we filled her kitchen with balloons she cried with happiness and talked about it for a year. I am not suggesting that we should ban them. I am suggesting that we should find out first. It isn't difficult, and it doesn't ruin anything. You only need to ask, on some ordinary day in the middle of the year: "Do you like surprises?" If the person answers, "It depends," put the balloons away.
+
+What I would prefer is much less dramatic. Tell me on Monday that there will be a dinner on Saturday. Let me choose a clean shirt. Let me think about it on Tuesday, on the bus, and again on Thursday, during a boring meeting. By the time I open the door, I will have been happy for five days.
+
+My wife has read this article and says that she has understood the message. She smiled when she said it, however, and then her phone rang and she left the room.
+? What are the writer's main arguments against surprise parties? | They take away the pleasure of waiting, and they force people to lie to you. | wait/waiting/looking forward/anticipation/before/first part/expect/espera/esperar/antes/ilusión/anticipación ; lie/lies/lying/honest/honesty/secret/secrets/dishonest/mentir/mentira/mentiras/mienten/honestidad/secreto/secretos
+? Is the writer against all surprises? Give evidence. | No, he says that some people love them, like his sister, and he only wants us to ask first. | no/not/some/algunos/algunas/depende/depends ; sister/ask/ban/find out/hermana/preguntar/pregunten/prohibir/averiguar
+Q inference 2 | What does the writer think of the photograph?
+o It was taken by his wife | No se dice.
+r It was taken after a fire in his house | El incendio es una comparación.
+c It is his favourite memory of the evening | No tenía nada de feliz.
++ It shows that he was shocked, not happy | Parece un hombre con la casa en llamas.
+> I look like a man who has just been told that his house is on fire.
+Q inference 3 | What is the writer's attitude to the people who organised the party?
++ He values their effort but not the result | Agradece el trabajo, pero no quiere repetirlo.
+c He believes that they wanted to hurt him | Dice que es un acto de amor.
+o He would like to pay them for their work | No se menciona.
+e He thinks that they will never understand him | No llega a decir eso.
+> I would like it never to happen again
+Q inference 4 | Why does he mention a six-year-old girl?
++ To show how much people enjoy the wait | Cuenta las horas que faltan.
+r To explain that parties are only for children | Es un ejemplo de la espera.
+o To describe his own daughter's birthday | Habla de cualquier niña.
+c To prove that children prefer surprises | Demuestra lo contrario.
+> she will give you the answer in hours
+Q inference 5 | Why did he begin to think that nobody liked him?
+o His friends had forgotten his last birthday | No se dice.
+c His wife had told him about the secret | Nadie le contó nada.
++ Those close to him were behaving strangely | Su esposa salía del cuarto y su amigo decía que viajaba.
+r His friend had really gone to live abroad | Era mentira, para la sorpresa.
+> my wife left the room whenever her phone rang
+Q reference 6 | "The one with the wet shoes" is...
+r his best friend | Su amigo estaba en el secreto.
+r his sister | Ella aparece en otra fiesta.
+r the person who took the photo | No se sabe quién fue.
++ the writer himself | Llegó a casa con el paraguas roto.
+> The only person who hasn't is the one with the wet shoes.
+Q inference 8 | According to the writer, why would he be "happy for five days"?
+r He would have a five-day holiday from work | Sigue yendo a sus reuniones.
+c He would have less time to get nervous | No habla de nervios.
++ He would enjoy thinking about the dinner in advance | De lunes a sábado tendría algo que esperar.
+o He would receive a present every day | No se menciona.
+> Tell me on Monday that there will be a dinner on Saturday.
+Q inference 9 | What does the end of the article suggest?
++ His wife may be planning another surprise | Otra vez sale del cuarto cuando suena el teléfono.
+r His wife has received some bad news | La pista repite lo de la primera fiesta.
+o His wife didn't read the whole article | No se dice.
+c His wife has promised to stop | Dice que entendió, pero sonríe.
+> her phone rang and she left the room
+Q synthesis 0 | Which sentence best expresses the writer's position?
++ Find out what a person enjoys before you plan something for them | No pide prohibirlas, sino preguntar.
+e Surprise parties should be banned for everyone over forty | Dice que no propone prohibirlas.
+c A good surprise is worth a few weeks of lies | El pastel no arregló esas semanas.
+r Birthdays are more fun when you spend them alone | Quiere una cena con aviso.
+> I am suggesting that we should find out first.
+
+## one-move | One Move a Day | Story
+There was a chessboard on the wall of the waiting room at Lindley station. It had been put there years ago by a railway worker who loved the game, and its pieces were held by small magnets so that they wouldn't fall when the express went through. Nobody ever played.
+
+One Monday in October, while she was waiting for the 6.40, Irene moved a white pawn two squares forward. She couldn't have said why. She had just started a job that she didn't like, in a city where she knew nobody, and it was something to do with her hands.
+
+On Tuesday a black pawn had moved.
+
+She looked around. There were two students asleep on their bags and a man who was eating an egg, but none of them seemed interested. Irene thought for a while, moved her knight and ran for the train.
+
+So it went on, one move a day. The other player was patient and a little old-fashioned, and never fell into the traps that she prepared on the journey home. Irene began to wake up before her alarm clock. She borrowed a book about openings from the library. At work, when her boss gave her another boring report, she would draw a small board in the corner of the page and think about tomorrow.
+
+In December she had flu and missed four days. When she came back, no black piece had been moved, but there was a piece of paper under the board. "I hope that you are well," it said, in careful handwriting. "It is your turn, but there is no hurry." She kept the note.
+
+She could have discovered who it was. It would have been enough to stay one evening and watch. She thought about it several times, and each time she took the train instead. As long as she didn't know, it could be anybody: the man with the egg, the cleaner, the serious girl who sold coffee. Because of that, she started to look at all of them in a different way, and to say good morning to them, just in case.
+
+By February she was losing. She had a king, a bishop and two pawns left, and she could see that it would be over in five moves. She played more and more slowly. Once, she only touched a piece and left it where it was, and the next day she found that her opponent had done exactly the same.
+
+Then, one morning in March, the black king was lying on its side. Irene looked at it for a long time. In chess, this means that a player gives up. But black had been winning, and anyone who could play like that must have known it.
+
+Under the board there was a second note. "I start a new job on Monday, and I won't be taking this line any more," it said. "I didn't want to finish it. Thank you for the winter."
+
+The 6.40 came in, and she let it go. She picked up the pieces one by one and put them back in their places. She waited a moment, and then she went round to the other side of the board and, for the first time, moved a black pawn.
+
+On Tuesday, somebody had answered it.
+? What did the game give Irene? | It gave her company and something to look forward to in a difficult time. | company/friend/friendship/connection/interest/hope/motivation/happy/happier/joy/compañía/amigo/amistad/conexión/interés/ilusión/motivación/alegría/feliz ; lonely/alone/nobody/job/work/difficult/boring/city/look forward/tomorrow/wake/sola/soledad/nadie/trabajo/difícil/aburrido/ciudad/mañana/despertar/esperar
+? Why did the other player put the king on its side? Give evidence. | The player was leaving and didn't want to finish the game, although black was winning. | leave/leaving/new job/job/line/goodbye/irse/se va/se iba/nuevo trabajo/trabajo/despedida/despedirse ; finish/end/winning/win/gives up/give up/gave up/terminar/acabar/ganando/ganar/rendirse/rindió
+Q inference 2 | Why did Irene make the first move?
+o She had been a champion at school | No se dice.
++ She was lonely and wanted something to do | Trabajo que no le gusta, ciudad donde no conoce a nadie.
+r She had been invited by a railway worker | Él solo puso el tablero.
+c She was sure that somebody would answer | Ni ella sabe por qué lo hizo.
+> in a city where she knew nobody
+Q detail 5 | What kind of player was her opponent?
+r Nervous about missing the train | Quien corría al tren era Irene.
+o Young and very modern | Dice «a little old-fashioned».
++ Careful and not easy to trick | Paciente, y no caía en sus trampas.
+c Fast and rather careless | Era todo lo contrario.
+> never fell into the traps that she prepared on the journey home
+Q inference 6 | What does the first note show?
+c The stranger was angry about the delay | Dice que no hay prisa.
+r The stranger had also been ill | La enferma era Irene.
++ The stranger had noticed that she was away | Le desea que esté bien y no mueve.
+e The stranger knew everything about her | Ni siquiera sabía quién era.
+> "I hope that you are well," it said, in careful handwriting.
+Q inference 7 | Why didn't Irene try to find out who it was?
++ The mystery made her see everyone with interest | Podía ser cualquiera, y empezó a saludarlos.
+o She was afraid that it was her boss | No se menciona.
+c She had already guessed that it was the cleaner | La limpiadora es solo una posibilidad.
+r She never had time because of her train | Habría bastado con quedarse una tarde.
+> she started to look at all of them in a different way
+Q inference 8 | Why did both players touch a piece without moving it?
+c They had both forgotten the rules | Jugaban bien.
+o The magnets had stopped working | No se dice.
+r They were both afraid of losing | El rival iba ganando.
++ Neither of them wanted the game to end | Quedaban pocas jugadas y las alargaban.
+> She played more and more slowly.
+Q inference 11 | Why did Irene move a black pawn at the end?
+r She wanted to correct a mistake in the old game | Empieza una partida nueva.
+c She had decided to stop playing chess | Vuelve a empezar.
+o She had always preferred the black pieces | Es la primera vez que las usa.
++ She wanted to take the role of the stranger | Ahora ella responde a otra persona solitaria.
+> she went round to the other side of the board
+Q synthesis 0 | What is the story mainly about?
+c A woman who becomes a professional player | Solo juega en la estación.
++ A quiet friendship between two people who never meet | Solo se conocen por las jugadas y las notas.
+e A chess game that changes the life of a whole town | Cambia la vida de Irene, no la del pueblo.
+r A rivalry that ends in a serious argument | Termina con un agradecimiento.
+> Thank you for the winter.

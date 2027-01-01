@@ -1,6 +1,6 @@
 import json,sys,importlib,os
 sys.path.insert(0,os.path.dirname(__file__))
-for lang in ['en','de','fr','pt','zh','ja']:
+for lang in ['en']:
     out={}
     for lv in ['A1','A2','B1','B2','C1','C2']:
         try: m=importlib.import_module('lp_%s_%s'%(lang,lv.lower()))

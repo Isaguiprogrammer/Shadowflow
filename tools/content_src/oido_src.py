@@ -334,3 +334,10 @@ twenty-two|veintidós|TUÉ-ni tu|TUÉN-ti tu|En EE. UU. la t de «twenty» suele
 a data plan|un plan de datos|a DÉI-ra plan|a DÉI-ta plan|La t suena como r suave en EE. UU.
 our summer holiday|nuestras vacaciones de verano|aur SÁ-mer JÁ-li-dei|áue SÁ-me JÓ-li-dei|La r final y la «o» cambian de un país a otro.
 """
+# ---- más actividades por nivel (mas/notas.py y mas/quien.py): siempre al final, el progreso va por posición
+import pathlib as _p
+for _f,_d,_k in(('notas','N',N),('quien','Q',Q)):
+    _g=_p.Path(__file__).resolve().parent/'mas'/(_f+'.py')
+    if _g.exists():
+        _e={};exec(compile(_g.read_text(encoding='utf-8'),str(_g),'exec'),_e)
+        for _l,_v in _e[_d].items():_k[_l]=list(_k[_l])+list(_v)

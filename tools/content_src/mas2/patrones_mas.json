@@ -1,0 +1,5042 @@
+{
+ "A1": {
+  "pat": [
+   {
+    "id": "nota-casa",
+    "i": "📝",
+    "t": "Nota para casa",
+    "d": "Cuando sales y dejas un papel con un aviso para quien vive contigo.",
+    "w": [
+     30,
+     50
+    ],
+    "s": [
+     [
+      "Saludo",
+      "Hi …,",
+      "Escribe el nombre de la persona y una coma."
+     ],
+     [
+      "Dónde estás",
+      "I am at the … now.",
+      "Di en qué lugar estás en este momento."
+     ],
+     [
+      "Qué hay en casa",
+      "There is … in the fridge. / The … is on the table.",
+      "Di qué hay y dónde está."
+     ],
+     [
+      "Qué tiene que hacer",
+      "Please … . / Please don't … .",
+      "Pide una cosa con please y el verbo solo."
+     ],
+     [
+      "Hora y despedida",
+      "I'm back at … . See you later!",
+      "Di a qué hora vuelves y firma con tu nombre."
+     ]
+    ],
+    "l": [
+     [
+      "I am at the …",
+      "estoy en …"
+     ],
+     [
+      "There is …",
+      "hay …"
+     ],
+     [
+      "in the fridge",
+      "en el refrigerador"
+     ],
+     [
+      "so",
+      "así que"
+     ],
+     [
+      "Please don't …",
+      "por favor, no …"
+     ],
+     [
+      "See you later!",
+      "¡Nos vemos luego!"
+     ]
+    ],
+    "f": [
+     "Usas there is para decir qué hay",
+     "Pides cosas con please y el verbo solo",
+     "Escribes bien in, on y at",
+     "Pones la hora en que vuelves"
+    ],
+    "q": [
+     [
+      "You are at work and your brother is at home. Write a note: say where you are, what there is for lunch and what time you are back.",
+      "Deja una nota a tu hermano: dónde estás, qué hay de almuerzo y a qué hora vuelves."
+     ],
+     [
+      "Your friend Kate is staying at your flat. Write a note for her: say where the keys and the towels are and what she can eat.",
+      "Deja una nota a Kate: dónde están las llaves y las toallas, y qué puede comer."
+     ],
+     [
+      "You are at the supermarket and your flatmate is asleep. Write a note: say where you are and ask him to do one thing in the kitchen.",
+      "Deja una nota a tu compañero: dónde estás y una cosa que debe hacer en la cocina."
+     ]
+    ],
+    "m": "Hi Marta,\n\nI am at the gym now. There is chicken and rice in the fridge for you. The cat is hungry, so please give her some food.\n\nPlease don't open the window: it is very cold today.\n\nI'm back at seven o'clock. See you later!\n\nDaniel"
+   },
+   {
+    "id": "instrucciones",
+    "i": "📋",
+    "t": "Instrucciones paso a paso",
+    "d": "Cuando explicas cómo hacer algo fácil, en orden.",
+    "w": [
+     35,
+     60
+    ],
+    "s": [
+     [
+      "Título",
+      "How to …",
+      "Di qué vas a explicar con how to y un verbo."
+     ],
+     [
+      "Qué se necesita",
+      "You need … and …",
+      "Haz una lista corta de las cosas necesarias."
+     ],
+     [
+      "Primeros pasos",
+      "First, … . Then …",
+      "Empieza cada paso con un verbo: wash, cut, put."
+     ],
+     [
+      "Más pasos",
+      "Next, … . Don't … !",
+      "Sigue en orden y avisa qué no se debe hacer."
+     ],
+     [
+      "Final",
+      "Finally, … . It is ready!",
+      "Da el último paso y di que ya está listo."
+     ]
+    ],
+    "l": [
+     [
+      "You need …",
+      "necesitas …"
+     ],
+     [
+      "First, …",
+      "primero, …"
+     ],
+     [
+      "Then …",
+      "luego …"
+     ],
+     [
+      "Next, …",
+      "después, …"
+     ],
+     [
+      "Don't …",
+      "no …"
+     ],
+     [
+      "Finally, …",
+      "por último, …"
+     ]
+    ],
+    "f": [
+     "Empiezas cada paso con el verbo, sin you",
+     "Los pasos están en orden",
+     "Usas don't para decir qué no hacer",
+     "Escribes a, some o un número antes de las cosas"
+    ],
+    "q": [
+     [
+      "Your friend can't cook. Write instructions for an easy breakfast.",
+      "Explica a un amigo que no cocina cómo hacer un desayuno fácil."
+     ],
+     [
+      "Your grandfather has a new phone. Write instructions: how to take and send a photo.",
+      "Explica a tu abuelo cómo tomar y enviar una foto con su celular nuevo."
+     ],
+     [
+      "A visitor wants to use your washing machine. Write instructions for him or her.",
+      "Explica a una visita cómo usar tu lavadora."
+     ]
+    ],
+    "m": "How to make a cheese sandwich\n\nYou need two pieces of bread, some cheese and a tomato.\n\nFirst, wash the tomato and cut it. Then put the cheese on the bread. Next, add the tomato and a little salt. Don't use a lot of salt!\n\nFinally, put the second piece of bread on top. It is ready in five minutes!"
+   },
+   {
+    "id": "pedir-permiso",
+    "i": "🙋",
+    "t": "Pedir permiso",
+    "d": "Cuando quieres hacer algo y antes preguntas si puedes.",
+    "w": [
+     30,
+     50
+    ],
+    "s": [
+     [
+      "Saludo",
+      "Hello …,",
+      "Saluda con el nombre de la persona."
+     ],
+     [
+      "Quién eres",
+      "I am …, from …",
+      "Di tu nombre y de dónde te conoce."
+     ],
+     [
+      "Tu pregunta",
+      "Can I …, please?",
+      "Pide permiso con can I y el verbo solo."
+     ],
+     [
+      "La razón",
+      "I have … at …",
+      "Explica por qué en una frase corta."
+     ],
+     [
+      "Ofrece algo y da las gracias",
+      "I can … . Is that OK? Thank you!",
+      "Di qué puedes hacer a cambio y agradece."
+     ]
+    ],
+    "l": [
+     [
+      "Can I …, please?",
+      "¿puedo …, por favor?"
+     ],
+     [
+      "I have an appointment.",
+      "Tengo una cita."
+     ],
+     [
+      "today",
+      "hoy"
+     ],
+     [
+      "tonight",
+      "esta noche"
+     ],
+     [
+      "Is that OK?",
+      "¿Está bien?"
+     ],
+     [
+      "Thank you very much",
+      "muchas gracias"
+     ]
+    ],
+    "f": [
+     "Escribes can I y el verbo sin to",
+     "Dices la razón con una frase completa",
+     "Usas please y thank you",
+     "Terminas la pregunta con signo de interrogación"
+    ],
+    "q": [
+     [
+      "You want to leave your English class early today. Write a message to your teacher: ask for permission and say why.",
+      "Pide permiso a tu profesora para salir temprano de la clase y di por qué."
+     ],
+     [
+      "Your sister has a nice bag and you have a party tonight. Write a message: ask to use the bag and say when you can give it back.",
+      "Pide a tu hermana su bolso para una fiesta y di cuándo lo devuelves."
+     ],
+     [
+      "You want to have a small birthday party in your flat. Write a message to your neighbour: ask if it is OK and give the day and time.",
+      "Pregunta a tu vecino si puedes hacer una fiesta pequeña y di el día y la hora."
+     ]
+    ],
+    "m": "Hello Mrs Green,\n\nI am Paolo, from your Monday class. Can I go home at five o'clock today, please? I have an appointment with the doctor at half past five.\n\nI can do the exercises at home tonight. Is that OK?\n\nThank you very much,\nPaolo"
+   },
+   {
+    "id": "describir-foto",
+    "i": "📷",
+    "t": "Describir una foto",
+    "d": "Cuando cuentas qué se ve en una imagen y qué hace la gente.",
+    "w": [
+     35,
+     60
+    ],
+    "s": [
+     [
+      "Qué es",
+      "This is a photo of …",
+      "Di qué o quién está en la foto."
+     ],
+     [
+      "El lugar",
+      "It is a … day. In the middle, there is …",
+      "Di cómo es el lugar y qué hay en el centro."
+     ],
+     [
+      "Las personas",
+      "My … is …ing.",
+      "Di qué hace cada persona: is o are y verbo con -ing."
+     ],
+     [
+      "Más detalles",
+      "On the left, … . On the right, …",
+      "Añade una persona o cosa de cada lado."
+     ],
+     [
+      "Tu opinión",
+      "I love this photo because …",
+      "Termina con una razón sencilla."
+     ]
+    ],
+    "l": [
+     [
+      "This is a photo of …",
+      "esta es una foto de …"
+     ],
+     [
+      "In the middle, …",
+      "en el centro, …"
+     ],
+     [
+      "On the left, …",
+      "a la izquierda, …"
+     ],
+     [
+      "On the right, …",
+      "a la derecha, …"
+     ],
+     [
+      "is sleeping",
+      "está durmiendo"
+     ],
+     [
+      "because",
+      "porque"
+     ]
+    ],
+    "f": [
+     "Usas is o are con el verbo en -ing",
+     "Dices dónde está cada cosa: on the left, in the middle",
+     "Usas there is y there are para lo que hay",
+     "Escribes una razón con because"
+    ],
+    "q": [
+     [
+      "Your online friend wants to see your family. Choose a photo and write about it: who is there and what are they doing?",
+      "Elige una foto de tu familia y di quiénes están y qué hacen."
+     ],
+     [
+      "Your English class has a photo wall. Choose a photo of a party or a trip and write about it.",
+      "Describe una foto de una fiesta o un viaje para el mural de tu clase."
+     ],
+     [
+      "Look out of your window and take a photo. Write about it for a friend in another country.",
+      "Describe a un amigo de otro país una foto de lo que ves por tu ventana."
+     ]
+    ],
+    "m": "This is a photo of my family in the park. It is a sunny day.\n\nIn the middle, there is a big table with food. My aunt is cutting a cake. On the left, my cousins are playing with a ball. On the right, my dad is sleeping under a tree!\n\nI love this photo because we are all happy."
+   }
+  ],
+  "voc": [
+   {
+    "i": "👕",
+    "es": "Ropa y colores",
+    "en": "Clothes and colours",
+    "v": [
+     [
+      "not dark (colour)",
+      "light"
+     ],
+     [
+      "trousers and a shirt",
+      "clothes"
+     ],
+     [
+      "shoes for sport",
+      "trainers"
+     ],
+     [
+      "nice (clothes) for work",
+      "smart"
+     ],
+     [
+      "have … on my body",
+      "wear"
+     ],
+     [
+      "a warm jacket",
+      "a coat"
+     ]
+    ],
+    "c": [
+     [
+      "a white T-shirt",
+      "una camiseta blanca"
+     ],
+     [
+      "a pair of jeans",
+      "unos jeans"
+     ],
+     [
+      "black shoes",
+      "zapatos negros"
+     ],
+     [
+      "a long dress",
+      "un vestido largo"
+     ],
+     [
+      "What size are you?",
+      "¿Qué talla usas?"
+     ],
+     [
+      "It is too small.",
+      "Me queda muy pequeño."
+     ],
+     [
+      "put on your hat",
+      "ponte el sombrero"
+     ],
+     [
+      "These shoes are comfortable.",
+      "Estos zapatos son cómodos."
+     ]
+    ],
+    "k": [
+     [
+      "I am wearing …",
+      "para decir qué ropa llevas ahora"
+     ],
+     [
+      "For work, I wear …",
+      "para contar cómo te vistes para trabajar"
+     ],
+     [
+      "My favourite colour is …",
+      "para decir qué color te gusta más"
+     ],
+     [
+      "When it is cold, I wear …",
+      "para hablar de la ropa de frío"
+     ]
+    ]
+   },
+   {
+    "i": "🎓",
+    "es": "En la clase",
+    "en": "In the classroom",
+    "v": [
+     [
+      "a person in my class",
+      "a classmate"
+     ],
+     [
+      "the book with words",
+      "the dictionary"
+     ],
+     [
+      "not difficult",
+      "easy"
+     ],
+     [
+      "not easy",
+      "difficult"
+     ],
+     [
+      "questions for homework",
+      "exercises"
+     ],
+     [
+      "small book for writing",
+      "notebook"
+     ]
+    ],
+    "c": [
+     [
+      "ask a question",
+      "hacer una pregunta"
+     ],
+     [
+      "open your book",
+      "abre tu libro"
+     ],
+     [
+      "on page ten",
+      "en la página diez"
+     ],
+     [
+      "work in pairs",
+      "trabajar en parejas"
+     ],
+     [
+      "learn new words",
+      "aprender palabras nuevas"
+     ],
+     [
+      "be late for class",
+      "llegar tarde a clase"
+     ],
+     [
+      "I don't understand.",
+      "No entiendo."
+     ],
+     [
+      "How do you spell it?",
+      "¿Cómo se escribe?"
+     ]
+    ],
+    "k": [
+     [
+      "I study English because …",
+      "para decir por qué estudias inglés"
+     ],
+     [
+      "My class starts at …",
+      "para decir a qué hora empieza tu clase"
+     ],
+     [
+      "There are … students in my class.",
+      "para decir cuántos son en la clase"
+     ],
+     [
+      "What does … mean?",
+      "para preguntar el significado de una palabra"
+     ]
+    ]
+   },
+   {
+    "i": "🛍",
+    "es": "Tiendas y precios",
+    "en": "Shops and prices",
+    "v": [
+     [
+      "not cheap",
+      "expensive"
+     ],
+     [
+      "paper money",
+      "cash"
+     ],
+     [
+      "give money for something",
+      "pay"
+     ],
+     [
+      "the person in the shop",
+      "the shop assistant"
+     ],
+     [
+      "a place with many shops",
+      "a shopping centre"
+     ],
+     [
+      "the shop for medicine",
+      "the chemist's"
+     ]
+    ],
+    "c": [
+     [
+      "go shopping",
+      "ir de compras"
+     ],
+     [
+      "buy some bread",
+      "comprar pan"
+     ],
+     [
+      "pay by card",
+      "pagar con tarjeta"
+     ],
+     [
+      "How much is it?",
+      "¿Cuánto cuesta?"
+     ],
+     [
+      "a kilo of apples",
+      "un kilo de manzanas"
+     ],
+     [
+      "a shopping bag",
+      "una bolsa de compras"
+     ],
+     [
+      "The shop is closed.",
+      "La tienda está cerrada."
+     ],
+     [
+      "Here is your change.",
+      "Aquí tiene su vuelto."
+     ]
+    ],
+    "k": [
+     [
+      "I want to buy …",
+      "para decir qué quieres comprar"
+     ],
+     [
+      "It costs …",
+      "para decir el precio de algo"
+     ],
+     [
+      "I usually buy my food at …",
+      "para contar dónde haces las compras"
+     ],
+     [
+      "Excuse me, do you have …?",
+      "para preguntar por un producto"
+     ]
+    ]
+   },
+   {
+    "i": "💊",
+    "es": "Cuerpo y salud",
+    "en": "Body and health",
+    "v": [
+     [
+      "with a bad stomach",
+      "sick"
+     ],
+     [
+      "not sick",
+      "well"
+     ],
+     [
+      "a bad head",
+      "a headache"
+     ],
+     [
+      "with no energy",
+      "tired"
+     ],
+     [
+      "go to bed and sleep",
+      "rest"
+     ],
+     [
+      "the place for very ill people",
+      "the hospital"
+     ]
+    ],
+    "c": [
+     [
+      "I have a cold.",
+      "Estoy resfriado."
+     ],
+     [
+      "My back hurts.",
+      "Me duele la espalda."
+     ],
+     [
+      "wash your hands",
+      "lávate las manos"
+     ],
+     [
+      "drink a lot of water",
+      "tomar mucha agua"
+     ],
+     [
+      "go to the doctor",
+      "ir al médico"
+     ],
+     [
+      "stay in bed",
+      "quedarse en cama"
+     ],
+     [
+      "take this medicine",
+      "toma este medicamento"
+     ],
+     [
+      "Are you OK?",
+      "¿Estás bien?"
+     ]
+    ],
+    "k": [
+     [
+      "I don't feel well because …",
+      "para explicar por qué te sientes mal"
+     ],
+     [
+      "I have a pain in my …",
+      "para decir dónde te duele"
+     ],
+     [
+      "To be healthy, I …",
+      "para contar qué haces para estar sano"
+     ],
+     [
+      "I can't come because I am …",
+      "para avisar que no vas por enfermedad"
+     ]
+    ]
+   },
+   {
+    "i": "🐶",
+    "es": "Mascotas y animales",
+    "en": "Pets and animals",
+    "v": [
+     [
+      "animal at home",
+      "pet"
+     ],
+     [
+      "a very young dog",
+      "a puppy"
+     ],
+     [
+      "a very young cat",
+      "a kitten"
+     ],
+     [
+      "not slow",
+      "fast"
+     ],
+     [
+      "not big",
+      "small"
+     ],
+     [
+      "not afraid (animal)",
+      "brave"
+     ]
+    ],
+    "c": [
+     [
+      "give the dog some food",
+      "darle comida al perro"
+     ],
+     [
+      "walk the dog",
+      "pasear al perro"
+     ],
+     [
+      "It can swim.",
+      "Sabe nadar."
+     ],
+     [
+      "It eats fruit.",
+      "Come fruta."
+     ],
+     [
+      "a black and white cat",
+      "un gato blanco y negro"
+     ],
+     [
+      "birds in the trees",
+      "pájaros en los árboles"
+     ],
+     [
+      "live on a farm",
+      "vivir en una granja"
+     ],
+     [
+      "It is afraid of water.",
+      "Le tiene miedo al agua."
+     ]
+    ],
+    "k": [
+     [
+      "I have a pet. Its name is …",
+      "para presentar a tu mascota"
+     ],
+     [
+      "My favourite animal is …",
+      "para decir qué animal te gusta más"
+     ],
+     [
+      "It has … legs and …",
+      "para describir el cuerpo de un animal"
+     ],
+     [
+      "It likes …, but it doesn't like …",
+      "para decir los gustos de tu mascota"
+     ]
+    ]
+   },
+   {
+    "i": "💼",
+    "es": "Trabajos y lugares de trabajo",
+    "en": "Jobs and workplaces",
+    "v": [
+     [
+      "a person who teaches",
+      "a teacher"
+     ],
+     [
+      "a man or woman in a restaurant",
+      "a waiter or a waitress"
+     ],
+     [
+      "a person who makes food",
+      "a cook"
+     ],
+     [
+      "a place with desks and computers",
+      "an office"
+     ],
+     [
+      "the first person in a company",
+      "the boss"
+     ],
+     [
+      "do a job",
+      "work"
+     ]
+    ],
+    "c": [
+     [
+      "work from nine to five",
+      "trabajar de nueve a cinco"
+     ],
+     [
+      "work at night",
+      "trabajar de noche"
+     ],
+     [
+      "help people",
+      "ayudar a la gente"
+     ],
+     [
+      "answer the phone",
+      "contestar el teléfono"
+     ],
+     [
+      "have a day off",
+      "tener un día libre"
+     ],
+     [
+      "I don't have a job now.",
+      "Ahora no tengo trabajo."
+     ],
+     [
+      "What do you do?",
+      "¿A qué te dedicas?"
+     ],
+     [
+      "He is a taxi driver.",
+      "Es taxista."
+     ]
+    ],
+    "k": [
+     [
+      "I work for …",
+      "para decir en qué empresa trabajas"
+     ],
+     [
+      "In my job, I …",
+      "para contar qué haces en tu trabajo"
+     ],
+     [
+      "I like my job because …",
+      "para decir por qué te gusta tu trabajo"
+     ],
+     [
+      "I want to be a …",
+      "para decir qué quieres ser"
+     ]
+    ]
+   }
+  ]
+ },
+ "A2": {
+  "pat": [
+   {
+    "id": "dar-gracias",
+    "i": "🎁",
+    "t": "Mensaje de agradecimiento",
+    "d": "Para dar las gracias por un regalo, una visita o una ayuda.",
+    "w": [
+     50,
+     90
+    ],
+    "s": [
+     [
+      "Saludo cariñoso",
+      "Dear …,",
+      "Usa dear y el nombre de la persona."
+     ],
+     [
+      "Da las gracias",
+      "Thank you very much for …",
+      "Di exactamente qué agradeces."
+     ],
+     [
+      "Cuenta qué hiciste con eso",
+      "I wore / used / tried it … and …",
+      "Usa el pasado para contar qué pasó después."
+     ],
+     [
+      "Di por qué te gusta",
+      "It is … than …, so I am going to …",
+      "Explica por qué es útil o especial y qué harás."
+     ],
+     [
+      "Cierre amable",
+      "It was very kind of you. I hope to see you soon.",
+      "Agradece otra vez y despídete."
+     ]
+    ],
+    "l": [
+     [
+      "Thank you very much for …",
+      "Muchas gracias por …"
+     ],
+     [
+      "It arrived yesterday.",
+      "Llegó ayer."
+     ],
+     [
+      "It is the perfect size.",
+      "Es de la talla perfecta."
+     ],
+     [
+      "so",
+      "así que"
+     ],
+     [
+      "It was very kind of you.",
+      "Fue muy amable de tu parte."
+     ],
+     [
+      "I hope to see you soon.",
+      "Espero verte pronto."
+     ]
+    ],
+    "f": [
+     "Dices con claridad qué agradeces",
+     "Usas el pasado simple para contar qué hiciste",
+     "Explicas por qué te gustó, no solo que te gustó",
+     "Cierras con una frase amable"
+    ],
+    "q": [
+     [
+      "Your aunt in Canada sent you a present for your birthday. Write a message to her. Thank her, say what you did with the present and why you like it.",
+      "Agradece a tu tía de Canadá su regalo: qué hiciste con él y por qué te gusta."
+     ],
+     [
+      "You stayed with your friend Oliver and his parents for three days. Write a message to them. Thank them and say what you enjoyed most.",
+      "Agradece a Oliver y a sus padres los tres días en su casa y di qué te gustó más."
+     ],
+     [
+      "Your neighbour, Mrs Wilson, looked after your dog when you were in hospital. Write a message to her. Thank her, say how you are now and invite her for coffee.",
+      "Agradece a la señora Wilson que cuidó a tu perro, di cómo estás e invítala a un café."
+     ]
+    ],
+    "m": "Dear Aunt Carol,\n\nThank you very much for the blue jacket. It arrived yesterday, and it is the perfect size!\n\nI wore it this morning because it was cold and rainy. My friends liked it a lot, and one of them asked me where I bought it. It is warmer than my old jacket, so I am going to take it on my trip to the mountains next month.\n\nIt was very kind of you. I hope to see you soon.\n\nLove,\nCamila"
+   },
+   {
+    "id": "anuncio-venta",
+    "i": "🏷",
+    "t": "Anuncio para vender algo",
+    "d": "Para vender una cosa tuya y convencer a alguien de comprarla.",
+    "w": [
+     50,
+     90
+    ],
+    "s": [
+     [
+      "Título",
+      "For sale: …",
+      "Escribe qué vendes en pocas palabras."
+     ],
+     [
+      "Por qué lo vendes",
+      "I am selling my … because …",
+      "Da una razón sencilla y verdadera."
+     ],
+     [
+      "Cómo está",
+      "I bought it … ago. It is in good condition.",
+      "Di cuándo lo compraste y en qué estado está."
+     ],
+     [
+      "Qué tiene de bueno",
+      "It has … and it is …er than …",
+      "Da dos o tres detalles y usa un comparativo."
+     ],
+     [
+      "Precio y contacto",
+      "The price is … . If you are interested, call …",
+      "Di cuánto cuesta y cómo te pueden encontrar."
+     ]
+    ],
+    "l": [
+     [
+      "For sale",
+      "en venta"
+     ],
+     [
+      "two years ago",
+      "hace dos años"
+     ],
+     [
+      "in very good condition",
+      "en muy buen estado"
+     ],
+     [
+      "It is lighter than …",
+      "Es más ligero que …"
+     ],
+     [
+      "The price is …",
+      "El precio es …"
+     ],
+     [
+      "If you are interested, …",
+      "Si te interesa, …"
+     ]
+    ],
+    "f": [
+     "El título dice qué vendes",
+     "Das datos concretos: edad, tamaño, estado, precio",
+     "Usas al menos un comparativo",
+     "Explicas cómo contactarte"
+    ],
+    "q": [
+     [
+      "You are moving to another city and you can't take your bike. Write an advert for your school website. Describe the bike, give the price and say how people can contact you.",
+      "Escribe un anuncio para vender tu bicicleta: cómo es, precio y contacto."
+     ],
+     [
+      "You want to sell your old phone because you have a new one. Write an advert for a website. Say how old it is, what is good about it and how much it costs.",
+      "Escribe un anuncio para vender tu celular: antigüedad, ventajas y precio."
+     ],
+     [
+      "Your family doesn't need a big desk any more. Write an advert for a local shop window. Describe the desk, explain why you are selling it and say when people can see it.",
+      "Escribe un anuncio para vender un escritorio: cómo es, por qué lo vendes y cuándo se puede ver."
+     ]
+    ],
+    "m": "For sale: red city bike\n\nI am selling my bike because I am moving to a smaller flat. I bought it two years ago, but I only used it at weekends, so it is in very good condition.\n\nIt has six gears, new tyres and a basket for your shopping. It is lighter than a mountain bike and very easy to ride.\n\nThe price is £80, and the helmet is free. If you are interested, call Andrés on 555 0142 any evening after six."
+   },
+   {
+    "id": "biografia",
+    "i": "👴",
+    "t": "Biografía corta",
+    "d": "Para contar la vida de una persona en orden, desde que nació.",
+    "w": [
+     50,
+     90
+    ],
+    "s": [
+     [
+      "Nacimiento",
+      "… was born in … in …",
+      "Di el lugar y el año en que nació."
+     ],
+     [
+      "Infancia",
+      "He/She had … and his/her family was …",
+      "Cuenta uno o dos datos de su niñez."
+     ],
+     [
+      "Un cambio importante",
+      "When he/she was …, he/she moved to …",
+      "Di qué pasó y a qué edad."
+     ],
+     [
+      "Trabajo y familia",
+      "Two years later, … . They got married in …",
+      "Sigue en orden con fechas y conectores de tiempo."
+     ],
+     [
+      "Hoy y tu opinión",
+      "Today he/she … . I want to be like … because …",
+      "Pasa al presente y di qué te gusta de esa persona."
+     ]
+    ],
+    "l": [
+     [
+      "was born in …",
+      "nació en …"
+     ],
+     [
+      "When he was sixteen, …",
+      "Cuando tenía dieciséis años, …"
+     ],
+     [
+      "Two years later, …",
+      "Dos años después, …"
+     ],
+     [
+      "They got married.",
+      "Se casaron."
+     ],
+     [
+      "still",
+      "todavía"
+     ],
+     [
+      "Today he …",
+      "Hoy él …"
+     ]
+    ],
+    "f": [
+     "Cuentas los hechos en orden",
+     "Escribes was born, no is born",
+     "Usas bien los pasados irregulares: had, met, got",
+     "Cambias al presente para hablar de hoy"
+    ],
+    "q": [
+     [
+      "Your English teacher wants to read about the older people in your family. Write a short biography of your grandmother or grandfather.",
+      "Escribe la biografía corta de tu abuela o tu abuelo."
+     ],
+     [
+      "Your school is making a book about people in the community. Write a short biography of a neighbour, a teacher or a shop owner that everybody knows.",
+      "Escribe la biografía de un vecino, profesor o comerciante conocido de tu comunidad."
+     ],
+     [
+      "A website for English students wants life stories. Write a short biography of someone in your family who moved to a new place.",
+      "Escribe la biografía de un familiar que se mudó a otro lugar."
+     ]
+    ],
+    "m": "My grandfather, Julio, was born in a small village in 1948. He had five brothers and sisters, and his family was poor but happy.\n\nWhen he was sixteen, he moved to the city and started to work in a bakery. Two years later, he met my grandmother there: she bought bread every morning! They got married in 1970 and had three children.\n\nToday he still makes the best bread in our family. I want to be like him because he never stops smiling."
+   },
+   {
+    "id": "pedir-disculpas",
+    "i": "🙏",
+    "t": "Pedir disculpas",
+    "d": "Para decir que lo sientes, explicar qué pasó y arreglarlo.",
+    "w": [
+     50,
+     90
+    ],
+    "s": [
+     [
+      "Saludo y disculpa",
+      "Hi …, I'm really sorry that I …",
+      "Di enseguida qué hiciste mal."
+     ],
+     [
+      "Qué pasó",
+      "I …, and then …, so I couldn't …",
+      "Explica la razón en pasado y en orden."
+     ],
+     [
+      "Cómo te sientes",
+      "I felt … because …",
+      "Muestra que entiendes a la otra persona."
+     ],
+     [
+      "Arréglalo",
+      "I would like to … . Are you free …?",
+      "Ofrece algo concreto: un día, una comida, un regalo."
+     ],
+     [
+      "Despedida",
+      "Sorry again, …",
+      "Repite la disculpa en dos palabras y firma."
+     ]
+    ],
+    "l": [
+     [
+      "I'm really sorry that …",
+      "Siento mucho que …"
+     ],
+     [
+      "and then",
+      "y luego"
+     ],
+     [
+      "I couldn't call you.",
+      "No pude llamarte."
+     ],
+     [
+      "I felt terrible.",
+      "Me sentí muy mal."
+     ],
+     [
+      "I would like to …",
+      "Me gustaría …"
+     ],
+     [
+      "Sorry again,",
+      "Perdón otra vez,"
+     ]
+    ],
+    "f": [
+     "La disculpa está en la primera frase",
+     "Explicas la razón sin echarle la culpa al otro",
+     "Usas couldn't para lo que no pudiste hacer",
+     "Ofreces una solución concreta"
+    ],
+    "q": [
+     [
+      "You didn't go to your friend Ben's birthday dinner last night. Write a message to him. Say sorry, explain what happened and suggest another plan.",
+      "Discúlpate con Ben por faltar a su cena de cumpleaños, explica qué pasó y propón otro plan."
+     ],
+     [
+      "Your classmate Alice gave you her notebook and you lost it. Write a message to her. Say sorry, explain where you lost it and say how you are going to help her.",
+      "Discúlpate con Alice por perder su cuaderno, explica dónde y di cómo la ayudarás."
+     ],
+     [
+      "You had a party and the music was very loud. Write a message to your neighbour, Mr Jones. Say sorry, explain why it finished late and say what you will do next time.",
+      "Discúlpate con el señor Jones por el ruido de tu fiesta y di qué harás la próxima vez."
+     ]
+    ],
+    "m": "Hi Ben,\n\nI'm really sorry that I missed your birthday dinner last night. I finished work late, and then my bus didn't come. My phone had no battery, so I couldn't call you.\n\nI felt terrible because I know it was an important day for you. Did you have a good time?\n\nI would like to buy you lunch on Saturday. I also have a small present for you. Are you free at one o'clock?\n\nSorry again,\nMateo"
+   }
+  ],
+  "voc": [
+   {
+    "i": "🍳",
+    "es": "Cocina y recetas",
+    "en": "Cooking and recipes",
+    "v": [
+     [
+      "make food",
+      "cook"
+     ],
+     [
+      "cut into small pieces",
+      "chop"
+     ],
+     [
+      "very good (food)",
+      "tasty"
+     ],
+     [
+      "things in a recipe",
+      "ingredients"
+     ],
+     [
+      "cook in very hot water",
+      "boil"
+     ],
+     [
+      "cook in the oven (a cake)",
+      "bake"
+     ]
+    ],
+    "c": [
+     [
+      "lay the table",
+      "poner la mesa"
+     ],
+     [
+      "do the washing-up",
+      "lavar los platos"
+     ],
+     [
+      "a spoonful of sugar",
+      "una cucharada de azúcar"
+     ],
+     [
+      "fresh vegetables",
+      "verduras frescas"
+     ],
+     [
+      "a frying pan",
+      "una sartén"
+     ],
+     [
+      "mix everything together",
+      "mezclar todo"
+     ],
+     [
+      "It tastes like chicken.",
+      "Sabe a pollo."
+     ],
+     [
+      "Help yourself!",
+      "¡Sírvete!"
+     ]
+    ],
+    "k": [
+     [
+      "To make this dish, you need …",
+      "para dar la lista de ingredientes"
+     ],
+     [
+      "First you …, and then you …",
+      "para explicar los pasos de una receta"
+     ],
+     [
+      "I learned to cook … when I was …",
+      "para contar cuándo aprendiste un plato"
+     ],
+     [
+      "It tastes better with …",
+      "para dar un consejo de cocina"
+     ]
+    ]
+   },
+   {
+    "i": "🧹",
+    "es": "Tareas de la casa",
+    "en": "Housework",
+    "v": [
+     [
+      "make clean",
+      "clean"
+     ],
+     [
+      "put things in their place",
+      "tidy up"
+     ],
+     [
+      "not clean",
+      "dirty"
+     ],
+     [
+      "not tidy",
+      "untidy"
+     ],
+     [
+      "jobs in the house",
+      "housework"
+     ],
+     [
+      "make (a broken thing) work again",
+      "repair"
+     ]
+    ],
+    "c": [
+     [
+      "make the bed",
+      "tender la cama"
+     ],
+     [
+      "take out the rubbish",
+      "sacar la basura"
+     ],
+     [
+      "do the laundry",
+      "lavar la ropa"
+     ],
+     [
+      "iron a shirt",
+      "planchar una camisa"
+     ],
+     [
+      "sweep the floor",
+      "barrer el piso"
+     ],
+     [
+      "water the plants",
+      "regar las plantas"
+     ],
+     [
+      "It's your turn to cook.",
+      "Te toca cocinar."
+     ],
+     [
+      "share the work",
+      "repartirse el trabajo"
+     ]
+    ],
+    "k": [
+     [
+      "In my house, I have to …",
+      "para contar tus obligaciones en casa"
+     ],
+     [
+      "I don't mind …ing, but I hate …ing",
+      "para decir qué tareas soportas y cuáles no"
+     ],
+     [
+      "We take turns to …",
+      "para explicar que se turnan"
+     ],
+     [
+      "Could you help me with …?",
+      "para pedir ayuda con una tarea"
+     ]
+    ]
+   },
+   {
+    "i": "🌧",
+    "es": "Clima y estaciones",
+    "en": "Weather and seasons",
+    "v": [
+     [
+      "a little cold",
+      "cool"
+     ],
+     [
+      "very cold",
+      "freezing"
+     ],
+     [
+      "very hot",
+      "boiling"
+     ],
+     [
+      "with a lot of rain",
+      "rainy"
+     ],
+     [
+      "strong wind and rain",
+      "a storm"
+     ],
+     [
+      "when it is hot and sunny",
+      "in summer"
+     ]
+    ],
+    "c": [
+     [
+      "It's raining hard.",
+      "Está lloviendo fuerte."
+     ],
+     [
+      "a clear sky",
+      "un cielo despejado"
+     ],
+     [
+      "take an umbrella",
+      "llevar un paraguas"
+     ],
+     [
+      "the rainy season",
+      "la temporada de lluvias"
+     ],
+     [
+      "The sun came out.",
+      "Salió el sol."
+     ],
+     [
+      "get wet",
+      "mojarse"
+     ],
+     [
+      "the weather forecast",
+      "el pronóstico del tiempo"
+     ],
+     [
+      "ten degrees below zero",
+      "diez grados bajo cero"
+     ]
+    ],
+    "k": [
+     [
+      "In my country, it usually … in …",
+      "para describir el clima de un mes o estación"
+     ],
+     [
+      "Tomorrow it's going to …",
+      "para decir qué tiempo hará"
+     ],
+     [
+      "My favourite season is … because …",
+      "para explicar qué época del año prefieres"
+     ],
+     [
+      "The weather was so … that we …",
+      "para contar cómo el clima cambió tus planes"
+     ]
+    ]
+   },
+   {
+    "i": "🏆",
+    "es": "Deportes y competencias",
+    "en": "Sports and competitions",
+    "v": [
+     [
+      "a football game",
+      "a match"
+     ],
+     [
+      "the people who play together",
+      "the team"
+     ],
+     [
+      "the person who teaches a team",
+      "the coach"
+     ],
+     [
+      "not lose",
+      "win"
+     ],
+     [
+      "people who watch a match",
+      "fans"
+     ],
+     [
+      "do sport before a match",
+      "train"
+     ]
+    ],
+    "c": [
+     [
+      "score a goal",
+      "meter un gol"
+     ],
+     [
+      "join a club",
+      "hacerse socio de un club"
+     ],
+     [
+      "lose by two points",
+      "perder por dos puntos"
+     ],
+     [
+      "go swimming",
+      "ir a nadar"
+     ],
+     [
+      "go to the gym",
+      "ir al gimnasio"
+     ],
+     [
+      "get tired quickly",
+      "cansarse rápido"
+     ],
+     [
+      "break a record",
+      "romper un récord"
+     ],
+     [
+      "The final score was 2–1.",
+      "El marcador final fue 2 a 1."
+     ]
+    ],
+    "k": [
+     [
+      "I started … when I was …",
+      "para contar a qué edad empezaste un deporte"
+     ],
+     [
+      "I am better at … than at …",
+      "para comparar lo que se te da mejor"
+     ],
+     [
+      "We won because …",
+      "para explicar por qué ganó tu equipo"
+     ],
+     [
+      "I would like to try …",
+      "para hablar de un deporte nuevo para ti"
+     ]
+    ]
+   },
+   {
+    "i": "🎂",
+    "es": "Fiestas y celebraciones",
+    "en": "Parties and celebrations",
+    "v": [
+     [
+      "do something special for a birthday",
+      "celebrate"
+     ],
+     [
+      "a thing you give to someone",
+      "a present"
+     ],
+     [
+      "people who come to a party",
+      "guests"
+     ],
+     [
+      "put up balloons and lights",
+      "decorate"
+     ],
+     [
+      "the day when two people marry",
+      "a wedding"
+     ],
+     [
+      "things that people do every year",
+      "traditions"
+     ]
+    ],
+    "c": [
+     [
+      "blow out the candles",
+      "soplar las velas"
+     ],
+     [
+      "make a cake",
+      "hacer una torta"
+     ],
+     [
+      "stay up late",
+      "quedarse despierto hasta tarde"
+     ],
+     [
+      "dance all night",
+      "bailar toda la noche"
+     ],
+     [
+      "a surprise party",
+      "una fiesta sorpresa"
+     ],
+     [
+      "open your presents",
+      "abrir tus regalos"
+     ],
+     [
+      "New Year's Eve",
+      "la víspera de Año Nuevo"
+     ],
+     [
+      "Congratulations!",
+      "¡Felicitaciones!"
+     ]
+    ],
+    "k": [
+     [
+      "We celebrate … on …",
+      "para decir qué día es una fiesta"
+     ],
+     [
+      "On that day, people usually …",
+      "para contar las costumbres de una fiesta"
+     ],
+     [
+      "The best party I went to was …",
+      "para hablar de una fiesta especial"
+     ],
+     [
+      "Everyone brings …",
+      "para explicar qué lleva cada persona"
+     ]
+    ]
+   },
+   {
+    "i": "🧑",
+    "es": "Amistad y carácter",
+    "en": "Friends and personality",
+    "v": [
+     [
+      "makes people laugh",
+      "funny"
+     ],
+     [
+      "not friendly",
+      "unfriendly"
+     ],
+     [
+      "doesn't like to work",
+      "lazy"
+     ],
+     [
+      "doesn't talk much with new people",
+      "shy"
+     ],
+     [
+      "always says true things",
+      "honest"
+     ],
+     [
+      "gives a lot to other people",
+      "generous"
+     ]
+    ],
+    "c": [
+     [
+      "get on well with someone",
+      "llevarse bien con alguien"
+     ],
+     [
+      "make new friends",
+      "hacer nuevos amigos"
+     ],
+     [
+      "tell a joke",
+      "contar un chiste"
+     ],
+     [
+      "keep a secret",
+      "guardar un secreto"
+     ],
+     [
+      "have a lot in common",
+      "tener mucho en común"
+     ],
+     [
+      "see each other every week",
+      "verse todas las semanas"
+     ],
+     [
+      "have an argument",
+      "tener una discusión"
+     ],
+     [
+      "look like your mother",
+      "parecerse a tu madre"
+     ]
+    ],
+    "k": [
+     [
+      "I met … when …",
+      "para contar cómo conociste a alguien"
+     ],
+     [
+      "He/She is the kind of person who …",
+      "para describir la forma de ser de alguien"
+     ],
+     [
+      "We both like …",
+      "para decir qué tienen en común"
+     ],
+     [
+      "I can always … with him/her",
+      "para decir qué puedes hacer con esa persona"
+     ]
+    ]
+   }
+  ]
+ },
+ "B1": {
+  "pat": [
+   {
+    "id": "job-email",
+    "i": "💼",
+    "t": "Email para pedir un trabajo",
+    "d": "Cuando ves un anuncio de empleo y quieres presentarte como candidato.",
+    "w": [
+     90,
+     140
+    ],
+    "s": [
+     [
+      "Motivo",
+      "I am writing to apply for the job of …, which I saw …",
+      "Di qué puesto te interesa y dónde viste el anuncio."
+     ],
+     [
+      "Estudios y experiencia",
+      "I am studying … . Last summer I worked in …, where I …",
+      "Cuenta qué estudias y qué has hecho hasta ahora."
+     ],
+     [
+      "Por qué tú",
+      "I think I would be good at this job because …",
+      "Une dos cualidades tuyas con lo que pide el puesto."
+     ],
+     [
+      "Disponibilidad",
+      "I am available from … to …, and I could start …",
+      "Di tus horarios y cuándo puedes empezar."
+     ],
+     [
+      "Cierre formal",
+      "I have attached my CV. I look forward to hearing from you.",
+      "Menciona tu CV y despídete con una fórmula formal."
+     ]
+    ],
+    "l": [
+     [
+      "I am writing to apply for …",
+      "Le escribo para postular a …"
+     ],
+     [
+      "Since then, …",
+      "Desde entonces, …"
+     ],
+     [
+      "I think I would be good at …",
+      "Creo que sería bueno/a en …"
+     ],
+     [
+      "I am available from …",
+      "Estoy disponible desde …"
+     ],
+     [
+      "I have attached my CV.",
+      "He adjuntado mi CV."
+     ],
+     [
+      "Yours sincerely,",
+      "Atentamente,"
+     ]
+    ],
+    "f": [
+     "Dices qué puesto quieres en la primera frase",
+     "Das ejemplos de lo que has hecho, no solo adjetivos",
+     "Combinas pasado simple y presente perfecto",
+     "Evitas contracciones y saludos informales"
+    ],
+    "q": [
+     [
+      "You saw this advert on a website: 'Small hotel needs a part-time receptionist. Good English needed.' Write an email to Ms Collins, the manager, to apply for the job.",
+      "Postula por correo al puesto de recepcionista de medio tiempo en un hotel."
+     ],
+     [
+      "A summer camp for children is looking for helpers who speak English and enjoy sport. Write an email to apply for the job.",
+      "Postula como ayudante en un campamento de verano para niños."
+     ],
+     [
+      "A café near your home wants someone to work at weekends. Write an email to the owner explaining why you are the right person.",
+      "Escribe al dueño de un café y explica por qué eres la persona ideal para los fines de semana."
+     ]
+    ],
+    "m": "Dear Ms Collins,\n\nI am writing to apply for the job of part-time receptionist, which I saw on your website last week.\n\nI am 22 years old and I am studying tourism. Last summer I worked in a small hostel, where I welcomed guests and answered the phone. Since then, I have also helped at my uncle's travel agency on Saturdays.\n\nI think I would be good at this job because I am organised and I enjoy talking to people. I speak Spanish and English, and I am learning Portuguese.\n\nI am available from Thursday to Sunday, and I could start next month. I have attached my CV.\n\nI look forward to hearing from you.\n\nYours sincerely,\nRenata Salas"
+   },
+   {
+    "id": "blog-post",
+    "i": "💻",
+    "t": "Entrada de blog",
+    "d": "Cuando compartes una experiencia personal y quieres que te comenten.",
+    "w": [
+     90,
+     140
+    ],
+    "s": [
+     [
+      "Título y saludo",
+      "Hi everyone! If you read my last post, you know that …",
+      "Pon un título claro y saluda como si hablaras con amigos."
+     ],
+     [
+      "El comienzo",
+      "This month I decided to …",
+      "Cuenta qué decidiste hacer y por qué."
+     ],
+     [
+      "Lo difícil y lo que cambió",
+      "The first week was … . However, things got easier when …",
+      "Muestra un problema con un detalle divertido y cómo mejoró."
+     ],
+     [
+      "Lo mejor",
+      "The best part has been …",
+      "Explica qué ganaste con la experiencia."
+     ],
+     [
+      "Consejo y pregunta",
+      "Would I recommend it? … . What about you?",
+      "Da tu opinión y haz una pregunta a los lectores."
+     ]
+    ],
+    "l": [
+     [
+      "Hi everyone!",
+      "¡Hola a todos!"
+     ],
+     [
+      "I used to …",
+      "Antes yo …"
+     ],
+     [
+      "I decided to …",
+      "Decidí …"
+     ],
+     [
+      "Things got easier when …",
+      "Todo se hizo más fácil cuando …"
+     ],
+     [
+      "The best part has been …",
+      "Lo mejor ha sido …"
+     ],
+     [
+      "Tell me in the comments!",
+      "¡Cuéntame en los comentarios!"
+     ]
+    ],
+    "f": [
+     "Escribes de forma cercana, como si hablaras",
+     "Incluyes un detalle divertido o sorprendente",
+     "Usas used to para hábitos del pasado",
+     "Terminas con una pregunta para los lectores"
+    ],
+    "q": [
+     [
+      "You have a blog about daily life. This month you changed one of your habits. Write a post about what you did and how you felt.",
+      "Escribe una entrada de blog sobre un hábito que cambiaste este mes."
+     ],
+     [
+      "Your language school has a student blog. Write a post about the funniest or most embarrassing moment you have had while learning a language.",
+      "Cuenta en el blog de tu escuela tu momento más gracioso aprendiendo un idioma."
+     ],
+     [
+      "You have just tried something for the first time, for example a sport, a dish or a dance class. Write a post about it for your blog.",
+      "Escribe una entrada sobre algo que acabas de probar por primera vez."
+     ]
+    ],
+    "m": "Thirty days of getting up at six\n\nHi everyone! If you read my last post, you know that I used to hate mornings. Well, this month I decided to get up at six every day.\n\nThe first week was awful. I was so tired that I put salt in my coffee! However, things got easier when I started going to bed before eleven.\n\nThe best part has been the silence. While everyone is sleeping, I read, stretch and have a proper breakfast. I haven't missed the bus once since I started.\n\nWould I recommend it? Yes, but don't change everything on the first day. Try getting up fifteen minutes earlier and see how you feel.\n\nWhat about you? Are you a morning person? Tell me in the comments!"
+   },
+   {
+    "id": "how-to",
+    "i": "📋",
+    "t": "Guía con consejos prácticos",
+    "d": "Cuando explicas a otras personas cómo hacer bien algo que tú conoces.",
+    "w": [
+     90,
+     140
+    ],
+    "s": [
+     [
+      "Título y gancho",
+      "How to … . Are you going to …? Don't worry!",
+      "Di de qué trata la guía y anima al lector."
+     ],
+     [
+      "Antes",
+      "Before you …, choose / check / download …",
+      "Explica qué hay que preparar y por qué."
+     ],
+     [
+      "Durante",
+      "During …, keep … . Make sure you …",
+      "Da los consejos más importantes con verbos en imperativo."
+     ],
+     [
+      "Un error común",
+      "If you …, don't … . You should … instead.",
+      "Avisa de un problema típico y da la solución."
+     ],
+     [
+      "Cierre",
+      "Finally, … . If you follow these tips, you'll …",
+      "Da el último consejo y di qué conseguirá el lector."
+     ]
+    ],
+    "l": [
+     [
+      "Before you travel, …",
+      "Antes de viajar, …"
+     ],
+     [
+      "Make sure you …",
+      "Asegúrate de …"
+     ],
+     [
+      "instead",
+      "en lugar de eso"
+     ],
+     [
+      "because",
+      "porque"
+     ],
+     [
+      "Finally, …",
+      "Por último, …"
+     ],
+     [
+      "If you follow these tips, …",
+      "Si sigues estos consejos, …"
+     ]
+    ],
+    "f": [
+     "Los consejos siguen un orden lógico",
+     "Explicas la razón de cada consejo",
+     "Usas imperativos, should y el primer condicional",
+     "Hablas directamente al lector con you"
+    ],
+    "q": [
+     [
+      "A travel website wants practical guides written by its readers. Write a guide called 'How to survive a long bus journey'.",
+      "Escribe una guía para sobrevivir a un viaje largo en autobús."
+     ],
+     [
+      "New students at your college find it hard to organise their time. Write a short guide with your best tips for the college website.",
+      "Escribe una guía para que los estudiantes nuevos organicen su tiempo."
+     ],
+     [
+      "A group of foreign visitors wants to go to a street market in your city. Write a guide that explains how to buy things, what to eat and what to be careful about.",
+      "Escribe una guía para visitantes sobre cómo comprar y comer en un mercado de tu ciudad."
+     ]
+    ],
+    "m": "How to survive a long bus journey\n\nAre you going to spend ten hours on a bus? Don't worry! With a little preparation, it can even be fun.\n\nBefore you travel, choose your seat carefully. If you feel sick easily, sit near the front. You should also download some films, because the internet often disappears in the mountains.\n\nDuring the journey, keep a jacket, some water and a snack next to you. Make sure you don't leave your money or documents in your suitcase. Carry them in a small bag instead. When the bus stops, get off and walk for a few minutes.\n\nFinally, try not to look at the clock all the time. If you follow these tips, you'll arrive tired but happy!"
+   },
+   {
+    "id": "tradition",
+    "i": "🎉",
+    "t": "Describir una costumbre",
+    "d": "Cuando explicas una fiesta o tradición a alguien de otro país.",
+    "w": [
+     90,
+     140
+    ],
+    "s": [
+     [
+      "Presenta la costumbre",
+      "In my family / town, the most important day of … is …",
+      "Di qué se celebra y por qué es especial."
+     ],
+     [
+      "Cuándo y dónde",
+      "It takes place on …, and it is celebrated …",
+      "Da la fecha y el lugar."
+     ],
+     [
+      "Qué pasa, en orden",
+      "First, … is prepared by … . Then everybody …",
+      "Cuenta el día paso a paso; usa alguna voz pasiva."
+     ],
+     [
+      "Lo que más te gusta",
+      "What I like most is … . That's when …",
+      "Elige un momento y explica qué sientes."
+     ],
+     [
+      "Invita al lector",
+      "If you are ever invited to …, bring …",
+      "Termina con un consejo para un visitante."
+     ]
+    ],
+    "l": [
+     [
+      "It takes place on …",
+      "Se realiza el …"
+     ],
+     [
+      "is celebrated",
+      "se celebra"
+     ],
+     [
+      "while",
+      "mientras"
+     ],
+     [
+      "are given to …",
+      "se dan a …"
+     ],
+     [
+      "What I like most is …",
+      "Lo que más me gusta es …"
+     ],
+     [
+      "If you are ever invited to …",
+      "Si algún día te invitan a …"
+     ]
+    ],
+    "f": [
+     "Explicas palabras que un extranjero no conoce",
+     "Cuentas el día en orden",
+     "Usas la voz pasiva al menos una vez",
+     "Das tu opinión personal, no solo datos"
+    ],
+    "q": [
+     [
+      "An international website is collecting descriptions of family traditions. Write about something special that your family does every year.",
+      "Describe algo especial que tu familia hace cada año para una web internacional."
+     ],
+     [
+      "An English friend is coming to your country during a local festival. Write a description of the festival and explain what people do.",
+      "Describe una fiesta local a un amigo inglés que va a visitarte."
+     ],
+     [
+      "Your teacher asks you to describe how people celebrate a wedding, a birthday or a new baby in your country.",
+      "Describe cómo se celebra en tu país una boda, un cumpleaños o un nacimiento."
+     ]
+    ],
+    "m": "In my family, the most important day of December is not Christmas Day: it's Tamale Day! Tamales are small packets of corn and meat, cooked in leaves.\n\nIt takes place on the 23rd, and it is celebrated at my grandmother's house. First, the corn is prepared by my uncles, while the children wash the leaves. Then everybody sits around a long table and makes more than a hundred tamales. In the evening, half of them are given to the neighbours.\n\nWhat I like most is the conversation. That's when we hear the funniest stories about my parents when they were young.\n\nIf you are ever invited to a day like this, bring an apron and an empty stomach. It's hard work, but nobody goes home hungry!"
+   }
+  ],
+  "voc": [
+   {
+    "i": "💰",
+    "es": "Dinero y ahorro",
+    "en": "Money and saving",
+    "v": [
+     [
+      "not spend (money)",
+      "save"
+     ],
+     [
+      "cheaper than usual",
+      "on sale"
+     ],
+     [
+      "get (money from work)",
+      "earn"
+     ],
+     [
+      "a good price",
+      "a bargain"
+     ],
+     [
+      "give (money) back",
+      "repay"
+     ],
+     [
+      "use (money) badly",
+      "waste"
+     ]
+    ],
+    "c": [
+     [
+      "open a bank account",
+      "abrir una cuenta bancaria"
+     ],
+     [
+      "borrow money from a friend",
+      "pedir dinero prestado a un amigo"
+     ],
+     [
+      "lend someone money",
+      "prestarle dinero a alguien"
+     ],
+     [
+      "be in debt",
+      "tener deudas"
+     ],
+     [
+      "pay the bills",
+      "pagar los recibos"
+     ],
+     [
+      "can't afford a car",
+      "no poder permitirse un auto"
+     ],
+     [
+      "ask for a discount",
+      "pedir un descuento"
+     ],
+     [
+      "take money out of the cash machine",
+      "sacar dinero del cajero"
+     ]
+    ],
+    "k": [
+     [
+      "I'm saving up for …",
+      "Para decir para qué ahorras"
+     ],
+     [
+      "It was worth every penny because …",
+      "Para explicar que algo valió lo que costó"
+     ],
+     [
+      "If I had more money, I would …",
+      "Para imaginar qué harías con más dinero"
+     ],
+     [
+      "I spend most of my money on …",
+      "Para contar en qué gastas más"
+     ]
+    ]
+   },
+   {
+    "i": "🌳",
+    "es": "Naturaleza y aire libre",
+    "en": "Nature and the outdoors",
+    "v": [
+     [
+      "go walking in the mountains",
+      "go hiking"
+     ],
+     [
+      "the animals of a place",
+      "wildlife"
+     ],
+     [
+      "sleep in a tent",
+      "camp"
+     ],
+     [
+      "beautiful places to look at",
+      "scenery"
+     ],
+     [
+      "going up quickly (path)",
+      "steep"
+     ],
+     [
+      "keep (nature) safe",
+      "protect"
+     ]
+    ],
+    "c": [
+     [
+      "breathe fresh air",
+      "respirar aire puro"
+     ],
+     [
+      "watch the sunset",
+      "ver la puesta de sol"
+     ],
+     [
+      "follow the path",
+      "seguir el sendero"
+     ],
+     [
+      "light a fire",
+      "encender una fogata"
+     ],
+     [
+      "pick up your rubbish",
+      "recoger tu basura"
+     ],
+     [
+      "a national park",
+      "un parque nacional"
+     ],
+     [
+      "be in danger",
+      "estar en peligro"
+     ],
+     [
+      "in the middle of nowhere",
+      "en medio de la nada"
+     ]
+    ],
+    "k": [
+     [
+      "As we were walking through …, we saw …",
+      "Para contar algo que viste en el camino"
+     ],
+     [
+      "I had never seen … before",
+      "Para decir que algo fue nuevo para ti"
+     ],
+     [
+      "If we don't look after …, …",
+      "Para avisar de un problema de la naturaleza"
+     ],
+     [
+      "Being in nature makes me feel …",
+      "Para describir cómo te sientes al aire libre"
+     ]
+    ]
+   },
+   {
+    "i": "🎬",
+    "es": "Películas y libros",
+    "en": "Films and books",
+    "v": [
+     [
+      "the story of a film",
+      "the plot"
+     ],
+     [
+      "very interesting (book)",
+      "gripping"
+     ],
+     [
+      "the person in a story",
+      "the character"
+     ],
+     [
+      "where and when a story happens",
+      "the setting"
+     ],
+     [
+      "the people who act",
+      "the cast"
+     ],
+     [
+      "a very popular film",
+      "a hit"
+     ]
+    ],
+    "c": [
+     [
+      "be based on a true story",
+      "estar basado en una historia real"
+     ],
+     [
+      "have a happy ending",
+      "tener un final feliz"
+     ],
+     [
+      "play the main role",
+      "hacer el papel principal"
+     ],
+     [
+      "watch it with subtitles",
+      "verla con subtítulos"
+     ],
+     [
+      "can't put a book down",
+      "no poder dejar de leer un libro"
+     ],
+     [
+      "come out next month",
+      "estrenarse el próximo mes"
+     ],
+     [
+      "It made me cry.",
+      "Me hizo llorar."
+     ],
+     [
+      "give away the ending",
+      "revelar el final"
+     ]
+    ],
+    "k": [
+     [
+      "It tells the story of …",
+      "Para resumir de qué trata"
+     ],
+     [
+      "The scene I remember best is …",
+      "Para hablar de un momento de la obra"
+     ],
+     [
+      "I'd recommend it to anyone who …",
+      "Para decir a quién le gustaría"
+     ],
+     [
+      "The book is better than the film because …",
+      "Para comparar un libro con su película"
+     ]
+    ]
+   },
+   {
+    "i": "🍽",
+    "es": "Comer fuera",
+    "en": "Eating out",
+    "v": [
+     [
+      "the list of food",
+      "the menu"
+     ],
+     [
+      "food before the main dish",
+      "a starter"
+     ],
+     [
+      "the sweet food at the end",
+      "dessert"
+     ],
+     [
+      "people who eat in a restaurant",
+      "customers"
+     ],
+     [
+      "with a strong, hot taste",
+      "spicy"
+     ],
+     [
+      "food from your region",
+      "local dishes"
+     ]
+    ],
+    "c": [
+     [
+      "book a table for two",
+      "reservar una mesa para dos"
+     ],
+     [
+      "order the soup",
+      "pedir la sopa"
+     ],
+     [
+      "leave a tip",
+      "dejar propina"
+     ],
+     [
+      "ask for the bill",
+      "pedir la cuenta"
+     ],
+     [
+      "split the bill",
+      "dividir la cuenta"
+     ],
+     [
+      "get a takeaway",
+      "pedir comida para llevar"
+     ],
+     [
+      "be allergic to nuts",
+      "ser alérgico a los frutos secos"
+     ],
+     [
+      "The service was slow.",
+      "La atención fue lenta."
+     ]
+    ],
+    "k": [
+     [
+      "The dish I'd recommend is …",
+      "Para sugerir un plato"
+     ],
+     [
+      "It was a bit too … for me",
+      "Para dar una crítica suave de la comida"
+     ],
+     [
+      "It's the perfect place to …",
+      "Para decir para qué ocasión sirve el lugar"
+     ],
+     [
+      "We had to wait …, but …",
+      "Para contar algo malo y compensarlo"
+     ]
+    ]
+   },
+   {
+    "i": "🏠",
+    "es": "Mudanza y vivienda",
+    "en": "Moving house",
+    "v": [
+     [
+      "leave your home for a new one",
+      "move out"
+     ],
+     [
+      "pay to live in a flat",
+      "rent"
+     ],
+     [
+      "the person who owns your flat",
+      "the landlord"
+     ],
+     [
+      "with a lot of space",
+      "spacious"
+     ],
+     [
+      "tables, beds and chairs",
+      "furniture"
+     ],
+     [
+      "the people who live near you",
+      "neighbours"
+     ]
+    ],
+    "c": [
+     [
+      "share a flat",
+      "compartir departamento"
+     ],
+     [
+      "pack your things in boxes",
+      "empacar tus cosas en cajas"
+     ],
+     [
+      "settle in",
+      "instalarse, acostumbrarse"
+     ],
+     [
+      "sign a contract",
+      "firmar un contrato"
+     ],
+     [
+      "paint the walls",
+      "pintar las paredes"
+     ],
+     [
+      "be close to the shops",
+      "estar cerca de las tiendas"
+     ],
+     [
+      "feel at home",
+      "sentirse como en casa"
+     ],
+     [
+      "live on your own",
+      "vivir solo"
+     ]
+    ],
+    "k": [
+     [
+      "I've lived here since …",
+      "Para decir desde cuándo vives en un lugar"
+     ],
+     [
+      "I'm looking for a place with …",
+      "Para explicar qué tipo de casa buscas"
+     ],
+     [
+      "The only problem with my flat is …",
+      "Para hablar de algo que no te gusta de tu casa"
+     ],
+     [
+      "It took me … to get used to …",
+      "Para contar cuánto tardaste en acostumbrarte"
+     ]
+    ]
+   },
+   {
+    "i": "🧸",
+    "es": "Infancia y recuerdos",
+    "en": "Childhood and memories",
+    "v": [
+     [
+      "when I was a child",
+      "as a child"
+     ],
+     [
+      "think of (the past)",
+      "remember"
+     ],
+     [
+      "become an adult",
+      "grow up"
+     ],
+     [
+      "very bad at listening to adults",
+      "naughty"
+     ],
+     [
+      "very surprised",
+      "amazed"
+     ],
+     [
+      "not remember",
+      "forget"
+     ]
+    ],
+    "c": [
+     [
+      "climb trees",
+      "trepar árboles"
+     ],
+     [
+      "play hide-and-seek",
+      "jugar a las escondidas"
+     ],
+     [
+      "get into trouble",
+      "meterse en problemas"
+     ],
+     [
+      "tell me off",
+      "regañarme"
+     ],
+     [
+      "my earliest memory",
+      "mi primer recuerdo"
+     ],
+     [
+      "spend the summer with my cousins",
+      "pasar el verano con mis primos"
+     ],
+     [
+      "lose touch with someone",
+      "perder el contacto con alguien"
+     ],
+     [
+      "look through old photos",
+      "mirar fotos viejas"
+     ]
+    ],
+    "k": [
+     [
+      "I'll never forget the day when …",
+      "Para empezar a contar un recuerdo importante"
+     ],
+     [
+      "We used to …, but now …",
+      "Para comparar el pasado con el presente"
+     ],
+     [
+      "It reminds me of …",
+      "Para decir qué recuerdo te trae algo"
+     ],
+     [
+      "Looking back, I realise that …",
+      "Para decir qué entiendes ahora del pasado"
+     ]
+    ]
+   }
+  ]
+ },
+ "B2": {
+  "pat": [
+   {
+    "id": "articulo-lectores",
+    "i": "📰",
+    "t": "Artículo para una revista",
+    "d": "Una revista pide textos amenos que enganchen a sus lectores.",
+    "w": [
+     140,
+     200
+    ],
+    "s": [
+     [
+      "Título y pregunta",
+      "When was the last time you …?",
+      "Elige un título llamativo y dirígete al lector."
+     ],
+     [
+      "La historia",
+      "It all started when …",
+      "Cuenta cómo empezó todo con detalles concretos."
+     ],
+     [
+      "Lo que cambió",
+      "Since then, I have made it a rule to …",
+      "Explica qué haces ahora y da un ejemplo."
+     ],
+     [
+      "El lado menos perfecto",
+      "Not every … is a success, of course. Even so, …",
+      "Admite un fallo con humor; te hará más creíble."
+     ],
+     [
+      "Cierre con invitación",
+      "So, are you brave enough to …?",
+      "Reta al lector y termina con una frase que se recuerde."
+     ]
+    ],
+    "l": [
+     [
+      "I think that is a pity.",
+      "Creo que es una lástima."
+     ],
+     [
+      "It all started when …",
+      "Todo empezó cuando …"
+     ],
+     [
+      "Having nothing better to do, …",
+      "Como no tenía nada mejor que hacer, …"
+     ],
+     [
+      "I have made it a rule to …",
+      "Me he puesto como norma …"
+     ],
+     [
+      "Even so, …",
+      "Aun así, …"
+     ],
+     [
+      "I ended up spending …",
+      "Terminé pasando …"
+     ]
+    ],
+    "f": [
+     "El título y la primera frase despiertan curiosidad",
+     "Hablas al lector de forma directa",
+     "Usas detalles concretos, no frases generales",
+     "El final invita a actuar o a pensar"
+    ],
+    "q": [
+     [
+      "A lifestyle magazine is looking for articles called 'A small habit that makes life more interesting'. Write an article about one of your habits.",
+      "Te piden un artículo sobre un pequeño hábito que hace la vida más interesante."
+     ],
+     [
+      "A student website wants articles on this question: What can we learn from people much older than us? Write your article.",
+      "Te piden un artículo sobre lo que se aprende de las personas mayores."
+     ],
+     [
+      "A food magazine has asked its readers to write about a dish that means a lot to them. Write an article explaining the story behind it.",
+      "Te piden un artículo sobre un plato importante para ti y la historia que hay detrás."
+     ]
+    ],
+    "m": "Why you should get lost once a month\n\nWhen was the last time you had no idea where you were? If you are like most people, your phone has probably made that impossible. I think that is a pity.\n\nIt all started when my battery died in a part of the city I had never visited. At first, I panicked. Then, having nothing better to do, I simply walked. Within an hour I had discovered a tiny bookshop, a bakery selling warm bread and a square full of people dancing.\n\nSince then, I have made it a rule to get lost once a month. I take a bus I don't know, get off at a random stop and leave my phone in my pocket.\n\nNot every trip is a success, of course. Once, I ended up spending the afternoon in a car park. Even so, I came home with a good story.\n\nSo, are you brave enough to try it? Choose a free afternoon and put the map away. You might be surprised by how little you know about the place you call home."
+   },
+   {
+    "id": "problema-solucion",
+    "i": "🧩",
+    "t": "Problema y soluciones",
+    "d": "Te piden explicar un problema y proponer cómo resolverlo.",
+    "w": [
+     140,
+     200
+    ],
+    "s": [
+     [
+      "Presenta el problema",
+      "In recent years, … has become a serious problem.",
+      "Nombra el problema y anuncia qué vas a tratar."
+     ],
+     [
+      "Causa y efecto",
+      "The problem stems largely from … . As a consequence, …",
+      "Explica de dónde viene y a quién perjudica."
+     ],
+     [
+      "Primera solución",
+      "One way to tackle this would be to …",
+      "Propón una medida concreta y di qué lograría."
+     ],
+     [
+      "Segunda solución",
+      "Another option is to …, for example through …",
+      "Añade otra medida distinta y reconoce sus límites."
+     ],
+     [
+      "Cierre",
+      "In short, … . If …, … would …",
+      "Resume y muestra el resultado con un condicional."
+     ]
+    ],
+    "l": [
+     [
+      "stems largely from",
+      "se debe en gran parte a"
+     ],
+     [
+      "As a consequence, …",
+      "Como consecuencia, …"
+     ],
+     [
+      "One way to tackle this would be to …",
+      "Una forma de enfrentar esto sería …"
+     ],
+     [
+      "This would not only … but also …",
+      "Esto no solo …, sino que también …"
+     ],
+     [
+      "Another option is to …",
+      "Otra opción es …"
+     ],
+     [
+      "In short, …",
+      "En pocas palabras, …"
+     ]
+    ],
+    "f": [
+     "Explicas la causa antes de dar soluciones",
+     "Cada solución responde a la causa que explicaste",
+     "Usas would y could para hablar de resultados posibles",
+     "Reconoces los límites de tus propuestas"
+    ],
+    "q": [
+     [
+      "Many cities have become extremely noisy. Write an essay explaining why this is a problem and suggesting ways to solve it.",
+      "Te piden explicar el problema del ruido en las ciudades y proponer soluciones."
+     ],
+     [
+      "A large amount of food is thrown away in school and office canteens. Write an essay on the causes of this problem and what could be done about it.",
+      "Te piden explicar por qué se desperdicia comida en los comedores y qué se podría hacer."
+     ],
+     [
+      "More and more teenagers sleep less than they should. Write an essay explaining the reasons and proposing solutions for families and schools.",
+      "Te piden explicar por qué los adolescentes duermen poco y dar soluciones."
+     ]
+    ],
+    "m": "In recent years, noise has become a serious problem in many cities. People complain about traffic, building work and loud music, and it is getting harder to find a quiet street. This essay will look at the main cause and suggest two solutions.\n\nThe problem stems largely from traffic. Drivers who are stuck in queues lose patience and use their horns, even though this achieves nothing. As a consequence, people who live near main roads sleep badly and find it difficult to concentrate.\n\nOne way to tackle this would be to create zones where only buses, bicycles and residents' cars are allowed. This would not only reduce noise but also make the streets safer.\n\nAnother option is to teach drivers about the effects of noise, for example through driving schools. Education is slow, but it changes habits that fines alone cannot change.\n\nIn short, noise is not something we simply have to accept. If councils limited traffic and drivers thought twice before using their horns, our cities would be far healthier places to live."
+   },
+   {
+    "id": "relato",
+    "i": "📖",
+    "t": "Relato con suspenso",
+    "d": "Te piden una historia que atrape y tenga un giro al final.",
+    "w": [
+     140,
+     200
+    ],
+    "s": [
+     [
+      "Arranque intrigante",
+      "Nobody had … for …, so … was astonished to …",
+      "Empieza con algo extraño, sin explicarlo todavía."
+     ],
+     [
+      "Contexto",
+      "She had come to … . Having …, she …",
+      "Cuenta por qué el personaje está ahí, en pasado perfecto."
+     ],
+     [
+      "Encuentro o problema",
+      "'…,' said a voice. Behind … sat …",
+      "Usa diálogo y detalles para subir la tensión."
+     ],
+     [
+      "Momento de duda",
+      "She looked at … . Then she looked at …",
+      "Muestra lo que siente con acciones, no con adjetivos."
+     ],
+     [
+      "Desenlace",
+      "By the time …, she had made up her mind.",
+      "Cierra con una decisión o una frase que sorprenda."
+     ]
+    ],
+    "l": [
+     [
+      "was astonished to see",
+      "se asombró al ver"
+     ],
+     [
+      "Having checked that …",
+      "Tras comprobar que …"
+     ],
+     [
+      "without a sound",
+      "sin hacer ruido"
+     ],
+     [
+      "He explained that …",
+      "Explicó que …"
+     ],
+     [
+      "By the time …",
+      "Para cuando …"
+     ],
+     [
+      "She had made up her mind.",
+      "Había tomado una decisión."
+     ]
+    ],
+    "f": [
+     "La primera frase plantea una intriga",
+     "Combinas pasado simple, continuo y perfecto",
+     "El diálogo está bien puntuado y hace avanzar la historia",
+     "El final cierra lo que planteaste al inicio"
+    ],
+    "q": [
+     [
+      "An English-language magazine is running a story competition. Your story must begin with this sentence: Nobody had opened the shop for three years, so Elena was astonished to see a light in the window.",
+      "Te piden un relato que empiece con la frase dada sobre una tienda cerrada."
+     ],
+     [
+      "Your college is publishing a collection of stories about unexpected meetings. Write a story that includes a stranger, a mistake and a train.",
+      "Te piden un relato con un desconocido, un error y un tren."
+     ],
+     [
+      "A website for young writers has asked for stories that end with these words: 'and that was the last time I ever told a lie'. Write your story.",
+      "Te piden un relato que termine con la frase dada sobre una mentira."
+     ]
+    ],
+    "m": "Nobody had opened the shop for three years, so Elena was astonished to see a light in the window.\n\nShe had come to the village to sell her grandfather's old clock shop, and the papers were already in her bag. Having checked that the street was empty, she pushed the door. It opened without a sound. Inside, every clock was ticking, and all of them showed the right time.\n\n'You're late,' said a voice. Behind the counter sat a boy of about fifteen, holding a tiny screwdriver. He explained that her grandfather had taught him to repair clocks, and that he had been coming every Friday to look after them. 'I promised him they would never stop,' he said quietly.\n\nElena looked at the papers. Then she looked at the boy's hands, which were covered in oil, just as her grandfather's had always been.\n\nBy the time the church bell rang, she had made up her mind. She tore the papers in two and pulled a chair towards the counter. 'Right,' she said. 'Where do we start?'"
+   },
+   {
+    "id": "email-delicado",
+    "i": "🤝",
+    "t": "Email diplomático",
+    "d": "Escribes a tu jefe, profesor o cliente sobre un asunto incómodo.",
+    "w": [
+     140,
+     200
+    ],
+    "s": [
+     [
+      "Asunto y motivo",
+      "I am writing about …, which I received …",
+      "Di de qué se trata sin quejarte todavía."
+     ],
+     [
+      "Algo positivo",
+      "First of all, I would like to thank you for …",
+      "Reconoce lo bueno para crear un tono amable."
+     ],
+     [
+      "El problema",
+      "However, I have noticed that …, which would be rather difficult for me.",
+      "Explica la dificultad con hechos, sin acusar."
+     ],
+     [
+      "Comprensión y propuesta",
+      "I understand that … . Would it be possible to …?",
+      "Muestra que ves el otro lado y ofrece una o dos salidas."
+     ],
+     [
+      "Cierre",
+      "I would be glad to discuss this … whenever it suits you.",
+      "Ofrece conversar y agradece de antemano."
+     ]
+    ],
+    "l": [
+     [
+      "First of all, …",
+      "Antes que nada, …"
+     ],
+     [
+      "I have noticed that …",
+      "He notado que …"
+     ],
+     [
+      "rather difficult",
+      "bastante difícil"
+     ],
+     [
+      "Would it be possible to …?",
+      "¿Sería posible …?"
+     ],
+     [
+      "Alternatively, …",
+      "Otra posibilidad es que …"
+     ],
+     [
+      "whenever it suits you",
+      "cuando le convenga"
+     ]
+    ],
+    "f": [
+     "El tono es amable y firme a la vez",
+     "Describes hechos, no culpas a nadie",
+     "Ofreces soluciones, no solo el problema",
+     "Usas would, could y preguntas indirectas"
+    ],
+    "q": [
+     [
+      "Your manager has sent you a new timetable and you have to work every weekend next month. Write an email explaining the problem and suggesting a solution.",
+      "Te piden escribir a tu jefe porque te toca trabajar todos los fines de semana."
+     ],
+     [
+      "You are doing a group project and your part is late because another student has not sent you any information. Write an email to your teacher explaining the situation and asking for more time.",
+      "Te piden explicar a tu profesor un retraso en un trabajo grupal y solicitar más tiempo."
+     ],
+     [
+      "A client has asked you to add a lot of extra work to a project without changing the price. Write an email explaining why this is difficult and offering alternatives.",
+      "Te piden responder a un cliente que quiere trabajo extra sin pagar más."
+     ]
+    ],
+    "m": "Subject: Weekend shifts in May\n\nDear Mr Harris,\n\nI am writing about the timetable for May, which I received this morning.\n\nFirst of all, I would like to thank you for giving me more responsibility over the last few months. I have enjoyed training the new assistants. However, I have noticed that I am expected to work all four weekends, which would be rather difficult for me. I am taking a course on Saturday mornings, as I mentioned when I joined the team.\n\nI understand that May is a busy month and that it is not easy to please everybody. Would it be possible to share the weekend shifts among more people? I would be happy to work every Sunday if I could have Saturdays free. Alternatively, I could swap two shifts with Laura, who has told me that she would like some extra hours.\n\nI would be glad to discuss this in person whenever it suits you. Thank you in advance for your understanding.\n\nKind regards,\nIván Rojas"
+   }
+  ],
+  "voc": [
+   {
+    "i": "📰",
+    "es": "Noticias y medios",
+    "en": "News and media",
+    "v": [
+     [
+      "to say on the news",
+      "to report / to cover"
+     ],
+     [
+      "not true (story)",
+      "false / made up"
+     ],
+     [
+      "main title of a news story",
+      "headline"
+     ],
+     [
+      "people who read or watch",
+      "readership / audience"
+     ],
+     [
+      "not fair to both sides",
+      "biased / one-sided"
+     ],
+     [
+      "to check (facts)",
+      "to verify / to fact-check"
+     ]
+    ],
+    "c": [
+     [
+      "breaking news",
+      "noticia de última hora"
+     ],
+     [
+      "to hit the headlines",
+      "salir en los titulares"
+     ],
+     [
+      "a reliable source",
+      "una fuente confiable"
+     ],
+     [
+      "to jump to conclusions",
+      "sacar conclusiones apresuradas"
+     ],
+     [
+      "to keep up to date",
+      "mantenerse al día"
+     ],
+     [
+      "an eye-catching photo",
+      "una foto llamativa"
+     ],
+     [
+      "to take something at face value",
+      "creer algo sin cuestionarlo"
+     ],
+     [
+      "freedom of the press",
+      "libertad de prensa"
+     ]
+    ],
+    "k": [
+     [
+      "Recent reports suggest that …",
+      "Introducir un dato reciente"
+     ],
+     [
+      "It remains unclear whether …",
+      "Mostrar que falta información"
+     ],
+     [
+      "What the headline fails to mention is …",
+      "Señalar algo omitido"
+     ],
+     [
+      "Before sharing a story, it is worth …",
+      "Aconsejar al lector"
+     ]
+    ]
+   },
+   {
+    "i": "🧳",
+    "es": "Turismo responsable",
+    "en": "Tourism",
+    "v": [
+     [
+      "a place to visit",
+      "a destination / a tourist spot"
+     ],
+     [
+      "too many tourists",
+      "overcrowding / mass tourism"
+     ],
+     [
+      "not known by many",
+      "off the beaten track / little-known"
+     ],
+     [
+      "to bring (visitors)",
+      "to attract / to draw"
+     ],
+     [
+      "place to stay",
+      "accommodation / lodging"
+     ],
+     [
+      "trip (short)",
+      "excursion / getaway"
+     ]
+    ],
+    "c": [
+     [
+      "the high season",
+      "la temporada alta"
+     ],
+     [
+      "to boost the local economy",
+      "impulsar la economía local"
+     ],
+     [
+      "to travel light",
+      "viajar con poco equipaje"
+     ],
+     [
+      "a once-in-a-lifetime experience",
+      "una experiencia única en la vida"
+     ],
+     [
+      "to respect local customs",
+      "respetar las costumbres locales"
+     ],
+     [
+      "a tourist trap",
+      "un lugar caro hecho para turistas"
+     ],
+     [
+      "to go backpacking",
+      "viajar de mochilero"
+     ],
+     [
+      "breathtaking views",
+      "vistas impresionantes"
+     ]
+    ],
+    "k": [
+     [
+      "Visitors are often unaware that …",
+      "Señalar algo que muchos ignoran"
+     ],
+     [
+      "What draws people to … is …",
+      "Explicar un atractivo"
+     ],
+     [
+      "Rather than …, travellers could …",
+      "Proponer una alternativa"
+     ],
+     [
+      "For local residents, this means …",
+      "Mostrar el efecto en la gente"
+     ]
+    ]
+   },
+   {
+    "i": "🛒",
+    "es": "Consumo y compras",
+    "en": "Shopping and consumer habits",
+    "v": [
+     [
+      "to buy",
+      "to purchase / to invest in"
+     ],
+     [
+      "buyer",
+      "consumer / customer"
+     ],
+     [
+      "too expensive",
+      "overpriced / costly"
+     ],
+     [
+      "to last a long time",
+      "to be durable / to be long-lasting"
+     ],
+     [
+      "to want very much",
+      "to long for / to crave"
+     ],
+     [
+      "advert that tricks people",
+      "misleading advertisement"
+     ]
+    ],
+    "c": [
+     [
+      "to shop around",
+      "comparar precios en varias tiendas"
+     ],
+     [
+      "an impulse buy",
+      "una compra por impulso"
+     ],
+     [
+      "value for money",
+      "buena relación calidad-precio"
+     ],
+     [
+      "to get a refund",
+      "obtener un reembolso"
+     ],
+     [
+      "second-hand clothes",
+      "ropa de segunda mano"
+     ],
+     [
+      "brand loyalty",
+      "fidelidad a una marca"
+     ],
+     [
+      "to live beyond your means",
+      "vivir por encima de tus posibilidades"
+     ],
+     [
+      "to fall for a trick",
+      "caer en una trampa"
+     ]
+    ],
+    "k": [
+     [
+      "We are constantly encouraged to …",
+      "Describir una presión social"
+     ],
+     [
+      "The true cost of … is …",
+      "Ir más allá del precio"
+     ],
+     [
+      "Before buying …, we should ask ourselves whether …",
+      "Invitar a reflexionar"
+     ],
+     [
+      "There is a growing demand for …",
+      "Describir una tendencia"
+     ]
+    ]
+   },
+   {
+    "i": "❤️",
+    "es": "Relaciones personales",
+    "en": "Relationships",
+    "v": [
+     [
+      "to understand someone's feelings",
+      "to empathise with / to relate to"
+     ],
+     [
+      "to stop being angry with",
+      "to forgive / to make peace with"
+     ],
+     [
+      "to trust",
+      "to rely on / to have faith in"
+     ],
+     [
+      "very good friends",
+      "close friends / lifelong friends"
+     ],
+     [
+      "to argue",
+      "to fall out / to quarrel"
+     ],
+     [
+      "to help (emotionally)",
+      "to support / to stand by"
+     ]
+    ],
+    "c": [
+     [
+      "to hit it off",
+      "congeniar enseguida"
+     ],
+     [
+      "to see eye to eye",
+      "estar de acuerdo"
+     ],
+     [
+      "to take someone for granted",
+      "no valorar a alguien"
+     ],
+     [
+      "to drift apart",
+      "distanciarse poco a poco"
+     ],
+     [
+      "to clear the air",
+      "aclarar las cosas"
+     ],
+     [
+      "a shoulder to cry on",
+      "un hombro en el que llorar"
+     ],
+     [
+      "to put yourself in someone's shoes",
+      "ponerse en el lugar de alguien"
+     ],
+     [
+      "mutual respect",
+      "respeto mutuo"
+     ]
+    ],
+    "k": [
+     [
+      "A friendship can only survive if …",
+      "Poner una condición"
+     ],
+     [
+      "What holds people together is …",
+      "Destacar lo esencial"
+     ],
+     [
+      "Misunderstandings often arise when …",
+      "Explicar un conflicto"
+     ],
+     [
+      "It takes courage to …",
+      "Valorar una actitud"
+     ]
+    ]
+   },
+   {
+    "i": "🧘",
+    "es": "Bienestar emocional",
+    "en": "Wellbeing",
+    "v": [
+     [
+      "very worried",
+      "anxious / on edge"
+     ],
+     [
+      "calm",
+      "relaxed / at ease"
+     ],
+     [
+      "to get better after a bad time",
+      "to bounce back / to recover"
+     ],
+     [
+      "too tired from work",
+      "burnt out / worn out"
+     ],
+     [
+      "to think about (calmly)",
+      "to reflect on / to consider"
+     ],
+     [
+      "bad for you",
+      "harmful / unhealthy"
+     ]
+    ],
+    "c": [
+     [
+      "to cope with stress",
+      "manejar el estrés"
+     ],
+     [
+      "to clear your head",
+      "despejar la mente"
+     ],
+     [
+      "to set limits",
+      "poner límites"
+     ],
+     [
+      "to bottle up your feelings",
+      "guardarse lo que uno siente"
+     ],
+     [
+      "peace of mind",
+      "tranquilidad mental"
+     ],
+     [
+      "to let off steam",
+      "desahogarse"
+     ],
+     [
+      "to have a good night's sleep",
+      "dormir bien toda la noche"
+     ],
+     [
+      "to boost your self-esteem",
+      "mejorar tu autoestima"
+     ]
+    ],
+    "k": [
+     [
+      "There is nothing wrong with …",
+      "Quitar culpa o vergüenza"
+     ],
+     [
+      "Small changes, such as …, can …",
+      "Dar un consejo realista"
+     ],
+     [
+      "It is easy to forget that …",
+      "Recordar algo básico"
+     ],
+     [
+      "The sooner we …, the …",
+      "Mostrar que conviene actuar pronto"
+     ]
+    ]
+   },
+   {
+    "i": "🏙",
+    "es": "Vivienda y vida urbana",
+    "en": "Housing and city life",
+    "v": [
+     [
+      "area near the city",
+      "suburb / outskirts"
+     ],
+     [
+      "tall building",
+      "high-rise / tower block"
+     ],
+     [
+      "to make (a building) new again",
+      "to renovate / to restore"
+     ],
+     [
+      "full of life",
+      "lively / vibrant"
+     ],
+     [
+      "person who lives in an area",
+      "resident / inhabitant"
+     ],
+     [
+      "small and narrow",
+      "cramped / tight"
+     ]
+    ],
+    "c": [
+     [
+      "affordable housing",
+      "vivienda a precios accesibles"
+     ],
+     [
+      "rush hour",
+      "hora punta"
+     ],
+     [
+      "within walking distance",
+      "a una distancia que se puede caminar"
+     ],
+     [
+      "to commute to work",
+      "viajar a diario al trabajo"
+     ],
+     [
+      "a residential area",
+      "una zona residencial"
+     ],
+     [
+      "the cost of living",
+      "el costo de vida"
+     ],
+     [
+      "a sense of community",
+      "un sentido de comunidad"
+     ],
+     [
+      "to be well connected",
+      "estar bien comunicado"
+     ]
+    ],
+    "k": [
+     [
+      "One of the biggest challenges facing cities is …",
+      "Presentar un problema general"
+     ],
+     [
+      "Living in the centre comes at a price: …",
+      "Señalar una desventaja"
+     ],
+     [
+      "If more parks were built, …",
+      "Imaginar un resultado"
+     ],
+     [
+      "It is hardly surprising that …",
+      "Mostrar que algo es lógico"
+     ]
+    ]
+   }
+  ]
+ },
+ "C1": {
+  "pat": [
+   {
+    "id": "carta-motivacion",
+    "i": "🎓",
+    "t": "Carta de motivación",
+    "d": "Para pedir una plaza en un programa, una beca o un voluntariado.",
+    "w": [
+     200,
+     260
+    ],
+    "s": [
+     [
+      "Motivo y presentación",
+      "As a … who has spent …, I believe I have …",
+      "Di a qué postulas y resume quién eres en una frase con personalidad."
+     ],
+     [
+      "Origen de tu interés",
+      "My interest in the field dates back to … . What had begun as … became …",
+      "Cuenta un momento real que explique tu interés."
+     ],
+     [
+      "Por qué lo necesitas",
+      "It was this experience that exposed … . Your programme addresses precisely …",
+      "Reconoce qué te falta y únelo con lo que ofrece el programa."
+     ],
+     [
+      "Qué aportas",
+      "In return, I would bring to the group … . On completing the course, I intend to …",
+      "Muestra qué gana el grupo contigo y qué harás después."
+     ],
+     [
+      "Cierre",
+      "I would welcome the opportunity to … . Thank you for your time and consideration.",
+      "Ofrece una entrevista y agradece con sobriedad."
+     ]
+    ],
+    "l": [
+     [
+      "dates back to",
+      "se remonta a"
+     ],
+     [
+      "What had begun as …",
+      "Lo que había empezado como …"
+     ],
+     [
+      "It was this experience that …",
+      "Fue esta experiencia la que …"
+     ],
+     [
+      "addresses precisely these gaps",
+      "cubre justamente estas carencias"
+     ],
+     [
+      "In return, …",
+      "A cambio, …"
+     ],
+     [
+      "On completing the course, …",
+      "Al terminar el curso, …"
+     ]
+    ],
+    "f": [
+     "Cada cualidad se demuestra con un hecho concreto",
+     "Conectas tus carencias con lo que ofrece el programa",
+     "Evitas frases hechas que podría usar cualquier candidato",
+     "Tono seguro, sin presumir"
+    ],
+    "q": [
+     [
+      "A university is offering places on a summer programme in a field that interests you. Write a letter to the selection committee explaining your motivation, your relevant experience and what you would contribute.",
+      "Pide una plaza en un programa de verano: motivación, experiencia y aporte."
+     ],
+     [
+      "An international organisation is looking for volunteers to spend three months restoring a historic village. Write a letter explaining why you wish to take part and how you would benefit from the experience.",
+      "Postula a un voluntariado de tres meses para restaurar un pueblo histórico."
+     ],
+     [
+      "A foundation awards grants to people who want to learn a traditional craft. Write a letter persuading the foundation that you deserve one and describing how you would use your new skills.",
+      "Convence a una fundación de darte una beca para aprender un oficio tradicional."
+     ]
+    ],
+    "m": "Dear Members of the Selection Committee,\n\nI am writing to apply for a place on your summer programme in science communication. As a biology graduate who has spent the past two years explaining frogs to eight-year-olds, I believe I have both the curiosity and the stamina that the course demands.\n\nMy interest in the field dates back to my time as a guide at a nature reserve. I soon realised that visitors forgot my figures within minutes, yet remembered every story. What had begun as a weekend activity gradually became the focus of my career, and I now design workshops for rural schools, many of which have no laboratory.\n\nIt was this experience that exposed the limits of what I could teach myself. While I can hold the attention of thirty children, I have little idea how to write for adults or how to measure whether my work has any lasting effect. Your programme, with its emphasis on writing and evaluation, addresses precisely these gaps.\n\nIn return, I would bring to the group a perspective from outside the big cities, as well as a collection of activities that require nothing more than paper, string and patience. On completing the course, I intend to produce a free guide for teachers with similarly limited resources.\n\nI would welcome the opportunity to discuss my application in an interview. Thank you for your time and consideration.\n\nYours faithfully,\nLorena Quispe"
+   },
+   {
+    "id": "carta-recomendacion",
+    "i": "🤝",
+    "t": "Carta de recomendación",
+    "d": "Para respaldar a alguien ante una empresa, una universidad o una institución.",
+    "w": [
+     200,
+     260
+    ],
+    "s": [
+     [
+      "Quién recomienda a quién",
+      "It is a pleasure to recommend … for … . I have known … for …",
+      "Di a quién recomiendas, para qué y de qué lo conoces."
+     ],
+     [
+      "Cualidad principal con prueba",
+      "What distinguishes … from … is … . This was never clearer than …",
+      "Elige una cualidad y demuéstrala con una escena."
+     ],
+     [
+      "Otras cualidades y un matiz",
+      "If I were to identify one area for improvement, it would be … ; that said, …",
+      "Añade virtudes y un punto débil menor: da credibilidad."
+     ],
+     [
+      "Recomendación firme",
+      "I have no hesitation in recommending …",
+      "Recomienda sin rodeos y di qué ganará quien lo elija."
+     ],
+     [
+      "Disponibilidad",
+      "Please feel free to contact me should you require any further information.",
+      "Ofrece más datos y firma con tu cargo."
+     ]
+    ],
+    "l": [
+     [
+      "To whom it may concern",
+      "A quien corresponda"
+     ],
+     [
+      "What distinguishes … from … is …",
+      "Lo que distingue a … de … es …"
+     ],
+     [
+      "This was never clearer than …",
+      "Esto nunca quedó más claro que …"
+     ],
+     [
+      "that said",
+      "dicho esto"
+     ],
+     [
+      "I have no hesitation in …",
+      "No dudo en …"
+     ],
+     [
+      "should you require any further information",
+      "si necesitara más información"
+     ]
+    ],
+    "f": [
+     "Explicas desde cuándo y cómo conoces a la persona",
+     "Cada elogio va acompañado de una prueba",
+     "Incluyes un matiz que hace creíble la carta",
+     "Mantienes un registro formal y cálido"
+    ],
+    "q": [
+     [
+      "A former colleague has applied for a post as an events coordinator and has asked you for a reference. Write a letter describing your colleague's strengths and recommending him or her for the post.",
+      "Recomienda a un antiguo colega para un puesto de coordinador de eventos."
+     ],
+     [
+      "A friend of yours would like to study abroad, and the university requires a letter from somebody who has worked with him or her on a community project. Write the letter.",
+      "Recomienda a un amigo ante una universidad por su trabajo en un proyecto comunitario."
+     ],
+     [
+      "Your town gives an annual award to a teacher who has made a difference. Write a letter to the organisers nominating one of your teachers and justifying your choice.",
+      "Propón a uno de tus profesores para un premio de tu ciudad y justifícalo."
+     ]
+    ],
+    "m": "To whom it may concern,\n\nIt is a pleasure to recommend Tomás Herrera for the post of events coordinator. I have known Tomás for four years, first as his tutor and later as his supervisor at the community arts centre which I manage.\n\nWhat distinguishes Tomás from other capable young people is his composure. This was never clearer than at last year's open-air concert, when a storm forced us to move two hundred people indoors with barely half an hour's notice. While others were still discussing the problem, Tomás had already found a hall, redirected the musicians and arranged for hot drinks to be served. Few of our guests even realised that anything had gone wrong.\n\nHe is equally impressive on quieter days. His budgets are meticulous, his emails are courteous, and volunteers ask to be placed on his team. If I were to identify one area for improvement, it would be his tendency to take on too much himself; that said, he has recently begun to delegate with growing confidence.\n\nI have no hesitation in recommending him. Any organisation that values both efficiency and kindness would be fortunate to have him, and we shall miss him a great deal.\n\nPlease feel free to contact me should you require any further information.\n\nYours faithfully,\nBeatriz Luna\nDirector"
+   },
+   {
+    "id": "perfil",
+    "i": "🧑",
+    "t": "Perfil de una persona",
+    "d": "Para retratar a alguien interesante en una revista, con escenas y citas.",
+    "w": [
+     200,
+     260
+    ],
+    "s": [
+     [
+      "Título y escena",
+      "At six in the morning, while …, … is …ing …",
+      "Muestra a la persona en acción antes de decir quién es."
+     ],
+     [
+      "Quién es",
+      "…, 58, has … for more than three decades. The daughter of …, she …",
+      "Da los datos básicos dentro de frases con movimiento."
+     ],
+     [
+      "El momento clave",
+      "… years ago, she refused to … . She was accused of … . It later emerged that …",
+      "Cuenta un episodio que revele su carácter."
+     ],
+     [
+      "Otra cara",
+      "Ask her about …, however, and she … . She would rather …",
+      "Muestra un contraste: lo que evita, lo que la entusiasma."
+     ],
+     [
+      "Imagen final",
+      "As I leave, she is …",
+      "Cierra con una escena, sin explicar la moraleja."
+     ]
+    ],
+    "l": [
+     [
+      "for more than three decades",
+      "durante más de tres décadas"
+     ],
+     [
+      "insists that",
+      "insiste en que"
+     ],
+     [
+      "do not add up",
+      "no cuadran"
+     ],
+     [
+      "It later emerged that …",
+      "Más tarde se supo que …"
+     ],
+     [
+      "She would rather …",
+      "Prefiere …"
+     ],
+     [
+      "is due to retire",
+      "está por jubilarse"
+     ]
+    ],
+    "f": [
+     "Muestras a la persona con acciones, no con adjetivos",
+     "Las citas son breves y revelan carácter",
+     "Intercalas datos sin que parezca un currículum",
+     "El final deja una imagen, no un resumen"
+    ],
+    "q": [
+     [
+      "A magazine is running a series called 'Unusual jobs, unusual people'. Write a profile of someone, real or imagined, whose work most of us never notice.",
+      "Escribe el perfil de alguien cuyo trabajo casi nadie nota."
+     ],
+     [
+      "Your local newspaper wants to publish profiles of residents who have quietly changed their neighbourhood. Write a profile of one of them.",
+      "Escribe el perfil de un vecino que ha cambiado su barrio sin hacer ruido."
+     ],
+     [
+      "A website about learning is collecting profiles of people who started something new after the age of sixty. Write one of these profiles.",
+      "Escribe el perfil de alguien que empezó algo nuevo después de los sesenta."
+     ]
+    ],
+    "m": "The woman who listens to bridges\n\nAt six in the morning, while the rest of the town is still asleep, Irene Salcedo is lying on her back beneath a railway bridge, tapping it gently with a small hammer. 'It sounds tired,' she says, and writes something down.\n\nIrene, 58, has inspected bridges for more than three decades. The daughter of a piano tuner, she grew up surrounded by strings and hammers, and insists that she never really changed trades. 'My father listened to pianos,' she shrugs. 'I listen to bigger ones.'\n\nAlthough modern sensors can detect a crack long before any human ear, colleagues still telephone her when the figures do not add up. Seven years ago, she refused to approve a bridge that every instrument had declared safe. She was accused of being stubborn. It later emerged that water had been seeping into one of its supports for years.\n\nAsk her about that episode, however, and she quickly changes the subject. She would rather talk about her apprentices, most of them half her age, whom she takes out before dawn so that they can learn what silence sounds like.\n\nShe is due to retire in the spring, though nobody who knows her quite believes it. As I leave, she is back under the bridge, eyes closed, waiting for an answer."
+   },
+   {
+    "id": "causa-efecto",
+    "i": "🔗",
+    "t": "Ensayo de causas y efectos",
+    "d": "Para explicar por qué ocurre un fenómeno y qué consecuencias puede tener.",
+    "w": [
+     200,
+     260
+    ],
+    "s": [
+     [
+      "Fenómeno y propósito",
+      "A generation ago, … . Today, however, … . This essay examines …",
+      "Muestra el cambio con un contraste y anuncia el análisis."
+     ],
+     [
+      "Causas",
+      "The most obvious cause is … . Equally significant is the fact that …",
+      "Ordena las causas: primero la evidente, luego la menos visible."
+     ],
+     [
+      "Efectos positivos",
+      "On the positive side, … should … and may …",
+      "Señala beneficios con verbos que expresen probabilidad."
+     ],
+     [
+      "Efectos negativos",
+      "Less welcome, perhaps, is the impact on …",
+      "Explica a quién perjudica y por qué."
+     ],
+     [
+      "Valoración",
+      "It would therefore be simplistic to … . Much will depend on whether …",
+      "Evita un juicio absoluto y di de qué depende el futuro."
+     ]
+    ],
+    "l": [
+     [
+      "a growing number of",
+      "un número cada vez mayor de"
+     ],
+     [
+      "what lies behind the trend",
+      "qué hay detrás de la tendencia"
+     ],
+     [
+      "Equally significant is the fact that …",
+      "Igual de importante es el hecho de que …"
+     ],
+     [
+      "Less welcome, perhaps, is …",
+      "Menos grato, quizás, es …"
+     ],
+     [
+      "It would therefore be simplistic to …",
+      "Por eso sería simplista …"
+     ],
+     [
+      "Much will depend on whether …",
+      "Mucho dependerá de si …"
+     ]
+    ],
+    "f": [
+     "Distingues causas inmediatas de causas de fondo",
+     "Relacionas cada efecto con una causa",
+     "Expresas probabilidad con may, should y might",
+     "La valoración final es matizada"
+    ],
+    "q": [
+     [
+      "In many cities, fewer young people are learning to drive than in the past. Write an essay examining the causes of this trend and its possible effects.",
+      "Analiza por qué menos jóvenes aprenden a manejar y qué efectos puede tener."
+     ],
+     [
+      "More people than ever are choosing to live alone. Write an essay discussing the reasons for this change and its consequences for cities and families.",
+      "Analiza por qué más gente vive sola y qué consecuencias tiene."
+     ],
+     [
+      "Many adults are returning to hobbies that involve working with their hands, such as pottery, baking or carpentry. Write an essay exploring what has caused this revival and what its effects might be.",
+      "Analiza el regreso de los pasatiempos manuales: causas y posibles efectos."
+     ]
+    ],
+    "m": "A generation ago, passing a driving test was regarded as a rite of passage. Today, however, a growing number of young adults show little interest in getting behind the wheel. This essay examines what lies behind the trend and considers its likely consequences.\n\nThe most obvious cause is financial. Once fuel, insurance and parking have been taken into account, a car can swallow a considerable share of a first salary. Equally significant is the fact that much of what once required a journey, from shopping to seeing friends, can now be done from home. As a result, the car has lost some of its power as a symbol of freedom.\n\nOn the positive side, fewer drivers should mean cleaner air and quieter streets, and may encourage councils to invest in buses and cycle lanes. Less welcome, perhaps, is the impact on those who live outside the cities. If demand for cars falls, garages may close, leaving rural families, who have no alternative, worse off than before.\n\nIt would therefore be simplistic to describe the trend as either good or bad. Much will depend on whether public transport improves quickly enough to replace what is being abandoned. Should that happen, future generations may find it hard to understand why anybody wanted to own a machine that spends most of its life parked."
+   }
+  ],
+  "voc": [
+   {
+    "i": "💊",
+    "es": "Salud y medicina",
+    "en": "Health and medicine",
+    "v": [
+     [
+      "long-lasting (illness)",
+      "chronic"
+     ],
+     [
+      "keep away (an illness)",
+      "ward off"
+     ],
+     [
+      "weak (after illness)",
+      "frail"
+     ],
+     [
+      "quick to spread",
+      "contagious"
+     ],
+     [
+      "find out what illness it is",
+      "diagnose"
+     ],
+     [
+      "way of life without exercise",
+      "sedentary lifestyle"
+     ]
+    ],
+    "c": [
+     [
+      "to be under the weather",
+      "no sentirse del todo bien"
+     ],
+     [
+      "to make a full recovery",
+      "recuperarse por completo"
+     ],
+     [
+      "side effects",
+      "efectos secundarios"
+     ],
+     [
+      "to build up resistance",
+      "desarrollar resistencia"
+     ],
+     [
+      "a balanced approach",
+      "un enfoque equilibrado"
+     ],
+     [
+      "to relieve the symptoms",
+      "aliviar los síntomas"
+     ],
+     [
+      "to be on the mend",
+      "estar en vías de recuperación"
+     ],
+     [
+      "preventive care",
+      "atención preventiva"
+     ]
+    ],
+    "k": [
+     [
+      "Prevention is rarely given the attention it …",
+      "para reclamar más importancia para algo"
+     ],
+     [
+      "There is mounting evidence that …",
+      "para introducir pruebas cada vez más sólidas"
+     ],
+     [
+      "Far too often, patients are left …",
+      "para denunciar un trato injusto"
+     ],
+     [
+      "What works for one person may …",
+      "para evitar una generalización"
+     ]
+    ]
+   },
+   {
+    "i": "🧠",
+    "es": "Mente y comportamiento",
+    "en": "Mind and behaviour",
+    "v": [
+     [
+      "natural (reaction)",
+      "instinctive"
+     ],
+     [
+      "often changing (mood)",
+      "volatile"
+     ],
+     [
+      "able to recover from problems",
+      "resilient"
+     ],
+     [
+      "delay (a task)",
+      "procrastinate"
+     ],
+     [
+      "too sure of yourself",
+      "overconfident"
+     ],
+     [
+      "reason for acting",
+      "motive"
+     ]
+    ],
+    "c": [
+     [
+      "to come to terms with a loss",
+      "asumir una pérdida"
+     ],
+     [
+      "a gut feeling",
+      "una corazonada"
+     ],
+     [
+      "to act on impulse",
+      "actuar por impulso"
+     ],
+     [
+      "to step out of your comfort zone",
+      "salir de tu zona de confort"
+     ],
+     [
+      "to jump on the bandwagon",
+      "sumarse a la moda"
+     ],
+     [
+      "peer pressure",
+      "presión del grupo"
+     ],
+     [
+      "to keep a cool head",
+      "mantener la cabeza fría"
+     ],
+     [
+      "an ingrained habit",
+      "un hábito muy arraigado"
+     ]
+    ],
+    "k": [
+     [
+      "We tend to overestimate … and underestimate …",
+      "para describir un error de juicio habitual"
+     ],
+     [
+      "Deep down, most of us …",
+      "para hablar de algo que no solemos admitir"
+     ],
+     [
+      "No sooner do we … than we …",
+      "para mostrar que una reacción llega enseguida"
+     ],
+     [
+      "What looks like … is often …",
+      "para revelar lo que hay detrás de una conducta"
+     ]
+    ]
+   },
+   {
+    "i": "🔬",
+    "es": "Ciencia e investigación",
+    "en": "Science and research",
+    "v": [
+     [
+      "show (that something is true)",
+      "demonstrate"
+     ],
+     [
+      "guess (based on facts)",
+      "hypothesis"
+     ],
+     [
+      "careful and exact",
+      "rigorous"
+     ],
+     [
+      "result (of a study)",
+      "finding"
+     ],
+     [
+      "look at closely",
+      "scrutinise"
+     ],
+     [
+      "against (a theory)",
+      "at odds with"
+     ]
+    ],
+    "c": [
+     [
+      "to carry out an experiment",
+      "realizar un experimento"
+     ],
+     [
+      "to shed light on a problem",
+      "arrojar luz sobre un problema"
+     ],
+     [
+      "to draw a conclusion",
+      "sacar una conclusión"
+     ],
+     [
+      "a representative sample",
+      "una muestra representativa"
+     ],
+     [
+      "to reach a consensus",
+      "llegar a un consenso"
+     ],
+     [
+      "to be open to interpretation",
+      "prestarse a interpretaciones"
+     ],
+     [
+      "trial and error",
+      "ensayo y error"
+     ],
+     [
+      "a field of study",
+      "un área de estudio"
+     ]
+    ],
+    "k": [
+     [
+      "The evidence points to …",
+      "para decir hacia dónde apuntan los datos"
+     ],
+     [
+      "These results should be treated with caution, since …",
+      "para reconocer los límites de un estudio"
+     ],
+     [
+      "It has long been assumed that …",
+      "para presentar una creencia que vas a cuestionar"
+     ],
+     [
+      "Further research is needed to …",
+      "para indicar lo que aún no se sabe"
+     ]
+    ]
+   },
+   {
+    "i": "💰",
+    "es": "Economía y consumo",
+    "en": "Economy and spending",
+    "v": [
+     [
+      "rise quickly (prices)",
+      "soar"
+     ],
+     [
+      "very poor",
+      "impoverished"
+     ],
+     [
+      "spend less than before",
+      "cut back"
+     ],
+     [
+      "too high (price)",
+      "exorbitant"
+     ],
+     [
+      "able to make money",
+      "lucrative"
+     ],
+     [
+      "money given to help",
+      "funding"
+     ]
+    ],
+    "c": [
+     [
+      "to make ends meet",
+      "llegar a fin de mes"
+     ],
+     [
+      "to cost an arm and a leg",
+      "costar un ojo de la cara"
+     ],
+     [
+      "disposable income",
+      "ingreso disponible"
+     ],
+     [
+      "to put money aside",
+      "apartar dinero"
+     ],
+     [
+      "a booming industry",
+      "un sector en pleno auge"
+     ],
+     [
+      "to be on a tight budget",
+      "tener un presupuesto ajustado"
+     ],
+     [
+      "planned obsolescence",
+      "obsolescencia programada"
+     ],
+     [
+      "to pick up the bill",
+      "hacerse cargo de la cuenta"
+     ]
+    ],
+    "k": [
+     [
+      "In purely financial terms, …",
+      "para limitar tu análisis al dinero"
+     ],
+     [
+      "Consumers are increasingly reluctant to …",
+      "para describir un cambio en los compradores"
+     ],
+     [
+      "The figures tell only part of the story: …",
+      "para ir más allá de los números"
+     ],
+     [
+      "No matter how attractive the price, …",
+      "para advertir de un costo oculto"
+     ]
+    ]
+   },
+   {
+    "i": "📺",
+    "es": "Información y opinión pública",
+    "en": "Information and public opinion",
+    "v": [
+     [
+      "make (news) seem more shocking",
+      "sensationalise"
+     ],
+     [
+      "believable",
+      "plausible"
+     ],
+     [
+      "not clear on purpose",
+      "evasive"
+     ],
+     [
+      "easily tricked",
+      "gullible"
+     ],
+     [
+      "hide (facts)",
+      "conceal"
+     ],
+     [
+      "make (a fact) known",
+      "disclose"
+     ]
+    ],
+    "c": [
+     [
+      "to spread like wildfire",
+      "correr como la pólvora"
+     ],
+     [
+      "to take something with a pinch of salt",
+      "tomar algo con cautela"
+     ],
+     [
+      "to sway public opinion",
+      "influir en la opinión pública"
+     ],
+     [
+      "to get the wrong end of the stick",
+      "entender todo al revés"
+     ],
+     [
+      "a conflict of interest",
+      "un conflicto de intereses"
+     ],
+     [
+      "to set the record straight",
+      "aclarar los hechos"
+     ],
+     [
+      "word of mouth",
+      "el boca a boca"
+     ],
+     [
+      "to read between the lines",
+      "leer entre líneas"
+     ]
+    ],
+    "k": [
+     [
+      "Contrary to popular belief, …",
+      "para corregir una idea muy extendida"
+     ],
+     [
+      "It is no coincidence that …",
+      "para insinuar que hay una causa"
+     ],
+     [
+      "Stripped of its dramatic language, the claim …",
+      "para analizar una afirmación con frialdad"
+     ],
+     [
+      "Those quick to condemn … would do well to …",
+      "para pedir prudencia a quienes critican"
+     ]
+    ]
+   },
+   {
+    "i": "🧳",
+    "es": "Viajes y choque cultural",
+    "en": "Travel and cultural contact",
+    "v": [
+     [
+      "strong wish to travel",
+      "wanderlust"
+     ],
+     [
+      "far from everything",
+      "secluded"
+     ],
+     [
+      "confused in a new place",
+      "disorientated"
+     ],
+     [
+      "open to other ways of life",
+      "broad-minded"
+     ],
+     [
+      "go through (a hard journey)",
+      "endure"
+     ],
+     [
+      "fixed idea about a group",
+      "stereotype"
+     ]
+    ],
+    "c": [
+     [
+      "to live like a local",
+      "vivir como la gente del lugar"
+     ],
+     [
+      "to live out of a suitcase",
+      "vivir con la maleta a cuestas"
+     ],
+     [
+      "to feel out of place",
+      "sentirse fuera de lugar"
+     ],
+     [
+      "to find your feet",
+      "adaptarse a un lugar nuevo"
+     ],
+     [
+      "a culture shock",
+      "un choque cultural"
+     ],
+     [
+      "to immerse yourself in the language",
+      "sumergirte en el idioma"
+     ],
+     [
+      "to overcome the language barrier",
+      "superar la barrera del idioma"
+     ],
+     [
+      "to be homesick",
+      "extrañar tu casa o tu país"
+     ]
+    ],
+    "k": [
+     [
+      "Nothing could have prepared me for …",
+      "para introducir una gran sorpresa"
+     ],
+     [
+      "It is only by leaving home that we …",
+      "para reflexionar sobre lo que enseña viajar"
+     ],
+     [
+      "What struck me most was not … but …",
+      "para destacar un detalle inesperado"
+     ],
+     [
+      "Beyond the postcard image, …",
+      "para mostrar la realidad detrás del tópico"
+     ]
+    ]
+   }
+  ]
+ },
+ "C2": {
+  "pat": [
+   {
+    "id": "reflective-essay",
+    "i": "🕰",
+    "t": "Ensayo reflexivo personal",
+    "d": "Cuando partes de algo pequeño y propio para llegar a una idea más amplia.",
+    "w": [
+     240,
+     300
+    ],
+    "s": [
+     [
+      "Objeto o escena",
+      "There is a … in … that has …, for … years, …",
+      "Abre con algo concreto y personal, con un toque de extrañeza."
+     ],
+     [
+      "Primera lectura",
+      "For a long time I put this down to … ; but I have begun to suspect that …",
+      "Da la explicación fácil y luego ponla en duda."
+     ],
+     [
+      "Del caso a la idea",
+      "We are taught to … . And yet … are seldom …",
+      "Pasa de tu experiencia a algo que nos ocurre a todos."
+     ],
+     [
+      "Duda honesta",
+      "I do not wish to make too much of this. What, then, separates … from …?",
+      "Cuestiona tu propia idea con una pregunta real."
+     ],
+     [
+      "Regreso",
+      "Now and then I …",
+      "Vuelve al objeto del inicio; que ahora signifique otra cosa."
+     ]
+    ],
+    "l": [
+     [
+      "I put this down to",
+      "lo atribuía a"
+     ],
+     [
+      "I have begun to suspect that",
+      "he empezado a sospechar que"
+     ],
+     [
+      "cannot bring ourselves to",
+      "no nos animamos a"
+     ],
+     [
+      "It is as though",
+      "Es como si"
+     ],
+     [
+      "I do not wish to make too much of this.",
+      "No quiero darle demasiada importancia a esto."
+     ],
+     [
+      "Now and then",
+      "De vez en cuando"
+     ]
+    ],
+    "f": [
+     "Partes de un detalle concreto, no de una idea abstracta",
+     "El pensamiento avanza: duda, corrige, descubre",
+     "El tono es íntimo sin caer en lo sentimental",
+     "El final retoma la imagen inicial con un nuevo sentido"
+    ],
+    "q": [
+     [
+      "A literary magazine is devoting an issue to objects that their owners refuse to throw away. Write a reflective essay about one such object and what it reveals about you.",
+      "Escribe un ensayo reflexivo sobre un objeto que no quieres botar."
+     ],
+     [
+      "An online journal has asked for personal essays entitled 'What I Was Wrong About'. Write an essay reflecting on a conviction you have abandoned and what replaced it.",
+      "Escribe un ensayo reflexivo sobre una convicción que abandonaste."
+     ],
+     [
+      "A collection of essays on everyday rituals is seeking contributions. Write a reflective essay on a small habit of yours, or of your family, and the meaning it has gradually acquired.",
+      "Escribe un ensayo reflexivo sobre un pequeño ritual cotidiano y su significado."
+     ]
+    ],
+    "m": "On Keeping a Broken Watch\n\nThere is a watch in my desk drawer that has insisted, for nineteen years, that it is twenty to four. It belonged to my grandfather, who wore it to every appointment of his life and was late for most of them.\n\nI have never had it mended. For a long time I put this down to laziness, and laziness no doubt played its part; but I have begun to suspect that something less flattering, or perhaps more tender, is at work. Repaired, it would be merely a watch. Stopped, it is an argument with time that my grandfather is still, improbably, winning.\n\nWe are taught to think of objects as servants, valuable only for as long as they are useful. And yet the things we cannot bring ourselves to throw away are seldom the useful ones. We hold on to keys to demolished houses, tickets to films we slept through, letters from people we no longer telephone. It is as though memory, distrusting itself, preferred to leave a deposit.\n\nI do not wish to make too much of this. A drawer full of relics can become a way of refusing the present, and I have known houses in which there was scarcely room for the living. What, then, separates keeping from clinging? Perhaps only this: whether the object opens a door or bars one.\n\nNow and then I take the watch out, wind it from habit and hold it to my ear. It says nothing, of course. But twice a day, at twenty to four, it is perfectly right, and I like to think he would have considered that punctual enough."
+   },
+   {
+    "id": "editorial",
+    "i": "🗞",
+    "t": "Editorial",
+    "d": "Cuando escribes en nombre de un periódico para fijar su postura sobre un asunto público.",
+    "w": [
+     240,
+     300
+    ],
+    "s": [
+     [
+      "El hecho",
+      "In the past … , … has lost … . No announcement was made, and …",
+      "Expón el asunto con datos sobrios y una primera nota crítica."
+     ],
+     [
+      "La versión oficial, desmontada",
+      "The official explanation, when one can be extracted, is that … . It is a curious charge.",
+      "Resume el argumento contrario y muestra su debilidad."
+     ],
+     [
+      "Lo que está en juego",
+      "Some will object that … . So … . But it is precisely in … that …",
+      "Admite la objeción y explica por qué el asunto importa."
+     ],
+     [
+      "Demanda concreta",
+      "This newspaper does not ask for … . We ask that … be …",
+      "Di exactamente qué pides, con subjuntivo formal."
+     ],
+     [
+      "Sentencia final",
+      "The cost would be modest; the alternative is not.",
+      "Cierra con una frase firme y memorable."
+     ]
+    ],
+    "l": [
+     [
+      "No announcement was made",
+      "No se hizo ningún anuncio"
+     ],
+     [
+      "It is a curious charge.",
+      "Es una acusación curiosa."
+     ],
+     [
+      "Some will object that",
+      "Habrá quien objete que"
+     ],
+     [
+      "it is precisely in such trifles that",
+      "es justamente en esas pequeñeces donde"
+     ],
+     [
+      "We ask that every bench … be replaced",
+      "Pedimos que cada banca … sea reemplazada"
+     ],
+     [
+      "it may well decide whether",
+      "bien puede decidir si"
+     ]
+    ],
+    "f": [
+     "Hablas como institución: we, nunca I",
+     "La postura es inequívoca desde la segunda idea",
+     "Desarmas el argumento contrario sin insultar",
+     "Pides medidas concretas y realizables"
+    ],
+    "q": [
+     [
+      "The public benches in your city centre have been disappearing without explanation. Write an editorial for the local newspaper setting out its position and calling for specific action.",
+      "Escribe el editorial de un periódico local sobre las bancas que desaparecen del centro."
+     ],
+     [
+      "The cinemas in your region have announced that they will no longer show films in their original language. Write an editorial for a cultural weekly responding to the decision.",
+      "Escribe el editorial de un semanario cultural sobre el fin del cine en idioma original."
+     ],
+     [
+      "Several schools in your area have replaced their school gardens with parking spaces. Write an editorial for a regional newspaper arguing for or against the change.",
+      "Escribe un editorial sobre los huertos escolares convertidos en estacionamientos."
+     ]
+    ],
+    "m": "The Case of the Vanishing Bench\n\nIn the past five years, by our own count, the city centre has lost more than a third of its public benches. No announcement was made, and no debate was held. They were removed for cleaning, or for roadworks, and simply never came back.\n\nThe official explanation, when one can be extracted, is that benches attract litter and loitering. It is a curious charge. Litter calls for bins, not for fewer seats, and 'loitering' is merely the name we give to resting when those who do it have bought nothing. What is being designed out of our streets is not disorder but the right to be there without a receipt.\n\nSome will object that the city has weightier matters to attend to. So it has. But it is precisely in such trifles that a place reveals whom it has in mind. For a healthy thirty-year-old, a missing bench is an irrelevance; for a woman of eighty carrying her shopping uphill, it may well decide whether she leaves the house at all.\n\nThis newspaper does not ask for monuments. We ask that every bench removed be replaced within three months, that none be taken away without public notice, and that those who plan our streets be required to walk them, just once, with a heavy bag and a bad knee.\n\nThe cost would be modest; the alternative is not. A city in which nobody may sit down has quietly told its oldest and weariest citizens to keep moving. They deserve a better answer, and somewhere to wait for it."
+   },
+   {
+    "id": "satire",
+    "i": "🎭",
+    "t": "Texto satírico",
+    "d": "Cuando criticas una costumbre fingiendo que la defiendes.",
+    "w": [
+     240,
+     300
+    ],
+    "s": [
+     [
+      "Tesis absurda, tono serio",
+      "Anyone can … . To be …, on the other hand, is an art.",
+      "Defiende lo absurdo con toda seriedad desde la primera línea."
+     ],
+     [
+      "Primera lección",
+      "Begin with … . When asked …, never … .",
+      "Da un consejo ridículo con un detalle muy reconocible."
+     ],
+     [
+      "Sube la apuesta",
+      "Should nobody be available to …, … . Experts have been known to …",
+      "Exagera un poco más en cada párrafo, sin perder la lógica."
+     ],
+     [
+      "Voz contraria",
+      "You will be warned by …, that is to say by people who … . Pay them no attention.",
+      "Deja que la sensatez asome en boca de quien ridiculizas."
+     ],
+     [
+      "Remate",
+      "Persevere, and one day …",
+      "Cierra con una frase elegante que revele la crítica."
+     ]
+    ],
+    "l": [
+     [
+      "on the other hand",
+      "en cambio"
+     ],
+     [
+      "is shamefully neglected",
+      "está vergonzosamente descuidado"
+     ],
+     [
+      "Should nobody be available",
+      "Si nadie estuviera disponible"
+     ],
+     [
+      "have been known to",
+      "se sabe que han llegado a"
+     ],
+     [
+      "that is to say",
+      "es decir"
+     ],
+     [
+      "with any luck",
+      "con un poco de suerte"
+     ]
+    ],
+    "f": [
+     "El narrador nunca guiña el ojo: mantiene la seriedad",
+     "La exageración parte de conductas reales",
+     "Ridiculizas una costumbre, no a una persona vulnerable",
+     "El remate deja clara la crítica sin explicarla"
+    ],
+    "q": [
+     [
+      "A humorous magazine is publishing mock guides to modern life. Write a satirical guide teaching readers how to appear extremely busy.",
+      "Escribe una guía satírica para parecer muy ocupado."
+     ],
+     [
+      "A website has invited satirical speeches in praise of things that everybody secretly hates. Write a piece celebrating the meeting that could have been an email.",
+      "Escribe un elogio satírico de la reunión que pudo ser un correo."
+     ],
+     [
+      "A student newspaper wants a satirical article on the way people photograph their food, their holidays and themselves. Write it in the voice of an enthusiastic expert.",
+      "Escribe un artículo satírico sobre fotografiarlo todo, con la voz de un experto entusiasta."
+     ]
+    ],
+    "m": "How to Be Terribly Busy: A Beginner's Guide\n\nAnyone can work hard. To be busy, on the other hand, truly and visibly busy, is an art, and one that is shamefully neglected in our schools.\n\nBegin with the greeting. When asked how you are, never reply 'fine', which suggests that you have had time to think about it. Sigh. Glance at an imaginary horizon. Then whisper 'busy', in the tone of a surgeon leaving the operating theatre. It is of no importance that you have spent the morning choosing a font.\n\nNext, master the calendar. An empty afternoon is a stain on one's character and must be covered up at once, ideally with a meeting. Should nobody be available to meet, arrange a preliminary discussion about when a meeting might be held. Experts have been known to live on these for years without producing so much as a paragraph.\n\nHolidays, admittedly, pose a challenge. The amateur switches off his phone and swims; the professional replies to messages from the sea, adding 'Sorry for the delay' after four minutes, so that colleagues may admire his devotion and, with any luck, feel guilty about their own sandcastles.\n\nYou will be warned by the idle, that is to say by people who have dinner with their children, that all this leads nowhere. Pay them no attention. They may have friends, hobbies and excellent digestion, but will anybody ever describe them as 'back-to-back until Thursday'?\n\nPersevere, and one day it will be said of you that you never had a moment to yourself. It would make a splendid epitaph, if only somebody could find the time to carve it."
+   },
+   {
+    "id": "literary-sketch",
+    "i": "⛰",
+    "t": "Crónica literaria de un lugar",
+    "d": "Cuando retratas un lugar y su gente con mirada de escritor.",
+    "w": [
+     240,
+     300
+    ],
+    "s": [
+     [
+      "Hora y umbral",
+      "At ten past five … belongs to … and to …",
+      "Sitúa al lector con una hora, un lugar y un personaje."
+     ],
+     [
+      "Galería de figuras",
+      "The passengers arrive singly, as if to … . A … with … . Two … sharing …",
+      "Pinta a varias personas con un solo detalle cada una."
+     ],
+     [
+      "El giro",
+      "Halfway across, … . It occurs to me that this is not … at all but …",
+      "Descubre qué es en realidad ese lugar para quienes lo usan."
+     ],
+     [
+      "La amenaza o el tiempo",
+      "A … is planned. It will …, and everyone I ask is …",
+      "Introduce lo que puede cambiar y deja ver la ambivalencia."
+     ],
+     [
+      "Salida",
+      "On the far shore they scatter … . I stay aboard …",
+      "Termina con un gesto o un diálogo mínimo, sin moraleja."
+     ]
+    ],
+    "l": [
+     [
+      "belongs to the gulls",
+      "pertenece a las gaviotas"
+     ],
+     [
+      "as if to a funeral",
+      "como si fueran a un funeral"
+     ],
+     [
+      "It occurs to me that",
+      "Se me ocurre que"
+     ],
+     [
+      "reduced to a handful of lights",
+      "reducido a un puñado de luces"
+     ],
+     [
+      "in the manner of people who",
+      "a la manera de quienes"
+     ],
+     [
+      "there is no need of one",
+      "no hace ninguna falta"
+     ]
+    ],
+    "f": [
+     "Eliges pocos detalles, todos reveladores",
+     "Sugieres en lugar de explicar",
+     "Varías el ritmo: frases largas y fragmentos breves",
+     "El lugar termina significando algo más que un lugar"
+    ],
+    "q": [
+     [
+      "A travel journal publishes short literary portraits of places that guidebooks ignore. Write one about a ferry, a bus station, a market or a similar place at an unusual hour.",
+      "Escribe una crónica literaria de un lugar de paso a una hora poco común."
+     ],
+     [
+      "An anthology called 'Last Days' is collecting pieces about places that are about to close or change for ever. Write a literary portrait of one such place.",
+      "Escribe una crónica literaria de un lugar que está por cerrar o cambiar."
+     ],
+     [
+      "A magazine wants portraits of a single street seen over the course of a day. Write one about a street you know well.",
+      "Escribe una crónica literaria de una calle que conoces a lo largo de un día."
+     ]
+    ],
+    "m": "The First Ferry\n\nAt ten past five the harbour belongs to the gulls and to a man called Ernesto, who sells coffee from a supermarket trolley and has never, he assures me, set foot on the boat.\n\nThe passengers arrive singly, as if to a funeral or a secret. A nurse with her shoes in a bag. Two brothers sharing one pair of gloves. A schoolboy mouthing the rivers of a continent he has not seen. Nobody speaks, though everybody nods, and in the economy of that nod one senses years of shared weather.\n\nThen the engine coughs, the ropes are thrown, and something loosens. Halfway across, with the town reduced to a handful of lights, the nurse begins to hum. The brothers argue in whispers about a goalkeeper. It occurs to me that this is not transport at all but a kind of floating kitchen, the one room in which these people are neither at work nor at home and may therefore, for twenty-two minutes, be themselves.\n\nA bridge is planned. It will do the journey in four minutes, and everyone I ask is in favour of it, loudly so, in the manner of people who praise a relative they do not intend to visit. 'Progress,' says the elder brother, and studies the water.\n\nOn the far shore they scatter without a goodbye, for there is no need of one. I stay aboard for the return. Ernesto is waiting where I left him, pouring a coffee I have not ordered. 'Well?' he asks. I tell him that it is only water. He looks pleased, and charges me double."
+   }
+  ],
+  "voc": [
+   {
+    "i": "🗣",
+    "es": "Lenguaje y comunicación",
+    "en": "Language and communication",
+    "v": [
+     [
+      "using too many words",
+      "verbose"
+     ],
+     [
+      "using few words",
+      "terse"
+     ],
+     [
+      "clear and easy to follow (prose)",
+      "lucid"
+     ],
+     [
+      "say indirectly",
+      "insinuate"
+     ],
+     [
+      "polite word for something unpleasant",
+      "euphemism"
+     ],
+     [
+      "able to speak well and movingly",
+      "eloquent"
+     ]
+    ],
+    "c": [
+     [
+      "to mince your words",
+      "andarse con rodeos"
+     ],
+     [
+      "to talk at cross purposes",
+      "hablar sin entenderse, de cosas distintas"
+     ],
+     [
+      "to put words in somebody's mouth",
+      "atribuir a alguien lo que no dijo"
+     ],
+     [
+      "a slip of the tongue",
+      "un lapsus"
+     ],
+     [
+      "to be lost in translation",
+      "perderse en la traducción"
+     ],
+     [
+      "to get straight to the point",
+      "ir directo al grano"
+     ],
+     [
+      "a turn of phrase",
+      "una manera de decir algo"
+     ],
+     [
+      "to drop a hint",
+      "lanzar una indirecta"
+     ]
+    ],
+    "k": [
+     [
+      "What goes unsaid is often …",
+      "para destacar lo que se calla"
+     ],
+     [
+      "To call this … is to …",
+      "para criticar una palabra mal elegida"
+     ],
+     [
+      "For want of a better word, …",
+      "para admitir que un término es aproximado"
+     ],
+     [
+      "It is one thing to …, quite another to …",
+      "para separar dos ideas que se confunden"
+     ]
+    ]
+   },
+   {
+    "i": "🕰",
+    "es": "Memoria y paso del tiempo",
+    "en": "Memory and the passing of time",
+    "v": [
+     [
+      "lasting a very short time",
+      "ephemeral"
+     ],
+     [
+      "impossible to forget",
+      "indelible"
+     ],
+     [
+      "sweet sadness about the past",
+      "wistfulness"
+     ],
+     [
+      "bring back (a memory)",
+      "rekindle"
+     ],
+     [
+      "unclear (memory)",
+      "hazy"
+     ],
+     [
+      "make (the past) look better",
+      "romanticise"
+     ]
+    ],
+    "c": [
+     [
+      "to take a trip down memory lane",
+      "hacer un viaje por los recuerdos"
+     ],
+     [
+      "to be lost in the mists of time",
+      "perderse en la noche de los tiempos"
+     ],
+     [
+      "with the benefit of hindsight",
+      "viéndolo en retrospectiva"
+     ],
+     [
+      "to jog somebody's memory",
+      "refrescarle la memoria a alguien"
+     ],
+     [
+      "a bygone era",
+      "una época pasada"
+     ],
+     [
+      "to fade into oblivion",
+      "caer en el olvido"
+     ],
+     [
+      "the ravages of time",
+      "los estragos del tiempo"
+     ],
+     [
+      "to live on borrowed time",
+      "tener los días contados"
+     ]
+    ],
+    "k": [
+     [
+      "Time has a way of …",
+      "para reflexionar sobre lo que hace el tiempo"
+     ],
+     [
+      "Little did I know then that …",
+      "para adelantar algo que ignorabas en el pasado"
+     ],
+     [
+      "Memory, it must be said, is …",
+      "para introducir una duda sobre los recuerdos"
+     ],
+     [
+      "What remains, when all else is forgotten, is …",
+      "para señalar lo que perdura"
+     ]
+    ]
+   },
+   {
+    "i": "🎭",
+    "es": "Carácter y temperamento",
+    "en": "Character and temperament",
+    "v": [
+     [
+      "talking little (person)",
+      "taciturn"
+     ],
+     [
+      "very careful about details",
+      "fastidious"
+     ],
+     [
+      "proud and unpleasant",
+      "haughty"
+     ],
+     [
+      "changing opinion often",
+      "fickle"
+     ],
+     [
+      "not afraid to speak honestly",
+      "outspoken"
+     ],
+     [
+      "acting morally superior",
+      "sanctimonious"
+     ]
+    ],
+    "c": [
+     [
+      "to wear your heart on your sleeve",
+      "mostrar abiertamente lo que se siente"
+     ],
+     [
+      "to have a chip on your shoulder",
+      "estar resentido por algo del pasado"
+     ],
+     [
+      "to be a law unto yourself",
+      "hacer lo que uno quiere, sin seguir reglas"
+     ],
+     [
+      "a wolf in sheep's clothing",
+      "un lobo con piel de cordero"
+     ],
+     [
+      "to be set in your ways",
+      "ser de costumbres fijas"
+     ],
+     [
+      "to blow your own trumpet",
+      "echarse flores"
+     ],
+     [
+      "to have a thick skin",
+      "ser inmune a las críticas"
+     ],
+     [
+      "to err on the side of caution",
+      "pecar de prudente"
+     ]
+    ],
+    "k": [
+     [
+      "For all his/her …, he/she remains …",
+      "para contrastar un rasgo con otro"
+     ],
+     [
+      "He/She is nothing if not …",
+      "para subrayar el rasgo más claro de alguien"
+     ],
+     [
+      "Behind the façade of … lay …",
+      "para revelar el carácter oculto"
+     ],
+     [
+      "Seldom have I met anyone so …",
+      "para elogiar o criticar con énfasis"
+     ]
+    ]
+   },
+   {
+    "i": "⛰",
+    "es": "Paisaje y atmósfera",
+    "en": "Landscape and atmosphere",
+    "v": [
+     [
+      "empty and sad (place)",
+      "desolate"
+     ],
+     [
+      "green and full of plants",
+      "lush"
+     ],
+     [
+      "quiet and peaceful",
+      "serene"
+     ],
+     [
+      "strange and worrying (silence)",
+      "eerie"
+     ],
+     [
+      "very large (plain)",
+      "boundless"
+     ],
+     [
+      "with sharp rocks (coast)",
+      "jagged"
+     ]
+    ],
+    "c": [
+     [
+      "to be shrouded in mist",
+      "estar envuelto en niebla"
+     ],
+     [
+      "as far as the eye can see",
+      "hasta donde alcanza la vista"
+     ],
+     [
+      "at the crack of dawn",
+      "al rayar el alba"
+     ],
+     [
+      "a stone's throw from the sea",
+      "a un paso del mar"
+     ],
+     [
+      "to cling to the hillside",
+      "aferrarse a la ladera"
+     ],
+     [
+      "a blanket of snow",
+      "un manto de nieve"
+     ],
+     [
+      "to be steeped in history",
+      "estar impregnado de historia"
+     ],
+     [
+      "the calm before the storm",
+      "la calma que precede a la tormenta"
+     ]
+    ],
+    "k": [
+     [
+      "On the horizon rose …",
+      "para presentar un paisaje con inversión"
+     ],
+     [
+      "There was something almost … about the light",
+      "para sugerir una atmósfera"
+     ],
+     [
+      "Gone were the …; in their place …",
+      "para describir un lugar transformado"
+     ],
+     [
+      "The silence was broken only by …",
+      "para crear tensión o calma"
+     ]
+    ]
+   },
+   {
+    "i": "🧭",
+    "es": "Liderazgo y decisiones",
+    "en": "Leadership and decision-making",
+    "v": [
+     [
+      "quick and firm (leader)",
+      "decisive"
+     ],
+     [
+      "too quick (decision)",
+      "rash"
+     ],
+     [
+      "careful and wise",
+      "judicious"
+     ],
+     [
+      "refusing to change (attitude)",
+      "intransigent"
+     ],
+     [
+      "calm down (a dispute)",
+      "defuse"
+     ],
+     [
+      "give up (control)",
+      "relinquish"
+     ]
+    ],
+    "c": [
+     [
+      "to bite the bullet",
+      "hacer de tripas corazón"
+     ],
+     [
+      "to weigh up the pros and cons",
+      "sopesar los pros y los contras"
+     ],
+     [
+      "to pass the buck",
+      "echarle la responsabilidad a otro"
+     ],
+     [
+      "to lead by example",
+      "predicar con el ejemplo"
+     ],
+     [
+      "to sit on the fence",
+      "no tomar partido"
+     ],
+     [
+      "to steer a middle course",
+      "buscar un término medio"
+     ],
+     [
+      "a foregone conclusion",
+      "un resultado que se daba por seguro"
+     ],
+     [
+      "to have the courage of your convictions",
+      "ser fiel a tus principios"
+     ]
+    ],
+    "k": [
+     [
+      "Faced with the choice between … and …, …",
+      "para plantear un dilema"
+     ],
+     [
+      "To delay any further would be to …",
+      "para insistir en que hay que decidir ya"
+     ],
+     [
+      "Hard as it may be to …, …",
+      "para reconocer lo difícil antes de pedirlo"
+     ],
+     [
+      "The onus is on … to …",
+      "para asignar una responsabilidad"
+     ]
+    ]
+   },
+   {
+    "i": "🃏",
+    "es": "Humor e ironía",
+    "en": "Humour and irony",
+    "v": [
+     [
+      "funny in a dry way",
+      "wry"
+     ],
+     [
+      "make fun of (an idea)",
+      "lampoon"
+     ],
+     [
+      "very silly (situation)",
+      "farcical"
+     ],
+     [
+      "unkind (joke)",
+      "caustic"
+     ],
+     [
+      "funny and clever",
+      "witty"
+     ],
+     [
+      "humorous copy of a style",
+      "parody"
+     ]
+    ],
+    "c": [
+     [
+      "tongue in cheek",
+      "medio en broma"
+     ],
+     [
+      "to take the sting out of a remark",
+      "quitarle dureza a un comentario"
+     ],
+     [
+      "to have the last laugh",
+      "reír el último"
+     ],
+     [
+      "gallows humour",
+      "humor negro ante la desgracia"
+     ],
+     [
+      "to be the butt of the joke",
+      "ser el blanco de las burlas"
+     ],
+     [
+      "to keep a straight face",
+      "aguantar la risa"
+     ],
+     [
+      "to see the funny side",
+      "verle el lado gracioso"
+     ],
+     [
+      "to add insult to injury",
+      "para colmo de males"
+     ]
+    ],
+    "k": [
+     [
+      "The irony, of course, is that …",
+      "para señalar una contradicción"
+     ],
+     [
+      "Delivered with perfect solemnity, …",
+      "para describir un humor serio en apariencia"
+     ],
+     [
+      "One could be forgiven for thinking that …",
+      "para criticar con ironía suave"
+     ],
+     [
+      "As if that were not enough, …",
+      "para añadir un detalle que exagera la situación"
+     ]
+    ]
+   }
+  ]
+ }
+}

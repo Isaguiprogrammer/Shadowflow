@@ -68,3 +68,214 @@ Q inference 5 | Why is the night difficult for Kate?
 r She can hear the birds | Los pájaros los oye por la mañana.
 o She works at night | No habla de su trabajo.
 > He sings every night!
+
+## airport-taxi | To the Airport, Please | Travel | dialogue | guion F=bf_isabella M=bm_lewis v=0.78
+F: Good morning. Can you take me to the airport, please?
+M: Of course. Is this your suitcase?
+F: Yes, the red one. And this small bag, too.
+M: What time is your plane?
+F: It's at ten. I'm going to Madrid to see my sister.
+M: Very nice! The airport is twenty minutes from here. We have a lot of time.
+F: Good. Wait! Please stop the car!
+M: What's the problem?
+F: My passport isn't in my bag. It's on the kitchen table!
+M: Don't worry. We can go back. Look, your house is just there!
+? Why does the woman stop the taxi? (Puedes responder en español.) | Her passport is at home, on the kitchen table. | passport/pasaporte ; home/house/casa/kitchen/cocina/table/mesa/bag/bolso/forgot/olvidó/olvido
+Q detail 3 | What colour is her suitcase?
++ Red | Ella dice «the red one».
+o Black | Nadie dice ese color.
+o Green | No se habla de nada verde.
+> Yes, the red one.
+Q detail 5 | Who is in Madrid?
++ The woman's sister | Viaja para verla.
+r The taxi driver | El taxista está aquí, con ella.
+o The woman's mother | No habla de su madre.
+> I'm going to Madrid to see my sister.
+Q detail 6 | How far is the airport?
++ Twenty minutes | Lo dice el taxista.
+r Ten minutes | Diez es la hora del avión.
+o Thirty minutes | Nadie dice ese número.
+> The airport is twenty minutes from here.
+Q reference 9 | "It's on the kitchen table!" What is "it"?
++ Her passport | Habla de lo que no está en su bolso.
+r Her small bag | El bolso lo tiene con ella.
+o Her phone | No dice nada del teléfono.
+> My passport isn't in my bag.
+Q inference 10 | Where is the taxi now?
++ Near the woman's house | El taxista la ve desde el carro.
+c At the airport | Todavía faltan veinte minutos.
+r Next to her sister's house | Su hermana vive en Madrid.
+> Look, your house is just there!
+
+## farm-trip | The Yellow Bus | School trip | announcement | guion N=bf_emma v=0.77
+N: Good morning, class! Today we are going to a farm. Please listen.
+N: Our bus is number four. It's the yellow bus, not the white one.
+N: At the farm, you can see cows, horses and some very small pigs. You can give food to the horses, but not to the pigs.
+N: We have lunch at one o'clock, under the big tree. Do you all have a sandwich and some water?
+N: It's cold today, so put on your coats. Mr Green, where is your coat? Teachers are cold, too!
+? What do the children need for the trip? (Puedes responder en español.) | They need a sandwich, some water and a coat. | sandwich/lunch/food/almuerzo/comida/sándwich/water/agua ; coat/coats/abrigo/abrigos/casaca/chaqueta/cold/frío
+Q detail 2 | Which bus is for the class?
++ The yellow one | Es el número cuatro, el amarillo.
+c The white one | Dice que el blanco no es.
+o The green one | Green es el apellido del profesor.
+> It's the yellow bus, not the white one.
+Q detail 3 | Which animals can the children give food to?
++ The horses | A ellos sí se les puede dar.
+c The pigs | «But not to the pigs».
+r The cows | Las vacas solo las van a ver.
+> You can give food to the horses, but not to the pigs.
+Q detail 4 | Where do they have lunch?
++ Under a tree | Comen debajo del árbol grande.
+o On the bus | El bus solo los lleva.
+o In a café | No habla de ninguna cafetería.
+> We have lunch at one o'clock, under the big tree.
+Q detail 5 | What is the weather like?
++ It's cold | Por eso piden ponerse el abrigo.
+o It's rainy | No habla de lluvia.
+c It's hot | Dice justo lo contrario.
+> It's cold today, so put on your coats.
+Q inference 5 | Who is Mr Green?
++ A teacher | «Teachers are cold, too» lo dice por él.
+r A farmer | Está con la clase, no en la granja.
+o A bus driver | No se habla del conductor.
+> Teachers are cold, too!
+
+## key-plant | The Key Under the Plant | Home | monologue | guion M=bm_daniel v=0.77
+M: Hi, Sara! It's Ben. Welcome to my flat! I'm at work now, but there is a key for you.
+M: The key is under the plant, next to the door. The plant is big and green.
+M: Your bed is in the living room. There's cheese and juice in the fridge, and the bread is on the table.
+M: My cat is called Sugar. She's friendly, but she loves cheese. Please close the kitchen door!
+M: I finish work at six. We can have dinner together. See you later!
+? Why does Sara need to close the kitchen door? (Puedes responder en español.) | The cat loves cheese, and the cheese is in the kitchen. | cat/sugar/gato/gata ; cheese/queso/food/comida/eat/comer/come/fridge/refrigerador
+Q detail 2 | Where is the key?
++ Under the plant | La planta está junto a la puerta.
+r On the table | En la mesa está el pan.
+r In the fridge | Ahí están el queso y el jugo.
+> The key is under the plant, next to the door.
+Q detail 3 | Where is Sara's bed?
++ In the living room | Va a dormir en la sala.
+o In Ben's bedroom | No habla de su dormitorio.
+r In the kitchen | En la cocina está la comida.
+> Your bed is in the living room.
+Q reference 4 | "She's friendly." Who is "she"?
++ The cat | Habla de Sugar, su gata.
+r Sara | A Sara le habla de «you».
+o Ben's sister | No habla de ninguna hermana.
+> My cat is called Sugar.
+Q detail 5 | What time does Ben finish work?
++ At six | Lo dice al final.
+o At five | No dice esa hora.
+o At eight | No dice esa hora.
+> I finish work at six.
+Q inference 1 | Where is Ben now?
++ At work | Por eso deja un mensaje.
+c At home | Sara llega y él no está.
+r At the door | En la puerta está la planta.
+> I'm at work now
+
+## small-shoes | I Can't Walk! | Shopping | dialogue | guion M=bm_george F=bf_lily v=0.78
+M: Excuse me. Do you have these shoes in black?
+F: Yes, we do. What size are you?
+M: I'm a forty-two.
+F: Here you are. Are they OK?
+M: No, they're very small. I can't walk!
+F: Really? Let me look. Yes, they're a forty-two.
+M: That's strange. My brown shoes are a forty-two, and they're fine.
+F: Sir, there is paper in the shoes. Take it out, please.
+M: Oh! Now they're perfect. How much are they?
+F: They're fifty pounds. The paper is free!
+? What is the problem with the new shoes? (Puedes responder en español.) | There is paper in the shoes, so they are small. | paper/papel ; shoe/shoes/zapato/zapatos/small/pequeño/pequeños/chico/chicos/inside/dentro/adentro/walk/caminar
+Q detail 1 | What colour shoes does he want?
++ Black | Las pide en negro.
+r Brown | Marrones son las que ya tiene.
+o White | No dice ese color.
+> Do you have these shoes in black?
+Q detail 3 | What size is he?
++ Forty-two | Es su talla de siempre.
+o Forty-four | Nadie dice ese número.
+r Fifty | Cincuenta es el precio.
+> I'm a forty-two.
+Q reference 8 | "Take it out, please." What is "it"?
++ The paper | Está dentro de los zapatos.
+r The shoe | El papel está en el zapato.
+o His foot | No habla de su pie.
+> Sir, there is paper in the shoes.
+Q detail 10 | How much are the shoes?
++ Fifty pounds | Lo dice la vendedora al final.
+o Fifteen pounds | Suena parecido, pero es «fifty».
+r Forty-two pounds | Cuarenta y dos es la talla.
+> They're fifty pounds.
+Q inference 9 | How is the man at the end?
++ Happy with the shoes | Dice que son perfectos.
+c Angry with the woman | No se enoja con ella.
+c Sad about the size | La talla es la correcta.
+> Now they're perfect.
+
+## radio-nine | Good Morning, Radio Nine | Radio | monologue | guion F=bf_alice v=0.78
+F: Good morning! This is Radio Nine, and I'm Ruby. It's seven o'clock on Monday.
+F: It's raining, so take your umbrella. There are a lot of cars on Park Road. Go to work by train today!
+F: Now, our morning game. Listen: I have four legs, but I can't walk. You can sit on me. What am I?
+F: Do you know? Call me before eight o'clock! You can win two tickets for the football match.
+F: And now, some music. This song is for my dad. He's sixty today. I love you, Dad!
+? What is the answer to Ruby's game, and why? (Puedes responder en español.) | It's a chair. It has four legs, and you can sit on it. | chair/silla/seat/asiento/sofa/sofá/stool/banco ; four/cuatro/leg/legs/patas/sit/sentar/sentarse/walk/camina/caminar
+Q detail 1 | What day is it?
++ Monday | Lo dice al saludar.
+o Friday | No dice ese día.
+o Sunday | No dice ese día.
+> It's seven o'clock on Monday.
+Q detail 2 | What is Ruby's idea for today?
++ Go by train | Hay muchos carros en la calle.
+c Go by car | Park Road está llena de carros.
+o Stay at home | Habla de ir al trabajo.
+> Go to work by train today!
+Q detail 4 | What can you win?
++ Football tickets | Son dos entradas para el partido.
+r An umbrella | El paraguas es por la lluvia.
+o A new chair | La silla es la respuesta del juego.
+> You can win two tickets for the football match.
+Q detail 4 | When can people call?
++ Before eight | Hay que llamar antes de las ocho.
+c After eight | A esa hora ya es tarde.
+o After nine | Nueve es el nombre de la radio.
+> Call me before eight o'clock!
+Q inference 5 | Why is today special for Ruby's dad?
++ It's his birthday | Hoy cumple sesenta años.
+r It's his first day at work | No habla de su trabajo.
+o He's at the football match | No dice que vaya al partido.
+> He's sixty today.
+
+## window-cleaner | The Man at the Window | Work | interview | guion F=bf_emma M=bm_fable v=0.78
+F: This is Leo. He cleans the windows of very tall buildings. Leo, do you like your job?
+M: Yes, I love it! I can see all the city, the mountains and the sea.
+F: What time do you start work?
+M: At six. I like the morning because it's quiet.
+F: Do people talk to you?
+M: No, they can't hear me. But they smile, and the children wave.
+F: And do you clean the windows at home, too?
+M: At home? No, never! My windows at home are very dirty!
+? Why does Leo like his job? (Puedes responder en español.) | He can see the city, the mountains and the sea, and it's quiet. | see/view/ver/vista/ve/city/ciudad/mountains/montañas/sea/mar ; quiet/tranquilo/tranquila/silencio/morning/mañana/city/ciudad/sea/mar/mountains/montañas/children/niños/smile/sonríen
+Q detail 1 | What does Leo clean?
++ Windows | Limpia las ventanas de edificios altos.
+o Offices | No trabaja dentro de los edificios.
+o Cars | No se habla de carros.
+> He cleans the windows of very tall buildings.
+Q detail 2 | What can he see from his work?
++ The sea | Ve la ciudad, las montañas y el mar.
+o A river | No menciona ningún río.
+r His house | De su casa habla al final.
+> I can see all the city, the mountains and the sea.
+Q detail 4 | Why does he like the morning?
++ It's quiet | A esa hora no hay ruido.
+o It's warm | No habla del calor.
+o It's short | No dice eso.
+> I like the morning because it's quiet.
+Q detail 6 | What do the children do?
++ They wave at him | Lo saludan con la mano.
+c They talk to him | No pueden hablar: el vidrio no deja oír.
+o They clean with him | Él limpia solo.
+> But they smile, and the children wave.
+Q inference 8 | What is funny about Leo?
++ His own windows aren't clean | Limpia las de otros y no las suyas.
+c He doesn't like tall buildings | Dice que le encanta su trabajo.
+r He can't see from his windows | Habla de suciedad, no de la vista.
+> My windows at home are very dirty!

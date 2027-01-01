@@ -136,3 +136,526 @@ c He trusts the new computers more than he trusts his own judgement | Mira por l
 r He's forgotten how to read the sky now that he's stopped working | Siempre dice lo mismo, y a propósito.
 e He believes that no forecast of any kind was ever worth making | El granjero le enseñó lo contrario.
 > I'm not a forecaster on Sundays.
+
+## nettle | Losing Beautifully | Puzzles | interview | guion M=bm_fable F=bf_emma
+M: Beatrice Holloway has been ruining people's breakfasts for thirty-six years. She sets the cryptic crossword that appears every Thursday under the name of Nettle. Why Nettle?
+F: Because it stings, and because you've only yourself to blame. You can see a nettle perfectly well. You put your hand in regardless.
+M: For anyone who's been spared, what makes a clue cryptic?
+F: It means exactly what it says, but it doesn't say what you think it does. The oldest chestnut of them all is "a flower in London". You think of roses. You're supposed to think of roses. But a river flows, so a river's a flow-er, and the answer's the Thames. I can't claim that one. It was old when my teachers were young.
+M: So you lie for a living.
+F: I never lie. That's the whole point. Lying would be easy. Everything that you need is there, in plain sight, and it's your own good sense that leads you astray. Conjurors will tell you much the same. The audience does most of the work.
+M: There must be some pleasure, though, in beating people.
+F: Now, that's where I'm misunderstood. Anyone can set a puzzle that nobody can solve. I could do you one before lunch. My job's to lose. It's to put up a good fight for, let's say, forty minutes, and then to lose so beautifully that you think it was all your own doing.
+M: That sounds like a description of a good parent.
+F: My children would want to check the clue.
+M: Do your solvers write to you?
+F: Constantly. I treasure the angry ones. They've always found a mistake, and it's always theirs, bar two. But there was a man in Carlisle who used to send me the finished grid. Every week for fourteen years. No letter, just the grid, cut out and posted. And then one week there were three squares empty. The week after that, there were nine.
+M: Ah.
+F: Yes. So I, well, I began to set them a little more gently. I didn't tell anyone. My editor asked if I was losing my touch, and I said that I very probably was.
+M: And did he finish them?
+F: For about a year. Then one of them came back complete, but in a different hand. Very neat. His wife's, I assumed. And at the bottom, for the first time in fourteen years, there was a note. It said, "He says to tell you that you've gone soft."
+M: What did you do?
+F: I gave him an absolute stinker. It seemed the least that I could do.
+? How can her clues mislead people without lying? | Everything they need is in the clue, but they misread it because of what they naturally assume. | everything/there/true/honest/plain/sight/information/says/words/meaning/double/two ; assume/assumption/assumptions/think/expect/misread/misunderstand/sense/themselves/own/wrong/obvious/roses
+? Why did she make the puzzles easier, and then harder again? | She wanted to help a solver whose mind was failing, but he noticed and wanted to be treated as an equal. | help/kind/kindness/gentle/failing/old/ill/memory/struggling/finish/squares/carlisle/sorry/pity ; noticed/soft/respect/challenge/equal/pride/proud/dignity/note/real/wanted/pity
+Q implication 2 | What does the name "Nettle" suggest about her solvers?
++ They walk into trouble with their eyes open | Ven la ortiga y meten la mano.
+c They can't possibly know what awaits them | «You can see a nettle perfectly well».
+r They take offence at the mildest of jokes | El escozor es del crucigrama.
+o They'd be better off spending time outdoors | La planta es solo una imagen.
+> You put your hand in regardless.
+Q inference 6 | What does she mean by "The audience does most of the work"?
++ Solvers are misled by their own assumptions | Su propio sentido común los despista.
+c Solvers are fed a small amount of false information | Ella nunca miente.
+r Solvers put more hours into the puzzle than she does | No compara horas de trabajo.
+o Solvers would benefit from a few lessons in magic | Los magos son solo una comparación.
+> it's your own good sense that leads you astray
+Q inference 8 | How does she define success?
++ Leaving solvers convinced that they won unaided | Pierde, y parece mérito de ellos.
+c Ensuring that hardly anyone gets to the last clue | Eso lo haría cualquiera.
+r Producing a complete puzzle in a single morning | Era un ejemplo de lo que no vale.
+e Giving every solver precisely the same experience | No dice nada tan general.
+> you think it was all your own doing
+Q tone 10 | How does she react to being compared to a good parent?
++ She jokes her way out of the compliment | Sus hijos no estarían tan seguros.
+c She accepts it as no more than her due | Lo pone en duda con humor.
+r She regrets that her children dislike puzzles | No dice que no les gusten.
+o She changes the subject because it hurts her | No hay señal de dolor.
+> My children would want to check the clue.
+Q inference 12 | What did the empty squares suggest to her?
++ That the man's powers were beginning to fail | De tres casillas a nueve en una semana.
+r That he was losing interest in her puzzles | Seguía enviándolos.
+c That her clues had become a good deal harder | Después los hizo más fáciles, por él.
+o That he was trying to draw her into a conversation | Nunca añadía una carta.
+> The week after that, there were nine.
+Q implication 14 | Why did she let her editor believe that she was losing her touch?
++ To keep a private act of kindness private | No se lo contó a nadie.
+c To prepare him for the news that she was retiring | Siguió con su trabajo.
+r To own up to a real decline in the quality of her work | Los hacía fáciles a propósito.
+o To persuade him to let her set fewer puzzles each month | No pide nada.
+> I didn't tell anyone.
+Q synthesis 18 | Why was "an absolute stinker" the right answer to the note?
++ It treated him once more as a worthy opponent | Él no quería que le tuvieran lástima.
+c It punished him for having been so ungrateful | Lo hace por respeto, no por venganza.
+r It proved to her editor that her talent was intact | La respuesta es para el lector.
+e It made certain that he would never write to her again | No buscaba librarse de él.
+> It seemed the least that I could do.
+
+## which-one | Which One Is Me? | Friendship | dialogue | guion M=bm_daniel F=bf_lily
+M: I've finished it. I finished it on Sunday, as a matter of fact. I thought I'd leave it a few days before I came round.
+F: That doesn't sound good.
+M: No, no, it's marvellous. It's terribly well observed. I laughed out loud at the husband, and that business with the boat, well, I had to put it down for a moment. No, it's a triumph, Nell.
+F: But?
+M: There's no but. I just feel that you might have warned me.
+F: Warned you about what?
+M: Oh, come on. The doctor.
+F: What about the doctor?
+M: A tall man with a past, who plays the cello and breaks everybody's heart? I played the cello, Nell.
+F: You played it for a term, Hugh. You sold it to buy a moped.
+M: I'm not offended. I want to be quite clear about that. I was rather moved, if anything. I only think that when one puts a person in a book, one might ring them up first. I've had Caroline on the phone, wanting to know if all that in Lisbon really happened.
+F: And what did you say?
+M: I said that I'd prefer not to discuss it.
+F: You've never been to Lisbon.
+M: Well, she doesn't know that.
+F: Hugh, I made him up. All of him. He only plays the cello because I needed something awkward for him to carry up the stairs.
+M: You're bound to say that. I expect the lawyers tell you to say that.
+F: I'm saying it because it's true. You're not the doctor.
+M: Right. I see. Well, that's a relief.
+F: You don't sound relieved.
+M: No, I am. It's only that, well, we've known each other for thirty-five years. One would've thought that something might have rubbed off. A turn of phrase, even.
+F: I never said that you weren't in it.
+M: Oh? Oh, well, now. Who?
+F: Which of them did you like least?
+M: That's easy. The brother-in-law. That insufferable man who turns up at the funeral and tells the widow about his knee. I don't know how you could bear to write him. He's so, what's the word, he honestly believes that the whole thing's about...
+F: More tea?
+M: About him. Just half a cup.
+F: He's very loyal, though. People tend to miss that. When everybody else has gone home, he's the one who stays behind and does the washing-up.
+M: Does he? I must have skipped that bit.
+F: I thought you might have. How is the knee, by the way?
+? Why isn't Hugh really relieved to learn that he isn't the doctor? | He was flattered to think that he was the romantic hero, and now he feels left out. | flattered/flattering/proud/vain/vanity/hero/romantic/attractive/handsome/liked/wanted/pleased/hoped ; disappointed/left out/ignored/not in/isn't in/forgotten/friend/friends/years/unimportant/book
+? Which character is Hugh, and how do we know? | The brother-in-law: he also has a bad knee and thinks that everything is about himself. | brother-in-law/brother in law/brother/funeral/insufferable/man he hates/liked least ; knee/himself/him/self-centred/selfish/about/vain/asks
+Q inference 3 | What does all this praise conceal?
++ A grievance that he hasn't yet voiced | Después dice que debió avisarle.
+c A poor opinion of the novel as a whole | La novela le gusta de verdad.
+r A painful memory of an accident at sea | La escena del barco es de la novela.
+o An ambition to become a writer himself | No se menciona.
+> No, it's a triumph, Nell.
+Q implication 10 | What is Nell pointing out about the cello?
++ His claim to be the doctor rests on very little | Lo tocó solo unos meses.
+c His gift for music was greater than he admits | Lo dejó enseguida.
+r His decision to sell it had upset her at the time | No dice que le importara.
+o His playing had been the inspiration for the book | Niega que haya relación.
+> You sold it to buy a moped.
+Q inference 13 | What was Hugh up to when he answered Caroline like that?
++ Encouraging a rumour that flattered him | Nunca ha estado en Lisboa, pero no lo dice.
+c Protecting a secret that he was ashamed of | No hay ningún secreto.
+r Shielding Nell from an embarrassing question | Lo hace por él, no por ella.
+o Discouraging Caroline from reading the novel | Nada indica que lo intente.
+> I said that I'd prefer not to discuss it.
+Q tone 21 | How does he feel at this point, whatever he says?
++ Hurt at the thought of having been left out | Esperaba aparecer aunque fuera en una frase.
+c Thankful that his private life is safe after all | Dice «relief», pero no lo parece.
+r Annoyed that she has copied the way he speaks | Le habría gustado que lo hiciera.
+e Certain that their friendship has come to an end | Solo está decepcionado.
+> One would've thought that something might have rubbed off.
+Q implication 26 | Why does Nell offer him tea at this precise moment?
++ He's describing his own failing without noticing it | Critica a quien cree que todo va de él.
+c She agrees with him and has nothing to add to it | Luego defiende al personaje.
+r She's stopped listening and wants to clear the table | Lo escucha muy bien.
+o She'd like him to go home before it gets any later | Le ofrece más, no lo despide.
+> More tea?
+Q implication 28 | What is she really telling him about the washing-up?
++ That she values him in spite of his faults | El personaje es él, y es leal.
+c That she finds the character as tiresome as he does | Lo está defendiendo.
+r That he ought to be more helpful when he visits her | Habla del personaje, no le pide nada.
+o That she's thinking of taking that scene out of the book | El libro ya está terminado.
+> He's very loyal, though.
+Q synthesis 30 | What is the central irony of the conversation?
++ He saw himself in the wrong character and detests the right one | Él es el cuñado de la rodilla.
+c He's understood at last what she's been trying to say all along | Sigue sin darse cuenta.
+r He's the only reader to have guessed who the doctor really was | El médico es inventado.
+e He's read the book so carelessly that he can't recall any of it | Recuerda al marido, el barco y al cuñado.
+> How is the knee, by the way?
+
+## viewpoint | The View from the Car Park | Travel | monologue | guion F=bf_isabella v=1.0
+F: For eleven years, I was paid to tell people where to look. I worked for a national park, I shan't say which, and it was my job to put up those little brown signs with a camera on them. "Viewpoint, two hundred metres." If you've ever stood on a windy ledge, photographing a lake in the company of forty strangers, there's a fair chance that I put you there.
+F: Now, you'd suppose that we chose the spots for their beauty. I'm afraid that we chose them for the drains. A viewpoint needs parking, it needs a flat bit, and it needs somewhere for a coach to turn round. There were finer views all over that valley, but there was nowhere to put the bins. So what you've got on your wall at home is, in all likelihood, the loveliest thing that can be seen from a place with adequate bins.
+F: What interested me, though, was what the sign did to people. They'd get out of the car, and they'd look at the sign first, and then at the lake. And then there was this tiny nod. It wasn't wonder. It was more like someone checking a delivery. The lake was as described. They'd sign for it, so to speak, with a photograph, and off they'd go. The average visit lasted just under four minutes. We were very proud of that figure. It did wonders for the parking.
+F: So, one spring, I did something rather naughty. I took a sign down. I told my manager that it had gone for repair. I wanted to see if people would wander about a bit, and find something for themselves. And do you know what they did? They stood round the hole. They could see that there'd been a post there, so they reasoned that this must be the place. One man photographed the hole.
+F: I used to tell that story to make fun of him. I've rather come round to him since. He could see that somebody had made up his mind for him, and he, at least, took a picture of it. The rest of us take a picture of the lake, and imagine that we found it.
+F: I'm retired now. I walk there most mornings with the dog, who has no interest in lakes. He stops where he likes, generally at something dreadful, and I have to stand there and wait for him. And it's the strangest thing. In two years of looking at nothing in particular, I've seen an otter, and a wedding, and the fog coming up the valley like milk. I've been tempted, once or twice, to put up a sign.
+? What did the speaker learn when she took the sign down? | People still gathered at the hole: they were so used to being told where to look that they didn't explore. | hole/stood/gathered/same/place/post/still/stayed ; told/guided/directed/explore/wander/themselves/habit/used/depend/follow/decide/choose
+? Why does she see more now than she did before? | Because the dog makes her stop anywhere, and she isn't looking for anything in particular. | dog/stop/stops/wait/waits/waiting/slow/slowly/time/patient ; nothing/particular/looking/expect/expecting/expectation/chance/random/plan/sign/unexpected/surprise
+Q tone 2 | What is the effect of the remark about "adequate bins"?
++ It mischievously punctures the romance of a famous view | Detrás de la belleza hay cubos de basura.
+c It pays tribute to the care that went into choosing the spot | Eligieron por razones prácticas.
+r It betrays her indignation at the litter that tourists leave | No se queja de la basura.
+o It expresses her regret at having left so satisfying a job | No dice que lo eche de menos.
+> I'm afraid that we chose them for the drains.
+Q inference 3 | What does the image of the delivery convey?
++ Visitors were ticking off something that they already expected | Comprobaban que el lago era como decía el cartel.
+c Visitors were overwhelmed by a sight that no sign could describe | «It wasn't wonder».
+r Visitors were irritated at having to sign before they could go in | «Sign for it» es una metáfora.
+o Visitors were worried that the lake had been damaged in some way | No se menciona.
+> The lake was as described.
+Q implication 3 | Why is there irony in the pride that they took in the figure?
++ The park measured its success by how soon people left | Menos tiempo, más sitio para aparcar.
+c The park had hoped that people would linger by the lake | Le convenía que se fueran pronto.
+r The figure had been invented to please her superiors | Nada dice que fuera falso.
+o The figure took no account of those who came on foot | No habla de ellos.
+> It did wonders for the parking.
+Q inference 4 | What did her experiment reveal?
++ People's obedience had outlived the sign | Sin cartel, buscaron dónde había estado.
+c People soon learn to explore if left alone | Se quedaron junto al agujero.
+r People resent it when a sign is being repaired | No protestaron.
+e People are wholly blind to what surrounds them | Vieron el agujero y razonaron.
+> they reasoned that this must be the place
+Q implication 5 | Why does she now think better of the man?
++ He'd at least recorded that he was being led | Fotografió la decisión de otro.
+c He'd discovered a finer view than any of hers | Solo fotografió el agujero.
+r He'd guessed that she had taken the post away | No sabía quién había sido.
+o He'd been kind enough to laugh at her story | Ella no dice que hablaran.
+> The rest of us take a picture of the lake, and imagine that we found it.
+Q inference 6 | What have her walks with the dog shown her?
++ The best sights come to those who aren't hunting for them | Ve más sin buscar nada.
+c A walk is wasted unless it has a clear destination | Se para donde quiere el perro.
+r Animals take more pleasure in scenery than we do | Al perro no le interesan los lagos.
+e Nobody who uses a camera ever sees anything of value | No llega a afirmar eso.
+> In two years of looking at nothing in particular
+Q synthesis 6 | Why is her final sentence ironic?
++ A sign would destroy the very thing that she wants to share | Señalarlo acabaría con la sorpresa.
+c A sign would prove that her old job had been worthwhile | Toda la charla lo pone en duda.
+r A sign would be of no use to walkers when the fog came up | La niebla es una de las cosas que vio.
+o A sign would need the approval of her former manager | No es lo que le preocupa.
+> I've been tempted, once or twice, to put up a sign.
+
+## referee | Paid to Be Wrong | Sport | interview | guion F=bf_isabella M=bm_george v=1.0
+F: You refereed professionally for twenty-two years. When people recognise you in the street, what do they say?
+M: They tell me about one afternoon in November, as a rule. I gave a penalty in the last minute that, I now accept, existed only in my imagination. I took charge of nine hundred matches, and I'm remembered for four seconds of one of them.
+F: Does that rankle?
+M: It used to. Then it dawned on me that it was rather a compliment. Nobody writes to a plumber to say that the tap was fine. If I'd been consistently dreadful, they wouldn't have singled out the one.
+F: What did you do when you realised, on the pitch, that you'd got it wrong?
+M: Ah. There's a temptation, and every referee knows it, to even things up. You've robbed one side, so you find them a little something ten minutes later. It feels like justice. In fact, you've now made two mistakes, and the second one you made on purpose.
+F: So you simply carry on?
+M: You carry on, looking like a man who's never doubted anything in his life. That's the part that they can't teach. Players will forgive you for being wrong. They won't forgive you for wondering.
+F: That strikes me as rather a bleak view of authority.
+M: Do you think so? I find it quite consoling. Everyone supposed that I was there to get it right. I came to believe that I was there so that it could be over. Somebody has to say, "That's that." Otherwise, twenty-two grown men would still be standing in the mud, arguing about a Tuesday in nineteen ninety-four.
+F: And yet they've now got cameras to do it for them.
+M: They have, and the cameras are marvellous. They've shown beyond all doubt that nobody agrees about what they're looking at. We used to have one man being wrong in two seconds. Now we have five people being uncertain for four minutes.
+F: You sound almost pleased.
+M: I wouldn't go so far as to say pleased. My wife says that I watch the replays with a certain expression.
+F: You must have been tempted to say sorry for that penalty.
+M: Oh, I've tried. The goalkeeper runs a garden centre now, not far from me. I went in one spring to buy a hedge, and he served me without a flicker. I thought, well, there we are, time heals.
+F: How very civilised.
+M: It was, until I'd planted it. I'd asked for something that would stay below the kitchen window. That was eight years ago. It's now level with the bedroom.
+F: And you've never gone back to complain?
+M: Certainly not. The man's decision is final.
+? Why does he regard being remembered for one mistake as a compliment? | It means that the rest of his matches were good enough for nobody to mention them. | mistake/one/rest/matches/other/others/nine hundred ; good/fine/well/notice/noticed/mention/right/complain/dreadful
+? What does he believe a referee is really for? | To bring an argument to an end, rather than to be right every time. | end/over/finish/decide/decision/settle/stop/argument ; right/correct/wrong/arguing/accept/certain/rather
+Q tone 2 | How does he describe the penalty?
++ With a wry admission that there'd been no foul | «Existed only in my imagination».
+c With lingering conviction that he'd been right | Ya acepta que se equivocó.
+r With resentment towards the player who fell | No culpa a ningún jugador.
+o With relief that so few people had noticed | Todos se lo recuerdan.
+> existed only in my imagination
+Q inference 4 | What is the point of the comparison with the plumber?
++ Good work passes without comment | Nadie escribe para decir que todo salió bien.
+r Manual work is undervalued by the public | Habla de errores, no de oficios.
+c Praise matters more than criticism does | Nadie lo elogia, y lo acepta.
+o Referees ought to be paid rather better | No menciona el sueldo.
+> Nobody writes to a plumber to say that the tap was fine.
+Q inference 6 | Why does he reject the idea of evening things up?
++ It turns an honest error into a dishonest one | El segundo error ya es a propósito.
+c It rarely satisfies the side that was robbed | El problema es moral, no si funciona.
+r It takes up to ten minutes of playing time | Diez minutos es cuándo llega la ocasión.
+e It's a trick known only to corrupt referees | «Every referee knows it».
+> the second one you made on purpose
+Q inference 8 | What would players find unforgivable?
++ A referee who showed any doubt | Perdonan el error, no la duda.
+c A referee who got something wrong | Eso sí lo perdonan.
+o A referee who spoke to the crowd | No habla del público.
+r A referee who was never in doubt | Así es como debe parecer.
+> They won't forgive you for wondering.
+Q tone 12 | What does he really think the cameras have achieved?
++ They've merely made disagreement slower | Antes dos segundos, ahora cuatro minutos.
+c They've finally put an end to disputes | Muestran que nadie está de acuerdo.
+r They've proved that his penalty was correct | No dice eso.
+o They've made the job less lonely | No habla de soledad.
+> Now we have five people being uncertain for four minutes.
+Q implication 14 | What is "a certain expression" likely to be?
++ Ill-concealed satisfaction | No lo admite, pero disfruta viéndolos dudar.
+c Genuine bewilderment | Entiende muy bien lo que pasa.
+r Lasting remorse | Aquí mira los errores de otros.
+o Polite boredom | Ve las repeticiones con gusto.
+> I wouldn't go so far as to say pleased.
+Q synthesis 20 | What does his final line convey?
++ He accepts the goalkeeper's revenge as fair play | Usa la regla del árbitro contra sí mismo.
+c He intends to appeal against what was done to him | «Certainly not».
+r He believes that the hedge was an honest mistake | Sospecha que fue una venganza.
+o He regrets having given up refereeing so early | No habla de eso.
+> The man's decision is final.
+
+## committee-seat | It's Nothing, Really | Institutions | dialogue | guion F=bf_emma M=bm_fable v=0.97
+F: Edmund, have you got a minute? It's nothing, really.
+M: In my experience, Harriet, "nothing" has a way of lasting three years.
+F: You've such a gift for putting things. It's precisely what we were saying on Thursday.
+M: Who's "we"?
+F: The committee. Your name came up.
+M: In what capacity?
+F: Warmly. You'll have heard that Desmond's stepping down as chair. For his health.
+M: I saw Desmond on Sunday. He was up a ladder.
+F: Well, quite. He's looking so much better already.
+M: Harriet, I don't want to chair the committee.
+F: Heavens, nobody's asking you to! I said as much to the others. I said, "He'd be far too busy, and he'd be far too good." I only wondered whether you might care to cast an eye over the agenda, as somebody with standards.
+M: This is the agenda? It's got my name at the top.
+F: Has it? How funny. That'll be a draft.
+M: It says, "Chair: E. Whitlock." It's been laminated.
+F: Margery's very thorough.
+M: What happened to the last person who said no?
+F: Nobody's ever said no, exactly. Colin went to live in Portugal.
+M: Suppose that I were to suggest someone else. Your sister, for instance. She's organised, she's forceful, she owns a bell.
+F: She'd be superb. She'd have us finished by nine, and there'd be blood on the carpet by Christmas. No, what people want is somebody who'll listen to everyone, look faintly pained, and let us carry on exactly as before. I mean that in the nicest possible way.
+M: I'm struggling to find the way in which it's nice.
+F: You're respected, Edmund. And you don't seem to want it, which is terribly rare. The ones who want it bring folders.
+M: And if I did accept, purely hypothetically, I'd expect some changes. No meetings in August. And nobody mentions the car park.
+F: You're absolutely right, and I'll see to it that it's raised.
+M: That's what I'm asking you not to do.
+F: Under "car park". Item four.
+M: It's already on there, isn't it?
+F: It's always on there, dear. We're very fond of it. So, shall I tell them that you're thinking about it?
+M: You can tell them that I said no.
+F: I'll tell them that you were reluctant. They'll be thrilled. Seven o'clock, then. You won't need to bring a thing. Desmond's leaving you his cushion.
+M: Was it really his health?
+F: It is now. He's sleeping like a baby.
+? What sort of chair does the committee want? | Someone who listens politely and doesn't change anything. | listen/listens/polite/politely/pained/weak/quiet/respected ; change/changes/same/before/carry/anything/nothing
+? How can we tell that the decision had already been taken? | His name was printed on the agenda, and it had been laminated. | name/agenda/chair/printed ; laminated/already/top/draft/before/printed/cushion
+Q inference 2 | What does Edmund suspect from the outset?
++ A long commitment is about to be sprung on him | «Nothing» suele durarle tres años.
+c A trivial favour is all that she has in mind | No le cree lo de «nothing».
+r A three-year project has just come to an end | Habla de lo que puede empezar.
+o A complaint has been made about his work | No hay ninguna queja.
+> "nothing" has a way of lasting three years
+Q inference 8 | Why does he mention the ladder?
++ It casts doubt on the official reason for Desmond's going | Un enfermo no anda subido a una escalera.
+r It shows how reckless Desmond has become with age | No lo critica a él.
+c It supports what Harriet has said about his health | La contradice con cortesía.
+o It reminds her that the hall needs to be repaired | No habla del local.
+> He was up a ladder.
+Q tone 11 | What is Harriet doing when she says, "He'd be far too good"?
++ Flattering him while appearing to let him off | Lo elogia y finge que no le pide nada.
+c Giving him an honest reason to turn it down | Quiere que acepte.
+r Warning him that the others are jealous | No habla de envidia.
+o Admitting that she wants the job herself | No muestra interés por el puesto.
+> Heavens, nobody's asking you to!
+Q inference 14 | Why does it matter that the agenda is laminated?
++ Nobody goes to that trouble over a draft | Plastificado, ya es definitivo.
+r It has to be protected from the rain | No van a usarlo al aire libre.
+c It proves that his name was added by mistake | Está puesto a propósito.
+o It's going to be hung up in the car park | El estacionamiento es un tema aparte.
+> It's been laminated.
+Q inference 19 | What is the sister's real drawback, in Harriet's eyes?
++ She'd actually get things done | Terminaría a las nueve, y eso asusta.
+c She'd let the meetings drag on | Acabarían temprano.
+r She'd ruin the committee's carpet | «Blood on the carpet» son peleas.
+o She'd never agree to take part | No se lo han preguntado.
+> She'd have us finished by nine
+Q implication 27 | What does the car park represent for the committee?
++ A grievance that it would be sorry to lose | Siempre está en la lista y le tienen cariño.
+c A problem that it's determined to settle | Nunca lo resuelven.
+r A source of income that it depends on | No habla de dinero.
+o A place where its members like to meet | Es un punto de la agenda.
+> It's always on there, dear. We're very fond of it.
+Q synthesis 31 | What do we learn about Desmond from the last line?
++ Leaving the post has done him a world of good | Duerme bien porque ya no preside.
+c His health is a good deal worse than he'd admitted | Ahora está mejor.
+r He's been falling asleep during the meetings | Duerme bien en su casa.
+o He's sorry to have handed over his cushion | No dice que le pese.
+> He's sleeping like a baby.
+
+## proofreader | On Correcting People | Language | monologue | guion F=bf_alice
+F: I was a proofreader for thirty-four years, which is to say that I was paid to notice what other people had missed. It's a useful accomplishment, and it's made me more or less impossible to take to a restaurant.
+F: I can't read a menu. I can only mark it. For years I carried a fine pen, and I'd slip a stray apostrophe back where it belonged while my husband studied the ceiling. I told myself that it was a public service. No member of the public ever came forward to be served.
+F: I ought to explain the pleasure, since nobody who hasn't felt it quite believes in it. When you find an error, for an instant the world is wrong and you are right, and, what's more, it can be proved. Life offers very few such moments. Marriage, I've found, offers none.
+F: What cured me, in so far as I'm cured, was a letter. It was from the widow of an author with whom I'd quarrelled for years over commas. He used them, I felt, like a man throwing bread to ducks. She was putting together his last book, and she'd sent it to me because, she wrote, "he always said that you was the only one who truly read him."
+F: Now, you'll have heard it. I heard it. My hand had actually gone to the pen. And then I read the sentence again, and it struck me that, in all my career, I'd never been paid a handsomer compliment, and that my first response to it had been to reach for the ink.
+F: I corrected the book. That was the job. I took out some two hundred commas, and then, in the last chapter, where he describes the garden, I put eleven of them back. They were quite indefensible. But if you read the page aloud with his commas in, you pause for breath precisely where he used to.
+F: I still see the mistakes. One doesn't go blind merely because one's become polite. There's a sign near the village hall that's been offering fresh eggs since the spring, with an apostrophe that has no business there, and I walk past it every day, like a reformed smoker passing a tobacconist's.
+F: Last week, the farmer's boy asked me, rather shyly, whether the sign was all right, because he'd painted it himself. I told him that the eggs were excellent. I've bought two dozen since. We don't even like eggs.
+? How did the widow's letter change her? | She realised that she'd noticed the mistake before she noticed the compliment. | mistake/error/grammar/correct/pen/ink ; compliment/kind/kindness/praise/meaning/generous/touching
+? Why did she put eleven commas back? | They were wrong, but they kept the author's voice and the rhythm of his breathing. | wrong/indefensible/mistakes/rules/incorrect/unnecessary ; breath/breathing/voice/rhythm/pause/pauses/him/memory/author/alive
+Q inference 2 | Why is she "impossible to take to a restaurant"?
++ She can't stop herself editing what she reads | Corrige el menú en lugar de leerlo.
+r She's extremely particular about her food | No habla de la comida.
+c She's unable to notice what's put before her | Lo nota todo, y ese es el problema.
+o She'd rather stay at home with her husband | No dice que prefiera quedarse.
+> I can't read a menu. I can only mark it.
+Q tone 2 | What does she concede in "No member of the public ever came forward to be served"?
++ Nobody had wanted her corrections | Nadie le pidió ese «servicio».
+c Everybody had been grateful in silence | Se burla de haber creído eso.
+r The restaurants had been almost empty | Juega con la palabra «servicio».
+o The waiters had been rather slow | No habla de los meseros.
+> I told myself that it was a public service.
+Q inference 3 | What is the appeal of finding an error?
++ The rare certainty of being in the right | Por un instante se puede probar que aciertas.
+c The warm feeling of having helped someone | Es un placer más egoísta.
+o The prospect of being paid a little extra | No habla de dinero.
+r The chance to win an argument at home | En el matrimonio nunca pasa, bromea.
+> for an instant the world is wrong and you are right
+Q inference 4 | What does the image of the ducks suggest about the author?
++ He scattered commas freely, without much thought | Como quien tira pan sin mirar dónde cae.
+c He used commas sparingly, as though they cost him | Los usaba de más.
+r He'd written his last book beside a pond | Es una comparación.
+o He was kinder to animals than to his readers | No compara eso.
+> like a man throwing bread to ducks
+Q implication 5 | What shamed her about her reaction?
++ She'd met generosity with pedantry | Ante un elogio, buscó la pluma para corregir.
+c She'd failed to spot an obvious mistake | Lo oyó enseguida.
+r She'd written back to point out the error | La mano fue a la pluma, pero se detuvo.
+o She'd forgotten who the author was | Discutió con él durante años.
+> my first response to it had been to reach for the ink
+Q inference 7 | Why does she compare herself to a reformed smoker?
++ The urge remains, though she no longer yields to it | Ve el error cada día y no lo toca.
+c The urge has gone, and she's proud of herself | «I still see the mistakes».
+r The sign stands just outside a tobacconist's | Está cerca del salón del pueblo.
+o The habit had begun to damage her health | No habla de su salud.
+> One doesn't go blind merely because one's become polite.
+Q synthesis 8 | What do the eggs reveal about her?
++ She's come to put a person's feelings before the rule | Calla el error y hasta compra huevos.
+c She's lost her eye for a misplaced apostrophe | Lo sigue viendo.
+r She's found that the farm's eggs are to her taste | «We don't even like eggs».
+o She's hoping that the boy will repaint the sign | No se lo insinúa.
+> I told him that the eggs were excellent.
+
+## silent-retreat | Two Minutes to Nine | Retreats | announcement | guion N=bf_isabella v=0.97
+N: Good evening, and welcome to Stillwater. These are the last words that you'll hear from me until Sunday, so I mean to enjoy them.
+N: Silence begins at nine. By silence, we mean no talking, no phones, and no writing notes to one another, which is merely talking with a pencil. You'd be surprised how much can be said with a teaspoon, incidentally. Last month's group had to be spoken to about it, which rather defeated the object.
+N: Most people find the first evening delightful. They walk about with their hands behind their backs, looking wise. The second day is when it turns. With nothing coming in, you'll start to hear what's been playing underneath, and it's seldom profound. One gentleman, a judge, confessed that he'd spent eleven hours with a jingle for cat food. That isn't failure. That's the tenant who was there all along. You've simply switched off the vacuum cleaner.
+N: You'll also take against someone. I mention it now because it'll feel like an insight. By Friday lunchtime, you'll be convinced that the person opposite chews out of malice. You'll know nothing whatever about them, not even their name, and you'll have assembled a complete and damning biography. I'd ask you only to bear in mind that somebody, further along the table, will be busy writing yours.
+N: There are some practical matters. The bell means food. The other bell means that the first bell was a mistake. Hot water is plentiful until seven, and thereafter it's a matter for your inner resources. If there's a fire, we will, of course, shout.
+N: People ask me what they'll take home. I used to have rather a lovely answer to that, with a lake in it. These days, I tell them about the woman who came every spring for nine years. On her last visit, I asked her what she'd learned here, and she thought about it for so long that I assumed she hadn't heard. "That I interrupt," she said. I've seen people come down from mountains with less.
+N: Should you wish to leave early, nobody will stop you. Your car keys are in the blue bowl by the door, in full view, where you can watch yourself not taking them.
+N: It's two minutes to nine. I generally ask at this point whether there are any questions, and, in my experience, there's always one person who's been waiting all evening to tell us about their journey. I'm afraid, sir, that you'll have to be quick.
+? What does she expect to happen on the second day? | With nothing to distract them, people will notice the trivial thoughts that were always in their heads. | thoughts/mind/head/heads/noise/hear/jingle/underneath ; distract/distraction/silence/always/trivial/along/nothing/quiet
+? What does she warn guests about disliking someone? | They'll invent a story about a person they don't know, and someone will be doing the same to them. | invent/story/biography/know/judge/imagine/nothing/stranger ; same/them/yours/someone/somebody/others/too
+Q tone 2 | What is self-defeating about what happened last month?
++ The silence had to be broken to protect it | Hubo que hablarles para que callaran.
+c The silence was so strict that nobody came | El grupo sí vino.
+r The guests had been given no teaspoons | Usaban las cucharitas para comunicarse.
+o The staff had never explained the rules | No dice que faltara explicación.
+> Last month's group had to be spoken to about it
+Q inference 3 | What does the image of the vacuum cleaner convey?
++ Everyday noise drowns out our own trivial thoughts | Al apagarlo, se oye lo que ya estaba ahí.
+c Meditation sweeps our minds clean of clutter | Al contrario, aparece lo que había.
+r Housework helps us to forget our worries | Es una metáfora del ruido diario.
+o Guests are expected to clean their own rooms | No habla de limpieza.
+> That's the tenant who was there all along.
+Q inference 4 | Why does she say that the dislike will "feel like an insight"?
++ Guests will mistake prejudice for perception | Creerán haber descubierto cómo es el otro.
+c Guests will come to understand each other deeply | No sabrán ni su nombre.
+r Guests will find out something true about a neighbour | La biografía es inventada.
+o Guests will be asked to write about one another | No es una actividad del retiro.
+> You'll know nothing whatever about them, not even their name
+Q tone 5 | What is she really saying about the hot water?
++ After seven, you'll have to put up with cold showers | «Inner resources» es aguantar el frío.
+c After seven, there's as much as anybody could want | Hay bastante solo hasta esa hora.
+r You can heat your own water in the kitchen | Se refiere a la fuerza interior.
+o You should think about why you need comfort | Lo dice con ironía, no como tarea.
+> thereafter it's a matter for your inner resources
+Q inference 6 | Why does she no longer talk about the lake?
++ She's come to prefer something plainer and truer | La respuesta de la mujer vale más.
+r She's been told that the lake has dried up | El lago era parte de una frase bonita.
+c She's found that guests don't ask any more | Dice que siguen preguntando.
+o She's grown tired of answering questions | No muestra cansancio.
+> "That I interrupt," she said.
+Q inference 6 | What does she imply with "come down from mountains with less"?
++ A small, honest discovery can outdo a grand revelation | Saber que interrumpes ya es mucho.
+c Nine years was far too long for so meagre a result | Le parece un gran resultado.
+r The woman would have done better to go climbing | Habla de quien busca sabiduría en la cima.
+e Nobody has ever learned anything worthwhile on a mountain | No llega a afirmar eso.
+> I've seen people come down from mountains with less.
+Q implication 7 | Why are the keys left in full view?
++ Staying will be a choice that guests keep making | Cada vez que las ves, decides quedarte.
+c Leaving has been made as awkward as possible | Nadie se lo impide.
+r The staff are afraid that they'll be stolen | No habla de robos.
+o The bowl is a valuable work of art | Solo dice que es azul.
+> where you can watch yourself not taking them
+
+## portrait | Hold Still | Art | dialogue | guion M=bm_lewis F=bf_isabella
+M: Chin down a fraction. Lovely. You're allowed to breathe, Professor.
+F: I was under the impression that I was. How much longer will this take?
+M: That rather depends on when you turn up.
+F: I beg your pardon? I've been sitting here since ten.
+M: Your jacket has. I've done the jacket. I'm very happy with the jacket.
+F: The college commissioned a portrait, not a confession. It's to hang on the stairs, between two bishops. All that's needed is something that looks like the person in charge.
+M: I could do that from a photograph. I could do it from the chair, come to that.
+F: You're impertinent. I suppose that it's a technique.
+M: It gets a bit of colour into the cheeks. What were you thinking about just now, before you remembered me?
+F: When?
+M: A moment ago. You were looking out of the window, and you went about thirty years younger.
+F: If you must know, I was wondering whether anyone feeds the cat that sits on that wall. It's a disgraceful animal. It's got half an ear.
+M: And do you?
+F: Do I what?
+M: Feed it.
+F: There's a strict rule against feeding animals in the college grounds. I wrote it.
+M: That isn't quite what I asked.
+F: Tinned salmon. On Thursdays, when the porters change over. If that finds its way onto the stairs, I shall sue.
+M: My lips are sealed. I only do faces. Don't move, please, not an inch. That's it. That's her.
+F: That's who?
+M: I've been waiting forty minutes for her. She's much funnier than the jacket.
+F: I've spent a quarter of a century making sure that nobody in this building ever met her. You can't run a place like this on charm. They'd have eaten me alive.
+M: I don't doubt it. But you're retiring in June.
+F: Which is precisely why I'd like to be remembered accurately.
+M: As what?
+F: As ... Oh, that's very neat. You must be insufferable at parties.
+M: So, which one would you like on the stairs? I can still paint either. The bishops won't mind.
+F: How much of the jacket have you done?
+M: All but the left pocket.
+F: Then I suggest that you give that pocket some thought. A careful observer might notice that there was something in it.
+M: Such as?
+F: I couldn't possibly say. But it would be about the size of a tin.
+M: And if one of the bishops asks?
+F: Tell him it's a prayer book. They never look closely. It's how I got the job.
+? Why has the professor hidden her softer side for so many years? | She believed that she'd lose her authority if people saw it. | authority/respect/weak/power/charge/run/control/eaten/strong ; people/charm/college/saw/see/met/they/know/colleagues
+? What does she decide about the portrait? | She'll let him hint at her secret by painting a tin in her pocket. | pocket/tin/salmon/cat ; hint/secret/paint/painting/show/side/real/hidden/clue
+Q inference 5 | "That rather depends on when you turn up." What does the painter mean?
++ Her real self has yet to appear | Está sentada ahí, pero solo como cargo.
+r She'd arrived late for the sitting | Ella llegó a las diez.
+c She'd been far too open with him | Todavía no muestra nada de sí.
+o She'd need to come back in June | En junio se jubila.
+> Your jacket has. I've done the jacket.
+Q tone 7 | What is he implying about a picture of "the person in charge"?
++ It would say nothing about who she was | Le bastaría con pintar la silla.
+c It would call for a great deal of skill | Dice que sería muy fácil.
+r It would look better with a grander chair | La silla representa el cargo.
+o It would cost the college rather less | No habla de dinero.
+> I could do it from the chair, come to that.
+Q inference 9 | Why has he been rude to her?
++ To provoke a natural response | Así se le suben los colores.
+c To bring the sitting to an early end | Quiere que siga ahí.
+o To take revenge for a low fee | No habla de su pago.
+r To find out what she thinks of cats | El gato sale por casualidad.
+> It gets a bit of colour into the cheeks.
+Q inference 16 | What does her mention of the rule amount to?
++ An evasion that gives her away | No contesta, y eso la delata.
+c A firm denial that satisfies him | Él insiste enseguida.
+r A warning that he'll be fined | La regla la incumple ella.
+o A complaint about the porters | De ellos solo dice cuándo cambian.
+> There's a strict rule against feeding animals in the college grounds. I wrote it.
+Q reference 21 | "I've been waiting forty minutes for her." Who is "her"?
++ The woman behind the professor's public face | La que se ablanda al hablar del gato.
+r The cat that sits on the college wall | Habla de la mujer que retrata.
+o The next person who's due to be painted | No espera a nadie más.
+c The stern figure in the formal jacket | A esa ya la tiene pintada.
+> She's much funnier than the jacket.
+Q inference 26 | Why does she break off after "As"?
++ She sees that the question has caught her out | Notó que él la llevó hasta ahí.
+c She's too angry with him to go on | Reconoce que fue hábil.
+r She's been distracted by the window again | Eso pasó antes.
+o She's forgotten the title of her post | No se trata del título.
+> Oh, that's very neat.
+Q synthesis 30 | What does the tin in the pocket represent?
++ A private truth, hidden where only the attentive will find it | El salmón del gato, a la vista de quien mire bien.
+c A public apology for having broken her own rule | Lo esconde: no es nada público.
+r A tribute to the bishops on either side of her | Ellos ni se fijarían.
+e A wish to have the whole portrait painted again | Solo falta el bolsillo.
+> A careful observer might notice that there was something in it.

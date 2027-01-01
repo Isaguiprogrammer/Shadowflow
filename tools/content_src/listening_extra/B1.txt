@@ -97,3 +97,312 @@ r She's looking for something inside the bag | «In» quiere decir al agua.
 c She'd rather read than be with her family | Guardó el libro.
 o She's annoyed that he asked the question | No suena molesta, sino orgullosa.
 > I put the bag next to my son
+
+## snowplough | First on the Road | Work | interview | guion M=bm_george F=bf_isabella v=0.9
+M: It's five in the morning, and I'm sitting in a snowplough with Kirsten Dale. Kirsten, how long have you been doing this?
+F: This is my ninth winter. In summer I drive a school bus, so I know every corner of these roads.
+M: What time did you get up today?
+F: At half past two. The first thing I do is look out of the window. If I can't see my neighbour's gate, I know it's going to be a long day.
+M: Is it dangerous?
+F: It can be. The snow itself isn't the problem. It's the cars that people have left under it. Last year I stopped about a metre away from a small white van. I hadn't seen it at all.
+M: Do people thank you?
+F: Some do. There's an old man who leaves a flask of hot soup for me on his wall. Other people shout, because when I clear the road, I push the snow in front of their garage. I understand. They've just spent an hour digging there!
+M: So what do you say to them?
+F: Nothing. I wave, and I keep driving.
+M: What do you enjoy most about the job?
+F: Being the first. For a few minutes, there's nothing in front of me except white, and behind me there's a road. Then, at eight o'clock, I hear the school bus go past, and I know that it's only there because of me.
+M: And when you finally get home?
+F: I have to clear my own garden path. For some reason, nobody ever does that one for me!
+? Why do some people shout at Kirsten? | When she clears the road, she pushes the snow in front of their garages. | snow/road/clears/pushes/push/plough ; garage/garages/house/door/block/blocks/front/digging/work
+? What does she like most about her job, and why? | Being the first on the road, because she can see that her work is useful to others. | first/alone/white/empty/quiet/road ; bus/useful/help/helps/school/children/others/people/because of her/open/possible
+Q inference 4 | Why does Kirsten look at her neighbour's gate?
++ To see how deep the snow is | Si la nieve la tapa, hay mucha.
+o To check that it's closed | No le preocupa si está cerrada.
+r To see if her neighbour is awake | Mira la nieve, no al vecino.
+o To find out what time it is | La hora no se ve en la reja.
+> If I can't see my neighbour's gate, I know it's going to be a long day.
+Q detail 6 | According to Kirsten, what makes the job dangerous?
++ Vehicles that she can't see | Están tapados por la nieve.
+c Snow that is too heavy | Dice que la nieve no es el problema.
+o Drivers who go too fast | No habla de otros conductores.
+o Roads that she doesn't know | Conoce cada curva del camino.
+> It's the cars that people have left under it.
+Q detail 8 | What does the old man do for her?
++ He gives her something warm | Le deja un termo de sopa.
+r He digs in front of his garage | Eso lo hacen los que se quejan.
+c He shouts at her from his wall | En el muro deja la sopa.
+o He helps her to drive at night | Ella trabaja sola.
+> There's an old man who leaves a flask of hot soup for me on his wall.
+Q inference 8 | How does she feel about the people who shout?
++ She can see their point of view | Dice «I understand».
+c She thinks they're very rude | No los critica en ningún momento.
+r She's afraid to meet them again | Los saluda y sigue.
+o She wants them to pay for her work | No habla de dinero.
+> I understand. They've just spent an hour digging there!
+Q implication 12 | Why does the sound of the school bus matter to her?
++ It proves that her work is useful | Sin ella, el bus no podría pasar.
+r It tells her that she's late | Ella ya terminó su parte.
+c It reminds her to go back to sleep | No dice que se vuelva a dormir.
+o It means that her own bus is broken | No habla de averías.
+> I know that it's only there because of me
+Q tone 14 | How does she finish the interview?
++ With a joke about herself | Limpia los caminos de todos menos el suyo.
+c With an angry complaint | Lo dice riéndose.
+o With advice for drivers | No da ningún consejo.
+r With thanks to her neighbours | Dice que nadie se lo limpia.
+> For some reason, nobody ever does that one for me!
+
+## lasagne | The Case of the Missing Lasagne | Sharing a home | dialogue | guion M=bm_lewis F=bf_emma W=bf_lily v=0.95
+M: Thanks for coming, everyone. I've called this meeting because somebody ate my lasagne.
+F: You called a meeting about a lasagne?
+M: It was a very good lasagne, Priya. I made it on Sunday, I put my name on it, and last night the dish was empty. It was even washed up!
+W: Well, that means it wasn't me. I never wash up.
+F: That's true, actually.
+M: So where were you both yesterday?
+W: I was at work, and then at my evening class until ten. I had a sandwich on the bus.
+F: And I was here, but I was ill. I stayed in my room all day with a cup of tea.
+M: Then who was it? There are only three of us.
+F: Hang on. Didn't your mum come round yesterday? I heard her voice.
+M: She only came to leave my winter coat. She was here for five minutes.
+W: How do you know, if you were at work?
+M: Because she told me on the phone. She said the kitchen was dirty, and that she'd ... oh.
+F: She'd what?
+M: She'd tidied up a bit. And thrown away some old food.
+W: Old food? How old did it look?
+M: It was a bit brown on top. It was meant to be brown!
+F: So your own mother put your dinner in the bin.
+M: I'll have to call her.
+W: What are you going to say?
+M: That I'm sorry about the kitchen. And I'm going to ask for her lasagne recipe, because mine clearly needs some work.
+? What really happened to the lasagne? | His mother thought it was old food and threw it away when she tidied the kitchen. | mother/mum/mom ; threw/thrown/bin/old/away/tidied/cleaned
+? Why does he want his mother's recipe? | If she thought that his lasagne was old, his own recipe can't be very good. | lasagne/recipe/his/cooking/food ; old/bad/good/better/improve/brown/looked/work
+Q inference 4 | Why does the second woman say that it wasn't her?
++ The dish had been cleaned | Ella nunca lava los platos.
+o She doesn't like lasagne | No dice nada de sus gustos.
+r She was ill all day | La enferma era Priya.
+o She made her own dinner | Comió un sándwich en el bus.
+> Well, that means it wasn't me. I never wash up.
+Q detail 8 | What was Priya doing yesterday?
++ Resting in her room | Estaba enferma y no salió.
+r Studying at an evening class | Esa era la otra compañera.
+c Cooking in the kitchen | No salió de su cuarto.
+o Working in an office | Estuvo en la casa.
+> I stayed in my room all day with a cup of tea.
+Q detail 11 | Why did his mother come to the flat?
++ To bring him some clothes | Le llevó su abrigo de invierno.
+r To clean the kitchen | Lo hizo, pero no venía para eso.
+o To have dinner with him | Él estaba en el trabajo.
+o To look after Priya | No sabía que estaba enferma.
+> She only came to leave my winter coat.
+Q inference 13 | What happens when he says "oh"?
++ He understands who did it | Se da cuenta mientras lo cuenta.
+r He hears his mother at the door | Ella vino ayer, no ahora.
+c He remembers eating it himself | Él no se la comió.
+o He notices that the kitchen is dirty | Eso lo dijo su madre por teléfono.
+> She said the kitchen was dirty, and that she'd ... oh.
+Q inference 17 | What was the problem with the lasagne's colour?
++ It gave his mother the wrong idea | Pensó que era comida vieja.
+c It showed that the food was too old | Solo era de hace unos días.
+o It meant that the oven was broken | No habla del horno.
+r It made Priya feel ill | Ella ya estaba enferma y no la comió.
+> It was meant to be brown!
+Q tone 21 | How does he feel at the end?
++ He can laugh at himself | Admite que su receta debe mejorar.
+c He's furious with his mother | Le va a pedir perdón.
+c He still blames his flatmates | Ya sabe que no fueron ellas.
+o He's worried about the cost | No habla de dinero.
+> mine clearly needs some work
+
+## one-photo | One Photo a Day | Hobbies | monologue | guion M=bm_daniel v=0.9
+M: Welcome back to "Small Habits". I'm Theo, and today I want to tell you about a year that changed the way I see my own town.
+M: On the first of January, my sister gave me a challenge. I had to take one photo every day, and there were two rules. It couldn't be a photo of myself, and I couldn't photograph the same thing twice.
+M: January was fun. I photographed bridges, trees and my breakfast. By March, though, I'd run out of ideas. I live in an ordinary place, with a car park, a river and not much else. One evening I came home without a picture, so I went back out in my pyjamas and photographed a puddle. It was one of the best pictures of the year. You could see the moon in it.
+M: After that, I began to look properly. I noticed the man who waters the flowers outside the bank, although he doesn't work there. I learned that the light on my street is best at about twenty past five. And because I was always asking people if I could photograph their dogs, I got to know my neighbours.
+M: I missed four days in total, all of them when I had flu. In December I printed everything and put it on one wall. My sister looked at it for a long time, and then she said, "I thought you lived in a boring town."
+M: "So did I," I told her. You don't need an expensive camera for this. An old phone is fine. Just go out and find today's picture.
+? What were the rules of the challenge? | One photo every day, never of himself, and never the same thing twice. | himself/selfie/selfies/face/him ; twice/same/different/repeat/every day/day
+? How did the challenge change Theo? | He started to look carefully at his town, and he met his neighbours. | look/looked/notice/noticed/see/saw/carefully/attention ; neighbours/neighbors/people/town/street/details/interesting/boring/place
+Q detail 3 | What happened by March?
++ It was hard to find new subjects | Se le acabaron las ideas.
+c He was enjoying it more than ever | Lo divertido fue enero.
+o His camera stopped working | No habla de ninguna avería.
+r He moved to a more boring town | Siempre vivió en el mismo lugar.
+> By March, though, I'd run out of ideas.
+Q inference 3 | Why did he go out in his pyjamas?
++ He hadn't taken that day's photo | Ya era de noche y le faltaba la foto.
+r He wanted to photograph the moon | La luna salió por casualidad.
+o He'd heard a noise in the street | No habla de ruidos.
+o He'd left his phone in the car park | No se olvidó nada.
+> One evening I came home without a picture
+Q inference 4 | What is surprising about the man outside the bank?
++ He does the job for nothing | Nadie le paga: no trabaja ahí.
+c He's the manager of the bank | No trabaja en el banco.
+o He takes photos of the flowers | Las fotos las hace Theo.
+r He has a very large dog | Los perros son de otros vecinos.
+> although he doesn't work there
+Q detail 4 | How did Theo meet his neighbours?
++ By taking pictures of their pets | Les pedía permiso para fotografiar sus perros.
+o By showing them his wall | Solo habla de su hermana.
+r By helping them with their plants | Las flores las riega otro hombre.
+o By walking his own dog every day | No dice que tenga perro.
+> I was always asking people if I could photograph their dogs
+Q inference 5 | Why did he miss four days?
++ He wasn't well | Tenía gripe.
+c He forgot about it | Salió hasta en pijama para no fallar.
+r He was printing photos | Eso fue en diciembre.
+o He was visiting his sister | No dice que viajara.
+> all of them when I had flu
+Q synthesis 6 | What is the main message of his story?
++ An ordinary place is full of interesting things | Él también creía que su pueblo era aburrido.
+c A good camera makes all the difference | Dice que basta un teléfono viejo.
+e Everyone should move to a small town | No pide a nadie que se mude.
+o Photos are better if you take them at night | Solo una fue de noche.
+> Just go out and find today's picture.
+
+## chocolate-tour | Inside the Chocolate Factory | Guided tour | announcement | guion N=bf_alice v=0.92
+N: Good afternoon, and welcome to Pennyfield Chocolates. I'm Megan, and I'll be your guide today.
+N: Before we go in, there are a few rules. Everyone has to wear a white coat and a hair net, even if you haven't got any hair. Please leave your watches and rings in the lockers behind you. Last year, somebody's earring nearly ended up in a box of truffles.
+N: The tour takes about fifty minutes. We'll start in the roasting room, where we heat the beans for half an hour. It's very warm in there, and it smells more like bread than chocolate, which surprises most people.
+N: Then we'll go upstairs to see the big mixing machines. The oldest one is called Bertha, and she's been working since nineteen thirty-six. We once bought a modern machine to replace her, but the chocolate didn't taste the same, so Bertha got her job back. It's noisy up there, so I'll explain everything before we go in.
+N: You can take photos everywhere except in the last room. That's where we test our new flavours, and we'd like to keep them secret. You can, however, try three of them and tell us honestly what you think. Two years ago, visitors told us that our cheese chocolate was terrible. They were right, and we never sold it.
+N: Finally, the shop. Your ticket gives you ten per cent off, but only today. Oh, and there's a small chocolate in your coat pocket. It's for the end of the tour, so please don't ... ah. I see that some of you have already found it.
+? Why does the factory still use Bertha? | The chocolate from the new machine didn't taste the same. | machine/new/modern/replace/bertha ; taste/tasted/flavour/flavor/same/better/different
+? How do visitors help the factory? | They try new flavours and say what they think, so the factory knows what to sell. | try/taste/test/flavours/flavors/new/chocolates ; say/tell/think/opinion/honest/honestly/sell/decide
+Q inference 2 | Why do visitors have to take off their jewellery?
++ It could fall into the chocolate | Ya casi pasó con un arete.
+o It could be stolen during the tour | No habla de robos.
+r It could break the old machines | El arete casi acaba en una caja.
+o It could get too hot to wear | No da esa razón.
+> Last year, somebody's earring nearly ended up in a box of truffles.
+Q detail 3 | What do people find surprising about the roasting room?
++ The smell | Huele más a pan que a chocolate.
+c The cold | Dice que hace mucho calor.
+r The noise | El ruido está arriba.
+o The size | No dice si es grande.
+> it smells more like bread than chocolate, which surprises most people
+Q detail 4 | Why will Megan speak before they enter the machine room?
++ Because of the noise inside | Adentro no la oirían bien.
+r Because the machine is secret | Lo secreto son los sabores nuevos.
+o Because there isn't enough space | No habla del espacio.
+o Because talking isn't allowed there | No es una regla: es por el ruido.
+> It's noisy up there, so I'll explain everything before we go in.
+Q detail 5 | What can't visitors do in the last room?
++ Use their cameras | Allí no se permiten fotos.
+c Taste the chocolate | Pueden probar tres sabores.
+c Give their opinion | Ella se la pide.
+o Ask about Bertha | No dice nada de eso.
+> You can take photos everywhere except in the last room.
+Q implication 5 | What does the cheese chocolate story show?
++ The factory listens to its visitors | No les gustó, y no se vendió.
+c The factory never makes mistakes | Ella admite que era terrible.
+r The factory sells very strange flavours | Ese nunca llegó a la tienda.
+o The factory only cares about its prices | No habla de precios ahí.
+> They were right, and we never sold it.
+Q inference 6 | What has just happened at the end?
++ Some visitors have eaten their chocolate early | Era para el final del recorrido.
+r Some visitors have gone into the shop | La tienda es la última parada.
+c Some visitors have lost their tickets | El boleto solo da un descuento.
+o Some visitors have left the group | Todos siguen ahí.
+> I see that some of you have already found it.
+
+## choir-message | A Message for the Choir | Music | monologue | guion F=bf_emma v=0.88
+F: Hello, everyone, it's Bridget. I'm sorry to leave such a long message, but there have been some changes to Saturday's concert, and I'd like you all to hear them from me.
+F: First of all, we can't use the town hall. A pipe burst last night, and the floor's under ten centimetres of water. Nobody was hurt, and the piano is safe, because it was on the stage.
+F: I've spent all morning on the phone, and I've finally found another place. It's the fire station. I know what you're thinking, but they're going to park the engines outside, and the room has a wonderful echo. The only risk is that the alarm might ring in the middle of a song.
+F: The concert will still start at seven, but please come at half past five instead of six, because we have to carry the chairs across the road from the school. Bring a warm jumper, too. The doors are enormous, and they don't close very well.
+F: Now, Philip has lost his voice, so he can't sing his solo. Tess, you know that song better than anyone, because I've heard you singing it in the car park. Would you do it? Please say yes. Call me tonight, whatever you decide.
+F: One last thing. We've sold every ticket, but the fire station is bigger than the town hall. So bring your friends, bring your cousins, bring the man who sells you bread. I'd hate to see empty chairs after we've carried them all!
+? Why has the concert moved to the fire station? | A pipe burst in the town hall, and there's water on the floor. | pipe/water/flood/flooded/burst ; hall/floor/town/wet/building
+? What does Bridget want from Tess, and why? | She wants her to sing the solo, because Philip has lost his voice. | sing/solo/song ; philip/voice/lost/ill/knows/know
+Q detail 2 | What does Bridget say about the piano?
++ It wasn't damaged | Estaba en el escenario, lejos del agua.
+c It's full of water | El agua solo está en el piso.
+o It's too heavy to move | No habla del peso.
+r It's at the fire station | No dice que ya lo llevaran.
+> the piano is safe, because it was on the stage
+Q inference 3 | "I know what you're thinking." What does she mean?
++ It sounds like a strange place to sing | Una estación de bomberos sorprende a cualquiera.
+c It sounds too small for the choir | Es más grande que el otro lugar.
+o It sounds like an expensive choice | No habla de precios.
+r It sounds dangerous to be near a fire | No hay ningún incendio.
+> It's the fire station. I know what you're thinking
+Q detail 4 | Why must the singers arrive earlier than planned?
++ They need to move some chairs | Las traen de la escuela de enfrente.
+c The concert is going to start sooner | Sigue empezando a las siete.
+r They have to park the fire engines | Eso lo hacen los bomberos.
+o They have to practise a new song | No habla de ensayar.
+> we have to carry the chairs across the road from the school
+Q inference 4 | What will the fire station probably be like on Saturday?
++ Rather cold | Las puertas no cierran bien.
+c Very wet | El agua está en el otro edificio.
+o Quite dark | No habla de la luz.
+c Too small | Dice que es más grande.
+> The doors are enormous, and they don't close very well.
+Q inference 5 | How does Bridget know that Tess can sing the song?
++ She's listened to her outside | La oyó en el estacionamiento.
+r Philip has told her about it | Philip solo perdió la voz.
+o Tess has sung it in a concert | No dice que lo haya cantado en público.
+c Tess has offered to do it | Es Bridget quien se lo pide.
+> I've heard you singing it in the car park
+Q inference 6 | Why does she want people to bring friends?
++ There will be more seats than they've sold | El lugar nuevo es más grande.
+c They haven't sold many tickets yet | Ya vendieron todos.
+r They need help to carry the piano | Lo que cargan son las sillas.
+o They want more people in the choir | Los invita a escuchar, no a cantar.
+> the fire station is bigger than the town hall
+
+## play-dragon | The Play Has No Dragon | School | dialogue | guion M=bm_fable F=bf_isabella
+M: OK, the school play's in nine days. What have we still got to do, Lorna?
+F: The costumes are finished, the lights work, and the parents have bought all the tickets. There's only one problem. We haven't got a dragon.
+M: What do you mean? I saw it last week. It was lovely. It was green.
+F: It was. Then the children left it outside to dry, and it rained all weekend. Now it looks like soup.
+M: Can we make another one?
+F: Not in nine days. It took them a month. I asked the theatre in town if we could borrow theirs, but it's eleven metres long. Our stage is six.
+M: What if we change the story? The knight could fight something smaller. A wolf, maybe?
+F: Ahmed's been learning to fight a dragon since September. I'm not going to be the person who tells him it's a wolf.
+M: Fair enough. Well, does the audience really need to see it?
+F: How do you mean?
+M: In scary films, you never see the monster until the end. We could have a shadow on the wall, some smoke and a terrible noise. Everyone will imagine their own dragon.
+F: That's not a bad idea. And a shadow doesn't need painting. But who's going to make the noise?
+M: Who's the loudest child in the school?
+F: Poppy Marsh, without any doubt. She's playing a tree at the moment, and she hates it, because she has to be quiet.
+M: There you are, then. One dragon.
+F: Her parents will be so proud. And the neighbours will probably call the police.
+? What happened to the dragon? | The children left it outside to dry, and the rain destroyed it. | rain/rained/wet/water ; outside/dry/destroyed/damaged/broken/ruined/soup/left
+? How will they solve the problem? | They'll use a shadow, some smoke and a loud noise, so people can imagine the dragon. | shadow/smoke/light/wall ; noise/imagine/poppy/sound/loud
+Q detail 2 | What is ready for the play?
++ The clothes for the actors | Los trajes ya están terminados.
+c The green dragon | Es justo lo que les falta.
+o The music for the songs | No habla de música.
+c The last of the tickets | Ya se vendieron todos.
+> The costumes are finished, the lights work
+Q detail 6 | Why can't they use the theatre's dragon?
++ It wouldn't fit | Mide once metros y el escenario, seis.
+o It costs too much | No habla de dinero.
+r It takes a month to make | Eso tardó el de los niños.
+o It's already being used | No dice eso.
+> it's eleven metres long. Our stage is six.
+Q inference 8 | Why doesn't Lorna like the idea of a wolf?
++ She doesn't want to disappoint Ahmed | Lleva meses practicando con un dragón.
+o She thinks that wolves are too scary | No dice que den miedo.
+c She's already told Ahmed about it | Dice que no piensa decírselo.
+r She'd need another month to make it | El mes era para el dragón.
+> I'm not going to be the person who tells him it's a wolf.
+Q inference 11 | Why does he mention scary films?
++ To show that hiding a monster works well | Lo que no se ve asusta más.
+c To say that the play is too frightening | Quiere que asuste un poco.
+r To suggest showing a film at the school | Solo es un ejemplo.
+o To explain where he first saw the dragon | Lo vio en la escuela.
+> Everyone will imagine their own dragon.
+Q inference 14 | Why is Poppy a good choice?
++ She'll finally be able to make a noise | Es la que grita más, y ahora hace de árbol.
+c She's the quietest child in the class | Es la más ruidosa.
+r She enjoys being a tree in the play | Lo odia.
+o She's the best at painting shadows | La sombra no se pinta.
+> she hates it, because she has to be quiet
+Q tone 16 | What does Lorna mean about the police?
++ Poppy is going to be extremely loud | Exagera en broma sobre el ruido.
+c The neighbours don't like the school | No habla de problemas con ellos.
+o The smoke could be dangerous | La broma es sobre el ruido.
+r Poppy's parents will be angry | Dice que estarán orgullosos.
+> And the neighbours will probably call the police.

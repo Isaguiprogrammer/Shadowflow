@@ -56,6 +56,8 @@ const idbReady=(async()=>{
 
 /* ===================== 2. UTILIDADES ===================== */
 const $=id=>document.getElementById(id);
+/* notas siempre sobre 20 */
+const n20=p=>Math.round((+p||0)/5)+'/20';
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function decode(s){const t=document.createElement('textarea');t.innerHTML=s;return t.value}
 const fmt=s=>{s=Math.max(0,Math.floor(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};

@@ -1,11 +1,11 @@
 import json,os,re
 H=os.path.dirname(os.path.abspath(__file__))
 E={};c=None
-L=[l.rstrip('\n') for l in open(H+'/exams.txt',encoding='utf8') if l.strip()]
+L=[l.rstrip('\n') for l in (open(H+'/exams.txt',encoding='utf8').read()+'\n'+open(H+'/../content_src/mas2/exams_mas.txt',encoding='utf8').read()).split('\n') if l.strip()]
 i=0
 while i<len(L):
     l=L[i]
-    if l[0]=='@': c=l[1:];E[c]=[];i+=1;continue
+    if l[0]=='@': c=l[1:].strip();E.setdefault(c,[]);i+=1;continue
     en,es=l[2:].split('|');a=L[i+1].split('|');b=L[i+2].split('|');d=L[i+3].split('|')
     assert len(a)==5 and len(b)==3 and len(d) in (5,6),(c,en,len(a),len(b),len(d))
     E[c].append([en,es,a,[b[0],b[1].split(';'),b[2]],d]);i+=4

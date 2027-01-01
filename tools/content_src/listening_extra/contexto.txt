@@ -10,3 +10,43 @@ c1-restorer | Una restauradora habla de limpiar cuadros antiguos. | cotton bud=b
 c1-queue | Una mujer defiende algo que casi nadie soporta: hacer cola. | enrage=enfurecer; dry up=agotarse, acabarse; push in=colarse; grudgingly=a regañadientes; loaf=pan entero
 c2-hedge | Un cliente visita a su abogada por un problema con la vecina. | hedge=seto; boundary=límite del terreno; shears=tijeras de podar; solicitor=abogada; draft=redactar
 c2-forecaster | Un hombre del tiempo jubilado recuerda su oficio. | forecaster=meteorólogo; soaked=empapado; fiver=billete de cinco libras; alibi=coartada; shade=matizar, retocar
+c1-corpse | Un actor cuenta cómo es hacer siempre de muerto en la tele. | corpse=cadáver; butler=mayordomo; scrapbook=álbum de recortes; discreet=discreto; kettle=hervidor de agua
+c1-gerald | El pueblo ha elegido el nombre de un puente, y el concejal no lo puede creer. | goose=ganso; councillor=concejal; the minutes=el acta de una reunión; leaflet=folleto; duchess=duquesa
+c1-plum-cake | Un cocinero habla de la receta de su abuela y de lo que no dicen las recetas. | plum=ciruela; bill=factura, recibo; secretive=reservado; in the way=estorbando; tear up=romper (un papel)
+c2-nettle | Una autora de crucigramas explica cómo se engaña sin mentir. | nettle=ortiga; clue=pista, definición; old chestnut=chiste muy viejo; grid=cuadrícula; stinker=algo dificilísimo
+c2-which-one | Un hombre visita a una amiga porque cree que sale en su novela. | moped=ciclomotor; rub off=pegarse (un rasgo); insufferable=insoportable; widow=viuda; turn of phrase=forma de decir algo
+c2-viewpoint | Una mujer que ponía carteles de mirador cuenta lo que descubrió. | ledge=saliente de roca; drain=desagüe; bin=cubo de basura; come round to=acabar aceptando; otter=nutria
+a1-airport-taxi | Una mujer va en taxi al aeropuerto. | suitcase=maleta; plane=avión; sister=hermana; passport=pasaporte; go back=volver, regresar
+a1-farm-trip | Una profesora habla con su clase antes de un paseo a una granja. | farm=granja; cow=vaca; pig=cerdo, chancho; tree=árbol; coat=abrigo
+a1-key-plant | Ben le deja un mensaje de voz a una amiga que va a dormir en su casa. | key=llave; plant=planta; fridge=refrigerador; cheese=queso; close=cerrar
+a1-small-shoes | Un hombre se prueba zapatos en una tienda. | size=talla; small=pequeño; strange=raro; paper=papel; take out=sacar
+a1-radio-nine | Ruby saluda a sus oyentes en la radio de la mañana. | umbrella=paraguas; rain=llover, lluvia; leg=pata, pierna; win=ganar; song=canción
+a1-window-cleaner | Entrevista a un hombre que limpia ventanas muy altas. | tall building=edificio alto; quiet=tranquilo, sin ruido; hear=oír; wave=saludar con la mano; dirty=sucio
+a2-no-tent | Dos amigos preparan sus mochilas para ir de campamento. | tent=carpa, tienda de campaña; sleeping bag=saco de dormir; torch=linterna; borrow=pedir prestado; lake=lago
+a2-octopus | Una guía presenta a un animal muy listo en el acuario. | octopus=pulpo; tank=tanque, acuario; crab=cangrejo; climb out=salir trepando; lid=tapa
+a2-garage-call | Un mecánico le deja un mensaje a la dueña de un carro. | engine=motor; battery=batería; tin=lata; roll=rodar; late=atrasado, tarde
+a2-giant-pumpkin | Entrevista al ganador de un concurso de calabazas. | pumpkin=calabaza, zapallo; heavy=pesado; neighbour=vecino; lorry=camión; hardest=lo más difícil
+a2-haircut | Un chico va a cortarse el pelo antes de una entrevista de trabajo. | take a seat=toma asiento; job interview=entrevista de trabajo; match=partido; score a goal=meter un gol; mirror=espejo
+a2-no-sugar | Nina cuenta en su podcast cómo pasó una semana sin azúcar. | sugar=azúcar; headache=dolor de cabeza; label=etiqueta; sweet=dulce; not any more=ya no
+b1-snowplough | Una mujer que limpia la nieve de las carreteras habla de su trabajo. | snowplough=máquina quitanieves; gate=reja, portón; flask=termo; dig=cavar; path=camino, senda
+b1-lasagne | Tres compañeros de casa quieren saber quién se comió una lasaña. | flatmate=compañero de piso; wash up=lavar los platos; come round=pasar de visita; tidy up=ordenar; throw away=tirar a la basura
+b1-one-photo | Theo cuenta en su podcast un reto que duró un año. | challenge=reto; run out of=quedarse sin; puddle=charco; get to know=llegar a conocer; flu=gripe
+b1-chocolate-tour | Una guía da la bienvenida a los visitantes de una fábrica de chocolate. | hair net=redecilla para el pelo; locker=casillero; roast=tostar; replace=reemplazar; flavour=sabor
+b1-choir-message | La directora de un coro avisa de varios cambios por mensaje de voz. | choir=coro; pipe=tubería; burst=reventar; fire station=estación de bomberos; lose your voice=quedarse sin voz
+b1-play-dragon | Dos profesores tienen un problema a nueve días de la obra de la escuela. | school play=obra de teatro escolar; costume=disfraz, traje; knight=caballero; shadow=sombra; loud=ruidoso, fuerte
+b2-hotel-guest | Una mujer cobra por dormir en hoteles y contar cómo son. | sneaky=astuto, a escondidas; on purpose=a propósito; revealing=revelador; spoil=arruinar; uneven=disparejo
+b2-soap-name | Dos colegas tienen que elegir hoy el nombre de un jabón. | shelf=estante; full stop=y punto; charge=cobrar; register=registrar; fall in love with=enamorarse de
+b2-talk-wrong | Un orador recuerda el día en que se quedó en blanco. | learn by heart=aprender de memoria; take apart=desarmar; put back together=volver a armar; leave out=omitir; relieved=aliviado
+b2-old-kitchen | Audioguía de la cocina de una casa antigua. | maid=criada, empleada; row of bells=fila de campanas; rope=cuerda; unintended=no buscado; debt=deuda
+b2-two-boxes | Una hija ayuda a su padre a vaciar el garaje antes de mudarse. | cupboard=armario; jam jar=frasco de mermelada; kite=cometa; mend=arreglar; guilt=culpa
+b2-own-voice | Un programa explica por qué nos disgusta oír nuestra voz grabada. | play back=reproducir; skull=cráneo; richer=con más cuerpo; reveal=revelar; fade=ir desapareciendo
+c1-nobodys-fault | Una jefa quiere entender cómo salió un correo a once mil clientes. | blank=vacío, en blanco; running joke=broma de siempre; low priority=poco urgente; safeguard=medida de protección; for what it's worth=por si sirve de algo
+c1-handwritten | Una mujer cuenta qué pasó cuando volvió a escribir cartas a mano. | exposed=expuesto, al descubierto; legible=que se puede leer; maddening=desesperante; invariably=siempre; make out=descifrar
+c1-tree-rings | Un científico explica cómo los árboles guardan fechas. | ring=anillo; beam=viga; lock into place=encajar; landlord=dueño del bar; swap=cambiar una cosa por otra
+c1-auction | El subastador habla al público antes de empezar. | bid=ofrecer, hacer una oferta; lot=lote; withdraw=retirar; tactful=con mucho tacto; grow fond of=tomarle cariño a
+c1-flat-viewing | Un agente muy sincero enseña un departamento que no se vende. | deceptively=engañosamente, más de lo que parece; thudding=golpes sordos; frank=sincero; turn down=rechazar; door frame=marco de la puerta
+c2-referee | Un árbitro jubilado habla de su error más famoso. | rankle=doler, seguir molestando; dawn on someone=caer en la cuenta; single out=señalar entre todos; bleak=sombrío; without a flicker=sin inmutarse
+c2-committee-seat | Harriet necesita un favor pequeño, o eso dice. | cast an eye over=echar un vistazo a; step down=dejar un cargo; laminated=plastificado; faintly pained=con cara de leve sufrimiento; reluctant=reacio, sin ganas
+c2-proofreader | Una correctora de textos reflexiona sobre su manía de corregir. | proofreader=correctora de textos; stray=suelto, fuera de lugar; in so far as=en la medida en que; quarrel=discutir; indefensible=que no se puede defender
+c2-silent-retreat | La anfitriona da sus últimas palabras antes de un fin de semana en silencio. | defeat the object=quitarle el sentido a algo; take against=tomarle antipatía a; malice=mala intención; damning=demoledor; bear in mind=tener en cuenta
+c2-portrait | Un pintor intenta retratar a la directora de una universidad. | commission=encargar una obra; impertinent=insolente; insufferable=insoportable; sue=demandar; grounds=terrenos, jardines

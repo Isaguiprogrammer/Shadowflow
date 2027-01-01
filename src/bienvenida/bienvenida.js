@@ -110,7 +110,7 @@ function obWhy(k){S.onb.why=[k];delete S.onb.pl;obNext()}
 
 function renderOb(){const el=$('bv');if(!el)return;if(OBK==='test'&&!OBT||['res','rev'].includes(OBK)&&!S.onb.tr)OBK='know';if(OBK==='how'&&!S.onb.kn)OBK='know';
   const key=OBK+(OBK==='test'?bqKey():''),same=key===BV.key,ae=document.activeElement,fn=same&&ae&&el.contains(ae)?[...el.querySelectorAll('button,input')].indexOf(ae):-1,sc=same?(el.querySelector('.bv-main')||{}).scrollTop:0;BV.key=key;
-  const back=OBK!=='hi',pct=bvPct(),fl=OBK==='hi'?'<button class="bv-tl" onclick="obTo(\'tl\')" aria-label="Idioma que quieres aprender: '+TLS[TL()].n+'. Cambiar">'+tlFlag(TL(),14)+'<span>'+TLS[TL()].n.split(' ')[0]+'</span></button>':'';
+  const back=OBK!=='hi',pct=bvPct(),fl='';
   el.innerHTML='<div class="bv k-'+OBK+(same?' still':'')+'"><div class="bv-top">'+(back?'<button class="bv-bk" onclick="obBack()" aria-label="Volver">'+ic('back',22)+'</button>':fl)+(['hi','acct','tl'].includes(OBK)?'<div class="grow"></div>':OBK==='test'?bqTrack():'<div class="bv-prg" role="progressbar" aria-label="Avance de la bienvenida" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pct+'"><i style="width:'+pct+'%"></i></div>')+(['acct','fin'].includes(OBK)?'':'<button class="bv-sk" onclick="obSkip()">'+(BV.re?'Cerrar':'Omitir')+'</button>')+'</div><div class="bv-main">'+BV_S[OBK]()+'</div></div>';
   if($('gis-ob'))setTimeout(()=>gisBtn('gis-ob',340),0);
   if(OBK==='test'&&!same)bqPlay();if(OBK==='fin'&&!same&&!BV.fx){BV.fx=1;setTimeout(()=>{try{sfx('win');confetti(70)}catch(e){}},900)}

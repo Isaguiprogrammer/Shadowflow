@@ -61,8 +61,13 @@ def text(kind,s,lv):
     if kind=='P1':
         for x in g:pass
     return t,g
+MAS={};_l=None
+for l in open(H+'/../content_src/mas2/U_mas.txt',encoding='utf8').read().split('\n'):
+    if l.startswith('@'):_l=l[1:].strip();continue
+    if _l:MAS[_l]=MAS.get(_l,'')+l+'\n'
 for lv in('A1','A2','B1','B2','C1','C2'):
     src=''.join(open(H+'/'+f,encoding='utf8').read()+'\n' for f in sorted(os.listdir(H)) if f.startswith(lv) and f.endswith('.txt'))
+    src+=MAS.get(lv,'')
     A,T=[],[];cur=None;part=None
     for l in src.split('\n'):
         l=l.rstrip()
@@ -83,9 +88,9 @@ for lv in('A1','A2','B1','B2','C1','C2'):
         c=[len(p.get('g') or p.get('q')) for p in t['p']];w=[len(re.sub(r'\{\d+\}','x',p['x']).split()) for p in t['p'] if 'x' in p];print(lv,t['t'],c,w)
         if lv in('B2','C1','C2') and c!=[8,8,8,6]:bad.append((lv,t['t'],c))
 W={};cur=None
-for l in open(H+'/../write_src/W.txt',encoding='utf8').read().split('\n'):
+for l in (open(H+'/../write_src/W.txt',encoding='utf8').read()+'\n'+open(H+'/../content_src/mas2/W_mas.txt',encoding='utf8').read()).split('\n'):
     if not l.strip():continue
-    if l[0]=='@':lv=l[1:].strip();W[lv]=[];continue
+    if l[0]=='@':lv=l[1:].strip();W.setdefault(lv,[]);continue
     if l.startswith('#A '):
         i,ic,t,s=[x.strip() for x in l[3:].split('|')];cur={'id':'w_'+i,'ic':ic,'t':t,'s':s,'n':[],'q':[]};W[lv].append(cur)
     elif l.startswith('= '):cur['n'].append([x.strip() for x in l[2:].split('|')]+['']*(3-len(l.split('|'))))

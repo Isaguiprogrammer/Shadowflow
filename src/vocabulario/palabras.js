@@ -44,7 +44,7 @@ function renderVocab(){
   else if(vtab==='words'){
     const all=Object.values(S.vocab).sort((a,b)=>b.added-a.added),list=all.filter(v=>S.vfil==='all'||wLevel(v.w)===S.vfil),miss=all.filter(v=>!wLevel(v.w)).length;
     el.innerHTML=filBar(all,v=>wLevel(v.w))+(miss&&hasG()?'<div class="row"><button data-a="classify">🏷 Clasificar con IA las '+miss+' palabras sin nivel</button><span id="cls-msg" class="msg"></span></div>':'')+(list.map(v=>
-    '<details class="vi"><summary>'+lvTag(wLevel(v.w))+' <b>'+esc(v.w)+'</b> '+(v.ipa?'<span class="pi" style="display:inline">/'+esc(v.ipa)+'/</span> ':'')+'· '+esc(v.es||'')+'</summary>'+
+    '<details class="vi"><summary>'+wiH(v.w,'s')+lvTag(wLevel(v.w))+' <b>'+esc(v.w)+'</b> '+(v.ipa?'<span class="pi" style="display:inline">/'+esc(v.ipa)+'/</span> ':'')+'· '+esc(v.es||'')+'</summary>'+
     (v.def?'<div>'+esc(v.def)+'</div>':'')+(v.ex?'<div class="ex">“'+esc(v.ex)+'”</div>':'')+(v.ctx?'<div class="msg">Contexto: “'+esc(v.ctx)+'”</div>':'')+'<div class="msg">📅 '+(v.added?'Agregada el '+esc(clDate(v.added)):'')+(v.vtitle?' · '+esc(v.vtitle):'')+'</div>'+
     (S.wmeta[v.w]&&S.wmeta[v.w].syn&&S.wmeta[v.w].syn.length?'<div class="msg">Sinónimos: '+S.wmeta[v.w].syn.map(x=>esc(x.w)).join(', ')+'</div>':'')+
     '<div class="row">Nivel '+lvSelect('',wLevel(v.w),true,'data-a="lvw" data-k="'+esc(v.w)+'"')+'<button data-a="say" data-k="'+esc(v.w)+'">🔊</button><button data-a="card" data-k="'+esc(v.w)+'">📇 Tarjeta</button>'+(v.vid&&!String(v.vid).startsWith('file:')?'<button data-a="go" data-k="'+esc(v.w)+'">▶ Ver en video</button>':'')+'<button data-a="exw" data-k="'+esc(v.w)+'">💬 Explicar</button><button data-a="delw" data-k="'+esc(v.w)+'">🗑</button></div><div class="xout"></div></details>').join('')||'<p class="msg">'+(all.length?'No hay palabras en este nivel.':'Guarda palabras con ⭐ desde la ventana de una palabra (toca una palabra en el video).')+'</p>');
@@ -104,7 +104,7 @@ function renderReview(){
   h+='<div class="msg">Tarjeta '+(RV.i+1)+'/'+RV.list.length+' de esta tanda</div><div class="tgt">'+lvTag(itLv(it))+' '+esc(front)+' <button data-a="rsay">🔊</button></div>';
   if(!RV.show)h+='<div class="row"><button class="on" data-a="show">Mostrar respuesta</button><button data-a="stop">⏹ Detener</button></div>';
   else{
-    h+='<div class="es">'+esc(r.es||'')+'</div>'+(r.ipa?'<div class="pi">/'+esc(r.ipa)+'/</div>':'')+(r.def?'<div>'+esc(r.def)+'</div>':'')+(r.ex?'<div class="ex">“'+esc(r.ex)+'”</div>':'');
+    h+=(it.k==='w'?wiH(r.w,'m'):'')+'<div class="es">'+esc(r.es||'')+'</div>'+(r.ipa?'<div class="pi">/'+esc(r.ipa)+'/</div>':'')+(r.def?'<div>'+esc(r.def)+'</div>':'')+(r.ex?'<div class="ex">“'+esc(r.ex)+'”</div>':'');
     if(it.k==='w'&&S.wmeta[r.w]&&S.wmeta[r.w].syn&&S.wmeta[r.w].syn.length)h+='<div class="msg">Sinónimos: '+S.wmeta[r.w].syn.map(x=>esc(x.w)).join(', ')+'</div>';
     h+='<div class="row" style="margin-top:10px"><button data-a="rate" data-r="0">↻ Otra vez</button><button class="on" data-a="rate" data-r="1">Bien</button><button data-a="rate" data-r="2">Fácil</button></div>';
   }
