@@ -47,8 +47,8 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/cuerpo.html` · 29 líneas, 4 KB
 - `src/base/pantallas-vacias.html` · 11 líneas, 1 KB
 - `src/base/pie.html` · 10 líneas, 1 KB
-- `src/base/almacen.js` · 100 líneas, 11 KB · puntos de unión entre módulos: tareas para «Para hoy», aviso de actividad terminada y unió
-- `src/base/audio-palabras.js` · 117 líneas, 12 KB · Audio integrado: ~30.000 palabras + todo el curso, en audio/*.bin (se guarda en el disposi
+- `src/base/almacen.js` · 104 líneas, 12 KB · puntos de unión entre módulos: tareas para «Para hoy», aviso de actividad terminada y unió
+- `src/base/audio-palabras.js` · 120 líneas, 12 KB · Audio integrado: ~30.000 palabras + todo el curso, en audio/*.bin (se guarda en el disposi
 - `src/base/datos-niveles.js` · 13 líneas, 361 KB · 2b. NIVELES CEFR INTEGRADOS (instantáneo, sin IA)
 - `src/base/navegacion.js` · 75 líneas, 13 KB · 3. NAVEGACIÓN
 - `src/base/diccionario.js` · 88 líneas, 8 KB · 7. PRONUNCIACIÓN, TRADUCCIÓN, DICCIONARIO
@@ -57,7 +57,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/base/tutor.js` · 50 líneas, 5 KB · 20. TUTOR IA (Aprender + Vocabulario)
 - `src/base/voz-lectura.js` · 103 líneas, 9 KB · 21. LECTURA EN VOZ ALTA (Examen → Reading)
 - `src/base/niveles.js` · 87 líneas, 8 KB · 22. NIVELES CEFR (palabras, frases, videos)
-- `src/base/celebraciones.js` · 45 líneas, 4 KB · 35. CELEBRACIONES (confeti, XP, sonidos)
+- `src/base/celebraciones.js` · 47 líneas, 5 KB · 35. CELEBRACIONES (confeti, XP, sonidos)
 - `src/base/voz-ia.js` · 97 líneas, 9 KB · 26. FRASES DESDE CADA LÍNEA
 - `src/base/pwa.js` · 11 líneas, 1 KB · 33. PWA (app instalable)
 - `src/base/cuenta.js` · 178 líneas, 20 KB · Cuentas y sincronización (Firebase)
@@ -161,7 +161,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/speaking/speaking.js` · 864 líneas, 216 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
 - `src/speaking/frases.js` · 12 líneas, 4 KB · SPEAKING · DILO TÚ: las 36 frases base (la pantalla está en dilo.js)
 - `src/speaking/oido.js` · 48 líneas, 9 KB · DETECTOR DE VOZ PROPIO ===================== Comprueba en el aparato si se dijo lo que toc
-- `src/speaking/dilo.js` · 133 líneas, 29 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
+- `src/speaking/dilo.js` · 133 líneas, 30 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
 - `src/speaking/mivoz.js` · 40 líneas, 6 KB · MI VOZ (antes y hoy) y RETO A UN AMIGO
 - `src/speaking/shadow.js` · 115 líneas, 31 KB
 
@@ -190,7 +190,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/vocabulario/pantalla.html` · 5 líneas, 1 KB
 - `src/vocabulario/palabras.js` · 112 líneas, 12 KB · 9. VOCABULARIO, FRASES Y REPASO
 - `src/vocabulario/mis-clases.js` · 118 líneas, 21 KB · MIS CLASES: carpetas por fecha + traductor español ⇄ inglés
-- `src/vocabulario/juegos.js` · 386 líneas, 47 KB · 36. APRENDER · MINIJUEGOS DE VOCABULARIO
+- `src/vocabulario/juegos.js` · 387 líneas, 48 KB · 36. APRENDER · MINIJUEGOS DE VOCABULARIO
 - `src/vocabulario/phrasal.js` · 144 líneas, 25 KB · PHRASAL VERBS: tocar «look» o «up» abre «look up»; juntar palabras a mano; lista propia
 - `src/vocabulario/phrasal-metodo.js` · 134 líneas, 28 KB · PHRASAL VERBS · APRENDER: lecciones de 5 y repasos espaciados
 - `src/vocabulario/imagenes.js` · 38 líneas, 7 KB · PALABRAS CON IMAGEN ===================== content/imagenes_en.json (lo arma tools/content_

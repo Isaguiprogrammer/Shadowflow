@@ -49,6 +49,13 @@ App para aprender inglés (**solo inglés** desde Omega 13; los demás idiomas e
 ## Voz de las clases
 `audio/aula/` es lo que se oye en Desde cero y Aprender, con un solo narrador. Si agregas o cambias palabras o frases en inglés de una clase: `node tools/aula_audio.js && python3 tools/aula_audio.py voz.onnx` (Piper `en-us-lessac-medium`) y sube `AUV` en `src/base/audio-palabras.js`.
 
+La voz va en 512 paquetes pequeños (`000.bin`…`511.bin`; `AUN` en la app y `N` en los dos `aula_*.py`, siempre iguales). `node tools/voz_extra.js` junta lo que la app lee en voz alta y aún no tiene grabación (`ver` solo lo enseña) → `aula_extra.py` lo graba.
+
+## Respuestas y sonidos
+- **Respuestas corregidas a mano: `tools/content_src/correcciones.json`** (`agrega` = también vale; `de`/`a` = cambio). `python3 tools/correcciones.py` las aplica (se puede repetir; `publicar.sh` ya lo hace). `no_juntos.json`: expresiones casi iguales que no salen como opciones de la misma pregunta (las une `patterns_build.py`).
+- Efectos en `src/base/celebraciones.js`: el volumen siempre pasa por `vol()`; `SFX_NO` son los botones sin clic (los que ya suenan o corrigen).
+- Todo audio que arranca solo usa `auEl(nombre, src)` (`almacen.js`): un reproductor ya desbloqueado, para que el iPhone lo deje sonar.
+
 ## Voz y contenido sin IA (inglés)
 - Una lectura = una sola voz: `src/base/voz-lectura.js` la elige al empezar (grabación de `content/audio/rm/` o voz del aparato) y no la cambia. Si tocas un texto de lectura, vuelve a grabar: `python3 tools/content_src/reading_audio.py`. Prueba: `node tools/pruebas/voz.js`.
 - Frases fuera de las clases: `python3 tools/aula_extra.py voz.onnx` (también después de `aula_audio.py`) y sube `AUV`.

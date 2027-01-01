@@ -8,7 +8,7 @@ const MT_Q=(k,m)=>(hxS().q[k]||{}).b>=(m||60),MT_F={
  'use.use':id=>((ueS().a[id]||{}).b||0)>=70,'vocab.fig':id=>MT_Q('fig:'+id,80)};
 const mtLv=()=>EJ_LV.includes(S.level)?S.level:'A1';
 function mtGet(k,l){l=l||mtLv();const x=(MT_D[l]||{})[k];if(x==null)return null;const L=Array.isArray(x)?x:[...Array(x).keys()];
-  if(k==='speak.frs')return DT.d?{d:['w','f'].reduce((a,t)=>a+(DT.d[t][l]||[]).filter(s=>s[2].filter(z=>((dtS().b[t+':'+z[0]]||{}).p||0)>=80).length>=s[2].length*.6).length,0),t:L.length}:null;
+  if(k==='speak.frs')return {t:L.length,d:!DT.d?0:['w','f'].reduce((a,t)=>a+(DT.d[t][l]||[]).filter(s=>s[2].filter(z=>((dtS().b[t+':'+z[0]]||{}).p||0)>=80).length>=s[2].length*.6).length,0)};
   if(k==='reading.his')return {d:L.reduce((a,id)=>a+Object.keys(hxS().his[id]||{}).length,0),t:L.length*5};
   const f=MT_F[k];return f?{d:L.filter(i=>{try{return f(i,l)}catch(e){return false}}).length,t:L.length}:null}
 const mtMin=t=>Math.ceil(t*.6),mtPill=(m,k)=>{const r=mtGet(m+'.'+k);return r&&r.t?r.d+'/'+r.t:''};

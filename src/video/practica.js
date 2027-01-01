@@ -44,7 +44,7 @@ function renderEx(){
   const c=chunks[P.k],words=c.t.split(/\s+/);let h=head();
   if(mode==='speak'){
     h+='<div class="tgt" id="tgt">'+words.map(esc).join(' ')+'</div><div class="row"><button class="on" id="micbtn" onclick="micToggle()">🎤 Hablar</button><button id="recbtn" onclick="recToggle()">⏺ Grabar mi voz</button></div><div id="heard" class="msg"></div>'+(SR?'':'<div class="row"><button onclick="selfGrade(100)">✔ Lo dije bien</button><button onclick="selfGrade(40)">↻ Me costó</button></div>');
-    gtc(c.t).then(t=>{const x=$('es');if(x)x.textContent='🇪🇸 '+t}).catch(()=>{});
+    gtc(c.t).then(t=>{const x=$('es');if(x)x.textContent=t}).catch(()=>{});
   }else if(mode==='dict'){
     h+='<div class="msg">Escribe lo que oyes (pulsa Escuchar para oírlo otra vez)</div><textarea id="dict" rows="2" autocapitalize="off" autocomplete="off"></textarea><div class="row"><button class="on" onclick="checkDict()">Comprobar</button></div><div id="res" class="tgt"></div>';
   }else if(mode==='order'){
@@ -85,7 +85,7 @@ function bumpStats(pct,review){
 function finish(pct){
   if(P.phase==='done')return;P.phase='done';bumpStats(pct);
   const e=$('score');if(e)e.innerHTML='<b style="color:'+(pct>=70?'var(--g)':'var(--r)')+'">'+pct+'%</b> '+(pct>=70?'¡Bien!':'Sigue practicando');
-  gtc(chunks[P.k].t).then(t=>{const x=$('es');if(x)x.textContent='🇪🇸 '+t}).catch(()=>{});
+  gtc(chunks[P.k].t).then(t=>{const x=$('es');if(x)x.textContent=t}).catch(()=>{});
 }
 function selfGrade(p){finish(p)}
 function checkDict(){const r=cmp(chunks[P.k].t.split(/\s+/),($('dict').value||'').split(/\s+/));$('res').innerHTML=r.html;finish(r.pct)}

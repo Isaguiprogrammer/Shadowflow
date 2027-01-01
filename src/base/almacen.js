@@ -75,6 +75,10 @@ function shuffle(a){a=a.slice();for(let n=0;n<5;n++){for(let i=a.length-1;i>0;i-
 let sayTok=0;
 const isWord=t=>/^[A-Za-z][A-Za-z'’-]*$/.test(String(t).trim());
 const dictAudio=k=>{const d=S.dict[k];if(!d||!d.audio)return '';return d.audio.startsWith('//')?'https:'+d.audio:d.audio};
+/* iPhone solo deja sonar sin toque a un reproductor que ya sonó con un toque: se usa siempre el mismo por función y se desbloquea en el primer toque */
+const AUEL={},AU_SIL='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+function auEl(k,src){let a=AUEL[k];if(!a)a=AUEL[k]=new Audio();else{['onended','onerror','onpause','onplay','ontimeupdate','onloadedmetadata'].forEach(p=>a[p]=null);a.pause()}a._s=a._hi=undefined;a.preservesPitch=true;a.src=src;a.playbackRate=1;return a}
+{const f=()=>{['click','touchend'].forEach(e=>document.removeEventListener(e,f,true));['say','ej'].forEach(k=>{if(AUEL[k])return;const a=auEl(k,AU_SIL),p=a.play();if(p)p.then(()=>{if(a.src===AU_SIL)a.pause()}).catch(()=>{})})};['click','touchend'].forEach(e=>document.addEventListener(e,f,true))}
 function stopSay(){sayTok++;try{if(sayAudio){sayAudio.pause();sayAudio.onended=null}}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
 const vol=()=>S.vol==null?1:Math.max(0,Math.min(1,+S.vol));
 const sayR=r=>(r||+S.vrate||1)*0.85; /* voz clara y natural, sin correr: 15 % más pausada que la grabación */

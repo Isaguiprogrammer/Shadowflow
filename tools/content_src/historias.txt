@@ -179,7 +179,7 @@ On Monday, Ben was not at the café. There was a new waitress. "He doesn't work 
 Emma sat at her table near the window. There was no note under the sugar. The coffee was cold and the café was too quiet.
 Then she remembered something. She put all the notes on the table and read them again, one by one. The beach. The birds. The bakery. In one of them, he wrote about the smell of the sea from his mother's kitchen, and about a red lighthouse behind the house.
 There was only one red lighthouse on that coast. It was four hours away by train.
-w: brave=valiente; expecting=esperando; any more=ya no; lighthouse=faro; coast=costa
+w: brave=valiente; expecting=esperando (creyendo que vendría); any more=ya no; lighthouse=faro; coast=costa
 tf: Ben was waiting for Emma in the kitchen=F; Ben left his job=T; There was a red lighthouse near his mother's house=T
 # The Red Lighthouse | Ben se fue avergonzado, pero sus notas daban una pista: un faro rojo.
 Emma took the early train on Saturday. It was January, and the beach was empty, grey and beautiful. She walked along the sand until she saw the red lighthouse. Behind it, there was a little white house, and the air smelled of cinnamon.

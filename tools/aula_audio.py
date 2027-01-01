@@ -22,12 +22,13 @@ for t in json.load(open('/tmp/aula.json', encoding='utf-8')):
 def bucket(w):
     h = 0
     for ch in w: h = (h * 31 + ord(ch)) & 0xFFFFFFFF
-    return h % 32
+    return h % N
+N = 512   # igual que AUN en src/base/audio-palabras.js
 os.makedirs('audio/aula', exist_ok=True)
-for x in range(32):
+for x in range(N):
     i, d = {}, bytearray()
     for k, (o, l) in idx.items():
         if bucket(k) == x: i[k] = [len(d), l]; d += data[o:o + l]
     j = json.dumps(i, ensure_ascii=False, separators=(',', ':')).encode()
-    open(f'audio/aula/{x:02d}.bin', 'wb').write(struct.pack('<I', len(j)) + j + bytes(d))
+    open(f'audio/aula/{x:03d}.bin', 'wb').write(struct.pack('<I', len(j)) + j + bytes(d))
 print(len(idx), 'audios', round(len(data) / 1e6, 1), 'MB · sube AUV en src/base/audio-palabras.js')

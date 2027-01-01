@@ -7,7 +7,7 @@ const hxS=()=>{const g=S.hx&&typeof S.hx==='object'&&!Array.isArray(S.hx)?S.hx:(
 SF_MERGE.push((m,cl,lo)=>{const a=(cl||{}).hx,b=(lo||{}).hx;if(!a&&!b)return;const A=a||{},B=b||{},o=Object.assign({},A,B),nw=(x,y)=>{const r=Object.assign({},x);Object.keys(y||{}).forEach(k=>{if(!r[k]||(y[k].ts||0)>=(r[k].ts||0))r[k]=y[k]});return r};
   ['w','dia'].forEach(k=>o[k]=nw(A[k],B[k]));o.q=nw(A.q,B.q);Object.keys(o.q).forEach(k=>{const x=(A.q||{})[k],y=(B.q||{})[k];if(x&&y)o.q[k]=Object.assign({},o.q[k],{b:Math.max(x.b||0,y.b||0),n:Math.max(x.n||0,y.n||0)})});
   ['his','c4'].forEach(k=>{o[k]={};[A[k],B[k]].forEach(z=>Object.keys(z||{}).forEach(i=>o[k][i]=Object.assign({},o[k][i],z[i])))});o.v=[...new Map([].concat(A.v||[],B.v||[]).map(x=>[x.d,x])).values()].sort((x,y)=>x.d-y.d).slice(-200);m.hx=o});
-const ejGet=f=>EJ.F[f]?Promise.resolve(EJ.F[f]):fetch('content/'+f+'.json?h10').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>EJ.F[f]=d);
+const ejGet=f=>EJ.F[f]?Promise.resolve(EJ.F[f]):fetch('content/'+f+'.json?h11').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>EJ.F[f]=d);
 const EJ_LV=['A1','A2','B1','B2','C1','C2'],ejLv=()=>{const l=hxS().lv;return EJ_LV.includes(l)?l:EJ_LV.includes(S.level)?S.level:'A1'};
 const ejLvs=()=>'<div class="dt-lv" role="group" aria-label="Nivel">'+EJ_LV.map(l=>'<button aria-pressed="'+(l===ejLv())+'" onclick="hxS().lv=\''+l+'\';save();ejDraw()">'+l+'</button>').join('')+'</div>';
 /* listas largas: cuántos van y cuál sigue (el primero sin aprobar después del actual) */
@@ -26,7 +26,7 @@ function ejBack(){ejStop();EJ.q=null;EJ.s=null;EJ.x=null;ejDraw();window.scrollT
 const ejTop=(p,t,l)=>'<div class="vx-top"><button onclick="ejBack()">← '+(l||'Salir')+'</button><div class="vx-br" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+Math.round(p)+'"><i style="width:'+p+'%"></i></div>'+(t?'<small>'+t+'</small>':'')+'</div>';
 /* ---- audio ---- */
 function ejStop(){try{stopSay()}catch(e){}if(EJ.au){EJ.au.pause();EJ.au=null}if(EJ.rc){const r=EJ.rc;EJ.rc=null;try{r.abort()}catch(e){}}clearInterval(EJ.tk);if(EJ.mr){try{EJ.mr.stop()}catch(e){}EJ.mr=null}}
-function ejPlay(src,rate,o){if(EJ.au)EJ.au.pause();try{stopSay()}catch(e){}const a=EJ.au=new Audio(src);a.preservesPitch=true;a.playbackRate=rate||1;a.volume=vol();if(o)Object.keys(o).forEach(k=>a[k]=o[k]);const p=a.play();if(p)p.catch(e=>{if(e.name!=='AbortError'&&e.name!=='NotAllowedError')toast('No se pudo reproducir el audio')});return a}
+function ejPlay(src,rate,o){if(EJ.au)EJ.au.pause();try{stopSay()}catch(e){}const a=EJ.au=auEl('ej',src);a.playbackRate=rate||1;a.volume=vol();if(o)Object.keys(o).forEach(k=>a[k]=o[k]);const p=a.play();if(p)p.catch(e=>{if(e.name!=='AbortError'&&e.name!=='NotAllowedError')toast('No se pudo reproducir el audio')});return a}
 const ejOi=(id)=>'content/audio/oido/'+id+'.m4a';
 /* ---- motor de preguntas: L=[{h,o:[html],a,w,go}] ---- */
 function ejQuiz(o){EJ.q=Object.assign({i:0,ok:0,v:null,bad:[]},o);ejQDraw(1)}
@@ -34,7 +34,7 @@ function ejQDraw(top){const q=EJ.q,x=q.L[q.i],n=q.L.length;if(!x)return ejQEnd()
   ejPut(ejTop(q.i/n*100,(q.i+1)+'/'+n)+'<div class="vx-b">'+(typeof x.h==='function'?x.h(d):x.h)+'<div class="vx-o">'+x.o.map((t,i)=>'<button lang="'+(x.lg||'en')+'" onclick="ejPick('+i+')"'+(d?' disabled':'')+' class="'+(!d?'':i===x.a?'ok':i===q.v?'no':'')+'">'+t+'</button>').join('')+'</div>'+
     (d?'<div class="vx-fb '+(q.v===x.a?'ok':'no')+'" role="status"><b>'+(q.v===x.a?'¡Bien!':'No es esa')+'</b>'+(x.w?'<div>'+x.w+'</div>':'')+'<div class="row"><button class="on" id="ej-nx" onclick="ejNext()">'+(q.i<n-1?'Siguiente':'Ver resultado')+'</button></div></div>':'')+'</div>',top?1:0);
   if(d){const b=$('ej-nx');if(b){b.focus({preventScroll:true});b.scrollIntoView({block:'nearest'})}}else if(x.go&&top)setTimeout(()=>{if(EJ.q===q&&q.L[q.i]===x)x.go()},250)}
-function ejPick(i){const q=EJ.q,x=q.L[q.i];if(q.v!=null)return;q.v=i;const g=i===x.a;if(g)q.ok++;else q.bad.push(x);if(x.end)x.end(g);try{sfx(g?'ok':'tap')}catch(e){}ejQDraw()}
+function ejPick(i){const q=EJ.q,x=q.L[q.i];if(q.v!=null)return;q.v=i;const g=i===x.a;if(g)q.ok++;else q.bad.push(x);if(x.end)x.end(g);try{sfx(g?'ok':'bad')}catch(e){}ejQDraw()}
 function ejNext(){const q=EJ.q;ejStop();q.i++;q.v=null;ejQDraw(1)}
 function ejQEnd(){const q=EJ.q,n=q.L.length,pct=Math.round(q.ok/n*100);if(!q.end){q.end=1;if(q.key)ejDone(q.key,EJ.D[EJ.k].sk,pct,q.t);if(q.fin)q.fin(pct)}
   ejPut(ejTop(100)+ejRes(pct,q.msg?q.msg(pct):q.ok+' de '+n+' bien')+'<div class="vx-ft">'+(q.nx?'<button class="on" onclick="EJ.q.nx[1]()">'+q.nx[0]+'</button>':'')+'<button class="'+(q.nx?'':'on')+'" onclick="ejBack()">'+(q.nx?'Volver':'Listo')+'</button>'+(q.re?'<button onclick="EJ.q.re()">Otra vez</button>':'')+'</div>')}
@@ -64,7 +64,7 @@ const MZ_H={
 function mzHoy(m){const sk=mnSk(m);for(const f of HOY_SRC){let r=null;try{r=f()}catch(e){}if(r&&r.sk===sk&&r.w>=90)return {t:r.t,s:r.s||'',go:r.go}}try{return MZ_H[m]()}catch(e){return null}}
 function mzGo(m){const h=mzHoy(m);if(h)h.go()}
 /* datos ligeros del menú */
-setTimeout(()=>{if(TL()==='en')Promise.all(['historias_en','oido_en'].map(f=>ejGet(f).catch(()=>0))).then(()=>{if(window._sec==='menu'&&window._mg!=='english')mnDraw()})},2500);
+setTimeout(()=>{if(TL()==='en')Promise.all(['historias_en','oido_en'].map(f=>ejGet(f).catch(()=>0)).concat(Object.keys(dtS().b).length?[dtLoad().catch(()=>0)]:[])).then(()=>{if(window._sec==='menu'&&window._mg!=='english')mnDraw()})},2500);
 {const _s=show;show=function(v){if(v!=='ej'){ejStop();EJ.q=null;EJ.s=null}const r=_s.apply(this,arguments);return r}}
 SG_SRC.push(()=>window._sec==='ej'&&(EJ.q||EJ.s)?{sk:EJ.D[EJ.k].sk,long:EJ.k==='his'||EJ.k==='c4'||EJ.k==='vel'?1:0}:null);
 /* ---- propuestas para la misión de Inicio ---- */

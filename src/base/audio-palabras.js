@@ -27,7 +27,7 @@ let pkAllDone=false;
 async function pkAll(){if(pkAllDone)return;pkAllDone=true;for(const l of ['frases'].concat('abcdefghijklmnopqrstuvwxyz'.split(''))){try{await pkLoad(l)}catch(e){}await sleep(300)}}
 async function sayChain(t,rate,tok){
   const ws=uniqWords(t).length?String(t).toLowerCase().match(/[a-z][a-z'’-]*/g):[];
-  for(const w of ws){if(tok!==sayTok)return;const u=await pkUrl(clean(w));if(!u)continue;await new Promise(res=>{const a=new Audio(u);sayAudio=a;a.playbackRate=sayR(rate);a.volume=vol();a.onended=res;a.onerror=res;a.play().catch(res);setTimeout(res,2500)});await sleep(40)}
+  for(const w of ws){if(tok!==sayTok)return;const u=await pkUrl(clean(w));if(!u)continue;await new Promise(res=>{const a=auEl('say',u);sayAudio=a;a.playbackRate=sayR(rate);a.volume=vol();a.onended=res;a.onerror=res;a.play().catch(res);setTimeout(res,2500)});await sleep(40)}
 }
 function prefetchSay(t){t=String(t||'').trim();if(!t)return;pkWarm([t]);if(isWord(t))libQueue([t],true);else gemPrefetch(t)}
 /* v40: voz gratis de Google Translate para los demás idiomas. Suena al instante si ya se precargó; si falla, voz del dispositivo. */
@@ -60,7 +60,7 @@ function tpAll(){if(!window._tlx)return;const c=tlCode();if(tpRun===c)return;tpR
 setTimeout(tpAll,9000);
 async function gtSay(t,rate,tok){
   if(GT.fail>=3){sayBrowser(t,rate);return}
-  if(!/\s/.test(t)){const u=await Promise.race([tpUrl(t),sleep(700).then(()=>'')]);if(u&&tok===sayTok){const a=new Audio(u);sayAudio=a;a.playbackRate=sayR(rate);a.volume=vol();a.play().catch(()=>{if(tok===sayTok)sayBrowser(t,rate)});return}if(tok!==sayTok)return}
+  if(!/\s/.test(t)){const u=await Promise.race([tpUrl(t),sleep(700).then(()=>'')]);if(u&&tok===sayTok){const a=auEl('say',u);sayAudio=a;a.playbackRate=sayR(rate);a.volume=vol();a.play().catch(()=>{if(tok===sayTok)sayBrowser(t,rate)});return}if(tok!==sayTok)return}
   const parts=gtChunks(t);
   for(let i=0;i<parts.length;i++){
     if(tok!==sayTok)return;const a=gtAudio(parts[i]);if(i+1<parts.length)gtAudio(parts[i+1]);
@@ -71,16 +71,19 @@ async function gtSay(t,rate,tok){
   }
 }
 /* ---- una sola voz: lo de las clases está grabado por el mismo narrador (tools/aula_audio.py) ---- */
-const AUV='7',AULA={},AUU=new Map();
+const AUV='8',AUN=512,AULA={},AUU=new Map();
+function auB(w){let h=0;for(const ch of w)h=(Math.imul(h,31)+ch.codePointAt(0))>>>0;return h%AUN}   /* 512 paquetes de unos 300 KB: el primer toque suena rápido */
 const inAula=()=>{const e=$('v-learn');return !!e&&!e.classList.contains('hide')};
 function auLoad(b){if(AULA[b])return AULA[b];
   AULA[b]=(async()=>{const id='au:'+AUV+':'+b;let buf=null;
     try{await idbReady;if(IDB.ok){const x=await idbGet('blob',id);if(x)buf=x instanceof ArrayBuffer?x:await new Response(x).arrayBuffer()}}catch(e){}
-    if(!buf||buf.byteLength<8){const r=await fetch('audio/aula/'+String(b).padStart(2,'0')+'.bin?'+AUV);if(!r.ok)throw new Error('aula '+r.status);buf=await r.arrayBuffer();try{if(IDB.ok)idbPut('blob',id,new Blob([buf])).then(()=>idbReq('blob','readwrite',st=>st.delete('au:'+(AUV-1)+':'+b))).catch(()=>{})}catch(e){}}
+    if(!buf||buf.byteLength<8){const r=await fetch('audio/aula/'+String(b).padStart(3,'0')+'.bin?'+AUV);if(!r.ok)throw new Error('aula '+r.status);buf=await r.arrayBuffer();try{if(IDB.ok)idbPut('blob',id,new Blob([buf])).catch(()=>{})}catch(e){}}
     return pkParse(buf)})();
   AULA[b].catch(()=>{setTimeout(()=>{delete AULA[b]},15000)});return AULA[b]}
+/* al subir AUV se borran una vez los paquetes viejos guardados en el aparato */
+setTimeout(()=>{try{if(localStorage.getItem('sf_auv')===AUV)return;idbReady.then(()=>IDB.ok&&idbReq('blob','readwrite',st=>{const r=st.openKeyCursor(IDBKeyRange.bound('au:','au:\uffff'));r.onsuccess=()=>{const c=r.result;if(!c)return;if(!String(c.key).startsWith('au:'+AUV+':'))st.delete(c.key);c.continue()}})).then(()=>localStorage.setItem('sf_auv',AUV)).catch(()=>{})}catch(e){}},12000);
 async function auUrl(t){const k=pkNorm(String(t).replace(/…/g,''));if(!k)return '';if(AUU.has(k))return AUU.get(k);
-  try{const P=await auLoad(tpBucket(k)),e=P.idx[k];if(!e)return '';const u=URL.createObjectURL(new Blob([new Uint8Array(P.buf,P.off+e[0],e[1])],{type:'audio/mpeg'}));AUU.set(k,u);return u}catch(e){return ''}}
+  try{const P=await auLoad(auB(k)),e=P.idx[k];if(!e)return '';const u=URL.createObjectURL(new Blob([new Uint8Array(P.buf,P.off+e[0],e[1])],{type:'audio/mpeg'}));AUU.set(k,u);return u}catch(e){return ''}}
 /* Cada texto suena SIEMPRE con la misma voz: la grabación incluida o, si no la hay, la del aparato. Nada que se descargue después la reemplaza. */
 async function fixedUrl(t){
   if(inAula()){const u=await auUrl(t);if(u)return u}
@@ -94,14 +97,14 @@ async function say(t,rate){
     if(tok!==sayTok)return;
     if(!url){
       if(!hasVoices())await voicesReady();if(tok!==sayTok)return;
-      if(!hasVoices()){/* aparato sin voz en inglés: lo que haya */if(!isWord(t))return sayChain(t,rate,tok);const k=clean(t);await Promise.race([libFetchAudio(k),sleep(3000)]);const u2=await libAudio(k)||dictAudio(k);if(u2&&tok===sayTok){sayAudio=new Audio(u2);sayAudio.volume=vol();sayAudio.play().catch(()=>{});return}}
+      if(!hasVoices()){/* aparato sin voz en inglés: lo que haya */if(!isWord(t))return sayChain(t,rate,tok);const k=clean(t);await Promise.race([libFetchAudio(k),sleep(3000)]);const u2=await libAudio(k)||dictAudio(k);if(u2&&tok===sayTok){sayAudio=auEl('say',u2);sayAudio.volume=vol();sayAudio.play().catch(()=>{});return}}
       sayBrowser(t,rate);return}
-    sayAudio=new Audio(url);sayAudio.preservesPitch=true;sayAudio.playbackRate=r;sayAudio.volume=vol();
+    sayAudio=auEl('say',url);sayAudio.playbackRate=r;sayAudio.volume=vol();
     await sayAudio.play();
   }catch(e){if(tok===sayTok&&(!e||e.name!=='AbortError'&&e.name!=='NotAllowedError'))sayBrowser(t,rate)}
 }
 /* lo que se ve en una clase se descarga antes de tocarlo */
-{const e=$('v-learn');let h;if(e)new MutationObserver(()=>{clearTimeout(h);h=setTimeout(()=>e.querySelectorAll('[data-say],[data-s]').forEach(x=>{const k=pkNorm((x.dataset.say||x.dataset.s||'').replace(/…/g,''));if(k)auLoad(tpBucket(k)).catch(()=>{})}),60)}).observe(e,{childList:true,subtree:true})}
+{const e=$('v-learn');let h;if(e)new MutationObserver(()=>{clearTimeout(h);h=setTimeout(()=>e.querySelectorAll('[data-say],[data-s]').forEach(x=>{const k=pkNorm((x.dataset.say||x.dataset.s||'').replace(/…/g,''));if(k)auLoad(auB(k)).catch(()=>{})}),60)}).observe(e,{childList:true,subtree:true})}
 /* las voces del aparato tardan en cargar: se esperan, y la elegida queda fija mientras la app está abierta */
 let VWAIT=null;
 function voicesReady(){try{if(speechSynthesis.getVoices().length)return Promise.resolve()}catch(e){return Promise.resolve()}

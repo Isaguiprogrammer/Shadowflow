@@ -1,0 +1,2632 @@
+[
+{
+"f": "readx2_en",
+"id": "c1-dummy-buttons:q2",
+"de": "no voice",
+"a": "no cost"
+},
+{
+"f": "readx2_en",
+"id": "c1-interpreters-pause:q3",
+"de": "The language in which the remark was expressed",
+"a": "The weather on the day the remark was made"
+},
+{
+"f": "readx2_en",
+"id": "c2-modest-memoir:q4",
+"de": "What does the reviewer confess in this paragraph?",
+"a": "What does the reviewer confess to in the third paragraph?"
+},
+{
+"f": "readx2_en",
+"id": "b2-tenth-chair:q6",
+"de": "What does the reviewer admit?",
+"a": "What does the reviewer admit to?"
+},
+{
+"f": "listenx_en",
+"id": "lx-a2-no-sugar:q5",
+"de": "Stop eating sugar every day",
+"a": "Never eat sugar again"
+},
+{
+"f": "listenx_en",
+"id": "lx-a2-giant-pumpkin:q1",
+"de": "The lorry",
+"a": "His neighbour"
+},
+{
+"f": "listenx_en",
+"id": "lx-c2-hedge:q1",
+"de": "What is the solicitor doing when she says this about June?",
+"a": "What is the solicitor doing when she says, \"Hedges do tend to do that in June\"?"
+},
+{
+"f": "listenx_en",
+"id": "lx-c2-hedge:q2",
+"de": "What does she already suspect at this point?",
+"a": "What does she already suspect when he says, \"It's the principle\"?"
+},
+{
+"f": "listenx_en",
+"id": "lx-c2-which-one:q4",
+"de": "How does he feel at this point, whatever he says?",
+"a": "How does he really feel when he says, \"Well, that's a relief\"?"
+},
+{
+"f": "readx_en",
+"id": "g2",
+"de": "The cheapest one in the shop cost as much as her weekly food.",
+"a": "The cheapest one in the shop cost as much as a week's food."
+},
+{
+"f": "readx_en",
+"id": "m9:4",
+"de": "finds one skill much harder than another?",
+"a": "finds writing much harder than speaking?"
+},
+{
+"f": "readx_en",
+"id": "m10:1",
+"de": "has created a substitute for something that disappeared?",
+"a": "has invented a daily habit to replace something that disappeared?"
+},
+{
+"f": "trucos_en",
+"id": "0:0",
+"de": "There is a prize of fifty dollars.",
+"a": "There is a reward of fifty dollars."
+},
+{
+"f": "oido_en",
+"id": "n-a1-0:0",
+"agrega": [
+"seven o'clock",
+"7:00"
+]
+},
+{
+"f": "oido_en",
+"id": "n-a1-1:1",
+"agrega": [
+"3rd floor"
+]
+},
+{
+"f": "oido_en",
+"id": "n-a1-3:1",
+"agrega": [
+"two times a day",
+"twice"
+]
+},
+{
+"f": "oido_en",
+"id": "n-a1-4:3",
+"agrega": [
+"big"
+]
+},
+{
+"f": "oido_en",
+"id": "n-a1-7:3",
+"agrega": [
+"bicycle"
+]
+},
+{
+"f": "oido_en",
+"id": "n-a1-9:0",
+"agrega": [
+"10:00",
+"10 pm"
+]
+},
+{
+"f": "oido_en",
+"id": "n-a1-9:4",
+"agrega": [
+"grey mouse",
+"small mouse",
+"small gray mouse",
+"small grey mouse"
+]
+},
+{
+"f": "oido_en",
+"id": "n-a2-0:0",
+"agrega": [
+"9th of"
+]
+},
+{
+"f": "oido_en",
+"id": "n-b1-8:3",
+"agrega": [
+"3:00",
+"3 pm"
+]
+},
+{
+"f": "oido_en",
+"id": "n-b2-1:2",
+"agrega": [
+"clothes"
+]
+},
+{
+"f": "oido_en",
+"id": "n-b2-8:4",
+"agrega": [
+"11:00",
+"11 am"
+]
+},
+{
+"f": "oido_en",
+"id": "n-c1-0:1",
+"agrega": [
+"emotions"
+]
+},
+{
+"f": "oido_en",
+"id": "n-c1-2:2",
+"agrega": [
+"lunch time",
+"lunch"
+]
+},
+{
+"f": "oido_en",
+"id": "n-c1-3:2",
+"agrega": [
+"arrivals gates"
+]
+},
+{
+"f": "oido_en",
+"id": "n-c1-6:1",
+"agrega": [
+"air",
+"ancient air",
+"bubbles of ancient air"
+]
+},
+{
+"f": "oido_en",
+"id": "n-c1-13:4",
+"agrega": [
+"knock on the door"
+]
+},
+{
+"f": "oido_en",
+"id": "n-c2-4:6",
+"agrega": [
+"1/3"
+]
+},
+{
+"f": "oido_en",
+"id": "n-c2-6:3",
+"agrega": [
+"4:00",
+"4 am"
+]
+},
+{
+"f": "oido_en",
+"id": "q-c2-1",
+"de": "The satisfaction it brings is short lived, and that may be a good thing.",
+"a": "The satisfaction it brings is short-lived, and that may be a good thing."
+},
+{
+"f": "use_en",
+"id": "a1_art:0",
+"de": "the",
+"a": "much"
+},
+{
+"f": "use_en",
+"id": "a1_art:2",
+"de": "the",
+"a": "some"
+},
+{
+"f": "use_en",
+"id": "a1_can:5",
+"de": "because he's only 12.",
+"a": "because he's only 12. (no puede)"
+},
+{
+"f": "use_en",
+"id": "a1_pas:3",
+"de": "on Friday?",
+"a": "last Friday?"
+},
+{
+"f": "use_en",
+"id": "a1_voc:1",
+"de": "having",
+"a": "playing"
+},
+{
+"f": "use_en",
+"id": "a1_voc:2",
+"de": "make",
+"a": "play"
+},
+{
+"f": "use_en",
+"id": "a1_wld:4",
+"de": "What ___ you like to drink?",
+"a": "What ___ you like to drink? (ofreces algo)"
+},
+{
+"f": "use_en",
+"id": "a1_mov:3",
+"de": "down",
+"a": "between"
+},
+{
+"f": "use_en",
+"id": "w_wln1:3",
+"de": "but",
+"a": "why"
+},
+{
+"f": "use_en",
+"id": "a2_psc:1",
+"de": "was starting",
+"a": "has started"
+},
+{
+"f": "use_en",
+"id": "a2_psc:2",
+"de": "did you do",
+"a": "have you done"
+},
+{
+"f": "use_en",
+"id": "a2_ppf:0",
+"de": "never",
+"a": "since"
+},
+{
+"f": "use_en",
+"id": "a2_ppf:0",
+"de": "already",
+"a": "before"
+},
+{
+"f": "use_en",
+"id": "a2_ppf:6",
+"de": "He came two minutes ago.",
+"a": "He came two minutes ago. (acaba de)"
+},
+{
+"f": "use_en",
+"id": "a2_fut:4",
+"de": "Don't worry. I ___ tell anyone.",
+"a": "Don't worry, I'll keep your secret. I ___ tell anyone."
+},
+{
+"f": "use_en",
+"id": "a2_co1:5",
+"de": "if you lose your phone?",
+"a": "if you lose your phone? (futuro)"
+},
+{
+"f": "use_en",
+"id": "a2_phr:5",
+"de": "at the wrong stop.",
+"a": "at the wrong stop. (bajar)"
+},
+{
+"f": "use_en",
+"id": "a2_pav:1",
+"de": "by",
+"a": "of"
+},
+{
+"f": "use_en",
+"id": "a2_wfb:0",
+"de": "She works as a ___",
+"a": "She works as an ___"
+},
+{
+"f": "use_en",
+"id": "a2_ust:0",
+"de": "usually",
+"a": "using to"
+},
+{
+"f": "use_en",
+"id": "w_wpu2:5",
+"de": "at the party.",
+"a": "at the party last night."
+},
+{
+"f": "use_en",
+"id": "A2.t3.p0:2",
+"de": "drove",
+"a": "is driving"
+},
+{
+"f": "use_en",
+"id": "b1_pap:7",
+"de": "He told me he has lost his wallet.",
+"a": "He told me he has lost his wallet the day before."
+},
+{
+"f": "use_en",
+"id": "b1_mob:0",
+"de": "shouldn't",
+"a": "hasn't"
+},
+{
+"f": "use_en",
+"id": "b1_reb:5",
+"de": "goes to the centre?",
+"a": "goes to the centre? (si)"
+},
+{
+"f": "use_en",
+"id": "b1_phb:0",
+"de": "take up",
+"a": "take out"
+},
+{
+"f": "use_en",
+"id": "b1_cob2:3",
+"de": "give",
+"a": "get"
+},
+{
+"f": "use_en",
+"id": "b1_coz:2",
+"de": "lost",
+"a": "missed"
+},
+{
+"f": "use_en",
+"id": "b1_wf2:5",
+"de": "My uncle is an ___ man",
+"a": "My uncle is a ___ man"
+},
+{
+"f": "use_en",
+"id": "w_wln3:0",
+"de": "Therefore",
+"a": "Instead"
+},
+{
+"f": "use_en",
+"id": "w_wop3:0",
+"de": "___, more and more people work from home.",
+"a": "(First sentence of an essay) ___, more and more people work from home."
+},
+{
+"f": "use_en",
+"id": "w_wop3:1",
+"de": "___, I think the advantages are greater than the problems.",
+"a": "(Last sentence of an essay) ___, I think the advantages are greater than the problems."
+},
+{
+"f": "use_en",
+"id": "w_wrg3:7",
+"de": "Dear Mr. John Smith,",
+"a": "Dear Mr Smith,"
+},
+{
+"f": "use_en",
+"id": "B1.t0.p0:5",
+"de": "At",
+"a": "On"
+},
+{
+"f": "use_en",
+"id": "B1.t2.p0:2",
+"de": "live",
+"a": "take"
+},
+{
+"f": "use_en",
+"id": "a1_pro:4",
+"agrega": [
+"his"
+]
+},
+{
+"f": "use_en",
+"id": "a1_can:6",
+"agrega": [
+"to dance"
+]
+},
+{
+"f": "use_en",
+"id": "a1_thr:5",
+"agrega": [
+"the"
+]
+},
+{
+"f": "use_en",
+"id": "a1_wld:5",
+"agrega": [
+"I would",
+"thank you"
+]
+},
+{
+"f": "use_en",
+"id": "w_wln1:7",
+"agrega": [
+"but is",
+"but"
+]
+},
+{
+"f": "use_en",
+"id": "w_wad1:5",
+"agrega": [
+"really",
+"so"
+]
+},
+{
+"f": "use_en",
+"id": "A1.t1.p1:3",
+"agrega": [
+"ate"
+]
+},
+{
+"f": "use_en",
+"id": "A1.t2.p1:4",
+"agrega": [
+"enjoy"
+]
+},
+{
+"f": "use_en",
+"id": "A1.t4.p1:4",
+"agrega": [
+"into"
+]
+},
+{
+"f": "use_en",
+"id": "A1.t5.p1:5",
+"agrega": [
+"through",
+"out of"
+]
+},
+{
+"f": "use_en",
+"id": "a2_ppf:5",
+"agrega": [
+"not"
+]
+},
+{
+"f": "use_en",
+"id": "a2_fut:5",
+"agrega": [
+"planning",
+"hoping"
+]
+},
+{
+"f": "use_en",
+"id": "a2_fut:6",
+"agrega": [
+"would"
+]
+},
+{
+"f": "use_en",
+"id": "a2_fut:8",
+"agrega": [
+"I can help"
+]
+},
+{
+"f": "use_en",
+"id": "a2_qua:4",
+"agrega": [
+"so"
+]
+},
+{
+"f": "use_en",
+"id": "a2_qua:6",
+"agrega": [
+"the"
+]
+},
+{
+"f": "use_en",
+"id": "a2_mod:4",
+"agrega": [
+"needs"
+]
+},
+{
+"f": "use_en",
+"id": "a2_lin:6",
+"agrega": [
+"otherwise"
+]
+},
+{
+"f": "use_en",
+"id": "a2_ind:6",
+"agrega": [
+"more"
+]
+},
+{
+"f": "use_en",
+"id": "w_wln2:4",
+"agrega": [
+"but don't",
+"but do not"
+]
+},
+{
+"f": "use_en",
+"id": "w_wpu2:2",
+"agrega": [
+"very much like this song"
+]
+},
+{
+"f": "use_en",
+"id": "w_wsq2:7",
+"agrega": [
+"after having finished"
+]
+},
+{
+"f": "use_en",
+"id": "w_wsq2:8",
+"agrega": [
+"before",
+"before eating",
+"before we ate"
+]
+},
+{
+"f": "use_en",
+"id": "A2.t0.p1:1",
+"agrega": [
+"because",
+"as"
+]
+},
+{
+"f": "use_en",
+"id": "A2.t0.p1:2",
+"agrega": [
+"planning",
+"hoping"
+]
+},
+{
+"f": "use_en",
+"id": "A2.t0.p1:3",
+"agrega": [
+"not"
+]
+},
+{
+"f": "use_en",
+"id": "A2.t1.p1:2",
+"agrega": [
+"when"
+]
+},
+{
+"f": "use_en",
+"id": "A2.t1.p1:3",
+"agrega": [
+"can",
+"may",
+"might"
+]
+},
+{
+"f": "use_en",
+"id": "A2.t3.p1:1",
+"agrega": [
+"as",
+"since"
+]
+},
+{
+"f": "use_en",
+"id": "A2.t3.p1:2",
+"agrega": [
+"should",
+"may",
+"might"
+]
+},
+{
+"f": "use_en",
+"id": "A2.t3.p1:3",
+"agrega": [
+"must",
+"should",
+"may",
+"will"
+]
+},
+{
+"f": "use_en",
+"id": "A2.t3.p2:0",
+"agrega": [
+"advert"
+]
+},
+{
+"f": "use_en",
+"id": "A2.t4.p1:0",
+"agrega": [
+"finally",
+"already"
+]
+},
+{
+"f": "use_en",
+"id": "A2.t5.p1:3",
+"agrega": [
+"help",
+"us"
+]
+},
+{
+"f": "use_en",
+"id": "b1_pap:9",
+"agrega": [
+"had",
+"had finished"
+]
+},
+{
+"f": "use_en",
+"id": "b1_rsb:4",
+"agrega": [
+"came"
+]
+},
+{
+"f": "use_en",
+"id": "b1_lib:8",
+"agrega": [
+"despite feeling"
+]
+},
+{
+"f": "use_en",
+"id": "b1_cob2:5",
+"agrega": [
+"contact"
+]
+},
+{
+"f": "use_en",
+"id": "b1_cob2:7",
+"agrega": [
+"gave",
+"organised"
+]
+},
+{
+"f": "use_en",
+"id": "b1_coz:7",
+"agrega": [
+"a piece of good news"
+]
+},
+{
+"f": "use_en",
+"id": "w_wln3:5",
+"agrega": [
+"although"
+]
+},
+{
+"f": "use_en",
+"id": "w_wgv3:10",
+"agrega": [
+"like"
+]
+},
+{
+"f": "use_en",
+"id": "w_wem3:9",
+"agrega": [
+"not take"
+]
+},
+{
+"f": "use_en",
+"id": "B1.t0.p1:3",
+"agrega": [
+"though",
+"although",
+"yet"
+]
+},
+{
+"f": "use_en",
+"id": "B1.t1.p1:2",
+"agrega": [
+"many",
+"different",
+"various",
+"several"
+]
+},
+{
+"f": "use_en",
+"id": "B1.t1.p1:5",
+"agrega": [
+"till"
+]
+},
+{
+"f": "use_en",
+"id": "B1.t2.p1:2",
+"agrega": [
+"can"
+]
+},
+{
+"f": "use_en",
+"id": "B1.t2.p1:4",
+"agrega": [
+"when"
+]
+},
+{
+"f": "use_en",
+"id": "B1.t2.p2:3",
+"agrega": [
+"communicating"
+]
+},
+{
+"f": "use_en",
+"id": "B1.t2.p2:4",
+"agrega": [
+"misunderstanding"
+]
+},
+{
+"f": "use_en",
+"id": "B1.t3.p1:0",
+"agrega": [
+"every",
+"per",
+"each"
+]
+},
+{
+"f": "use_en",
+"id": "B1.t3.p1:2",
+"agrega": [
+"not"
+]
+},
+{
+"f": "use_en",
+"id": "B1.t3.p1:4",
+"agrega": [
+"when"
+]
+},
+{
+"f": "use_en",
+"id": "B1.t3.p3:3",
+"agrega": [
+"are allowed to"
+]
+},
+{
+"f": "use_en",
+"id": "B1.t4.p1:2",
+"agrega": [
+"about",
+"due",
+"supposed"
+]
+},
+{
+"f": "use_en",
+"id": "a1_be:9",
+"agrega": [
+"Today they are not at school."
+]
+},
+{
+"f": "use_en",
+"id": "a1_prs:8",
+"agrega": [
+"Usually I have breakfast at home."
+]
+},
+{
+"f": "use_en",
+"id": "a1_can:9",
+"agrega": [
+"Close the door, please."
+]
+},
+{
+"f": "use_en",
+"id": "a1_phr:9",
+"agrega": [
+"Turn off your phone, please.",
+"Please turn your phone off.",
+"Turn your phone off, please."
+]
+},
+{
+"f": "use_en",
+"id": "w_wor1:8",
+"agrega": [
+"At school my sister plays the piano."
+]
+},
+{
+"f": "use_en",
+"id": "w_wsj1:10",
+"agrega": [
+"Behind my house there is a garden."
+]
+},
+{
+"f": "use_en",
+"id": "w_wad1:10",
+"agrega": [
+"We have a kitchen with two big windows."
+]
+},
+{
+"f": "use_en",
+"id": "w_wap1:10",
+"agrega": [
+"The bag is under my sister's chair."
+]
+},
+{
+"f": "use_en",
+"id": "w_wfo1:10",
+"agrega": [
+"My date of birth is April 2 2010."
+]
+},
+{
+"f": "use_en",
+"id": "A1.t5.p2:5",
+"agrega": [
+"Behind the house there is a tree.",
+"There is a house behind the tree.",
+"Behind the tree there is a house."
+]
+},
+{
+"f": "use_en",
+"id": "a2_psc:9",
+"agrega": [
+"When I called, what were you doing?"
+]
+},
+{
+"f": "use_en",
+"id": "a2_ppf:9",
+"agrega": [
+"I have done the washing-up already."
+]
+},
+{
+"f": "use_en",
+"id": "a2_adj:9",
+"agrega": [
+"The children were quietly playing in the garden.",
+"The children were playing in the garden quietly.",
+"In the garden the children were playing quietly."
+]
+},
+{
+"f": "use_en",
+"id": "a2_lin:9",
+"agrega": [
+"Because it was too hot, I could not sleep."
+]
+},
+{
+"f": "use_en",
+"id": "a2_phr:9",
+"agrega": [
+"She gave back the book to me."
+]
+},
+{
+"f": "use_en",
+"id": "a2_tag:9",
+"agrega": [
+"You can't play the guitar, can you?"
+]
+},
+{
+"f": "use_en",
+"id": "w_wop2:7",
+"agrega": [
+"If you can come, let me know."
+]
+},
+{
+"f": "use_en",
+"id": "w_wpu2:6",
+"agrega": [
+"Every Sunday my brother and I play tennis."
+]
+},
+{
+"f": "use_en",
+"id": "w_wpu2:7",
+"agrega": [
+"Usually we have lunch at one o'clock.",
+"At one o'clock we usually have lunch."
+]
+},
+{
+"f": "use_en",
+"id": "w_wrp2:10",
+"agrega": [
+"There we found a small café and had lunch.",
+"We found a small café there and had lunch.",
+"We had lunch and found a small café there."
+]
+},
+{
+"f": "use_en",
+"id": "w_wsp3:11",
+"agrega": [
+"They're over there waiting for their parents.",
+"Over there they're waiting for their parents."
+]
+},
+{
+"f": "use_en",
+"id": "w_wem3:11",
+"agrega": [
+"If you need any help, let me know."
+]
+},
+{
+"f": "patterns_en",
+"id": "A1:0",
+"de": "nice",
+"a": "nice (person)"
+},
+{
+"f": "patterns_en",
+"id": "A1:1",
+"de": "nice",
+"a": "nice (chair, bed)"
+},
+{
+"f": "patterns_en",
+"id": "A1:3",
+"de": "nice",
+"a": "nice (day, place)"
+},
+{
+"f": "patterns_en",
+"id": "A1:7",
+"de": "go to bed and sleep",
+"a": "stop and relax"
+},
+{
+"f": "patterns_en",
+"id": "A1:9",
+"de": "the first person in a company",
+"a": "the most important person in a company"
+},
+{
+"f": "patterns_en",
+"id": "A2:2",
+"de": "fun",
+"a": "full of action and surprises"
+},
+{
+"f": "patterns_en",
+"id": "B1:2",
+"de": "good (food)",
+"a": "good for you (food)"
+},
+{
+"f": "patterns_en",
+"id": "B2:0",
+"de": "practical / worthwhile / rewarding",
+"a": "practical / worthwhile / beneficial"
+},
+{
+"f": "patterns_en",
+"id": "B2:2",
+"de": "to run out",
+"a": "to be harder and harder to find"
+},
+{
+"f": "historias_en",
+"id": "a1-the-sandwich-thief-5",
+"de": "The ring is from a shop",
+"a": "Helen lost the ring in a shop"
+},
+{
+"f": "historias_en",
+"id": "b1-the-taxi-that-knew-better-3",
+"de": "Vera had bought a cake for her father's birthday",
+"a": "Vera was carrying a cake on her father's birthday"
+},
+{
+"f": "historias_en",
+"id": "c2-yours-faithfully-4",
+"de": "The doctor had been paid to declare the Señora insane",
+"a": "The doctor had been offered money to declare the Señora insane"
+},
+{
+"f": "historias_en",
+"id": "c1-the-understudy-2",
+"de": "ahogando",
+"a": "ahogándose"
+},
+{
+"f": "historias_en",
+"id": "c1-the-one-thing-that-was-hers-5",
+"de": "prestar",
+"a": "prescindir de"
+},
+{
+"f": "historias_en",
+"id": "c2-the-listening-station-1",
+"de": "ingeniado",
+"a": "logrado"
+},
+{
+"f": "historias_en",
+"id": "c2-the-echo-at-saint-orlan-3",
+"de": "halago",
+"a": "halagar (aquí, «me gusta creer»)"
+},
+{
+"f": "historias_en",
+"id": "c2-the-society-of-liars-4",
+"de": "sonrojarse",
+"a": "sonrojo"
+},
+{
+"f": "use_en",
+"id": "b2_cnb:8",
+"agrega": [
+"so long as you are",
+"so long as you're"
+]
+},
+{
+"f": "use_en",
+"id": "b2_wsb:1",
+"de": "didn't tell / don't tell / not tell / won't tell",
+"a": "didn't tell / don't tell / to not tell / won't tell"
+},
+{
+"f": "use_en",
+"id": "b2_wsb:7",
+"agrega": [
+"you not smoke"
+]
+},
+{
+"f": "use_en",
+"id": "b2_rpb:7",
+"agrega": [
+"denied that he had taken",
+"denied he had taken"
+]
+},
+{
+"f": "use_en",
+"id": "b2_rpb:9",
+"agrega": [
+"apologised for arriving",
+"apologised to us for arriving"
+]
+},
+{
+"f": "use_en",
+"id": "b2_rlb:5",
+"agrega": [
+"anywhere"
+]
+},
+{
+"f": "use_en",
+"id": "b2_rlb:7",
+"agrega": [
+"whenever"
+]
+},
+{
+"f": "use_en",
+"id": "b2_pv1:4",
+"agrega": [
+"back"
+]
+},
+{
+"f": "use_en",
+"id": "b2_pv2:7",
+"agrega": [
+"down"
+]
+},
+{
+"f": "use_en",
+"id": "b2_pv2:9",
+"agrega": [
+"lets anybody down",
+"lets others down",
+"lets us down",
+"lets them down"
+]
+},
+{
+"f": "use_en",
+"id": "b2_clb:9",
+"agrega": [
+"had a significant effect on",
+"had a major effect on",
+"had a considerable effect on",
+"had a profound effect on",
+"had an enormous effect on",
+"had a powerful effect on",
+"had a large effect on",
+"had a massive effect on"
+]
+},
+{
+"f": "use_en",
+"id": "b2_cfb:7",
+"agrega": [
+"Now"
+]
+},
+{
+"f": "use_en",
+"id": "b2_cfb:8",
+"agrega": [
+"increased",
+"put up"
+]
+},
+{
+"f": "use_en",
+"id": "b2_wa2:1",
+"de": "The steak was tough and ___.",
+"a": "The steak was dry and ___."
+},
+{
+"f": "use_en",
+"id": "b2_wa2:2",
+"agrega": [
+"misunderstand"
+]
+},
+{
+"f": "use_en",
+"id": "b2_wa2:3",
+"de": "Nurses are ___ for the work they do.",
+"a": "Nurses are seriously ___ for the work they do."
+},
+{
+"f": "use_en",
+"id": "b2_cpb:4",
+"agrega": [
+"so"
+]
+},
+{
+"f": "use_en",
+"id": "b2_ocb:3",
+"agrega": [
+"when",
+"after"
+]
+},
+{
+"f": "use_en",
+"id": "b2_ocb:6",
+"agrega": [
+"that"
+]
+},
+{
+"f": "use_en",
+"id": "b2_ocb:7",
+"agrega": [
+"down"
+]
+},
+{
+"f": "use_en",
+"id": "b2_fxb:9",
+"agrega": [
+"some chance"
+]
+},
+{
+"f": "use_en",
+"id": "w_wln4:3",
+"agrega": [
+"only cheap but it is also",
+"only cheap, it is also"
+]
+},
+{
+"f": "use_en",
+"id": "w_wop4:7",
+"agrega": [
+"people who sleep",
+"that people that sleep",
+"people that sleep",
+"that the people who sleep"
+]
+},
+{
+"f": "use_en",
+"id": "w_wpa4:8",
+"de": "It is quicker to cycle than driving.",
+"a": "It is quicker to cycle than to drive."
+},
+{
+"f": "use_en",
+"id": "w_wcn4:9",
+"agrega": [
+"plan for"
+]
+},
+{
+"f": "use_en",
+"id": "w_wrl4:10",
+"agrega": [
+"My boss, who hates early meetings, left."
+]
+},
+{
+"f": "use_en",
+"id": "w_whd4:10",
+"agrega": [
+"Many of the teenagers are",
+"Some of the teenagers are",
+"Most of the teenagers are",
+"A lot of teenagers are",
+"Lots of teenagers are",
+"Not all teenagers are"
+]
+},
+{
+"f": "use_en",
+"id": "w_wps4:10",
+"agrega": [
+"Imagine a single street without a car."
+]
+},
+{
+"f": "use_en",
+"id": "w_wvr4:10",
+"agrega": [
+"While we were walking",
+"As we were walking",
+"As we walked"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t0.p0:0",
+"de": "turning / making / putting / changing",
+"a": "turning / doing / putting / setting"
+},
+{
+"f": "use_en",
+"id": "B2.t0.p1:1",
+"agrega": [
+"the"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t0.p1:4",
+"agrega": [
+"upon"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t0.p1:5",
+"agrega": [
+"that"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t0.p3:0",
+"agrega": [
+"first time I had ever eaten",
+"first time I'd ever eaten",
+"first time that I had eaten",
+"first time I ever ate"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t0.p3:2",
+"agrega": [
+"had sold out",
+"were sold out"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t1.p0:6",
+"de": "up / aside / out / off",
+"a": "by / aside / out / off"
+},
+{
+"f": "use_en",
+"id": "B2.t1.p1:0",
+"agrega": [
+"for"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t1.p1:3",
+"agrega": [
+"So",
+"Therefore"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t1.p1:4",
+"agrega": [
+"whilst"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t1.p1:5",
+"de": "whether / if",
+"a": "whether"
+},
+{
+"f": "use_en",
+"id": "B2.t3.p0:7",
+"de": ", however, = sin embargo.",
+"a": "however + adjetivo = por muy … que."
+},
+{
+"f": "use_en",
+"id": "B2.t3.p1:4",
+"agrega": [
+"but",
+"till"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t3.p3:1",
+"agrega": [
+"it if you did not",
+"that you not"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t3.p3:4",
+"agrega": [
+"haven't seen each other since",
+"have not seen each other since"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t3.p3:5",
+"agrega": [
+"so proud"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t4.p0:3",
+"de": "troubles / arguments / matters / doubts",
+"a": "troubles / reasons / matters / doubts"
+},
+{
+"f": "use_en",
+"id": "B2.t4.p1:4",
+"agrega": [
+"at"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t4.p3:2",
+"agrega": [
+"get my car fixed",
+"get the car repaired",
+"get the car fixed"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t5.p0:5",
+"de": "convinced / believed / proved / agreed",
+"a": "convinced / believed / proved / admitted"
+},
+{
+"f": "use_en",
+"id": "B2.t5.p1:3",
+"agrega": [
+"and",
+"to"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t5.p1:4",
+"agrega": [
+"any",
+"all"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t5.p2:6",
+"agrega": [
+"failing"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t6.p1:2",
+"agrega": [
+"entirely"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t6.p1:4",
+"agrega": [
+"some",
+"recent"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t6.p1:5",
+"agrega": [
+"because",
+"since",
+"for"
+]
+},
+{
+"f": "use_en",
+"id": "B2.t6.p2:4",
+"de": "a more responsible way.",
+"a": "a responsible way."
+},
+{
+"f": "use_en",
+"id": "c1_inv:9",
+"agrega": [
+"no account can you",
+"no account may you",
+"no account are you to"
+]
+},
+{
+"f": "use_en",
+"id": "c1_clf:7",
+"agrega": [
+"impressed me more than anything was",
+"impressed me more than anything else was"
+]
+},
+{
+"f": "use_en",
+"id": "c1_cnc:5",
+"agrega": [
+"could",
+"might"
+]
+},
+{
+"f": "use_en",
+"id": "c1_sub:0",
+"de": "been / is / was / be",
+"a": "been / to be / being / be"
+},
+{
+"f": "use_en",
+"id": "c1_sub:1",
+"de": "arriving / arrive / arrived / arrives",
+"a": "arriving / arrive / arrived / to arrive"
+},
+{
+"f": "use_en",
+"id": "c1_sub:2",
+"de": "am being / be / were / had",
+"a": "am being / be / were / been"
+},
+{
+"f": "use_en",
+"id": "c1_sub:3",
+"de": "saw / see / sees / seeing",
+"a": "to see / see / seen / seeing"
+},
+{
+"f": "use_en",
+"id": "c1_sub:4",
+"agrega": [
+"not"
+]
+},
+{
+"f": "use_en",
+"id": "c1_sub:7",
+"agrega": [
+"he pay",
+"he should pay",
+"that he had to pay",
+"that he must pay"
+]
+},
+{
+"f": "use_en",
+"id": "c1_psc2:3",
+"de": "tidied / tidying / to tidy / tidy",
+"a": "tidied / tidies / to tidy / tidy"
+},
+{
+"f": "use_en",
+"id": "c1_mdc:3",
+"de": "must / can / need / dare",
+"a": "must / may / need / dare"
+},
+{
+"f": "use_en",
+"id": "c1_mdc:4",
+"agrega": [
+"can",
+"would"
+]
+},
+{
+"f": "use_en",
+"id": "c1_mdc:5",
+"agrega": [
+"scheduled"
+]
+},
+{
+"f": "use_en",
+"id": "c1_mdc:7",
+"agrega": [
+"are most likely to"
+]
+},
+{
+"f": "use_en",
+"id": "c1_mdc:8",
+"agrega": [
+"very little chance",
+"only a small chance",
+"only a slim chance",
+"a small chance",
+"a slim chance",
+"hardly any chance"
+]
+},
+{
+"f": "use_en",
+"id": "c1_rdc:7",
+"agrega": [
+"the first person to walk",
+"the first man ever to walk",
+"the first man to ever walk",
+"the first person ever to walk"
+]
+},
+{
+"f": "use_en",
+"id": "c1_rdc:8",
+"agrega": [
+"it is properly used"
+]
+},
+{
+"f": "use_en",
+"id": "c1_npc:1",
+"de": "charge / expense / price / loss",
+"a": "charge / expense / cause / loss"
+},
+{
+"f": "use_en",
+"id": "c1_pc2:8",
+"agrega": [
+"make up for having missed"
+]
+},
+{
+"f": "use_en",
+"id": "c1_pc2:9",
+"agrega": [
+"can be put down to"
+]
+},
+{
+"f": "use_en",
+"id": "c1_cc1:6",
+"agrega": [
+"completely",
+"totally"
+]
+},
+{
+"f": "use_en",
+"id": "c1_cc1:7",
+"agrega": [
+"really",
+"totally"
+]
+},
+{
+"f": "use_en",
+"id": "c1_cc1:8",
+"agrega": [
+"profoundly",
+"bitterly"
+]
+},
+{
+"f": "use_en",
+"id": "c1_cc1:9",
+"agrega": [
+"totally",
+"utterly"
+]
+},
+{
+"f": "use_en",
+"id": "c1_cc2:4",
+"agrega": [
+"make",
+"beat"
+]
+},
+{
+"f": "use_en",
+"id": "c1_cc2:6",
+"agrega": [
+"reach"
+]
+},
+{
+"f": "use_en",
+"id": "c1_cc2:7",
+"agrega": [
+"pays"
+]
+},
+{
+"f": "use_en",
+"id": "c1_cc2:8",
+"agrega": [
+"bears a remarkable resemblance",
+"bears a marked resemblance",
+"has a strong resemblance"
+]
+},
+{
+"f": "use_en",
+"id": "c1_syn:7",
+"agrega": [
+"array",
+"spectrum"
+]
+},
+{
+"f": "use_en",
+"id": "c1_wc1:2",
+"agrega": [
+"doubtless"
+]
+},
+{
+"f": "use_en",
+"id": "c1_wc1:3",
+"agrega": [
+"clarity"
+]
+},
+{
+"f": "use_en",
+"id": "c1_wc1:7",
+"de": "His comments were completely ___ to the discussion.",
+"a": "His comments were completely ___ to the discussion, so we ignored them."
+},
+{
+"f": "use_en",
+"id": "c1_wc2:3",
+"de": "Flooding is ___ across the region.",
+"a": "There is ___ flooding across the region."
+},
+{
+"f": "use_en",
+"id": "c1_lkc:1",
+"de": "thereby / therefore / hence / so that",
+"a": "thereby / moreover / whereas / so that"
+},
+{
+"f": "use_en",
+"id": "c1_lkc:7",
+"de": "The plan failed, ___ of which could have been predicted.",
+"a": "There were several problems, ___ of which could have been predicted."
+},
+{
+"f": "use_en",
+"id": "c1_lkc:7",
+"agrega": [
+"many",
+"few",
+"one",
+"two"
+]
+},
+{
+"f": "use_en",
+"id": "c1_lkc:9",
+"agrega": [
+"prevented him"
+]
+},
+{
+"f": "use_en",
+"id": "c1_cpc:2",
+"de": "near / so / such / like",
+"a": "very / so / such / like"
+},
+{
+"f": "use_en",
+"id": "c1_cpc:5",
+"de": "There were no ___ than fifty complaints.",
+"a": "There were no ___ than fifty complaints. (nada menos que)"
+},
+{
+"f": "use_en",
+"id": "c1_cpc:5",
+"agrega": [
+"less"
+]
+},
+{
+"f": "use_en",
+"id": "c1_cpc:6",
+"agrega": [
+"far"
+]
+},
+{
+"f": "use_en",
+"id": "c1_occ:7",
+"de": "There is no point in ___ trying, is there?",
+"a": "There is no point in ___ trying, is there? (siquiera)"
+},
+{
+"f": "use_en",
+"id": "c1_occ:10",
+"agrega": [
+"like"
+]
+},
+{
+"f": "use_en",
+"id": "c1_ktc:0",
+"agrega": [
+"the firm intention of",
+"a firm intention of",
+"a definite intention of"
+]
+},
+{
+"f": "use_en",
+"id": "c1_ktc:1",
+"agrega": [
+"occurred to me suddenly"
+]
+},
+{
+"f": "use_en",
+"id": "c1_ktc:3",
+"agrega": [
+"whereabouts remains a"
+]
+},
+{
+"f": "use_en",
+"id": "w_wln5:6",
+"agrega": [
+"can",
+"will",
+"may"
+]
+},
+{
+"f": "use_en",
+"id": "w_wln5:7",
+"de": "The reason of this change is because people work more.",
+"a": "The reason for this change is because people work more."
+},
+{
+"f": "use_en",
+"id": "w_wrg5:1",
+"de": "bigger / grand / vital / much",
+"a": "importantly / grand / vital / much"
+},
+{
+"f": "use_en",
+"id": "w_wrg5:5",
+"de": "This may ___ be the best solution.",
+"a": "This may ___ be the best solution. (es muy posible)"
+},
+{
+"f": "use_en",
+"id": "w_wrg5:6",
+"agrega": [
+"many disadvantages of",
+"several disadvantages to",
+"numerous drawbacks to"
+]
+},
+{
+"f": "use_en",
+"id": "w_wpu5:10",
+"agrega": [
+"Their message was clear: change everything now, or lose."
+]
+},
+{
+"f": "use_en",
+"id": "w_wem5:11",
+"agrega": [
+"What most surprised me was the silence.",
+"The silence was what surprised me most.",
+"The silence was what most surprised me."
+]
+},
+{
+"f": "use_en",
+"id": "w_wct5:10",
+"agrega": [
+"Even though",
+"Whilst"
+]
+},
+{
+"f": "use_en",
+"id": "w_wct5:11",
+"agrega": [
+"Even so, clearly the benefits outweigh the risks.",
+"Even so, the risks clearly outweigh the benefits."
+]
+},
+{
+"f": "use_en",
+"id": "w_wdm5:11",
+"agrega": [
+"Opening a drawer, he found the photograph."
+]
+},
+{
+"f": "use_en",
+"id": "w_wda5:8",
+"agrega": [
+"twice what"
+]
+},
+{
+"f": "use_en",
+"id": "w_wda5:11",
+"agrega": [
+"Throughout the decade, the figures remained stable."
+]
+},
+{
+"f": "use_en",
+"id": "w_wto5:11",
+"agrega": [
+"We could perhaps look at this from another angle."
+]
+},
+{
+"f": "use_en",
+"id": "w_wcl5:5",
+"agrega": [
+"claim",
+"assert"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t0.p1:1",
+"agrega": [
+"fact",
+"truth"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t0.p1:2",
+"agrega": [
+"to"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t0.p1:3",
+"agrega": [
+"which"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t0.p1:5",
+"agrega": [
+"few"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t0.p1:6",
+"agrega": [
+"some"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t1.p2:6",
+"agrega": [
+"unreliability"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t1.p3:4",
+"agrega": [
+"without letting anybody"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t2.p0:6",
+"de": "went / set / put / got",
+"a": "made / set / put / got"
+},
+{
+"f": "use_en",
+"id": "C1.t2.p3:4",
+"agrega": [
+"come easy to"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t3.p1:0",
+"agrega": [
+"before"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t3.p1:1",
+"agrega": [
+"owing",
+"down"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t3.p1:2",
+"agrega": [
+"if"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t3.p1:3",
+"agrega": [
+"simply",
+"just",
+"instead",
+"merely"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t3.p3:2",
+"agrega": [
+"no use",
+"little use in",
+"little use"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t4.p1:0",
+"agrega": [
+"when",
+"whilst"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t4.p1:1",
+"agrega": [
+"many"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t4.p1:3",
+"agrega": [
+"for"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t4.p3:4",
+"agrega": [
+"defied all",
+"confounded all",
+"exceeded all",
+"succeeded against all"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t5.p1:0",
+"agrega": [
+"seeing",
+"viewing",
+"dismissing",
+"describing"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t5.p3:5",
+"agrega": [
+"matter what"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t6.p1:2",
+"agrega": [
+"nothing"
+]
+},
+{
+"f": "use_en",
+"id": "C1.t6.p3:3",
+"agrega": [
+"grounds that he was",
+"grounds of being"
+]
+},
+{
+"f": "use_en",
+"id": "c2_inv:4",
+"agrega": [
+"though"
+]
+},
+{
+"f": "use_en",
+"id": "c2_mod:5",
+"agrega": [
+"indeed"
+]
+},
+{
+"f": "use_en",
+"id": "c2_sub:1",
+"de": "resigns / resign / would resign / resigned",
+"a": "to resign / resign / would resign / resigning"
+},
+{
+"f": "use_en",
+"id": "c2_sub:3",
+"de": "won't / don't / not / didn't",
+"a": "won't / don't / to not / didn't"
+},
+{
+"f": "use_en",
+"id": "c2_col:2",
+"de": "strongly / gladly / happily / blissfully",
+"a": "strongly / gladly / heavily / blissfully"
+},
+{
+"f": "use_en",
+"id": "c2_col:6",
+"de": "The accusation is patently ___.",
+"a": "The accusation is patently ___. (falsa)"
+},
+{
+"f": "use_en",
+"id": "c2_col:7",
+"agrega": [
+"under heavy attack",
+"under harsh attack",
+"under savage attack",
+"under strong attack"
+]
+},
+{
+"f": "use_en",
+"id": "c2_col:8",
+"agrega": [
+"a strong impression",
+"a great impression"
+]
+},
+{
+"f": "use_en",
+"id": "c2_wfm:0",
+"de": "irreplaceable / irreparable",
+"a": "irreplaceable"
+},
+{
+"f": "use_en",
+"id": "c2_wfm:6",
+"de": "His remarks were ___ to the discussion.",
+"a": "His remarks were ___ to the discussion, so we ignored them."
+},
+{
+"f": "use_en",
+"id": "c2_wfm:7",
+"de": "The two accounts are ___.",
+"a": "The two accounts are ___: one of them must be false."
+},
+{
+"f": "use_en",
+"id": "c2_cnx:2",
+"de": "thereby / therefore / whereby / whereas",
+"a": "thereby / moreover / whereby / whereas"
+},
+{
+"f": "use_en",
+"id": "c2_cnx:3",
+"de": "insofar / so far / as far / such far",
+"a": "insofar / so much / as such / such far"
+},
+{
+"f": "use_en",
+"id": "c2_cnx:4",
+"agrega": [
+"aside",
+"apart"
+]
+},
+{
+"f": "use_en",
+"id": "c2_opn:9",
+"agrega": [
+"then"
+]
+},
+{
+"f": "use_en",
+"id": "c2_ktc:0",
+"agrega": [
+"confidence in him keeping",
+"confidence in his keeping"
+]
+},
+{
+"f": "use_en",
+"id": "c2_tns:4",
+"agrega": [
+"before"
+]
+},
+{
+"f": "use_en",
+"id": "c2_tns:7",
+"agrega": [
+"was supposed to be",
+"was meant to be",
+"was to be"
+]
+},
+{
+"f": "use_en",
+"id": "c2_cnd:5",
+"agrega": [
+"happened"
+]
+},
+{
+"f": "use_en",
+"id": "c2_cnd:10",
+"agrega": [
+"succeed without practicing"
+]
+},
+{
+"f": "use_en",
+"id": "c2_psv:11",
+"agrega": [
+"permitted"
+]
+},
+{
+"f": "use_en",
+"id": "c2_syn:10",
+"agrega": [
+"unbiased",
+"neutral"
+]
+},
+{
+"f": "use_en",
+"id": "w_wrg6:5",
+"agrega": [
+"an evasive response to"
+]
+},
+{
+"f": "use_en",
+"id": "w_wrg6:6",
+"agrega": [
+"criticism due to"
+]
+},
+{
+"f": "use_en",
+"id": "w_wir6:8",
+"agrega": [
+"in no way"
+]
+},
+{
+"f": "use_en",
+"id": "w_wir6:11",
+"agrega": [
+"Never has he knowingly bought anyone a drink.",
+"He has never bought anyone a drink knowingly."
+]
+},
+{
+"f": "use_en",
+"id": "w_wav6:11",
+"agrega": [
+"Words carry more meaning than their dictionary.",
+"Their words carry more than dictionary meaning."
+]
+},
+{
+"f": "use_en",
+"id": "w_wnm6:6",
+"agrega": [
+"strenuously resisted the",
+"firmly resisted the"
+]
+},
+{
+"f": "use_en",
+"id": "w_wnm6:7",
+"agrega": [
+"because the pump had"
+]
+},
+{
+"f": "use_en",
+"id": "w_wnm6:10",
+"agrega": [
+"For three hours, the board discussed the budget."
+]
+},
+{
+"f": "use_en",
+"id": "w_wpc6:6",
+"agrega": [
+"whatever"
+]
+},
+{
+"f": "use_en",
+"id": "w_wpc6:9",
+"agrega": [
+"most important"
+]
+},
+{
+"f": "use_en",
+"id": "w_wpc6:10",
+"de": "The answer, was obvious: nobody cared about it's origin.",
+"a": "The answer was obvious: nobody cared about it's origin."
+},
+{
+"f": "use_en",
+"id": "w_wpc6:10",
+"de": "Posesivo its. (Además, sobra la coma entre sujeto y verbo.)",
+"a": "Posesivo its, sin apóstrofo; it's = it is."
+},
+{
+"f": "use_en",
+"id": "w_wad6:6",
+"de": "The question lies ___ the scope of this paper.",
+"a": "The question lies ___ the scope of this paper. (fuera de)"
+},
+{
+"f": "use_en",
+"id": "w_wad6:9",
+"agrega": [
+"premature to decide before"
+]
+},
+{
+"f": "use_en",
+"id": "w_wad6:11",
+"agrega": [
+"That is not to say the theory is this useless."
+]
+},
+{
+"f": "use_en",
+"id": "w_wrv6:1",
+"de": "down / through / apart / flat",
+"a": "blunt / through / blank / flat"
+},
+{
+"f": "use_en",
+"id": "w_wrv6:7",
+"agrega": [
+"one fault is its",
+"sole fault is its"
+]
+},
+{
+"f": "use_en",
+"id": "w_wrv6:11",
+"agrega": [
+"A first novel has rarely felt so assured."
+]
+},
+{
+"f": "use_en",
+"id": "w_wnr6:11",
+"agrega": [
+"Somewhere below, very softly, a door closed.",
+"Somewhere below, a door very softly closed."
+]
+},
+{
+"f": "use_en",
+"id": "C2.t0.p0:0",
+"de": "held / set / kept / put",
+"a": "held / called / kept / put"
+},
+{
+"f": "use_en",
+"id": "C2.t0.p0:3",
+"de": "track / note / list / record",
+"a": "track / mark / sign / record"
+},
+{
+"f": "use_en",
+"id": "C2.t0.p1:4",
+"agrega": [
+"neither"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t0.p1:5",
+"agrega": [
+"same"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t1.p1:1",
+"agrega": [
+"when",
+"after"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t1.p1:4",
+"agrega": [
+"then"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t1.p3:5",
+"agrega": [
+"himself on not being",
+"himself on never arriving"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t2.p0:0",
+"de": "worried / wary / aware / shy",
+"a": "worried / wary / aware / timid"
+},
+{
+"f": "use_en",
+"id": "C2.t2.p1:5",
+"agrega": [
+"get"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t2.p2:4",
+"agrega": [
+"skepticism"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t2.p2:5",
+"agrega": [
+"indicator"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t2.p2:7",
+"agrega": [
+"valuable"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t2.p3:1",
+"agrega": [
+"no way of knowing"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t2.p3:4",
+"agrega": [
+"really struck by",
+"much struck by"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t3.p0:0",
+"de": "today it has {0} to one",
+"a": "today the number has {0} to one"
+},
+{
+"f": "use_en",
+"id": "C2.t3.p1:4",
+"agrega": [
+"those"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t3.p1:6",
+"agrega": [
+"unless",
+"till"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t3.p3:4",
+"agrega": [
+"in the least bit bothered"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t4.p0:4",
+"de": "photo / portrait / picture / image",
+"a": "photo / portrait / picture / painting"
+},
+{
+"f": "use_en",
+"id": "C2.t4.p1:2",
+"agrega": [
+"no one",
+"no-one"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t4.p1:5",
+"agrega": [
+"when"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t5.p1:6",
+"agrega": [
+"for"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t6.p0:0",
+"de": "life / profit / living / salary of",
+"a": "life / money / living / salary of"
+},
+{
+"f": "use_en",
+"id": "C2.t6.p0:1",
+"de": "holds / hinges / swings / leans",
+"a": "holds / hinges / swings / tilts"
+},
+{
+"f": "use_en",
+"id": "C2.t6.p1:2",
+"agrega": [
+"only",
+"just",
+"merely",
+"simply"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t6.p1:4",
+"agrega": [
+"not"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t6.p2:1",
+"agrega": [
+"deceit"
+]
+},
+{
+"f": "use_en",
+"id": "C2.t6.p3:2",
+"agrega": [
+"denied he had copied"
+]
+}
+]

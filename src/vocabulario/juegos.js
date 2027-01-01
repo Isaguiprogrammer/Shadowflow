@@ -203,7 +203,7 @@ function renderGame(){
     h+='<div class="gcard" style="padding:16px"><p class="gsub">¿Qué significa? ¡Antes de que llegue abajo! <button onclick="gSayCur()" title="Escuchar">🔊</button></p><div class="farena"><div id="g-fw" class="fword" style="animation-duration:'+dur+'s">'+esc(x.w)+'</div><div class="fline"></div></div><div class="gopts o3">'+opts.map((o,k)=>'<button data-k="'+k+'" onclick="gPick('+k+')">'+esc(o)+'</button>').join('')+'</div><div id="g-fb" class="gfb"></div></div>';
   }else if(gT()==='fill'){
     const {sen,tg,h:hit}=gGap(x,2),es=hit?x.exes||('('+x.es+')'):x.es,opts=gOpts(x,tg,2,4);G.opts=opts;G.target=tg;G.sel=null;G.fillSen=sen;
-    h+='<div class="gcard"><p class="gsub">Completa la frase en inglés</p><div class="fes">🇪🇸 '+esc(es)+'</div><div class="gword fsen" id="g-sen">'+esc(sen).replace('@@','<span class="blank" id="g-blank">_____</span>')+'</div><div class="gopts o5">'+opts.map((o,k)=>'<button data-k="'+k+'" onclick="gFillSel('+k+')">'+esc(o)+'</button>').join('')+'</div><div class="row" style="justify-content:center;margin-top:12px"><button class="on" id="g-chk" onclick="gFillCheck()">Comprobar ↵</button><button onclick="gFillSkip()">No sé</button></div><div id="g-fb" class="gfb"></div></div>';
+    h+='<div class="gcard"><p class="gsub">Completa la frase en inglés</p><div class="fes">'+esc(es)+'</div><div class="gword fsen" id="g-sen">'+esc(sen).replace('@@','<span class="blank" id="g-blank">_____</span>')+'</div><div class="gopts o5">'+opts.map((o,k)=>'<button data-k="'+k+'" onclick="gFillSel('+k+')">'+esc(o)+'</button>').join('')+'</div><div class="row" style="justify-content:center;margin-top:12px"><button class="on" id="g-chk" onclick="gFillCheck()">Comprobar ↵</button><button onclick="gFillSkip()">No sé</button></div><div id="g-fb" class="gfb"></div></div>';
   }else if(gT()==='flash'){
     G.flipped=false;
     h+='<div class="flip" id="g-flip" onclick="gFlip()"><div class="fin"><div class="fc ff"><span class="ltype">'+(isPhr(x)?'FRASE':'PALABRA')+'</span><div class="gword">'+esc(x.w)+'</div>'+(x.ipa?'<div class="gipa">/'+esc(x.ipa)+'/</div>':'')+'<button onclick="event.stopPropagation();gSayCur()" style="margin-top:10px">🔊 Escuchar</button><p class="kbd" style="margin-top:12px">Toca la tarjeta para girarla</p></div><div class="fc fb">'+wiH(x.w,'m')+'<div class="gword" style="font-size:1.7rem">'+esc(x.es)+'</div>'+(x.ex?'<div class="lex" style="margin-top:12px">“'+esc(x.ex)+'”'+(x.exes?'<div class="msg">'+esc(x.exes)+'</div>':'')+'</div>':'')+'</div></div></div><div class="row hide" id="g-fbtn" style="justify-content:center;margin-top:14px"><button onclick="gFlash(false)">😕 No la sabía</button><button class="on" onclick="gFlash(true)">😎 La sabía</button></div><div id="g-fb" class="gfb" style="text-align:center"></div>';
@@ -219,6 +219,7 @@ function renderGame(){
     h+='<div class="gcard"><p class="gsub">Completa la frase</p><div class="gword" style="font-size:1.45rem;font-weight:700;line-height:1.45">'+esc(sen)+'</div><div class="gopts">'+opts.map((o,k)=>'<button data-k="'+k+'" onclick="gPick('+k+')">'+esc(o)+'</button>').join('')+'</div><div id="g-fb" class="gfb"></div></div>';
   }
   h+='</div>';el.innerHTML=h;
+  if(gT()==='listen'||gT()==='hear'){const G0=G,q=G.i;setTimeout(()=>{if(G===G0&&G.i===q&&!G.done&&!G.lock&&el.offsetParent)gSayCur()},350)}   // se oye sola al salir la pregunta
   {const nx=G.items[G.i+1];if(nx)prefetchSay(nx.w);prefetchSay(x.w)}
   if(gT()==='listen'||gT()==='letters')setTimeout(()=>{const i=$('g-in');if(i)i.focus()},300);
   if(gT()==='fall')gFallStart();
@@ -232,11 +233,11 @@ function gResult(ok){const x=gCur();if(ok)G.ok++;else G.miss.push(x.w);
   if(x.src==='p'){const ph=S.phrases.find(p=>p.t.replace(/[♪♫]/g,'').trim()===x.w);if(ph){ph.box=ok?(ph.box||0)+1:0;ph.due=dueIn(ph.box);save()}}
   if(x.src==='v'&&S.vocab[x.w]){const v=S.vocab[x.w];v.box=ok?(v.box||0)+1:0;v.due=dueIn(v.box);save()}}
 function gNext(skip){if(!G||G.done)return;stopSay();if(gOwn()&&G.rec){const r=G.rec;G.rec=null;try{r.abort?r.abort():r.stop()}catch(e){}}if(G.fallT){clearTimeout(G.fallT);G.fallT=null}G.lock=false;if(skip===true&&G.host==='course')G.total=Math.max(1,G.total-1);G.i++;if(G.host==='course')cSaveG();if(G.i>=G.items.length)return gEnd();renderGame()}
-function gAfter(ok,html,auto){gResult(ok);G.lock=true;gFb(ok,html+(auto?'':' <button class="on" id="g-next" onclick="gNext()" style="margin-left:8px">Siguiente ↵</button>'));if(auto)setTimeout(gNext,auto);else setTimeout(()=>{const b=$('g-next');if(b)b.focus()},50)}
+function gAfter(ok,html,auto){gResult(ok);G.lock=true;gFb(ok,html+(auto?'':' <button class="on" id="g-next" onclick="gNext()" style="margin-left:8px">Siguiente ↵</button>'));if(auto){const g=G,i=G.i;setTimeout(()=>{if(G===g&&G.i===i)gNext()},auto)}else setTimeout(()=>{const b=$('g-next');if(b)b.focus()},50)}
 function gCheckType(){
   if(G.lock)return gNext();
   const x=gCur(),v=$('g-in').value;if(!v.trim()){toast('Escribe la palabra');return}
-  const ok=gNorm(v)===gNorm(x.w);
+  const ap=t=>gNorm(t).replace(/'/g,''),ok=ap(v)===ap(x.w);
   G._y=v;G._c=x.w;
   gAfter(ok,ok?'✔ ¡Correcto! <b>'+esc(x.w)+'</b>'+(x.ipa?' /'+esc(x.ipa)+'/':''):'✘ Era <b>'+esc(x.w)+'</b>'+(x.ipa?' /'+esc(x.ipa)+'/':'')+' · '+esc(x.es));
 }
@@ -278,9 +279,9 @@ function gMem(j){
   G.memOpen.push(j);sfx('tap');
   if(G.memOpen.length<2){renderGame();return}
   G.moves++;const a=G.memT[G.memOpen[0]],b=G.memT[G.memOpen[1]];
-  if(a.i===b.i){G.memFound.add(a.i);G.memOpen=[];G.ok++;G.i=G.memFound.size;sfx('ok');renderGame();if(G.memFound.size===G.items.length)setTimeout(()=>{if(G&&!G.done)gEnd()},600);return}
+  if(a.i===b.i){G.memFound.add(a.i);G.memOpen=[];G.ok++;G.i=G.memFound.size;sfx('ok');renderGame();if(G.memFound.size===G.items.length){const g=G;setTimeout(()=>{if(G===g&&!G.done)gEnd()},600)};return}
   G.bad++;if(!G.miss.includes(G.items[a.i].w))G.miss.push(G.items[a.i].w);G.lock=true;renderGame();
-  setTimeout(()=>{if(!G||G.done)return;G.memOpen=[];G.lock=false;renderGame()},900);
+  const g=G;setTimeout(()=>{if(G!==g||G.done)return;G.memOpen=[];G.lock=false;renderGame()},900);
 }
 /* Parejas */
 function matchHtml(){
@@ -292,8 +293,8 @@ function gMatch(j){
   if(G.selM==null){G.selM=j;renderGame();return}
   if(G.selM===j){G.selM=null;renderGame();return}
   const a=G.tilesM[G.selM];
-  if(a.i===m.i&&a.k!==m.k){G.doneM.add(m.i);G.ok++;G.i=G.doneM.size;G.selM=null;sfx('ok');renderGame();if(G.doneM.size===G.items.length)setTimeout(()=>{if(G&&!G.done)gEnd()},500)}
-  else{G.bad++;G.miss.push(G.items[a.i].w);sfx('bad');G.lock=true;const s1=document.querySelector('.mt[data-j="'+G.selM+'"]'),s2=document.querySelector('.mt[data-j="'+j+'"]');[s1,s2].forEach(e=>e&&e.classList.add('bad'));setTimeout(()=>{if(!G||G.done)return;G.lock=false;G.selM=null;renderGame()},450)}
+  if(a.i===m.i&&a.k!==m.k){G.doneM.add(m.i);G.ok++;G.i=G.doneM.size;G.selM=null;sfx('ok');renderGame();if(G.doneM.size===G.items.length){const g=G;setTimeout(()=>{if(G===g&&!G.done)gEnd()},500)}}
+  else{G.bad++;G.miss.push(G.items[a.i].w);sfx('bad');G.lock=true;const s1=document.querySelector('.mt[data-j="'+G.selM+'"]'),s2=document.querySelector('.mt[data-j="'+j+'"]');[s1,s2].forEach(e=>e&&e.classList.add('bad'));const g=G;setTimeout(()=>{if(G!==g||G.done)return;G.lock=false;G.selM=null;renderGame()},450)}
 }
 /* Dilo en voz alta */
 /* sin reconocimiento de voz (o si prefiere): se graba, se oye y se califica solo */
@@ -325,7 +326,7 @@ async function gSpeak(){
     r.onerror=e=>{if(own&&(!G||G.rec!==r))return;r._err=e.error;if(own&&!['no-speech','aborted'].includes(e.error)){if(e.error!=='not-allowed')SRbroken=true;gSelfBox(e.error==='not-allowed'?'No tengo permiso para usar el micrófono.':'Tu navegador no reconoce la voz.');return}if(e.error==='not-allowed'||e.error==='service-not-allowed'&&!canRec){setH('<span class="err">Permite el uso del micrófono en tu navegador (icono 🔒 junto a la dirección).</span>');return}if(['network','service-not-allowed','audio-capture','language-not-supported'].includes(e.error)){SRbroken=true;r._switch=canRec;setH(canRec?'🎙 Tu navegador no reconoce voz: grabando para que la IA te escuche...':'<span class="err">Tu navegador no tiene reconocimiento de voz. Agrega tu clave de Gemini en ⚙.</span>')}else if(e.error!=='no-speech'&&e.error!=='aborted')setH('<span class="err">Micrófono: '+esc(e.error)+'</span>')};
     r.onend=()=>{if(own&&(!G||G.rec!==r)){btn.classList.remove('rec');btn.textContent='🎤';return}G.rec=null;btn.classList.remove('rec');btn.textContent='🎤';if(r._switch){setTimeout(()=>{if(G&&!G.done)gSpeak()},60);return}if(hint)hint.textContent='Pulsa el micrófono, habla y vuelve a pulsar para terminar';
       if(!heard.length&&live)heard=[live];if(!heard.length){if(!r._err||r._err==='no-speech')setH('No te escuché. Pulsa 🎤 y habla cerca del micrófono.');return}
-      const t=gNorm(x.w),ok=heard.some(h=>gNorm(h).includes(t)||t.includes(gNorm(h))&&gNorm(h).length>t.length*.7);
+      const t=gNorm(x.w),ok=heard.some(h=>(' '+gNorm(h)+' ').includes(' '+t+' ')||t.includes(gNorm(h))&&gNorm(h).length>t.length*.7);
       setH('🗣 Te escuché: “'+esc(heard[0])+'”');G._y=heard[0];G._c=x.w;gAfter(ok,ok?'✔ ¡Te entendí!':'✘ No coincide. Escucha el modelo e inténtalo otra vez.')};
     try{r.start()}catch(e){G.rec=null;btn.classList.remove('rec');btn.textContent='🎤';SRbroken=true;if(own)return gSelfBox('No se pudo iniciar el micrófono.');setH('No se pudo iniciar el micrófono'+(canRec?': vuelve a pulsar 🎤 para usar la IA.':'.'))}
     return;
