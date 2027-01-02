@@ -27,4 +27,19 @@
 .cr-home.min{margin:28px 0 0;padding:12px 16px;border-width:1px;border-color:var(--bd,#8884)}.cr-home.min b{font-size:1rem}
 
 /* números: cifras de texto, no dibujos */
+html body .cr-it .cr-pic.num{font-size:1.15rem;letter-spacing:.02em}
 html body .cr-pic.num{font-family:var(--f);font-weight:800;letter-spacing:0;color:var(--k-grammar)}
+/* la ruta: cinco etapas en orden */
+.cr-rt{max-width:1080px}.cr-rt>.og-cta{align-self:flex-start;min-width:min(100%,360px)}
+.cr-et{border:1px solid var(--b2);border-radius:16px;background:var(--p);padding:0 16px}.cr-et[open]{padding-bottom:16px}.cr-et.ok{border-color:color-mix(in srgb,var(--g) 55%,var(--b))}
+.cr-et>summary{display:flex;align-items:center;gap:14px;padding:16px 0;cursor:pointer;list-style:none}.cr-et>summary::-webkit-details-marker{display:none}.cr-et>summary b{font-size:1.15rem}
+.cr-n{font-variant-numeric:tabular-nums}.cr-et.ok .cr-n,.cr-p0.ok .cr-n{background:var(--g);border-color:var(--g);color:var(--bg)}
+.cr-ct{flex:none;color:var(--m);font-size:.875rem;font-variant-numeric:tabular-nums}
+.cr-ob{color:var(--m)}.cr-et h3{margin:18px 0 10px;font-size:1rem;font-weight:650}
+.cr-rt .cr-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}.cr-et .cr-list{margin-top:12px}.cr-et h3+.cr-list{margin-top:0}
+.cr-w u{text-decoration-thickness:3px;text-underline-offset:5px;text-decoration-color:var(--a)}
+.cr-ln{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;min-height:64px;padding:10px;border:2px dashed var(--b2);border-radius:14px}.cr-ln.ok{border:2px solid var(--g)}.cr-ln.no{border:2px solid var(--r)}
+.cr-tl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.cr-tl button,.cr-ln button{min-width:52px;min-height:52px;font-size:1.25rem;font-weight:650;border-radius:12px;padding:0 14px;margin:0}.cr-tl .us{opacity:.25}
+.cr-ok{color:var(--g);font-weight:650;text-align:center}.cr-no{text-align:center}.cr-y{color:var(--g)}.cr-n2{color:var(--r)}
+.cr-in{width:100%;box-sizing:border-box;min-height:56px;font-size:1.25rem;border-radius:14px}
+.cr-p0{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:16px;margin:0 0 10px;border-radius:16px;border:2px solid var(--a)}.cr-p0 b{font-size:1.1rem}.cr-p0.ok{border-width:1px;border-color:var(--tap)}.cr-or{margin:0 0 14px}

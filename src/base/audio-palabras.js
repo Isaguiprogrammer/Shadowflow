@@ -71,7 +71,7 @@ async function gtSay(t,rate,tok){
   }
 }
 /* ---- una sola voz: lo de las clases está grabado por el mismo narrador (tools/aula_audio.py) ---- */
-const AUV='8',AUN=512,AULA={},AUU=new Map();
+const AUV='9',AUN=512,AULA={},AUU=new Map();
 function auB(w){let h=0;for(const ch of w)h=(Math.imul(h,31)+ch.codePointAt(0))>>>0;return h%AUN}   /* 512 paquetes de unos 300 KB: el primer toque suena rápido */
 const inAula=()=>{const e=$('v-learn');return !!e&&!e.classList.contains('hide')};
 function auLoad(b){if(AULA[b])return AULA[b];

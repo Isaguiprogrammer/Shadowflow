@@ -1,0 +1,2396 @@
+@c_inversion | Inversión: todos los disparadores | C1 | c1_inv,c2_inv,w_wem5 | Para dar énfasis poniendo el auxiliar antes del sujeto
+= Nunca y casi nunca
+Never + aux. + subject | nunca | Never have I felt so proud. | auxiliar + sujeto, como en una pregunta
+Never before | nunca antes | Never before had the team lost at home.
+Rarely | rara vez | Rarely do we see such talent.
+Seldom | pocas veces | Seldom does he admit a mistake.
+Hardly ever | casi nunca | Hardly ever does she complain.
+At no time | en ningún momento | At no time was the public in danger.
+On no occasion | en ninguna ocasión | On no occasion did they ask for help.
+= Apenas... cuando
+Hardly ... when | apenas... cuando | Hardly had we left when it started to rain. | con pasado perfecto
+Scarcely ... when | apenas... cuando | Scarcely had he spoken when the lights went out.
+Barely ... when | apenas... cuando | Barely had I sat down when the phone rang.
+No sooner ... than | no bien... cuando | No sooner had she arrived than they began to argue. | lleva than, no when
+= Con only
+Only when + clause | solo cuando | Only when he left did I understand. | se invierte la segunda parte
+Only after | solo después de | Only after the match did he feel the pain.
+Only then | solo entonces | Only then did they react.
+Only by + -ing | solo si, solo al | Only by working together can we succeed.
+Only if | solo si | Only if you insist will they listen.
+Only in + place or time | solo en | Only in Cusco did I feel at home.
+Only once | solo una vez | Only once have I missed a deadline.
+Only later | solo más tarde | Only later did she realise her mistake.
+Not until | no fue hasta que | Not until midnight did the noise stop.
+Not only ... but also | no solo... sino también | Not only is it cheap, but it also works.
+Not since | desde... no | Not since 1990 has it snowed here.
+= No con nombre
+Not a + noun | ni un solo | Not a word did he say.
+Not once | ni una sola vez | Not once did she thank us.
+Under no circumstances | bajo ninguna circunstancia | Under no circumstances should you open it.
+On no account | de ningún modo | On no account must you tell him.
+In no way | de ninguna manera | In no way does this change our plans.
+By no means | de ningún modo | By no means are we finished.
+Nowhere | en ningún lugar | Nowhere will you find better ceviche.
+Little | poco, nada | Little did they know what was coming. | con know, realise, suspect, imagine
+= Nor, neither y so
+Nor | ni tampoco | He didn't call, nor did he write.
+Neither | tampoco | She can't swim, and neither can I.
+So + aux. + subject | también | They enjoyed it, and so did we.
+= Estilo formal o literario
+So + adjective + be ... that | tan... que | So great was the noise that we left.
+So + adverb + aux. ... that | tan... que | So quickly did it spread that nobody escaped.
+Such + be + noun ... that | tal... que | Such was his fame that crowds followed him.
+Place + verb + subject | inversión sin auxiliar | On the hill stood a ruined chapel. | no con pronombres: There he stood
+Here comes + noun | aquí viene | Here comes the bus.
+Gone are the days when | atrás quedaron los días en que | Gone are the days when letters took weeks.
+Attached is + noun | adjunto va | Attached is a copy of the contract.
+Try as I might | por más que lo intento | Try as I might, I couldn't sleep. | no se invierte
+Adjective + as / though + subject | por muy... que | Tired though she was, she kept walking. | no se invierte
+May + subject + verb | que, ojalá | May you both be very happy.
+
+@c_cleft | Frases hendidas y otras formas de énfasis | C1 | c1_clf,c2_clf,w_wem5 | Para destacar justo la parte que más te importa
+= Con it
+It is / was + noun + who | fue... quien | It was Ana who called the police.
+It is / was + noun + that | fue... lo que | It was the price that put me off.
+It was + time + that | fue... cuando | It was in 2019 that they met.
+It was + place + that | fue... donde | It was in Arequipa that he grew up.
+It was because ... that | fue porque... que | It was because of you that I stayed.
+It was only when ... that | no fue hasta que... que | It was only when I got home that I noticed.
+It was not until ... that | no fue hasta... que | It was not until June that they replied.
+It is not ... but ... that | no es... sino... lo que | It is not money but time that we need.
+= Con what
+What + subject + verb + is | lo que... es | What I need is a long holiday.
+What annoys me is | lo que me molesta es | What annoys me is his attitude.
+What matters is | lo que importa es | What matters is the outcome.
+What happened was that | lo que pasó fue que | What happened was that we missed the train.
+What ... do is + verb | lo que hace... es | What she does is run a small hotel.
+What I'd like to know is | lo que quisiera saber es | What I'd like to know is who paid.
+= Con all, one y the
+All I want is | lo único que quiero es | All I want is some peace.
+All I did was + verb | lo único que hice fue | All I did was ask a question.
+The only thing that | lo único que | The only thing that worries me is the cost.
+The one thing I can't stand is | lo que no soporto es | The one thing I can't stand is noise.
+The first thing to do is | lo primero que hay que hacer es | The first thing to do is stay calm.
+The reason why ... is that | la razón por la que... es que | The reason why I left is that I was bored.
+The place where ... is | el lugar donde... es | The place where we first met is now a bank.
+The person who ... is | la persona que... es | The person who helped me most was my aunt.
+The day when ... was | el día en que... fue | The day when everything changed was a Monday.
+The way ... is | la forma en que... es | The way to learn is to make mistakes.
+= Presentar la idea
+The fact is that | el hecho es que | The fact is that we can't afford it.
+The thing is | la cosa es que | The thing is, I've already said yes. | coloquial
+The trouble is | el problema es que | The trouble is, nobody believes him.
+The point is that | la cuestión es que | The point is that we were never asked.
+The truth is that | la verdad es que | The truth is that he was scared.
+= Negar y matizar
+It's not that ... but | no es que... sino que | It's not that I'm lazy, but I need a rest.
+Not that I mind | no es que me importe | Not that I mind, but you could have asked.
+If anything | en todo caso, más bien | If anything, it has got worse.
+What with ... and | entre... y | What with the heat and the noise, I left.
+= Énfasis con una palabra
+do / does / did + verb | sí que | I did lock the door.
+the very + noun | el mismísimo, justo el | That's the very book I was looking for.
+reflexive pronoun | él mismo, ella misma | The mayor herself opened the school.
+on earth | diablos, rayos | What on earth are you doing?
+whatsoever | en absoluto | There is no evidence whatsoever.
+by far | con mucho | This is by far the best option.
+at all | nada, en absoluto | I don't mind at all.
+
+@c_condicionales | Condicionales: mixtas, formales y sin if | C1 | c1_cnc,c2_cnd,w_wad6 | Para expresar condiciones sin repetir siempre if
+= Mixtas
+If + past perfect, would + verb | pasado que afecta al presente | If I had saved more, I would own a flat now.
+If + past simple, would have + past participle | rasgo presente, efecto pasado | If I weren't so shy, I would have spoken to her.
+If + past perfect, would be + -ing | pasado con efecto en curso | If he had passed, he would be studying abroad.
+= Formales con inversión
+Had + subject + past participle | si hubiera | Had I known, I would have come earlier.
+Should + subject + verb | si, en caso de que | Should you need help, call this number.
+Were + subject + adjective or noun | si fuera | Were I you, I would accept.
+Were + subject + to + verb | si llegara a | Were prices to fall, we would buy.
+Were it not for | si no fuera por | Were it not for her, we would be lost.
+Had it not been for | de no haber sido por | Had it not been for the rain, we would have won.
+Had + subject + not + past participle | si no hubiera | Had they not helped us, we would have failed. | no se contrae: Hadn't they
+= If con matiz
+If + subject + were to | si llegara a | If you were to lose it, what would you do?
+If + subject + should | si por casualidad | If you should see him, say hello.
+If + subject + happen to | si resulta que | If you happen to pass a shop, buy some milk.
+If + subject + will | si tiene la amabilidad de | If you will wait here, I'll call her. | expresa voluntad, no futuro
+If + subject + would | si quisiera | If you would follow me, please.
+If it weren't for | si no fuera por | If it weren't for coffee, I'd fall asleep.
+If it hadn't been for | si no hubiera sido por | If it hadn't been for you, I'd have got lost.
+If only | ojalá, si tan solo | If only I had listened!
+= Otros conectores de condición
+unless | a menos que | I won't go unless you come too.
+provided (that) | siempre que | You can stay provided that you pay.
+providing (that) | siempre que | We'll play outside providing it stays dry.
+as long as | mientras, siempre que | Take it, as long as you bring it back.
+on condition that | con la condición de que | He agreed on condition that we kept quiet.
+supposing (that) | suponiendo que | Supposing you won, what would you buy?
+suppose | supón que | Suppose he said no, what then?
+assuming (that) | suponiendo que | Assuming that it arrives today, we can start tomorrow.
+given that | dado que | Given that it's late, let's stop. | es un hecho, no una duda
+in case | por si | Take a coat in case it gets cold. | no es lo mismo que if
+in the event that | en caso de que | In the event that it rains, we'll meet indoors.
+in the event of + noun | en caso de | In the event of fire, use the stairs.
+whether ... or not | tanto si... como si no | We're leaving whether you like it or not.
+even if | incluso si | I'd go even if it rained.
+only if | solo si | It works only if you press hard.
+= Condición escondida
+But for + noun | si no fuera por | But for you, I'd have failed.
+Without + noun | sin | Without your help, I couldn't have done it.
+With + noun | con | With more time, we could have finished.
+Otherwise | de lo contrario | Hurry up; otherwise, we'll miss it.
+Or else | o si no | Write it down, or else you'll forget.
+Given + noun | si tuviera, con | Given half a chance, he'd talk all day.
+Subject + would have | el sujeto lleva la condición | A wiser man would have waited.
+To + verb, would | si, al | To hear him talk, you'd think he was rich.
+Imperative + and | si... entonces | Touch that and you'll regret it.
+Imperative + or | si no... entonces | Leave now or I'll call the police.
+If so | de ser así | Are you free? If so, join us.
+If not | si no | Is it ready? If not, I'll wait.
+
+@c_subjuntivo | Subjuntivo, deseos y fórmulas formales | C1 | c1_sub,c2_sub,c1_ktc,c2_ktc | Para pedir, exigir y desear en estilo formal
+= Verbos que lo piden
+insist that | insistir en que | They insist that he pay. | sin -s ni pasado; también con should
+demand that | exigir que | She demanded that he apologise.
+recommend that | recomendar que | I recommend that she see a doctor.
+suggest that | sugerir que | He suggested that we take a taxi.
+propose that | proponer que | I propose that the meeting be postponed.
+request that | solicitar que | We request that guests arrive on time.
+ask that | pedir que | They asked that their names not be published. | el negativo es not + base
+require that | requerir que | The rules require that everyone wear a helmet.
+urge that | instar a que | Experts urge that the law be changed.
+advise that | aconsejar que | Doctors advise that he rest for a week.
+order that | ordenar que | The judge ordered that he be released.
+= Adjetivos que lo piden
+it is essential that | es esencial que | It is essential that he sign today.
+it is vital that | es vital que | It's vital that she be told.
+it is important that | es importante que | It is important that every child feel safe.
+it is crucial that | es crucial que | It is crucial that nothing be moved.
+it is imperative that | es imperativo que | It is imperative that we act now.
+it is necessary that | es necesario que | It is necessary that he attend in person.
+it is advisable that | es aconsejable que | It is advisable that you book early.
+it is desirable that | es deseable que | It is desirable that the work be finished soon.
+= Nombres que lo piden
+the demand that | la exigencia de que | They ignored the demand that he resign.
+the suggestion that | la sugerencia de que | My suggestion that she wait was ignored.
+on condition that | con la condición de que | He spoke on condition that he not be named.
+= Wish y if only
+wish + past simple | ojalá (presente) | I wish I knew the answer.
+wish + past perfect | ojalá hubiera | I wish I had studied law.
+wish + would | ojalá cambiara (queja) | I wish he would stop shouting. | no con I wish I would
+wish + could | ojalá pudiera | I wish I could stay longer.
+if only + past simple | si tan solo | If only it were true!
+if only + past perfect | si tan solo hubiera | If only we had left earlier!
+would rather + subject + past | preferiría que | I'd rather you didn't smoke here.
+would rather + subject + past perfect | habría preferido que | I'd rather you had told me.
+it's time + subject + past | ya es hora de que | It's time we went home.
+it's high time + subject + past | ya va siendo hora de que | It's high time you left.
+it's about time + subject + past | ya era hora de que | It's about time he got a job.
+= Comparación imaginaria
+as if + were | como si fuera | She treats me as if I were a child.
+as though + were | como si fuera | He acts as though he were the king.
+as if + past perfect | como si hubiera | He looked as if he had seen a ghost.
+= Fórmulas fijas
+be that as it may | sea como fuere | Be that as it may, we still need a plan.
+come what may | pase lo que pase | Come what may, I'll be there.
+far be it from me to | no soy quién para | Far be it from me to judge, but it looks wrong.
+as it were | por así decirlo | He was, as it were, a stranger at home.
+so be it | que así sea | If I have to go alone, so be it.
+suffice it to say | basta con decir | Suffice it to say, they never came back.
+if need be | si hace falta | I can work late if need be.
+heaven forbid | Dios no lo quiera | Heaven forbid that anyone should be hurt.
+long live | viva, que viva | Long live the queen!
+God bless | Dios bendiga | God bless you all.
+lest + verb base or should | para que no, no sea que | He whispered lest anyone hear.
+much as | por mucho que | Much as I love him, I can't live with him.
+
+@c_pasiva | Pasiva avanzada y causativa | C1 | c1_psc2,c2_psv,w_wnm6 | Para decir qué se hace sin nombrar al autor
+= Se dice que: presente
+be said to + verb | se dice que | He is said to be very rich.
+be thought to + verb | se cree que | The castle is thought to be haunted.
+be believed to + verb | se cree que | She is believed to live in Chile.
+be known to + verb | se sabe que | They are known to use fake names.
+be reported to + verb | se informa que | Two people are reported to be missing.
+be expected to + verb | se espera que | Prices are expected to rise.
+be considered to + verb | se considera que | She is considered to be an expert.
+be alleged to + verb | presuntamente | He is alleged to run an illegal business.
+be rumoured to + verb | se rumorea que | They are rumoured to be getting married.
+be supposed to + verb | se supone que | It is supposed to be a secret.
+It is claimed that | se afirma que | It is claimed that the diet works.
+= Se dice que: pasado
+be said to have + past participle | se dice que... hizo | He is said to have sold everything.
+be thought to have + past participle | se cree que... hizo | She is thought to have fled.
+be alleged to have been + past participle | presuntamente fue | He is alleged to have been bribed.
+be believed to have been + past participle | se cree que fue | It is believed to have been built in 1540.
+be said to have been + -ing | se dice que estaba | He is said to have been working for both sides.
+= Formas difíciles
+modal + have been + past participle | pudo, debió ser | It must have been stolen.
+being + past participle | que te..., ser | I hate being told what to do.
+having been + past participle | tras haber sido | Having been warned, he left.
+to be + past participle | ser, por hacer | There is a lot to be done.
+to have been + past participle | haber sido | I was lucky to have been chosen.
+be being + past participle | estar siendo | The road is being repaired.
+be made to + verb | ser obligado a | We were made to wait outside. | en pasiva, make lleva to
+be seen to + verb | ser visto | He was seen to enter the house.
+be given + thing | recibir | I was given a second chance.
+= Sentido pasivo con -ing
+need + -ing | necesita ser | The car needs washing.
+want + -ing | le hace falta | Your hair wants cutting. | británico, coloquial
+require + -ing | requiere ser | This plant requires watering daily.
+be worth + -ing | vale la pena | The film is worth seeing.
+= Con get
+get + past participle | acabar siendo, le pasó | He got caught cheating.
+get + subject + past participle | lograr o sufrir que | I got my finger trapped in the door.
+get + person + to + verb | convencer de que haga | I got him to help.
+get + thing + past participle | hacer que te hagan | I need to get the car fixed.
+= Con have, make y let
+have + thing + past participle | mandar a hacer; sufrir | We had the roof repaired.
+have + person + verb | hacer que alguien haga | I'll have him call you.
+have + person + -ing | tener a alguien haciendo | She had us laughing all night.
+won't have + person + -ing | no permitir que | I won't have you speaking like that.
+make + person + verb | obligar a | They made me sign.
+let + person + verb | dejar | Let her speak.
+
+@c_modales | Modales y grados de certeza | C1 | c1_mdc,c2_mod,w_wto5 | Para decir cuán seguro, posible u obligatorio es algo
+= De seguro a imposible
+be bound to | seguro que | He's bound to win.
+be certain to | es seguro que | She is certain to notice.
+be sure to | seguro que | It's sure to rain.
+must + verb | debe de | You must be exhausted.
+will + verb | será | That will be the postman.
+should + verb | debería (es lo esperable) | They should be there by now.
+be (highly) likely to | es (muy) probable que | Prices are highly likely to rise.
+may well | es muy posible que | You may well be right.
+could well | bien podría | It could well be a mistake.
+may / might | puede que | She might come later.
+be unlikely to | es poco probable que | He is unlikely to agree.
+can't + verb | no puede ser | That can't be true.
+there's no way | es imposible que | There's no way he did it alone. | coloquial
+= Sobre el pasado
+must have + past participle | debió de | She must have forgotten.
+can't have + past participle | no puede haber | He can't have seen us.
+may / might have + past participle | quizá | They may have got lost.
+could have + past participle | pudo haber | You could have been killed.
+should have + past participle | debería haber | You should have called.
+ought to have + past participle | debería haber | We ought to have booked.
+ought not to have + past participle | no debería haber | He ought not to have said that.
+would have + past participle | habría | I would have helped you.
+was / were to have + past participle | iba a, pero no | We were to have met at noon.
+= Obligación y necesidad
+be to + verb | hay que, está previsto | You are to report to the office.
+be obliged to | estar obligado a | We are obliged to inform you.
+be supposed to | se supone que debes | You're supposed to wear a tie.
+needn't + verb | no hace falta | You needn't worry.
+don't need to | no hace falta | You don't need to pay.
+needn't have + past participle | no hacía falta, pero lo hiciste | You needn't have cooked.
+didn't need to + verb | no hacía falta | I didn't need to cook. | no dice si lo hiciste o no
+need only + verb | basta con | You need only ask.
+= Might as well y otros
+might as well | ya que estamos, mejor | We might as well go home.
+may as well | ya que estamos | You may as well stay for dinner.
+would sooner | preferiría | I'd sooner walk than wait.
+had better | más vale que | You'd better hurry.
+would that | ojalá (literario) | Would that it were so simple.
+can't help + -ing | no poder evitar | I can't help laughing.
+can't but + verb | no poder menos que | I can't but admire her. | muy formal
+= Atreverse
+dare + verb | atreverse a | How dare you say that!
+daren't + verb | no atreverse a | I daren't tell her.
+dare to + verb | atreverse a | Few people dare to complain.
+I dare say | supongo que | I dare say you're tired.
+= Crítica, ironía y hábito
+might have + past participle | podrías haber (reproche) | You might have told me!
+could at least | al menos podrías | You could at least say sorry.
+will + verb (stressed) | siempre, insiste en | He will leave the door open. | hábito que molesta
+would + verb (stressed) | típico de | She would say that, wouldn't she?
+would + verb | solía | We would sit there for hours.
+can + be | a veces es | Lima can be very grey in winter.
+won't | se niega a | The car won't start.
+wouldn't | no quiso | He wouldn't listen.
+
+@c_participios | Participios y cláusulas reducidas | C1 | c1_rdc,c2_rdc,w_wdm5 | Para unir ideas con menos palabras y sin errores
+= Con -ing y having
+-ing + rest | al, mientras | Walking home, I saw a fox. | el sujeto debe ser el mismo
+Having + past participle | tras, después de | Having finished, she left.
+Not + -ing | al no, como no | Not knowing what to say, I smiled.
+Not having + past participle | al no haber | Not having slept, he was in a bad mood.
+Being + adjective | como es, por ser | Being shy, he rarely speaks.
+..., + -ing | lo que provoca, y así | The bridge fell, killing two people.
+..., thereby + -ing | con lo cual | They cut costs, thereby saving jobs.
+= Con participio pasivo
+Past participle + rest | construido, visto, etc. | Built in 1900, it's still in use.
+Having been + past participle | tras haber sido | Having been rejected twice, she gave up.
+Once + past participle | una vez | Once opened, it lasts three days.
+If + past participle | si se | If treated early, it can be cured.
+When + past participle | cuando se | When asked, he refused to answer.
+Unless + past participle | a menos que se | Unless stated otherwise, prices include tax.
+Although + past participle or adjective | aunque | Although costly, the scheme worked.
+As + past participle | como se | As agreed, I am sending the report.
+= Conjunción + -ing
+While + -ing | mientras | While cooking, she listens to the radio.
+When + -ing | al, cuando | Take care when crossing the road.
+Before + -ing | antes de | Read it before signing.
+After + -ing | después de | After eating, we went out.
+Since + -ing | desde que | Since moving here, I've made new friends.
+On + -ing | al, nada más | On hearing the news, he cried.
+By + -ing | al, mediante | You learn by making mistakes.
+In + -ing | al | In trying to help, I made it worse.
+= Relativas reducidas
+noun + -ing | que está, que hace | The man sitting there is my boss.
+noun + past participle | que fue, que es | The photos taken that day are lost.
+the first / last + to + verb | el primero, el último en | She was the first person to arrive.
+the only + noun + to + verb | el único que | He was the only one to complain.
+noun + to be + past participle | que se va a, por hacer | This is the next case to be heard.
+noun + adjective + rest | que es, que está | It's a town famous for its bread.
+= With + nombre
+with + noun + -ing | con... -ando | With prices rising, we spend less.
+with + noun + past participle | con... -ado | He sat with his arms folded.
+with + noun + adjective | con... | She slept with the window open.
+with + noun + preposition | con... en | He stood with a book under his arm.
+= Cláusulas absolutas
+Noun + being + adjective | siendo, estando | The meal being over, they left.
+Noun + having + past participle | habiendo | The bus having left, we had to walk.
+There being + noun | al no haber, al haber | There being no questions, we finished early.
+weather permitting | si el tiempo lo permite | We'll eat outside, weather permitting.
+all things being equal | en igualdad de condiciones | All things being equal, choose the cheaper one.
+all things considered | bien mirado | All things considered, it went well.
+God willing | si Dios quiere | We'll be back in May, God willing.
+that said | dicho esto | That said, I like him.
+= Fórmulas sin sujeto propio
+generally speaking | en general | Generally speaking, the food is good. | aquí el sujeto puede no coincidir
+strictly speaking | en rigor | Strictly speaking, a tomato is a fruit.
+judging by | a juzgar por | Judging by his face, he lost.
+considering | teniendo en cuenta | It's good, considering the price.
+speaking of | hablando de | Speaking of food, are you hungry?
+given | dado, teniendo en cuenta | Given the cost, I'd wait.
+
+@c_modificadores | Modificadores: dónde va cada palabra | C1 | w_wdm5,c1_rdc | Para que cada frase diga justo lo que quieres decir
+= El sujeto debe coincidir
+Walking home, I saw a fox. | Camino a casa, vi un zorro. | Waiting for the bus, she read a book. | mal: Walking home, a fox appeared
+Having read the book, I found the film dull. | Tras leer el libro, encontré aburrida la película. | Having finished work, we went out. | mal: Having read the book, the film was dull
+As a child, I was afraid of dogs. | De niño, yo temía a los perros. | As a teacher, I see this every day. | mal: As a child, dogs frightened me
+While I was cooking, the phone rang. | Mientras cocinaba, sonó el teléfono. | While she was driving, her hat blew off. | mal: While cooking, the phone rang
+To pass the test, you need to practise. | Para aprobar, tienes que practicar. | To save money, we cook at home. | mal: To pass the test, practice is needed
+After I left, the lights went out. | Después de salir yo, se fue la luz. | After she sang, the crowd cheered. | mal: After leaving, the lights went out
+Covered in mud, the dog ran in. | Cubierto de barro, entró el perro. | Tired of waiting, Ana left. | mal: Covered in mud, I washed the dog
+= Only cambia el sentido
+Only she eats fruit. | Solo ella come fruta. | Only Ana knew the code. | nadie más
+She only eats fruit. | Solo come fruta. | He only works on Mondays. | lo normal al hablar
+She eats only fruit. | Come únicamente fruta. | We sell only local products. | más preciso al escribir
+= Otros adverbios que se mueven
+I almost lost all my money. | Casi pierdo todo mi dinero. | He almost fell. | no perdí nada
+I lost almost all my money. | Perdí casi todo mi dinero. | Almost everyone came. | perdí mucho
+Not all of them came. | No todos vinieron. | Not every plan works. | vinieron algunos
+None of them came. | Ninguno vino. | None of the plans worked.
+I just asked him. | Le acabo de preguntar; solo le pregunté. | She just left. | el contexto decide
+I also met her brother. | También conocí a su hermano. | He also speaks French. | antes del verbo principal
+even I understood | hasta yo entendí | Even a child could do it. | even va junto a lo sorprendente
+= Con which y with
+the bag, which was full | la bolsa, que estaba llena | I left the bag, which was full, in the car. | which junto a su nombre
+the woman with the red hat | la mujer del sombrero rojo | The woman with the red hat waved at me. | junto a quien describe
+a report on crime by two students | un informe de dos alumnos sobre delitos | I read a report on crime by two students.
+In his office, he told us about the theft. | En su oficina, nos contó lo del robo. | In the car, she told me about the fight. | al final, parecería que el robo fue allí
+= Modificador de doble lectura
+People who often exercise sleep well. | Quien se ejercita a menudo duerme bien. | Students who often read write better. | ambiguo: People who exercise often sleep well
+She quickly agreed to leave. | Aceptó rápido irse. | He quickly agreed to pay. | rápida fue la respuesta
+She agreed to leave quickly. | Aceptó irse rápido. | He agreed to pay quickly. | rápida será la salida
+= Excepciones aceptadas
+Generally speaking, ... | en general | Generally speaking, trains are late. | no necesita el mismo sujeto
+Judging by ..., ... | a juzgar por | Judging by the queue, it must be good.
+Considering ..., ... | teniendo en cuenta | Considering his age, he is very fit.
+
+@c_preposicionales | Expresiones con preposición fija | C1 | c1_npc,c2_pre,c1_occ,c2_opn | Para no dudar entre in, on, at, under y beyond
+= At
+at the expense of | a costa de | He succeeded at the expense of his health.
+at odds with | en desacuerdo con | Her story is at odds with the facts.
+at stake | en juego | Thousands of jobs are at stake.
+at a loss | sin saber qué hacer | I was at a loss for words.
+at the mercy of | a merced de | We were at the mercy of the weather.
+at risk of | en riesgo de | The species is at risk of extinction.
+at the discretion of | a criterio de | Refunds are at the discretion of the manager.
+at short notice | con poca antelación | They cancelled at short notice.
+at first glance | a primera vista | At first glance, it looks easy.
+= In
+in terms of | en cuanto a | In terms of price, it's unbeatable.
+in the wake of | tras, a raíz de | He resigned in the wake of the scandal.
+in line with | de acuerdo con | Wages rose in line with inflation.
+in keeping with | en armonía con | The design is in keeping with the area.
+in lieu of | en lugar de | She took a day off in lieu of payment.
+in favour of | a favor de | They voted in favour of the plan.
+in accordance with | conforme a | We acted in accordance with the law.
+in the face of | ante, frente a | She stayed calm in the face of danger.
+in view of | en vista de | In view of the cost, we said no.
+in the light of | a la luz de | In the light of new evidence, he was freed.
+in charge of | a cargo de | Who is in charge of security?
+in vain | en vano | They searched in vain for hours.
+in jeopardy | en peligro | The whole project is in jeopardy.
+in exchange for | a cambio de | He gave them food in exchange for work.
+in the long run | a la larga | It's cheaper in the long run.
+= On
+on the verge of | a punto de | She was on the verge of tears.
+on the grounds of | por motivos de | He was refused on the grounds of age.
+on behalf of | en nombre de | I'm writing on behalf of my client.
+on the brink of | al borde de | The firm is on the brink of collapse.
+on account of | a causa de | We stayed in on account of the storm.
+on the basis of | sobre la base de | You can't judge on the basis of one meeting.
+on the outskirts of | en las afueras de | They live on the outskirts of Trujillo.
+on the whole | en conjunto | On the whole, I agree.
+on purpose | a propósito | You did that on purpose.
+= Under
+under pressure | bajo presión | He works well under pressure.
+under the guise of | bajo la apariencia de | They spied under the guise of research.
+under duress | bajo coacción | She signed under duress.
+under way | en marcha | Talks are already under way.
+under control | bajo control | The fire is under control.
+under the impression that | con la idea de que | I was under the impression that it was free.
+= Beyond y out of
+beyond repair | sin arreglo posible | The phone is beyond repair.
+beyond reproach | intachable | Her conduct was beyond reproach.
+beyond doubt | fuera de duda | His talent is beyond doubt.
+beyond belief | increíble | The mess was beyond belief.
+out of the question | imposible, ni pensarlo | A new car is out of the question.
+out of date | anticuado, vencido | This map is out of date.
+out of the blue | de la nada | He rang me out of the blue.
+= To, by, for y with
+to no avail | en vano | I complained, but to no avail.
+to the detriment of | en perjuicio de | He works late, to the detriment of his family.
+to some extent | hasta cierto punto | I agree to some extent.
+by virtue of | en virtud de | She got in by virtue of her experience.
+by means of | por medio de | It is lifted by means of a crane.
+by and large | en general | By and large, it was a success.
+for the sake of | por el bien de | They stayed together for the sake of the kids.
+for the time being | por ahora | You can sleep here for the time being.
+for want of | por falta de | The plan failed for want of money.
+for fear of | por miedo a | He said nothing for fear of losing his job.
+with regard to | con respecto a | I am writing with regard to your offer.
+with a view to + -ing | con miras a | They met with a view to reaching a deal.
+without fail | sin falta | She calls every day without fail.
+
+@c_dependientes | Palabras que piden preposición | C1 | c1_npc,c2_pre,c1_occ,c2_opn | Para saber qué preposición sigue a cada palabra
+= Adjetivos
+prone to | propenso a | He is prone to accidents.
+subject to | sujeto a | Prices are subject to change.
+akin to | parecido a | It was akin to a miracle.
+oblivious to | ajeno a, sin notar | She was oblivious to the danger.
+immune to | inmune a | He is immune to criticism.
+accustomed to | acostumbrado a | We're accustomed to the noise.
+devoid of | carente de | His voice was devoid of emotion.
+fraught with | lleno de (problemas) | The trip was fraught with danger.
+riddled with | plagado de | The text is riddled with errors.
+steeped in | impregnado de | Cusco is steeped in history.
+adept at | hábil en | She's adept at solving problems.
+averse to | reacio a | I'm not averse to a little risk.
+conducive to | propicio para | Noise isn't conducive to study.
+exempt from | exento de | Students are exempt from the fee.
+intent on | empeñado en | He's intent on winning.
+indicative of | indicativo de | It is indicative of a wider problem.
+synonymous with | sinónimo de | The brand is synonymous with quality.
+= Verbos
+refrain from | abstenerse de | Please refrain from smoking.
+resort to | recurrir a | They resorted to violence.
+abide by | acatar | You must abide by the rules.
+adhere to | ceñirse a | We adhere to strict standards.
+succumb to | sucumbir a | He succumbed to temptation.
+comply with | cumplir con | All firms must comply with the law.
+dispense with | prescindir de | Let's dispense with the formalities.
+embark on | emprender | She embarked on a new career.
+dwell on | darle vueltas a | Don't dwell on the past.
+confide in | confiar (secretos) a | He confided in his sister.
+attribute sth to | atribuir algo a | She attributes her success to luck.
+deprive sb of | privar a alguien de | They were deprived of sleep.
+deter sb from | disuadir a alguien de | High prices deter people from buying.
+= Nombres
+insight into | visión profunda de | The book gives an insight into village life.
+threat to | amenaza para | It is a threat to public health.
+lack of | falta de | There is a lack of trust.
+demand for | demanda de | Demand for housing is rising.
+approach to | enfoque de | We need a new approach to teaching.
+alternative to | alternativa a | Is there an alternative to surgery?
+objection to | objeción a | I have no objection to waiting.
+access to | acceso a | They have no access to clean water.
+emphasis on | énfasis en | The course puts emphasis on speaking.
+ban on | prohibición de | There is a ban on plastic bags.
+surge in | aumento repentino de | There was a surge in sales.
+contempt for | desprecio por | He showed contempt for the law.
+
+@c_phrasal_1 | Phrasal verbs avanzados por tema | C1 | c1_pc1,c1_pc2,c2_pc3 | Para trabajo, ideas, problemas y relaciones en nivel alto
+= Ideas y explicaciones
+boil down to | reducirse a | It all boils down to money.
+stem from | provenir de | His fear stems from childhood.
+spell out | explicar con detalle | Let me spell out the risks.
+get across | transmitir | She got her message across.
+allude to | aludir a | He alluded to a past mistake.
+hit upon | dar con (una idea) | They hit upon a clever solution.
+come up with | ocurrírsele | Who came up with that idea?
+mull over | darle vueltas a | I need time to mull it over.
+rule out | descartar | We can't rule out a mistake.
+factor in | tener en cuenta | Have you factored in the tax?
+= Problemas y soluciones
+iron out | resolver (detalles) | We still need to iron out a few problems.
+do away with | eliminar | They did away with the old rules.
+phase out | retirar poco a poco | Plastic cups are being phased out.
+get round | sortear | There's no way to get round the rule.
+make up for | compensar | Nothing can make up for lost time.
+sort out | arreglar | I'll sort it out tomorrow.
+deal with | ocuparse de | Who is dealing with the complaint?
+fall back on | recurrir a | I have some savings to fall back on.
+see through | llevar hasta el final | She saw the project through.
+bail out | rescatar (con dinero) | The state bailed out the bank.
+= Críticas y defensa
+come in for | recibir (críticas) | The plan came in for a lot of criticism.
+play down | restar importancia a | He played down his injury.
+gloss over | pasar por alto | The report glosses over the costs.
+stand up for | defender | Stand up for your rights.
+stick up for | dar la cara por | My sister always stuck up for me.
+run down | hablar mal de | Stop running yourself down.
+pick on | meterse con | They picked on him at school.
+tell off | regañar | I got told off for being late.
+lash out at | arremeter contra | He lashed out at the press.
+= Compromisos
+back out of | echarse atrás | They backed out of the deal.
+live up to | estar a la altura de | The film lived up to its reputation.
+go back on | faltar a (la palabra) | He went back on his promise.
+give in to | ceder ante | Don't give in to pressure.
+opt for | optar por | We opted for the cheaper one.
+opt out of | no participar en | You can opt out of the scheme.
+stick to | ceñirse a | Stick to the plan.
+call off | cancelar | The match was called off.
+put off | posponer; desanimar | Don't put it off any longer.
+= Dinero y trabajo
+cash in on | sacar provecho de | Shops cashed in on the craze.
+branch out into | expandirse a | The firm branched out into travel.
+lay off | despedir (por recorte) | They laid off fifty workers.
+take on | contratar; asumir | We're taking on new staff.
+take over | tomar el control de | She took over the family business.
+wind up | acabar; cerrar | We wound up in a tiny hotel.
+sell out of | quedarse sin (producto) | They've sold out of bread.
+= Personas y emociones
+fall for | enamorarse de; tragarse | I can't believe you fell for that trick.
+fall out with | pelearse con | He fell out with his brother.
+grow on | empezar a gustar | The song grows on you.
+take after | parecerse a (familiar) | She takes after her mother.
+take to | tomar cariño a | The kids took to her at once.
+warm to | ir tomando simpatía a | We soon warmed to him.
+look down on | menospreciar | He looks down on people without a degree.
+put up with | aguantar | I won't put up with this.
+open up | abrirse, sincerarse | He finally opened up to me.
+
+@c_phrasal_2 | Phrasal verbs C2 | C2 | c2_phr,c2_pc3,c1_pc2 | Para entender y usar los que casi nadie conoce
+= Irse apagando o cambiar
+peter out | ir apagándose | The path petered out in the woods.
+die down | calmarse | We waited until the noise died down.
+wear off | pasarse (un efecto) | The effect wore off after an hour.
+fizzle out | quedar en nada | The protest fizzled out.
+taper off | disminuir poco a poco | Demand tapers off in winter.
+blow over | pasar, olvidarse | The scandal will soon blow over.
+hold off | tardar en llegar | The rain held off until evening.
+set in | instalarse (algo malo) | Panic began to set in.
+= Engañar y evadir
+fob off | dar largas a | They fobbed me off with excuses.
+string along | dar falsas esperanzas a | He was just stringing her along.
+worm out of | zafarse de | He wormed out of doing the dishes.
+cover up | encubrir | They tried to cover up the truth.
+fend off | rechazar, esquivar | She fended off the reporters' questions.
+weasel out of | escabullirse de | Don't try to weasel out of it. | coloquial
+explain away | justificar quitando peso | You can't explain away those figures.
+skirt around | evitar (un tema) | He skirted around the issue.
+= Hablar e insinuar
+drive at | querer decir, insinuar | What are you driving at?
+hold forth | perorar | He held forth on politics for an hour.
+harp on about | insistir con pesadez | She keeps harping on about money.
+butt in | interrumpir | Sorry to butt in, but it's urgent.
+blurt out | soltar sin pensar | He blurted out the secret.
+reel off | recitar de corrido | She reeled off all the names.
+clam up | cerrarse, callarse | He clammed up when I asked.
+bandy about | mencionar a la ligera | Several figures have been bandied about.
+touch on | tocar (un tema) | The talk touched on climate change.
+= Dinero y supervivencia
+eke out | ganar a duras penas; estirar | She eked out a living.
+tide over | sacar de apuros | £50 will tide me over until Friday.
+scrape by | arreglárselas con poco | They scrape by on one salary.
+fork out | desembolsar | I had to fork out £200.
+splash out on | darse el lujo de | We splashed out on a nice hotel.
+skimp on | escatimar en | Don't skimp on quality.
+live off | vivir de, a costa de | He still lives off his parents.
+= Estudiar y trabajar
+brush up on | repasar, refrescar | I need to brush up on my French.
+swot up on | estudiar mucho | She's swotting up on history. | británico, coloquial
+knuckle down | ponerse en serio | It's time to knuckle down.
+plough on | seguir con esfuerzo | We ploughed on despite the rain.
+muddle through | salir del paso | Somehow we muddled through.
+farm out | subcontratar | They farm out the work to others.
+flesh out | desarrollar, ampliar | You need to flesh out your argument.
+draw up | redactar | They drew up a contract.
+= Deseos y actitudes
+hanker after | anhelar | He hankers after the old days.
+pine for | suspirar por | She's pining for home.
+revel in | disfrutar mucho de | He revels in the attention.
+warm up to | tomar simpatía a | She slowly warmed up to us.
+bristle at | molestarse por | He bristled at the suggestion.
+balk at | resistirse a | She balked at the price.
+buckle under | ceder bajo | He buckled under the pressure.
+pander to | complacer (en exceso) a | The paper panders to its readers.
+= Descubrir y comprobar
+ferret out | averiguar escarbando | They ferreted out the truth.
+bear out | confirmar | The figures bear out his theory.
+chance upon | encontrar por casualidad | I chanced upon an old photo.
+suss out | calar, averiguar | I've finally sussed him out. | británico, coloquial
+home in on | centrarse en | The report homes in on three areas.
+root out | erradicar | They promised to root out corruption.
+
+@c_adv_adj | Collocations: adverbio + adjetivo | C1 | c1_cc1,c2_col,c2_cc3,w_wrv6 | Para reforzar adjetivos sin repetir siempre very
+= Highly y deeply
+highly unlikely | muy poco probable | It's highly unlikely that he'll come.
+highly regarded | muy respetado | She is a highly regarded surgeon.
+highly qualified | muy calificado | They need highly qualified staff.
+highly controversial | muy polémico | It was a highly controversial decision.
+highly effective | muy eficaz | The treatment is highly effective.
+deeply concerned | muy preocupado | We are deeply concerned about this.
+deeply moved | profundamente conmovido | I was deeply moved by her speech.
+deeply rooted | muy arraigado | It's a deeply rooted tradition.
+deeply offended | muy ofendido | He was deeply offended.
+= Bitterly y painfully
+bitterly disappointed | amargamente decepcionado | Fans were bitterly disappointed.
+bitterly cold | terriblemente frío | It was bitterly cold in Puno.
+bitterly divided | muy dividido | The party is bitterly divided.
+painfully slow | desesperadamente lento | Progress was painfully slow.
+painfully shy | tremendamente tímido | He was painfully shy as a boy.
+painfully aware | muy consciente (con pesar) | I'm painfully aware of my faults.
+= Totalmente
+utterly ridiculous | totalmente ridículo | That's utterly ridiculous.
+utterly exhausted | completamente agotado | We were utterly exhausted.
+perfectly clear | clarísimo | She made it perfectly clear.
+perfectly normal | totalmente normal | It's perfectly normal to be nervous.
+completely different | completamente distinto | The two cases are completely different.
+entirely satisfied | del todo satisfecho | I'm not entirely satisfied.
+wholly unacceptable | del todo inaceptable | Such behaviour is wholly unacceptable.
+thoroughly enjoyable | muy disfrutable | It was a thoroughly enjoyable evening.
+= Widely, heavily y strictly
+widely available | fácil de conseguir | The drug is widely available.
+widely used | muy usado | It's a widely used method.
+widely believed | muy creído | It is widely believed that he lied.
+heavily influenced | muy influido | He was heavily influenced by jazz.
+heavily dependent | muy dependiente | The town is heavily dependent on tourism.
+heavily armed | fuertemente armado | The guards were heavily armed.
+strictly forbidden | estrictamente prohibido | Smoking is strictly forbidden.
+strictly confidential | estrictamente confidencial | This is strictly confidential.
+= Nivel C2: intensos
+blissfully unaware | felizmente ajeno | He was blissfully unaware of the trouble.
+patently false | claramente falso | That claim is patently false.
+patently obvious | evidente a todas luces | It was patently obvious he was lying.
+woefully inadequate | penosamente insuficiente | The funding is woefully inadequate.
+hopelessly lost | totalmente perdido | We were hopelessly lost.
+blatantly obvious | descaradamente obvio | It's blatantly obvious who did it.
+stark naked | completamente desnudo | He ran out stark naked.
+fiercely competitive | ferozmente competitivo | The market is fiercely competitive.
+fiercely independent | muy independiente | My gran is fiercely independent.
+grossly unfair | tremendamente injusto | The decision was grossly unfair.
+acutely aware | muy consciente | She's acutely aware of the risks.
+notoriously difficult | famoso por difícil | It's a notoriously difficult exam.
+eminently sensible | de lo más sensato | That's an eminently sensible plan.
+hugely successful | muy exitoso | It was a hugely successful tour.
+visibly shaken | visiblemente afectado | She was visibly shaken by the news.
+wildly inaccurate | muy inexacto | The forecast was wildly inaccurate.
+= Por sentidos y estados
+wide awake | bien despierto | At 3 a.m. I was wide awake.
+fast asleep | profundamente dormido | The baby is fast asleep.
+dead certain | segurísimo | I'm dead certain it was him. | coloquial
+soaking wet | empapado | My shoes are soaking wet.
+freezing cold | helado | The water is freezing cold.
+pitch dark | oscuro como la noche | It was pitch dark outside.
+brand new | nuevecito | She has a brand new car.
+
+@c_verbo_nombre | Collocations: verbo + nombre | C1 | c1_cc2,c2_col,c2_cc3,w_wrg5 | Para elegir el verbo que de verdad acompaña al nombre
+= Bear, draw y raise
+bear a resemblance to | parecerse a | He bears a resemblance to his uncle.
+bear the cost of | asumir el costo de | Who will bear the cost of the repairs?
+bear in mind | tener en cuenta | Bear in mind that shops close early.
+draw a conclusion | sacar una conclusión | Don't draw conclusions too soon.
+draw a distinction | hacer una distinción | We must draw a distinction between the two.
+draw attention to | llamar la atención sobre | The report draws attention to the problem.
+draw inspiration from | inspirarse en | She draws inspiration from nature.
+raise doubts about | generar dudas sobre | The test raised doubts about its safety.
+raise awareness of | crear conciencia sobre | The campaign raises awareness of cancer.
+raise an objection | plantear una objeción | Nobody raised an objection.
+= Pose, reach y meet
+pose a threat to | suponer una amenaza para | It poses a threat to wildlife.
+pose a challenge | plantear un desafío | The climb poses a real challenge.
+pose a risk | suponer un riesgo | Loose wires pose a risk.
+reach a compromise | llegar a un acuerdo intermedio | Both sides reached a compromise.
+reach a verdict | llegar a un veredicto | The jury reached a verdict.
+reach a peak | llegar a un máximo | Sales reached a peak in May.
+meet a deadline | cumplir un plazo | We worked all night to meet the deadline.
+meet expectations | cumplir las expectativas | The hotel didn't meet our expectations.
+meet the requirements | cumplir los requisitos | You don't meet the requirements.
+= Take, give y gain
+take its toll on | pasar factura a | Stress took its toll on him.
+take into account | tener en cuenta | We must take the cost into account.
+take precedence over | tener prioridad sobre | Safety takes precedence over speed.
+take for granted | dar por sentado | Don't take me for granted.
+take issue with | discrepar con | I take issue with that statement.
+give rise to | dar lugar a | The law gave rise to protests.
+give vent to | desahogar | He gave vent to his anger.
+gain access to | obtener acceso a | They gained access to my account.
+gain momentum | cobrar impulso | The movement is gaining momentum.
+gain ground | ganar terreno | The idea is gaining ground.
+= Hacer algo formal
+exercise caution | actuar con cautela | Drivers should exercise caution.
+exert influence on | ejercer influencia en | Parents exert a great influence on children.
+conduct research | investigar | They conduct research into sleep.
+carry out a survey | hacer una encuesta | We carried out a survey.
+play a vital role in | tener un papel vital en | Bees play a vital role in farming.
+place emphasis on | poner énfasis en | The school places emphasis on music.
+lay the foundations for | sentar las bases de | This laid the foundations for peace.
+set a precedent | sentar un precedente | The case set a precedent.
+shed light on | arrojar luz sobre | The study sheds light on the disease.
+address an issue | abordar un problema | We need to address this issue.
+= Nivel C2: problemas
+harbour doubts | albergar dudas | I still harbour doubts about him.
+bear a grudge | guardar rencor | She doesn't bear a grudge.
+wreak havoc | causar estragos | The storm wreaked havoc on the coast.
+incur debts | contraer deudas | He incurred huge debts.
+inflict damage on | causar daño a | The war inflicted damage on the city.
+sow confusion | sembrar confusión | The message only sowed confusion.
+stifle debate | ahogar el debate | The rule stifles debate.
+jump to conclusions | sacar conclusiones apresuradas | Don't jump to conclusions.
+= Nivel C2: valor e interés
+broach a subject | sacar un tema delicado | I didn't know how to broach the subject.
+muster the courage | armarse de valor | She mustered the courage to speak.
+pique sb's curiosity | despertar la curiosidad | The title piqued my curiosity.
+stand the test of time | resistir el paso del tiempo | Her novels have stood the test of time.
+turn a blind eye to | hacerse de la vista gorda con | They turned a blind eye to the cheating.
+strike a balance | encontrar un equilibrio | We need to strike a balance.
+strike a chord with | tocar la fibra de | His words struck a chord with voters.
+pay lip service to | apoyar solo de palabra | They pay lip service to equality.
+hold sb to account | pedir cuentas a | The press holds leaders to account.
+defy description | ser indescriptible | The view defies description.
+
+@c_adj_nombre | Collocations: adjetivo + nombre y parejas fijas | C2 | c2_col,c2_cc3,w_wav6,w_wrv6 | Para sonar preciso con combinaciones que ya vienen hechas
+= Crítica y error
+scathing criticism | crítica feroz | The plan met with scathing criticism.
+a scathing attack | un ataque demoledor | She launched a scathing attack on him.
+a glaring error | un error garrafal | There's a glaring error on page one.
+a glaring omission | una omisión evidente | His name was a glaring omission.
+a fatal flaw | un defecto fatal | The theory has a fatal flaw.
+a blatant lie | una mentira descarada | That's a blatant lie.
+fierce opposition | fuerte oposición | The law faced fierce opposition.
+= Certeza y sospecha
+a foregone conclusion | un resultado cantado | The result was a foregone conclusion.
+a vested interest | un interés creado | He has a vested interest in the sale.
+a tacit agreement | un acuerdo tácito | They had a tacit agreement not to talk.
+compelling evidence | pruebas convincentes | There is compelling evidence against him.
+a sneaking suspicion | una ligera sospecha | I have a sneaking suspicion he knows.
+grave doubts | serias dudas | I have grave doubts about it.
+an open secret | un secreto a voces | Their romance is an open secret.
+a moot point | una cuestión discutible | Whether it helped is a moot point.
+= Grado y cantidad
+a resounding success | un éxito rotundo | The show was a resounding success.
+an unqualified success | un éxito total | The trip was an unqualified success.
+overwhelming majority | mayoría abrumadora | The overwhelming majority said yes.
+abject poverty | pobreza extrema | Millions live in abject poverty.
+a marked improvement | una mejora notable | There's been a marked improvement.
+sheer luck | pura suerte | We won by sheer luck.
+utter chaos | caos total | It was utter chaos.
+dire consequences | consecuencias nefastas | It could have dire consequences.
+= Personas y carácter
+an avid reader | un lector voraz | My father is an avid reader.
+a staunch supporter | un firme defensor | She's a staunch supporter of the club.
+an unsung hero | un héroe anónimo | Nurses are unsung heroes.
+a wry smile | una sonrisa irónica | He gave me a wry smile.
+a nagging doubt | una duda persistente | I had a nagging doubt about it.
+a passing resemblance | un leve parecido | He bears a passing resemblance to you.
+= Parejas inseparables con and
+part and parcel of | parte esencial de | Mistakes are part and parcel of learning. | el orden nunca cambia
+wear and tear | desgaste por el uso | The sofa shows signs of wear and tear.
+few and far between | escasos, contados | Good jobs are few and far between.
+safe and sound | sano y salvo | They got home safe and sound.
+pros and cons | pros y contras | We discussed the pros and cons.
+ups and downs | altibajos | Every marriage has its ups and downs.
+trial and error | ensayo y error | I learnt by trial and error.
+give and take | ceder y recibir | A friendship needs give and take.
+leaps and bounds | a pasos agigantados | Her English has improved by leaps and bounds. | se usa con by o in
+odds and ends | cachivaches | The drawer is full of odds and ends.
+by and large | en general | By and large, people were kind.
+first and foremost | ante todo | He is first and foremost a teacher.
+cut and dried | claro, sin discusión | The matter isn't so cut and dried.
+touch and go | incierto, pendiente de un hilo | It was touch and go for a while.
+hustle and bustle | ajetreo | I love the hustle and bustle of Lima.
+peace and quiet | paz y tranquilidad | I need some peace and quiet.
+= Parejas con or y otras
+sooner or later | tarde o temprano | Sooner or later, they'll find out.
+make or break | decisivo, todo o nada | It's a make-or-break year for us.
+more or less | más o menos | It's more or less finished.
+neither here nor there | que no viene al caso | The price is neither here nor there.
+give or take | más o menos, arriba o abajo | It takes an hour, give or take.
+back to back | seguidos, espalda con espalda | I had three meetings back to back.
+
+@c_sinonimos | Casi sinónimos que se confunden | C1 | c1_syn,c2_syn,w_wav6 | Para escoger la palabra exacta entre dos muy parecidas
+= Adjetivos de grado
+mere | simple, no más que | It was mere chance. | quita importancia
+sheer | puro | It was sheer luck. | subraya la cantidad o fuerza
+utter | total | That's utter nonsense. | casi siempre negativo
+slight | leve | There's a slight problem.
+= Cantidad
+scarce | escaso | Water is scarce here. | un recurso que falta
+rare | raro, poco común | It's a rare bird.
+sparse | poco denso | The area has sparse vegetation.
+scant | escaso, insuficiente | They paid scant attention to us.
+= Juzgar y calcular
+assess | evaluar | We need to assess the damage.
+value | valorar, tasar | The house was valued at £200,000.
+estimate | calcular aproximadamente | They estimate the cost at $500.
+appreciate | apreciar, agradecer | I really appreciate your help.
+= Decir que no
+refuse | negarse a | She refused to sign. | refuse + to + verbo
+deny | negar (un hecho) | He denied taking the money. | deny + -ing
+reject | rechazar | They rejected my application.
+decline | declinar con cortesía | She declined the invitation.
+= Parejas con -ic y -ical
+economic | de la economía | The country faces an economic crisis.
+economical | que ahorra | This car is very economical.
+historic | histórico, memorable | It was a historic victory.
+historical | relativo a la historia | She writes historical novels.
+classic | clásico, típico | It's a classic mistake.
+classical | clásico (música, antigüedad) | I love classical music.
+= Parejas de nivel C2
+disinterested | imparcial | We need a disinterested judge.
+uninterested | sin interés | He was uninterested in politics.
+continuous | sin pausa | There was a continuous hum.
+continual | repetido una y otra vez | I'm tired of these continual interruptions.
+sensuous | que agrada a los sentidos | The music was rich and sensuous.
+sensual | sensual, del placer físico | He had a sensual mouth.
+discreet | discreto | Be discreet about it.
+discrete | separado, distinto | There are four discrete stages.
+complement | complementar | The sauce complements the fish.
+compliment | elogiar | She complimented me on my work.
+principal | principal; director | The principal reason is cost.
+principle | principio | It's a matter of principle.
+ingenious | ingenioso | What an ingenious idea!
+ingenuous | ingenuo | His smile was ingenuous.
+eminent | eminente | She is an eminent scientist.
+imminent | inminente | A storm is imminent.
+alternate | alterno | We meet on alternate Fridays.
+alternative | alternativo | We took an alternative route.
+= Verbos que se confunden
+imply | dar a entender | Are you implying that I lied? | lo hace quien habla
+infer | deducir | I inferred from his tone that he was angry. | lo hace quien escucha
+affect | afectar | The noise affected my sleep.
+effect | efecto; lograr | It had no effect on me. | casi siempre es nombre
+ensure | asegurarse de | Ensure that the door is locked.
+insure | asegurar (con póliza) | We insured the house.
+assure | asegurar a alguien | I assure you it's safe.
+raise | subir algo | They raised the price. | lleva objeto
+rise | subir | Prices rose. | no lleva objeto
+lay | poner | She laid the book on the table. | lay, laid, laid
+lie | estar echado | He lay on the floor. | lie, lay, lain
+persuade | convencer de hacer | I persuaded him to go.
+convince | convencer de que es verdad | She convinced me that it was true.
+
+@c_grados | Sinónimos por grado e intensidad | C2 | w_wav6,c1_syn,c2_syn | Para pasar de suave a fuerte sin usar very
+= Enojo: de menos a más
+annoyed | fastidiado | I was annoyed by the delay.
+cross | molesto | Mum was cross with us. | británico
+angry | enojado | He was angry with me.
+furious | furioso | She was furious about it.
+livid | lívido de rabia | My boss was livid.
+= Miedo: de menos a más
+uneasy | intranquilo | I felt uneasy in the dark.
+nervous | nervioso | I'm nervous about the exam.
+scared | asustado | He's scared of dogs.
+terrified | aterrado | I was terrified of falling.
+petrified | paralizado de miedo | She stood petrified.
+= Alegría: de menos a más
+content | satisfecho | He's content with his life.
+pleased | contento | I'm pleased with the result.
+delighted | encantado | We're delighted to see you.
+thrilled | emocionadísimo | She was thrilled with the gift.
+ecstatic | eufórico | The fans were ecstatic.
+= Tristeza y cansancio
+down | bajoneado | I've been feeling down. | coloquial
+miserable | muy infeliz | The children were cold and miserable.
+heartbroken | con el corazón roto | He was heartbroken when she left.
+devastated | destrozado | They were devastated by the news.
+weary | cansado, hastiado | She gave a weary sigh.
+drained | sin energía | I felt completely drained.
+exhausted | agotado | We were exhausted after the climb.
+= Sorpresa: de menos a más
+surprised | sorprendido | I was surprised to see him.
+astonished | asombrado | We were astonished at the price.
+stunned | pasmado | She was stunned by his words.
+flabbergasted | boquiabierto | I was flabbergasted. | coloquial
+= Tamaño y calidad
+sizeable | considerable | They have a sizeable garden.
+huge | enorme | It was a huge mistake.
+colossal | colosal | It was a colossal waste of money.
+tiny | diminuto | They live in a tiny flat.
+minute | minúsculo | He noticed a minute crack. | se pronuncia «mainiút»
+decent | aceptable | The food was decent.
+outstanding | sobresaliente | Her work is outstanding.
+mediocre | mediocre | It was a mediocre film.
+appalling | pésimo, espantoso | The conditions were appalling.
+= Positivo frente a negativo
+frugal | ahorrador | She led a frugal life. | positivo o neutro
+stingy | tacaño | Don't be so stingy! | negativo
+slender | esbelto | She has slender hands. | positivo
+scrawny | flacucho | He was a scrawny boy. | negativo
+confident | seguro de sí mismo | She's a confident speaker. | positivo
+arrogant | arrogante | He's rude and arrogant. | negativo
+determined | decidido | She's determined to win. | positivo
+stubborn | terco | He's too stubborn to listen. | negativo
+curious | curioso | Children are naturally curious. | positivo o neutro
+nosy | chismoso, metiche | Our neighbours are nosy. | negativo
+childlike | con la inocencia de un niño | She has a childlike joy. | positivo
+childish | infantil, inmaduro | Stop being so childish. | negativo
+= Neutro frente a cargado
+ask | preguntar | She asked me my name.
+interrogate | interrogar | The police interrogated him.
+group | grupo | A group of men stood outside.
+gang | pandilla | A gang of youths attacked him.
+smell | olor | What's that smell?
+stench | hedor | The stench was unbearable.
+fragrance | fragancia | The roses had a sweet fragrance.
+
+@c_registro | Registro: formal, neutro y coloquial | C2 | w_wav6,w_wrg5,c2_cnx,c2_sub | Para cambiar de tono según a quién le escribes
+= Verbos formales
+commence (formal) / begin / kick off (coloquial) | empezar | The ceremony will commence at noon.
+terminate (formal) / end / wrap up (coloquial) | terminar | They terminated the contract.
+purchase (formal) / buy | comprar | Tickets may be purchased online.
+obtain (formal) / get | conseguir | You must obtain permission.
+require (formal) / need | necesitar | Do you require assistance?
+inform (formal) / tell | avisar | We regret to inform you that it is closed.
+enquire (formal) / ask | preguntar | I am writing to enquire about the course.
+assist (formal) / help / give a hand (coloquial) | ayudar | Our staff will be happy to assist you.
+reside (formal) / live | vivir | He resides in Lima.
+request (formal) / ask for | pedir | She requested a refund.
+permit (formal) / let | permitir | Smoking is not permitted.
+retain (formal) / keep / hang on to (coloquial) | conservar | Please retain your receipt.
+depart (formal) / leave / head off (coloquial) | salir, irse | The train departs at six.
+tolerate (formal) / put up with | tolerar | We will not tolerate abuse.
+investigate (formal) / look into | investigar | The police are investigating the case.
+postpone (formal) / put off | posponer | The meeting has been postponed.
+consume (formal) / eat / wolf down (coloquial) | comer | Food must not be consumed here.
+= Adjetivos y nombres
+sufficient (formal) / enough | suficiente | We have sufficient evidence.
+numerous (formal) / many / loads of (coloquial) | muchos | There were numerous complaints.
+intoxicated (formal) / drunk / plastered (coloquial) | borracho | The driver was intoxicated.
+deceased (formal) / dead | fallecido | The deceased man had no family.
+children / kids (coloquial) | niños | The kids are at school.
+money / cash / dough (coloquial) | dinero | I'm short of cash.
+opportunity / chance / shot (coloquial) | oportunidad | Give it another shot.
+residence (formal) / home / place (coloquial) | casa | Come over to my place.
+= Conectores
+therefore (formal) / so | por eso | It was late, so we left.
+however (formal) / but | pero, sin embargo | It is small; however, it is comfortable.
+furthermore (formal) / also / plus (coloquial) | además | It's cheap, plus it's close.
+regarding (formal) / about | sobre | I have a question regarding the bill.
+prior to (formal) / before | antes de | Arrive one hour prior to departure.
+subsequently (formal) / later | después | He was subsequently released.
+owing to (formal) / because of | debido a | It closed owing to a lack of funds.
+= Gramática que cambia el tono
+To whom did you speak? / Who did you speak to? | ¿con quién hablaste? | To whom should I address the letter?
+I do not / I don't | no | I do not agree with this view. | sin contracciones en lo formal
+It was decided that / We decided | se decidió | It was decided that the school should close.
+If you should need / If you need | si necesitas | Please call if you should need anything.
+= Cartas y correos
+I look forward to hearing from you (formal) / Hope to hear from you soon | espero tu respuesta | I look forward to hearing from you.
+I would be grateful if you could (formal) / Could you | te agradecería que | I would be grateful if you could reply soon.
+Please find attached (formal) / Here's | adjunto | Please find attached my CV.
+I apologise for (formal) / Sorry about | disculpa por | I apologise for the delay.
+Yours sincerely (formal) / Best wishes / Cheers (coloquial) | atentamente, saludos | Yours sincerely, Carla Rojas | si sabes el nombre de la persona
+Yours faithfully (formal) | atentamente | Yours faithfully, Luis Vega | tras Dear Sir or Madam
+
+@c_frases_1 | Frases hechas de uso diario | C1 | c1_fxc,c1_occ,c2_idm | Para sonar natural con expresiones que se oyen a diario
+= Tiempo
+in the long run | a la larga | It pays off in the long run.
+sooner or later | tarde o temprano | Sooner or later you'll need it.
+once in a blue moon | muy rara vez | We go out once in a blue moon.
+at short notice | con poca antelación | He found a room at short notice.
+in the nick of time | justo a tiempo | We arrived in the nick of time.
+on the spur of the moment | sin pensarlo, de improviso | I bought it on the spur of the moment.
+for the time being | por ahora | It will do for the time being.
+from scratch | desde cero | We started from scratch.
+= Opinión y grado
+by no means | de ningún modo | It's by no means certain.
+to say the least | por decir lo menos | It was odd, to say the least.
+take sth with a pinch of salt | tomarlo con pinzas | Take his stories with a pinch of salt.
+as far as I'm concerned | en lo que a mí respecta | As far as I'm concerned, it's over.
+to be on the safe side | por si acaso | Take cash, to be on the safe side.
+when all is said and done | al fin y al cabo | When all is said and done, he's family.
+it goes without saying | ni falta hace decirlo | It goes without saying that you're invited.
+= Dinero y trabajo
+make ends meet | llegar a fin de mes | They struggle to make ends meet.
+cost an arm and a leg | costar un ojo de la cara | The repair cost an arm and a leg.
+be in the red | estar en números rojos | The firm is in the red.
+cut corners | hacer las cosas a medias | They cut corners to save money.
+pull your weight | hacer tu parte | Everyone must pull their weight.
+go the extra mile | esforzarse más de lo pedido | She always goes the extra mile.
+= Sorpresa y problemas
+out of the blue | de repente | She called me out of the blue.
+be in hot water | estar en apuros | He's in hot water with his boss.
+add insult to injury | para colmo | To add insult to injury, it rained.
+the last straw | la gota que colmó el vaso | His lie was the last straw.
+a blessing in disguise | no hay mal que por bien no venga | Losing that job was a blessing in disguise.
+back to square one | de vuelta al inicio | It failed, so we're back to square one.
+be at a loose end | no tener nada que hacer | I'm at a loose end this weekend.
+= Hablar y entender
+get the wrong end of the stick | entender todo al revés | You've got the wrong end of the stick.
+beat about the bush | andarse con rodeos | Stop beating about the bush.
+hit the nail on the head | dar en el clavo | You've hit the nail on the head.
+let the cat out of the bag | irse de boca | Who let the cat out of the bag?
+be on the same wavelength | estar en la misma onda | We're on the same wavelength.
+ring a bell | sonar (un nombre) | His name rings a bell.
+= Personas y actitudes
+keep an open mind | mantener la mente abierta | Try to keep an open mind.
+have second thoughts | empezar a dudar | I'm having second thoughts.
+get cold feet | acobardarse | He got cold feet before the wedding.
+turn over a new leaf | empezar de nuevo, cambiar | I've decided to turn over a new leaf.
+bite off more than you can chew | abarcar demasiado | I think I've bitten off more than I can chew.
+keep your fingers crossed | cruzar los dedos | I'll keep my fingers crossed for you.
+let alone | y mucho menos | I can't boil an egg, let alone cook dinner.
+few and far between | muy contados | Good cafés are few and far between.
+
+@c_modismos | Frases hechas de nivel C2 | C2 | c2_idm,c2_ktc,c1_fxc | Para entender debates, prensa y humor en inglés
+= Discutir
+split hairs | buscarle tres pies al gato | We're just splitting hairs now.
+move the goalposts | cambiar las reglas a mitad | They keep moving the goalposts.
+beg the question | dar por probado; plantear la pregunta | It begs the question of who paid. | hoy suele usarse como «plantear»
+play devil's advocate | hacer de abogado del diablo | Let me play devil's advocate.
+have an axe to grind | tener un interés personal | He has no axe to grind.
+stick to your guns | mantenerse firme | She stuck to her guns.
+get down to brass tacks | ir a lo concreto | Let's get down to brass tacks.
+= Engañar y ocultar
+a red herring | una pista falsa | The letter was a red herring.
+pull the wool over sb's eyes | engañar a alguien | You can't pull the wool over my eyes.
+sweep sth under the carpet | esconder un problema | They swept the scandal under the carpet.
+lead sb up the garden path | engañar con falsas pistas | He led us up the garden path. | británico
+have sth up your sleeve | guardarse una carta | She has something up her sleeve.
+keep sb in the dark | no contarle algo a alguien | We were kept in the dark.
+= Peligro y consecuencias
+the thin end of the wedge | el inicio de algo peor | This fee is the thin end of the wedge.
+a double-edged sword | un arma de doble filo | Fame is a double-edged sword.
+open a can of worms | destapar un lío | That question opened a can of worms.
+play with fire | jugar con fuego | You're playing with fire.
+burn your bridges | cerrarse las puertas | Don't burn your bridges when you leave.
+the tip of the iceberg | la punta del iceberg | These cases are just the tip of the iceberg.
+a slippery slope | una pendiente peligrosa | It's a slippery slope.
+= Logros y fracasos
+in one fell swoop | de un solo golpe | He lost everything in one fell swoop.
+with flying colours | con excelente nota | She passed with flying colours.
+bite the dust | fracasar, caer | Another shop has bitten the dust.
+steal sb's thunder | robarle el protagonismo | I didn't mean to steal your thunder.
+rest on your laurels | dormirse en los laureles | You can't rest on your laurels.
+come up trumps | salir muy bien, cumplir | Our goalkeeper came up trumps. | británico
+be left high and dry | quedar abandonado | We were left high and dry.
+= Esfuerzo y actitud
+bite the bullet | hacer de tripas corazón | I bit the bullet and called him.
+grasp the nettle | encarar un problema difícil | It's time to grasp the nettle. | británico
+burn the candle at both ends | agotarse por hacer demasiado | You've been burning the candle at both ends.
+go against the grain | ir contra lo natural | It goes against the grain to lie.
+take the bull by the horns | tomar el toro por las astas | She took the bull by the horns.
+sit on the fence | no tomar partido | You can't sit on the fence for ever.
+be under no illusion | tenerlo muy claro | I'm under no illusion about the risks.
+= Valorar
+the be-all and end-all | lo único que importa | Money isn't the be-all and end-all.
+a storm in a teacup | mucho ruido por nada | It was a storm in a teacup. | británico
+not all it's cracked up to be | no es para tanto | Fame isn't all it's cracked up to be.
+par for the course | lo normal, lo esperable | Delays are par for the course.
+second to none | insuperable | Their service is second to none.
+the elephant in the room | lo que nadie menciona | Money was the elephant in the room.
+a far cry from | muy distinto de | It's a far cry from my old school.
+
+@c_prefijos | Prefijos avanzados | C1 | c1_wc1,c1_wc2,c2_wfm | Para formar palabras nuevas y adivinar las desconocidas
+= Negar
+un- | no, des- | unavoidable, unprecedented, undoubtedly
+in- | no | inaccurate, inevitable, insufficient
+im- (ante m, p) | no | immature, impatient, imprecise
+il- (ante l) | no | illogical, illegible, illiterate
+ir- (ante r) | no | irresponsible, irreplaceable, irrelevant
+dis- | des-, no | disenchanted, disapprove, dishonest
+non- | no | non-existent, non-fiction, non-smoker
+a- | sin | amoral, apolitical, atypical
+= Mal, contra y quitar
+mis- | mal | misunderstand, mislead, misjudge
+mal- | mal | malfunction, malnutrition, maltreat
+de- | quitar, revertir | deforestation, dehumanise, devalue
+anti- | contra | anti-war, antisocial, antibiotic
+counter- | contra | counteract, counterproductive, counterpart
+= Grado
+over- | demasiado | overestimate, overcrowded, overworked
+under- | demasiado poco; bajo | underestimate, underpaid, undergo
+out- | más que; afuera | outnumber, outweigh, outgoing
+super- | por encima, súper | superimpose, supernatural, superpower
+hyper- | en exceso | hyperactive, hypersensitive
+ultra- | extremadamente | ultra-modern, ultrasound
+sub- | debajo | subconscious, subtitle, substandard
+= Hacer que sea
+en- | hacer, dar | enrich, enable, endanger, enlarge
+em- (ante b, p) | hacer, dar | empower, embody, embitter
+be- | hacer, cubrir | befriend, belittle, besiege
+= Tiempo y orden
+pre- | antes | prehistoric, premature, precaution
+fore- | antes, delante | foresee, foreground, forecast
+post- | después | post-war, postgraduate, postpone
+re- | otra vez | reconsider, rebuild, reappear
+ex- | antiguo | ex-wife, ex-president
+= Lugar y relación
+inter- | entre | interact, interdependent, intervene
+intra- | dentro de | intravenous, intranet
+trans- | a través de | transform, transatlantic, transplant
+co- | juntos | cooperate, coexist, co-author
+up- | arriba | upbringing, uproot, upheaval
+down- | abajo | downfall, downplay, downsize
+with- | contra, atrás | withdraw, withhold, withstand
+= Números y uno mismo
+mono- | uno | monologue, monotonous, monopoly
+bi- | dos | bilingual, biannual, bilateral
+multi- | muchos | multicultural, multinational, multitask
+semi- | medio | semi-final, semicircle, semi-detached
+self- | auto-, de uno mismo | self-esteem, self-conscious, self-made
+auto- | por sí mismo | autobiography, autonomous, autopilot
+pseudo- | falso | pseudoscience, pseudonym
+
+@c_sufijos | Sufijos avanzados | C1 | c1_wc1,c1_wc2,c2_wfm | Para convertir verbos y adjetivos en la palabra que pide el hueco
+= Nombres de idea abstracta
+-ity | -idad | notoriety, piety, sincerity, scarcity
+-ness | cualidad | ruthlessness, awareness, weariness
+-ability / -ibility | -abilidad | sustainability, reliability, flexibility
+-th | nombre corto | breadth, depth, length, strength, warmth
+-ance / -ence | -ancia, -encia | endurance, reluctance, persistence
+-ancy / -ency | -ancia, -encia | vacancy, pregnancy, efficiency
+-acy | -acia | accuracy, literacy, privacy
+-tude | -tud | gratitude, solitude, magnitude
+-hood | etapa, estado | childhood, likelihood, neighbourhood
+-ship | relación, estado | hardship, leadership, membership
+-dom | estado, ámbito | freedom, boredom, wisdom
+-ism | -ismo | criticism, optimism, scepticism
+= Nombres de acción o resultado
+-tion / -sion | -ción, -sión | clarification, persuasion, intrusion
+-ification | -ificación | simplification, justification, classification
+-isation | -ización | modernisation, globalisation, privatisation
+-ment | -miento | bewilderment, commitment, enlightenment
+-al | acción | refusal, denial, upheaval, disposal
+-ure | resultado | failure, exposure, closure, departure
+-age | conjunto, acción | shortage, breakage, coverage
+-y | acción, estado | inquiry, discovery, jealousy
+= Personas
+-er / -or | quien hace | employer, investor, survivor
+-ee | quien recibe | employee, trainee, refugee
+-ist | -ista | activist, specialist, perfectionist
+-ant / -ent | quien hace | applicant, participant, recipient, opponent
+-ian | experto, origen | politician, musician, librarian
+= Adjetivos
+-able / -ible | que se puede | unavoidable, edible, irreplaceable
+-ful | lleno de | meaningful, resentful, tactful
+-less | sin | ruthless, pointless, priceless
+-ous | -oso | notorious, pious, disastrous, outrageous
+-ive | que tiende a | persuasive, excessive, decisive
+-ary / -ory | relativo a | compulsory, contradictory, customary
+-some | que produce o tiende a | troublesome, tiresome, quarrelsome
+-worthy | digno de | trustworthy, noteworthy, newsworthy
+-proof | a prueba de | waterproof, foolproof, soundproof
+-like | parecido a | childlike, lifelike, warlike
+-ish | algo, tirando a | childish, reddish, foolish
+= Verbos y adverbios
+-en | hacer, volverse | lengthen, strengthen, widen, worsen
+-ise | -izar | prioritise, criticise, emphasise | también -ize
+-ify | -ificar | clarify, simplify, intensify
+-ate | -ar | evaluate, accelerate, alienate
+-ly | -mente | undoubtedly, allegedly, seemingly
+-wise | en forma de; respecto a | clockwise, likewise, otherwise
+-ward(s) | hacia | backwards, homeward, afterwards
+
+@c_familias | Familias de palabras difíciles y compuestos | C1 | c1_wc2,c2_wfm,c1_wc1,w_wrg5 | Para no fallar en las palabras que cambian por dentro
+= Cambios internos: adjetivo a nombre
+broad, breadth, broaden | ancho, anchura, ensanchar | I admire the breadth of her knowledge.
+long, length, lengthen, lengthy | largo, longitud, alargar, extenso | It was a lengthy process.
+strong, strength, strengthen | fuerte, fuerza, fortalecer | Exercise strengthens the heart.
+deep, depth, deepen | profundo, profundidad, ahondar | The crisis has deepened.
+high, height, heighten | alto, altura, aumentar | It heightened the tension.
+wide, width, widen | ancho, ancho (medida), ensanchar | They're widening the road.
+proud, pride | orgulloso, orgullo | She takes pride in her work.
+poor, poverty | pobre, pobreza | He grew up in poverty.
+hot, heat | caliente, calor | I can't stand the heat.
+notorious, notoriety | de mala fama, mala fama | He gained notoriety as a thief.
+pious, piety | piadoso, piedad | She was known for her piety.
+anxious, anxiety | ansioso, ansiedad | Exams cause anxiety.
+humble, humility | humilde, humildad | He spoke with humility.
+= Cambios internos: verbo a nombre
+receive, recipient, receipt | recibir, destinatario, recibo | Keep the receipt.
+pursue, pursuit | perseguir, búsqueda | They left in pursuit of happiness.
+maintain, maintenance | mantener, mantenimiento | The lift is closed for maintenance.
+choose, choice | elegir, elección | I had no choice.
+lose, loss | perder, pérdida | The firm made a loss.
+prove, proof | probar, prueba | Have you got any proof?
+succeed, success, succession | lograr, éxito, sucesión | He won three times in succession.
+believe, belief | creer, creencia | Contrary to popular belief, bats can see.
+grieve, grief | estar de duelo, dolor | She was overcome with grief.
+perceive, perception | percibir, percepción | It changed our perception of risk.
+deceive, deceit, deception | engañar, engaño | He obtained it by deception.
+destroy, destruction, destructive | destruir, destrucción, destructivo | The storm left a trail of destruction.
+resolve, resolution | resolver, resolución | I made a New Year's resolution.
+acquire, acquisition | adquirir, adquisición | Language acquisition takes time.
+abstain, abstention, abstinence | abstenerse, abstención, abstinencia | There were two abstentions.
+pronounce, pronunciation | pronunciar, pronunciación | Your pronunciation is excellent. | sin la segunda o de pronounce
+explain, explanation, explanatory | explicar, explicación, explicativo | There is no explanation for it.
+repeat, repetition, repetitive | repetir, repetición, repetitivo | The work is repetitive.
+= Dos cambios a la vez
+replace, irreplaceable | reemplazar, irreemplazable | Good friends are irreplaceable.
+enchant, disenchanted | encantar, desencantado | Voters are disenchanted with politics.
+avoid, unavoidable | evitar, inevitable | The delay was unavoidable.
+precedent, unprecedented | precedente, sin precedentes | It was an unprecedented success.
+compare, incomparable | comparar, incomparable | The view is incomparable.
+rely, unreliable | confiar, poco fiable | The bus is unreliable.
+question, unquestionably | cuestionar, sin duda | She is unquestionably the best.
+= Compuestos útiles
+outcome | resultado | The outcome was a surprise.
+breakthrough | gran avance | It was a medical breakthrough.
+setback | contratiempo | We suffered a setback.
+drawback | desventaja | The main drawback is the price.
+widespread | generalizado | There was widespread damage.
+outbreak | brote, estallido | They fear an outbreak of flu.
+downfall | caída, ruina | Greed was his downfall.
+upbringing | crianza | She had a strict upbringing.
+shortcoming | defecto, carencia | He knows his own shortcomings.
+turnover | facturación; rotación | The staff turnover is high.
+insight | visión, comprensión | It offers a unique insight.
+outlook | perspectiva | The economic outlook is bleak.
+
+@c_conectores | Conectores formales por función | C1 | c1_lkc,c2_cnx,w_wln5,w_wct5 | Para unir ideas con precisión en textos formales
+= Aunque, a pesar de
+albeit | aunque | It's a useful, albeit expensive, tool. | sin verbo detrás
+although | aunque | Although it was late, we stayed.
+even though | aunque (más fuerte) | She went even though she was ill.
+notwithstanding | a pesar de | Notwithstanding the cost, they went ahead. | también va tras el nombre
+in spite of / despite | a pesar de | Despite the rain, we had fun. | + nombre o -ing
+for all | a pesar de, con todo | For all his faults, I like him.
+much as | por mucho que | Much as I'd like to, I can't go.
+whereas | mientras que | He is tall, whereas his brother is short.
+= Sin embargo
+however | sin embargo | It's old. However, it works well.
+nevertheless / nonetheless | no obstante | It was risky. Nevertheless, we tried.
+even so | aun así | It's dear; even so, people buy it.
+that said | dicho esto | The food is basic. That said, it's tasty.
+conversely | a la inversa | Conversely, lower prices attract buyers.
+on the contrary | al contrario | I'm not bored. On the contrary, I love it. | niega lo anterior
+by contrast | en cambio | By contrast, the north is dry.
+= Causa
+since / as | ya que | Since you're here, sit down.
+owing to / due to | debido a | It was cancelled owing to fog.
+on the grounds that | alegando que | He refused on the grounds that it was illegal.
+in that | en el sentido de que | It's odd in that it has no door.
+seeing that | visto que | Seeing that it's raining, let's stay in.
+inasmuch as | en tanto que | He was lucky inasmuch as he survived. | muy formal
+= Consecuencia
+hence | de ahí | He grew up in Cusco; hence his accent. | puede ir con nombre, sin verbo
+thus | así, por tanto | Thus, the plan was dropped.
+thereby + -ing | con lo cual | She resigned, thereby ending the row.
+consequently / as a result | en consecuencia | He overslept. As a result, he was late.
+accordingly | en consecuencia, según eso | It's a formal event, so dress accordingly.
+= Límite y condición
+insofar as | en la medida en que | I agree insofar as it affects me.
+to the extent that | en la medida en que | We help to the extent that we can.
+as far as | hasta donde | As far as I know, he's single.
+provided (that) | siempre que | You may go provided you return by ten.
+except that | salvo que | I'd go, except that I'm broke.
+= Finalidad
+so as to | para | He left early so as to avoid traffic.
+in order that | para que | We met in order that the problem might be solved.
+lest | para que no | She hid it lest he find it.
+with a view to + -ing | con miras a | They met with a view to merging.
+= Añadir y precisar
+moreover / furthermore | además | It is slow. Moreover, it is unsafe.
+not to mention | por no hablar de | It's far, not to mention expensive.
+namely | a saber | Two cities, namely Lima and Quito, took part.
+that is to say | es decir | He's a polyglot; that is to say, he speaks many languages.
+in particular | en particular | I like fruit, mangoes in particular.
+likewise | del mismo modo | Likewise, the second test failed.
+
+@c_sustitucion | Referencia, sustitución y elipsis | C2 | w_wrg7,w_wln5,c1_lkc,c1_occ,c2_opn | Para no repetir la misma palabra una y otra vez
+= Resumir con this + nombre
+this trend | esta tendencia | More people rent. This trend worries experts.
+this approach | este enfoque | This approach has worked elsewhere.
+this issue | este asunto | This issue needs urgent attention.
+this view | esta opinión | Not everyone shares this view.
+this process | este proceso | This process can take years.
+this claim | esta afirmación | There is little evidence for this claim.
+this phenomenon | este fenómeno | This phenomenon is not new.
+this shift | este cambio | This shift began in the 1990s.
+these findings | estos hallazgos | These findings confirm earlier work.
+such measures | tales medidas | Such measures are rarely popular.
+= Señalar lo ya dicho
+the former | el primero | Of tea and coffee, I prefer the former. | solo entre dos
+the latter | el segundo | Paris and Rome are lovely; the latter is warmer.
+respectively | respectivamente | Ana and Luis are 12 and 15 respectively.
+the above | lo anterior | If any of the above applies, tell us.
+the following | lo siguiente | Bring the following: a pen and your ID.
+as such | como tal | It's a holiday and, as such, shops close.
+such + noun | ese tipo de | Such arguments are rarely convincing.
+such a + noun | semejante, un... así | I've never heard such a story.
+the same | lo mismo | She ordered fish and I did the same.
+the said + noun | dicho, el citado | The said vehicle was found empty. | solo legal o irónico
+= Sustituir un nombre
+one / ones | uno, unos | I like the red one.
+that of | el de, la de | His style is like that of his teacher.
+those of | los de, las de | Our prices are lower than those of our rivals.
+those who | quienes | Those who arrive late must wait.
+none | ninguno | I wanted milk but there was none.
+each | cada uno | They cost $5 each.
+both / neither / either | ambos, ninguno, cualquiera | I tried two and neither worked.
+= Sustituir verbo o frase
+do so | hacerlo | She was asked to leave, and did so.
+do it / do that | hacerlo | If you want to cry, do it here.
+so + do + subject | también | I love it and so do my kids.
+neither / nor + do + subject | tampoco | He didn't go, nor did I.
+I think so | creo que sí | Is he coming? I think so.
+I hope not | espero que no | Will it rain? I hope not.
+I suspect not | sospecho que no | Did she know? I suspect not.
+if so | de ser así | Is it broken? If so, call me.
+if not | si no | It's rare, if not unique.
+or so I thought | o eso creía | It was easy, or so I thought.
+= Quitar lo que sobra
+..., but I can't | pero no puedo | I'd like to help, but I can't. | se omite el verbo
+..., though I should have | aunque debería | I didn't call, though I should have.
+... to | se queda solo el to | Come if you want to.
+subject + noun, no verb | se omite el segundo verbo | Ana chose fish and Luis, meat.
+if possible | si es posible | Reply today if possible.
+when necessary | cuando hace falta | Use it only when necessary.
+
+@c_comparacion | Comparación y grado | C1 | c1_cpc,c1_occ,c1_ktc | Para comparar con matices: poco, mucho o casi igual
+= Igual
+as ... as | tan... como | She's as tall as me.
+every bit as ... as | igual de... que | It's every bit as good as the original.
+just as ... as | igual de... que | He's just as stubborn as you.
+equally | igual de | The two plans are equally risky.
+the same ... as | el mismo... que | I have the same phone as you.
+on a par with | al nivel de | The meal was on a par with a top restaurant.
+twice as ... as | el doble de... que | It costs twice as much as mine.
+= Casi igual
+almost as ... as | casi tan... como | It's almost as big as a football pitch.
+nearly as ... as | casi tan... como | I'm nearly as old as your mother.
+not quite as ... as | no del todo tan... como | It's not quite as cold as yesterday.
+more or less the same as | más o menos igual que | It's more or less the same as before.
+= Mucho menos
+nothing like as ... as | ni de lejos tan... como | It's nothing like as hard as it looks.
+nowhere near as ... as | ni de lejos tan... como | He's nowhere near as good as his sister.
+not nearly as ... as | mucho menos... que | It isn't nearly as far as I thought.
+= Mucho más
+far + comparative | mucho más | This one is far better.
+a good deal + comparative | bastante más | It's a good deal cheaper.
+considerably + comparative | considerablemente más | The new road is considerably wider.
+infinitely + comparative | infinitamente más | I feel infinitely better.
+even + comparative | aún más | It was even worse than last time.
+= Un poco más
+slightly + comparative | un poco más | She's slightly older than me.
+marginally + comparative | apenas más | Sales were marginally higher.
+a touch + comparative | un pelín más | Make it a touch sweeter.
+if anything, + comparative | si acaso, más | If anything, it's harder now.
+no + comparative + than | no más... que | It's no better than before.
+any + comparative | algo más (en negación o pregunta) | I can't walk any faster.
+= Superlativos con fuerza
+by far the + superlative | con mucho el más | It's by far the best café.
+the best by a long way | el mejor con diferencia | She's the best by a long way.
+easily the + superlative | sin duda el más | It's easily the worst film of the year.
+second only to | solo superado por | It's second only to London in size.
+one of the + superlative | uno de los más | It's one of the oldest towns in Peru.
+the very best | lo mejor de lo mejor | We only use the very best ingredients.
+= Cuanto más, más
+the more ..., the more | cuanto más... más | The more I read, the more I learn.
+the less ..., the better | cuanto menos... mejor | The less you worry, the better you sleep.
+the sooner, the better | cuanto antes, mejor | Call him: the sooner, the better.
+comparative + and + comparative | cada vez más | It's getting darker and darker.
+all the more + adjective | aún más, con más razón | His age makes it all the more impressive.
+= Más una cosa que otra
+more a ... than a | más un... que un | He's more a friend than a boss.
+not so much ... as | no tanto... como | It's not so much a job as a hobby.
+less a ... than a | menos un... que un | It was less a talk than a lecture.
+rather than | en vez de | I'd walk rather than wait.
+I'd sooner ... than | prefiero... a | I'd sooner starve than eat that.
+= So, such, too y enough
+so + adjective + that | tan... que | It was so dark that I fell.
+such a + adjective + noun + that | un... tan... que | It was such a dull film that I slept.
+so + adjective + a + noun | un... tan | I've never met so kind a man. | formal
+too + adjective + a + noun + to | un... demasiado... para | It's too good a chance to miss.
+adjective + enough + to | lo bastante... para | She's old enough to vote.
+
+@c_cloze | Palabras que más caen en los huecos | C2 | c2_opn,c1_occ | Para llenar huecos de una sola palabra sin adivinar
+= Falta una partícula
+by no MEANS | de ningún modo | It is by no means easy. | en mayúsculas, la palabra del hueco
+let ALONE | y mucho menos | He can't walk, let alone run.
+as OFTEN as not | la mitad de las veces | As often as not, he's late.
+as WELL as | además de | She sings as well as dances.
+by and LARGE | en general | By and large, I agree.
+or ELSE | o si no | Hurry, or else we'll be late.
+for the time BEING | por ahora | That's enough for the time being.
+what WITH | entre una cosa y otra | What with work and the baby, I'm tired.
+= It y there
+take IT for granted that | dar por hecho que | I took it for granted that you'd come.
+make IT clear that | dejar claro que | She made it clear that she was leaving.
+find IT hard to | resultarle difícil | I find it hard to believe.
+owe IT to sb to | debérselo a alguien | You owe it to yourself to rest.
+THERE is no point in | no tiene sentido | There is no point in waiting.
+THERE is no denying that | no se puede negar que | There is no denying that he's good.
+= So, such y as
+SO as not to | para no | I whispered so as not to wake him.
+in SUCH a way that | de tal modo que | Write in such a way that all understand.
+AS far as I know | que yo sepa | As far as I know, it's free.
+AS for | en cuanto a | As for me, I'm staying.
+AS of | a partir de | As of Monday, the shop is closed.
+AS yet | hasta ahora | There is no news as yet.
+= Nor, but, than y that
+NOR | ni tampoco | I don't smoke, nor do I drink.
+nothing BUT | nada más que | He does nothing but complain.
+anything BUT | todo menos | The exam was anything but easy.
+all BUT | casi | The town was all but empty.
+other THAN | aparte de | I know nobody other than you.
+rather THAN | en lugar de | Cook rather than order food.
+in THAT | en el sentido de que | It differs in that it is free.
+now THAT | ahora que | Now that you're here, we can start.
+= Relativos
+the extent to WHICH | hasta qué punto | I saw the extent to which he had changed.
+the way in WHICH | la forma en que | I like the way in which she teaches.
+by WHICH time | y para entonces | I arrived at six, by which time it was over.
+in WHICH case | en cuyo caso | It may rain, in which case we'll stay in.
+all of WHOM | todos los cuales | She has three sons, all of whom are doctors.
+none of WHICH | ninguno de los cuales | I bought five pens, none of which works.
+WHOSE | cuyo | That's the man whose car was stolen.
+= Were, had, should y otros
+WERE it not for | si no fuera por | Were it not for you, I'd leave.
+HAD it not been for | de no haber sido por | Had it not been for him, I'd have drowned.
+SHOULD you need | si necesitas | Should you need me, call.
+LITTLE did I know | poco sabía yo | Little did I know who he was.
+WHATEVER | sea lo que sea que | Whatever you do, don't look down.
+HOWEVER + adjective | por muy... que | However hard it is, don't stop.
+MANY a + singular | más de un | Many a man has tried.
+= Palabras pequeñas en frases fijas
+TO this day | hasta el día de hoy | To this day, nobody knows why.
+ONCE and for all | de una vez por todas | Let's settle it once and for all.
+IF only because | aunque solo sea porque | Go, if only because it's free.
+MORE often than not | la mayoría de las veces | More often than not, she wins.
+in its OWN right | por derecho propio | She's a star in her own right.
+at ONE's own risk | por cuenta y riesgo propio | You swim at your own risk. | cambia: my, your, his...
+
+@c_transformaciones | Transformaciones clásicas de examen | C1 | c1_ktc,c2_ktc | Para decir lo mismo con otra estructura
+= Verbo a expresión con nombre
+intend to: have every intention of + -ing | pensar hacer | He has every intention of winning.
+not intend to: have no intention of + -ing | no pensar hacer | I have no intention of paying.
+be able to: be capable of + -ing | ser capaz de | She is capable of doing better.
+can't: be in no position to | no estar en posición de | I'm in no position to judge.
+doubt: have doubts about | tener dudas de | I have doubts about his story.
+regret: wish + past perfect | lamentar | She wished she had never gone.
+change your mind: have second thoughts | cambiar de idea, dudar | He had second thoughts about it.
+affect: have an effect on | afectar | It had a huge effect on me.
+complain: make a complaint about | quejarse | We made a complaint about the noise.
+try: make an effort to | esforzarse | Please make an effort to be on time.
+know well: be under no illusion about | tenerlo claro | I'm under no illusion about the cost.
+= Darse cuenta y recordar
+realise: it dawned on sb that | darse cuenta | It dawned on me that I was lost.
+think of: it occurred to sb that | ocurrírsele | It occurred to me that he was lying.
+not realise: be unaware of | no saber | I was unaware of the problem.
+remind: put sb in mind of | recordarle a | He puts me in mind of my father.
+forget: slip sb's mind | olvidársele | It completely slipped my mind.
+= Con it
+there's no difference: it makes no difference | dar igual | It makes no difference to me.
+useless: it's no use + -ing | no sirve de nada | It's no use crying.
+you decide: it's up to you | tú decides | It's up to you to choose.
+probably: it is likely that | es probable que | It is likely that he'll win.
+take time: it took sb + time + to | tardar | It took me an hour to get here.
+seem: it looks as if | parece que | It looks as if he's asleep.
+= Cambiar de tiempo o persona
+last time: haven't ... for / since | hace que no | I haven't seen him for years.
+first time: have never ... before | es la primera vez | I've never eaten this before.
+start: have been + -ing + for | empezar hace | She has been teaching for ten years.
+passive: be said to have | se dice que | He is said to have cheated.
+have sth done | hacer que te hagan | I had my hair cut.
+would prefer: would rather + subject + past | preferir que | I'd rather you stayed.
+= Comparar y condicionar
+not as ... as: comparative + than | no tan... como | She is taller than her brother.
+nobody is better: second to none | el mejor | Her cooking is second to none.
+if not: unless | si no | I'll go unless it rains.
+because of: if it hadn't been for | por culpa de, gracias a | If it hadn't been for you, I'd have failed.
+only if: on condition that | solo si | You can go on condition that you call me.
+= Verbos de decir
+sorry: apologise for + -ing | disculparse por | He apologised for being late.
+you did it: accuse sb of + -ing | acusar | She accused me of lying.
+well done: congratulate sb on + -ing | felicitar | They congratulated her on winning.
+don't: warn sb not to | advertir | He warned us not to swim there.
+I didn't: deny + -ing | negar | She denied breaking the vase.
+let's: suggest + -ing | sugerir | He suggested going by bus.
+= Expresiones que se repiten mucho
+can't tolerate: put up with | tolerar | I can't put up with the noise.
+be the same: have a lot in common | parecerse | We have a lot in common.
+stop: put an end to | acabar con | The law put an end to the practice.
+be responsible: be to blame for | tener la culpa de | Nobody is to blame for the accident.
+however much: no matter how | por mucho que | No matter how hard I try, I fail.
+immediately after: no sooner ... than | apenas | No sooner had I left than it rained.
+there's no possibility: there's no chance of | no hay posibilidad | There's no chance of him coming.
+run out: have no ... left | quedarse sin | We have no milk left.
+
+@c_nominalizacion | De verbo o adjetivo a nombre, y al revés | C1 | w_wrg5,w_wnm6,c1_wc2,c2_wfm | Para sonar académico o, al revés, aligerar un texto pesado
+= Cambios y tendencias
+rise, a rise in | subir, una subida de | Prices rose sharply. / There was a sharp rise in prices.
+increase, an increase in | aumentar, un aumento de | There was a slight increase in sales.
+decline, a decline in | bajar, un descenso de | We saw a steady decline in births.
+grow, growth in | crecer, crecimiento de | There was rapid growth in tourism.
+improve, an improvement in | mejorar, una mejora de | I notice an improvement in her health.
+reduce, a reduction in | reducir, una reducción de | They want a reduction in costs.
+expand, the expansion of | ampliar, la expansión de | The expansion of the port took years.
+= Pensar e investigar
+analyse, an analysis of | analizar, un análisis de | The report gives an analysis of the data.
+investigate, an investigation into | investigar, una investigación de | They opened an investigation into the fire.
+assess, an assessment of | evaluar, una evaluación de | We need an assessment of the risks.
+conclude, the conclusion that | concluir, la conclusión de que | We came to the conclusion that it was safe.
+assume, the assumption that | suponer, la suposición de que | It rests on the assumption that people are rational.
+discover, the discovery of | descubrir, el descubrimiento de | The discovery of gold changed the town.
+compare, a comparison between | comparar, una comparación entre | He makes a comparison between the two cities.
+argue, the argument that | sostener, el argumento de que | I reject the argument that it costs too much.
+= Actuar y decidir
+decide, the decision to | decidir, la decisión de | The decision to close was unpopular.
+refuse, the refusal to | negarse, la negativa a | His refusal to help surprised us.
+fail, the failure to | no lograr, el hecho de no | The failure to act cost lives.
+attempt, an attempt to | intentar, un intento de | It was an attempt to save money.
+propose, a proposal to | proponer, una propuesta de | They rejected a proposal to build a dam.
+implement, the implementation of | aplicar, la aplicación de | The implementation of the plan was slow.
+develop, the development of | desarrollar, el desarrollo de | The development of the vaccine was fast.
+remove, the removal of | retirar, la retirada de | The removal of the statue caused anger.
+arrive, the arrival of | llegar, la llegada de | The arrival of the train was delayed.
+= Adjetivo a nombre
+able, the ability to | capaz, la capacidad de | She has the ability to listen.
+aware, awareness of | consciente, conciencia de | There is little awareness of the risk.
+important, the importance of | importante, la importancia de | He stressed the importance of sleep.
+willing, a willingness to | dispuesto, disposición a | They showed a willingness to talk.
+reluctant, a reluctance to | reacio, renuencia a | I sensed a reluctance to speak.
+likely, the likelihood of | probable, la probabilidad de | It reduces the likelihood of error.
+scarce, a scarcity of | escaso, escasez de | There is a scarcity of water.
+= Al revés: nombre a verbo
+make a decision: decide | decidir | We decided to leave. | más directo
+carry out an investigation: investigate | investigar | They investigated the theft.
+give consideration to: consider | considerar | We considered every option.
+make an improvement to: improve | mejorar | She improved the recipe.
+provide assistance to: help | ayudar | They helped the victims.
+reach an agreement: agree | acordar | Both sides agreed.
+conduct a review of: review | revisar | We reviewed the rules.
+come to the realisation that: realise | darse cuenta | He realised that he was wrong.
+have a tendency to: tend to | tender a | People tend to forget.
+is in need of: needs | necesitar | The house needs paint.
+is indicative of: shows | mostrar | This shows a lack of care.
+there was an argument between: argued | discutir | The two men argued.
+
+@c_preciso | Cambia palabras vagas y frases largas | C1 | w_wrg5,w_wrg6,w_wnm6 | Para escribir corto, preciso y sin tópicos
+= Palabras vagas
+thing: factor, aspect, feature | cosa | Cost is a key factor.
+good: beneficial, valuable, effective | bueno | Exercise is beneficial to health.
+bad: harmful, damaging, poor | malo | Smoke is harmful to children.
+big: considerable, substantial, major | grande | It made a substantial difference.
+a lot of: a great deal of, numerous | mucho | It takes a great deal of effort.
+get: obtain, become, receive | conseguir, volverse | The situation became tense.
+show: demonstrate, reveal, illustrate | mostrar | The figures reveal a problem.
+say: argue, claim, suggest | decir | Critics argue that it is unfair.
+make worse: aggravate, exacerbate | empeorar | The heat exacerbated the problem.
+make better: enhance, improve | mejorar | Music enhances the scene.
+help: facilitate, support, enable | ayudar | The app enables users to learn.
+nice: pleasant, charming, kind | lindo, agradable | We had a charming guide.
+interesting: intriguing, thought-provoking | interesante | It's a thought-provoking novel.
+nowadays: today, in recent years | hoy en día | In recent years, rents have soared.
+= En vez de very
+very tired: exhausted | agotado | I came home exhausted.
+very hungry: starving | muerto de hambre | The dogs were starving.
+very important: crucial | crucial | This step is crucial.
+very old: ancient | antiquísimo | They found ancient coins.
+very small: tiny | diminuto | We had a tiny kitchen.
+very clear: unmistakable | inconfundible | The smell was unmistakable.
+very poor: destitute | en la miseria | The war left them destitute.
+very bright: dazzling | deslumbrante | The snow was dazzling.
+= Frases que se acortan
+due to the fact that: because | porque | He left because he was ill.
+in order to: to | para | We stopped to rest.
+at this point in time: now | ahora | We need help now.
+in the event that: if | si | Call me if it rains.
+has the ability to: can | puede | She can fly a plane.
+a large number of: many | muchos | Many shops closed.
+in spite of the fact that: although | aunque | Although it was cold, we swam.
+with the exception of: except | excepto | Everyone came except Luis.
+it is important to note that: (omit) | mejor quitarlo | The sample was small. | di el dato directamente
+= Tópicos que conviene evitar
+at the end of the day | al fin y al cabo | In the end, people want to be heard. | usa in the end o ultimately
+think outside the box | pensar fuera de la caja | We need fresh ideas. | así queda mejor
+only time will tell | el tiempo lo dirá | The results are due in May. | así queda mejor
+since the dawn of time | desde el inicio de los tiempos | For centuries, people have told stories. | así queda mejor
+in today's fast-paced world | en el mundo acelerado de hoy | We work longer hours than our parents did. | así queda mejor
+a level playing field | igualdad de condiciones | Every firm should follow the same rules. | así queda mejor
+last but not least | por último, pero no menos importante | Finally, thank you to my family. | así queda mejor
+it is what it is | es lo que hay | We cannot change the result. | así queda mejor
+
+@c_puntuacion | Puntuación avanzada completa | C1 | w_wpu5,w_wpc6 | Para puntuar con reglas claras y también con intención
+= Coma: cuándo sí
+Comma after an opening clause | tras la parte inicial | Although costly, the scheme worked.
+Comma after an opening linker | tras un conector inicial | However, nobody listened.
+Comma before and, but, so + clause | entre dos oraciones completas | I called her, but she didn't answer.
+Commas around extra information | dos comas para un dato extra | My brother, who lives in Ica, is a cook.
+Commas in lists | en enumeraciones | We bought bread, cheese and olives. | en británico, sin coma antes de and
+Commas between equal adjectives | entre adjetivos del mismo peso | It was a long, tiring day.
+Comma before a question tag | antes de la coletilla | It's late, isn't it?
+Comma with names you address | al llamar a alguien | Thank you, Ana.
+= Coma: cuándo no
+No comma with essential information | sin coma si define cuál | The man who called is my uncle.
+No comma before that | nunca antes de that | She said that she was tired.
+No comma between subject and verb | nunca entre sujeto y verbo | The people who live here are kind.
+No comma when if comes second | sin coma si if va después | I'll help you if you ask me.
+No comma splice | no unas dos oraciones con coma | It was late; we left. | mal: It was late, we left.
+= Punto y coma ;
+; between two related sentences | entre dos oraciones ligadas | Some agreed; others walked out.
+; before however, therefore | antes de un conector | It rained; however, we played on. | y coma después
+; in long lists | en listas que ya llevan comas | We visited Cusco, the old capital; Puno, on the lake; and Ica.
+= Dos puntos :
+: before an explanation | antes de explicar | The answer was simple: money. | antes va una frase completa
+: before a list | antes de una lista | You need three things: salt, oil and lime.
+: before a quotation | antes de una cita formal | The sign was clear: 'No entry.'
+: to create suspense | crea expectativa | One thing was certain: she knew.
+= Raya y guion
+— for a sudden ending | golpe final | He opened the box — empty.
+— — around a comment | inciso con fuerza | The food — if you can call it that — was cold.
+- in compound adjectives | adjetivo compuesto antes del nombre | It's a well-known song. | después: The song is well known
+- in numbers and ages | números y edades | She has a ten-year-old son.
+- not after -ly adverbs | sin guion tras -ly | It is a highly paid job.
+= Paréntesis y puntos suspensivos
+( ) for an aside | comentario en voz baja | My uncle (never a punctual man) arrived last.
+( ) for dates and abbreviations | fechas y siglas | The World Health Organization (WHO) agreed.
+... for an unfinished thought | idea que queda en el aire | I thought you were... never mind.
+[ ] for your own words in a quotation | lo que tú agregas en una cita | 'She [Ana] refused to sign.'
+= Apóstrofo
+'s for one owner | de un dueño | This is my sister's room.
+s' for several owners | de varios dueños | This is my sisters' room.
+'s after irregular plurals | tras plurales irregulares | The children's toys are outside.
+its / it's | su / es, ha | It's lost its tail. | its nunca lleva apóstrofo de posesión
+No apostrophe in plurals or decades | no en plurales ni décadas | We lived there in the 1990s.
+= Comillas
+' ' for direct speech | para lo que alguien dice | 'I'm tired,' she said. | la coma va dentro
+Capital letter in a full quotation | mayúscula si la cita es completa | He said, 'We must go.'
+' ' for doubtful words | distancia o ironía | His 'help' cost me a fortune.
+Italics for titles | cursiva para títulos | I've just read Emma. | libros, películas, periódicos
+= Punto y ritmo
+. for weight | frases cortas, tensión | She left. She did not look back.
+One-word sentence | golpe de una palabra | He had one rule. Silence.
+? only in direct questions | solo en preguntas directas | I asked where he was. | pregunta indirecta: punto
+! rarely in formal writing | casi nunca en lo formal | What a day!
+
+@c_concesion | Conceder, girar y refutar | C1 | w_wct5,w_wcl5,w_wad6 | Para aceptar un punto ajeno y luego defender el tuyo
+= Conceder
+Admittedly, ... | es cierto que | Admittedly, the plan is costly.
+It is true that ... | es verdad que | It is true that cars are convenient.
+Granted, ... | concedido, cierto | Granted, it isn't perfect.
+To be fair, ... | para ser justos | To be fair, they did apologise.
+There is no denying that ... | no se puede negar que | There is no denying that it is popular.
+It must be acknowledged that ... | hay que reconocer que | It must be acknowledged that mistakes were made.
+There is some truth in ... | hay algo de verdad en | There is some truth in this criticism.
+Critics are right to point out that ... | los críticos aciertan al señalar que | Critics are right to point out that it is slow.
+= Girar
+Even so, ... | aun así | Even so, it will pay for itself.
+Nevertheless, ... | no obstante | Nevertheless, the benefits are clear.
+Be that as it may, ... | sea como sea | Be that as it may, we must act.
+That said, ... | dicho esto | That said, there are limits.
+Yet ... | y sin embargo | Yet few people know about it.
+Having said that, ... | dicho lo cual | Having said that, I do see the risks.
+What this ignores, however, is ... | lo que esto ignora es | What this ignores, however, is the cost.
+= En una sola frase
+While it is true that ..., | si bien es cierto que | While it is true that it costs more, it lasts longer.
+Although ..., | aunque | Although it is popular, it is not healthy.
+Much as I respect ..., | por mucho que respete | Much as I respect him, I disagree.
+However + adjective + subject + be, | por muy... que sea | However tempting it is, we must refuse.
+Whatever the + noun, | sea cual sea | Whatever the reason, it was wrong.
+For all its + noun, | a pesar de | For all its faults, the system works.
+= Presentar la idea contraria
+Some would argue that ... | algunos dirían que | Some would argue that exams are fair.
+It is often claimed that ... | se suele afirmar que | It is often claimed that money brings happiness.
+Opponents maintain that ... | los opositores sostienen que | Opponents maintain that it harms trade.
+One common objection is that ... | una objeción común es que | One common objection is that it takes too long.
+= Refutar
+This argument overlooks ... | este argumento pasa por alto | This argument overlooks the poorest families.
+This does not hold up | esto no se sostiene | The theory does not hold up under scrutiny.
+This is not borne out by ... | no lo confirman | This is not borne out by the evidence.
+This rests on a false assumption | parte de un supuesto falso | The claim rests on a false assumption.
+This misses the point | esto no va al fondo del asunto | To talk only of cost misses the point.
+The opposite is true | ocurre lo contrario | People think it is safe; the opposite is true.
+This is a misconception | es una idea equivocada | That bats are blind is a common misconception.
+There is little evidence that ... | hay pocas pruebas de que | There is little evidence that it works.
+Far from + -ing, ... | lejos de | Far from solving the problem, it made it worse.
+= Pesar y decidir
+On balance, ... | sopesándolo todo | On balance, I support the idea.
+outweigh | pesar más que | The benefits outweigh the risks.
+The advantages far exceed ... | las ventajas superan con mucho | The advantages far exceed the costs.
+a case can be made for | hay argumentos a favor de | A case can be made for shorter days.
+
+@c_citar | Verbos y fórmulas para citar | C1 | w_wre5,w_wad6,w_wrg5 | Para atribuir ideas y mostrar si las apoyas o no
+= Neutros
+state that | afirmar que | The report states that sales fell.
+note that | señalar que | She notes that the sample was small.
+observe that | observar que | He observes that few people vote.
+point out that | señalar que | They point out that the law is old. | suele implicar que es cierto
+explain that | explicar que | The author explains that bees are essential.
+describe sth as | describir algo como | He describes the city as chaotic.
+report that | informar que | Researchers report that sleep helps memory.
+mention that | mencionar que | She mentions that prices vary.
+add that | añadir que | He adds that change takes time.
+= Opinión o tesis
+argue that | sostener que | Smith argues that schools should change.
+contend that | sostener que | She contends that the tax is unfair.
+maintain that | mantener que | He maintains that he is innocent.
+suggest that | sugerir que | The data suggest that it works.
+propose that | proponer que | They propose that fees be cut.
+believe that | creer que | Many experts believe that it is too late.
+stress that | subrayar que | She stresses that practice is vital.
+warn that | advertir que | Scientists warn that the ice is melting.
+predict that | predecir que | They predict that demand will grow.
+assert that | aseverar que | He asserts that art has no rules.
+= Con distancia o duda
+claim that | afirmar (sin pruebas) que | The firm claims that it is safe.
+allege that | alegar que | They allege that he stole it.
+assume that | dar por supuesto que | The author assumes that all families have a car.
+imply that | insinuar que | The article implies that he knew.
+purport to | pretender | The book purports to tell the truth.
+would have us believe that | quieren hacernos creer que | They would have us believe that it is free.
+= Con apoyo
+show that | mostrar que | The study shows that reading helps.
+demonstrate that | demostrar que | This demonstrates that change is possible.
+confirm that | confirmar que | Tests confirm that the water is clean.
+prove that | probar que | This does not prove that he lied.
+establish that | establecer que | They established that the fire was accidental.
+reveal that | revelar que | The survey revealed that most people agree.
+= Aceptar o rechazar
+acknowledge that | reconocer que | He acknowledges that there are limits.
+concede that | conceder que | She concedes that it is costly.
+admit that | admitir que | They admit that it failed.
+dispute | cuestionar | Some dispute this figure.
+challenge | desafiar, cuestionar | Her work challenges old ideas.
+dismiss sth as | descartar algo por ser | He dismissed it as nonsense.
+refute | refutar | They refuted the theory with new data.
+question whether | poner en duda si | I question whether it is fair.
+= Dar la fuente
+According to ... | según | According to the survey, half agree. | sin says después
+As ... puts it, | como dice | As one teacher puts it, 'Mistakes teach.'
+In ...'s view, | en opinión de | In Orwell's view, prose should be clear.
+In the words of ... | en palabras de | In the words of my gran, 'Eat first.'
+Citing ... | citando | Citing safety concerns, they closed it.
+as cited in | citado en | Ruiz (2010), as cited in Vega (2018), disagrees.
+It is widely accepted that | se acepta en general que | It is widely accepted that smoking kills.
+
+@c_datos | Lenguaje de datos y tendencias | C1 | w_wda5 | Para describir gráficos, cifras y cambios con precisión
+= Subir
+rise / rose / risen | subir | Sales rose by 10%.
+increase | aumentar | The number increased to 500.
+grow / grew / grown | crecer | The population grew steadily.
+climb | subir, escalar | Rents climbed to a new high.
+soar | dispararse | Prices soared in summer.
+surge | subir de golpe | Demand surged in December.
+double / triple | duplicarse, triplicarse | Exports doubled in a decade.
+= Bajar
+fall / fell / fallen | caer | Profits fell by a third.
+drop | caer | The temperature dropped to zero.
+decrease | disminuir | Crime decreased slightly.
+decline | descender | Birth rates have declined.
+plunge / plummet | desplomarse | Shares plummeted overnight.
+dip | bajar un poco y por poco tiempo | Sales dipped in March.
+halve | reducirse a la mitad | The price has halved.
+= Estable, máximo y mínimo
+remain stable | mantenerse estable | Prices remained stable.
+level off | estabilizarse | Growth levelled off in 2020.
+fluctuate | fluctuar | The rate fluctuated between 3% and 5%.
+peak at | llegar a un máximo de | Visits peaked at 90,000.
+hit a low of | tocar un mínimo de | It hit a low of 12%.
+bottom out | tocar fondo | The market bottomed out in May.
+recover | recuperarse | Sales recovered a year later.
+= Ritmo y tamaño
+sharply | bruscamente | Costs rose sharply.
+dramatically | de forma drástica | Numbers fell dramatically.
+significantly | de modo importante | It has improved significantly.
+steadily | de forma constante | It grew steadily for years.
+gradually | poco a poco | The gap gradually closed.
+slightly | un poco | Sales fell slightly.
+marginally | apenas | It was marginally higher.
+a sharp rise in | una subida brusca de | There was a sharp rise in prices.
+a steady decline in | un descenso constante de | We see a steady decline in births.
+= Preposiciones de cifras
+by + amount | en (la diferencia) | It rose by 10%, from 40% to 50%.
+to + amount | hasta (punto final) | It rose to 50%.
+from ... to | de... a | It fell from 80 to 60.
+at + amount | en (un punto) | It stood at 30% in 2015.
+between ... and | entre... y | It varied between 5 and 9.
+over + period | a lo largo de | It grew over the decade.
+a rise of + amount | una subida de (cifra) | There was a rise of 10%.
+= Proporciones
+account for | representar | Oil accounts for a third of exports.
+make up | constituir | Women make up half the staff.
+the vast majority of | la gran mayoría de | The vast majority of users are young.
+a small minority of | una pequeña minoría de | Only a small minority of pupils walk.
+roughly a quarter of | más o menos un cuarto de | Roughly a quarter of homes have one.
+just over / just under | algo más de, algo menos de | Just under half said yes.
+one in five | uno de cada cinco | One in five adults smokes.
+twice as many as | el doble que | There were twice as many boys as girls.
+= Comparar y cerrar
+the figure for | la cifra de | The figure for Peru was lower.
+compared with | en comparación con | It is high compared with last year.
+outnumber | superar en número | Buses outnumber trains.
+overtake | superar, pasar | China overtook Japan in 2010.
+followed by | seguido de | Rice came first, followed by corn.
+as can be seen from | como se ve en | As can be seen from the chart, sales fell.
+overall | en conjunto | Overall, the trend is upward.
+be projected to | se proyecta que | It is projected to reach 9 million.
+
+@c_diplomatico | Tono diplomático: suavizar sin mentir | C1 | w_wto5,c1_mdc,c2_mod | Para decir algo difícil sin sonar brusco
+= Abrir con cuidado
+I'm afraid ... | me temo que | I'm afraid we can't accept this.
+Unfortunately, ... | lamentablemente | Unfortunately, the date has passed.
+With respect, ... | con todo respeto | With respect, I see it differently.
+I may be wrong, but ... | quizá me equivoque, pero | I may be wrong, but this looks incomplete.
+I hope you don't mind my saying, but ... | espero que no te moleste, pero | I hope you don't mind my saying, but it's too long.
+To be honest, ... | siendo sincero | To be honest, I expected more.
+= Negar un positivo
+not entirely convincing | no del todo convincente | The ending is not entirely convincing. | en vez de bad
+not ideal | no es lo ideal | The timing is not ideal.
+not quite right | no está del todo bien | The colour is not quite right.
+not particularly helpful | no muy útil | The reply was not particularly helpful.
+I'm not sure that ... | no estoy seguro de que | I'm not sure that this will work.
+I don't think ... | no creo que | I don't think it's ready. | mejor que I think it isn't
+= Hacerlo más pequeño
+a little | un poco | The tone is a little harsh.
+slightly | ligeramente | It's slightly too expensive.
+a bit of a | un poco (un problema) | We have a bit of a problem.
+somewhat | algo | The report is somewhat unclear.
+perhaps | quizá | Perhaps we could start again.
+rather | más bien, bastante | It's rather late to change.
+= Preguntar en vez de mandar
+Might it be worth + -ing? | ¿valdría la pena...? | Might it be worth checking?
+Could we perhaps ...? | ¿podríamos quizá...? | Could we perhaps meet on Friday?
+Would you mind + -ing? | ¿te importaría...? | Would you mind sending it again?
+Would it be possible to ...? | ¿sería posible...? | Would it be possible to get a refund?
+I was wondering if ... | me preguntaba si | I was wondering if you could help.
+Have you considered + -ing? | ¿has pensado en...? | Have you considered using a shorter title?
+You might want to ... | quizá te convenga | You might want to check the date.
+= Quitar el you acusador
+There seems to be a mistake | parece que hay un error | There seems to be a mistake in the bill. | no: You made a mistake
+The figures seem to be missing | parece que faltan las cifras | The figures seem to be missing from page two. | no: You forgot the figures
+It appears that ... | al parecer | It appears that the order was not sent.
+There may have been a misunderstanding | quizá hubo un malentendido | There may have been a misunderstanding.
+We don't seem to have received ... | parece que no hemos recibido | We don't seem to have received your payment.
+= Reconocer antes de criticar
+I appreciate your effort. That said, ... | valoro tu esfuerzo; dicho esto | I appreciate your effort. That said, we need changes.
+I see your point, but ... | entiendo tu punto, pero | I see your point, but it's too risky.
+I take your point. However, ... | acepto tu punto; sin embargo | I take your point. However, we have no time.
+There is a lot to like here, although ... | hay mucho bueno, aunque | There is a lot to like here, although it's long.
+I understand your concern | entiendo tu preocupación | I understand your concern, and I'll look into it.
+= Rechazar con cortesía
+I'd love to, but ... | me encantaría, pero | I'd love to, but I'm working.
+I'd rather not | preferiría no hacerlo | I'd rather not talk about it.
+We regret that we are unable to ... | lamentamos no poder | We regret that we are unable to help.
+On this occasion ... | en esta ocasión | On this occasion, you were not selected.
+Perhaps another time | quizá en otro momento | I can't today. Perhaps another time.
+
+@c_matizar | Atenuar y reforzar afirmaciones | C2 | w_wad6,w_wrg5,w_wrg6,w_wln5 | Para afirmar justo lo que puedes probar, ni más ni menos
+= Verbos cautos
+tend to | tender a | Older people tend to vote more.
+appear to | parecer | The drug appears to be safe.
+seem to | parecer | The figures seem to be correct.
+would seem to suggest | parecería sugerir | The data would seem to suggest a link.
+may well | es muy posible que | This may well be true.
+suggest | sugerir | The results suggest a change in habits.
+indicate | indicar | Tests indicate that it is safe.
+can be seen as | puede verse como | It can be seen as a warning.
+= Frases cautas
+It would seem that | parecería que | It would seem that nobody was told.
+It could be argued that | se podría sostener que | It could be argued that it is too late.
+It is tempting to think that | es tentador pensar que | It is tempting to think that money is the answer.
+It is possible that | es posible que | It is possible that he was unaware.
+It is not clear whether | no está claro si | It is not clear whether this will last.
+There is reason to believe that | hay motivos para creer que | There is reason to believe that he lied.
+= Adverbios cautos
+arguably | posiblemente, se diría que | It is arguably his best novel.
+presumably | es de suponer que | Presumably, they missed the bus.
+apparently | al parecer | Apparently, it's closed.
+seemingly | en apariencia | It was a seemingly simple task.
+largely | en gran parte | The plan was largely successful.
+broadly | a grandes rasgos | I broadly agree.
+relatively | relativamente | It is relatively cheap.
+by most accounts | según casi todos | By most accounts, he was generous.
+= Alcance
+to some extent | hasta cierto punto | This is true to some extent.
+in most cases | en la mayoría de casos | In most cases, it heals alone.
+insofar as | en la medida en que | It matters insofar as it affects children.
+in so small a sample | en una muestra tan pequeña | In so small a sample, chance plays a part.
+at least in part | al menos en parte | It failed, at least in part, because of cost.
+under certain conditions | bajo ciertas condiciones | It works only under certain conditions.
+= Advertencias y límites
+with the caveat that | con la salvedad de que | I accept, with the caveat that costs may rise.
+with the exception of | con excepción de | All passed, with the exception of two.
+further research is needed | hace falta más investigación | Further research is needed to confirm this.
+These results should be treated with caution | estos resultados deben tomarse con cautela | These results should be treated with caution.
+It remains to be seen whether | está por verse si | It remains to be seen whether it will last.
+= Reforzar
+This much is clear: | esto queda claro: | This much is clear: we cannot wait.
+undoubtedly | sin duda | It is undoubtedly a great work.
+clearly | claramente | The policy has clearly failed.
+indeed | en efecto, es más | It was hard; indeed, it was impossible.
+in no uncertain terms | de forma tajante | She refused in no uncertain terms.
+beyond any doubt | fuera de toda duda | It proves beyond any doubt that he was there.
+without question | sin discusión | She is, without question, the best.
+it is no exaggeration to say that | no es exagerado decir que | It is no exaggeration to say that it saved us.
+the fact remains that | lo cierto es que | The fact remains that people are hungry.
+above all | sobre todo | Above all, be honest.
+
+@c_ensayo | Ensayo: introducciones, tesis y cierres | C1 | w_wcl5,w_wrh6,w_wct5 | Para abrir con fuerza y cerrar sin repetir lo mismo
+= Ganchos para empezar
+For every ..., ... | por cada... | For every tree we plant, we cut down three. | dato o paradoja
+Imagine ... | imagina | Imagine a city without cars.
+What if ...? | ¿y si...? | What if exams did not exist?
+Few people realise that ... | pocos saben que | Few people realise that sand is running out.
+We are told that ... Yet ... | nos dicen que... pero | We are told that work is a virtue. Yet it is making us ill.
+It is easy to forget that ... | es fácil olvidar que | It is easy to forget that clean water is a luxury.
+In 1950, ... Today, ... | en 1950... hoy... | In 1950, few homes had a TV. Today, few have only one.
+= Presentar el tema
+... has become a matter of debate | se ha vuelto tema de debate | Home working has become a matter of debate.
+The question of whether ... | la cuestión de si | The question of whether to tax sugar divides people.
+At the heart of the debate is ... | en el centro del debate está | At the heart of the debate is freedom.
+There is growing concern about ... | crece la preocupación por | There is growing concern about screen time.
+= Dar tu tesis
+This essay argues that ... | este ensayo sostiene que | This essay argues that homework does little good.
+I would argue that ... | yo sostendría que | I would argue that we need fewer rules.
+My contention is that ... | mi tesis es que | My contention is that both sides are wrong.
+This essay will examine ... | este ensayo examinará | This essay will examine the causes of the crisis.
+It is my firm belief that ... | creo firmemente que | It is my firm belief that art matters.
+= Organizar el cuerpo
+To begin with, ... | para empezar | To begin with, it saves time.
+A further point is that ... | otro punto es que | A further point is that it is cheaper.
+Equally important is ... | igual de importante es | Equally important is the human cost.
+This brings us to ... | esto nos lleva a | This brings us to the question of cost.
+Turning to ..., | pasando a | Turning to health, the picture is different.
+A case in point is ... | un buen ejemplo es | A case in point is the city of Medellín.
+Nowhere is this clearer than in ... | en ningún lado se ve mejor que en | Nowhere is this clearer than in schools.
+= Concluir
+In conclusion, ... | en conclusión | In conclusion, the plan deserves support.
+Ultimately, ... | en última instancia | Ultimately, it is a matter of trust.
+All in all, ... | en resumidas cuentas | All in all, the change has been positive. | menos formal
+Taken together, ... | en conjunto | Taken together, these points suggest a clear need.
+In short, ... | en pocas palabras | In short, we have waited too long.
+On balance, ... | sopesándolo todo | On balance, the gains outweigh the losses.
+= Cierres que abren
+The question is no longer whether, but when | la pregunta ya no es si, sino cuándo | The question is no longer whether we change, but when.
+If we fail to ..., | si no logramos | If we fail to act, our children will pay.
+Perhaps the real question is ... | quizá la verdadera pregunta es | Perhaps the real question is what we value.
+Until then, ... | hasta entonces | Until then, we can only wait.
+Returning to the opening image | volver a la primera imagen | The tree outside my window is still there. | un detalle del inicio, con nuevo sentido
+
+@c_tiempos | Tiempos verbales con matiz | C2 | c2_tns,c2_mod,w_wnr6 | Para contar planes rotos, destinos e intenciones pendientes
+= Futuro visto desde el pasado
+was / were going to | iba a | I was going to call, but I forgot.
+was / were to + verb | iba a (destino) | He was to become a famous poet.
+was / were to have + past participle | iba a, pero no pasó | We were to have met at noon.
+would + verb | más tarde haría | She would never see him again.
+would go on to + verb | más adelante llegaría a | She would go on to win twice.
+was / were about to | estaba a punto de | I was about to leave when you rang.
+was / were on the point of + -ing | estaba a punto de | He was on the point of giving up.
+was / were due to | estaba previsto que | The train was due to arrive at six.
+= Intención pendiente o fallida
+have been meaning to | hace tiempo que quiero | I've been meaning to call you.
+had been meaning to | hacía tiempo que quería | I had been meaning to write to her.
+had hoped to | había esperado | I had hoped to see you there.
+had intended to | había tenido la intención de | We had intended to stay longer.
+had planned to | había planeado | They had planned to marry in May.
+would have liked to | me habría gustado | I would have liked to meet him.
+would like to have + past participle | me gustaría haber | I would like to have met him.
+meant to have + past participle | quería haber | I meant to have finished it by now.
+= Pasado perfecto con matiz
+hadn't ... when | no había... cuando | We hadn't gone a mile when it broke down.
+had no sooner ... than | no bien... cuando | We had no sooner sat down than it rained.
+had barely ... when | apenas... cuando | I had barely slept when the alarm rang.
+had been + -ing | llevaba... -ando | She had been crying for hours.
+It was the first time + past perfect | era la primera vez que | It was the first time I had seen snow.
+by the time + past, past perfect | cuando... ya había | By the time we arrived, they had left.
+= Presente con matiz
+is / are to + verb | va a (oficial); debe | The president is to visit Chile.
+be always + -ing | siempre está (queja) | He's always losing his keys.
+be being + adjective | está portándose | You're being silly. | solo ahora, no siempre
+present simple in stories | presente para narrar | So he walks in and says hello.
+This is the first time + present perfect | es la primera vez que | This is the first time I've tried it.
+have yet to + verb | aún no | I have yet to meet her.
+= Futuro con matiz
+will have + past participle | habré | By June, I will have finished.
+will have been + -ing | llevaré... -ando | In May I will have been working here for ten years.
+will be + -ing | estaré; planes ya previstos | I'll be seeing Ana tomorrow.
+be about to | estar a punto de | The film is about to start.
+be on the verge of + -ing | estar al borde de | They are on the verge of winning.
+be set to | estar listo para, va a | Prices are set to rise.
+present simple for timetables | horarios fijos | The plane leaves at nine.
+= Hábitos del pasado
+used to + verb | solía; antes | I used to live in Tacna.
+would + verb (habit) | solía | Every Sunday we would visit my gran. | no con estados: I used to be shy
+kept + -ing | no paraba de | He kept interrupting me.
+
+@c_determinantes | Determinantes y cantidades con matiz | C2 | c2_det,c1_occ,c2_opn | Para precisar cuánto, cuáles y con qué actitud
+= Muchos
+many a + singular | más de un | Many a sailor has drowned here. | verbo en singular
+a good many | bastantes | A good many people agree.
+a great many | muchísimos | She has a great many friends.
+a great deal of | mucho (incontable) | It took a great deal of time.
+a large number of | un gran número de | A large number of shops have closed.
+a wealth of | una gran riqueza de | The book offers a wealth of detail.
+no end of | un sinfín de | It caused no end of trouble.
+plenty of | de sobra | There's plenty of room.
+quite a few | bastantes | I know quite a few people here.
+= Pocos
+few | pocos (casi ninguno) | Few people know this. | idea negativa
+a few | algunos | I have a few ideas. | idea positiva
+little | poco (casi nada) | There is little hope.
+a little | un poco | There's a little milk left.
+hardly any | casi nada, casi ninguno | There are hardly any seats.
+precious little / few | poquísimo, poquísimos | We had precious little time.
+not much of a | no muy buen | I'm not much of a cook.
+what little + uncountable | el poco que | We shared what little food we had.
+what few + plural | los pocos que | He sold what few things he owned.
+= Cada, todos, ninguno
+every other | uno sí, uno no | I go every other day.
+every single | absolutamente todos | I read every single page.
+each and every | todos y cada uno | I thank each and every one of you.
+either + singular | cualquiera de los dos | You can park on either side.
+neither + singular | ninguno de los dos | Neither answer is right.
+all the + noun | todo el | I did all the work.
+the whole of | la totalidad de | The whole of Lima was celebrating.
+not a single | ni un solo | Not a single person came.
+no such | no existe tal | There is no such word.
+= Actitud y juicio
+no mean + noun | nada desdeñable | It was no mean achievement.
+such as it is | si se le puede llamar así | Help yourself to dinner, such as it is.
+some + singular noun | un... (desconocido) | Some man called for you.
+some + noun (stressed) | vaya | That was some party!
+any + singular | cualquier | Any child could do it.
+any old + noun | cualquiera, da igual cuál | Any old box will do. | coloquial
+quite a / quite some | todo un; bastante | It's quite a view.
+what a + noun | qué | What a mess!
+= Artículos especiales
+the + adjective | los (grupo) | The rich get richer. | verbo en plural
+the unknown | lo desconocido | We all fear the unknown. | idea abstracta: verbo en singular
+a + surname | un tal | There's a Mr Ruiz to see you.
+the + plural surname | la familia | The Garcías live next door.
+a + artist's name | una obra de | They own a Picasso.
+the + famous name | el mismísimo | Do you mean the Brad Pitt? | the se pronuncia «di» con fuerza
+so much the better | tanto mejor | If you can come early, so much the better.
+= Cantidades y el verbo
+a number of + plural | varios | A number of pupils are ill. | verbo en plural
+the number of + plural | el número de | The number of pupils is falling. | verbo en singular
+none of + plural | ninguno de | None of them has / have replied. | ambos se aceptan
+the majority of + plural | la mayoría de | The majority of voters agree.
+half (of) the | la mitad de | Half the seats were empty.
+more than one + singular | más de uno | More than one person has complained. | verbo en singular
+
+@c_ironia | Ironía, atenuación y humor seco | C2 | w_wir6,w_wto5,w_wrh6 | Para decir mucho diciendo menos, al estilo británico
+= Negar lo contrario (litotes)
+no small achievement | todo un logro | It was no small achievement.
+not bad at all | nada mal, muy bien | The soup is not bad at all.
+not unlike | bastante parecido a | The taste is not unlike chicken.
+not without its problems | tiene sus problemas | The plan is not without its problems.
+not uncommon | bastante común | It is not uncommon to see foxes here.
+not exactly | no precisamente | He's not exactly a genius.
+hardly | no precisamente | It's hardly a surprise.
+no stranger to | bien familiarizado con | She is no stranger to hard work.
+not the sharpest tool in the drawer | no muy listo | He's not the sharpest tool in the drawer.
+= Quedarse corto
+less than perfect | lejos de perfecto | The plan was less than perfect.
+a little less than ideal | no muy ideal | The timing was a little less than ideal.
+somewhat optimistic | algo optimista | Ten minutes was somewhat optimistic. | o sea, imposible
+a slight exaggeration | una ligera exageración | 'Hundreds' was a slight exaggeration.
+there was a bit of a hitch | hubo un pequeño problema | There was a bit of a hitch: no bride.
+could have gone better | pudo ir mejor | The interview could have gone better.
+it leaves something to be desired | deja algo que desear | His cooking leaves something to be desired.
+= Marcas sutiles de duda
+so-called | supuesto, llamado | The so-called expert knew nothing.
+supposedly | supuestamente | It was supposedly waterproof.
+allegedly | presuntamente | He was, allegedly, working.
+of all people | justamente él o ella | You, of all people, should understand.
+of all things | nada menos que | He gave her, of all things, a hammer.
+conveniently | qué casualidad | He conveniently forgot his wallet.
+= Elogio que hiere
+He is never troubled by doubt | nunca lo inquieta la duda | He is never troubled by doubt. | es arrogante
+to have a great future behind you | tener un gran futuro... ya pasado | At forty, he had a great future behind him.
+It was brave of you to ... | qué valiente al | It was brave of you to sing in public.
+He means well | tiene buena intención | The new boss means well. | pero lo hace mal
+It certainly is different | sin duda es diferente | Your haircut certainly is different.
+= Decir lo contrario
+Oh, great | genial (con ironía) | Oh, great. Another bill.
+Just what I needed | justo lo que me faltaba | A flat tyre. Just what I needed.
+How thoughtful | qué detalle | He ate my lunch. How thoughtful.
+Big deal | vaya cosa | So you won once. Big deal. | coloquial
+As if! | ¡ya quisieras! | Him, apologise? As if! | coloquial
+Tell me about it | a mí me lo vas a contar | It's so hot. Tell me about it. | coloquial
+= Falso tono serio
+Needless to say, ... | ni falta hace decir | Needless to say, the lift was broken.
+To nobody's surprise, ... | para sorpresa de nadie | To nobody's surprise, he was late.
+in his infinite wisdom | en su infinita sabiduría | In his infinite wisdom, he sold the car.
+for reasons best known to himself | por razones que solo él sabe | He left, for reasons best known to himself.
+with the best will in the world | con la mejor voluntad | With the best will in the world, it won't fit.
+
+@c_retorica | Recursos retóricos con ejemplos | C2 | w_wrh6,w_wrg6,w_wcl5 | Para que una idea se recuerde por cómo suena
+= Repetir
+Anaphora | repetir el inicio | No maps. No guides. No way back.
+Epistrophe | repetir el final | They wanted peace. They talked peace. They never made peace.
+Anadiplosis | empezar con la última palabra | Fear leads to anger; anger leads to hate.
+Repetition for emphasis | repetir para insistir | It was cold, cold, cold.
+Refrain | frase que vuelve en el texto | And still nobody called.
+= Ordenar
+Tricolon | grupo de tres | They came, they argued, they left.
+Climax | de menos a más | He lost his keys, his job, his home.
+Anticlimax | caída cómica al final | He fought for honour, for justice and for a better parking space.
+Parallelism | misma forma, varias veces | She writes to think, reads to rest and walks to forget.
+Asyndeton | lista sin and | We ran, hid, waited.
+Polysyndeton | lista con muchos and | We ate and sang and danced and slept.
+= Oponer
+Antithesis | dos ideas opuestas, misma forma | We wanted answers; we got excuses.
+Chiasmus | orden cruzado, A B, B A | Eat to live; don't live to eat.
+Oxymoron | dos palabras que se contradicen | There was a deafening silence.
+Paradox | contradicción con sentido | The more we connect, the lonelier we feel.
+Juxtaposition | poner juntas dos cosas distintas | Outside, a wedding. Inside, a funeral.
+= Comparar
+Simile | comparar con like o as | His voice was like gravel.
+Metaphor | decir que una cosa es otra | Her office was a battlefield.
+Extended metaphor | metáfora que continúa | The firm was a ship: leaking, listing, and short of lifeboats.
+Personification | dar vida a cosas | The wind knocked at every door.
+Metonymy | nombrar por algo cercano | The press was waiting outside.
+Hyperbole | exagerar | I've told you a million times.
+= Preguntar y hablar al lector
+Rhetorical question | pregunta que no espera respuesta | And for what?
+Question and answer | preguntar y responder | What did we learn? Nothing.
+Direct address | hablarle al lector | You have been there too.
+Inclusive we | incluir al lector | We all know that feeling.
+Anticipating an objection | adelantarse a la crítica | You may say this is naive. It is not.
+= Sonido
+Alliteration | repetir el sonido inicial | It was a dark, damp, dismal day.
+Assonance | repetir vocales | The rain in Spain stays mainly in the plain.
+Onomatopoeia | palabra que suena a lo que es | The bees buzzed and the fire crackled.
+= Ritmo de la frase
+Short sentence after a long one | frase corta para rematar | After months of talks, promises and delays, nothing changed.
+Fragment | frase sin verbo | A mistake. A costly one.
+End weight | lo importante al final | One thing was missing: trust.
+Fronting | mover algo al inicio | This I cannot accept.
+Periodic sentence | la idea principal espera al final | Tired, hungry and lost, we finally saw a light.
+
+@c_resena | Frases para reseñas críticas | C2 | w_wrv6,w_wcl5,c2_cc3 | Para opinar de libros, películas y obras con criterio
+= Presentar la obra
+a debut novel | primera novela | It is a debut novel by a young writer.
+set in | ambientado en | The film is set in post-war Lima.
+based on | basado en | It is based on a true story.
+the plot revolves around | la trama gira en torno a | The plot revolves around two sisters.
+it tells the story of | cuenta la historia de | It tells the story of a lost child.
+the protagonist | el protagonista | The protagonist is hard to like.
+the cast includes | el reparto incluye | The cast includes several newcomers.
+= Elogiar
+a tour de force | una obra magistral | Her performance is a tour de force.
+gripping | que atrapa | It is a gripping thriller.
+compelling | cautivador, convincente | The story is compelling from the start.
+beautifully crafted | hecho con gran cuidado | Each scene is beautifully crafted.
+thought-provoking | que hace pensar | It is a thought-provoking play.
+The dialogue sparkles | el diálogo brilla | The dialogue sparkles: not one line is wasted.
+a masterclass in | una lección magistral de | The film is a masterclass in suspense.
+It lives up to the hype | está a la altura de la fama | For once, the film lives up to the hype.
+It stays with you | se te queda dentro | It stays with you long after the last page.
+= Elogio con matiz
+flawed but fascinating | imperfecto pero fascinante | It is a flawed but fascinating debut.
+by turns funny and sad | a ratos cómico, a ratos triste | The novel is by turns funny and sad.
+For all its faults, | a pesar de sus defectos | For all its faults, the film has heart.
+It is at its best when | brilla cuando | The book is at its best when it slows down.
+What it lacks in ... it makes up for in ... | lo que le falta en... lo compensa con | What it lacks in depth it makes up for in charm.
+It rewards patience | recompensa la paciencia | It is a slow novel, but it rewards patience.
+= Reparos elegantes
+It falls flat | no funciona, no emociona | The final joke falls flat.
+The ending feels rushed | el final parece apresurado | The ending feels rushed.
+It loses momentum | pierde fuerza | The story loses momentum halfway through.
+It fails to convince | no logra convencer | The romance fails to convince.
+It is let down by | lo perjudica | A good idea is let down by weak acting.
+It outstays its welcome | dura más de lo debido | At three hours, it outstays its welcome.
+It never quite comes together | nunca termina de encajar | The plot never quite comes together.
+= Adjetivos negativos
+predictable | predecible | The plot is predictable.
+far-fetched | inverosímil | The twist is far-fetched.
+derivative | poco original | The music is derivative.
+overlong | demasiado largo | The second act is overlong.
+contrived | forzado | The happy ending feels contrived.
+full of clichés | lleno de tópicos | The script is full of clichés.
+heavy-handed | sin sutileza | The message is heavy-handed.
+disjointed | inconexo | The story is disjointed.
+= Analizar
+The author explores | el autor explora | The author explores guilt and memory.
+a recurring theme | un tema recurrente | Loss is a recurring theme.
+It raises questions about | plantea preguntas sobre | It raises questions about power.
+The pace is | el ritmo es | The pace is slow but deliberate.
+Nowhere is this clearer than in | en ningún lado se ve mejor que en | Nowhere is this clearer than in the last chapter.
+It reads like | se lee como | It reads like a letter to a lost friend.
+= Recomendar y cerrar
+a must-read / a must-see | imperdible | It is a must-read for parents.
+I would recommend it to | se lo recomendaría a | I would recommend it to anyone who loves history.
+It is well worth seeing | vale mucho la pena verlo | The exhibition is well worth seeing.
+It is not for everyone | no es para todos | It is not for everyone, but I loved it.
+Give it a miss | mejor sáltatelo | If you hate musicals, give it a miss. | coloquial, británico
+
+@c_movimiento | Verbos expresivos de movimiento y mirada | C2 | w_wnr6,w_wav6,c2_syn | Para mostrar cómo se siente alguien por cómo se mueve
+= Caminar con esfuerzo o pena
+trudge | caminar con pesadez | He trudged home through the mud.
+plod | andar lento y pesado | The horse plodded up the hill.
+limp | cojear | She limped off the pitch.
+stagger | tambalearse | He staggered out of the bar.
+shuffle | arrastrar los pies | The old man shuffled to the door.
+stumble | tropezar | I stumbled over a root.
+= Caminar tranquilo o seguro
+stroll | pasear | We strolled along the beach.
+wander | vagar | She wandered through the market.
+amble | andar sin prisa | They ambled back to the house.
+stride | andar a zancadas | He strode into the office.
+march | marchar, ir decidido | She marched up to the manager.
+strut | pavonearse | He strutted across the stage.
+swagger | andar con aire de superioridad | The boys swaggered past us.
+= Con sigilo
+tiptoe | ir de puntillas | I tiptoed past the bedroom.
+creep / crept | avanzar a hurtadillas | She crept down the stairs.
+sneak | colarse, ir a escondidas | He sneaked out at midnight.
+slip | deslizarse sin ser visto | She slipped out of the room.
+prowl | merodear | A fox prowled round the bins.
+= Con prisa o fuerza
+dash | ir corriendo | I dashed to the shop.
+rush | ir de prisa | He rushed to the hospital.
+bolt | salir disparado | The horse bolted.
+storm out | salir furioso | She stormed out of the meeting.
+charge | embestir, lanzarse | The bull charged at him.
+scramble | trepar con pies y manos | We scrambled up the rocks.
+burst in | irrumpir | The children burst in, shouting.
+hurtle | ir a toda velocidad | The lorry hurtled towards us.
+= Mirar
+glance | echar un vistazo | He glanced at his watch.
+gaze | mirar con calma o admiración | They gazed at the stars.
+stare | mirar fijamente | Don't stare at people.
+glare | mirar con furia | She glared at me.
+peer | mirar forzando la vista | He peered into the dark.
+peek | mirar a escondidas | She peeked through the curtain.
+glimpse | ver un instante | I glimpsed a face at the window.
+squint | entrecerrar los ojos | He squinted in the sun.
+scan | recorrer con la vista | She scanned the crowd.
+= Gestos y manos
+clutch | agarrar con fuerza | She clutched her bag.
+grab | agarrar de golpe | He grabbed my arm.
+fumble | buscar con torpeza | I fumbled for my keys.
+fidget | no estarse quieto | The boy fidgeted in his chair.
+shrug | encogerse de hombros | He shrugged and walked away.
+nod | asentir | She nodded slowly.
+frown | fruncir el ceño | He frowned at the letter.
+wince | hacer una mueca de dolor | She winced as the needle went in.
+shudder | estremecerse | I shudder to think of it.
+slam | cerrar de un golpe | He slammed the door.
+= Luz y sonido del ambiente
+flicker | parpadear (luz) | The candle flickered.
+glimmer | brillar débilmente | A light glimmered in the distance.
+creak | crujir | The stairs creaked.
+rustle | susurrar (hojas, papel) | Leaves rustled in the wind.
+howl | aullar | The wind howled all night.
+drip | gotear | Somewhere, a tap dripped.
+
+@c_habla | Verbos expresivos de habla | C2 | w_wnr6,w_wre5,w_wav6 | Para contar cómo se dijo algo sin repetir said
+= Voz baja
+whisper | susurrar | 'Be quiet,' she whispered.
+murmur | murmurar | He murmured her name.
+mutter | mascullar | 'Idiot,' he muttered.
+mumble | hablar entre dientes | Don't mumble; I can't hear you.
+sigh | suspirar | 'I give up,' she sighed.
+breathe | decir casi sin voz | 'It's beautiful,' she breathed.
+= Voz alta
+shout | gritar | 'Over here!' he shouted.
+yell | gritar a voz en cuello | She yelled at the driver.
+scream | chillar | 'Help!' he screamed.
+shriek | dar un alarido | The girls shrieked with laughter.
+roar | rugir | 'Get out!' he roared.
+bellow | bramar | The sergeant bellowed an order.
+call | llamar en voz alta | 'Dinner's ready!' she called.
+= Enojo y queja
+snap | contestar de mala manera | 'Leave me alone,' she snapped.
+growl | gruñir | 'What do you want?' he growled.
+hiss | decir con rabia y en voz baja | 'Shut up,' she hissed.
+grumble | refunfuñar | He grumbled about the food.
+moan | quejarse | They're always moaning about work.
+whine | quejarse con voz de niño | 'I'm bored,' he whined.
+retort | replicar | 'So are you!' she retorted.
+nag | dar la lata | He nagged me to clean my room.
+scold | regañar | She scolded him for lying.
+= Nervios y emoción
+stammer | tartamudear | 'I... I don't know,' he stammered.
+gasp | decir con un grito ahogado | 'You're alive!' she gasped.
+sob | decir entre sollozos | 'He's gone,' she sobbed.
+blurt out | soltar sin pensar | He blurted out the truth.
+plead | suplicar | 'Don't go,' he pleaded.
+beg | rogar | She begged me to stay.
+falter | vacilar la voz | Her voice faltered.
+= Humor y orgullo
+chuckle | reírse por lo bajo | He chuckled at the memory.
+giggle | reírse con risita | The girls giggled.
+tease | tomar el pelo | 'Nervous?' she teased.
+joke | bromear | 'I'm only 90,' he joked.
+boast | presumir | He boasted about his salary.
+sneer | decir con desprecio | 'Is that all?' he sneered.
+scoff | burlarse | They scoffed at the idea.
+= Insistir, admitir y prometer
+insist | insistir | 'I'm paying,' she insisted.
+urge | instar | They urged him to rest.
+warn | advertir | 'It's hot,' he warned.
+confess | confesar | 'I ate it,' she confessed.
+admit | admitir | He admitted that he was wrong.
+vow | jurar, prometer | She vowed never to return.
+announce | anunciar | 'I'm leaving,' he announced.
+= Conversar
+chat | charlar | We chatted for hours.
+gossip | chismear | The neighbours were gossiping.
+ramble | divagar | He rambled on about his youth.
+bicker | discutir por tonterías | The children bickered all day.
+interrupt | interrumpir | 'But why?' she interrupted.
+
+@c_narrar | Narrar: mostrar, punto de vista y tiempo | C2 | w_wnr6,w_wpc6,c2_tns | Para contar una escena sin explicarlo todo
+= Mostrar la emoción
+She folded the letter in half, then in half again. | nervios | He checked the clock, then checked it again. | en vez de: She was nervous
+His jaw tightened. | rabia contenida | He said nothing, but his jaw tightened. | en vez de: He was angry
+Her hands would not keep still. | ansiedad | She smiled, but her hands would not keep still.
+He read the same line four times. | no puede concentrarse | He read the same line four times and turned the page.
+She let the phone ring. | no quiere hablar | She looked at the name and let the phone ring.
+He could not meet her eyes. | culpa o vergüenza | When she asked, he could not meet her eyes.
+Her shoulders dropped. | alivio o derrota | She read the result and her shoulders dropped.
+A lump rose in his throat. | ganas de llorar | A lump rose in his throat as the train left.
+= Detalle que revela
+two plates, one of them dusty | alguien falta hace tiempo | On the table stood two plates, one of them dusty.
+a coat too thin for the season | pobreza | He wore a coat too thin for the season.
+a toothbrush still in its packet | una visita que no llegó | In the bathroom was a toothbrush still in its packet.
+a calendar still showing March | el tiempo se detuvo | On the wall hung a calendar still showing March.
+shoes polished for no one | soledad, costumbre | By the door stood his shoes, polished for no one.
+= Punto de vista
+He was late. Of course he was late. | voz del personaje en el narrador | He was late. Of course he was late. | sin she thought
+What was she supposed to do now? | pregunta del personaje | The door closed. What was she supposed to do now?
+Surely they would come back. | esperanza del personaje | She waited. Surely they would come back.
+It had to be here somewhere. | pensamiento en tercera persona | He emptied the drawer. It had to be here somewhere.
+Little did she know | el narrador sabe más | Little did she know that he was watching.
+From where he stood, | lo que ve el personaje | From where he stood, the town looked like a toy.
+= Empezar una escena
+It was not until ... that | no fue hasta que | It was not until dusk that we saw the smoke.
+The day ... , | el día en que | The day my father left, it snowed.
+Nobody had warned me about ... | nadie me había advertido de | Nobody had warned me about the silence.
+By the time ... , | cuando por fin | By the time I reached the house, the lights were out.
+Opening in mid-action | empezar en plena acción | The glass hit the wall before I saw her face.
+= Mover el tiempo
+at that very moment | en ese preciso momento | At that very moment, the phone rang.
+no sooner ... than | no bien... cuando | No sooner had I sat down than someone knocked.
+in the meantime | mientras tanto | In the meantime, the soup had gone cold.
+moments later | instantes después | Moments later, the door opened.
+before long | al poco tiempo | Before long, we were lost.
+days turned into weeks | los días se hicieron semanas | Days turned into weeks, and nobody wrote.
+years later | años después | Years later, I found the photo.
+all of a sudden | de repente | All of a sudden, the music stopped.
+= Crear ambiente
+Not a sound could be heard | no se oía nada | Not a sound could be heard but the clock.
+The air was thick with | el aire estaba cargado de | The air was thick with smoke.
+There was something about ... | había algo en | There was something about his smile that worried me.
+as if + past perfect | como si hubiera | The room looked as if nobody had slept there.
+the smell of ... hung in the air | el olor a... flotaba | The smell of wet earth hung in the air.
+= Cerrar una historia
+And that was that | y eso fue todo | He shut the door, and that was that.
+I never saw ... again | nunca volví a ver | I never saw the house again.
+To this day, ... | hasta el día de hoy | To this day, I keep the key.
+It was only then that | solo entonces | It was only then that I understood.
+Closing with an image | cerrar con una imagen, sin moraleja | On the step, the two cups had filled with rain.

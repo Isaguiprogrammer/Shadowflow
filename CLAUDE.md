@@ -51,6 +51,11 @@ App para aprender inglés (**solo inglés** desde Omega 13; los demás idiomas e
 
 La voz va en 512 paquetes pequeños (`000.bin`…`511.bin`; `AUN` en la app y `N` en los dos `aula_*.py`, siempre iguales). `node tools/voz_extra.js` junta lo que la app lee en voz alta y aún no tiene grabación (`ver` solo lo enseña) → `aula_extra.py` lo graba.
 
+## El orden para aprender (quien no sabe nada)
+- **Desde cero** (`src/aprender/desde-cero.js` = motor y lecciones de siempre; `desde-cero-ruta.js` = las 5 etapas `CE_ET` y las lecciones de letras, sonidos, leer, escribir, oír y hablar). El orden sale de `CE_ET`; los `id` guardan el progreso y no se cambian. Una palabra nueva solo se usa después de enseñarla (lo comprueba `node tools/pruebas/cero.js`). Está en Inicio, en Gramática y como «paso 0» en Clases por nivel.
+- **Chuletas** (listas completas): `tools/content_src/chuletas/{a,b,c}.txt` (A1–A2, B1–B2, C1–C2) → `chuletas_build.py` → `voz_extra.js` → `aula_extra.py` y sube `AUV`. Cada lista dice en qué temas de `use_en.json` sale; ningún tema puede quedarse sin lista. Código: `src/practica/chuletas.js`.
+- **«Antes de…»** (`anL`, mismo archivo): qué saber antes de cada habilidad, según el nivel. Nunca bloquea. Prueba: `node tools/pruebas/orden.js`.
+
 ## Respuestas y sonidos
 - **Respuestas corregidas a mano: `tools/content_src/correcciones.json`** (`agrega` = también vale; `de`/`a` = cambio). `python3 tools/correcciones.py` las aplica (se puede repetir; `publicar.sh` ya lo hace). `no_juntos.json`: expresiones casi iguales que no salen como opciones de la misma pregunta (las une `patterns_build.py`).
 - Efectos en `src/base/celebraciones.js`: el volumen siempre pasa por `vol()`; `SFX_NO` son los botones sin clic (los que ya suenan o corrigen).

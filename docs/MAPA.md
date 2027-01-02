@@ -12,14 +12,15 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/aprender/estilos-juegos-curso.css` · 217 líneas, 29 KB
 - `src/aprender/estilos.css` · 163 líneas, 22 KB
 - `src/aprender/estilos-clase.css` · 170 líneas, 21 KB
-- `src/aprender/desde-cero.css` · 30 líneas, 3 KB
+- `src/aprender/desde-cero.css` · 45 líneas, 5 KB
 - `src/aprender/cel.css` · 3 líneas, 1 KB
 - `src/aprender/pc.css` · 3 líneas, 1 KB
 - `src/aprender/curso.js` · 148 líneas, 75 KB · 38. APRENDER · CURSO A1–C2 (progresivo, estilo Cambridge)
 - `src/aprender/aprender.js` · 317 líneas, 47 KB · 41c. APRENDER v30: niveles, pizarra, progreso y Premium
 - `src/aprender/temario.js` · 141 líneas, 37 KB · ---------- temario completo por idioma: las clases que faltan se crean solas con IA al abr
 - `src/aprender/clase-y-meses.js` · 217 líneas, 34 KB · v44: niveles por meses (M1–M6), clase en blanco y examen final de cada mes
-- `src/aprender/desde-cero.js` · 183 líneas, 26 KB · APRENDER · DESDE CERO: lecciones para quien no sabe nada
+- `src/aprender/desde-cero.js` · 212 líneas, 34 KB · APRENDER · DESDE CERO: lecciones para quien no sabe nada
+- `src/aprender/desde-cero-ruta.js` · 113 líneas, 21 KB · DESDE CERO · LA RUTA: las cinco etapas, en orden, y las lecciones de letras, sonidos, lect
 
 ## avance
 - `src/avance/estilos.css` · 13 líneas, 2 KB
@@ -126,6 +127,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 ## practica
 - `src/practica/estilos.css` · 38 líneas, 11 KB
 - `src/practica/menu.css` · 22 líneas, 5 KB
+- `src/practica/chuletas.css` · 14 líneas, 2 KB
 - `src/practica/base.js` · 72 líneas, 13 KB · PRÁCTICAS DE LAS CUATRO HABILIDADES: sitio común (#ej), guardado, audio y motor de pregunt
 - `src/practica/lectura.js` · 52 líneas, 15 KB · READING: historias por capítulos, palabras del texto, formatos de examen, trucos y velocid
 - `src/practica/oido.js` · 42 líneas, 14 KB · LISTENING: oído fino, completar notas, ¿quién lo dijo?, dictado y acentos
@@ -134,6 +136,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/practica/cuatro.js` · 21 líneas, 7 KB · UN TEXTO, CUATRO PASOS: el mismo capítulo se lee, se escucha, se cuenta y se escribe
 - `src/practica/metas-datos.js` · 2 líneas, 15 KB · Hecho por tools/metas.py: no editar
 - `src/practica/metas.js` · 32 líneas, 5 KB · METAS: cuánto hay y cuánto llevas en cada apartado de tu nivel ===================== Mínim
+- `src/practica/chuletas.js` · 42 líneas, 9 KB · CHULETAS: listas completas para consultar, y «Antes de…»: qué saber antes de entrar a cada
 
 ## reading
 - `src/reading/cel.css` · 3 líneas, 1 KB

@@ -52,6 +52,7 @@ speaking/cel.css
 speaking/pc.css
 practica/estilos.css
 practica/menu.css
+practica/chuletas.css
 writing/cel.css
 writing/pc.css
 reading/cel.css
@@ -147,6 +148,7 @@ errores/errores.js
 listening/listening-en.js
 gramatica/limpieza.js
 aprender/desde-cero.js
+aprender/desde-cero-ruta.js
 avance/avance.js
 speaking/mivoz.js
 vocabulario/phrasal.js
@@ -163,4 +165,5 @@ seguimiento/ruta.js
 vocabulario/imagenes.js
 practica/metas-datos.js
 practica/metas.js
+practica/chuletas.js
 base/fin.html

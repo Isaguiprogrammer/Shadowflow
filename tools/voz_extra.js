@@ -14,6 +14,8 @@ const Q=await J('schemes_en');for(const c in Q.E)Q.E[c].forEach(x=>{const u=t=>a
 (await J('exams_en')).tipos.forEach(t=>{const L=t.L||{};add(t.xq)});
 Object.values((await J('ejemplos_en')).lv).flat().forEach(x=>{add(x[0]);add(x[3])});   // juegos: palabras y frases
 (await J('cards_en')).cards.forEach(c=>add(c.en+'. '+c.ex));   // carta del día
+CERO.forEach(L=>{L.w.forEach(w=>add(w[4]||w[0]));L.f.forEach(f=>add(f[0]));(L.g||[]).forEach(g=>add(g[0].replace('___',g[2])));(L.lib||[]).forEach(x=>add(x[2]));if(L.txt)add(L.txt.en)});   // Desde cero
+(await J('chuletas_en')).l.forEach(x=>x.s.forEach(s=>s[1].forEach(r=>add(chSay(r[0])))));   // chuletas
 /* el audio del examen de las clases */
 for(const l in EXR)(EXR[l].lis||[]).forEach(x=>add(x.txt));
 const L=[...o].filter(t=>t.length<1400),no=[];for(const t of L)if(!await fixedUrl(t))no.push(t);return {L,no}});

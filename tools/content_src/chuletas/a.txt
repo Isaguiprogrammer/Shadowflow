@@ -1,0 +1,1243 @@
+@a_abc | El abecedario | A1 | a1_hor,w_wfo1,w_wsp1 | Las 26 letras y cómo se llaman al deletrear.
+= Vocales
+A | ei | apple |
+E | i | egg |
+I | ai | ice |
+O | ou | open |
+U | iu | umbrella |
+= Consonantes
+B | bi | book |
+C | si | cat |
+D | di | dog |
+F | ef | fish |
+G | yi | girl |
+H | eich | house |
+J | yei | juice |
+K | kei | key |
+L | el | lemon |
+M | em | milk |
+N | en | name |
+P | pi | pen |
+Q | kiu | queen |
+R | ar | red |
+S | es | sun |
+T | ti | table |
+V | vi | visit | labio de abajo con dientes
+W | dábol iu | water |
+X | eks | taxi |
+Y | uai | yellow |
+Z | zi | zoo | «zed» en Reino Unido
+= Deletrear
+How do you spell it? | ¿Cómo se deletrea? | How do you spell your surname? |
+capital letter | letra mayúscula |
+small letter | letra minúscula |
+double L | doble ele | Villa: V, I, double L, A |
+@ (at) | arroba | ana at gmail dot com | en correos
+. (dot) | punto | | en correos y páginas
+- (hyphen) | guion | |
+_ (underscore) | guion bajo | |
+@a_dias | Días de la semana | A1 | w_wcp1,w_wpu2,a1_pre,a1_hor | Los siete, siempre con mayúscula.
+= Los siete días
+Monday | lunes | I work on Monday. |
+Tuesday | martes | See you on Tuesday. |
+Wednesday | miércoles | It is on Wednesday. | la primera d no suena
+Thursday | jueves | I study on Thursday. |
+Friday | viernes | I am happy on Friday. |
+Saturday | sábado | We play on Saturday. |
+Sunday | domingo | I sleep on Sunday. |
+= Para hablar de días
+today | hoy | Today is Monday. |
+tomorrow | mañana | See you tomorrow. |
+yesterday | ayer | Yesterday was Sunday. |
+weekday | día de semana | I work on weekdays. |
+weekend | fin de semana | I rest at the weekend. |
+every day | todos los días | I study every day. |
+on Mondays | los lunes | I swim on Mondays. | con s: todos los lunes
+@a_meses | Meses y estaciones | A1 | w_wcp1,w_wpu2,a1_pre,a1_hor,w_wfo1 | Los doce meses, con mayúscula, y las estaciones.
+= Los doce meses
+January | enero | It is hot in January. |
+February | febrero | My birthday is in February. | la primera r casi no suena
+March | marzo | Classes start in March. |
+April | abril | It rains in April. |
+May | mayo | Mother's Day is in May. |
+June | junio | It is cold in June. |
+July | julio | We travel in July. |
+August | agosto | I have a holiday in August. |
+September | setiembre | School starts in September. |
+October | octubre | My son was born in October. |
+November | noviembre | The exam is in November. |
+December | diciembre | Christmas is in December. |
+= Estaciones (minúscula)
+spring | primavera | I like spring. |
+summer | verano | It is hot in summer. |
+autumn | otoño | Leaves fall in autumn. | «fall» en Estados Unidos
+winter | invierno | It is cold in winter. |
+@a_idiomas | Países, nacionalidades e idiomas | A1 | w_wcp1,w_wpu2,w_wfo1 | Los tres van con mayúscula.
+= América
+Peru – Peruvian – Spanish | Perú, peruano, español | I am Peruvian. |
+Mexico – Mexican – Spanish | México, mexicano, español | She is Mexican. |
+Colombia – Colombian – Spanish | Colombia, colombiano, español | He is Colombian. |
+Chile – Chilean – Spanish | Chile, chileno, español | They are Chilean. |
+Argentina – Argentinian – Spanish | Argentina, argentino, español | Messi is Argentinian. |
+Bolivia – Bolivian – Spanish | Bolivia, boliviano, español | My friend is Bolivian. |
+Ecuador – Ecuadorian – Spanish | Ecuador, ecuatoriano, español | She is Ecuadorian. |
+Venezuela – Venezuelan – Spanish | Venezuela, venezolano, español | He is Venezuelan. |
+Brazil – Brazilian – Portuguese | Brasil, brasileño, portugués | They speak Portuguese in Brazil. |
+the United States – American – English | Estados Unidos, estadounidense, inglés | She is American. | lleva «the»
+Canada – Canadian – English, French | Canadá, canadiense, inglés y francés | He is Canadian. |
+= Europa
+England – English – English | Inglaterra, inglés, inglés | They are English. |
+the United Kingdom – British – English | Reino Unido, británico, inglés | He is British. | lleva «the»
+Spain – Spanish – Spanish | España, español, español | She is Spanish. |
+France – French – French | Francia, francés, francés | I like French food. |
+Germany – German – German | Alemania, alemán, alemán | It is a German car. |
+Italy – Italian – Italian | Italia, italiano, italiano | I love Italian food. |
+Portugal – Portuguese – Portuguese | Portugal, portugués, portugués | He is Portuguese. |
+Russia – Russian – Russian | Rusia, ruso, ruso | She speaks Russian. |
+the Netherlands – Dutch – Dutch | Países Bajos, neerlandés, neerlandés | My teacher is Dutch. |
+= Asia y África
+China – Chinese – Chinese | China, chino, chino | I like Chinese food. |
+Japan – Japanese – Japanese | Japón, japonés, japonés | It is a Japanese car. |
+Korea – Korean – Korean | Corea, coreano, coreano | She sings in Korean. |
+India – Indian – Hindi, English | India, indio, hindi e inglés | He is Indian. |
+Egypt – Egyptian – Arabic | Egipto, egipcio, árabe | They speak Arabic in Egypt. |
+Turkey – Turkish – Turkish | Turquía, turco, turco | This is Turkish tea. |
+@a_mayus | Cuándo va mayúscula | A1 | w_wcp1,w_wpu2 | Todas las reglas en una lista.
+= Sí lleva mayúscula
+My name is Ana. | la primera palabra de la frase | |
+My sister and I | «yo», siempre | I think I am late. |
+Carlos, Mrs Diaz, Doctor Smith | personas y títulos | This is Mrs Diaz. |
+Lima, Peru, the Amazon | ciudades, países y ríos | I live in Lima. |
+Monday, July | días y meses | See you on Monday. | en español van en minúscula
+English, Peruvian | idiomas y nacionalidades | I speak English. | en español van en minúscula
+Christmas, Easter | fiestas | We eat cake at Christmas. |
+River Street, Central Park | calles y lugares con nombre | I live in River Street. |
+Mum, Dad | mamá y papá, como nombre | Hi, Mum! | «my mum», en minúscula
+= No lleva mayúscula
+spring, summer | las estaciones | I like summer. |
+doctor, teacher | los trabajos | My father is a doctor. |
+city, street, river | la palabra sola | It is a big city. |
+history, maths | materias | I like maths. | menos los idiomas: English
+@a_num | Números | A1 | a1_hor,w_wfo1 | Del cero al millón, y cómo se combinan.
+= Del 0 al 12
+zero | 0 | | «oh» en teléfonos
+one | 1 |
+two | 2 |
+three | 3 |
+four | 4 |
+five | 5 |
+six | 6 |
+seven | 7 |
+eight | 8 |
+nine | 9 |
+ten | 10 |
+eleven | 11 |
+twelve | 12 |
+= Del 13 al 19 (-teen)
+thirteen | 13 | | fuerza al final
+fourteen | 14 |
+fifteen | 15 | | no «fiveteen»
+sixteen | 16 |
+seventeen | 17 |
+eighteen | 18 | | una sola t
+nineteen | 19 |
+= Decenas (-ty)
+twenty | 20 |
+thirty | 30 | | fuerza al inicio
+forty | 40 | | sin u
+fifty | 50 |
+sixty | 60 |
+seventy | 70 |
+eighty | 80 |
+ninety | 90 |
+= Números grandes
+twenty-one | 21 | | con guion
+thirty-five | 35 |
+one hundred | 100 |
+one hundred and five | 105 | | con «and»
+two hundred | 200 | | sin s: no «hundreds»
+one thousand | 1000 |
+two thousand five hundred | 2500 |
+one million | 1 000 000 |
+= Años y precios
+nineteen ninety-eight | el año 1998 | I was born in nineteen ninety-eight. | de dos en dos
+two thousand and five | el año 2005 |
+twenty twenty-seven | el año 2027 |
+four dollars fifty | $4.50 | It is four dollars fifty. |
+@a_ord | Ordinales y fechas | A1 | a1_hor,w_wfo1 | Primero, segundo… y cómo decir la fecha.
+= Ordinales
+first (1st) | primero | the first day |
+second (2nd) | segundo | the second floor |
+third (3rd) | tercero | the third book |
+fourth (4th) | cuarto |
+fifth (5th) | quinto |
+sixth (6th) | sexto |
+seventh (7th) | séptimo |
+eighth (8th) | octavo |
+ninth (9th) | noveno | | sin e: no «nineth»
+tenth (10th) | décimo |
+eleventh (11th) | undécimo |
+twelfth (12th) | duodécimo |
+thirteenth (13th) | decimotercero |
+twentieth (20th) | vigésimo |
+twenty-first (21st) | vigésimo primero |
+thirtieth (30th) | trigésimo |
+thirty-first (31st) | trigésimo primero |
+= La fecha
+5 May 2010 | se escribe así | My birthday is on 5 May. |
+the fifth of May | se lee así | It is the fifth of May. |
+May 5, 2010 | en Estados Unidos | | primero el mes
+What is the date today? | ¿Qué fecha es hoy? |
+When is your birthday? | ¿Cuándo es tu cumpleaños? |
+@a_hora | La hora y el día | A1 | a1_hor,a1_pre | Decir la hora y las partes del día.
+= La hora
+It's four o'clock. | 4:00 | | o'clock solo en punto
+It's five past four. | 4:05 | | past = pasadas
+It's ten past four. | 4:10 |
+It's quarter past four. | 4:15 |
+It's twenty past four. | 4:20 |
+It's half past four. | 4:30 |
+It's twenty to five. | 4:40 | | to = para las
+It's quarter to five. | 4:45 |
+It's ten to five. | 4:50 |
+It's four fifteen. | 4:15 | | también vale leer los números
+= Partes del día
+in the morning | en la mañana | I study in the morning. |
+in the afternoon | en la tarde |
+in the evening | al anochecer |
+at night | en la noche | I sleep at night. | at, no in
+at noon | al mediodía |
+at midnight | a medianoche |
+a.m. / p.m. | mañana / tarde y noche | The bus is at 6 a.m. |
+= Preguntar
+What time is it? | ¿Qué hora es? |
+What time do you get up? | ¿A qué hora te levantas? |
+@a_colores | Colores | A1 | w_wad1,a1_adj | Los básicos, otros tonos y cómo usarlos.
+= Básicos
+red | rojo | a red car |
+blue | azul | a blue bag |
+green | verde |
+yellow | amarillo |
+orange | anaranjado |
+pink | rosado |
+purple | morado |
+brown | marrón |
+black | negro |
+white | blanco |
+grey | gris | | «gray» en Estados Unidos
+= Otros
+gold | dorado |
+silver | plateado |
+beige | beige |
+cream | crema |
+turquoise | turquesa |
+navy blue | azul marino |
+= Tonos
+light blue | celeste | a light blue shirt | light = claro
+dark green | verde oscuro | dark green eyes | dark = oscuro
+bright red | rojo vivo |
+What colour is it? | ¿De qué color es? | | «color» en Estados Unidos
+@a_pron | Pronombres y posesivos | A1 | a1_pro,w_wsj1,w_wrp2,w_wap1 | Todas las formas, persona por persona.
+= Yo, tú, él…
+I – me – my – mine – myself | yo, a mí, mi, mío, a mí mismo | I like my job. |
+you – you – your – yours – yourself | tú, a ti, tu, tuyo | Is this your pen? | también «usted»
+he – him – his – his – himself | él, a él, su, suyo | I know him. |
+she – her – her – hers – herself | ella, a ella, su, suya | Her name is Ana. |
+it – it – its – itself | cosa o animal | The dog has its bed. | its, sin apóstrofo
+we – us – our – ours – ourselves | nosotros, a nosotros, nuestro | This is our house. |
+you – you – your – yours – yourselves | ustedes | You are my friends. |
+they – them – their – theirs – themselves | ellos, a ellos, su | I like their car. |
+= Dónde va cada uno
+I, he, she… | antes del verbo | She likes music. |
+me, him, her… | después del verbo o de «to, for, with» | Come with me. |
+my, his, her… | antes de una cosa | my bag |
+mine, his, hers… | solo, sin la cosa | It's mine. |
+Ana's bag | el bolso de Ana | This is Ana's bag. | 's = de alguien
+my parents' house | la casa de mis padres | | plural con s: solo '
+= Señalar
+this / these | este / estos (cerca) | These are my shoes. |
+that / those | ese / esos (lejos) | That is my house. |
+@a_be | Verbo to be y have got | A1 | a1_be,w_wsj1,w_wap1,a1_thr | Ser, estar y tener, en todas las formas.
+= Afirmar
+I am (I'm) | yo soy, estoy | I'm tired. |
+you are (you're) | tú eres, estás | You're late. |
+he is (he's) | él es, está | He's a nurse. |
+she is (she's) | ella es, está | She's at home. |
+it is (it's) | es, está (cosa) | It's cold. |
+we are (we're) | somos, estamos | We're ready. |
+they are (they're) | son, están | They're here. |
+= Negar y preguntar
+I'm not | no soy, no estoy | I'm not hungry. |
+you aren't | no eres | You aren't late. |
+he isn't | él no es | He isn't here. |
+Are you…? | ¿eres, estás…? | Are you tired? |
+Is she…? | ¿ella es, está…? | Is she at work? |
+Yes, I am. / No, I'm not. | respuestas cortas | | no «Yes, I'm»
+= Tener
+I have got / I've got | tengo | I've got a dog. |
+he has got / he's got | él tiene | He's got two cats. |
+I haven't got | no tengo | I haven't got a car. |
+Have you got…? | ¿tienes…? | Have you got a pen? |
+= Hay
+There is | hay (uno) | There is a park. |
+There are | hay (varios) | There are two banks. |
+There isn't / There aren't | no hay | There isn't any milk. |
+Is there…? / Are there…? | ¿hay…? | Is there a bank here? |
+@a_pres | Presente: simple y continuo | A1 | a1_prs,a1_prc,w_wor1 | Rutina o ahora mismo, con todas las formas.
+= Presente simple (rutina)
+I work | trabajo | I work in a shop. |
+he works | él trabaja | She works at home. | he, she, it + s
+I don't work | no trabajo | I don't work on Sunday. |
+he doesn't work | él no trabaja | He doesn't eat meat. | la s pasa a does
+Do you work? | ¿trabajas? | Do you work here? |
+Does he work? | ¿él trabaja? | Does she drive? |
+= La -s de he, she, it
+work → works | casi todos | | solo s
+watch → watches | termina en ch, sh, s, x, o | go → goes | es
+study → studies | consonante + y | | y → ies
+play → plays | vocal + y | | solo s
+have → has | irregular | She has a car. |
+= Presente continuo (ahora)
+I am working | estoy trabajando | I am working now. |
+he is working | está trabajando | He is sleeping. |
+I'm not working | no estoy trabajando |
+Are you working? | ¿estás trabajando? |
+= Cómo se pone -ing
+work → working | casi todos |
+make → making | termina en e | | se quita la e
+run → running | vocal + consonante final | swim → swimming | se dobla
+lie → lying | termina en ie | | ie → y
+= Palabras que avisan
+always | siempre | I always have breakfast. | antes del verbo
+usually | normalmente |
+often | a menudo |
+sometimes | a veces |
+never | nunca | I never smoke. | sin don't
+every day | todos los días | | al final
+now / at the moment | ahora, en este momento | | pide continuo
+@a_verbos | Verbos más usados | A1 | a1_prs,a1_pas,a1_voc,a1_can | 50 verbos básicos con su pasado.
+= Cada día
+be – was / were | ser, estar | I was at home. |
+have – had | tener | I had a cat. |
+do – did | hacer |
+go – went | ir | We went to Cusco. |
+get up – got up | levantarse |
+eat – ate | comer | I ate rice. |
+drink – drank | beber |
+sleep – slept | dormir |
+work – worked | trabajar |
+study – studied | estudiar |
+live – lived | vivir |
+cook – cooked | cocinar |
+wash – washed | lavar |
+= Hablar y pensar
+say – said | decir | He said hello. |
+tell – told | contar a alguien | She told me. |
+speak – spoke | hablar |
+ask – asked | preguntar |
+answer – answered | responder |
+know – knew | saber, conocer |
+think – thought | pensar |
+understand – understood | entender |
+like – liked | gustar |
+love – loved | amar, encantar |
+want – wanted | querer |
+need – needed | necesitar |
+= Con las manos
+take – took | tomar, llevar |
+give – gave | dar |
+make – made | hacer, crear |
+buy – bought | comprar |
+pay – paid | pagar |
+open – opened | abrir |
+close – closed | cerrar |
+write – wrote | escribir |
+read – read | leer | | el pasado suena «red»
+use – used | usar |
+find – found | encontrar |
+= Moverse
+come – came | venir |
+walk – walked | caminar |
+run – ran | correr |
+drive – drove | manejar |
+travel – travelled | viajar |
+sit – sat | sentarse |
+arrive – arrived | llegar |
+leave – left | salir, irse |
+= Ver y escuchar
+see – saw | ver | I saw a bird. |
+look – looked | mirar | Look at me. |
+watch – watched | mirar (TV, partido) |
+listen – listened | escuchar | Listen to me. |
+hear – heard | oír |
+play – played | jugar, tocar |
+help – helped | ayudar |
+wait – waited | esperar |
+@a_dmh | Do, make, have, go, play | A1 | a1_voc | Con qué palabra va cada verbo.
+= Do
+do homework | hacer la tarea | I do my homework. |
+do the dishes | lavar los platos |
+do the shopping | hacer las compras |
+do exercise | hacer ejercicio |
+do yoga | hacer yoga |
+= Make
+make breakfast | preparar el desayuno |
+make the bed | tender la cama |
+make a mistake | cometer un error |
+make a phone call | hacer una llamada |
+make friends | hacer amigos |
+make money | ganar dinero |
+= Have
+have breakfast | desayunar |
+have lunch | almorzar |
+have dinner | cenar |
+have a shower | ducharse |
+have a party | hacer una fiesta |
+have fun | divertirse |
+= Go
+go home | ir a casa | | sin to
+go to school | ir al colegio |
+go to bed | acostarse |
+go shopping | ir de compras |
+go swimming | ir a nadar |
+go for a walk | ir a caminar |
+= Play
+play football | jugar fútbol |
+play a game | jugar un juego |
+play the guitar | tocar guitarra | | instrumentos con the
+= Take y get
+take a photo | tomar una foto |
+take the bus | tomar el bus |
+get dressed | vestirse |
+get married | casarse |
+@a_pasado | Pasado simple | A1 | a1_pas,w_wsq2,a2_psc | Cómo se forma y qué palabras lo avisan.
+= Regulares (-ed)
+work → worked | casi todos | I worked yesterday. |
+like → liked | termina en e | | solo d
+study → studied | consonante + y | | y → ied
+stop → stopped | vocal + consonante | | se dobla
+= Was y were
+I was / he was / she was | era, estaba | I was tired. |
+you were / we were / they were | eras, éramos, eran | We were late. |
+I wasn't / we weren't | no era, no éramos |
+Were you…? | ¿eras, estabas…? | Were you at home? |
+= Negar y preguntar
+I didn't go | no fui | I didn't see her. | verbo en su forma base
+Did you go? | ¿fuiste? | Did you eat? |
+Yes, I did. / No, I didn't. | respuestas cortas |
+= Cuándo
+yesterday | ayer |
+last night | anoche | | sin the
+last week | la semana pasada |
+two days ago | hace dos días | | ago va al final
+in 2020 | en 2020 |
+when I was a child | cuando era niño |
+@a_irreg | Verbos irregulares | A2 | a2_ppf,a2_psv,a1_pas,w_wsp2,a2_psc | Base, pasado y participio, por grupos.
+= Los tres iguales
+cost – cost – cost | costar |
+cut – cut – cut | cortar |
+hit – hit – hit | golpear |
+let – let – let | dejar |
+put – put – put | poner |
+shut – shut – shut | cerrar |
+read – read – read | leer | | pasado y participio suenan «red»
+= Pasado y participio iguales
+bring – brought – brought | traer |
+build – built – built | construir |
+buy – bought – bought | comprar |
+catch – caught – caught | atrapar |
+feel – felt – felt | sentir |
+find – found – found | encontrar |
+get – got – got | obtener | | «gotten» en Estados Unidos
+have – had – had | tener |
+hear – heard – heard | oír |
+hold – held – held | sostener |
+keep – kept – kept | guardar |
+leave – left – left | irse, dejar |
+lend – lent – lent | prestar |
+lose – lost – lost | perder |
+make – made – made | hacer |
+meet – met – met | conocer, encontrarse |
+pay – paid – paid | pagar |
+say – said – said | decir |
+sell – sold – sold | vender |
+send – sent – sent | enviar |
+sit – sat – sat | sentarse |
+sleep – slept – slept | dormir |
+spend – spent – spent | gastar, pasar tiempo |
+stand – stood – stood | estar de pie |
+teach – taught – taught | enseñar |
+tell – told – told | contar |
+think – thought – thought | pensar |
+understand – understood – understood | entender |
+win – won – won | ganar |
+= Los tres distintos (i, a, u)
+begin – began – begun | empezar |
+drink – drank – drunk | beber |
+sing – sang – sung | cantar |
+swim – swam – swum | nadar |
+ring – rang – rung | sonar |
+= Los tres distintos (-en, -n)
+be – was / were – been | ser, estar |
+break – broke – broken | romper |
+choose – chose – chosen | elegir |
+do – did – done | hacer |
+drive – drove – driven | manejar |
+eat – ate – eaten | comer |
+fall – fell – fallen | caer |
+fly – flew – flown | volar |
+forget – forgot – forgotten | olvidar |
+give – gave – given | dar |
+go – went – gone | ir |
+know – knew – known | saber |
+see – saw – seen | ver |
+speak – spoke – spoken | hablar |
+steal – stole – stolen | robar |
+take – took – taken | tomar |
+throw – threw – thrown | lanzar |
+wake – woke – woken | despertar |
+wear – wore – worn | llevar puesto |
+write – wrote – written | escribir |
+= Base y participio iguales
+become – became – become | volverse |
+come – came – come | venir |
+run – ran – run | correr |
+@a_lugar | Preposiciones de lugar y movimiento | A1 | a1_pre,a1_mov,w_wdt2 | Dónde está algo y hacia dónde va.
+= Dónde está
+in | dentro de, en | in the box |
+on | sobre, encima | on the table | tocando
+at | en (un punto) | at the bus stop |
+under | debajo de | under the bed |
+next to | al lado de | next to the bank |
+near | cerca de | near my house |
+between | entre dos | between Ana and Tom |
+behind | detrás de | behind the door |
+in front of | delante de | in front of the house |
+opposite | frente a | opposite the park | al otro lado de la calle
+above | por encima de | above the sofa | sin tocar
+below | por debajo de | below the picture |
+inside / outside | adentro / afuera | outside the house |
+= In, on, at con lugares
+in Peru, in Lima, in a room | país, ciudad, cuarto | I live in Lima. |
+on the bus, on the wall, on the first floor | bus, pared, piso | I'm on the bus. |
+at home, at work, at school | casa, trabajo, colegio | She is at work. |
+= Hacia dónde
+to | a, hacia | I go to work. | «go home», sin to
+from | desde, de | I am from Peru. |
+into | hacia adentro | Go into the room. |
+out of | hacia afuera | Get out of the car. |
+up / down | hacia arriba / abajo | Go up the stairs. |
+across | de un lado a otro | Walk across the street. |
+through | a través, por dentro | through the park |
+along | a lo largo de | Walk along this street. |
+past | pasando por | Go past the bank. |
+over | por encima | The cat jumped over the wall. |
+around | alrededor | around the world |
+@a_tiempo | Preposiciones de tiempo | A1 | a1_pre,a1_hor,a2_lin | In, on, at y las demás.
+= At (momento exacto)
+at 8 o'clock | a las 8 | The class is at 8 o'clock. |
+at night | en la noche |
+at the weekend | el fin de semana | | «on the weekend» en Estados Unidos
+at Christmas | en Navidad |
+= On (un día)
+on Monday | el lunes | I work on Monday. |
+on 5 May | el 5 de mayo |
+on my birthday | en mi cumpleaños |
+on Friday night | el viernes en la noche |
+= In (tiempo más largo)
+in July | en julio |
+in 2027 | en 2027 |
+in summer | en verano |
+in the morning | en la mañana |
+in ten minutes | dentro de diez minutos |
+= Sin preposición
+this week, next month, last year | esta, próxima, pasada | See you next week. | no «in next week»
+today, tomorrow, every day | hoy, mañana, cada día |
+= Otras
+before | antes de | before lunch |
+after | después de | after class |
+from … to | desde … hasta | from 9 to 5 |
+until | hasta | I work until six. |
+during | durante | during the film |
+for | durante, por | for two hours | cuánto tiempo
+by | a más tardar | by Friday |
+@a_preg | Palabras para preguntar | A1 | a1_whq,w_wpt1 | Todas, con la respuesta que piden.
+= Preguntas con una palabra
+What | qué, cuál | What is your name? |
+Who | quién | Who is she? |
+Where | dónde | Where do you live? |
+When | cuándo | When is the exam? |
+Why | por qué | Why are you sad? | se responde con because
+Which | cuál (de pocos) | Which bag is yours? |
+Whose | de quién | Whose is this? |
+How | cómo | How are you? |
+= How + otra palabra
+How old | qué edad | How old are you? |
+How much | cuánto (precio, no contable) | How much is it? |
+How many | cuántos | How many brothers have you got? |
+How often | cada cuánto | How often do you run? |
+How long | cuánto tiempo | How long is the film? |
+How far | qué tan lejos | How far is the bank? |
+= What + otra palabra
+What time | a qué hora | What time is it? |
+What colour | de qué color |
+What kind of | qué tipo de | What kind of music do you like? |
+= El orden
+Where do you live? | palabra + do + sujeto + verbo |
+Where is she? | palabra + be + sujeto | | con be no hay do
+Who lives here? | si preguntas por quién lo hace | | sin do
+@a_artic | Artículos, some y any | A1 | a1_art,a2_qua | A, an, the o nada.
+= A / an (uno cualquiera)
+a book | un libro | I have a book. | antes de sonido de consonante
+an apple | una manzana | an egg, an old car | antes de sonido de vocal
+a university | una universidad | | suena «yu»
+an hour | una hora | | la h no suena
+She is a nurse. | es enfermera | | trabajos con a
+= The (el que ya sabemos)
+the book on the table | el libro de la mesa |
+the sun, the moon | el sol, la luna | | solo hay uno
+the best | el mejor |
+the United States | Estados Unidos |
+= Sin artículo
+I like music. | me gusta la música | | en general
+Peru, Lima | países y ciudades |
+have lunch, go to bed | comidas y rutinas |
+on Monday, in July | días y meses |
+= Some / any
+some milk | un poco de leche | I have some milk. | afirmar
+any milk | nada de leche | I don't have any milk. | negar
+any eggs? | ¿algún huevo? | Are there any eggs? | preguntar
+Would you like some tea? | ¿quieres té? | | ofrecer: some
+@a_plural | Plurales | A1 | a1_art,w_wsp1,w_wap1 | Cómo se escribe el plural de todo.
+= Regulares
+book → books | casi todos: + s |
+bus → buses | s, x, ch, sh: + es | box → boxes |
+city → cities | consonante + y: ies | baby → babies |
+boy → boys | vocal + y: + s |
+knife → knives | f o fe: ves | leaf → leaves |
+tomato → tomatoes | algunas en o: + es | potato → potatoes | photo → photos
+= Irregulares
+man → men | hombre, hombres |
+woman → women | mujer, mujeres | | suena «uímen»
+child → children | niño, niños |
+person → people | persona, gente | People are kind. | con are
+foot → feet | pie, pies |
+tooth → teeth | diente, dientes |
+mouse → mice | ratón, ratones |
+fish → fish | pez, peces | | no cambia
+sheep → sheep | oveja, ovejas | | no cambia
+= Siempre en plural
+trousers | pantalón | These trousers are new. |
+glasses | lentes |
+scissors | tijeras |
+jeans | jeans |
+= Sin plural
+water, rice, money | agua, arroz, dinero |
+information, advice, furniture | información, consejo, muebles | | no llevan s
+homework, news | tarea, noticias | The news is good. |
+@a_adj | Adjetivos útiles | A1 | w_wad1,a1_adj,w_wdt2,a1_cmp | Por parejas de contrarios y por tema.
+= Contrarios
+big – small | grande – pequeño | a big house |
+tall – short | alto – bajo |
+long – short | largo – corto |
+old – new | viejo – nuevo |
+old – young | mayor – joven |
+good – bad | bueno – malo |
+hot – cold | caliente – frío |
+easy – difficult | fácil – difícil |
+cheap – expensive | barato – caro |
+fast – slow | rápido – lento |
+clean – dirty | limpio – sucio |
+full – empty | lleno – vacío |
+open – closed | abierto – cerrado |
+heavy – light | pesado – ligero |
+strong – weak | fuerte – débil |
+right – wrong | correcto – incorrecto |
+quiet – noisy | tranquilo – ruidoso |
+rich – poor | rico – pobre |
+= Cómo estoy
+happy | feliz | I am happy. |
+sad | triste |
+tired | cansado |
+hungry | con hambre | I am hungry. | no «I have hungry»
+thirsty | con sed |
+angry | enojado |
+bored | aburrido |
+worried | preocupado |
+ill / sick | enfermo |
+= Cómo es alguien
+kind | amable |
+friendly | simpático |
+funny | gracioso |
+shy | tímido |
+clever | inteligente |
+lazy | flojo |
+beautiful | bonita, bello |
+= Mejores que nice y good
+delicious | delicioso |
+comfortable | cómodo |
+interesting | interesante |
+amazing | increíble |
+= Más o menos fuerza
+a bit | un poco | I'm a bit tired. |
+quite | bastante | quite big |
+very | muy | very good |
+really | de verdad, muy | really nice |
+too | demasiado | too hot | es un problema
+@a_orden | El orden de la frase | A1 | w_wor1,w_wpu2,w_wsj1,a1_adj | La plantilla para armar cualquier frase.
+= Afirmar
+quién + verbo | I work. | She sings. | siempre hay sujeto
+quién + verbo + qué | Ana eats fruit. | I like music. |
+quién + verbo + qué + dónde | I buy bread at the market. |
+quién + verbo + qué + dónde + cuándo | I study English at home every day. | | el tiempo al final
+quién + be + cómo | The car is red. |
+= Negar
+quién + don't / doesn't + verbo | I don't eat meat. |
+quién + be + not | She isn't tired. |
+= Preguntar
+Do / Does + quién + verbo | Do you like tea? |
+Be + quién | Are you ready? |
+palabra + do + quién + verbo | Where do you work? |
+= Dónde va cada cosa
+adjetivo + nombre | a blue car | | al revés que en español
+always, never + verbo | I always walk. |
+be + always, never | She is always late. |
+very much, a lot | I like it a lot. | | al final, nunca en medio
+número + tamaño + color + nombre | two big red bags |
+@a_punt | Puntuación básica | A1 | w_wpt1,w_wpu2,w_wcm2 | Cada signo, cuándo y cómo.
+= Los signos
+. (full stop) | punto | I live in Lima. | «period» en Estados Unidos
+? (question mark) | signo de pregunta | Where are you? | solo al final
+! (exclamation mark) | signo de exclamación | Be careful! | solo al final
+, (comma) | coma | eggs, milk and bread |
+' (apostrophe) | apóstrofo | I'm, Ana's |
+: (colon) | dos puntos | I need three things: |
+" " (quotation marks) | comillas | She said, "Hello." |
+- (hyphen) | guion | twenty-one |
+= Cuándo va coma
+eggs, milk and bread | en una lista | | sin coma antes de and
+Hi Ana, | después del saludo |
+Yes, please. | después de yes y no |
+When I got home, I ate. | si la frase de tiempo va primero |
+I ate when I got home. | si va al final, sin coma |
+It was late, so we left. | antes de so y but con dos frases |
+First, … Then, … | después de palabras de orden |
+@a_apos | Formas cortas y apóstrofo | A1 | w_wap1,a1_be,w_wsp1 | Todas las contracciones y el 's.
+= Be
+I'm | I am | I'm Ana. |
+you're | you are |
+he's / she's / it's | he is, she is, it is |
+we're / they're | we are, they are |
+isn't / aren't | is not, are not |
+wasn't / weren't | was not, were not |
+= Do, have, can
+don't / doesn't | do not, does not |
+didn't | did not |
+haven't / hasn't | have not, has not |
+I've / he's | I have, he has |
+can't | cannot |
+couldn't | could not |
+= Will y would
+I'll | I will | I'll help you. |
+won't | will not |
+I'd | I would | I'd like a tea. |
+wouldn't | would not |
+= De alguien ('s)
+Ana's bag | el bolso de Ana |
+my brother's car | el auto de mi hermano |
+my parents' house | la casa de mis padres | | plural con s: solo '
+the children's room | el cuarto de los niños | | plural sin s: 's
+= No confundas
+it's | es, está | It's cold. |
+its | su (de una cosa) | its name | sin apóstrofo
+two cats | plural | | nunca «cat's»
+@a_conect | Unir ideas: conectores básicos | A1 | w_wln1,a1_lin,w_wln2,a2_lin,w_wpr2,w_wsq2 | Qué significa cada uno y cuándo usarlo.
+= Sumar
+and | y | I sing and dance. |
+also | también | I also play football. | antes del verbo
+too | también | I like it, too. | al final
+= Oponer
+but | pero | It is small, but it is nice. |
+although | aunque | Although it was cold, we swam. |
+= Elegir
+or | o | Tea or coffee? |
+= Razón y resultado
+because | porque | I am happy because it is Friday. |
+so | así que | I was tired, so I went home. |
+because of | por, debido a | because of the rain | + nombre
+that's why | por eso | That's why I love it. |
+= Tiempo
+when | cuando | Call me when you arrive. |
+before / after | antes / después | I read before I sleep. |
+while | mientras | I sing while I cook. |
+until | hasta que | Wait until I come. |
+as soon as | apenas, en cuanto |
+= Contar en orden
+first | primero | First, I wake up. |
+then | luego | Then, I have breakfast. |
+next | después |
+after that | después de eso |
+later | más tarde |
+finally | por último |
+one day | un día | One day, a cat came. |
+suddenly | de repente |
+in the end | al final | | no «at the final»
+= Dar un ejemplo
+for example | por ejemplo | For example, I swim on Saturdays. |
+like | como | sports like tennis |
+@a_orto | Palabras que más se escriben mal | A1 | w_wsp1,w_wsp2 | Cópialas una vez: son las que más fallan.
+= Letras que no suenan
+know | saber | | k muda
+knife | cuchillo | | k muda
+write | escribir | | w muda
+answer | respuesta | | w muda
+listen | escuchar | | t muda
+Wednesday | miércoles | | primera d muda
+half | mitad | | l muda
+hour | hora | | h muda
+island | isla | | s muda
+= Orden raro de letras
+friend | amigo | | i antes de e
+because | porque |
+beautiful | bonito | | b-e-a-u
+which | cuál |
+people | gente |
+enough | suficiente | | suena «ináf»
+daughter | hija |
+height | altura |
+their | su (de ellos) |
+= Dobles letras
+address | dirección | | dos d, dos s
+tomorrow | mañana | | una m, dos r
+different | diferente | | dos f
+dinner | cena | | dos n
+beginning | comienzo | | dos n
+necessary | necesario | | una c, dos s
+success | éxito |
+accommodation | alojamiento | | dos c, dos m
+= Otras
+restaurant | restaurante |
+interesting | interesante |
+comfortable | cómodo |
+receive | recibir | | e antes de i
+believe | creer | | i antes de e
+February | febrero |
+= Reglas de -ed y -ing
+stop → stopped → stopping | vocal + consonante | | se dobla
+study → studied → studying | consonante + y |
+write → writing | termina en e | | se quita la e
+happy → happier | consonante + y |
+@a_notas | Saludos y despedidas al escribir | A1 | w_wnt1,w_wop2,w_wiv2 | Para mensajes, notas y correos cortos.
+= Empezar
+Hi Ana, | Hola, Ana: | | el más usado
+Hello Tom, | Hola, Tom: |
+Hey! | ¡Oye, hola! | | muy informal
+Dear Mrs Diaz, | Estimada señora Díaz: | | formal
+How are you? | ¿Cómo estás? |
+I hope you are well. | Espero que estés bien. |
+= Decir para qué escribes
+I'm writing to tell you about my trip. | Te escribo para contarte de mi viaje. |
+I'm writing to ask you something. | Te escribo para pedirte algo. |
+Thanks for your message. | Gracias por tu mensaje. |
+= Invitar y responder
+Would you like to come? | ¿Quieres venir? |
+How about going to the park? | ¿Qué tal si vamos al parque? | | about + -ing
+Let's meet at six. | Veámonos a las seis. |
+I'd love to! | ¡Me encantaría! |
+That sounds great. | Suena genial. |
+I'm sorry, but I can't. | Lo siento, pero no puedo. |
+I'm afraid I'm busy. | Me temo que estoy ocupado. |
+Maybe next time. | Quizás la próxima. |
+= Despedirse
+See you soon, | Nos vemos pronto, |
+See you on Friday! | ¡Nos vemos el viernes! |
+Write soon! | ¡Escríbeme pronto! |
+Take care, | Cuídate, |
+Love, | Con cariño, | | familia y amigos
+Best wishes, | Saludos, | | sirve casi siempre
+Yours sincerely, | Atentamente, | | formal
+@a_form | Datos de un formulario | A1 | w_wfo1 | Qué pide cada casilla.
+= Tus datos
+First name | nombre | Rosa |
+Middle name | segundo nombre |
+Surname / Last name | apellido | Diaz |
+Full name | nombre completo |
+Title (Mr, Mrs, Miss, Ms) | tratamiento | | Ms sirve para toda mujer
+Date of birth (DOB) | fecha de nacimiento | 5 May 2010 |
+Place of birth | lugar de nacimiento |
+Age | edad |
+Gender | género |
+Nationality | nacionalidad | Peruvian | no el país
+Marital status | estado civil | single, married |
+Occupation | ocupación | student |
+= Contacto
+Address | dirección | 24 River Street | primero el número
+City / Town | ciudad |
+Postcode / Zip code | código postal |
+Country | país | Peru |
+Phone number / Mobile | teléfono / celular |
+Email | correo |
+= Al llenar
+Signature | firma |
+Date | fecha de hoy |
+Tick the box. | Marca la casilla. |
+Use capital letters. | Usa mayúsculas. |
+Required | obligatorio |
+@a_casa | Familia, casa y comida | A1 | a1_thr,a1_wld | Las palabras de todos los días, juntas.
+= Familia
+mother / father | madre / padre |
+parents | padres | | no «parientes»
+sister / brother | hermana / hermano |
+daughter / son | hija / hijo |
+grandmother / grandfather | abuela / abuelo |
+aunt / uncle | tía / tío |
+cousin | primo, prima |
+niece / nephew | sobrina / sobrino |
+wife / husband | esposa / esposo |
+= La casa
+kitchen | cocina |
+living room | sala |
+bedroom | dormitorio |
+bathroom | baño |
+garden | jardín |
+stairs | escaleras |
+window | ventana |
+fridge | refrigeradora |
+= Comida y bebida
+bread | pan |
+rice | arroz |
+chicken | pollo |
+meat | carne |
+fish | pescado |
+vegetables | verduras |
+fruit | fruta |
+cheese | queso |
+egg | huevo |
+water | agua |
+coffee / tea | café / té |
+= Pedir algo
+I'd like a coffee, please. | Quisiera un café, por favor. |
+Can I have some water? | ¿Me da agua? |
+I want to go home. | Quiero ir a casa. | | want to + verbo
+I need help. | Necesito ayuda. |
+Would you like some cake? | ¿Quieres torta? | | para ofrecer
+@a_comparar | Comparar | A1 | a1_cmp,a2_com | Más, menos, igual y el que más.
+= Palabras cortas
+tall → taller → the tallest | alto | He is taller than me. |
+big → bigger → the biggest | grande | | se dobla la g
+nice → nicer → the nicest | agradable | | solo r, st
+happy → happier → the happiest | feliz | | y → i
+= Palabras largas
+expensive → more expensive → the most expensive | caro | It is more expensive than that. |
+less expensive | menos caro |
+= Irregulares
+good → better → the best | bueno |
+bad → worse → the worst | malo |
+far → further → the furthest | lejos |
+much / many → more → the most | mucho |
+little → less → the least | poco |
+= Igual o no
+as tall as | tan alto como | She is as tall as me. |
+not as cheap as | no tan barato como |
+the same as | igual que |
+different from | diferente de |
+= Más fuerza
+much bigger | mucho más grande |
+a bit cheaper | un poco más barato |
+@a_can | Can, órdenes y gustos | A1 | a1_can,a1_wld,a2_vpa | Poder, pedir, mandar y decir qué te gusta.
+= Can
+I can swim. | Sé nadar. |
+I can't drive. | No sé manejar. |
+Can you help me? | ¿Me puedes ayudar? | | pedir un favor
+Can I sit here? | ¿Puedo sentarme aquí? | | pedir permiso
+Could you repeat that, please? | ¿Podría repetirlo, por favor? | | más amable
+= Órdenes
+Open the door. | Abre la puerta. | | verbo solo
+Don't run. | No corras. |
+Please be quiet. | Silencio, por favor. |
+Let's go! | ¡Vamos! | | para proponer
+= Gustos (+ -ing)
+I love cooking. | Me encanta cocinar. |
+I like reading. | Me gusta leer. |
+I don't mind waiting. | No me molesta esperar. |
+I don't like running. | No me gusta correr. |
+I hate getting up early. | Odio levantarme temprano. |
+@a_phr | Phrasal verbs para empezar | A1 | a1_phr,a2_phr | Los más usados, con su contrario.
+= Rutina
+wake up | despertarse | I wake up at six. |
+get up | levantarse |
+go out | salir |
+come back | regresar |
+go to bed | acostarse |
+= Ropa
+put on | ponerse | Put on your coat. |
+take off | quitarse |
+try on | probarse |
+= Aparatos
+turn on | encender | Turn on the light. |
+turn off | apagar |
+turn up | subir el volumen |
+turn down | bajar el volumen |
+= Moverse
+come in | entrar | Come in, please. |
+sit down | sentarse |
+stand up | ponerse de pie |
+get on / get off | subir / bajar (bus, tren) |
+get in / get out of | subir / bajar (auto) |
+= Otros
+look for | buscar | I'm looking for my keys. |
+look after | cuidar |
+pick up | recoger |
+give back | devolver |
+fill in | llenar (un formulario) |
+find out | averiguar |
+give up | rendirse |
+grow up | crecer |
+write down | anotar |
+@a_perf | Presente perfecto y futuro | A2 | a2_ppf,a2_fut,a2_co1 | Cuándo usar cada tiempo.
+= Presente perfecto
+I have been to Chile. | He estado en Chile. | | experiencia, sin fecha
+Have you ever eaten sushi? | ¿Alguna vez has comido sushi? |
+I have never flown. | Nunca he volado. |
+I have just arrived. | Acabo de llegar. |
+I have already eaten. | Ya comí. |
+I haven't finished yet. | Todavía no termino. | | yet al final
+I have lived here for two years. | Vivo aquí hace dos años. | | for + cuánto
+I have lived here since 2020. | Vivo aquí desde 2020. | | since + desde cuándo
+He has gone to Lima. | Se fue a Lima. | | sigue allá
+He has been to Lima. | Ha ido a Lima. | | ya volvió
+= Futuro
+I'll help you. | Te ayudo. | | lo decides ahora
+I will call you, I promise. | Te llamaré, lo prometo. | | promesa
+It will be hot tomorrow. | Mañana hará calor. | | lo que crees
+I'm going to study. | Voy a estudiar. | | plan
+It's going to rain. | Va a llover. | | lo ves venir
+I'm meeting Ana at six. | Quedé con Ana a las seis. | | cita ya acordada
+= If y when
+If it rains, I will stay at home. | Si llueve, me quedaré en casa. | | sin will después de if
+If you heat ice, it melts. | Si calientas hielo, se derrite. | | siempre pasa
+When I arrive, I'll call you. | Cuando llegue, te llamo. | | sin will después de when
+Unless you hurry, you will be late. | A menos que te apures, llegarás tarde. |
+@a_modal | Modales: deber, poder, tener que | A2 | a2_mod | Qué significa cada uno.
+= Consejo
+You should rest. | Deberías descansar. |
+You shouldn't smoke. | No deberías fumar. |
+= Obligación
+I have to work. | Tengo que trabajar. | | regla de otros
+I must go. | Debo irme. | | lo siento yo
+I had to wait. | Tuve que esperar. | | pasado de los dos
+= Prohibido o no hace falta
+You mustn't touch it. | No debes tocarlo. | | prohibido
+You don't have to come. | No tienes que venir. | | opcional
+= Posibilidad
+It might rain. | Puede que llueva. |
+She may be at home. | Puede que esté en casa. |
+It could be true. | Podría ser verdad. |
+= Habilidad y permiso
+I can swim. | Sé nadar. |
+I could swim when I was five. | Sabía nadar a los cinco. | | pasado
+May I come in? | ¿Puedo pasar? | | formal
+= La regla
+should + go | verbo sin to | | nunca «should to go»
+have to + go | este sí lleva to |
+@a_cant | Cantidades | A2 | a2_qua,a2_ind | Mucho, poco, demasiado, nadie, nada.
+= Se pueden contar
+many books | muchos libros | | pregunta y negación
+a few books | unos pocos libros |
+few books | casi ningún libro |
+too many books | demasiados libros |
+= No se pueden contar
+much time | mucho tiempo | | pregunta y negación
+a little time | un poco de tiempo |
+little time | casi nada de tiempo |
+too much time | demasiado tiempo |
+= Para los dos
+a lot of | mucho, muchos | a lot of friends |
+enough | suficiente | enough money | antes del nombre
+hot enough | bastante caliente | | después del adjetivo
+too hot | demasiado caliente |
+no | ningún | I have no money. |
+= Some-, any-, no-, every-
+someone / something / somewhere | alguien, algo, en algún lugar | Someone is here. | afirmar
+anyone / anything / anywhere | nadie, nada, en ningún lugar | I can't see anything. | negar y preguntar
+no one / nothing / nowhere | nadie, nada, en ningún lugar | Nobody knows. | verbo afirmativo
+everyone / everything / everywhere | todos, todo, en todas partes | Everyone is here. | verbo en singular
+= Medidas
+a cup of tea | una taza de té |
+a glass of water | un vaso de agua |
+a bottle of milk | una botella de leche |
+a slice of bread | una rebanada de pan |
+a piece of advice | un consejo |
+a kilo of rice | un kilo de arroz |
+@a_ing | Verbo + to o + -ing | A2 | a2_vpa,a2_pav | Qué forma pide cada verbo.
+= + to
+want to | querer | I want to learn. |
+need to | necesitar |
+hope to | esperar |
+decide to | decidir |
+plan to | planear |
+learn to | aprender a |
+try to | intentar |
+would like to | quisiera |
+agree to | aceptar |
+offer to | ofrecerse a |
+forget to | olvidar | Don't forget to call. |
+promise to | prometer |
+= + -ing
+enjoy | disfrutar | I enjoy reading. |
+finish | terminar de |
+stop | dejar de | He stopped smoking. |
+don't mind | no importar |
+keep | seguir | Keep trying. |
+suggest | sugerir |
+practise | practicar |
+avoid | evitar |
+= Los dos valen
+like / love / hate | gustar, encantar, odiar | I love cooking. |
+start / begin | empezar | It started to rain. |
+= Después de preposición: -ing
+good at cooking | bueno para cocinar |
+interested in learning | interesado en aprender |
+before leaving | antes de salir |
+without asking | sin preguntar |
+= Para qué
+I came to see you. | Vine a verte. | | to, nunca «for to»
+@a_prepfija | Palabras con preposición fija | A2 | a2_pav,a2_coz | Apréndelas juntas.
+= Verbo + preposición
+listen to | escuchar | Listen to me. |
+wait for | esperar |
+look at | mirar |
+look for | buscar |
+talk to / talk about | hablar con / sobre |
+think about | pensar en |
+depend on | depender de | It depends on you. |
+belong to | pertenecer a |
+ask for | pedir |
+pay for | pagar |
+arrive at / arrive in | llegar a (lugar) / (ciudad) | arrive in Lima | no «arrive to»
+= Adjetivo + preposición
+good at / bad at | bueno, malo para |
+afraid of | con miedo de |
+interested in | interesado en |
+married to | casado con |
+worried about | preocupado por |
+famous for | famoso por |
+different from | diferente de |
+full of | lleno de |
+similar to | parecido a |
+= Transporte
+by car, by bus, by plane | en auto, en bus, en avión | I go by bus. |
+on foot | a pie |
+= Parejas que confunden
+say hello / tell me | decir algo / contar a alguien | He told me. |
+look at / watch / see | mirar / mirar algo que se mueve / ver |
+bring / take | traer aquí / llevar allá |
+learn / teach | aprender / enseñar |
+borrow / lend | pedir prestado / prestar |
+remember / remind | recordar / hacer recordar |
+make / do | crear / hacer una tarea |
+@a_adv | Adverbios y -ed / -ing | A2 | a2_adj,w_wdt2 | Cómo se hace algo y cómo te sientes.
+= De adjetivo a adverbio
+slow → slowly | lentamente | Speak slowly. | + ly
+easy → easily | fácilmente | | y → ily
+careful → carefully | con cuidado | | dos l
+gentle → gently | suavemente | | le → ly
+good → well | bien | She sings well. | irregular
+fast → fast | rápido | | no cambia
+hard → hard | duro, mucho | | «hardly» es casi nada
+late → late | tarde |
+early → early | temprano |
+= Cómo me siento / cómo es
+bored / boring | aburrido / que aburre | I'm bored. It's boring. |
+tired / tiring | cansado / que cansa |
+interested / interesting | interesado / interesante |
+excited / exciting | emocionado / emocionante |
+surprised / surprising | sorprendido / sorprendente |
+worried / worrying | preocupado / preocupante |
+confused / confusing | confundido / confuso |
+frightened / frightening | asustado / que asusta |
+relaxed / relaxing | relajado / relajante |
+@a_rel | Who, which, where y pasiva | A2 | a2_rel,a2_psv,w_wdt2 | Unir datos y decir qué se hizo.
+= Dar más datos
+who | que (persona) | the man who lives here |
+which | que (cosa) | the bag which I bought |
+that | que (persona o cosa) | the book that I read |
+where | donde | the town where I was born |
+whose | cuyo, de quien | the girl whose dog is white |
+when | cuando | the day when we met |
+= Pasiva en presente
+is / are + participio | se hace | Coffee is grown here. |
+It isn't made here. | No se hace aquí. |
+Is it made here? | ¿Se hace aquí? |
+= Pasiva en pasado
+was / were + participio | fue hecho | It was built in 1900. |
+They were sold. | Fueron vendidos. |
+written by Orwell | escrito por Orwell | | by = por quién
+@a_familias | Formar palabras | A2 | a2_wfb | Terminaciones y comienzos más útiles.
+= Personas
+-er: teach → teacher | profesor | work → worker |
+-or: act → actor | actor | visit → visitor |
+-ist: art → artist | artista | tour → tourist |
+-ian: music → musician | músico |
+= Adjetivos
+-y: sun → sunny | soleado | rain → rainy |
+-ful: help → helpful | útil | care → careful | con
+-less: care → careless | descuidado | home → homeless | sin
+-ous: danger → dangerous | peligroso |
+-al: music → musical | musical |
+-able: comfort → comfortable | cómodo |
+= Nombres
+-ness: happy → happiness | felicidad | kind → kindness |
+-ion: act → action | acción | invite → invitation |
+-ment: move → movement | movimiento |
+-ing: build → building | edificio |
+= Lo contrario
+un-: happy → unhappy | infeliz |
+im-: possible → impossible | imposible |
+in-: correct → incorrect | incorrecto |
+dis-: like → dislike | no gustar |
+ir-: regular → irregular | irregular |
+= Otra vez
+re-: write → rewrite | reescribir |
+@a_antes | Antes y ahora, yo también | A2 | a2_ust,a2_tag | Used to, so do I y preguntas cortas.
+= Used to
+I used to have a cat. | Antes tenía un gato. | | ya no
+I didn't use to like tea. | Antes no me gustaba el té. | | sin d
+Did you use to play here? | ¿Solías jugar aquí? |
+I usually walk. | Suelo caminar. | | ahora, no used to
+= Yo también
+So do I. | Yo también. | «I like tea.» «So do I.» |
+So am I. | Yo también (con be). | «I'm tired.» «So am I.» |
+So did I. | Yo también (pasado). |
+So can I. | Yo también (con can). |
+Me too. | Yo también. | | informal, siempre sirve
+= Yo tampoco
+Neither do I. | Yo tampoco. | «I don't smoke.» «Neither do I.» |
+Neither am I. | Yo tampoco (con be). |
+Neither can I. | Yo tampoco (con can). |
+Me neither. | Yo tampoco. | | informal
+= ¿Verdad?
+It's cold, isn't it? | Hace frío, ¿no? | | afirma → niega
+You aren't ill, are you? | No estás enfermo, ¿verdad? | | niega → afirma
+You like tea, don't you? | Te gusta el té, ¿no? |
+She can swim, can't she? | Sabe nadar, ¿no? |
+I'm late, aren't I? | Llego tarde, ¿no? | | caso especial
+@a_parrafo | Plantilla de un párrafo | A2 | w_wpr2,w_wsq2,w_wdt2,w_wop2 | Cinco partes y cómo empezar cada una.
+= La idea
+My favourite sport is swimming. | Mi deporte favorito es la natación. |
+I want to tell you about my family. | Quiero contarte de mi familia. |
+In my opinion, pets are good for us. | En mi opinión, las mascotas nos hacen bien. |
+= La razón
+I like it because it is relaxing. | Me gusta porque es relajante. |
+One reason is the price. | Una razón es el precio. |
+Another reason is that it is near. | Otra razón es que está cerca. |
+= El ejemplo
+For example, I swim every Saturday. | Por ejemplo, nado todos los sábados. |
+Last week, I went with my sister. | La semana pasada fui con mi hermana. |
+= Más detalles
+It is a quiet place with old trees. | Es un lugar tranquilo con árboles viejos. |
+It makes me feel happy. | Me hace sentir feliz. |
+= El cierre
+That's why I love it. | Por eso me encanta. |
+So, for me, it is the best. | Así que, para mí, es lo mejor. |
+I hope to go again soon. | Espero ir de nuevo pronto. |
