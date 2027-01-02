@@ -155,15 +155,15 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/speaking/mivoz.css` · 10 líneas, 1 KB
 - `src/speaking/dilo.css` · 44 líneas, 9 KB
 - `src/speaking/shadow.css` · 22 líneas, 7 KB
-- `src/speaking/estilos.css` · 1 líneas, 1 KB
-- `src/speaking/cel.css` · 3 líneas, 1 KB
-- `src/speaking/pc.css` · 3 líneas, 1 KB
-- `src/speaking/speaking.js` · 864 líneas, 216 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
+- `src/speaking/estilos.css` · 5 líneas, 1 KB
+- `src/speaking/cel.css` · 6 líneas, 1 KB
+- `src/speaking/pc.css` · 4 líneas, 1 KB
+- `src/speaking/speaking.js` · 895 líneas, 223 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
 - `src/speaking/frases.js` · 12 líneas, 4 KB · SPEAKING · DILO TÚ: las 36 frases base (la pantalla está en dilo.js)
-- `src/speaking/oido.js` · 60 líneas, 11 KB · DETECTOR DE VOZ PROPIO ===================== Comprueba en el aparato si se dijo lo que toc
-- `src/speaking/dilo.js` · 133 líneas, 30 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
+- `src/speaking/oido.js` · 60 líneas, 12 KB · DETECTOR DE VOZ PROPIO ===================== Comprueba en el aparato si se dijo lo que toc
+- `src/speaking/dilo.js` · 135 líneas, 30 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
 - `src/speaking/mivoz.js` · 40 líneas, 6 KB · MI VOZ (antes y hoy) y RETO A UN AMIGO
-- `src/speaking/shadow.js` · 115 líneas, 31 KB
+- `src/speaking/shadow.js` · 118 líneas, 32 KB
 
 ## video
 - `src/video/estilos.css` · 21 líneas, 3 KB

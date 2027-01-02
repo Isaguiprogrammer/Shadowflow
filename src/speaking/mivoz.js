@@ -28,10 +28,10 @@ try{const q=new URLSearchParams(location.search),m=/^(A1|A2|B1|B2|C1|C2)\.([0-5]
   if(m){localStorage.setItem(RT_K,JSON.stringify({lv:m[1],i:+m[2],p:Math.min(100,+m[3])}));history.replaceState(null,'',location.pathname+location.hash)}}catch(e){}
 const rtGet=()=>{try{const r=JSON.parse(localStorage.getItem(RT_K));return r&&dtFr(r.lv,r.i)?r:null}catch(e){return null}};
 function rtDrop(){try{localStorage.removeItem(RT_K)}catch(e){}sfExtra()}
-function rtCard(){const r=rtGet();if(!r||TL()!=='en')return '';return '<section class="sf-mv sf-rt"><h3>Un amigo te retó</h3><p class="msg">Di esta frase. A tu amigo se le entendió el '+(+r.p)+' %.</p><p class="sf-q" lang="en-GB">'+esc(dtFr(r.lv,r.i)[0])+'</p><div class="sf-b"><button class="on" onclick="rtGo()">Aceptar el reto</button><button onclick="rtDrop()">Ahora no</button></div></section>'}
+function rtCard(){const r=rtGet();if(!r||TL()!=='en')return '';return '<section class="sf-mv sf-rt"><h3>Un amigo te retó</h3><p class="msg">Di esta frase. Tu amigo sacó '+n20(r.p)+'.</p><p class="sf-q" lang="en-GB">'+esc(dtFr(r.lv,r.i)[0])+'</p><div class="sf-b"><button class="on" onclick="rtGo()">Aceptar el reto</button><button onclick="rtDrop()">Ahora no</button></div></section>'}
 async function rtGo(){const r=rtGet();if(!r)return;rtDrop();await dtLoad();await spLoad();show('speak');mnGo('speak','frs');dtGo([dtItem('f',dtFr(r.lv,r.i),r.lv)],'Reto',{rt:1})}
 async function rtShare(){const q=dtQ(),f=DT.f,i=q&&q.k==='f'?dtFi(q.lv,q.t):-1;if(!f||f.pct==null||i<0)return;
-  const url=location.origin+location.pathname+'?reto='+q.lv+'.'+i+'.'+f.pct,text='Dije «'+q.t+'» y se me entendió el '+f.pct+' %. ¿Me ganas?';
+  const url=location.origin+location.pathname+'?reto='+q.lv+'.'+i+'.'+f.pct,text='Dije «'+q.t+'» y saqué '+n20(f.pct)+'. ¿Me ganas?';
   try{if(navigator.share){await navigator.share({title:'Reto de Replay Me',text,url});return}}catch(e){if(e&&e.name==='AbortError')return}
   window.open('https://wa.me/?text='+encodeURIComponent(text+' '+url),'_blank','noopener')}
 /* ---- las dos tarjetas en Inicio ---- */

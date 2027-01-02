@@ -84,7 +84,7 @@ function bumpStats(pct,review){
 }
 function finish(pct){
   if(P.phase==='done')return;P.phase='done';bumpStats(pct);
-  const e=$('score');if(e)e.innerHTML='<b style="color:'+(pct>=70?'var(--g)':'var(--r)')+'">'+pct+'%</b> '+(pct>=70?'¡Bien!':'Sigue practicando');
+  const e=$('score');if(e)e.innerHTML='<b style="color:'+(pct>=70?'var(--g)':'var(--r)')+'">'+n20(pct)+'</b> '+(pct>=70?'¡Bien!':'Sigue practicando');
   gtc(chunks[P.k].t).then(t=>{const x=$('es');if(x)x.textContent=t}).catch(()=>{});
 }
 function selfGrade(p){finish(p)}

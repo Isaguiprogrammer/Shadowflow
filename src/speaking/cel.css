@@ -1,3 +1,6 @@
 /* Speaking: solo celular. Lo que se escriba aquí no afecta al otro */
 @media(max-width:800px){
+/* Entregar y Repetir siempre a la vista, encima del menú */
+#v-speak:has(.sp-en){animation:none!important;transform:none!important}#spv:has(.sp-en){padding-bottom:90px;animation:none!important;transform:none!important}#spv .sp-en{position:fixed;left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom));z-index:30;flex-wrap:nowrap;margin:0;padding:10px 16px;background:var(--bg)}#spv .sp-en .on{flex:1;min-width:0}
+#spv .sp-mid{padding-top:4px}
 }

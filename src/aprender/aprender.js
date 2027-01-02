@@ -274,7 +274,7 @@ function lxExamHome(){
   const g=lxS(),lv=LX_LV.includes(S.level)?S.level:'B1';
   let h='<div class="lhead"><div class="grow"><h2>Simulacro de examen</h2><p class="msg">Formato tipo Cambridge “Use of English”: opción múltiple, huecos, corregir errores y transformación con palabra clave. 20 preguntas, 15 minutos, sin pistas. Corrección al final.</p></div></div><div class="lx-grid">';
   LX_LV.forEach(l=>{const best=Math.max(0,...g.ex.filter(x=>x.lv===l).map(x=>x.score)),r=lxReady(l);
-    h+='<div class="lx-card'+(l===lv?' cur':'')+(best>=60?' done':'')+'" onclick="lxExamStart(\''+l+'\')"><div class="lx-ci">'+l+'</div><div class="grow"><b>Examen '+l+' · '+(LVINFO[l]||[''])[0]+'</b><small>Preparación: '+r+'% · mejor nota: '+(best?best+'%':'—')+'</small><div class="lx-bar sm"><i style="width:'+best+'%"></i></div></div><span class="lx-st">'+(best>=80?'🏆':best>=60?'✅':'')+'</span></div>'});
+    h+='<div class="lx-card'+(l===lv?' cur':'')+(best>=60?' done':'')+'" onclick="lxExamStart(\''+l+'\')"><div class="lx-ci">'+l+'</div><div class="grow"><b>Examen '+l+' · '+(LVINFO[l]||[''])[0]+'</b><small>Preparación: '+r+'% · mejor nota: '+(best?n20(best):'—')+'</small><div class="lx-bar sm"><i style="width:'+best+'%"></i></div></div><span class="lx-st">'+(best>=80?'🏆':best>=60?'✅':'')+'</span></div>'});
   h+='</div>';
   if(g.ex.length)h+='<div class="sheet" style="margin-top:12px"><div class="sh">Historial</div>'+g.ex.slice(-8).reverse().map(x=>'<div class="lx-rrow"><b>'+x.lv+'</b><div class="lx-bar"><i style="width:'+x.score+'%"></i></div><span>'+x.score+'%</span><small class="msg">'+new Date(x.d).toLocaleDateString()+'</small></div>').join('')+'</div>';
   return h;

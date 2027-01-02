@@ -90,7 +90,7 @@ async function evalPron(){
     const ws=Array.isArray(r.words)?r.words:[];
     const html=ws.length?ws.map(w=>'<span class="'+(w.ok===false?'bad':'good')+'"'+(w.tip?' title="'+esc(w.tip)+'"':'')+'>'+esc(w.w)+'</span>').join(' '):esc(target);
     const fixes=ws.filter(w=>w.ok===false&&w.tip).slice(0,6);
-    box.innerHTML='<div class="sheet pron" style="margin-top:8px"><div class="row"><span class="big">'+score+'<small>/100</small></span><span class="badge" style="font-size:.9rem">'+(score>=85?'Excelente':score>=70?'Muy bien':score>=50?'Se entiende':'Practica más')+'</span></div><div class="tgt">'+html+'</div>'+(r.heard?'<div class="msg">Gemini escuchó: “'+esc(r.heard)+'”</div>':'')+(fixes.length?fixes.map(w=>'<div class="why"><b>'+esc(w.w)+'</b>: '+esc(w.tip)+'</div>').join(''):'')+(Array.isArray(r.tips)&&r.tips.length?r.tips.map(x=>'<div>💡 '+esc(x)+'</div>').join(''):'')+'<p class="msg">Evaluación orientativa de IA. Vuelve a grabar para mejorar tu nota.</p></div>';
+    box.innerHTML='<div class="sheet pron" style="margin-top:8px"><div class="row"><span class="big">'+Math.round(score/5)+'<small>/20</small></span><span class="badge" style="font-size:.9rem">'+(score>=85?'Excelente':score>=70?'Muy bien':score>=50?'Se entiende':'Practica más')+'</span></div><div class="tgt">'+html+'</div>'+(r.heard?'<div class="msg">Gemini escuchó: “'+esc(r.heard)+'”</div>':'')+(fixes.length?fixes.map(w=>'<div class="why"><b>'+esc(w.w)+'</b>: '+esc(w.tip)+'</div>').join(''):'')+(Array.isArray(r.tips)&&r.tips.length?r.tips.map(x=>'<div>💡 '+esc(x)+'</div>').join(''):'')+'<p class="msg">Evaluación orientativa de IA. Vuelve a grabar para mejorar tu nota.</p></div>';
     finish(score);
   }catch(e){box.innerHTML='<p class="msg err">'+esc(errText(e))+'</p>'}
 }

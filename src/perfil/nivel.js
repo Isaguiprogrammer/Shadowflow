@@ -36,7 +36,7 @@ function lvSkill(sk){const R={lv:null,pct:0,next:null,why:'',any:0,ev:[],go:null
     if(pt.lv)R.ev.push([0,'Test de nivel: '+pt.lv+'. Solo orienta: ahí no se corrige la calidad del texto']);
     need=l=>{const x=lvmO(W(l).x).best||0;return 'Aprueba el examen final de '+l+' con 14/20'+(x?' (tu mejor nota es '+x+').':'.')};go=l=>['Ir a Tareas y examen',()=>{S.wpLv=l;mnGo('writing','path');wtGo('tar')}]}
   else if(sk==='speaking'){max='C1';const xm=lvmO(lvmO(S.spk).xm);LVM_L.slice(0,5).forEach(l=>{const C=lvmCy(l).map(lvmCyP),e=lvmO(xm[LVM_X[l]]);let k=-1;C.forEach((c,i)=>{if(c.v===1)k=i});const b=Math.max(0,...C.slice(k+1).map(c=>c.v));
-      if(e.ok)win(l,'Examen '+LVM_X[l]+' aprobado: '+(e.best||OK_N)+'/100');else if(e.best)see(l,(k+1)/6*.9,'Examen '+LVM_X[l]+': '+e.best+'/100, se aprueba con '+OK_N);
+      if(e.ok)win(l,'Examen '+LVM_X[l]+' aprobado: '+n20(e.best||OK_N));else if(e.best)see(l,(k+1)/6*.9,'Examen '+LVM_X[l]+': '+n20(e.best)+', se aprueba con '+n20(OK_N));
       if(C[5].r===3)win(l,'Reto completo de '+lvmCy(l)[5]+', el último ciclo de '+l);else if(k>=0||b)see(l,Math.min(1,(k+1+b)/6),k>=0?'Ciclos de '+l+': llegaste al '+(k+1)+' de 6':'Ciclos de '+l+': prácticas empezadas')});
     need=l=>{const id=lvmCy(l)[5],r=lvmCyP(id).r;return (LVM_X[l]?'Aprueba el examen '+LVM_X[l]+' con '+OK_N+', o completa':'Completa')+' el reto de '+id+(r?' (llevas '+r+' de 3).':'.')};
     go=l=>{const z=lvmCy(l).slice(0,5).every((c,i)=>i<4||lvmCyP(c).v===1);return z&&LVM_X[l]?['Ir al examen '+LVM_X[l],()=>{spS().xs=SP.xs=LVM_X[l];mnGo('speak','exa')}]:z?['Ir al reto',()=>mnGo('speak','ret')]:['Ir a mi ciclo',()=>mnGo('speak','esq')]}}

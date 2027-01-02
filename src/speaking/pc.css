@@ -1,3 +1,4 @@
 /* Speaking: solo PC. Lo que se escriba aquí no afecta al otro */
 @media(min-width:801px){
+.sp-mid>p{margin-left:auto;margin-right:auto;text-align:center}
 }

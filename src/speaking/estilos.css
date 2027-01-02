@@ -1,1 +1,5 @@
 
+
+/* Entregar y Repetir: lo principal mientras hablas */
+.sp-en{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0 6px}.sp-en button{min-height:52px;padding:0 28px;margin:0;border-radius:999px;font-weight:650}.sp-en .on{min-width:180px}.sp-en button:disabled{opacity:.45}
+.rz-bt{flex-wrap:wrap}
