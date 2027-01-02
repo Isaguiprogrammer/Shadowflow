@@ -15,5 +15,7 @@ async function una(q){const {L,T,V}=await oye(q.x),f=N.libre(L,T,V),p=w=>{const 
 /* q: {x:audio 16k, W:[palabra dicha como se lee, …], th} */
 self.onmessage=async e=>{const q=e.data;try{await carga();if(q.k==='carga')return postMessage({id:q.id,ok:1});if(q.lx)LX=q.lx;if(q.k==='libre'){const {L,T,V}=await oye(q.x);return postMessage({id:q.id,t:N.texto(N.libre(L,T,V).a,0,T)})}if(q.k==='una')return postMessage(Object.assign({id:q.id},await una(q)));
   const {L,T,V}=await oye(q.x),A=N.alinea(L,T,V,q.W.map(w=>N.partes(w,5)),{th:q.th})||N.alinea(L,T,V,q.W.map(w=>N.partes(w,2)),{th:q.th}),s=q.x.length/16000/T;if(!A)throw new Error('larga');
-  const R=A.R.map((r,i)=>{const z={ok:r.ok,m:r.m||0,r:Math.round(r.r*10)/10,a:r.i<0?-1:r.i*s,b:r.j<0?-1:r.j*s,said:r.said||''};return z});
+  /* si falla una sola palabra (o pocas) y con un poco más de margen sí encaja, cuenta como «casi»: suele ser el acento */
+  const no=A.R.filter(r=>!r.ok).length;if(no&&q.W.length>2&&no<=Math.max(1,q.W.length/3)){const B=N.alinea(L,T,V,q.W.map(w=>N.partes(w,3)),{th:(q.th||10)+3});if(B)A.R.forEach((r,i)=>{if(!r.ok&&!r.m&&B.R[i].ok)r.c=1})}
+  const R=A.R.map((r,i)=>{const z={ok:r.ok,m:r.m||0,c:r.c||0,r:Math.round(r.r*10)/10,a:r.i<0?-1:r.i*s,b:r.j<0?-1:r.j*s,said:r.said||''};return z});
   postMessage({id:q.id,R,t:A.t})}catch(x){postMessage({id:q.id,err:String(x&&x.message||x)})}};

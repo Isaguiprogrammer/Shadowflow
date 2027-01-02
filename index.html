@@ -2780,7 +2780,7 @@ html body .fg-l>button{display:block;margin:0;padding:12px 12px 14px;border:0;bo
   const end=()=>{removeEventListener('keydown',go);e.remove()},go=()=>{e.classList.add('out');setTimeout(end,170)};e.onclick=go;addEventListener('keydown',go);setTimeout(end,1480)}catch(e){}})();
 </script>
 <header>
-  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">Replay Me <small>Omega 14</small></div></div>
+  <div class="brand" onclick="show('home')"><div class="logo" id="hlogo"></div><div class="bname">Replay Me <small>Omega 15</small></div></div>
   <nav class="nav-main">
     <button class="tab on" data-v="home"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="nvl">Inicio</span></button>
     <button class="tab" data-v="output" title="Producir: escribir y hablar"><span class="nvi"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7.5 8.2 4.5-4.4 4.5 4.4"/><path d="M4 13.5V18a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 18v-4.5"/></svg></span><span class="nvl">Hablar</span></button>
@@ -2902,7 +2902,7 @@ html body .fg-l>button{display:block;margin:0;padding:12px 12px 14px;border:0;bo
   </div>
 
   <div class="st-card"><div class="st-title">Ayuda</div><div class="st-acts"><button class="st-act" onclick="showOnboarding()"><span class="st-ai">👋</span><b>Ver la presentación</b><small>La introducción de la app</small></button><button class="st-act" onclick="tutReset()"><span class="st-ai">🎓</span><b>Ver los tutoriales</b><small>Vuelven a salir al entrar en cada pestaña</small></button></div></div>
-  <div class="st-foot"><span class="msg">Replay Me Omega 14</span><p class="msg"><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a></p></div>
+  <div class="st-foot"><span class="msg">Replay Me Omega 15</span><p class="msg"><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a></p></div>
  </div>
 </section>
 
@@ -5284,7 +5284,7 @@ const vzCan=()=>TL()==='en'&&!!(window.Worker&&window.WebAssembly&&window.caches
 const vzHas=()=>{try{return localStorage.getItem(VZ.LK)==='1'}catch(e){return false}},vzSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 function vzAsk(m,tr){return new Promise((ok,no)=>{const id=++VZ.n;VZ.q[id]=[ok,no];VZ.wk.postMessage(Object.assign({id},m),tr||[])})}
 function vzLoad(){if(VZ.ld)return VZ.ld;if(!vzCan())return Promise.reject(new Error('no'));VZ.st='baja';VZ.p=0;vzUI();
-  return VZ.ld=(async()=>{const w=VZ.wk=new Worker('voz/obrero.js?2');w.onmessage=e=>{const d=e.data;if(d.k==='pct'){VZ.p=d.p;vzUI();return}const q=VZ.q[d.id];delete VZ.q[d.id];if(q)d.err?q[1](new Error(d.err)):q[0](d)};w.onerror=e=>{Object.values(VZ.q).forEach(q=>q[1](new Error('hilo')));VZ.q={}};
+  return VZ.ld=(async()=>{const w=VZ.wk=new Worker('voz/obrero.js?3');w.onmessage=e=>{const d=e.data;if(d.k==='pct'){VZ.p=d.p;vzUI();return}const q=VZ.q[d.id];delete VZ.q[d.id];if(q)d.err?q[1](new Error(d.err)):q[0](d)};w.onerror=e=>{Object.values(VZ.q).forEach(q=>q[1](new Error('hilo')));VZ.q={}};
     await vzAsk({k:'carga'});VZ.st='ok';vzSet(VZ.LK,'1');if(!SR)SR=VzSR;vzUI(1)})().catch(e=>{VZ.st='mal';VZ.ld=null;try{VZ.wk.terminate()}catch(x){}VZ.wk=null;vzUI(1);throw e})}
 const vzGo=()=>vzLoad().then(()=>toast('Listo. Ya te escucho con el detector propio.')).catch(()=>toast('No se pudo descargar. Revisa tu conexión y prueba otra vez.'));
 /* si ya se descargó, se prepara solo al entrar donde se habla */
@@ -5304,26 +5304,38 @@ async function vzCheck(text,pcm,o){o=o||{};const D=dtNa(text).replace(/(\w)[-–
     return {vz:1,t:rv?o.riv:st==='ok'?w:said,V:D.map(w=>({w,st,said})),H:st==='ok'?D.map(w=>({w:dtCl(w),st})):[{w:said||'…',st}],pct:rv?40:st==='ok'?g<=0?100:g<=2?95:85:st==='near'?60:0,dur}}
   const r=await vzAsk({k:'dice',x:pcm,W,th:10},[pcm.buffer]);
   const V=D.map((w,i)=>{const R=r.R.filter((_,k)=>M[k]===i),bad=R.filter(x=>!x.ok),said=bad.map(x=>x.said).filter(Boolean).join(' ').trim(),a=Math.min(...R.map(x=>x.a<0?1e9:x.a)),b=Math.max(...R.map(x=>x.b));let st='ok';
-    if(bad.length){st=bad.length===R.length&&bad.every(x=>x.m||!x.said)?'miss':'bad';if(said){const c=dtDist(dtCl(w).toLowerCase(),said.replace(/\s+/g,''));if(c<=.1)st='eq';else if(c<=.6)st='near'}}
+    if(bad.length){st=bad.length===R.length&&bad.every(x=>x.m||!x.said)?'miss':'bad';if(said){const c=dtDist(dtCl(w).toLowerCase(),said.replace(/\s+/g,''));if(c<=.1)st='eq';else if(c<=.6)st='near'}if(st==='bad'&&bad.every(x=>x.c))st='near'}
     return {w,st,said,a:a>=1e9?-1:a,b}});
   const t=r.t,pct=Math.round(V.reduce((a,v)=>a+(v.st==='ok'||v.st==='eq'?1:v.st==='near'?.6:0),0)/V.length*100);
   return {vz:1,t,V,H:V.filter(v=>v.st!=='miss').map(v=>({w:v.st==='ok'||v.st==='eq'?dtCl(v.w):v.said||'…',st:v.st==='eq'?'ok':v.st})),pct,dur}}
 /* ---- grabar hasta que se calla ---- */
-function vzRec(o){o=o||{};const X={off:0,blob:null};X.p=(async()=>{const st=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});if(X.off===2){st.getTracks().forEach(t=>t.stop());return null}
-    const AC=window.AudioContext||window.webkitAudioContext,ac=new AC(),an=ac.createAnalyser(),ch=[],m=new MediaRecorder(st);try{await ac.resume()}catch(e){}ac.createMediaStreamSource(st).connect(an);an.fftSize=1024;const B=new Uint8Array(an.fftSize);m.ondataavailable=e=>{if(e.data.size)ch.push(e.data)};
-    const fin=new Promise(ok=>m.onstop=ok);m.start();const t0=Date.now();let fl=.02,said=0,last=0,mx=0;if(o.on)o.on();
-    await new Promise(ok=>{const T=setInterval(()=>{an.getByteTimeDomainData(B);let s=0;for(let i=0;i<B.length;i++){const v=(B[i]-128)/128;s+=v*v}const r=Math.sqrt(s/B.length),n=Date.now(),e=n-t0;if(e<250)fl=Math.min(.05,e<80?r:Math.max(fl*.9,r));mx=Math.max(mx,r);if(r>Math.max(.014,fl*2.6)){if(!said)said=n;last=n}if(o.lv)o.lv(Math.min(1,r*6));
-      if(X.off||e>(o.max||12000)||said&&!o.man&&n-last>(o.sil||1100)&&last-said>90||!said&&!o.man&&e>(o.wait||7000)){clearInterval(T);ok()}},50)});
-    try{m.stop()}catch(e){}await fin;st.getTracks().forEach(t=>t.stop());try{ac.close()}catch(e){}if(X.off===2)return null;X.blob=new Blob(ch,{type:m.mimeType||'audio/webm'});if(!said&&mx<.01)throw new Error('silencio');const {pcm}=await decodeMono16k(new File([X.blob],'voz.webm',{type:X.blob.type}));if(pcm.length<3200)throw new Error('silencio');return pcm})();
+function vzRec(o){o=o||{};const X={off:0,blob:null},AC=window.AudioContext||window.webkitAudioContext,ac=new AC();/* se crea con el toque: en iPhone, después ya no arranca */X.p=(async()=>{try{const st=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});if(X.off===2){st.getTracks().forEach(t=>t.stop());return null}
+    const an=ac.createAnalyser(),ch=[],m=new MediaRecorder(st);try{await ac.resume()}catch(e){}ac.createMediaStreamSource(st).connect(an);an.fftSize=1024;const B=new Uint8Array(an.fftSize);m.ondataavailable=e=>{if(e.data.size)ch.push(e.data)};
+    const fin=new Promise(ok=>m.onstop=ok);m.start();const t0=Date.now(),H=[];let said=0,last=0,act=0,tot=0,pk=0,tp=t0;if(o.on)o.on();
+    await new Promise(ok=>{const T=setInterval(()=>{an.getByteTimeDomainData(B);let s=0;for(let i=0;i<B.length;i++){const v=(B[i]-128)/128;s+=v*v}const r=Math.sqrt(s/B.length),n=Date.now(),e=n-t0;H.push(r);if(H.length>60)H.shift();pk=Math.max(pk*.998,r);/* ruido de fondo = lo más callado de los últimos 3 s, no el primer instante (ahí ya puede estar hablando) */const fl=H.length>3?Math.min(.03,H.slice().sort((a,b)=>a-b)[H.length/6|0]):.004;
+      const pla=fl>=pk*.3;if(pla&&H.length===24)said=last=tot=0;/* más de un segundo sin subir ni bajar: es ruido, no voz */const dt=Math.min(120,n-tp);tp=n;
+      if(r>Math.max(.006,pla?H.length<24?.006:fl*1.8:fl*2.2,pk*.07)){act+=dt;tot+=dt;if(act>=100){if(!said)said=n-50;last=n}}else act=0;
+      /* si habló menos de lo que dura la frase, está pensando la palabra que sigue: se le espera más */const sil=o.sil||(o.len&&tot<o.len*55?2400:o.len?1300:1100);if(o.lv)o.lv(Math.min(1,r*6));
+      if(X.off||e>(o.max||12000)||said&&!o.man&&n-last>sil&&last-said>90||!said&&!o.man&&e>(o.wait||8000)){clearInterval(T);ok()}},50)});
+    try{m.stop()}catch(e){}await fin;st.getTracks().forEach(t=>t.stop());if(X.off===2)return null;X.blob=new Blob(ch,{type:m.mimeType||'audio/webm'});const {pcm}=await decodeMono16k(new File([X.blob],'voz.webm',{type:X.blob.type}));if(pcm.length<3200)throw new Error('silencio');if(!said){/* se decide con lo grabado, no con el medidor */let p=0;for(let i=0;i+800<=pcm.length;i+=800){let s=0;for(let k=i;k<i+800;k++)s+=pcm[k]*pcm[k];p=Math.max(p,Math.sqrt(s/800))}if(p<.006)throw new Error('silencio')}return pcm}finally{try{ac.close()}catch(e){}}})();
   X.stop=()=>{X.off=X.off||1};X.abort=()=>{X.off=2};return X}
 const VZ_ER=e=>/NotAllowed|Permission/i.test(e.name+e.message)?'not-allowed':/silencio/.test(e.message)?'no-speech':'network';
 /* con la forma del reconocedor del navegador: onresult, onerror y onend */
-function VzSR(){const me=this;me.target='';me.start=()=>{const X=me.X=vzRec({max:me.max||(me.target?Math.max(6000,me.target.length*170):20000),sil:me.sil||(me.target&&!/\s/.test(me.target)?900:1400)});
+function VzSR(){const me=this;me.target='';me.start=()=>{const X=me.X=vzRec({max:me.max||(me.target?Math.max(12000,6000+me.target.length*260):20000),sil:me.sil||(me.target?/\s/.test(me.target)?0:900:1400),len:me.target.length,on:()=>me.onready&&me.onready()});
     X.p.then(async p=>{if(!p)return;me.blob=X.blob;if(me.onthink)me.onthink();let c;if(me.target)c=await vzCheck(me.target,p,{riv:me.riv});else{const r=await vzAsk({k:'dice',x:p,W:['the'],th:1},[p.buffer]);c={t:r.t}}if(X.off===2)return;
       const t=me.target?c.V.filter(v=>v.st!=='miss').map(v=>v.st==='ok'||v.st==='eq'?v.w:v.said).join(' ').trim():c.t;if(!t){if(me.onerror)me.onerror({error:'no-speech'});return}const a=[{transcript:t}];a.isFinal=true;if(me.onresult)me.onresult({results:[a],resultIndex:0,vz:c})}).catch(e=>{if(X.off!==2&&me.onerror)me.onerror({error:VZ_ER(e)})}).then(()=>{if(me.onend)me.onend()})};
   me.stop=()=>{if(me.X)me.X.stop()};me.abort=()=>{if(me.X)me.X.abort()}}
 /* donde se sabe la frase: el propio si está listo; si no, el del navegador */
-function vzSR(target,riv){if(!vzOn())return new SR();const r=new VzSR();r.target=String(target||'');r.riv=riv||'';return r}
+/* El reconocedor del navegador se corta en la primera pausa. En frases de 3 palabras o más, si falta el final se vuelve a abrir y se une lo que se dijo */
+function VzTr(target){const me=this;let P=[],R=[],n=0,off=0,tm=0,r=null,t0=0;const mix=L=>Array.from({length:Math.max(0,...L.map(z=>z.length))},(_,i)=>L.map(z=>z[Math.min(i,z.length-1)]).join(' ').trim());
+  const todo=()=>{const L=P.concat(R.length?[mix(R)]:[]);if(!L.length)return [];const A=mix(L);if(L.length>1)try{const u=L[L.length-1];/* la repitió entera desde el principio */if(dtCmp(target,u).pct>dtCmp(target,A).pct)return u}catch(e){}return A};
+  const sale=f=>{const A=todo();if(!A.length||!me.onresult)return;const a=A.map(t=>({transcript:t}));a.isFinal=!!f;me.onresult({results:[a],resultIndex:0})};
+  const falta=()=>{if(off||n>2||Date.now()-t0>25000)return 0;try{const V=dtCmp(target,todo()).V;let k=0;while(k<V.length&&V[V.length-1-k].st==='miss')k++;return k<V.length?k:0}catch(e){return 0}};
+  const abre=()=>{const s=r=new SR();R=[];s.lang=me.lang||'en-US';s.interimResults=true;s.maxAlternatives=me.maxAlternatives||5;s.onresult=e=>{clearTimeout(tm);R=[...e.results].map(z=>[...z].map(a=>a.transcript.trim()));sale([...e.results].every(z=>z.isFinal))};
+    s.onerror=e=>{if(!n&&me.onerror)me.onerror(e)};s.onend=()=>{if(r!==s)return;clearTimeout(tm);const oyo=R.length;if(oyo)P.push(mix(R));R=[];if(oyo&&falta()){n++;if(me.onmas)me.onmas();r=null;setTimeout(()=>{if(off)return fin();try{abre();tm=setTimeout(()=>{try{r.stop()}catch(e){}},4000)}catch(e){fin()}},80);return}fin()};s.start()};
+  const fin=()=>{if(off===2)P=[];if(P.length)sale(1);if(me.onend)me.onend()};
+  me.start=()=>{t0=Date.now();abre()};me.stop=()=>{off=off||1;if(r)r.stop()};me.abort=()=>{off=2;if(r)r.abort()}}
+function vzSR(target,riv){if(!vzOn())return SR!==VzSR&&String(target||'').trim().split(/\s+/).length>2?new VzTr(String(target)):new SR();const r=new VzSR();r.target=String(target||'');r.riv=riv||'';return r}
 /* ===================== SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió ===================== */
 /* Contenido: content/dilo_en.json (fuente tools/content_src/dilo.txt). content/sonidos_en.json = {palabra:ipa}: cómo se dice y qué suena igual.
    S.dt={b:{clave:{p:mejor %,l:último %,h:lo último que se oyó,n:veces,ts}}, t:pestaña, lv, ts}; clave = tipo:texto */
@@ -5404,7 +5416,7 @@ function dtRun(){const s=DT.s,q=dtQ();if(!q)return dtEnd();const f=DT.f,n=s.L.le
   else h+='<div class="dt-q'+(q.k==='f'?' f':'')+'">'+(q.k==='w'?wiH(q.t,'m'):'')+'<h3 lang="en">'+(f?dtWords(f,q):wordify(q.t))+'</h3>'+(ip?'<p class="dt-ip">/'+esc(ip)+'/</p>':'')+'<p class="dt-sp"><span>Se lee</span> '+esc(dtSp(q.t))+'</p><p class="dt-es">'+esc(q.es)+'</p></div>';
   if(f)h+=dtRes(f,q);
   h+='<div class="dt-ct"><button class="dt-rd" onclick="dtHear(.6)" aria-label="Escuchar lento">🐢</button><button class="dt-mc big'+(rec?' rec':'')+(f&&!rec?' sm':'')+'" id="dt-mc" onclick="dtMic()" aria-label="'+(rec?'Parar':f?'Decirlo otra vez':'Hablar')+'">'+DT_MIC+'</button><button class="dt-rd" onclick="dtHear(1)" aria-label="Escuchar">🔊</button></div><p class="dt-h" id="dt-h" role="status">'+esc(DT.er||(rec?(DT.live||'Te escucho…'):f?'Toca para decirlo otra vez':SR||vzOn()?'Toca y dilo':dtCan()?'Toca, dilo y vuelve a tocar':'Escucha y repítelo en voz alta'))+'</p>';
-  if(!f&&!rec)h+=vzCard();
+  if(!rec&&(!f||f.pct!=null&&f.pct<80))h+=vzCard();
   h+=(f?'<div class="dt-ft dt-go"><button class="on" id="dt-nx" onclick="dtNext()">'+(s.i>=n-1?'Terminar':'Siguiente')+'</button></div>':'')+'<div class="dt-ft">'+(f?(DT.blob?'<button onclick="dtPlay()">Oír mi voz</button>':'')+(hasG()&&dtCan()?'<button id="dt-ia" onclick="dtAI()"'+(DT.ai==='…'?' disabled':'')+'>'+(DT.ai==='…'?'Analizando…':DT.arec?'■ Terminé':'Analizar mi pronunciación')+'</button>':'')+(q.k==='f'&&f.pct!=null&&dtFi(q.lv,q.t)>=0?'<button onclick="rtShare()">Retar a un amigo</button>':''):'<button onclick="dtSkip()">Saltar</button>')+'</div>';
   return h+'</div>'}
 /* la frase coloreada; debajo de cada palabra que falló, lo que se oyó */
@@ -5422,7 +5434,7 @@ const dtCan=()=>!!(window.MediaRecorder&&navigator.mediaDevices&&navigator.media
 function dtStop(){const r=DT.rc;DT.rc=null;if(r)try{r.abort()}catch(e){}dtRecEnd(true)}
 function dtUI(){if(DT.s&&spS().tab==='frs')renderSpeak()}
 function dtMic(){if(DT.rc){try{DT.rc.stop()}catch(e){}return}if(DT.arec){dtRecEnd();return}try{stopSay()}catch(e){}if(vzOn())return dtVz();if(!SR){if(!dtCan())return dtSelf();return dtNoSR()}
-  const q=dtQ(),r=DT.rc=new SR();let R=[];DT.f=null;DT.er='';DT.live='';DT.ai=null;DT.blob=null;r.lang=dtUk()?'en-GB':'en-US';r.interimResults=true;r.maxAlternatives=8;
+  const q=dtQ(),r=DT.rc=vzSR(q.t);let R=[];r.onmas=()=>{const h=$('dt-h');if(h)h.textContent=DT.live+' … sigue'};DT.f=null;DT.er='';DT.live='';DT.ai=null;DT.blob=null;r.lang=dtUk()?'en-GB':'en-US';r.interimResults=true;r.maxAlternatives=8;
   r.onresult=e=>{R=[...e.results].map(z=>[...z].map(a=>a.transcript.trim()));DT.live=R.map(z=>z[0]).join(' ');const h=$('dt-h');if(h)h.textContent=DT.live};
   r.onerror=e=>{DT.er=e.error==='not-allowed'?'El micrófono está bloqueado. Permítelo en el navegador.':e.error==='no-speech'?'No se oyó nada. Acércate y prueba otra vez.':e.error==='aborted'?'':'La voz no está disponible ahora. Prueba otra vez en un momento.'};
   r.onend=()=>{if(DT.rc!==r)return;DT.rc=null;dtRecEnd();const n=Math.max(0,...R.map(z=>z.length)),A=[...new Set(Array.from({length:n},(_,i)=>R.map(z=>z[Math.min(i,z.length-1)]).join(' ').trim()))].filter(Boolean);if(!A.length||dtQ()!==q){if(!DT.er)DT.er='No se oyó nada. Acércate y prueba otra vez.';return dtUI()}DT.er='';dtSet1(dtCmp(q.t,dtBest(A,q)))};
@@ -5431,7 +5443,7 @@ function dtMic(){if(DT.rc){try{DT.rc.stop()}catch(e){}return}if(DT.arec){dtRecEn
 const dtBest=(A,q)=>A;
 function dtSet1(c){const s=DT.s,q=dtQ(),g=dtS(),k=dtKey(q),o=g.b[k]||{p:0,n:0};if(q.k==='p'&&!c.vz&&(c.pct<100||c.V[0]&&c.V[0].alt))c.pct=c.V[0]&&c.V[0].alt?50:0;DT.f=c;g.b[k]={p:Math.max(o.p,c.pct),l:c.pct,h:c.pct<80?c.t.slice(0,120):'',n:(o.n||0)+1,ts:Date.now()};if(q.lv)g.b[k].lv=q.lv;s.r[s.i]=Math.max(s.r[s.i]||0,c.pct);g.ts=Date.now();save();sfx(c.pct>=80?'ok':'tap');dtUI()}
 /* con el detector propio: graba hasta que se calla y comprueba palabra por palabra */
-function dtVz(){const q=dtQ(),r=DT.rc=vzSR(q.t,q.k==='p'?q.o:'');let c=null;DT.f=null;DT.er='';DT.live='';DT.ai=null;DT.blob=null;r.onthink=()=>{DT.live='Comprobando…';const h=$('dt-h');if(h)h.textContent=DT.live};r.onresult=e=>{c=e.vz};
+function dtVz(){const q=dtQ(),r=DT.rc=vzSR(q.t,q.k==='p'?q.o:'');let c=null;DT.f=null;DT.er='';DT.live='';DT.ai=null;DT.blob=null;DT.live='Abriendo el micrófono…';r.onready=()=>{DT.live='Te escucho…';const h=$('dt-h');if(h)h.textContent=DT.live;try{navigator.vibrate&&navigator.vibrate(15)}catch(e){}};r.onthink=()=>{DT.live='Comprobando…';const h=$('dt-h');if(h)h.textContent=DT.live};r.onresult=e=>{c=e.vz};
   r.onerror=e=>{DT.er=e.error==='not-allowed'?'El micrófono está bloqueado. Permítelo en el navegador.':e.error==='no-speech'?'No se oyó nada. Acércate y prueba otra vez.':'No pude comprobarlo. Prueba otra vez.'};
   r.onend=()=>{if(DT.rc!==r)return;DT.rc=null;DT.blob=r.blob||null;if(!c||dtQ()!==q){if(!DT.er)DT.er='No se oyó nada. Acércate y prueba otra vez.';return dtUI()}DT.er='';dtSet1(c)};r.start();dtUI()}
 function dtSelf(){DT.f={self:1,pct:null};dtUI()}
@@ -12175,7 +12187,7 @@ function libMerge(c,o){if(!o)return 0;let n=0;const put=(root,k,src,list)=>{S[ro
 async function libStatic(c){if(!/_/.test(c)||!TL_ACTIVE.includes(c.split('_').pop()))return null;try{const r=await fetch('content/'+c+'.json?'+LIBCV,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}return null}
 async function libCloud(c){try{const f=await fbInit();if(!f)return null;const {fs,D}=f,snap=await fs.getDocs(fs.query(fs.collection(D,'sflib'),fs.where('lang','==',c)));const parts={};
   snap.forEach(d=>{const x=d.data();(parts[x.kind]=parts[x.kind]||[])[x.part||0]=x.d||''});const o={};Object.keys(parts).forEach(k=>{try{o[k]=JSON.parse(parts[k].join(''))}catch(e){}});return o}catch(e){return null}}
-const LIBCV='omega14';
+const LIBCV='omega15';
 async function libLoad(c,force){c=c||TL();S.libT=S.libT||{};S.libCV=S.libCV||{};if(!force&&S.libCV[c]===LIBCV&&Date.now()-(S.libT[c]||0)<6*3600e3)return;S.libT[c]=Date.now();S.libCV[c]=LIBCV;
   const ap=()=>{save();if(c===TL()){tlApplyGram();try{if(!$('v-learn').classList.contains('hide')&&!LX)renderLearn()}catch(e){}}};
   const cl=libCloud(c).catch(()=>null);let n=libMerge(c,await libStatic(c));if(n)ap();
@@ -15848,8 +15860,8 @@ const SHD={au:null,tk:0,on:0};
 const shS=()=>{const g=S.sh&&typeof S.sh==='object'&&!Array.isArray(S.sh)?S.sh:(S.sh={});['e','r','dd'].forEach(k=>{if(!g[k]||typeof g[k]!=='object')g[k]={}});return g},shE=id=>shS().e[id]||{},shAll=()=>EJ.F.shadow_en?EJ_LV.flatMap(l=>EJ.F.shadow_en.levels[l].map(x=>Object.assign(x,{lv:l}))):[],shGet=id=>shAll().find(x=>x.id===id);
 SF_MERGE.push((m,cl,lo)=>{const a=(cl||{}).sh,b=(lo||{}).sh;if(!a&&!b)return;const o={e:{},r:Object.assign({},(a||{}).r,(b||{}).r),dd:Object.assign({},(a||{}).dd,(b||{}).dd)};const dx=y=>((y||{}).L||[]).filter(z=>z.x).length,da=(a||{}).dy,db=(b||{}).dy;o.dy=!da||db&&(db.d>da.d||db.d===da.d&&dx(db)>=dx(da))?db:da;if(!o.dy)delete o.dy;[a,b].forEach(z=>Object.entries((z||{}).e||{}).forEach(([k,v])=>{const x=o.e[k];if(!x){o.e[k]=v;return}const w=(v.ts||0)>=(x.ts||0)?v:x;o.e[k]=Object.assign({},w,{p:Math.max(x.p||0,v.p||0),n:Math.max(x.n||0,v.n||0),s:Math.max(x.s||0,v.s||0),rv:!x.rv||v.rv&&(v.rv.n>x.rv.n||v.rv.n===x.rv.n&&v.rv.d>=x.rv.d)?v.rv:x.rv,c:Math.max(x.c||0,v.c||0),h:[...new Map([].concat(x.h||[],v.h||[]).map(y=>[y.d,y])).values()].sort((y,z)=>y.d-z.d).slice(-20)})}));m.sh=o});
 /* ---- decir una frase y comprobarla: detector propio, o el del navegador si no está ---- */
-function shSay(t,on){return new Promise(ok=>{const r=vzSR(t);EJ.rc=r;let c=null,er='';if(!r.target&&r.onresult===undefined)r.onresult=null;r.lang='en-US';r.interimResults=false;r.maxAlternatives=5;r.onthink=()=>on&&on('Comprobando…');
-  r.onresult=e=>{c=e.vz||dtCmp(t,[...e.results[0]].map(a=>a.transcript))};r.onerror=e=>{er=e.error};r.onend=()=>{if(EJ.rc!==r)return ok(null);EJ.rc=null;ok(c?Object.assign(c,{blob:r.blob||null}):{er:er||'no-speech'})};try{r.start();if(on)on('Te escucho…')}catch(e){EJ.rc=null;ok({er:'network'})}})}
+function shSay(t,on){return new Promise(ok=>{const r=vzSR(t);EJ.rc=r;let c=null,er='';if(!r.target&&r.onresult===undefined)r.onresult=null;r.lang='en-US';r.interimResults=false;r.maxAlternatives=5;r.onthink=()=>on&&on('Comprobando…');r.onready=()=>on&&on('Te escucho…');
+  r.onresult=e=>{c=e.vz||dtCmp(t,[...e.results[0]].map(a=>a.transcript))};r.onerror=e=>{er=e.error};r.onend=()=>{if(EJ.rc!==r)return ok(null);EJ.rc=null;ok(c?Object.assign(c,{blob:r.blob||null}):{er:er||'no-speech'})};try{r.start();if(on)on(vzOn()?'Abriendo el micrófono…':'Te escucho…')}catch(e){EJ.rc=null;ok({er:'network'})}})}
 const SH_ER={'not-allowed':'El micrófono está bloqueado. Permítelo en el navegador.','no-speech':'No se oyó nada. Acércate y prueba otra vez.'},shCan=()=>vzOn()||!!SR;
 /* ---- lista ---- */
 const shDue=()=>{const n=Date.now(),R=shS().r;return Object.keys(R).filter(k=>R[k].d<=n).map(k=>{const [id,i]=k.split('|'),x=shGet(id);return x&&x.L[i]?{k,x,i:+i,l:x.L[i]}:null}).filter(Boolean)};

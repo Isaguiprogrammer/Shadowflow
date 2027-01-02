@@ -78,7 +78,7 @@ function dtRun(){const s=DT.s,q=dtQ();if(!q)return dtEnd();const f=DT.f,n=s.L.le
   else h+='<div class="dt-q'+(q.k==='f'?' f':'')+'">'+(q.k==='w'?wiH(q.t,'m'):'')+'<h3 lang="en">'+(f?dtWords(f,q):wordify(q.t))+'</h3>'+(ip?'<p class="dt-ip">/'+esc(ip)+'/</p>':'')+'<p class="dt-sp"><span>Se lee</span> '+esc(dtSp(q.t))+'</p><p class="dt-es">'+esc(q.es)+'</p></div>';
   if(f)h+=dtRes(f,q);
   h+='<div class="dt-ct"><button class="dt-rd" onclick="dtHear(.6)" aria-label="Escuchar lento">🐢</button><button class="dt-mc big'+(rec?' rec':'')+(f&&!rec?' sm':'')+'" id="dt-mc" onclick="dtMic()" aria-label="'+(rec?'Parar':f?'Decirlo otra vez':'Hablar')+'">'+DT_MIC+'</button><button class="dt-rd" onclick="dtHear(1)" aria-label="Escuchar">🔊</button></div><p class="dt-h" id="dt-h" role="status">'+esc(DT.er||(rec?(DT.live||'Te escucho…'):f?'Toca para decirlo otra vez':SR||vzOn()?'Toca y dilo':dtCan()?'Toca, dilo y vuelve a tocar':'Escucha y repítelo en voz alta'))+'</p>';
-  if(!f&&!rec)h+=vzCard();
+  if(!rec&&(!f||f.pct!=null&&f.pct<80))h+=vzCard();
   h+=(f?'<div class="dt-ft dt-go"><button class="on" id="dt-nx" onclick="dtNext()">'+(s.i>=n-1?'Terminar':'Siguiente')+'</button></div>':'')+'<div class="dt-ft">'+(f?(DT.blob?'<button onclick="dtPlay()">Oír mi voz</button>':'')+(hasG()&&dtCan()?'<button id="dt-ia" onclick="dtAI()"'+(DT.ai==='…'?' disabled':'')+'>'+(DT.ai==='…'?'Analizando…':DT.arec?'■ Terminé':'Analizar mi pronunciación')+'</button>':'')+(q.k==='f'&&f.pct!=null&&dtFi(q.lv,q.t)>=0?'<button onclick="rtShare()">Retar a un amigo</button>':''):'<button onclick="dtSkip()">Saltar</button>')+'</div>';
   return h+'</div>'}
 /* la frase coloreada; debajo de cada palabra que falló, lo que se oyó */
@@ -96,7 +96,7 @@ const dtCan=()=>!!(window.MediaRecorder&&navigator.mediaDevices&&navigator.media
 function dtStop(){const r=DT.rc;DT.rc=null;if(r)try{r.abort()}catch(e){}dtRecEnd(true)}
 function dtUI(){if(DT.s&&spS().tab==='frs')renderSpeak()}
 function dtMic(){if(DT.rc){try{DT.rc.stop()}catch(e){}return}if(DT.arec){dtRecEnd();return}try{stopSay()}catch(e){}if(vzOn())return dtVz();if(!SR){if(!dtCan())return dtSelf();return dtNoSR()}
-  const q=dtQ(),r=DT.rc=new SR();let R=[];DT.f=null;DT.er='';DT.live='';DT.ai=null;DT.blob=null;r.lang=dtUk()?'en-GB':'en-US';r.interimResults=true;r.maxAlternatives=8;
+  const q=dtQ(),r=DT.rc=vzSR(q.t);let R=[];r.onmas=()=>{const h=$('dt-h');if(h)h.textContent=DT.live+' … sigue'};DT.f=null;DT.er='';DT.live='';DT.ai=null;DT.blob=null;r.lang=dtUk()?'en-GB':'en-US';r.interimResults=true;r.maxAlternatives=8;
   r.onresult=e=>{R=[...e.results].map(z=>[...z].map(a=>a.transcript.trim()));DT.live=R.map(z=>z[0]).join(' ');const h=$('dt-h');if(h)h.textContent=DT.live};
   r.onerror=e=>{DT.er=e.error==='not-allowed'?'El micrófono está bloqueado. Permítelo en el navegador.':e.error==='no-speech'?'No se oyó nada. Acércate y prueba otra vez.':e.error==='aborted'?'':'La voz no está disponible ahora. Prueba otra vez en un momento.'};
   r.onend=()=>{if(DT.rc!==r)return;DT.rc=null;dtRecEnd();const n=Math.max(0,...R.map(z=>z.length)),A=[...new Set(Array.from({length:n},(_,i)=>R.map(z=>z[Math.min(i,z.length-1)]).join(' ').trim()))].filter(Boolean);if(!A.length||dtQ()!==q){if(!DT.er)DT.er='No se oyó nada. Acércate y prueba otra vez.';return dtUI()}DT.er='';dtSet1(dtCmp(q.t,dtBest(A,q)))};
@@ -105,7 +105,7 @@ function dtMic(){if(DT.rc){try{DT.rc.stop()}catch(e){}return}if(DT.arec){dtRecEn
 const dtBest=(A,q)=>A;
 function dtSet1(c){const s=DT.s,q=dtQ(),g=dtS(),k=dtKey(q),o=g.b[k]||{p:0,n:0};if(q.k==='p'&&!c.vz&&(c.pct<100||c.V[0]&&c.V[0].alt))c.pct=c.V[0]&&c.V[0].alt?50:0;DT.f=c;g.b[k]={p:Math.max(o.p,c.pct),l:c.pct,h:c.pct<80?c.t.slice(0,120):'',n:(o.n||0)+1,ts:Date.now()};if(q.lv)g.b[k].lv=q.lv;s.r[s.i]=Math.max(s.r[s.i]||0,c.pct);g.ts=Date.now();save();sfx(c.pct>=80?'ok':'tap');dtUI()}
 /* con el detector propio: graba hasta que se calla y comprueba palabra por palabra */
-function dtVz(){const q=dtQ(),r=DT.rc=vzSR(q.t,q.k==='p'?q.o:'');let c=null;DT.f=null;DT.er='';DT.live='';DT.ai=null;DT.blob=null;r.onthink=()=>{DT.live='Comprobando…';const h=$('dt-h');if(h)h.textContent=DT.live};r.onresult=e=>{c=e.vz};
+function dtVz(){const q=dtQ(),r=DT.rc=vzSR(q.t,q.k==='p'?q.o:'');let c=null;DT.f=null;DT.er='';DT.live='';DT.ai=null;DT.blob=null;DT.live='Abriendo el micrófono…';r.onready=()=>{DT.live='Te escucho…';const h=$('dt-h');if(h)h.textContent=DT.live;try{navigator.vibrate&&navigator.vibrate(15)}catch(e){}};r.onthink=()=>{DT.live='Comprobando…';const h=$('dt-h');if(h)h.textContent=DT.live};r.onresult=e=>{c=e.vz};
   r.onerror=e=>{DT.er=e.error==='not-allowed'?'El micrófono está bloqueado. Permítelo en el navegador.':e.error==='no-speech'?'No se oyó nada. Acércate y prueba otra vez.':'No pude comprobarlo. Prueba otra vez.'};
   r.onend=()=>{if(DT.rc!==r)return;DT.rc=null;DT.blob=r.blob||null;if(!c||dtQ()!==q){if(!DT.er)DT.er='No se oyó nada. Acércate y prueba otra vez.';return dtUI()}DT.er='';dtSet1(c)};r.start();dtUI()}
 function dtSelf(){DT.f={self:1,pct:null};dtUI()}

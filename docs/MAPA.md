@@ -160,7 +160,7 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/speaking/pc.css` · 3 líneas, 1 KB
 - `src/speaking/speaking.js` · 864 líneas, 216 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
 - `src/speaking/frases.js` · 12 líneas, 4 KB · SPEAKING · DILO TÚ: las 36 frases base (la pantalla está en dilo.js)
-- `src/speaking/oido.js` · 48 líneas, 9 KB · DETECTOR DE VOZ PROPIO ===================== Comprueba en el aparato si se dijo lo que toc
+- `src/speaking/oido.js` · 60 líneas, 11 KB · DETECTOR DE VOZ PROPIO ===================== Comprueba en el aparato si se dijo lo que toc
 - `src/speaking/dilo.js` · 133 líneas, 30 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
 - `src/speaking/mivoz.js` · 40 líneas, 6 KB · MI VOZ (antes y hoy) y RETO A UN AMIGO
 - `src/speaking/shadow.js` · 115 líneas, 31 KB

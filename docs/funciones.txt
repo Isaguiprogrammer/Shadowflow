@@ -2499,7 +2499,7 @@ vxStep vocabulario/phrasal-metodo.js:80
 vxTag vocabulario/phrasal-metodo.js:27
 vxUse vocabulario/phrasal-metodo.js:116
 VZ speaking/oido.js:4
-VZ_ER speaking/oido.js:41
+VZ_ER speaking/oido.js:44
 vzAsk speaking/oido.js:7
 vzCan speaking/oido.js:5
 vzCard speaking/oido.js:15
@@ -2508,8 +2508,9 @@ vzGo speaking/oido.js:11
 vzHas speaking/oido.js:6
 vzLoad speaking/oido.js:8
 vzRec speaking/oido.js:34
-VzSR speaking/oido.js:43
-vzSR speaking/oido.js:48
+VzSR speaking/oido.js:46
+vzSR speaking/oido.js:60
+VzTr speaking/oido.js:52
 vzUI speaking/oido.js:18
 vzW speaking/oido.js:20
 vzWarm speaking/oido.js:13

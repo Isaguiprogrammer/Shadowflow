@@ -1,6 +1,6 @@
 // ShadowFlow · service worker: abre la app aunque la señal sea mala.
 // Solo guarda los archivos propios de la app; nunca las llamadas a YouTube, Gemini u otros servicios.
-const CACHE='shadowflow-vomega14';
+const CACHE='shadowflow-vomega15';
 const FILES=['./','./index.html','./manifest.webmanifest','./icono-192.png','./icono-512.png','./content/nivel_en.json','./lib/fonts/sf-icons.woff2','./lib/fonts/inter.woff2','./lib/fonts/inter-ext.woff2','./lib/fonts/instrument.woff2','./lib/fonts/instrument-ext.woff2'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).catch(()=>{}));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE&&!k.startsWith('voz-')).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
