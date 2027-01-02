@@ -3,3 +3,12 @@
 /* Entregar y Repetir: lo principal mientras hablas */
 .sp-en{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0 6px}.sp-en button{min-height:52px;padding:0 28px;margin:0;border-radius:999px;font-weight:650}.sp-en .on{min-width:180px}.sp-en button:disabled{opacity:.45}
 .rz-bt{flex-wrap:wrap}
+
+/* Reto: qué temas ya hiciste y con qué nota */
+.pf-map em{display:block;font-style:normal;font-size:.875rem;font-weight:650;margin-top:4px;font-variant-numeric:tabular-nums}
+.pf-t .pf-s{display:block;margin-top:4px;font-weight:600}
+.pf-nt{flex:none;margin-left:auto;font-family:var(--fd);font-size:1.75rem;font-weight:650;line-height:1;font-variant-numeric:tabular-nums;color:var(--hl)}.pf-nt small{display:inline!important;font-size:.875rem;font-weight:500;color:var(--m)}
+html body #v-speak #spv .pf-t.ok{background:color-mix(in srgb,var(--g) 11%,var(--bg));border-color:color-mix(in srgb,var(--g) 50%,var(--bg));box-shadow:0 2px 0 color-mix(in srgb,var(--g) 50%,var(--bg))}
+html body #v-speak #spv .pf-t.ok>.ue-ic{background:var(--g);color:var(--bg)}html body #v-speak #spv .pf-t.ok::after{border-color:var(--g)}.pf-t.ok .pf-nt,.pf-t.ok .pf-s{color:var(--g)}
+.pf-t.mid .pf-nt,.pf-t.mid .pf-s{color:var(--t)}
+.pf-i .sp-tr{margin-bottom:12px}.pf-i h4{margin:12px 0 8px}.pf-i>.row{margin:14px 0}.pf-i>summary .ue-p{margin-left:auto}

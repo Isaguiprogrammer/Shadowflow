@@ -155,10 +155,10 @@ Lo genera `tools/armar.py`. Para encontrar una función: `grep "^nombre " docs/f
 - `src/speaking/mivoz.css` · 10 líneas, 1 KB
 - `src/speaking/dilo.css` · 44 líneas, 9 KB
 - `src/speaking/shadow.css` · 22 líneas, 7 KB
-- `src/speaking/estilos.css` · 5 líneas, 1 KB
+- `src/speaking/estilos.css` · 14 líneas, 2 KB
 - `src/speaking/cel.css` · 6 líneas, 1 KB
 - `src/speaking/pc.css` · 4 líneas, 1 KB
-- `src/speaking/speaking.js` · 895 líneas, 223 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
+- `src/speaking/speaking.js` · 911 líneas, 228 KB · HABLA: conversación por voz en tiempo real, examen oral y esquemas
 - `src/speaking/frases.js` · 12 líneas, 4 KB · SPEAKING · DILO TÚ: las 36 frases base (la pantalla está en dilo.js)
 - `src/speaking/oido.js` · 60 líneas, 12 KB · DETECTOR DE VOZ PROPIO ===================== Comprueba en el aparato si se dijo lo que toc
 - `src/speaking/dilo.js` · 135 líneas, 30 KB · SPEAKING · DILO TÚ: palabras, frases y sonidos parecidos; muestra lo que se te entendió
